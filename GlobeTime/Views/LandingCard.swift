@@ -1,0 +1,125 @@
+import SwiftUI
+
+/// "You landed in…" plus the level chips (continent, country, state, city, or ocean).
+struct LandingCard: View {
+    let landing: Landing
+    let session: GameSession
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            VStack(alignment: .leading, spacing: 2) {
+                Text(landing.isWater ? "Splash!" : "You landed in…")
+                    .font(Typography.body(16))
+                    .foregroundStyle(Palette.inkSoft.color)
+                Text(headline)
+                    .font(Typography.display(30))
+                    .foregroundStyle(Palette.ink.color)
+                    .minimumScaleFactor(0.6)
+                    .lineLimit(2)
+                    .accessibilityIdentifier("landing.title")
+                if let subtitle {
+                    Text(subtitle)
+                        .font(Typography.body(15))
+                        .foregroundStyle(Palette.inkSoft.color)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .accessibilityIdentifier("landing.subtitle")
+                }
+            }
+
+            Text(landing.levels.count > 1 ? "Pick a place to hear a fact:" : "Tap to hear a fact:")
+                .font(Typography.caption(14))
+                .foregroundStyle(Palette.inkSoft.color)
+
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: 150), spacing: 10)], spacing: 10) {
+                ForEach(landing.levels) { entry in
+                    LevelChip(entry: entry) {
+                        session.choose(entry)
+                    }
+                }
+            }
+
+            if let problem = session.contentProblem {
+                Text(problem)
+                    .font(Typography.body(14))
+                    .foregroundStyle(Palette.coral.color)
+                    .accessibilityIdentifier("landing.problem")
+            }
+
+            HStack {
+                Spacer()
+                Button {
+                    session.spinAgain()
+                } label: {
+                    Label("Spin again", systemImage: "arrow.triangle.2.circlepath")
+                }
+                .buttonStyle(BubbleButtonStyle(fill: Palette.sky.color, foreground: Palette.ink.color, compact: true))
+                .accessibilityIdentifier("landing.spinAgain")
+            }
+        }
+        .frame(maxWidth: .infinity)
+        .cardBackground()
+        .accessibilityElement(children: .contain)
+        .accessibilityIdentifier("panel.landed")
+    }
+
+    private var headline: String {
+        if landing.isWater {
+            return landing.headlineEntry?.capitalizedNameWithArticle ?? "The ocean"
+        }
+        return landing.primaryEntry?.capitalizedNameWithArticle ?? "Somewhere new"
+    }
+
+    private var subtitle: String? {
+        if landing.isWater {
+            if let body = landing.waterBodyName {
+                return "Right in the \(body)!"
+            }
+            return nil
+        }
+        if landing.wasNudgedToLand {
+            return "We were just in the water, so we hopped to the nearest land."
+        }
+        if let state = landing.entry(for: .state) {
+            return "In \(state.name)"
+        }
+        return nil
+    }
+}
+
+struct LevelChip: View {
+    let entry: CatalogEntry
+    let action: () -> Void
+
+    var body: some View {
+        Button(action: action) {
+            HStack(spacing: 10) {
+                Image(systemName: entry.level.symbolName)
+                    .font(.system(size: 20, weight: .bold))
+                    .foregroundStyle(Palette.ink.color.opacity(0.8))
+                    .frame(width: 28)
+                VStack(alignment: .leading, spacing: 1) {
+                    Text(entry.level.title)
+                        .font(Typography.caption(12))
+                        .foregroundStyle(Palette.ink.color.opacity(0.65))
+                    Text(entry.name)
+                        .font(Typography.title(17))
+                        .foregroundStyle(Palette.ink.color)
+                        .lineLimit(2)
+                        .minimumScaleFactor(0.75)
+                        .multilineTextAlignment(.leading)
+                }
+                Spacer(minLength: 0)
+            }
+            .padding(.horizontal, 14)
+            .padding(.vertical, 12)
+            .frame(maxWidth: .infinity, minHeight: 64)
+            .background(
+                RoundedRectangle(cornerRadius: 20, style: .continuous)
+                    .fill(Palette.chipColor(for: entry.level).color)
+            )
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel("\(entry.level.title): \(entry.name)")
+        .accessibilityIdentifier("level.chip.\(entry.level.rawValue)")
+    }
+}
