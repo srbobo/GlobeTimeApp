@@ -6,6 +6,8 @@ struct SettingsSheet: View {
     let session: GameSession
     @Environment(\.dismiss) private var dismiss
     @State private var confirmReset = false
+    @State private var editingExplorer: ExplorerProfile?
+    @State private var explorerToDelete: ExplorerProfile?
 
     private var settings: AppSettings { model.settings }
 
@@ -50,14 +52,40 @@ struct SettingsSheet: View {
                         .foregroundStyle(.secondary)
                 }
 
+                Section("Explorers") {
+                    ForEach(model.profiles.profiles) { profile in
+                        Button {
+                            editingExplorer = profile
+                        } label: {
+                            HStack(spacing: 12) {
+                                ExplorerAvatarView(kind: profile.avatar)
+                                    .frame(width: 36, height: 36)
+                                Text(profile.name)
+                                    .foregroundStyle(Palette.ink.color)
+                                Spacer()
+                                Text("\(model.profiles.progress(for: profile.id).masteredCount) mastered")
+                                    .font(.footnote)
+                                    .foregroundStyle(.secondary)
+                            }
+                        }
+                        .swipeActions {
+                            Button("Delete", role: .destructive) { explorerToDelete = profile }
+                        }
+                        .accessibilityIdentifier("settings.explorer.\(profile.name)")
+                    }
+                    Text("Tap an explorer to change their name or avatar. Swipe to delete.")
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                }
+
                 Section("Facts") {
                     Button(role: .destructive) {
                         confirmReset = true
                     } label: {
-                        Label("Start all facts over", systemImage: "arrow.counterclockwise")
+                        Label("Start \(session.explorerName)'s stars over", systemImage: "arrow.counterclockwise")
                     }
                     .accessibilityIdentifier("settings.reset")
-                    Text("Every place has 25 facts. Each one is heard once before any repeat.")
+                    Text("Every place has 25 facts. Each fact earns a star each time it is heard, and three stars unlock it for the quiz.")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                 }
@@ -79,11 +107,28 @@ struct SettingsSheet: View {
                         .accessibilityIdentifier("settings.done")
                 }
             }
-            .confirmationDialog("Start all facts over?", isPresented: $confirmReset, titleVisibility: .visible) {
+            .sheet(item: $editingExplorer) { profile in
+                ProfileEditorView(profiles: model.profiles, editing: profile)
+            }
+            .confirmationDialog("Delete \(explorerToDelete?.name ?? "explorer")?",
+                                isPresented: Binding(get: { explorerToDelete != nil }, set: { if !$0 { explorerToDelete = nil } }),
+                                titleVisibility: .visible) {
+                Button("Delete", role: .destructive) {
+                    if let profile = explorerToDelete {
+                        if profile.id == model.profiles.activeProfileId { session.switchExplorer() }
+                        model.profiles.deleteProfile(id: profile.id)
+                    }
+                    explorerToDelete = nil
+                }
+                Button("Cancel", role: .cancel) { explorerToDelete = nil }
+            } message: {
+                Text("Their stars, streak, and quiz progress will be erased. This cannot be undone.")
+            }
+            .confirmationDialog("Start \(session.explorerName)'s stars over?", isPresented: $confirmReset, titleVisibility: .visible) {
                 Button("Start over", role: .destructive) { session.resetProgress() }
                 Button("Cancel", role: .cancel) {}
             } message: {
-                Text("Facts you have already heard will be told again.")
+                Text("Every fact goes back to zero stars, and the quiz locks again. The streak is kept.")
             }
         }
     }

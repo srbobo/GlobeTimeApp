@@ -2,83 +2,70 @@ import XCTest
 @testable import GlobeTime
 
 final class FactPickerTests: XCTestCase {
-    func testHearsEveryFactOnceBeforeRepeating() {
-        let place = makePlace()
-        var picker = FactPicker(store: InMemoryStore(), generator: SeededRandomNumberGenerator(seed: 7))
-        var seen: Set<String> = []
-        for _ in 0..<Place.expectedFactCount {
-            guard let fact = picker.nextFact(for: place) else { return XCTFail("no fact") }
-            XCTAssertTrue(seen.insert(fact.text).inserted, "repeated \(fact.text) before all were heard")
-        }
-        XCTAssertEqual(seen.count, Place.expectedFactCount)
-        XCTAssertEqual(picker.heardCount(for: place.id), Place.expectedFactCount)
+    func testWeightsFavorFactsOnTheirWayToThreeStars() {
+        XCTAssertLessThan(FactPicker.weight(forViews: 0), FactPicker.weight(forViews: 1))
+        XCTAssertLessThan(FactPicker.weight(forViews: 1), FactPicker.weight(forViews: 2))
+        XCTAssertLessThan(FactPicker.weight(forViews: 3), FactPicker.weight(forViews: 0), "mastered facts become rare")
+        XCTAssertEqual(FactPicker.weight(forViews: 9), FactPicker.weight(forViews: 3))
     }
 
-    func testAfterAllHeardTheSlateResetsWithoutImmediateRepeat() {
-        let place = makePlace()
-        var picker = FactPicker(store: InMemoryStore(), generator: SeededRandomNumberGenerator(seed: 3))
-        var last: Fact?
-        for _ in 0..<Place.expectedFactCount {
-            last = picker.nextFact(for: place)
+    func testNeverRepeatsTheLastFactImmediately() {
+        var generator = SeededRandomNumberGenerator(seed: 1)
+        for last in 0..<25 {
+            for _ in 0..<20 {
+                let index = FactPicker.chooseIndex(factCount: 25, views: { _ in 0 }, lastIndex: last, using: &generator)
+                XCTAssertNotEqual(index, last)
+            }
         }
-        let next = picker.nextFact(for: place)
-        XCTAssertNotNil(next)
-        XCTAssertNotEqual(next, last)
-        XCTAssertEqual(picker.heardCount(for: place.id), 1)
     }
 
-    func testProgressPersistsInTheStore() {
-        let store = InMemoryStore()
-        let place = makePlace()
-        var first = FactPicker(store: store, generator: SeededRandomNumberGenerator(seed: 1))
-        let heardFirst = (0..<5).compactMap { _ in first.nextFact(for: place) }
-        var second = FactPicker(store: store, generator: SeededRandomNumberGenerator(seed: 99))
-        XCTAssertEqual(second.heardCount(for: place.id), 5)
-        for _ in 0..<(Place.expectedFactCount - 5) {
-            let fact = second.nextFact(for: place)
-            XCTAssertFalse(heardFirst.contains { $0 == fact }, "a new picker must not repeat already-heard facts")
+    func testAlwaysReturnsAValidIndex() {
+        var generator = SeededRandomNumberGenerator(seed: 2)
+        for _ in 0..<500 {
+            let index = FactPicker.chooseIndex(factCount: 25, views: { $0 % 5 }, lastIndex: nil, using: &generator)
+            XCTAssertNotNil(index)
+            XCTAssertTrue((0..<25).contains(index ?? -1))
         }
+    }
+
+    func testEdgeCases() {
+        var generator = SeededRandomNumberGenerator(seed: 3)
+        XCTAssertNil(FactPicker.chooseIndex(factCount: 0, views: { _ in 0 }, lastIndex: nil, using: &generator))
+        XCTAssertEqual(FactPicker.chooseIndex(factCount: 1, views: { _ in 0 }, lastIndex: 0, using: &generator), 0,
+                       "a place with one fact still has something to say")
+        XCTAssertEqual(FactPicker.chooseIndex(factCount: 2, views: { _ in 0 }, lastIndex: 0, using: &generator), 1)
+    }
+
+    func testInProgressFactsArePickedMoreOften() {
+        var generator = SeededRandomNumberGenerator(seed: 4)
+        // Fact 0 has two stars; facts 1...9 are new.
+        var hits = 0
+        let trials = 4000
+        for _ in 0..<trials where FactPicker.chooseIndex(factCount: 10, views: { $0 == 0 ? 2 : 0 }, lastIndex: nil,
+                                                          using: &generator) == 0 {
+            hits += 1
+        }
+        // Expected share: 5 / (5 + 9) ≈ 36%, versus 10% if picked uniformly.
+        let share = Double(hits) / Double(trials)
+        XCTAssertGreaterThan(share, 0.30)
+        XCTAssertLessThan(share, 0.42)
     }
 
     func testSeededPickerIsDeterministic() {
-        let place = makePlace()
-        var a = FactPicker(store: InMemoryStore(), generator: SeededRandomNumberGenerator(seed: 42))
-        var b = FactPicker(store: InMemoryStore(), generator: SeededRandomNumberGenerator(seed: 42))
-        for _ in 0..<10 {
-            XCTAssertEqual(a.nextFact(for: place), b.nextFact(for: place))
+        var first = SeededRandomNumberGenerator(seed: 42)
+        var second = SeededRandomNumberGenerator(seed: 42)
+        for _ in 0..<20 {
+            XCTAssertEqual(FactPicker.chooseIndex(factCount: 25, views: { _ in 1 }, lastIndex: 3, using: &first),
+                           FactPicker.chooseIndex(factCount: 25, views: { _ in 1 }, lastIndex: 3, using: &second))
         }
-    }
-
-    func testResetClearsOnlyFactProgress() {
-        let store = InMemoryStore()
-        store.set(true, forKey: "settings.autoRead")
-        var picker = FactPicker(store: store, generator: SeededRandomNumberGenerator(seed: 1))
-        _ = picker.nextFact(for: makePlace())
-        picker.resetAll()
-        XCTAssertEqual(picker.heardCount(for: "country-test"), 0)
-        XCTAssertEqual(store.bool(forKey: "settings.autoRead"), true)
-    }
-
-    func testStaleIndicesFromAnOlderContentVersionAreIgnored() {
-        let store = InMemoryStore()
-        store.set([0, 1, 99, -4], forKey: FactPicker.keyPrefix + "country-test")
-        var picker = FactPicker(store: store, generator: SeededRandomNumberGenerator(seed: 5))
-        let place = makePlace(count: 3)
-        let fact = picker.nextFact(for: place)
-        XCTAssertEqual(fact?.text, place.facts[2].text, "only index 2 is unheard and valid")
-    }
-
-    func testEmptyPlaceYieldsNoFact() {
-        var picker = FactPicker(store: InMemoryStore())
-        XCTAssertNil(picker.nextFact(for: makePlace(count: 0)))
     }
 
     func testSplitMixProducesDifferentValuesForDifferentSeeds() {
         var a = SeededRandomNumberGenerator(seed: 1)
         var b = SeededRandomNumberGenerator(seed: 2)
         XCTAssertNotEqual(a.next(), b.next())
-        var c = SeededRandomNumberGenerator(seed: 1)
-        var d = SeededRandomNumberGenerator(seed: 1)
-        XCTAssertEqual(c.next(), d.next())
+        var wrapped = AnyRandomGenerator(SeededRandomNumberGenerator(seed: 1))
+        var plain = SeededRandomNumberGenerator(seed: 1)
+        XCTAssertEqual(wrapped.next(), plain.next(), "the wrapper passes values straight through")
     }
 }

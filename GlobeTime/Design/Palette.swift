@@ -63,6 +63,32 @@ enum Palette {
     static let sky = RGBAColor(hex: 0x9ED5F2)
     static let peach = RGBAColor(hex: 0xFFC9A3)
 
+    /// Explorer avatar colors.
+    enum Avatar {
+        static let skin = RGBAColor(hex: 0xF4C9A3)
+        static let cheek = RGBAColor(hex: 0xF79AA6, alpha: 0.55)
+        static let boyHair = RGBAColor(hex: 0x7A4E2D)
+        static let girlHair = RGBAColor(hex: 0x8E5A30)
+        static let hat = RGBAColor(hex: 0xEBD7A6)
+        static let hatBrim = RGBAColor(hex: 0xD9BF86)
+        static let hatBand = RGBAColor(hex: 0xB98F55)
+        static let shirt = RGBAColor(hex: 0xDCCBA0)
+        static let shirtShade = RGBAColor(hex: 0xC6B286)
+        static let shorts = RGBAColor(hex: 0xB79C6B)
+        static let boots = RGBAColor(hex: 0x9C6B43)
+        static let backpack = RGBAColor(hex: 0x9CC98A)
+        static let brass = RGBAColor(hex: 0xE7C36B)
+        static let brassShade = RGBAColor(hex: 0xC99A3B)
+        static let lens = RGBAColor(hex: 0xBFE6F7)
+        static let outline = RGBAColor(hex: 0x4A3B5C)
+        static let white = RGBAColor(hex: 0xFFFFFF)
+        static let boyBackdrop = RGBAColor(hex: 0xCFE8F7)
+        static let girlBackdrop = RGBAColor(hex: 0xFBD9E1)
+        static let boyScarf = RGBAColor(hex: 0x7CC4EA)
+        static let girlScarf = RGBAColor(hex: 0xFF8FA3)
+        static let ground = RGBAColor(hex: 0xBDE8C7)
+    }
+
     static func landColor(index: Int) -> RGBAColor {
         land[((index % land.count) + land.count) % land.count]
     }

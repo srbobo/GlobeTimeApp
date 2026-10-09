@@ -1,0 +1,242 @@
+import SwiftUI
+
+/// Shown whenever nobody is signed in: create the first explorer, or pick who is playing.
+struct ProfileGateView: View {
+    let profiles: ProfileStore
+
+    var body: some View {
+        if profiles.profiles.isEmpty {
+            ProfileEditorView(profiles: profiles, editing: nil, isFirstExplorer: true)
+        } else {
+            ProfilePickerView(profiles: profiles)
+        }
+    }
+}
+
+/// "Who's exploring tonight?" with a big card for each child.
+struct ProfilePickerView: View {
+    let profiles: ProfileStore
+    @State private var addingExplorer = false
+
+    var body: some View {
+        ScrollView {
+            VStack(spacing: 24) {
+                VStack(spacing: 6) {
+                    Text("Globe Time")
+                        .font(Typography.display(40))
+                        .foregroundStyle(Palette.ink.color)
+                    Text("Who's exploring tonight?")
+                        .font(Typography.title(22))
+                        .foregroundStyle(Palette.inkSoft.color)
+                        .accessibilityIdentifier("picker.title")
+                }
+                .padding(.top, 40)
+
+                LazyVGrid(columns: [GridItem(.adaptive(minimum: 150, maximum: 220), spacing: 18)], spacing: 18) {
+                    ForEach(profiles.profiles) { profile in
+                        Button {
+                            profiles.select(profile.id)
+                        } label: {
+                            ExplorerCard(name: profile.name, kind: profile.avatar,
+                                         isHighlighted: profile.id == profiles.lastActiveProfileId)
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityLabel("Play as \(profile.name)")
+                        .accessibilityIdentifier("picker.explorer.\(profile.name)")
+                    }
+                    Button {
+                        addingExplorer = true
+                    } label: {
+                        NewExplorerCard()
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel("Add a new explorer")
+                    .accessibilityIdentifier("picker.add")
+                }
+                .padding(.horizontal, 20)
+                .frame(maxWidth: 720)
+            }
+            .frame(maxWidth: .infinity)
+            .padding(.bottom, 32)
+        }
+        .sheet(isPresented: $addingExplorer) {
+            ProfileEditorView(profiles: profiles, editing: nil, isFirstExplorer: false)
+        }
+    }
+}
+
+struct ExplorerCard: View {
+    let name: String
+    let kind: AvatarKind
+    var isHighlighted = false
+
+    var body: some View {
+        VStack(spacing: 10) {
+            ExplorerAvatarView(kind: kind)
+                .frame(width: 120, height: 120)
+            Text(name)
+                .font(Typography.title(20))
+                .foregroundStyle(Palette.ink.color)
+                .lineLimit(1)
+                .minimumScaleFactor(0.6)
+        }
+        .padding(16)
+        .frame(maxWidth: .infinity)
+        .background(
+            RoundedRectangle(cornerRadius: 28, style: .continuous)
+                .fill(Palette.card.color)
+                .shadow(color: Palette.ink.color.opacity(isHighlighted ? 0.22 : 0.1), radius: isHighlighted ? 14 : 8, y: 4)
+        )
+        .overlay(
+            RoundedRectangle(cornerRadius: 28, style: .continuous)
+                .stroke(isHighlighted ? Palette.coral.color : .clear, lineWidth: 3)
+        )
+    }
+}
+
+struct NewExplorerCard: View {
+    var body: some View {
+        VStack(spacing: 10) {
+            Image(systemName: "plus")
+                .font(.system(size: 44, weight: .heavy))
+                .foregroundStyle(Palette.coral.color)
+                .frame(width: 120, height: 120)
+                .background(Circle().fill(Palette.cream.color))
+            Text("New explorer")
+                .font(Typography.title(20))
+                .foregroundStyle(Palette.inkSoft.color)
+        }
+        .padding(16)
+        .frame(maxWidth: .infinity)
+        .background(
+            RoundedRectangle(cornerRadius: 28, style: .continuous)
+                .strokeBorder(Palette.coral.color.opacity(0.5), style: StrokeStyle(lineWidth: 2.5, dash: [8, 6]))
+        )
+    }
+}
+
+/// Create a new explorer or edit an existing one: a name and one of two avatars.
+struct ProfileEditorView: View {
+    let profiles: ProfileStore
+    let editing: ExplorerProfile?
+    var isFirstExplorer = false
+    @Environment(\.dismiss) private var dismiss
+    @State private var name = ""
+    @State private var avatar: AvatarKind?
+    @FocusState private var nameFocused: Bool
+
+    private var canSave: Bool {
+        ExplorerProfile.cleanedName(name) != nil && avatar != nil
+    }
+
+    var body: some View {
+        ScrollView {
+            VStack(spacing: 26) {
+                header
+                avatarChoices
+                nameField
+                Button(action: save) {
+                    Label(editing == nil ? "Let's explore!" : "Save", systemImage: "checkmark.circle.fill")
+                        .frame(maxWidth: 320)
+                }
+                .buttonStyle(BubbleButtonStyle(fill: canSave ? Palette.coral.color : Palette.inkSoft.color.opacity(0.35)))
+                .disabled(!canSave)
+                .accessibilityIdentifier("editor.save")
+                if !isFirstExplorer {
+                    Button("Cancel") { dismiss() }
+                        .font(Typography.body(16))
+                        .foregroundStyle(Palette.inkSoft.color)
+                        .accessibilityIdentifier("editor.cancel")
+                }
+            }
+            .padding(24)
+            .frame(maxWidth: 640)
+            .frame(maxWidth: .infinity)
+        }
+        .background(SkyBackground())
+        .onAppear {
+            name = editing?.name ?? ""
+            avatar = editing?.avatar
+        }
+    }
+
+    private var header: some View {
+        VStack(spacing: 6) {
+            Text(isFirstExplorer ? "Welcome to Globe Time!" : (editing == nil ? "New explorer" : "Edit explorer"))
+                .font(Typography.display(32))
+                .foregroundStyle(Palette.ink.color)
+                .multilineTextAlignment(.center)
+                .accessibilityIdentifier("editor.title")
+            Text("Pick your explorer and type your name.")
+                .font(Typography.body(17))
+                .foregroundStyle(Palette.inkSoft.color)
+        }
+        .padding(.top, 24)
+    }
+
+    private var avatarChoices: some View {
+        HStack(spacing: 18) {
+            ForEach(AvatarKind.allCases) { kind in
+                Button {
+                    avatar = kind
+                } label: {
+                    VStack(spacing: 8) {
+                        ExplorerAvatarView(kind: kind)
+                            .frame(width: 130, height: 130)
+                        Text(kind.title)
+                            .font(Typography.title(16))
+                            .foregroundStyle(Palette.ink.color)
+                    }
+                    .padding(14)
+                    .background(
+                        RoundedRectangle(cornerRadius: 26, style: .continuous)
+                            .fill(Palette.card.color)
+                    )
+                    .overlay(
+                        RoundedRectangle(cornerRadius: 26, style: .continuous)
+                            .stroke(avatar == kind ? Palette.coral.color : .clear, lineWidth: 4)
+                    )
+                    .scaleEffect(avatar == kind ? 1.04 : 1)
+                    .animation(.spring(response: 0.3, dampingFraction: 0.6), value: avatar)
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel(kind.title)
+                .accessibilityAddTraits(avatar == kind ? .isSelected : [])
+                .accessibilityIdentifier("editor.avatar.\(kind.rawValue)")
+            }
+        }
+    }
+
+    private var nameField: some View {
+        TextField("Your name", text: $name)
+            .font(Typography.title(24))
+            .foregroundStyle(Palette.ink.color)
+            .multilineTextAlignment(.center)
+            .textInputAutocapitalization(.words)
+            .autocorrectionDisabled()
+            .submitLabel(.done)
+            .focused($nameFocused)
+            .padding(.vertical, 14)
+            .padding(.horizontal, 20)
+            .background(Capsule().fill(Palette.card.color))
+            .overlay(Capsule().stroke(Palette.lavender.color, lineWidth: 2))
+            .frame(maxWidth: 360)
+            .onChange(of: name) { _, newValue in
+                if newValue.count > ExplorerProfile.maxNameLength {
+                    name = String(newValue.prefix(ExplorerProfile.maxNameLength))
+                }
+            }
+            .onSubmit { if canSave { save() } }
+            .accessibilityIdentifier("editor.name")
+    }
+
+    private func save() {
+        guard let avatar else { return }
+        if let editing {
+            profiles.updateProfile(id: editing.id, name: name, avatar: avatar)
+        } else {
+            profiles.createProfile(name: name, avatar: avatar)
+        }
+        dismiss()
+    }
+}

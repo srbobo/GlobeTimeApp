@@ -24,9 +24,56 @@ final class AppConfigurationTests: XCTestCase {
         XCTAssertNil(config.randomSeed)
     }
 
+    func testParsesExplorerSeeds() {
+        let config = AppConfiguration.parse(arguments: [
+            "app", "-explorer", "Ava:girl", "-explorer", "Leo:BOY", "-explorer", "bad", "-masteredPlace", "country-fra",
+            "-masteredPlace", "-pastStreakDays", "-pastStreakDays", "4",
+        ])
+        XCTAssertEqual(config.seedExplorers, [.init(name: "Ava", avatar: .girl), .init(name: "Leo", avatar: .boy)])
+        XCTAssertEqual(config.masteredPlaces, ["country-fra"])
+        XCTAssertEqual(config.pastStreakDays, 4)
+        XCTAssertNil(AppConfiguration.SeedExplorer(argument: "Ava:robot"))
+        XCTAssertNil(AppConfiguration.SeedExplorer(argument: " :girl"))
+    }
+
     func testTrailingFlagWithoutValueIsSafe() {
         let config = AppConfiguration.parse(arguments: ["app", "-initialLongitude"])
         XCTAssertEqual(config.initialCenter.longitude, -95)
+    }
+}
+
+@MainActor
+final class AppModelSeedTests: XCTestCase {
+    func testSeedsAnExplorerWithMasteredFactsAndAStreak() throws {
+        var calendar = Calendar(identifier: .gregorian)
+        calendar.timeZone = TimeZone(identifier: "UTC") ?? .current
+        let now = Date(timeIntervalSince1970: 1_791_331_200)
+        var config = AppConfiguration()
+        config.seedExplorers = [.init(name: "Ava", avatar: .girl)]
+        config.masteredPlaces = ["country-fra"]
+        config.pastStreakDays = 3
+        let profiles = ProfileStore(store: InMemoryStore())
+        AppModel.seed(profiles, from: config, now: now, calendar: calendar)
+        XCTAssertEqual(profiles.activeProfile?.name, "Ava")
+        XCTAssertEqual(profiles.activeProgress.masteredCount, Place.expectedFactCount)
+        let streak = StreakCalculator.summary(activeDays: profiles.activeProgress.activeDays, today: now, calendar: calendar)
+        XCTAssertEqual(streak.current, 3, "three days before today, not yet today")
+        XCTAssertFalse(streak.isActiveToday)
+    }
+
+    func testSeveralSeededExplorersStartOnThePicker() {
+        var config = AppConfiguration()
+        config.seedExplorers = [.init(name: "Ava", avatar: .girl), .init(name: "Leo", avatar: .boy)]
+        let profiles = ProfileStore(store: InMemoryStore())
+        AppModel.seed(profiles, from: config)
+        XCTAssertEqual(profiles.profiles.count, 2)
+        XCTAssertNil(profiles.activeProfile)
+    }
+
+    func testNoSeedsDoesNothing() {
+        let profiles = ProfileStore(store: InMemoryStore())
+        AppModel.seed(profiles, from: AppConfiguration())
+        XCTAssertTrue(profiles.profiles.isEmpty)
     }
 }
 
