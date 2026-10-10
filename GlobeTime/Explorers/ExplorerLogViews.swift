@@ -1,0 +1,199 @@
+import SwiftUI
+
+/// Three stars that fill in as a fact is seen: one star per showing, up to mastery.
+struct StarRow: View {
+    let filled: Int
+    var total = ExplorerProgress.masteryViews
+    var size: CGFloat = 22
+
+    var body: some View {
+        HStack(spacing: size * 0.18) {
+            ForEach(0..<total, id: \.self) { index in
+                Image(systemName: index < filled ? "star.fill" : "star")
+                    .font(.system(size: size, weight: .bold))
+                    .foregroundStyle(index < filled ? Palette.sunshine.color : Palette.inkSoft.color.opacity(0.35))
+                    .shadow(color: index < filled ? Palette.peach.color.opacity(0.8) : .clear, radius: 2, y: 1)
+            }
+        }
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("\(min(filled, total)) of \(total) stars")
+    }
+}
+
+/// Avatar, name, and streak flame in the top bar. Tapping opens the Explorer Log.
+struct ExplorerChip: View {
+    let profile: ExplorerProfile
+    let streak: StreakSummary
+    let action: () -> Void
+
+    var body: some View {
+        Button(action: action) {
+            HStack(spacing: 8) {
+                ExplorerAvatarView(kind: profile.avatar)
+                    .frame(width: 40, height: 40)
+                VStack(alignment: .leading, spacing: 0) {
+                    Text(profile.name)
+                        .font(Typography.title(16))
+                        .foregroundStyle(Palette.ink.color)
+                        .lineLimit(1)
+                    HStack(spacing: 3) {
+                        Image(systemName: "flame.fill")
+                            .foregroundStyle(streak.current > 0 ? Palette.coral.color : Palette.inkSoft.color.opacity(0.4))
+                        Text("\(streak.current)")
+                            .foregroundStyle(Palette.inkSoft.color)
+                    }
+                    .font(Typography.caption(13))
+                }
+            }
+            .padding(.leading, 4)
+            .padding(.trailing, 14)
+            .padding(.vertical, 4)
+            .background(Capsule().fill(Color.white.opacity(0.75)))
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel("\(profile.name), \(streak.current) day streak. Open explorer log.")
+        .accessibilityIdentifier("explorer.chip")
+    }
+}
+
+/// A cheerful banner when the day's first fact keeps the streak going.
+struct StreakBanner: View {
+    let message: String
+
+    var body: some View {
+        HStack(spacing: 10) {
+            Image(systemName: "flame.fill")
+                .font(.system(size: 22, weight: .bold))
+                .foregroundStyle(Palette.coral.color)
+            Text(message)
+                .font(Typography.title(16))
+                .foregroundStyle(Palette.ink.color)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .padding(.horizontal, 18)
+        .padding(.vertical, 12)
+        .background(Capsule().fill(Palette.cream.color).shadow(color: Palette.ink.color.opacity(0.15), radius: 10, y: 4))
+        .padding(.horizontal, 16)
+        .accessibilityElement(children: .combine)
+        .accessibilityIdentifier("streak.banner")
+    }
+}
+
+/// The explorer's achievements: streaks, days explored, facts mastered.
+struct ExplorerLogSheet: View {
+    let session: GameSession
+    @Environment(\.dismiss) private var dismiss
+
+    var body: some View {
+        let progress = session.profiles.activeProgress
+        let streak = session.streak
+        NavigationStack {
+            ScrollView {
+                VStack(spacing: 22) {
+                    if let profile = session.profiles.activeProfile {
+                        ExplorerAvatarView(kind: profile.avatar, pose: .exploring)
+                            .frame(height: 170)
+                        Text("\(profile.name)'s Explorer Log")
+                            .font(Typography.display(26))
+                            .foregroundStyle(Palette.ink.color)
+                            .multilineTextAlignment(.center)
+                    }
+                    streakCard(streak)
+                    // A plain Grid (not lazy) so every tile exists even when scrolled off a small sheet.
+                    Grid(horizontalSpacing: 12, verticalSpacing: 12) {
+                        GridRow {
+                            StatTile(value: streak.best, label: "Best streak", symbol: "trophy.fill", identifier: "log.best")
+                            StatTile(value: streak.totalDays, label: "Days explored", symbol: "calendar", identifier: "log.days")
+                        }
+                        GridRow {
+                            StatTile(value: progress.factsSeenCount, label: "Facts heard", symbol: "ear.fill", identifier: "log.heard")
+                            StatTile(value: progress.masteredCount, label: "Facts mastered", symbol: "star.fill",
+                                     identifier: "log.mastered")
+                        }
+                    }
+                    Button {
+                        dismiss()
+                        session.switchExplorer()
+                    } label: {
+                        Label("Switch explorer", systemImage: "person.2.fill")
+                    }
+                    .buttonStyle(BubbleButtonStyle(fill: Palette.lavender.color, foreground: Palette.ink.color))
+                    .accessibilityIdentifier("log.switch")
+                }
+                .padding(20)
+                .frame(maxWidth: 560)
+                .frame(maxWidth: .infinity)
+            }
+            .background(SkyBackground())
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("Done") { dismiss() }
+                        .accessibilityIdentifier("log.done")
+                }
+            }
+        }
+    }
+
+    private func streakCard(_ streak: StreakSummary) -> some View {
+        VStack(spacing: 12) {
+            HStack(spacing: 8) {
+                Image(systemName: "flame.fill")
+                    .font(.system(size: 34, weight: .bold))
+                    .foregroundStyle(Palette.coral.color)
+                Text(streak.current == 1 ? "1 day in a row" : "\(streak.current) days in a row")
+                    .font(Typography.display(26))
+                    .foregroundStyle(Palette.ink.color)
+                    .accessibilityIdentifier("log.streak")
+            }
+            HStack(spacing: 6) {
+                ForEach(session.recentDays(count: 7)) { day in
+                    VStack(spacing: 4) {
+                        Circle()
+                            .fill(day.isActive ? Palette.coral.color : Palette.inkSoft.color.opacity(0.15))
+                            .overlay(Image(systemName: "checkmark").font(.system(size: 13, weight: .heavy))
+                                .foregroundStyle(.white).opacity(day.isActive ? 1 : 0))
+                            .overlay(Circle().stroke(day.isToday ? Palette.ink.color : .clear, lineWidth: 2))
+                            .frame(width: 30, height: 30)
+                        Text(day.weekdayInitial)
+                            .font(Typography.caption(12))
+                            .foregroundStyle(Palette.inkSoft.color)
+                    }
+                    .accessibilityElement(children: .ignore)
+                    .accessibilityLabel("\(day.key): \(day.isActive ? "explored" : "not explored")")
+                }
+            }
+            Text(streak.isActiveToday ? "You explored today. See you tomorrow!" : "Hear a fact today to keep your streak!")
+                .font(Typography.body(15))
+                .foregroundStyle(Palette.inkSoft.color)
+        }
+        .frame(maxWidth: .infinity)
+        .cardBackground()
+    }
+}
+
+struct StatTile: View {
+    let value: Int
+    let label: String
+    let symbol: String
+    let identifier: String
+
+    var body: some View {
+        VStack(spacing: 4) {
+            Image(systemName: symbol)
+                .font(.system(size: 22, weight: .bold))
+                .foregroundStyle(Palette.coral.color)
+            Text("\(value)")
+                .font(Typography.display(28))
+                .foregroundStyle(Palette.ink.color)
+            Text(label)
+                .font(Typography.caption(13))
+                .foregroundStyle(Palette.inkSoft.color)
+        }
+        .frame(maxWidth: .infinity)
+        .padding(.vertical, 14)
+        .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Palette.card.color))
+        .accessibilityElement(children: .combine)
+        .accessibilityIdentifier(identifier)
+    }
+}

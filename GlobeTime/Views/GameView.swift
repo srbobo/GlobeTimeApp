@@ -6,7 +6,10 @@ struct GameView: View {
     let model: AppModel
     let session: GameSession
     let globe: GlobeController
+    @Environment(\.horizontalSizeClass) private var sizeClass
     @State private var showSettings = false
+    @State private var showLog = false
+    @State private var quiz: QuizSession?
 
     var body: some View {
         GeometryReader { geo in
@@ -33,30 +36,57 @@ struct GameView: View {
         .sheet(isPresented: $showSettings) {
             SettingsSheet(model: model, session: session)
         }
+        .sheet(isPresented: $showLog) {
+            ExplorerLogSheet(session: session)
+        }
+        .fullScreenCover(item: $quiz) { quiz in
+            QuizView(quiz: quiz, session: session)
+        }
+        .task(id: session.streakCheer) {
+            guard session.streakCheer != nil else { return }
+            try? await Task.sleep(for: .seconds(5))
+            withAnimation { session.clearStreakCheer() }
+        }
     }
 
     private var globeColumn: some View {
         VStack(spacing: 0) {
             header
-            ZStack {
+            ZStack(alignment: .top) {
                 GlobeGlow()
                 GlobeView(controller: globe)
+                if let cheer = session.streakCheer {
+                    StreakBanner(message: cheer)
+                        .padding(.top, 6)
+                        .transition(.move(edge: .top).combined(with: .opacity))
+                }
             }
+            .animation(.spring(response: 0.45, dampingFraction: 0.8), value: session.streakCheer)
             .frame(maxWidth: .infinity, maxHeight: .infinity)
             .padding(.horizontal, 8)
         }
     }
 
     private var header: some View {
-        HStack {
-            Image(systemName: "globe.americas.fill")
-                .font(.system(size: 26, weight: .bold))
-                .foregroundStyle(Palette.sky.color)
-            Text("Globe Time")
-                .font(Typography.display(30))
-                .foregroundStyle(Palette.ink.color)
-                .accessibilityIdentifier("header.title")
-            Spacer()
+        HStack(spacing: 10) {
+            if let profile = session.profiles.activeProfile {
+                ExplorerChip(profile: profile, streak: session.streak) { showLog = true }
+            }
+            Spacer(minLength: 4)
+            if sizeClass == .regular {
+                Text("Globe Time")
+                    .font(Typography.display(30))
+                    .foregroundStyle(Palette.ink.color)
+                    .accessibilityIdentifier("header.title")
+                Spacer(minLength: 4)
+            }
+            Button {
+                quiz = session.makeQuiz()
+            } label: {
+                Label("Quiz", systemImage: "star.circle.fill")
+            }
+            .buttonStyle(BubbleButtonStyle(fill: Palette.sunshine.color, foreground: Palette.ink.color, compact: true))
+            .accessibilityIdentifier("quiz.button")
             Button {
                 showSettings = true
             } label: {
@@ -78,7 +108,7 @@ struct GameView: View {
         VStack {
             switch session.phase {
             case .ready:
-                HintCard(title: "Give the globe a spin!",
+                HintCard(title: "Spin the globe, \(session.explorerName)!",
                          message: "Flick it with your finger as fast as you like, then touch it to stop.",
                          symbol: "hand.draw.fill") {
                     Button {
@@ -101,8 +131,8 @@ struct GameView: View {
                 .accessibilityIdentifier("panel.spinning")
             case .landed(let landing):
                 LandingCard(landing: landing, session: session)
-            case .fact(let landing, let entry, let fact):
-                FactCard(landing: landing, entry: entry, fact: fact, session: session)
+            case .fact(_, let entry, let fact, let index):
+                FactCard(entry: entry, fact: fact, index: index, session: session)
             }
         }
         .animation(.spring(response: 0.45, dampingFraction: 0.8), value: session.phase)

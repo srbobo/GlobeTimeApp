@@ -7,6 +7,8 @@ the floor, and one new thing about the world every night.
 
 ## How it plays
 
+0. **Who's exploring?** Each child creates an explorer: a name and one of two cute avatars
+   (boy or girl explorer). With more than one explorer, the app opens on a picker.
 1. **Spin.** Flick the globe with a finger (speed and direction are yours) or tap
    *Spin it for me*. Drag up and down to lean the globe toward you.
 2. **Stop.** Touch the spinning globe and it stops dead, just like a real one. A pin drops
@@ -14,8 +16,24 @@ the floor, and one new thing about the world every night.
    drops the pin.
 3. **Pick a level.** Chips appear for every place that has facts: continent, country,
    US state, and nearest city (or the ocean, if you splashed down).
-4. **Listen.** A fact is read aloud and captioned word by word. *Another fact* tells a new
-   one; every place has 25 and each is heard once before any repeat. *Spin again* starts over.
+4. **Listen.** One fact per spin is read aloud and captioned word by word. Stars on the fact
+   card show how many times this explorer has seen that fact; three stars masters it.
+   Facts with one or two stars come up more often so they reach three. *Spin again* starts over.
+
+## Explorers, quiz, and streaks
+
+- **Stars.** Every time a fact is shown to an explorer it earns a star (up to three).
+  Hearing it again on the same spin does not count as a new showing.
+- **Quiz.** The Quiz button builds a round of up to five questions, only from facts the
+  explorer has seen three or more times. The place name is hidden and the child picks from
+  three choices; the voice reads the question and choices aloud. With nothing mastered yet,
+  a "Keep exploring!" screen shows the explorer with a spyglass and a button back to the globe.
+- **Daily streaks.** A day counts when the explorer hears a fact or answers a quiz question.
+  The flame on the header chip shows days in a row; the first activity each day shows a
+  cheer. Tapping the chip opens the Explorer Log: current and best streak, the last seven
+  days, days explored, facts heard, facts mastered, and a *Switch explorer* button.
+- **Grown-up controls.** Settings lists explorers (tap to rename or change avatar, swipe to
+  delete) and can reset the active explorer's stars.
 
 Water rule: landing in an ocean is allowed, but never twice in a row. If the previous
 landing was water, the next pin hops to the nearest coast.
@@ -55,6 +73,8 @@ GlobeTime/                 app target (Xcode 16+ synchronized folder)
   Globe/                   SphereMath, SphereMesh, GlobePhysics, GlobeTextureRenderer, GlobeScene, GlobeController
   Speech/                  SpeechSpeaking protocol, AVSpeechSpeaker, SilentSpeaker, VoiceSelector, CaptionHighlighter
   Session/                 GameSession state machine, FactPicker, FactRepository, AppSettings, stores
+  Explorers/               profiles, per-explorer progress, streak math, avatar artwork, picker/editor/log views
+  Quiz/                    FactMasker, QuizBuilder, QuizSession, QuizView
   Views/                   RootView, GameView, GlobeView, LandingCard, FactCard, SettingsSheet, SkyBackground
   Design/                  Palette (pastels), Typography (rounded system font)
   Resources/Geo/           countries.geojson, us_states.geojson, marine.geojson, cities.json, catalog.json
@@ -93,7 +113,9 @@ trailing whitespace, tabs, file and function length, force unwraps/casts/try, st
 ### UI-test launch arguments
 
 `-uiTesting` (silent speech, in-memory storage, seeded randomness),
-`-initialLatitude` / `-initialLongitude` (what faces the camera at launch), `-randomSeed`.
+`-initialLatitude` / `-initialLongitude` (what faces the camera at launch), `-randomSeed`,
+`-explorer Name:boy|girl` (create an explorer), `-masteredPlace <place-id>` (give every fact of a
+place three stars), `-pastStreakDays <n>` (pretend the explorer played the previous n days).
 
 ## Voice
 

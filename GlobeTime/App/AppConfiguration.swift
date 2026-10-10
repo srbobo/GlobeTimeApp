@@ -7,11 +7,22 @@ import Foundation
 /// - `-initialLatitude <deg>`     latitude at the center of the globe on launch
 /// - `-initialLongitude <deg>`    longitude at the center of the globe on launch
 /// - `-randomSeed <n>`            seed for fact selection and the Spin button
+/// - `-explorer <Name:boy|girl>`  create an explorer at launch (repeatable)
+/// - `-masteredPlace <place-id>`  mark every fact of a place as seen 3 times for the first seeded explorer (repeatable)
+/// - `-pastStreakDays <n>`        mark the n days before today as played for the first seeded explorer
 struct AppConfiguration: Equatable, Sendable {
+    struct SeedExplorer: Equatable, Sendable {
+        let name: String
+        let avatar: AvatarKind
+    }
+
     var isUITesting = false
     /// Central United States, so the family sees home first.
     var initialCenter = GeoCoordinate(latitude: 35, longitude: -95)
     var randomSeed: UInt64?
+    var seedExplorers: [SeedExplorer] = []
+    var masteredPlaces: [String] = []
+    var pastStreakDays = 0
 
     static func parse(arguments: [String]) -> AppConfiguration {
         var config = AppConfiguration()
@@ -19,19 +30,9 @@ struct AppConfiguration: Equatable, Sendable {
         var longitude = config.initialCenter.longitude
         var index = 0
         while index < arguments.count {
-            let argument = arguments[index]
             let next = index + 1 < arguments.count ? arguments[index + 1] : nil
-            switch argument {
-            case "-uiTesting":
-                config.isUITesting = true
-            case "-initialLatitude":
-                if let value = next.flatMap(Double.init) { latitude = value; index += 1 }
-            case "-initialLongitude":
-                if let value = next.flatMap(Double.init) { longitude = value; index += 1 }
-            case "-randomSeed":
-                if let value = next.flatMap(UInt64.init) { config.randomSeed = value; index += 1 }
-            default:
-                break
+            if config.apply(flag: arguments[index], value: next, latitude: &latitude, longitude: &longitude) {
+                index += 1
             }
             index += 1
         }
@@ -39,5 +40,45 @@ struct AppConfiguration: Equatable, Sendable {
         return config
     }
 
+    /// Applies one flag. Returns true when it consumed `value`.
+    private mutating func apply(flag: String, value: String?, latitude: inout Double, longitude: inout Double) -> Bool {
+        switch flag {
+        case "-uiTesting":
+            isUITesting = true
+            return false
+        case "-initialLatitude":
+            guard let parsed = value.flatMap(Double.init) else { return false }
+            latitude = parsed
+        case "-initialLongitude":
+            guard let parsed = value.flatMap(Double.init) else { return false }
+            longitude = parsed
+        case "-randomSeed":
+            guard let parsed = value.flatMap(UInt64.init) else { return false }
+            randomSeed = parsed
+        case "-explorer":
+            guard let seed = value.flatMap(SeedExplorer.init(argument:)) else { return false }
+            seedExplorers.append(seed)
+        case "-masteredPlace":
+            guard let placeId = value, !placeId.hasPrefix("-") else { return false }
+            masteredPlaces.append(placeId)
+        case "-pastStreakDays":
+            guard let parsed = value.flatMap(Int.init), parsed >= 0 else { return false }
+            pastStreakDays = parsed
+        default:
+            return false
+        }
+        return true
+    }
+
     static let current = AppConfiguration.parse(arguments: ProcessInfo.processInfo.arguments)
+}
+
+extension AppConfiguration.SeedExplorer {
+    /// Parses "Ava:girl".
+    init?(argument: String) {
+        let parts = argument.split(separator: ":", maxSplits: 1).map(String.init)
+        guard parts.count == 2, let avatar = AvatarKind(rawValue: parts[1].lowercased()),
+              let name = ExplorerProfile.cleanedName(parts[0]) else { return nil }
+        self.init(name: name, avatar: avatar)
+    }
 }

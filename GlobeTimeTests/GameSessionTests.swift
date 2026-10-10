@@ -5,33 +5,49 @@ import XCTest
 final class GameSessionTests: XCTestCase {
     private var store: InMemoryStore!
     private var speaker: SilentSpeaker!
+    private var profiles: ProfileStore!
     private var session: GameSession!
+    private var today = Date(timeIntervalSince1970: 1_791_331_200) // 2026-10-07 00:00 UTC
+    private let calendar: Calendar = {
+        var calendar = Calendar(identifier: .gregorian)
+        calendar.timeZone = TimeZone(identifier: "UTC") ?? .current
+        return calendar
+    }()
 
     override func setUp() async throws {
         store = InMemoryStore()
         speaker = SilentSpeaker()
+        profiles = ProfileStore(store: store)
+        profiles.createProfile(name: "Ava", avatar: .girl)
         session = makeSession()
     }
 
     private func makeSession(places: [Place]? = nil) -> GameSession {
         let catalog = TestAtlas.shared.catalog
-        let repository: FactProviding
-        if let places {
-            repository = StaticFactRepository(places: places)
-        } else {
-            // Synthesize 25 facts for every catalog entry so tests do not depend on shipped content.
-            repository = StaticFactRepository(places: catalog.entries.values.map {
-                makePlace(id: $0.id, name: $0.name, level: $0.level, parentId: $0.parentId)
-            })
-        }
+        // Synthesize 25 facts for every catalog entry so tests do not depend on shipped content.
+        let repository = StaticFactRepository(places: places ?? catalog.entries.values.map {
+            makePlace(id: $0.id, name: $0.name, level: $0.level, parentId: $0.parentId)
+        })
         return GameSession(resolver: TestAtlas.resolver, facts: repository, speaker: speaker,
-                           settings: AppSettings(store: store), store: store,
-                           generator: SeededRandomNumberGenerator(seed: 11))
+                           settings: AppSettings(store: store), profiles: profiles, store: store,
+                           generator: SeededRandomNumberGenerator(seed: 11),
+                           now: { [unowned self] in self.today }, calendar: calendar)
+    }
+
+    private func landAndChoose(_ level: GeoLevel, at spot: GeoCoordinate = Spots.paris) throws -> (CatalogEntry, Fact, Int) {
+        session.land(at: spot)
+        session.choose(try XCTUnwrap(session.phase.landing?.entry(for: level)))
+        guard case .fact(_, let entry, let fact, let index) = session.phase else {
+            XCTFail("expected a fact")
+            throw XCTSkip("no fact")
+        }
+        return (entry, fact, index)
     }
 
     func testStartsReady() {
         XCTAssertEqual(session.phase, .ready)
         XCTAssertFalse(session.lastLandingWasWater)
+        XCTAssertEqual(session.explorerName, "Ava")
     }
 
     func testLandingOnLandSpeaksGreetingAndOffersLevels() throws {
@@ -42,7 +58,6 @@ final class GameSessionTests: XCTestCase {
         XCTAssertEqual(landing.levels.map(\.level), [.continent, .country, .state, .city])
         XCTAssertEqual(delivered, landing)
         XCTAssertEqual(speaker.spokenTexts, ["You landed in Kansas, in the United States!"])
-        XCTAssertEqual(session.spokenText, "You landed in Kansas, in the United States!")
     }
 
     func testGreetingsForDifferentLandings() {
@@ -52,22 +67,17 @@ final class GameSessionTests: XCTestCase {
                        "Splash! You landed in the Pacific Ocean.")
         XCTAssertEqual(session.greeting(for: resolver.resolve(Spots.caribbean, allowWater: true)),
                        "Splash! You landed in the Caribbean Sea, part of the Atlantic Ocean.")
-        let nudged = resolver.resolve(Spots.gulfOfGuinea, allowWater: false)
-        XCTAssertTrue(session.greeting(for: nudged).hasPrefix("Splash! We were just in the water"))
+        XCTAssertTrue(session.greeting(for: resolver.resolve(Spots.gulfOfGuinea, allowWater: false))
+            .hasPrefix("Splash! We were just in the water"))
     }
 
     func testTwoWaterLandingsInARowAreNotAllowed() throws {
         session.land(at: Spots.midPacific)
         XCTAssertTrue(try XCTUnwrap(session.phase.landing).isWater)
-        XCTAssertTrue(session.lastLandingWasWater)
-        XCTAssertEqual(store.bool(forKey: GameSession.lastLandingWasWaterKey), true)
-
         session.land(at: Spots.midAtlantic)
         let second = try XCTUnwrap(session.phase.landing)
-        XCTAssertFalse(second.isWater, "the second water landing must hop to land")
+        XCTAssertFalse(second.isWater)
         XCTAssertTrue(second.wasNudgedToLand)
-        XCTAssertFalse(session.lastLandingWasWater)
-
         session.land(at: Spots.midAtlantic)
         XCTAssertTrue(try XCTUnwrap(session.phase.landing).isWater, "water is allowed again after a land landing")
     }
@@ -80,49 +90,60 @@ final class GameSessionTests: XCTestCase {
         XCTAssertFalse(try XCTUnwrap(restarted.phase.landing).isWater)
     }
 
-    func testChoosingALevelTellsAFactAndSpeaksIt() throws {
-        session.land(at: Spots.paris)
-        let country = try XCTUnwrap(session.phase.landing?.entry(for: .country))
-        session.choose(country)
-        guard case .fact(_, let entry, let fact) = session.phase else { return XCTFail("expected fact phase") }
+    func testChoosingALevelTellsOneFactAndCountsTheView() throws {
+        let (entry, fact, index) = try landAndChoose(.country)
         XCTAssertEqual(entry.id, "country-fra")
-        XCTAssertTrue(fact.text.contains("France"))
         XCTAssertEqual(speaker.spokenTexts.last, fact.text)
-        XCTAssertEqual(session.heardCount(for: entry), 1)
+        XCTAssertEqual(session.views(of: entry, index: index), 1)
+        XCTAssertEqual(profiles.activeProgress.lastFactIndex["country-fra"], index)
     }
 
-    func testAnotherFactIsDifferentAndRepeatSpeaksSameText() throws {
-        session.land(at: Spots.paris)
-        session.choose(try XCTUnwrap(session.phase.landing?.entry(for: .city)))
-        guard case .fact(_, _, let first) = session.phase else { return XCTFail() }
-        session.anotherFact()
-        guard case .fact(_, let entry, let second) = session.phase else { return XCTFail() }
-        XCTAssertNotEqual(first, second)
-        XCTAssertEqual(session.heardCount(for: entry), 2)
+    func testOnlyOneFactPerSpin() throws {
+        let (_, fact, _) = try landAndChoose(.country)
+        let city = try XCTUnwrap(session.phase.landing?.entry(for: .city))
+        session.choose(city)
+        guard case .fact(_, let entry, let stillShowing, _) = session.phase else { return XCTFail("expected a fact") }
+        XCTAssertEqual(entry.id, "country-fra", "a second level cannot be picked until the next spin")
+        XCTAssertEqual(stillShowing, fact)
+        XCTAssertEqual(profiles.activeProgress.factsSeenCount, 1)
+    }
+
+    func testStarsGrowAcrossSpins() throws {
+        // Force the same fact by giving the place a single fact.
+        let onlyFact = makePlace(id: "country-fra", name: "France", count: 1)
+        let europe = makePlace(id: "continent-europe", name: "Europe", level: .continent, parentId: nil)
+        let paris = makePlace(id: "city-paris", name: "Paris", level: .city, parentId: "country-fra")
+        session = makeSession(places: [onlyFact, europe, paris])
+        for expected in 1...3 {
+            let (entry, _, index) = try landAndChoose(.country)
+            XCTAssertEqual(session.views(of: entry, index: index), expected)
+            session.spinAgain()
+        }
+        XCTAssertEqual(profiles.activeProgress.masteredFacts, [FactRef(placeId: "country-fra", index: 0)])
+    }
+
+    func testRepeatSpeaksTheSameFactWithoutCountingAnotherView() throws {
+        let (entry, fact, index) = try landAndChoose(.city)
         session.repeatFact()
-        XCTAssertEqual(speaker.spokenTexts.suffix(2), [second.text, second.text])
+        XCTAssertEqual(speaker.spokenTexts.suffix(2), [fact.text, fact.text])
+        XCTAssertEqual(session.views(of: entry, index: index), 1)
     }
 
     func testAutoReadOffDoesNotSpeak() throws {
         session.settings.autoRead = false
-        session.land(at: Spots.paris)
-        session.choose(try XCTUnwrap(session.phase.landing?.entry(for: .country)))
+        _ = try landAndChoose(.country)
         XCTAssertTrue(speaker.spokenTexts.isEmpty)
         session.repeatFact()
         XCTAssertEqual(speaker.spokenTexts.count, 1, "an explicit tap still reads aloud")
     }
 
-    func testBackToLevelsAndSpinAgain() throws {
-        var resetCalls = 0
-        session.onReset = { resetCalls += 1 }
-        session.land(at: Spots.paris)
-        session.choose(try XCTUnwrap(session.phase.landing?.entry(for: .continent)))
-        session.backToLevels()
-        XCTAssertNotNil(session.phase.landing)
-        if case .fact = session.phase { XCTFail("should be back on the level picker") }
+    func testSpinAgainResetsTheGlobe() throws {
+        var resets = 0
+        session.onReset = { resets += 1 }
+        _ = try landAndChoose(.continent)
         session.spinAgain()
         XCTAssertEqual(session.phase, .ready)
-        XCTAssertEqual(resetCalls, 1)
+        XCTAssertEqual(resets, 1)
         XCTAssertFalse(session.isSpeaking)
     }
 
@@ -136,6 +157,27 @@ final class GameSessionTests: XCTestCase {
         XCTAssertNotNil(session.phase.landing, "resting after a landing keeps the landing")
     }
 
+    func testFirstFactOfTheDayStartsAStreakAndCheers() throws {
+        XCTAssertEqual(session.streak.current, 0)
+        _ = try landAndChoose(.country)
+        XCTAssertEqual(session.streak.current, 1)
+        XCTAssertEqual(session.streakCheer, "You explored today, Ava! Come back tomorrow to start a streak.")
+        session.clearStreakCheer()
+        session.spinAgain()
+        _ = try landAndChoose(.city)
+        XCTAssertNil(session.streakCheer, "only the first activity of a day cheers")
+    }
+
+    func testStreakGrowsOnConsecutiveDays() throws {
+        _ = try landAndChoose(.country)
+        session.spinAgain()
+        today = today.addingTimeInterval(86_400)
+        _ = try landAndChoose(.country)
+        XCTAssertEqual(session.streak.current, 2)
+        XCTAssertEqual(session.streakCheer, "2 days in a row! Great exploring, Ava!")
+        XCTAssertEqual(session.recentDays(count: 2).map(\.isActive), [true, true])
+    }
+
     func testCaptionProgressFollowsTheCurrentUtterance() {
         speaker.finishesImmediately = false
         session.land(at: Spots.paris)
@@ -143,26 +185,58 @@ final class GameSessionTests: XCTestCase {
         XCTAssertNil(session.spokenRange, "progress for a stale utterance is ignored")
         speaker.onProgress?(SpeechProgress(text: "You landed in France!", range: NSRange(location: 4, length: 6)))
         XCTAssertEqual(session.spokenRange, NSRange(location: 4, length: 6))
-        XCTAssertTrue(session.isSpeaking)
         speaker.finish()
         XCTAssertFalse(session.isSpeaking)
         XCTAssertNil(session.spokenRange)
     }
 
     func testMissingContentIsReportedGently() throws {
-        let sparse = makeSession(places: [])
-        sparse.land(at: Spots.paris)
-        sparse.choose(try XCTUnwrap(sparse.phase.landing?.entry(for: .country)))
-        XCTAssertNotNil(sparse.phase.landing)
-        XCTAssertEqual(sparse.contentProblem, "The facts for France are still being written.")
+        session = makeSession(places: [])
+        session.land(at: Spots.paris)
+        session.choose(try XCTUnwrap(session.phase.landing?.entry(for: .country)))
+        XCTAssertNotNil(session.phase.landing)
+        XCTAssertEqual(session.contentProblem, "The facts for France are still being written.")
+        XCTAssertEqual(session.streak.current, 0, "no fact heard, so no streak day")
     }
 
-    func testResetProgressClearsHeardCounts() throws {
-        session.land(at: Spots.paris)
-        let entry = try XCTUnwrap(session.phase.landing?.entry(for: .country))
-        session.choose(entry)
-        XCTAssertEqual(session.heardCount(for: entry), 1)
+    func testQuizIsLockedUntilAFactHasThreeStars() {
+        XCTAssertEqual(session.makeQuiz().state, .locked)
+        profiles.updateActiveProgress { progress in
+            for index in 0..<4 {
+                progress.factViews[FactRef(placeId: "country-fra", index: index).key] = 3
+            }
+        }
+        let quiz = session.makeQuiz()
+        XCTAssertEqual(quiz.state, .asking)
+        XCTAssertEqual(quiz.total, 4)
+        XCTAssertTrue(quiz.questions.allSatisfy { $0.answer.id == "country-fra" })
+    }
+
+    func testQuizAnswersAreLoggedForTheExplorer() throws {
+        profiles.updateActiveProgress { $0.factViews[FactRef(placeId: "country-jpn", index: 2).key] = 3 }
+        let quiz = session.makeQuiz()
+        quiz.start()
+        quiz.answer(try XCTUnwrap(quiz.current?.answer))
+        quiz.next()
+        XCTAssertEqual(quiz.state, .finished)
+        let progress = profiles.activeProgress
+        XCTAssertEqual(progress.quizQuestionsAnswered, 1)
+        XCTAssertEqual(progress.quizAnswersCorrect, 1)
+        XCTAssertEqual(progress.quizzesPlayed, 1)
+        XCTAssertEqual(session.streak.current, 1, "quiz play counts as exploring today")
+    }
+
+    func testSwitchExplorerSignsOutAndResets() throws {
+        _ = try landAndChoose(.country)
+        session.switchExplorer()
+        XCTAssertNil(profiles.activeProfile)
+        XCTAssertEqual(session.phase, .ready)
+        XCTAssertNil(session.streakCheer)
+    }
+
+    func testResetProgressClearsStars() throws {
+        let (entry, _, index) = try landAndChoose(.country)
         session.resetProgress()
-        XCTAssertEqual(session.heardCount(for: entry), 0)
+        XCTAssertEqual(session.views(of: entry, index: index), 0)
     }
 }

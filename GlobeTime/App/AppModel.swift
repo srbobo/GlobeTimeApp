@@ -15,6 +15,7 @@ final class AppModel {
     private(set) var voices: [VoiceDescriptor] = []
     let configuration: AppConfiguration
     let settings: AppSettings
+    let profiles: ProfileStore
     let speaker: SpeechSpeaking
     private let store: KeyValueStoring
 
@@ -23,7 +24,9 @@ final class AppModel {
         let store: KeyValueStoring = configuration.isUITesting ? InMemoryStore() : UserDefaultsStore()
         self.store = store
         settings = AppSettings(store: store)
+        profiles = ProfileStore(store: store)
         speaker = configuration.isUITesting ? SilentSpeaker() : AVSpeechSpeaker()
+        AppModel.seed(profiles, from: configuration)
     }
 
     /// Texture size: sharper on iPad, lighter on iPhone.
@@ -44,11 +47,13 @@ final class AppModel {
 
             let scene = GlobeScene(texture: bitmap.makeCGImage())
             let seed = configuration.randomSeed ?? (configuration.isUITesting ? 42 : nil)
-            let globeGenerator: any RandomNumberGenerator = seed.map { SeededRandomNumberGenerator(seed: $0) } ?? SystemRandomNumberGenerator()
-            let factGenerator: any RandomNumberGenerator = seed.map { SeededRandomNumberGenerator(seed: $0 &+ 1) } ?? SystemRandomNumberGenerator()
+            let globeGenerator: any RandomNumberGenerator = seed.map { SeededRandomNumberGenerator(seed: $0) }
+                ?? SystemRandomNumberGenerator()
+            let factGenerator: any RandomNumberGenerator = seed.map { SeededRandomNumberGenerator(seed: $0 &+ 1) }
+                ?? SystemRandomNumberGenerator()
             let globe = GlobeController(scene: scene, initialCenter: configuration.initialCenter, generator: globeGenerator)
             let session = GameSession(resolver: LandingResolver(atlas: atlas), facts: BundleFactRepository(), speaker: speaker,
-                                      settings: settings, store: store, generator: factGenerator)
+                                      settings: settings, profiles: profiles, store: store, generator: factGenerator)
             AppModel.wire(session: session, globe: globe)
             voices = configuration.isUITesting ? [] : VoiceSelector.rankedVoices(from: AVSpeechSpeaker.installedVoices())
             state = .ready(session: session, globe: globe)
@@ -75,5 +80,25 @@ final class AppModel {
         session.onReset = { [weak globe] in
             globe?.hidePin()
         }
+    }
+
+    /// Creates the explorers and progress requested by UI-test launch arguments.
+    static func seed(_ profiles: ProfileStore, from configuration: AppConfiguration, now: Date = Date(),
+                     calendar: Calendar = .current) {
+        let created = configuration.seedExplorers.compactMap { profiles.createProfile(name: $0.name, avatar: $0.avatar) }
+        guard let first = created.first else { return }
+        profiles.select(first.id)
+        profiles.updateActiveProgress { progress in
+            for placeId in configuration.masteredPlaces {
+                for index in 0..<Place.expectedFactCount {
+                    progress.factViews[FactRef(placeId: placeId, index: index).key] = ExplorerProgress.masteryViews
+                }
+            }
+            for daysAgo in stride(from: configuration.pastStreakDays, through: 1, by: -1) {
+                progress.recordActivity(dayKey: DayKey.key(daysBefore: daysAgo, date: now, calendar: calendar))
+            }
+        }
+        // Several seeded explorers start on the picker, like a real launch.
+        if created.count > 1 { profiles.signOut() }
     }
 }

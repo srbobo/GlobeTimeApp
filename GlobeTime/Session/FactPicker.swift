@@ -1,47 +1,34 @@
 import Foundation
 
-/// Chooses which of a place's 25 facts to tell next. Every fact is heard once
-/// before any repeats, and progress survives app restarts.
-struct FactPicker {
-    static let keyPrefix = "heardFacts."
-
-    private let store: KeyValueStoring
-    private var generator: any RandomNumberGenerator
-
-    init(store: KeyValueStoring, generator: any RandomNumberGenerator = SystemRandomNumberGenerator()) {
-        self.store = store
-        self.generator = generator
-    }
-
-    /// Indices already heard for a place.
-    func heardIndices(for placeId: String) -> [Int] {
-        store.integerArray(forKey: FactPicker.keyPrefix + placeId) ?? []
-    }
-
-    func heardCount(for placeId: String) -> Int {
-        heardIndices(for: placeId).count
-    }
-
-    /// Picks an unheard fact, records it, and returns it. When all facts have
-    /// been heard the slate is wiped, avoiding an immediate repeat of the last one.
-    mutating func nextFact(for place: Place) -> Fact? {
-        guard !place.facts.isEmpty else { return nil }
-        let key = FactPicker.keyPrefix + place.id
-        var heard = heardIndices(for: place.id).filter { $0 >= 0 && $0 < place.facts.count }
-        var unheard = Array(place.facts.indices).filter { !heard.contains($0) }
-        if unheard.isEmpty {
-            let last = heard.last
-            heard = []
-            unheard = Array(place.facts.indices).filter { $0 != last }
-            if unheard.isEmpty { unheard = Array(place.facts.indices) }
+/// Chooses which of a place's facts to tell on a spin.
+///
+/// The goal is for each fact to be seen three times, so facts already on their way
+/// (one or two stars) are favored over brand-new ones, while mastered facts become rare.
+/// The fact shown last time for the same place is never repeated immediately.
+enum FactPicker {
+    /// Relative chance of picking a fact that has been seen `views` times.
+    static func weight(forViews views: Int) -> Double {
+        switch views {
+        case 0: return 1
+        case 1: return 3
+        case 2: return 5
+        default: return 0.5
         }
-        let index = unheard[Int(generator.next() % UInt64(unheard.count))]
-        heard.append(index)
-        store.set(heard, forKey: key)
-        return place.facts[index]
     }
 
-    func resetAll() {
-        store.removeAll(withPrefix: FactPicker.keyPrefix)
+    /// - Returns: an index into the place's facts, or nil when there are none.
+    static func chooseIndex(factCount: Int, views: (Int) -> Int, lastIndex: Int?,
+                            using generator: inout some RandomNumberGenerator) -> Int? {
+        guard factCount > 0 else { return nil }
+        guard factCount > 1 else { return 0 }
+        let candidates = (0..<factCount).filter { $0 != lastIndex }
+        let weights = candidates.map { weight(forViews: views($0)) }
+        let total = weights.reduce(0, +)
+        var roll = Double.random(in: 0..<total, using: &generator)
+        for (candidate, weight) in zip(candidates, weights) {
+            if roll < weight { return candidate }
+            roll -= weight
+        }
+        return candidates.last
     }
 }

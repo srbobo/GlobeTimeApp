@@ -1,29 +1,24 @@
 import SwiftUI
 
-/// Shows one fact with a topic badge, karaoke-style captions, and controls.
+/// Shows the spin's one fact with a topic badge, star progress, karaoke-style captions, and controls.
 struct FactCard: View {
-    let landing: Landing
     let entry: CatalogEntry
     let fact: Fact
+    let index: Int
     let session: GameSession
 
     var body: some View {
+        let views = session.views(of: entry, index: index)
         VStack(alignment: .leading, spacing: 14) {
             HStack(alignment: .center) {
                 TopicBadge(topic: fact.topic)
                 Spacer()
-                VStack(alignment: .trailing, spacing: 0) {
-                    Text(entry.name)
-                        .font(Typography.title(16))
-                        .foregroundStyle(Palette.ink.color)
-                        .lineLimit(1)
-                        .minimumScaleFactor(0.7)
-                        .accessibilityIdentifier("fact.place")
-                    Text("Fact \(session.heardCount(for: entry)) of \(Place.expectedFactCount) heard")
-                        .font(Typography.caption(11))
-                        .foregroundStyle(Palette.inkSoft.color)
-                        .accessibilityIdentifier("fact.progress")
-                }
+                Text(entry.name)
+                    .font(Typography.title(16))
+                    .foregroundStyle(Palette.ink.color)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
+                    .accessibilityIdentifier("fact.place")
             }
 
             ScrollView(.vertical, showsIndicators: false) {
@@ -31,6 +26,8 @@ struct FactCard: View {
                     .frame(maxWidth: .infinity, alignment: .leading)
             }
             .frame(minHeight: 70, maxHeight: 170)
+
+            masteryRow(views: views)
 
             HStack(spacing: 10) {
                 Button {
@@ -41,43 +38,47 @@ struct FactCard: View {
                 .buttonStyle(BubbleButtonStyle(fill: Palette.lavender.color, foreground: Palette.ink.color, compact: true))
                 .accessibilityIdentifier("fact.repeat")
 
-                Button {
-                    session.anotherFact()
-                } label: {
-                    Label("Another fact", systemImage: "sparkles")
-                }
-                .buttonStyle(BubbleButtonStyle(fill: Palette.coral.color, compact: true))
-                .accessibilityIdentifier("fact.another")
-
                 Spacer(minLength: 0)
 
                 Button {
                     session.spinAgain()
                 } label: {
-                    Image(systemName: "arrow.triangle.2.circlepath")
-                        .font(.system(size: 16, weight: .bold))
+                    Label("Spin again", systemImage: "arrow.triangle.2.circlepath")
                 }
-                .buttonStyle(BubbleButtonStyle(fill: Palette.sky.color, foreground: Palette.ink.color, compact: true))
-                .accessibilityLabel("Spin again")
+                .buttonStyle(BubbleButtonStyle(fill: Palette.coral.color, compact: true))
                 .accessibilityIdentifier("fact.spinAgain")
-            }
-
-            if landing.levels.count > 1 {
-                Button {
-                    session.backToLevels()
-                } label: {
-                    Label("Pick a different place", systemImage: "chevron.left")
-                        .font(Typography.caption(14))
-                        .foregroundStyle(Palette.inkSoft.color)
-                }
-                .buttonStyle(.plain)
-                .accessibilityIdentifier("fact.back")
             }
         }
         .frame(maxWidth: .infinity)
         .cardBackground()
         .accessibilityElement(children: .contain)
         .accessibilityIdentifier("panel.fact")
+    }
+
+    /// One star per time this explorer has seen the fact; three stars unlock it for the quiz.
+    private func masteryRow(views: Int) -> some View {
+        HStack(spacing: 10) {
+            StarRow(filled: views)
+                .accessibilityIdentifier("fact.stars")
+            Text(masteryMessage(views: views))
+                .font(Typography.caption(14))
+                .foregroundStyle(views >= ExplorerProgress.masteryViews ? Palette.coral.color : Palette.inkSoft.color)
+                .fixedSize(horizontal: false, vertical: true)
+                .accessibilityIdentifier("fact.mastery")
+        }
+        .padding(.horizontal, 12)
+        .padding(.vertical, 8)
+        .background(Capsule().fill(Palette.cream.color))
+    }
+
+    private func masteryMessage(views: Int) -> String {
+        switch views {
+        case ..<1: return "New fact!"
+        case 1: return "Seen 1 time. 2 more for the quiz!"
+        case ExplorerProgress.masteryViews - 1: return "Seen 2 times. 1 more for the quiz!"
+        case ExplorerProgress.masteryViews: return "Quiz unlocked!"
+        default: return "Mastered! Seen \(views) times."
+        }
     }
 }
 
