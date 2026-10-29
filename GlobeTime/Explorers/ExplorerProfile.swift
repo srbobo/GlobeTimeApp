@@ -21,8 +21,29 @@ struct ExplorerProfile: Codable, Hashable, Identifiable, Sendable {
     var name: String
     var avatar: AvatarKind
     let createdAt: Date
+    /// How hard the facts read for this child; they can step it easier or harder on the fact card.
+    var readingLevel: ReadingLevel
 
     static let maxNameLength = 20
+    /// Explorers saved before reading levels existed heard the original text, so they keep it.
+    static let defaultReadingLevel = ReadingLevel.storyteller
+
+    init(id: UUID, name: String, avatar: AvatarKind, createdAt: Date, readingLevel: ReadingLevel = defaultReadingLevel) {
+        self.id = id
+        self.name = name
+        self.avatar = avatar
+        self.createdAt = createdAt
+        self.readingLevel = readingLevel
+    }
+
+    init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        id = try container.decode(UUID.self, forKey: .id)
+        name = try container.decode(String.self, forKey: .name)
+        avatar = try container.decode(AvatarKind.self, forKey: .avatar)
+        createdAt = try container.decode(Date.self, forKey: .createdAt)
+        readingLevel = try container.decodeIfPresent(ReadingLevel.self, forKey: .readingLevel) ?? Self.defaultReadingLevel
+    }
 
     /// Trims, collapses inner whitespace, and caps the length. Returns nil when nothing is left.
     static func cleanedName(_ raw: String) -> String? {

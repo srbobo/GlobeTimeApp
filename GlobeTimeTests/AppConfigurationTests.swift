@@ -36,6 +36,13 @@ final class AppConfigurationTests: XCTestCase {
         XCTAssertNil(AppConfiguration.SeedExplorer(argument: " :girl"))
     }
 
+    func testParsesExplorerReadingLevels() {
+        XCTAssertEqual(AppConfiguration.SeedExplorer(argument: "Ava:girl:Starter"),
+                       .init(name: "Ava", avatar: .girl, readingLevel: .starter))
+        XCTAssertEqual(AppConfiguration.SeedExplorer(argument: "Leo:boy")?.readingLevel, .storyteller)
+        XCTAssertNil(AppConfiguration.SeedExplorer(argument: "Leo:boy:expert"))
+    }
+
     func testTrailingFlagWithoutValueIsSafe() {
         let config = AppConfiguration.parse(arguments: ["app", "-initialLongitude"])
         XCTAssertEqual(config.initialCenter.longitude, -95)

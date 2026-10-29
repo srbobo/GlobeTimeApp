@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// Shows the spin's one fact with a topic badge, star progress, karaoke-style captions, and controls.
+/// Shows the spin's one fact with a topic badge, star progress, karaoke-style captions, reading level, and controls.
 struct FactCard: View {
     let entry: CatalogEntry
     let fact: Fact
@@ -9,6 +9,8 @@ struct FactCard: View {
 
     var body: some View {
         let views = session.views(of: entry, index: index)
+        let level = session.readingLevel
+        let text = fact.text(at: level)
         VStack(alignment: .leading, spacing: 14) {
             HStack(alignment: .center) {
                 TopicBadge(topic: fact.topic)
@@ -22,10 +24,13 @@ struct FactCard: View {
             }
 
             ScrollView(.vertical, showsIndicators: false) {
-                CaptionText(text: fact.text, highlighted: session.spokenText == fact.text ? session.spokenRange : nil)
+                CaptionText(text: text, highlighted: session.spokenText == text ? session.spokenRange : nil,
+                            size: level.captionSize)
                     .frame(maxWidth: .infinity, alignment: .leading)
             }
             .frame(minHeight: 70, maxHeight: 170)
+
+            ReadingLevelControl(level: level, onEasier: session.readEasier, onHarder: session.readHarder)
 
             masteryRow(views: views)
 
@@ -100,10 +105,11 @@ struct TopicBadge: View {
 struct CaptionText: View {
     let text: String
     let highlighted: NSRange?
+    var size: CGFloat = ReadingLevel.storyteller.captionSize
 
     var body: some View {
         segments
-            .font(Typography.title(21))
+            .font(Typography.title(size))
             .lineSpacing(4)
             .multilineTextAlignment(.leading)
             .accessibilityIdentifier("fact.text")
@@ -118,5 +124,50 @@ struct CaptionText: View {
             }
             return partial + piece.foregroundColor(Palette.ink.color)
         }
+    }
+}
+
+/// "Easier" and "Harder" buttons around one book per reading level, filled up to the explorer's level.
+struct ReadingLevelControl: View {
+    let level: ReadingLevel
+    let onEasier: () -> Void
+    let onHarder: () -> Void
+
+    var body: some View {
+        HStack(spacing: 8) {
+            stepButton("Easier", symbol: "minus.circle.fill", enabled: level.easier != nil, action: onEasier)
+                .accessibilityIdentifier("fact.easier")
+            Spacer(minLength: 0)
+            HStack(spacing: 4) {
+                ForEach(ReadingLevel.allCases) { step in
+                    Image(systemName: step <= level ? "book.fill" : "book")
+                        .font(.system(size: 15, weight: .bold))
+                        .foregroundStyle(step <= level ? Palette.coral.color : Palette.inkSoft.color.opacity(0.45))
+                }
+            }
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel("Reading level \(level.number) of \(ReadingLevel.allCases.count), \(level.title)")
+            .accessibilityIdentifier("fact.readingLevel")
+            Spacer(minLength: 0)
+            stepButton("Harder", symbol: "plus.circle.fill", enabled: level.harder != nil, action: onHarder)
+                .accessibilityIdentifier("fact.harder")
+        }
+        .padding(.horizontal, 6)
+        .padding(.vertical, 4)
+        .background(Capsule().fill(Palette.cream.color))
+    }
+
+    private func stepButton(_ title: String, symbol: String, enabled: Bool, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Label(title, systemImage: symbol)
+                .font(Typography.caption(14))
+                .foregroundStyle(enabled ? Palette.ink.color : Palette.inkSoft.color.opacity(0.4))
+                .padding(.horizontal, 10)
+                .padding(.vertical, 6)
+                .background(Capsule().fill(enabled ? Palette.mint.color : Color.clear))
+        }
+        .buttonStyle(.plain)
+        .disabled(!enabled)
+        .accessibilityLabel("\(title) words")
     }
 }

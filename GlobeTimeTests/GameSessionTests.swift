@@ -137,6 +137,84 @@ final class GameSessionTests: XCTestCase {
         XCTAssertEqual(speaker.spokenTexts.count, 1, "an explicit tap still reads aloud")
     }
 
+    // MARK: - Reading levels
+
+    private func useLeveledFacts() {
+        let catalog = TestAtlas.shared.catalog
+        session = makeSession(places: catalog.entries.values.map {
+            makePlace(id: $0.id, name: $0.name, level: $0.level, parentId: $0.parentId, leveled: true)
+        })
+    }
+
+    func testFactsReadAtTheExplorersLevel() throws {
+        useLeveledFacts()
+        profiles.setActiveReadingLevel(.early)
+        let (_, fact, _) = try landAndChoose(.country)
+        XCTAssertEqual(session.readingLevel, .early)
+        XCTAssertEqual(session.factText, fact.text(at: .early))
+        XCTAssertTrue(try XCTUnwrap(session.factText).hasPrefix("Early fact"))
+        XCTAssertEqual(speaker.spokenTexts.last, session.factText)
+        session.repeatFact()
+        XCTAssertEqual(speaker.spokenTexts.suffix(2), [fact.text(at: .early), fact.text(at: .early)])
+    }
+
+    func testEasierAndHarderRereadTheFactAndStickForTheNextOne() throws {
+        useLeveledFacts()
+        let (_, fact, _) = try landAndChoose(.country)
+        XCTAssertEqual(session.factText, fact.text, "new explorers start at the original text")
+        session.readEasier()
+        session.readEasier()
+        XCTAssertEqual(session.readingLevel, .early)
+        XCTAssertEqual(speaker.spokenTexts.last, fact.text(at: .early))
+        XCTAssertEqual(profiles.activeProfile?.readingLevel, .early, "saved for this explorer")
+
+        session.spinAgain()
+        let (_, next, _) = try landAndChoose(.city)
+        XCTAssertEqual(session.factText, next.text(at: .early))
+        session.readHarder()
+        XCTAssertEqual(session.factText, next.text(at: .growing))
+    }
+
+    func testReadingLevelStopsAtTheEnds() throws {
+        useLeveledFacts()
+        _ = try landAndChoose(.country)
+        session.readHarder()
+        XCTAssertEqual(session.readingLevel, .storyteller)
+        for _ in 0..<5 { session.readEasier() }
+        XCTAssertEqual(session.readingLevel, .starter)
+        let spokenCount = speaker.spokenTexts.count
+        session.readEasier()
+        XCTAssertEqual(speaker.spokenTexts.count, spokenCount, "no reread when nothing changed")
+    }
+
+    func testChangingLevelWithAutoReadOffStaysQuiet() throws {
+        useLeveledFacts()
+        session.settings.autoRead = false
+        _ = try landAndChoose(.country)
+        session.readEasier()
+        XCTAssertEqual(session.readingLevel, .growing)
+        XCTAssertTrue(speaker.spokenTexts.isEmpty)
+        XCTAssertFalse(session.isSpeaking)
+    }
+
+    func testChangingLevelBetweenFactsOnlySavesIt() {
+        session.changeReadingLevel(to: .starter)
+        XCTAssertEqual(profiles.activeProfile?.readingLevel, .starter)
+        XCTAssertNil(session.factText)
+        XCTAssertTrue(speaker.spokenTexts.isEmpty)
+    }
+
+    func testEachExplorerKeepsTheirOwnLevel() throws {
+        let ava = try XCTUnwrap(profiles.activeProfile)
+        let leo = try XCTUnwrap(profiles.createProfile(name: "Leo", avatar: .boy, readingLevel: .early))
+        XCTAssertEqual(session.readingLevel, .early)
+        session.readEasier()
+        profiles.select(ava.id)
+        XCTAssertEqual(session.readingLevel, .storyteller)
+        profiles.select(leo.id)
+        XCTAssertEqual(session.readingLevel, .starter)
+    }
+
     func testSpinAgainResetsTheGlobe() throws {
         var resets = 0
         session.onReset = { resets += 1 }

@@ -34,11 +34,15 @@ enum Spots {
 }
 
 /// Builds a tiny `Place` with `count` distinct facts for picker and session tests.
+/// With `leveled`, every fact also has starter/early/growing text, e.g. "Starter 3 is in Testland."
 func makePlace(id: String = "country-test", name: String = "Testland", level: GeoLevel = .country,
-               parentId: String? = "continent-europe", count: Int = Place.expectedFactCount) -> Place {
+               parentId: String? = "continent-europe", count: Int = Place.expectedFactCount, leveled: Bool = false) -> Place {
     let topics = FactTopic.allCases
     let facts = (0..<count).map { index in
-        Fact(topic: topics[index % topics.count], text: "Fact number \(index) about \(name), which is interesting.")
+        Fact(topic: topics[index % topics.count], text: "Fact number \(index) about \(name), which is interesting.",
+             levels: leveled ? LeveledText(starter: "Starter \(index) is in \(name).",
+                                           early: "Early fact \(index) is about \(name).",
+                                           growing: "Growing fact \(index) is about \(name), and it is fun.") : nil)
     }
     return Place(id: id, name: name, level: level, parentId: parentId, facts: facts)
 }

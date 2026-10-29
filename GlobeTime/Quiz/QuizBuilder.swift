@@ -5,6 +5,9 @@ struct QuizQuestion: Identifiable, Equatable, Sendable {
     let ref: FactRef
     let answer: CatalogEntry
     let fact: Fact
+    /// The fact at the explorer's reading level, shown once the answer is revealed.
+    let text: String
+    let readingLevel: ReadingLevel
     let masked: MaskedFact
     /// The answer plus wrong choices, already shuffled.
     let choices: [CatalogEntry]
@@ -36,11 +39,13 @@ enum QuizBuilder {
     static let excludedChoiceIds: Set<String> = [WorldAtlas.antarcticaCountryId]
 
     static func buildRound(from refs: [FactRef], catalog: PlaceCatalog, facts: FactProviding,
-                           length: Int = roundLength, using generator: inout some RandomNumberGenerator) -> [QuizQuestion] {
+                           readingLevel: ReadingLevel = .storyteller, length: Int = roundLength,
+                           using generator: inout some RandomNumberGenerator) -> [QuizQuestion] {
         let ordered = varietyOrder(refs.shuffled(using: &generator))
         var questions: [QuizQuestion] = []
         for ref in ordered where questions.count < length {
-            if let question = makeQuestion(for: ref, catalog: catalog, facts: facts, using: &generator) {
+            if let question = makeQuestion(for: ref, catalog: catalog, facts: facts, readingLevel: readingLevel,
+                                           using: &generator) {
                 questions.append(question)
             }
         }
@@ -63,16 +68,18 @@ enum QuizBuilder {
     }
 
     static func makeQuestion(for ref: FactRef, catalog: PlaceCatalog, facts: FactProviding,
+                             readingLevel: ReadingLevel = .storyteller,
                              using generator: inout some RandomNumberGenerator) -> QuizQuestion? {
         guard let entry = catalog[ref.placeId],
               let place = try? facts.place(id: ref.placeId),
               place.facts.indices.contains(ref.index) else { return nil }
         let fact = place.facts[ref.index]
-        let wrong = wrongChoices(for: entry, factText: fact.text, catalog: catalog, count: choiceCount - 1, using: &generator)
+        let text = fact.text(at: readingLevel)
+        let wrong = wrongChoices(for: entry, factText: text, catalog: catalog, count: choiceCount - 1, using: &generator)
         guard wrong.count == choiceCount - 1 else { return nil }
         let choices = ([entry] + wrong).shuffled(using: &generator)
-        return QuizQuestion(ref: ref, answer: entry, fact: fact, masked: FactMasker.mask(fact.text, placeName: entry.name),
-                            choices: choices)
+        return QuizQuestion(ref: ref, answer: entry, fact: fact, text: text, readingLevel: readingLevel,
+                            masked: FactMasker.mask(text, placeName: entry.name), choices: choices)
     }
 
     /// Same-level places that the fact does not mention, so no wrong answer is given away by the text.

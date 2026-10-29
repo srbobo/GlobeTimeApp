@@ -7,13 +7,14 @@ import Foundation
 /// - `-initialLatitude <deg>`     latitude at the center of the globe on launch
 /// - `-initialLongitude <deg>`    longitude at the center of the globe on launch
 /// - `-randomSeed <n>`            seed for fact selection and the Spin button
-/// - `-explorer <Name:boy|girl>`  create an explorer at launch (repeatable)
+/// - `-explorer <Name:boy|girl[:level]>`  create an explorer at launch, optionally with a reading level (repeatable)
 /// - `-masteredPlace <place-id>`  mark every fact of a place as seen 3 times for the first seeded explorer (repeatable)
 /// - `-pastStreakDays <n>`        mark the n days before today as played for the first seeded explorer
 struct AppConfiguration: Equatable, Sendable {
     struct SeedExplorer: Equatable, Sendable {
         let name: String
         let avatar: AvatarKind
+        var readingLevel = ExplorerProfile.defaultReadingLevel
     }
 
     var isUITesting = false
@@ -74,11 +75,16 @@ struct AppConfiguration: Equatable, Sendable {
 }
 
 extension AppConfiguration.SeedExplorer {
-    /// Parses "Ava:girl".
+    /// Parses "Ava:girl" or "Ava:girl:starter".
     init?(argument: String) {
-        let parts = argument.split(separator: ":", maxSplits: 1).map(String.init)
-        guard parts.count == 2, let avatar = AvatarKind(rawValue: parts[1].lowercased()),
+        let parts = argument.split(separator: ":", maxSplits: 2).map(String.init)
+        guard parts.count >= 2, let avatar = AvatarKind(rawValue: parts[1].lowercased()),
               let name = ExplorerProfile.cleanedName(parts[0]) else { return nil }
-        self.init(name: name, avatar: avatar)
+        var readingLevel = ExplorerProfile.defaultReadingLevel
+        if parts.count == 3 {
+            guard let level = ReadingLevel(rawValue: parts[2].lowercased()) else { return nil }
+            readingLevel = level
+        }
+        self.init(name: name, avatar: avatar, readingLevel: readingLevel)
     }
 }

@@ -63,7 +63,7 @@ struct SettingsSheet: View {
                                 Text(profile.name)
                                     .foregroundStyle(Palette.ink.color)
                                 Spacer()
-                                Text("\(model.profiles.progress(for: profile.id).masteredCount) mastered")
+                                Text("\(profile.readingLevel.title) · \(model.profiles.progress(for: profile.id).masteredCount) mastered")
                                     .font(.footnote)
                                     .foregroundStyle(.secondary)
                             }
@@ -73,7 +73,7 @@ struct SettingsSheet: View {
                         }
                         .accessibilityIdentifier("settings.explorer.\(profile.name)")
                     }
-                    Text("Tap an explorer to change their name or avatar. Swipe to delete.")
+                    Text("Tap an explorer to change their name, avatar, or reading level. Swipe to delete.")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                 }

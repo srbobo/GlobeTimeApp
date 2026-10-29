@@ -4,30 +4,230 @@
   "level": "continent",
   "parentId": null,
   "facts": [
-    { "topic": "geography", "text": "Africa is the second biggest continent on Earth. It is so large that the whole United States could fit inside it about three times." },
-    { "topic": "geography", "text": "The Sahara is the largest hot desert in the world. It stretches across northern Africa and is almost as big as the entire United States." },
-    { "topic": "geography", "text": "The Nile River flows north through Africa for about 4,100 miles. For a very long time, people have called it the longest river in the world." },
-    { "topic": "science", "text": "The Great Rift Valley is a giant crack in the Earth that runs down East Africa for thousands of miles. Scientists say the land there is very slowly pulling apart." },
-    { "topic": "landmarks", "text": "Mount Kilimanjaro in Tanzania is Africa's tallest mountain, about 19,300 feet high. Even though it sits near the equator, its top is often covered in snow." },
-    { "topic": "landmarks", "text": "The Great Pyramid of Giza in Egypt was built more than 4,000 years ago. For thousands of years, it was the tallest building people had ever made." },
-    { "topic": "landmarks", "text": "Victoria Falls, on the border of Zambia and Zimbabwe, is one of the biggest waterfalls on Earth. Its mist rises so high that you can see it from miles away." },
-    { "topic": "animals", "text": "Africa is home to the biggest land animal in the world, the African elephant. A grown-up elephant can weigh as much as four cars." },
-    { "topic": "animals", "text": "Giraffes, zebras, lions, hippos and rhinos all live wild in Africa. Giraffes are the tallest animals on Earth, about as tall as a two-story house." },
-    { "topic": "animals", "text": "The cheetah is the fastest land animal in the world, and it lives on Africa's grasslands. It can run as fast as a car driving on the highway." },
-    { "topic": "animals", "text": "Every year, more than a million wildebeest travel across the Serengeti grasslands in a huge journey called the Great Migration." },
-    { "topic": "population", "text": "More than a billion people live in Africa. It has more countries than any other continent, more than 50 of them!" },
-    { "topic": "population", "text": "Africa has a very young population. About half of all the people living in Africa are children or teenagers." },
-    { "topic": "language", "text": "People in Africa speak more than 1,000 different languages, more than on any other continent. Swahili, Arabic, Hausa and Yoruba are some of the most common." },
-    { "topic": "language", "text": "The Swahili words hakuna matata really do mean no worries, and simba means lion. Swahili is spoken by millions of people in East Africa." },
-    { "topic": "culture", "text": "Many African peoples are famous for their drumming and dancing. In West Africa, a drum called the djembe is played with bare hands and can be heard from far away." },
-    { "topic": "culture", "text": "Colorful cloth is an important part of life in many parts of Africa. In Ghana, weavers make bright striped cloth called kente, often worn for special celebrations." },
-    { "topic": "food", "text": "In Ethiopia, people eat a soft, spongy flatbread called injera. Instead of using forks, they tear off pieces and use them to scoop up tasty stews." },
-    { "topic": "food", "text": "Some of the world's favorite foods come from Africa. Coffee plants first grew in Ethiopia, and much of the cocoa used to make chocolate is grown in Ghana and Ivory Coast." },
-    { "topic": "religion", "text": "Christianity and Islam are the two biggest religions in Africa. Many people in the north follow Islam, and many people farther south are Christian." },
-    { "topic": "religion", "text": "Some of the world's oldest churches are in Ethiopia. In a town called Lalibela, people carved whole churches straight down into solid rock about 800 years ago." },
-    { "topic": "history", "text": "Scientists believe the very first humans lived in Africa. Some of the oldest human bones ever found were discovered in East Africa, in places like Ethiopia and Kenya." },
-    { "topic": "sports", "text": "Soccer is the most popular sport across Africa. Children play it everywhere, sometimes with homemade balls made of rolled-up cloth or plastic bags." },
-    { "topic": "fun", "text": "Madagascar, a big island off the east coast of Africa, is the only place in the world where lemurs live in the wild." },
-    { "topic": "people", "text": "Nelson Mandela of South Africa worked for many years so that all people in his country would be treated fairly. Later he became its president, and he is loved around the world." }
+    {
+      "topic": "geography",
+      "text": "Africa is the second biggest continent on Earth. It is so large that the whole United States could fit inside it about three times.",
+      "levels": {
+        "starter": "Africa is very, very big! It could hold about three United States!",
+        "early": "Africa is the second biggest continent. The United States could fit inside it about three times!",
+        "growing": "Africa is the second biggest continent on Earth. It is so large that the United States could fit inside it about three times!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Sahara is the largest hot desert in the world. It stretches across northern Africa and is almost as big as the entire United States.",
+      "levels": {
+        "starter": "The Sahara is the biggest hot desert. It is in Africa.",
+        "early": "The Sahara is the biggest hot desert in the world. It is almost as big as the United States!",
+        "growing": "The Sahara is the largest hot desert in the world. It stretches across northern Africa and is almost as big as the United States!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Nile River flows north through Africa for about 4,100 miles. For a very long time, people have called it the longest river in the world.",
+      "levels": {
+        "starter": "The Nile is a very long river. People say it is the longest!",
+        "early": "The Nile River flows north through Africa. It is about 4,100 miles long. Many call it the longest river in the world!",
+        "growing": "The Nile River flows north through Africa for about 4,100 miles. People have called it the world's longest river for a very long time!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Great Rift Valley is a giant crack in the Earth that runs down East Africa for thousands of miles. Scientists say the land there is very slowly pulling apart.",
+      "levels": {
+        "starter": "A giant crack runs down Africa. The land is very slowly pulling apart!",
+        "early": "The Great Rift Valley is a giant crack in Africa. Scientists say the land there is slowly pulling apart!",
+        "growing": "The Great Rift Valley is a giant crack in the Earth in East Africa. It runs for thousands of miles! Scientists say the land there is very slowly pulling apart."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Mount Kilimanjaro in Tanzania is Africa's tallest mountain, about 19,300 feet high. Even though it sits near the equator, its top is often covered in snow.",
+      "levels": {
+        "starter": "Mount Kilimanjaro is Africa's tallest mountain. Its top often has snow!",
+        "early": "Mount Kilimanjaro in Tanzania is the tallest mountain in Africa. Its top often has snow, even near the equator!",
+        "growing": "Mount Kilimanjaro in Tanzania is Africa's tallest mountain, about 19,300 feet high. It sits near the equator, but its top is often covered in snow!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Great Pyramid of Giza in Egypt was built more than 4,000 years ago. For thousands of years, it was the tallest building people had ever made.",
+      "levels": {
+        "starter": "The Great Pyramid is very, very old. Once it was the tallest building!",
+        "early": "The Great Pyramid in Egypt is over 4,000 years old. For ages, it was the tallest building ever made!",
+        "growing": "The Great Pyramid of Giza in Egypt was built more than 4,000 years ago. For thousands of years, nothing people built was taller!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Victoria Falls, on the border of Zambia and Zimbabwe, is one of the biggest waterfalls on Earth. Its mist rises so high that you can see it from miles away.",
+      "levels": {
+        "starter": "Victoria Falls is a giant waterfall. You see its mist from far away!",
+        "early": "Victoria Falls is one of the biggest waterfalls on Earth. Its mist can be seen from miles away!",
+        "growing": "Victoria Falls is one of the biggest waterfalls on Earth. It sits between Zambia and Zimbabwe. Its mist rises so high you can see it from miles away!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Africa is home to the biggest land animal in the world, the African elephant. A grown-up elephant can weigh as much as four cars.",
+      "levels": {
+        "starter": "Elephants in Africa are so big. Some weigh as much as four cars!",
+        "early": "The biggest land animal is the African elephant. A grown-up one can weigh as much as four cars!",
+        "growing": "The biggest land animal in the world, the African elephant, lives in Africa. A grown-up elephant can weigh as much as four cars!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Giraffes, zebras, lions, hippos and rhinos all live wild in Africa. Giraffes are the tallest animals on Earth, about as tall as a two-story house.",
+      "levels": {
+        "starter": "Lions and zebras live in Africa. Giraffes are the tallest animals!",
+        "early": "Giraffes, zebras, lions, hippos, and rhinos live wild in Africa. Giraffes are about as tall as a two-story house!",
+        "growing": "Giraffes, zebras, lions, hippos, and rhinos all live wild in Africa. Giraffes are the tallest animals on Earth, about as tall as a two-story house!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The cheetah is the fastest land animal in the world, and it lives on Africa's grasslands. It can run as fast as a car driving on the highway.",
+      "levels": {
+        "starter": "The cheetah is the fastest land animal. It runs as fast as a car!",
+        "early": "The cheetah lives in Africa. It is the fastest land animal. It can run as fast as a car!",
+        "growing": "The cheetah, the fastest land animal in the world, lives on Africa's grasslands. It can run as fast as a car driving on the highway!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Every year, more than a million wildebeest travel across the Serengeti grasslands in a huge journey called the Great Migration.",
+      "levels": {
+        "starter": "So many wildebeest take a big trip! They do it every year.",
+        "early": "Every year, more than a million wildebeest cross the Serengeti. It is called the Great Migration!",
+        "growing": "Every year, more than a million wildebeest travel across the Serengeti grasslands. This huge journey is called the Great Migration!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than a billion people live in Africa. It has more countries than any other continent, more than 50 of them!",
+      "levels": {
+        "starter": "So many people live in Africa! It has the most countries too.",
+        "early": "More than a billion people live in Africa. It has more than 50 countries. That is the most of any continent!",
+        "growing": "More than a billion people live in Africa. With more than 50 countries, it has more than any other continent!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Africa has a very young population. About half of all the people living in Africa are children or teenagers.",
+      "levels": {
+        "starter": "Africa has lots of kids. About half the people are young!",
+        "early": "Africa has a very young population. About half of the people there are kids or teens!",
+        "growing": "Africa has a very young population. About half of all the people there are children or teenagers!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Africa speak more than 1,000 different languages, more than on any other continent. Swahili, Arabic, Hausa and Yoruba are some of the most common.",
+      "levels": {
+        "starter": "People in Africa speak so many languages! Swahili is one of them.",
+        "early": "People in Africa speak more than 1,000 languages! Swahili and Arabic are two common ones. That is the most of any continent.",
+        "growing": "People in Africa speak more than 1,000 different languages, more than on any other continent. Swahili, Arabic, Hausa, and Yoruba are some of the most common."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The Swahili words hakuna matata really do mean no worries, and simba means lion. Swahili is spoken by millions of people in East Africa.",
+      "levels": {
+        "starter": "In Swahili, simba means lion! Hakuna matata means no worries.",
+        "early": "In Swahili, hakuna matata means no worries. Simba means lion! Millions of people in East Africa speak Swahili.",
+        "growing": "The Swahili words hakuna matata really do mean no worries, and simba means lion! Millions of people in East Africa speak Swahili."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Many African peoples are famous for their drumming and dancing. In West Africa, a drum called the djembe is played with bare hands and can be heard from far away.",
+      "levels": {
+        "starter": "Many people in Africa drum and dance! You can hear a djembe far away!",
+        "early": "In West Africa, people play a drum called the djembe. They use bare hands. You can hear it from far away!",
+        "growing": "Many African peoples are famous for drumming and dancing. In West Africa, the djembe drum is played with bare hands. It can be heard from far away!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Colorful cloth is an important part of life in many parts of Africa. In Ghana, weavers make bright striped cloth called kente, often worn for special celebrations.",
+      "levels": {
+        "starter": "Kente is a bright cloth from Ghana. It has stripes!",
+        "early": "In Ghana, weavers make bright striped cloth called kente. People often wear it for special days!",
+        "growing": "Colorful cloth is important in many parts of Africa. In Ghana, weavers make bright striped kente cloth, often worn for special celebrations."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "In Ethiopia, people eat a soft, spongy flatbread called injera. Instead of using forks, they tear off pieces and use them to scoop up tasty stews.",
+      "levels": {
+        "starter": "Injera is soft bread from Ethiopia. People use it to scoop up stew!",
+        "early": "In Ethiopia, people eat a soft, spongy bread called injera. They use it instead of forks to scoop up stews!",
+        "growing": "In Ethiopia, people eat a soft, spongy flatbread called injera. Instead of using forks, they tear off pieces to scoop up tasty stews!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Some of the world's favorite foods come from Africa. Coffee plants first grew in Ethiopia, and much of the cocoa used to make chocolate is grown in Ghana and Ivory Coast.",
+      "levels": {
+        "starter": "Coffee first grew in Africa. Lots of chocolate comes from there too!",
+        "early": "Coffee plants first grew in Ethiopia. Lots of cocoa for chocolate grows in Ghana!",
+        "growing": "Some of the world's favorite foods come from Africa. Coffee plants first grew in Ethiopia. Much of the cocoa used to make chocolate grows in Ghana and Ivory Coast."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Christianity and Islam are the two biggest religions in Africa. Many people in the north follow Islam, and many people farther south are Christian.",
+      "levels": {
+        "starter": "Many people in Africa are Muslim. Many others are Christian.",
+        "early": "Christianity and Islam are the two biggest religions in Africa. Many in the north follow Islam. Many farther south are Christian.",
+        "growing": "Christianity and Islam are Africa's two biggest religions. Many people in the north follow Islam, while many farther south are Christian."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Some of the world's oldest churches are in Ethiopia. In a town called Lalibela, people carved whole churches straight down into solid rock about 800 years ago.",
+      "levels": {
+        "starter": "In Ethiopia, people carved churches into rock! It was long ago.",
+        "early": "Ethiopia has some of the oldest churches in the world. In Lalibela, whole churches were carved into solid rock!",
+        "growing": "Some of the world's oldest churches are in Ethiopia. About 800 years ago in Lalibela, people carved whole churches straight down into solid rock!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Scientists believe the very first humans lived in Africa. Some of the oldest human bones ever found were discovered in East Africa, in places like Ethiopia and Kenya.",
+      "levels": {
+        "starter": "The first people lived in Africa! Scientists found very old bones there.",
+        "early": "Scientists believe the very first humans lived in Africa. Some of the oldest human bones were found there!",
+        "growing": "Scientists believe the very first humans lived in Africa. Some of the oldest human bones ever found were in Ethiopia and Kenya."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the most popular sport across Africa. Children play it everywhere, sometimes with homemade balls made of rolled-up cloth or plastic bags.",
+      "levels": {
+        "starter": "Kids in Africa love soccer. Some make balls out of cloth!",
+        "early": "Soccer is the top sport in Africa. Kids play it everywhere. Some make balls from cloth or plastic bags!",
+        "growing": "Soccer is the most popular sport across Africa. Children play it everywhere, sometimes with homemade balls of rolled-up cloth or plastic bags!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Madagascar, a big island off the east coast of Africa, is the only place in the world where lemurs live in the wild.",
+      "levels": {
+        "starter": "Lemurs live on the island of Madagascar. They live wild nowhere else!",
+        "early": "Madagascar is a big island near Africa. Wild lemurs live there and nowhere else!",
+        "growing": "Madagascar is a big island off the east coast of Africa. It is the only place in the world where lemurs live in the wild!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Nelson Mandela of South Africa worked for many years so that all people in his country would be treated fairly. Later he became its president, and he is loved around the world.",
+      "levels": {
+        "starter": "Nelson Mandela wanted all people treated fairly. He is loved all over the world!",
+        "early": "Nelson Mandela was from South Africa. He worked for years so everyone would be treated fairly. Later he became its president!",
+        "growing": "Nelson Mandela worked for many years so all South Africans would be treated fairly. Later he became the country's president, and he is loved around the world."
+      }
+    }
   ]
 }

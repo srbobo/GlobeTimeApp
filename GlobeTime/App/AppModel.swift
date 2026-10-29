@@ -85,7 +85,9 @@ final class AppModel {
     /// Creates the explorers and progress requested by UI-test launch arguments.
     static func seed(_ profiles: ProfileStore, from configuration: AppConfiguration, now: Date = Date(),
                      calendar: Calendar = .current) {
-        let created = configuration.seedExplorers.compactMap { profiles.createProfile(name: $0.name, avatar: $0.avatar) }
+        let created = configuration.seedExplorers.compactMap {
+            profiles.createProfile(name: $0.name, avatar: $0.avatar, readingLevel: $0.readingLevel)
+        }
         guard let first = created.first else { return }
         profiles.select(first.id)
         profiles.updateActiveProgress { progress in

@@ -115,7 +115,7 @@ struct NewExplorerCard: View {
     }
 }
 
-/// Create a new explorer or edit an existing one: a name and one of two avatars.
+/// Create a new explorer or edit an existing one: a name, one of two avatars, and a reading level.
 struct ProfileEditorView: View {
     let profiles: ProfileStore
     let editing: ExplorerProfile?
@@ -123,6 +123,7 @@ struct ProfileEditorView: View {
     @Environment(\.dismiss) private var dismiss
     @State private var name = ""
     @State private var avatar: AvatarKind?
+    @State private var readingLevel = ExplorerProfile.defaultReadingLevel
     @FocusState private var nameFocused: Bool
 
     private var canSave: Bool {
@@ -135,6 +136,7 @@ struct ProfileEditorView: View {
                 header
                 avatarChoices
                 nameField
+                ReadingLevelPicker(selection: $readingLevel)
                 Button(action: save) {
                     Label(editing == nil ? "Let's explore!" : "Save", systemImage: "checkmark.circle.fill")
                         .frame(maxWidth: 320)
@@ -157,6 +159,7 @@ struct ProfileEditorView: View {
         .onAppear {
             name = editing?.name ?? ""
             avatar = editing?.avatar
+            readingLevel = editing?.readingLevel ?? ExplorerProfile.defaultReadingLevel
         }
     }
 
@@ -233,10 +236,69 @@ struct ProfileEditorView: View {
     private func save() {
         guard let avatar else { return }
         if let editing {
-            profiles.updateProfile(id: editing.id, name: name, avatar: avatar)
+            profiles.updateProfile(id: editing.id, name: name, avatar: avatar, readingLevel: readingLevel)
         } else {
-            profiles.createProfile(name: name, avatar: avatar)
+            profiles.createProfile(name: name, avatar: avatar, readingLevel: readingLevel)
         }
         dismiss()
+    }
+}
+
+/// One card per reading level with a sample sentence, for a grown-up to pick how facts read.
+struct ReadingLevelPicker: View {
+    @Binding var selection: ReadingLevel
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            VStack(alignment: .leading, spacing: 4) {
+                Text("Reading level")
+                    .font(Typography.title(22))
+                    .foregroundStyle(Palette.ink.color)
+                Text("Grown-ups: pick how the facts read. Kids can tap Easier or Harder on any fact.")
+                    .font(Typography.body(15))
+                    .foregroundStyle(Palette.inkSoft.color)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            ForEach(ReadingLevel.allCases) { level in
+                Button {
+                    selection = level
+                } label: {
+                    row(for: level)
+                }
+                .buttonStyle(.plain)
+                .accessibilityElement(children: .combine)
+                .accessibilityAddTraits(selection == level ? .isSelected : [])
+                .accessibilityIdentifier("editor.level.\(level.rawValue)")
+            }
+        }
+        .frame(maxWidth: 520)
+    }
+
+    private func row(for level: ReadingLevel) -> some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack(alignment: .firstTextBaseline) {
+                Text("\(level.number). \(level.title)")
+                    .font(Typography.title(18))
+                    .foregroundStyle(Palette.ink.color)
+                Spacer()
+                Text(level.lexileBand)
+                    .font(Typography.caption(13))
+                    .foregroundStyle(Palette.inkSoft.color)
+            }
+            Text(level.audience)
+                .font(Typography.caption(13))
+                .foregroundStyle(Palette.inkSoft.color)
+            Text(level.sample)
+                .font(Typography.body(min(level.captionSize - 4, 22)))
+                .foregroundStyle(Palette.ink.color)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .padding(14)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Palette.card.color))
+        .overlay(
+            RoundedRectangle(cornerRadius: 20, style: .continuous)
+                .stroke(selection == level ? Palette.coral.color : .clear, lineWidth: 3)
+        )
     }
 }

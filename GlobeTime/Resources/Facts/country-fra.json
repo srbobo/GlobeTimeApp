@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-europe",
   "facts": [
-    { "topic": "geography", "text": "France is shaped a bit like a hexagon, and French people often call their country by that name, the Hexagon." },
-    { "topic": "geography", "text": "Mont Blanc, the tallest mountain in the Alps, stands on the border of France and Italy and is about 15,800 feet high, with snow all year round." },
-    { "topic": "geography", "text": "France has beaches on three different bodies of water: the Atlantic Ocean, the Mediterranean Sea, and the English Channel." },
-    { "topic": "geography", "text": "The Loire is the longest river in France, and its valley is lined with so many fairy-tale castles that people call it the Garden of France." },
-    { "topic": "landmarks", "text": "The Eiffel Tower in Paris is about 1,000 feet tall, as tall as an 81-story building, and it was built from iron more than 130 years ago." },
-    { "topic": "landmarks", "text": "The Louvre in Paris is the biggest art museum in the world, and its most famous painting, the Mona Lisa, is smaller than a poster." },
-    { "topic": "landmarks", "text": "Mont Saint Michel is a stone abbey perched on a rocky island, and when the tide rushes in, the sea surrounds it completely." },
-    { "topic": "landmarks", "text": "The Palace of Versailles has a Hall of Mirrors lined with 357 mirrors, built so a king could show off how rich and powerful he was." },
-    { "topic": "food", "text": "French bakers make long, crusty loaves called baguettes, and many families buy a fresh one every single day." },
-    { "topic": "food", "text": "France makes more than 400 kinds of cheese, from soft and creamy to hard and crumbly, and some are quite smelly!" },
-    { "topic": "food", "text": "Crepes are paper-thin French pancakes that can be folded around melted chocolate, jam, or sugar and lemon." },
-    { "topic": "food", "text": "Croissants are flaky, buttery, crescent-shaped rolls, and French bakers fold the dough over and over to make all those layers." },
-    { "topic": "language", "text": "French is spoken by about 300 million people around the world, in places as far apart as Canada, Senegal, and islands in the Pacific." },
-    { "topic": "language", "text": "When French people take a photo, they do not say cheese. Instead they say ouistiti, which is the French word for a tiny monkey!" },
-    { "topic": "culture", "text": "French friends often greet each other with a quick kiss on each cheek, which is called la bise." },
-    { "topic": "culture", "text": "Every summer, the Tour de France bicycle race winds about 2,000 miles through mountains and villages over three weeks of riding." },
-    { "topic": "religion", "text": "Many people in France are Catholic, and the country is full of grand old cathedrals with stained glass windows, like Notre Dame in Paris." },
-    { "topic": "population", "text": "About 68 million people live in France, and more than 2 million of them live inside the city of Paris." },
-    { "topic": "history", "text": "Deep in caves in southern France, people painted horses, bulls, and deer on the walls more than 17,000 years ago." },
-    { "topic": "history", "text": "The Statue of Liberty in New York was a gift from the people of France, and it was built in Paris and shipped across the ocean in pieces." },
-    { "topic": "animals", "text": "In a marshy region called the Camargue, wild white horses gallop through the water and pink flamingos wade nearby." },
-    { "topic": "science", "text": "Two French brothers named Montgolfier built the first hot air balloon to carry people into the sky, more than 200 years ago." },
-    { "topic": "people", "text": "Louis Braille, a French boy who lost his sight, invented an alphabet of raised dots that people who are blind read with their fingertips." },
-    { "topic": "holidays", "text": "On Bastille Day, July 14th, France celebrates with a big parade in Paris and fireworks that light up the Eiffel Tower." },
-    { "topic": "holidays", "text": "In January, French families share a flat cake called a galette des rois with a tiny charm hidden inside, and whoever finds it gets to wear a paper crown." }
+    {
+      "topic": "geography",
+      "text": "France is shaped a bit like a hexagon, and French people often call their country by that name, the Hexagon.",
+      "levels": {
+        "starter": "France has a fun shape. It is a bit like a hexagon!",
+        "early": "France is shaped a bit like a hexagon. People there call it the Hexagon!",
+        "growing": "France is shaped a bit like a hexagon, a shape with six sides. French people often call their country the Hexagon!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Mont Blanc, the tallest mountain in the Alps, stands on the border of France and Italy and is about 15,800 feet high, with snow all year round.",
+      "levels": {
+        "starter": "Mont Blanc is a very tall mountain. It has snow all year!",
+        "early": "Mont Blanc sits between France and Italy. It is the tallest mountain in the Alps. Snow stays all year!",
+        "growing": "Mont Blanc, the tallest peak in the Alps, sits between France and Italy. It is about 15,800 feet high, with snow all year!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "France has beaches on three different bodies of water: the Atlantic Ocean, the Mediterranean Sea, and the English Channel.",
+      "levels": {
+        "starter": "France has beaches. They are on three big waters!",
+        "early": "France has beaches on three bodies of water. They are an ocean, a sea, and a channel!",
+        "growing": "France has beaches on three bodies of water. They are the Atlantic Ocean, the Mediterranean Sea, and the English Channel!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Loire is the longest river in France, and its valley is lined with so many fairy-tale castles that people call it the Garden of France.",
+      "levels": {
+        "starter": "The Loire is a long river. Lots of castles sit by it!",
+        "early": "The Loire is the longest river in France. Its valley is full of fairy-tale castles!",
+        "growing": "The Loire is the longest river in France. Its valley has so many fairy-tale castles that people call it the Garden of France!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Eiffel Tower in Paris is about 1,000 feet tall, as tall as an 81-story building, and it was built from iron more than 130 years ago.",
+      "levels": {
+        "starter": "Paris has the very tall Eiffel Tower. It is made of iron!",
+        "early": "The Eiffel Tower is in Paris. It is about 1,000 feet tall! It is made of iron.",
+        "growing": "The Eiffel Tower in Paris is about 1,000 feet tall, like an 81-story building! It was built from iron more than 130 years ago."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Louvre in Paris is the biggest art museum in the world, and its most famous painting, the Mona Lisa, is smaller than a poster.",
+      "levels": {
+        "starter": "The Louvre is the biggest art museum. The Mona Lisa there is small!",
+        "early": "The Louvre is the biggest art museum in the world. Its Mona Lisa is smaller than a poster!",
+        "growing": "The Louvre in Paris is the biggest art museum in the world. Its most famous painting, the Mona Lisa, is smaller than a poster!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Mont Saint Michel is a stone abbey perched on a rocky island, and when the tide rushes in, the sea surrounds it completely.",
+      "levels": {
+        "starter": "Mont Saint Michel is on an island. The sea goes all around it!",
+        "early": "Mont Saint Michel is a stone abbey on an island. When the tide comes in, the sea surrounds it!",
+        "growing": "Mont Saint Michel is a stone abbey perched on a rocky island. When the tide rushes in, the sea surrounds it completely!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Palace of Versailles has a Hall of Mirrors lined with 357 mirrors, built so a king could show off how rich and powerful he was.",
+      "levels": {
+        "starter": "Versailles has a Hall of Mirrors. It helped a king show off!",
+        "early": "The Hall of Mirrors at Versailles has hundreds of mirrors. It was built so a king could show off!",
+        "growing": "The Palace of Versailles has a Hall of Mirrors lined with 357 mirrors. It was built so a king could show off how rich and powerful he was."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "French bakers make long, crusty loaves called baguettes, and many families buy a fresh one every single day.",
+      "levels": {
+        "starter": "French bakers make long loaves of bread. Many people get one each day!",
+        "early": "French bakers make long, crusty loaves called baguettes. Many families buy a fresh one every day!",
+        "growing": "French bakers make long, crusty loaves of bread called baguettes. Many families buy a fresh one every single day!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "France makes more than 400 kinds of cheese, from soft and creamy to hard and crumbly, and some are quite smelly!",
+      "levels": {
+        "starter": "France makes lots of kinds of cheese. Some are very smelly!",
+        "early": "France makes more than 400 kinds of cheese. Some are soft, some are hard, and some are smelly!",
+        "growing": "France makes more than 400 kinds of cheese! They go from soft and creamy to hard and crumbly, and some are quite smelly."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Crepes are paper-thin French pancakes that can be folded around melted chocolate, jam, or sugar and lemon.",
+      "levels": {
+        "starter": "Crepes are thin French pancakes. Some have jam inside!",
+        "early": "Crepes are very thin French pancakes. They can be folded around chocolate or jam!",
+        "growing": "Crepes are paper-thin French pancakes. They can be folded around melted chocolate, jam, or sugar and lemon!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Croissants are flaky, buttery, crescent-shaped rolls, and French bakers fold the dough over and over to make all those layers.",
+      "levels": {
+        "starter": "Croissants are buttery rolls. Bakers fold the dough again and again!",
+        "early": "Croissants are flaky, buttery rolls shaped like a crescent. Bakers fold the dough over and over to make layers!",
+        "growing": "Croissants are flaky, buttery rolls with a crescent shape. To make all those layers, French bakers fold the dough over and over!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "French is spoken by about 300 million people around the world, in places as far apart as Canada, Senegal, and islands in the Pacific.",
+      "levels": {
+        "starter": "Lots of people speak French. They live all over the world!",
+        "early": "About 300 million people speak French. They live in places like Canada and Senegal!",
+        "growing": "French is spoken by about 300 million people around the world. You can hear it in Canada, Senegal, and islands in the Pacific!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "When French people take a photo, they do not say cheese. Instead they say ouistiti, which is the French word for a tiny monkey!",
+      "levels": {
+        "starter": "French people say ouistiti for photos. It means a tiny monkey!",
+        "early": "French people do not say cheese for a photo. They say ouistiti, which means a tiny monkey!",
+        "growing": "When French people take a photo, they do not say cheese. They say ouistiti, the French word for a tiny monkey!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "French friends often greet each other with a quick kiss on each cheek, which is called la bise.",
+      "levels": {
+        "starter": "French friends say hi with a kiss. It is on each cheek!",
+        "early": "French friends often kiss each cheek to say hi. This is called la bise!",
+        "growing": "French friends often greet each other with a quick kiss on each cheek. This greeting is called la bise."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every summer, the Tour de France bicycle race winds about 2,000 miles through mountains and villages over three weeks of riding.",
+      "levels": {
+        "starter": "France has a big bike race. It goes for three weeks!",
+        "early": "The Tour de France is a bike race. Riders go about 2,000 miles in three weeks!",
+        "growing": "Every summer, the Tour de France bike race winds about 2,000 miles. Riders pass through mountains and villages over three weeks!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in France are Catholic, and the country is full of grand old cathedrals with stained glass windows, like Notre Dame in Paris.",
+      "levels": {
+        "starter": "France has lots of big old churches. They have colored glass windows!",
+        "early": "Many people in France are Catholic. France has grand old cathedrals, like Notre Dame in Paris!",
+        "growing": "Many people in France are Catholic. The country has grand old cathedrals with stained glass windows, like Notre Dame in Paris."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 68 million people live in France, and more than 2 million of them live inside the city of Paris.",
+      "levels": {
+        "starter": "Lots of people live in France. Many live in Paris!",
+        "early": "About 68 million people live in France. More than 2 million live in Paris!",
+        "growing": "About 68 million people live in France. More than 2 million of them live inside the city of Paris!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Deep in caves in southern France, people painted horses, bulls, and deer on the walls more than 17,000 years ago.",
+      "levels": {
+        "starter": "People painted horses in French caves. It was long, long ago!",
+        "early": "Long ago, people painted on cave walls in France. They painted horses, bulls, and deer!",
+        "growing": "Deep in caves in southern France, people painted horses, bulls, and deer on the walls. That was more than 17,000 years ago!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The Statue of Liberty in New York was a gift from the people of France, and it was built in Paris and shipped across the ocean in pieces.",
+      "levels": {
+        "starter": "The Statue of Liberty came from France. It sailed over in pieces!",
+        "early": "The Statue of Liberty was a gift from France. It was shipped to New York in pieces!",
+        "growing": "The Statue of Liberty in New York was a gift from the people of France. It was built in Paris and shipped across the ocean in pieces!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In a marshy region called the Camargue, wild white horses gallop through the water and pink flamingos wade nearby.",
+      "levels": {
+        "starter": "In the Camargue, wild white horses run. Pink flamingos are there too!",
+        "early": "In the Camargue, wild white horses gallop through the water. Pink flamingos wade nearby!",
+        "growing": "The Camargue is a marshy region in France. Wild white horses gallop through the water there, and pink flamingos wade nearby!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Two French brothers named Montgolfier built the first hot air balloon to carry people into the sky, more than 200 years ago.",
+      "levels": {
+        "starter": "Two French brothers made a balloon. It was the first to lift people!",
+        "early": "The Montgolfier brothers were from France. They built the first hot air balloon to carry people!",
+        "growing": "Two French brothers named Montgolfier built a hot air balloon more than 200 years ago. It was the first to carry people into the sky!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Louis Braille, a French boy who lost his sight, invented an alphabet of raised dots that people who are blind read with their fingertips.",
+      "levels": {
+        "starter": "Louis Braille could not see. He made dots to read by touch!",
+        "early": "Louis Braille was a French boy who lost his sight. He invented raised dots that people read with their fingers!",
+        "growing": "Louis Braille was a French boy who lost his sight. He invented an alphabet of raised dots. People who are blind read it with their fingertips!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Bastille Day, July 14th, France celebrates with a big parade in Paris and fireworks that light up the Eiffel Tower.",
+      "levels": {
+        "starter": "Bastille Day is in July. Fireworks light up the Eiffel Tower!",
+        "early": "On Bastille Day, July 14th, Paris has a big parade. Fireworks light up the Eiffel Tower!",
+        "growing": "On Bastille Day, July 14th, France celebrates with a big parade in Paris. There are also fireworks that light up the Eiffel Tower!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "In January, French families share a flat cake called a galette des rois with a tiny charm hidden inside, and whoever finds it gets to wear a paper crown.",
+      "levels": {
+        "starter": "A French cake hides a tiny charm. Find it and wear a crown!",
+        "early": "In January, French families share a flat cake. A tiny charm is hidden inside. Whoever finds it wears a paper crown!",
+        "growing": "In January, French families share a flat cake called a galette des rois. A tiny charm is hidden inside, and whoever finds it wears a paper crown!"
+      }
+    }
   ]
 }

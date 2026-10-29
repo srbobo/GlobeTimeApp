@@ -45,9 +45,10 @@ final class ProfileStore {
 
     /// Creates and selects a new explorer. Returns nil when the name is blank.
     @discardableResult
-    func createProfile(name: String, avatar: AvatarKind, now: Date = Date()) -> ExplorerProfile? {
+    func createProfile(name: String, avatar: AvatarKind, readingLevel: ReadingLevel = ExplorerProfile.defaultReadingLevel,
+                       now: Date = Date()) -> ExplorerProfile? {
         guard let cleaned = ExplorerProfile.cleanedName(name) else { return nil }
-        let profile = ExplorerProfile(id: UUID(), name: cleaned, avatar: avatar, createdAt: now)
+        let profile = ExplorerProfile(id: UUID(), name: cleaned, avatar: avatar, createdAt: now, readingLevel: readingLevel)
         profiles.append(profile)
         progressById[profile.id] = ExplorerProgress()
         saveProfiles()
@@ -57,14 +58,28 @@ final class ProfileStore {
     }
 
     @discardableResult
-    func updateProfile(id: UUID, name: String, avatar: AvatarKind) -> Bool {
+    func updateProfile(id: UUID, name: String, avatar: AvatarKind, readingLevel: ReadingLevel? = nil) -> Bool {
         guard let cleaned = ExplorerProfile.cleanedName(name), let index = profiles.firstIndex(where: { $0.id == id }) else {
             return false
         }
         profiles[index].name = cleaned
         profiles[index].avatar = avatar
+        if let readingLevel { profiles[index].readingLevel = readingLevel }
         saveProfiles()
         return true
+    }
+
+    /// The active explorer's reading level (Storyteller when nobody is signed in).
+    var activeReadingLevel: ReadingLevel {
+        activeProfile?.readingLevel ?? ExplorerProfile.defaultReadingLevel
+    }
+
+    /// Changes how hard the active explorer's facts read, from the fact card's easier/harder buttons.
+    func setActiveReadingLevel(_ level: ReadingLevel) {
+        guard let id = activeProfileId, let index = profiles.firstIndex(where: { $0.id == id }),
+              profiles[index].readingLevel != level else { return }
+        profiles[index].readingLevel = level
+        saveProfiles()
     }
 
     func deleteProfile(id: UUID) {

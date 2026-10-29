@@ -124,7 +124,7 @@ final class GameSession {
             contentProblem = nil
             phase = .fact(landing: landing, entry: entry, fact: fact, index: index)
             if settings.autoRead {
-                speak(fact.text)
+                speak(fact.text(at: readingLevel))
             } else {
                 stopSpeaking()
             }
@@ -134,8 +134,39 @@ final class GameSession {
     }
 
     func repeatFact() {
-        guard case .fact(_, _, let fact, _) = phase else { return }
-        speak(fact.text)
+        guard let factText else { return }
+        speak(factText)
+    }
+
+    // MARK: - Reading level
+
+    /// How hard the active explorer's facts read.
+    var readingLevel: ReadingLevel { profiles.activeReadingLevel }
+
+    /// The current fact's text at the explorer's reading level.
+    var factText: String? {
+        guard case .fact(_, _, let fact, _) = phase else { return nil }
+        return fact.text(at: readingLevel)
+    }
+
+    func readEasier() {
+        if let easier = readingLevel.easier { changeReadingLevel(to: easier) }
+    }
+
+    func readHarder() {
+        if let harder = readingLevel.harder { changeReadingLevel(to: harder) }
+    }
+
+    /// Saves the new level for this explorer (so the next fact matches) and rereads the fact at it.
+    func changeReadingLevel(to level: ReadingLevel) {
+        guard level != readingLevel else { return }
+        profiles.setActiveReadingLevel(level)
+        guard let factText else { return }
+        if settings.autoRead {
+            speak(factText)
+        } else {
+            stopSpeaking()
+        }
     }
 
     func spinAgain() {
@@ -190,7 +221,7 @@ final class GameSession {
     func makeQuiz() -> QuizSession {
         stopSpeaking()
         let questions = QuizBuilder.buildRound(from: profiles.activeProgress.masteredFacts, catalog: catalog,
-                                               facts: facts, using: &generator)
+                                               facts: facts, readingLevel: readingLevel, using: &generator)
         return QuizSession(
             questions: questions,
             speak: { [weak self] text in self?.speak(text) },

@@ -50,7 +50,7 @@ final class QuizSession: Identifiable {
         guard let question = current else { return }
         switch state {
         case .asking: speak(question.spokenQuestion)
-        case .answered: speak(question.fact.text)
+        case .answered: speak(question.text)
         default: break
         }
     }
@@ -64,7 +64,7 @@ final class QuizSession: Identifiable {
         let reveal = correct
             ? "Yes! It's \(question.answer.nameWithArticle)!"
             : "Good try! It's \(question.answer.nameWithArticle)."
-        speak("\(reveal) \(question.fact.text)")
+        speak("\(reveal) \(question.text)")
     }
 
     func next() {

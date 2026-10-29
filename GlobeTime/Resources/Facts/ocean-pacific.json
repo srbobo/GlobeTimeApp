@@ -4,30 +4,230 @@
   "level": "ocean",
   "parentId": null,
   "facts": [
-    { "topic": "geography", "text": "The Pacific is the biggest and deepest ocean on Earth. It covers about one third of the planet, more space than all of the world's land put together." },
-    { "topic": "geography", "text": "The deepest spot in any ocean is in the Pacific, in the Mariana Trench. It is almost seven miles down, so deep that Mount Everest could sink into it and still be more than a mile under water." },
-    { "topic": "geography", "text": "At its widest point, the Pacific stretches more than 12,000 miles from Asia to the Americas. That is almost halfway around the whole Earth." },
-    { "topic": "geography", "text": "The Pacific has about 25,000 islands, more than all the other oceans put together. Many of them are the tops of volcanoes that rise up from the sea floor." },
-    { "topic": "geography", "text": "The edges of the Pacific are called the Ring of Fire, because most of the world's volcanoes and earthquakes happen there. The ocean floor is slowly sliding under the land around it." },
-    { "topic": "animals", "text": "The blue whale, the biggest animal that has ever lived, swims in the Pacific. It can be 100 feet long, and its heart is about the size of a small car." },
-    { "topic": "animals", "text": "Sea otters live along the Pacific coasts of North America and Asia. They have the thickest fur of any animal, and they hold hands or wrap up in seaweed so they do not drift apart while they sleep." },
-    { "topic": "animals", "text": "Every year, humpback whales swim about 3,000 miles from the cold waters near Alaska to the warm seas around Hawaii, where their babies are born." },
-    { "topic": "animals", "text": "The giant Pacific octopus is the biggest octopus in the world. It has eight arms, three hearts and blue blood, and it can change color to hide against the rocks." },
-    { "topic": "animals", "text": "Leatherback sea turtles swim all the way across the Pacific, more than 6,000 miles from Indonesia to the coast of California, to find their favorite food, jellyfish." },
-    { "topic": "science", "text": "At the bottom of the Pacific, the water pushes down with the weight of about 50 jumbo jets. Scientists use special submarines with very thick walls to explore there." },
-    { "topic": "science", "text": "The island of Hawaii has a volcano called Mauna Kea. Measured from its base on the sea floor to its top, it is taller than Mount Everest, more than 33,000 feet in all." },
-    { "topic": "history", "text": "About 500 years ago, an explorer named Ferdinand Magellan sailed into this ocean and found it so calm that he named it Pacific, which means peaceful." },
-    { "topic": "history", "text": "Long before compasses, Polynesian sailors found their way across the Pacific by watching the stars, the shape of the waves and the flight of seabirds. They reached islands thousands of miles apart." },
-    { "topic": "fun", "text": "An imaginary line called the International Date Line runs through the middle of the Pacific. Cross it going west and it is suddenly tomorrow, but cross it going east and it is yesterday!" },
-    { "topic": "fun", "text": "A spot in the South Pacific called Point Nemo is farther from land than anywhere else on Earth. Sometimes the closest people are astronauts flying overhead in the space station." },
-    { "topic": "people", "text": "In 1960, two brave explorers, Jacques Piccard and Don Walsh, rode a tiny submarine called Trieste almost seven miles down to the bottom of the Mariana Trench, the first people ever to go there." },
-    { "topic": "landmarks", "text": "The Great Barrier Reef, in the Pacific off Australia, is the biggest structure ever built by living things. Tiny animals called corals made it, and it is longer than the whole coast of California." },
-    { "topic": "culture", "text": "Pacific islanders have paddled canoes with a float on one side, called outriggers, for thousands of years. In Hawaii, dancers tell stories with their hands in a dance called the hula." },
-    { "topic": "food", "text": "More fish are caught in the Pacific than in any other ocean. Tuna and salmon from its waters end up on dinner plates all over the world, and in Japan they are often eaten raw as sushi." },
-    { "topic": "language", "text": "In Hawaiian, Maori, Samoan and other Pacific island languages, the word for the ocean is moana. Many Pacific peoples share words because their ancestors sailed from the same islands long ago." },
-    { "topic": "population", "text": "Hundreds of millions of people live along the shores of the Pacific, in giant cities like Tokyo, Shanghai, Los Angeles and Sydney." },
-    { "topic": "sports", "text": "Surfing was born in the Pacific, in Hawaii and other Polynesian islands. Some of the biggest waves in the world roll onto Hawaii's beaches in winter, taller than a three-story house." },
-    { "topic": "music", "text": "Humpback whales in the Pacific sing long, haunting songs that can last for 20 minutes. All the males in one area sing the same song, and it slowly changes from year to year." },
-    { "topic": "government", "text": "Many small island countries, like Palau, Fiji and Kiribati, sit in the Pacific. Palau made its waters a safe home for sharks, one of the first places in the world to do so." }
+    {
+      "topic": "geography",
+      "text": "The Pacific is the biggest and deepest ocean on Earth. It covers about one third of the planet, more space than all of the world's land put together.",
+      "levels": {
+        "starter": "The Pacific is the biggest ocean. It is bigger than all the land!",
+        "early": "The Pacific is the biggest and deepest ocean. It covers more space than all the land on Earth!",
+        "growing": "The Pacific is the biggest and deepest ocean on Earth. It covers about one third of the planet, more than all the land put together!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The deepest spot in any ocean is in the Pacific, in the Mariana Trench. It is almost seven miles down, so deep that Mount Everest could sink into it and still be more than a mile under water.",
+      "levels": {
+        "starter": "The Pacific has a very deep spot. Mount Everest could fit inside it!",
+        "early": "The Mariana Trench has the deepest spot in any ocean. It is almost seven miles down! Mount Everest could fit inside it.",
+        "growing": "The Pacific's Mariana Trench has the deepest spot in any ocean, almost seven miles down. Mount Everest could sink into it and still be more than a mile under water!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "At its widest point, the Pacific stretches more than 12,000 miles from Asia to the Americas. That is almost halfway around the whole Earth.",
+      "levels": {
+        "starter": "The Pacific is very, very wide. It goes almost halfway around the world!",
+        "early": "At its widest, the Pacific is over 12,000 miles across. That is almost halfway around the Earth!",
+        "growing": "At its widest, the Pacific stretches more than 12,000 miles from Asia to the Americas. That is almost halfway around the whole Earth!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Pacific has about 25,000 islands, more than all the other oceans put together. Many of them are the tops of volcanoes that rise up from the sea floor.",
+      "levels": {
+        "starter": "The Pacific has so many islands! Many are the tops of volcanoes.",
+        "early": "The Pacific has about 25,000 islands! That is more than all the other oceans. Many are the tops of volcanoes.",
+        "growing": "The Pacific has about 25,000 islands, more than all the other oceans put together. Many are the tops of volcanoes that rise up from the sea floor."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The edges of the Pacific are called the Ring of Fire, because most of the world's volcanoes and earthquakes happen there. The ocean floor is slowly sliding under the land around it.",
+      "levels": {
+        "starter": "The Pacific has a Ring of Fire! Lots of volcanoes are there.",
+        "early": "The Pacific's edges are called the Ring of Fire. Most of the world's volcanoes and earthquakes happen there!",
+        "growing": "The edges of the Pacific are called the Ring of Fire. Most of the world's volcanoes and earthquakes happen there. The ocean floor is slowly sliding under the land around it."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The blue whale, the biggest animal that has ever lived, swims in the Pacific. It can be 100 feet long, and its heart is about the size of a small car.",
+      "levels": {
+        "starter": "The blue whale swims in the Pacific. It is the biggest animal ever!",
+        "early": "The blue whale is the biggest animal that ever lived. Its heart is about the size of a small car!",
+        "growing": "The blue whale, the biggest animal that has ever lived, swims in the Pacific. It can be 100 feet long! Its heart is about the size of a small car."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Sea otters live along the Pacific coasts of North America and Asia. They have the thickest fur of any animal, and they hold hands or wrap up in seaweed so they do not drift apart while they sleep.",
+      "levels": {
+        "starter": "Sea otters hold hands when they sleep. That way they stay together!",
+        "early": "Sea otters have the thickest fur of any animal. When they sleep, they hold hands so they stay together!",
+        "growing": "Sea otters live along Pacific coasts and have the thickest fur of any animal. When they sleep, they hold hands or wrap up in seaweed. That keeps them from drifting apart!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Every year, humpback whales swim about 3,000 miles from the cold waters near Alaska to the warm seas around Hawaii, where their babies are born.",
+      "levels": {
+        "starter": "Humpback whales swim far to warm seas. Their babies are born there!",
+        "early": "Every year, humpback whales swim about 3,000 miles. They go from cold Alaska to warm Hawaii. Their babies are born there!",
+        "growing": "Each year, humpback whales leave the cold waters near Alaska. They swim about 3,000 miles to warm seas around Hawaii, where their babies are born!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The giant Pacific octopus is the biggest octopus in the world. It has eight arms, three hearts and blue blood, and it can change color to hide against the rocks.",
+      "levels": {
+        "starter": "The giant Pacific octopus has three hearts! It can change color to hide.",
+        "early": "The biggest octopus is the giant Pacific octopus. It has three hearts and blue blood! It can change color to hide.",
+        "growing": "The giant Pacific octopus is the biggest octopus in the world. It has eight arms, three hearts, and blue blood. It can change color to hide against the rocks!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Leatherback sea turtles swim all the way across the Pacific, more than 6,000 miles from Indonesia to the coast of California, to find their favorite food, jellyfish.",
+      "levels": {
+        "starter": "Some sea turtles swim across the Pacific! They love to eat jellyfish.",
+        "early": "Leatherback sea turtles swim across the whole Pacific! They swim more than 6,000 miles to find jellyfish.",
+        "growing": "Leatherback sea turtles swim across the whole Pacific to find jellyfish, their favorite food. They travel more than 6,000 miles, from Indonesia to the coast of California!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "At the bottom of the Pacific, the water pushes down with the weight of about 50 jumbo jets. Scientists use special submarines with very thick walls to explore there.",
+      "levels": {
+        "starter": "Deep down, the water pushes very hard. Subs need thick walls to go there!",
+        "early": "At the bottom of the Pacific, the water pushes hard. The push is like 50 jumbo jets!",
+        "growing": "At the bottom of the Pacific, the water presses down hard. It is like the weight of about 50 jumbo jets! Scientists explore there in special submarines with very thick walls."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The island of Hawaii has a volcano called Mauna Kea. Measured from its base on the sea floor to its top, it is taller than Mount Everest, more than 33,000 feet in all.",
+      "levels": {
+        "starter": "Mauna Kea starts on the sea floor. In all, it is taller than Everest!",
+        "early": "Mauna Kea is a volcano in Hawaii. Its base is on the sea floor. From there, it is taller than Mount Everest!",
+        "growing": "Mauna Kea is a volcano in Hawaii. Measured from its base on the sea floor, it is taller than Mount Everest! It is more than 33,000 feet in all."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "About 500 years ago, an explorer named Ferdinand Magellan sailed into this ocean and found it so calm that he named it Pacific, which means peaceful.",
+      "levels": {
+        "starter": "The water was calm. So a sailor named it Pacific. It means peaceful!",
+        "early": "Long ago, Ferdinand Magellan sailed into this ocean. It was so calm that he named it Pacific. That means peaceful!",
+        "growing": "About 500 years ago, an explorer named Ferdinand Magellan sailed into this ocean. He found it so calm that he named it Pacific, which means peaceful."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long before compasses, Polynesian sailors found their way across the Pacific by watching the stars, the shape of the waves and the flight of seabirds. They reached islands thousands of miles apart.",
+      "levels": {
+        "starter": "Polynesian sailors found their way by stars! They sailed to far islands.",
+        "early": "Polynesian sailors had no compasses. They found their way by watching stars, waves, and birds! They reached islands far apart.",
+        "growing": "Long before compasses, Polynesian sailors found their way by watching stars, waves, and seabirds. They reached islands thousands of miles apart across the Pacific!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "An imaginary line called the International Date Line runs through the middle of the Pacific. Cross it going west and it is suddenly tomorrow, but cross it going east and it is yesterday!",
+      "levels": {
+        "starter": "A pretend line runs across the Pacific. Cross it and the day changes!",
+        "early": "An imaginary line runs through the Pacific. Cross it going west, and it is suddenly tomorrow! Go east, and it is yesterday!",
+        "growing": "An imaginary line called the International Date Line runs through the middle of the Pacific. Cross it going west and it is suddenly tomorrow, but going east it is yesterday!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "A spot in the South Pacific called Point Nemo is farther from land than anywhere else on Earth. Sometimes the closest people are astronauts flying overhead in the space station.",
+      "levels": {
+        "starter": "Point Nemo is very far from land. Sometimes the closest people are in space!",
+        "early": "No spot is farther from land than Point Nemo. Sometimes the closest people are astronauts in space!",
+        "growing": "Point Nemo, in the South Pacific, is farther from land than anywhere else on Earth. Sometimes the closest people are astronauts flying overhead in the space station!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "In 1960, two brave explorers, Jacques Piccard and Don Walsh, rode a tiny submarine called Trieste almost seven miles down to the bottom of the Mariana Trench, the first people ever to go there.",
+      "levels": {
+        "starter": "Two brave explorers rode a tiny sub. They were first to reach the bottom!",
+        "early": "Two explorers rode a tiny sub called Trieste. They went almost seven miles down! No one had been there before.",
+        "growing": "In 1960, Jacques Piccard and Don Walsh rode a tiny submarine called Trieste. They went almost seven miles down, to the bottom of the Mariana Trench! No one had been there before."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Great Barrier Reef, in the Pacific off Australia, is the biggest structure ever built by living things. Tiny animals called corals made it, and it is longer than the whole coast of California.",
+      "levels": {
+        "starter": "Tiny animals built the Great Barrier Reef. It is very, very long!",
+        "early": "Tiny animals called corals made the Great Barrier Reef. It is longer than the coast of California!",
+        "growing": "The Great Barrier Reef, off Australia, is the biggest structure ever built by living things. Tiny animals called corals made it, and it is longer than California's whole coast!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Pacific islanders have paddled canoes with a float on one side, called outriggers, for thousands of years. In Hawaii, dancers tell stories with their hands in a dance called the hula.",
+      "levels": {
+        "starter": "In Hawaii, people dance the hula. Their hands tell stories!",
+        "early": "Pacific islanders paddle canoes with a float on one side. In Hawaii, hula dancers tell stories with their hands!",
+        "growing": "Pacific islanders have paddled outrigger canoes for thousands of years. These canoes have a float on one side. In Hawaii, hula dancers tell stories with their hands!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "More fish are caught in the Pacific than in any other ocean. Tuna and salmon from its waters end up on dinner plates all over the world, and in Japan they are often eaten raw as sushi.",
+      "levels": {
+        "starter": "The Pacific gives us lots of fish. In Japan, people eat some raw!",
+        "early": "No ocean gives more fish than the Pacific! In Japan, its fish are often eaten raw as sushi.",
+        "growing": "More fish are caught in the Pacific than in any other ocean. Its tuna and salmon end up on plates around the world. In Japan, they are often eaten raw as sushi!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "In Hawaiian, Maori, Samoan and other Pacific island languages, the word for the ocean is moana. Many Pacific peoples share words because their ancestors sailed from the same islands long ago.",
+      "levels": {
+        "starter": "Moana means ocean in many island languages. People there share some words!",
+        "early": "In Hawaiian and Samoan, the word for ocean is moana. Their ancestors sailed from the same islands long ago.",
+        "growing": "In Hawaiian, Maori, Samoan, and other Pacific island languages, the word for ocean is moana. Many Pacific peoples share words because their ancestors sailed from the same islands long ago."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Hundreds of millions of people live along the shores of the Pacific, in giant cities like Tokyo, Shanghai, Los Angeles and Sydney.",
+      "levels": {
+        "starter": "So many people live by the Pacific! Tokyo is one big city there.",
+        "early": "Hundreds of millions of people live by the Pacific. Big cities like Tokyo and Sydney are on its shores!",
+        "growing": "Hundreds of millions of people live along the shores of the Pacific. Giant cities like Tokyo, Shanghai, Los Angeles, and Sydney sit on its shores."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Surfing was born in the Pacific, in Hawaii and other Polynesian islands. Some of the biggest waves in the world roll onto Hawaii's beaches in winter, taller than a three-story house.",
+      "levels": {
+        "starter": "Surfing began in Hawaii. Some waves are taller than a house!",
+        "early": "Surfing began in Hawaii and other Pacific islands. In winter, some waves are taller than a three-story house!",
+        "growing": "Surfing was born in the Pacific, in Hawaii and other Polynesian islands. In winter, some of the world's biggest waves roll onto Hawaii's beaches. Some are taller than a three-story house!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Humpback whales in the Pacific sing long, haunting songs that can last for 20 minutes. All the males in one area sing the same song, and it slowly changes from year to year.",
+      "levels": {
+        "starter": "Humpback whales sing long songs. Boy whales nearby sing the same one!",
+        "early": "Humpback whales sing songs that can last 20 minutes! All the males in one area sing the same song.",
+        "growing": "Humpback whales in the Pacific sing long, haunting songs that can last 20 minutes. All the males in one area sing the same song. It slowly changes over the years!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Many small island countries, like Palau, Fiji and Kiribati, sit in the Pacific. Palau made its waters a safe home for sharks, one of the first places in the world to do so.",
+      "levels": {
+        "starter": "Palau is a small island country. Sharks are safe in its waters!",
+        "early": "Palau, Fiji, and Kiribati are small Pacific island countries. Palau made its waters safe for sharks!",
+        "growing": "Many small island countries, like Palau, Fiji, and Kiribati, sit in the Pacific. Palau made its waters a safe home for sharks. It was one of the first places to do that!"
+      }
+    }
   ]
 }

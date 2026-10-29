@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-civ",
   "facts": [
-    { "topic": "geography", "text": "Abidjan sits on the southern coast of Ivory Coast, wrapped around a big, calm lagoon called the Ébrié Lagoon, just a short way from the Atlantic Ocean." },
-    { "topic": "geography", "text": "The city is split into pieces by the lagoon, so people in Abidjan cross long bridges or ride water buses to get from one neighborhood to another." },
-    { "topic": "population", "text": "More than 5 million people live in Abidjan, making it one of the biggest cities in all of West Africa." },
-    { "topic": "government", "text": "Yamoussoukro is the official capital of Ivory Coast, but Abidjan is where most of the country's government offices, banks, and embassies are found." },
-    { "topic": "landmarks", "text": "Saint Paul's Cathedral in Abidjan has a giant tower shaped like a person, with cables sweeping down from it like a cloak to the roof of the church." },
-    { "topic": "landmarks", "text": "The Plateau is Abidjan's downtown, full of tall glass skyscrapers, and some people call it the little Manhattan of West Africa." },
-    { "topic": "landmarks", "text": "Right inside the busy city of Abidjan is Banco National Park, a patch of thick rainforest where you can walk under giant trees and spot monkeys." },
-    { "topic": "language", "text": "French is the official language in Abidjan, but you will also hear Dioula and many other African languages in the markets." },
-    { "topic": "language", "text": "Young people in Abidjan invented a playful street language called Nouchi, which mixes French with words from local languages." },
-    { "topic": "food", "text": "A favorite street breakfast in Abidjan is garba, a bowl of fluffy cassava called attiéké topped with crispy fried tuna and hot peppers." },
-    { "topic": "food", "text": "Alloco, slices of ripe plantain fried until golden and sweet, is a snack kids in Abidjan love to buy from sidewalk stands." },
-    { "topic": "food", "text": "Cocoa beans from the farms of Ivory Coast pass through Abidjan's busy port, so the chocolate in your kitchen may have sailed from here." },
-    { "topic": "religion", "text": "Abidjan has both Christians and Muslims, and on Fridays and Sundays you can hear calls to prayer and church choirs across the city." },
-    { "topic": "religion", "text": "The Plateau Mosque stands not far from the cathedral in Abidjan, and people of different faiths live and work side by side as neighbors." },
-    { "topic": "culture", "text": "Women in Abidjan dress in bright, patterned cloth called pagne, and tailors sew fancy new outfits for weddings and holidays." },
-    { "topic": "culture", "text": "Masks and carved wood are a big part of life in Ivory Coast, and Abidjan's markets are packed with masks, drums, and colorful fabric." },
-    { "topic": "history", "text": "Abidjan started as a small fishing village. It grew into a giant city after a railroad was built there a little more than a hundred years ago." },
-    { "topic": "history", "text": "In the 1950s, workers dug a channel called the Vridi Canal to connect the lagoon to the ocean, and Abidjan became one of Africa's busiest ports." },
-    { "topic": "music", "text": "Two kinds of dance music, zouglou and coupé-décalé, got their start with young people in Abidjan and spread across Africa." },
-    { "topic": "music", "text": "The band Magic System from Abidjan sings happy songs that get crowds dancing from Ivory Coast all the way to France." },
-    { "topic": "sports", "text": "Soccer is king in Abidjan, and the famous striker Didier Drogba was born in the city before he became a star in Europe." },
-    { "topic": "animals", "text": "Herons, egrets, and other long-legged water birds fish along the edges of the Ébrié Lagoon, right next to Abidjan's busy streets." },
-    { "topic": "fun", "text": "Abidjan is sometimes called the Pearl of the Lagoons because the water sparkles between its neighborhoods." },
-    { "topic": "people", "text": "Marguerite Abouet grew up in Abidjan's Yopougon neighborhood and wrote a popular comic book series about a girl named Aya who lives there." },
-    { "topic": "holidays", "text": "On August 7, Ivory Coast's Independence Day, families in Abidjan watch parades, wave orange, white, and green flags, and enjoy big meals together." }
+    {
+      "topic": "geography",
+      "text": "Abidjan sits on the southern coast of Ivory Coast, wrapped around a big, calm lagoon called the Ébrié Lagoon, just a short way from the Atlantic Ocean.",
+      "levels": {
+        "starter": "Abidjan is near the sea. A big calm lagoon wraps around it!",
+        "early": "Abidjan is on the coast of Ivory Coast. It wraps around a big, calm lagoon.",
+        "growing": "Abidjan sits on the southern coast of Ivory Coast. It wraps around the big, calm Ébrié Lagoon, close to the Atlantic Ocean."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The city is split into pieces by the lagoon, so people in Abidjan cross long bridges or ride water buses to get from one neighborhood to another.",
+      "levels": {
+        "starter": "Water splits Abidjan into parts. People ride buses on the water!",
+        "early": "The lagoon splits Abidjan into parts. People cross long bridges or ride water buses.",
+        "growing": "The lagoon splits Abidjan into pieces. To visit other neighborhoods, people cross long bridges or ride water buses."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 5 million people live in Abidjan, making it one of the biggest cities in all of West Africa.",
+      "levels": {
+        "starter": "Lots of people live in Abidjan. It is a very big city!",
+        "early": "More than 5 million people live in Abidjan. That is a lot!",
+        "growing": "More than 5 million people live in Abidjan. It is one of the biggest cities in all of West Africa."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Yamoussoukro is the official capital of Ivory Coast, but Abidjan is where most of the country's government offices, banks, and embassies are found.",
+      "levels": {
+        "starter": "Abidjan is not the capital. Most offices and banks are here!",
+        "early": "Yamoussoukro is the capital of Ivory Coast. But most government offices and banks are in Abidjan.",
+        "growing": "Yamoussoukro is the official capital of Ivory Coast. But most of the country's government offices, banks, and embassies are in Abidjan."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Saint Paul's Cathedral in Abidjan has a giant tower shaped like a person, with cables sweeping down from it like a cloak to the roof of the church.",
+      "levels": {
+        "starter": "An Abidjan church has a big tower. It looks like a person!",
+        "early": "Saint Paul's Cathedral is in Abidjan. Its giant tower is shaped like a person!",
+        "growing": "Saint Paul's Cathedral in Abidjan has a giant tower shaped like a person. Cables sweep down from it like a cloak!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Plateau is Abidjan's downtown, full of tall glass skyscrapers, and some people call it the little Manhattan of West Africa.",
+      "levels": {
+        "starter": "The Plateau is in Abidjan. It has lots of tall glass towers!",
+        "early": "The Plateau is downtown Abidjan. It has tall glass skyscrapers. Some call it little Manhattan!",
+        "growing": "The Plateau is Abidjan's downtown, full of tall glass skyscrapers. Some people call it the little Manhattan of West Africa."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Right inside the busy city of Abidjan is Banco National Park, a patch of thick rainforest where you can walk under giant trees and spot monkeys.",
+      "levels": {
+        "starter": "A thick forest is right in Abidjan. You can see monkeys!",
+        "early": "Banco National Park is a rainforest inside Abidjan. You can walk under giant trees and spot monkeys!",
+        "growing": "Right inside busy Abidjan is Banco National Park, a patch of thick rainforest. You can walk under giant trees and spot monkeys!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "French is the official language in Abidjan, but you will also hear Dioula and many other African languages in the markets.",
+      "levels": {
+        "starter": "People in Abidjan speak French. They speak many other languages too!",
+        "early": "French is the official language in Abidjan. In the markets, you can also hear Dioula!",
+        "growing": "French is the official language in Abidjan. But in the markets, you will also hear Dioula and many other African languages."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Young people in Abidjan invented a playful street language called Nouchi, which mixes French with words from local languages.",
+      "levels": {
+        "starter": "Young people in Abidjan made up Nouchi. It is a fun way to talk!",
+        "early": "Young people in Abidjan made up Nouchi. It is a fun street language. It mixes French with local words!",
+        "growing": "Young people in Abidjan invented a playful street language called Nouchi. It mixes French with words from local languages."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite street breakfast in Abidjan is garba, a bowl of fluffy cassava called attiéké topped with crispy fried tuna and hot peppers.",
+      "levels": {
+        "starter": "People in Abidjan eat garba for breakfast. It has fish on top!",
+        "early": "Garba is a favorite breakfast in Abidjan. It is fluffy cassava with fried tuna and hot peppers!",
+        "growing": "Garba is a favorite street breakfast in Abidjan. It is fluffy cassava, called attiéké, topped with fried tuna and hot peppers."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Alloco, slices of ripe plantain fried until golden and sweet, is a snack kids in Abidjan love to buy from sidewalk stands.",
+      "levels": {
+        "starter": "Kids in Abidjan love alloco. It is sweet fried plantain!",
+        "early": "Alloco is ripe plantain fried until golden and sweet. Kids in Abidjan buy it at sidewalk stands.",
+        "growing": "Alloco is slices of ripe plantain fried until golden and sweet. Kids in Abidjan love to buy it from sidewalk stands."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Cocoa beans from the farms of Ivory Coast pass through Abidjan's busy port, so the chocolate in your kitchen may have sailed from here.",
+      "levels": {
+        "starter": "Cocoa beans go on ships in Abidjan. Your chocolate may come from here!",
+        "early": "Cocoa beans from Ivory Coast farms go through Abidjan's port. Your chocolate may have sailed from here!",
+        "growing": "Cocoa beans from Ivory Coast's farms pass through Abidjan's busy port. The chocolate in your kitchen may have sailed from here!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Abidjan has both Christians and Muslims, and on Fridays and Sundays you can hear calls to prayer and church choirs across the city.",
+      "levels": {
+        "starter": "Christians and Muslims live in Abidjan. You can hear prayers and songs!",
+        "early": "Abidjan has both Christians and Muslims. You can hear calls to prayer and church choirs.",
+        "growing": "Abidjan has both Christians and Muslims. On Fridays and Sundays, you can hear calls to prayer and church choirs."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "The Plateau Mosque stands not far from the cathedral in Abidjan, and people of different faiths live and work side by side as neighbors.",
+      "levels": {
+        "starter": "A mosque stands near a big church. People live side by side.",
+        "early": "In Abidjan, the Plateau Mosque is near the cathedral. People of different faiths live side by side.",
+        "growing": "The Plateau Mosque stands not far from the cathedral in Abidjan. People of different faiths live and work side by side as neighbors."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Women in Abidjan dress in bright, patterned cloth called pagne, and tailors sew fancy new outfits for weddings and holidays.",
+      "levels": {
+        "starter": "Women in Abidjan wear bright cloth. It is called pagne.",
+        "early": "Women in Abidjan wear bright cloth called pagne. Tailors sew fancy outfits for weddings and holidays.",
+        "growing": "Women in Abidjan dress in bright, patterned cloth called pagne. Tailors sew fancy new outfits for weddings and holidays."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Masks and carved wood are a big part of life in Ivory Coast, and Abidjan's markets are packed with masks, drums, and colorful fabric.",
+      "levels": {
+        "starter": "Abidjan markets have lots of masks. They have drums too!",
+        "early": "Masks and carved wood matter a lot in Ivory Coast. Abidjan's markets are full of masks, drums, and cloth!",
+        "growing": "Masks and carved wood are a big part of life in Ivory Coast. Abidjan's markets are packed with masks, drums, and colorful fabric."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Abidjan started as a small fishing village. It grew into a giant city after a railroad was built there a little more than a hundred years ago.",
+      "levels": {
+        "starter": "Abidjan was once a small fishing village. Now it is a giant city!",
+        "early": "Abidjan was once a small fishing village. Then a railroad was built. It grew into a giant city!",
+        "growing": "Abidjan started as a small fishing village. It grew into a giant city after a railroad was built, over 100 years ago."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In the 1950s, workers dug a channel called the Vridi Canal to connect the lagoon to the ocean, and Abidjan became one of Africa's busiest ports.",
+      "levels": {
+        "starter": "Workers dug a canal to the sea. Then lots of ships came!",
+        "early": "Workers dug the Vridi Canal. It joined the lagoon to the ocean. Abidjan became a busy port!",
+        "growing": "In the 1950s, workers dug the Vridi Canal to connect the lagoon to the ocean. Abidjan became one of Africa's busiest ports!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Two kinds of dance music, zouglou and coupé-décalé, got their start with young people in Abidjan and spread across Africa.",
+      "levels": {
+        "starter": "New dance music began in Abidjan. It spread all over Africa!",
+        "early": "Zouglou and coupé-décalé are kinds of dance music. Young people in Abidjan started them. They spread across Africa!",
+        "growing": "Zouglou and coupé-décalé are two kinds of dance music from Abidjan. Young people there started them, and they spread across Africa."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The band Magic System from Abidjan sings happy songs that get crowds dancing from Ivory Coast all the way to France.",
+      "levels": {
+        "starter": "Magic System is a band from Abidjan. Their happy songs make people dance!",
+        "early": "Magic System is a band from Abidjan. People dance to their happy songs, even in France!",
+        "growing": "The band Magic System from Abidjan sings happy songs. They get crowds dancing from Ivory Coast all the way to France!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is king in Abidjan, and the famous striker Didier Drogba was born in the city before he became a star in Europe.",
+      "levels": {
+        "starter": "People in Abidjan love soccer. A big soccer star was born here!",
+        "early": "Soccer is king in Abidjan. Didier Drogba was born there. He became a soccer star in Europe!",
+        "growing": "Soccer is king in Abidjan. The famous striker Didier Drogba was born here, then became a star in Europe."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Herons, egrets, and other long-legged water birds fish along the edges of the Ébrié Lagoon, right next to Abidjan's busy streets.",
+      "levels": {
+        "starter": "Long-legged birds fish in the lagoon. The busy city is right there!",
+        "early": "Herons and egrets fish along the Ébrié Lagoon. Busy Abidjan streets are right next to them!",
+        "growing": "Herons, egrets, and other long-legged water birds fish along the Ébrié Lagoon. This is right next to Abidjan's busy streets!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Abidjan is sometimes called the Pearl of the Lagoons because the water sparkles between its neighborhoods.",
+      "levels": {
+        "starter": "Abidjan has a fun nickname. It is the Pearl of the Lagoons!",
+        "early": "Abidjan is sometimes called the Pearl of the Lagoons. The water sparkles between its neighborhoods!",
+        "growing": "Abidjan is sometimes called the Pearl of the Lagoons. That is because the water sparkles between its neighborhoods."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Marguerite Abouet grew up in Abidjan's Yopougon neighborhood and wrote a popular comic book series about a girl named Aya who lives there.",
+      "levels": {
+        "starter": "Aya is a comic book girl. She lives in Abidjan!",
+        "early": "Marguerite Abouet grew up in Abidjan. Her comic books tell about Aya, a girl from Abidjan.",
+        "growing": "Marguerite Abouet grew up in Abidjan's Yopougon neighborhood. She wrote a popular comic book series about Aya, a girl who lives there."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On August 7, Ivory Coast's Independence Day, families in Abidjan watch parades, wave orange, white, and green flags, and enjoy big meals together.",
+      "levels": {
+        "starter": "On Independence Day, families watch parades. They wave flags and eat big meals!",
+        "early": "On August 7, Ivory Coast has Independence Day. Families in Abidjan watch parades and wave flags. They enjoy big meals!",
+        "growing": "August 7 is Independence Day in Ivory Coast. Families in Abidjan watch parades, wave orange, white, and green flags, and share big meals."
+      }
+    }
   ]
 }

@@ -55,6 +55,18 @@ final class QuizBuilderTests: XCTestCase {
         })
     }
 
+    func testQuestionsUseTheExplorersReadingLevel() throws {
+        var generator = SeededRandomNumberGenerator(seed: 1)
+        let refs = (0..<6).map { FactRef(placeId: "country-fra", index: $0) }
+        let facts = StaticFactRepository(places: [makePlace(id: "country-fra", name: "France", leveled: true)])
+        let round = QuizBuilder.buildRound(from: refs, catalog: catalog, facts: facts, readingLevel: .starter, using: &generator)
+        let question = try XCTUnwrap(round.first)
+        XCTAssertEqual(question.readingLevel, .starter)
+        XCTAssertEqual(question.text, question.fact.text(at: .starter))
+        XCTAssertTrue(question.text.hasPrefix("Starter"))
+        XCTAssertEqual(question.masked.display, question.text.replacingOccurrences(of: "France", with: "???"))
+    }
+
     func testBuildsThreeChoiceQuestionsWithTheRightAnswer() {
         var generator = SeededRandomNumberGenerator(seed: 1)
         let refs = (0..<6).map { FactRef(placeId: "country-fra", index: $0) }

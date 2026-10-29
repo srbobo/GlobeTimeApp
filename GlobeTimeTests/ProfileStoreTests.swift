@@ -66,6 +66,24 @@ final class ProfileStoreTests: XCTestCase {
         XCTAssertFalse(profiles.updateProfile(id: UUID(), name: "Nobody", avatar: .girl))
     }
 
+    func testReadingLevelsAreSavedPerExplorer() throws {
+        let store = InMemoryStore()
+        let profiles = ProfileStore(store: store)
+        XCTAssertEqual(profiles.activeReadingLevel, .storyteller, "nobody signed in")
+        let ava = try XCTUnwrap(profiles.createProfile(name: "Ava", avatar: .girl, readingLevel: .starter))
+        let leo = try XCTUnwrap(profiles.createProfile(name: "Leo", avatar: .boy))
+        XCTAssertEqual(leo.readingLevel, .storyteller)
+        profiles.setActiveReadingLevel(.early)
+        XCTAssertTrue(profiles.updateProfile(id: ava.id, name: "Ava", avatar: .girl, readingLevel: .growing))
+        XCTAssertTrue(profiles.updateProfile(id: ava.id, name: "Ava", avatar: .girl), "no level keeps the saved one")
+
+        let reloaded = ProfileStore(store: store)
+        XCTAssertEqual(reloaded.profiles.map(\.readingLevel), [.growing, .early])
+        reloaded.signOut()
+        reloaded.setActiveReadingLevel(.starter)
+        XCTAssertEqual(reloaded.profiles.map(\.readingLevel), [.growing, .early], "needs someone signed in")
+    }
+
     func testDeletingAnExplorerRemovesTheirProgress() throws {
         let store = InMemoryStore()
         let profiles = ProfileStore(store: store)
