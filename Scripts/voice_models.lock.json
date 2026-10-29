@@ -1,0 +1,277 @@
+{
+ "comment": "Pinned Chatterbox Nano + Perth watermark Core ML files. Regenerate only when deliberately upgrading.",
+ "repos": [
+  {
+   "repo": "iliasaz/chatterbox-nano-coreml",
+   "revision": "3fb8f1a29cf456d82268b81c71b9b0fd54658542",
+   "license": "MIT",
+   "files": [
+    {
+     "path": "CAMPPlus.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+     "size": 724677,
+     "sha256": "7a780675cd51ace4ccf8635946541a7c5756375a3d792b1e5c09b5ed30e30753",
+     "gitOid": null
+    },
+    {
+     "path": "CAMPPlus.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+     "size": 29448640,
+     "sha256": "fecdf6f7211b0b32e5cbf4fed7b21df92b4721313e4ed319f2c7da154a050034",
+     "gitOid": null
+    },
+    {
+     "path": "CAMPPlus.mlpackage/Manifest.json",
+     "size": 617,
+     "sha256": null,
+     "gitOid": "d863b155e094dc07f84fc90cd9d37e50f18d5442"
+    },
+    {
+     "path": "MatchaMel.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+     "size": 6380,
+     "sha256": "6179a6d31bd95cc442cd65352a68bbc4eaf78501c27dab45dd982bb7159ec21d",
+     "gitOid": null
+    },
+    {
+     "path": "MatchaMel.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+     "size": 7534496,
+     "sha256": "7c512a87b3d60afd1ec772cc45a6e569d0ad338244745d9c1fc70bce05a2ea05",
+     "gitOid": null
+    },
+    {
+     "path": "MatchaMel.mlpackage/Manifest.json",
+     "size": 617,
+     "sha256": null,
+     "gitOid": "ac0620d9a65858ae7e6ca51ad9f9d5b88c4b1dfd"
+    },
+    {
+     "path": "S3CFM.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+     "size": 721085,
+     "sha256": "3f1a9384fdd0b7b5fbcf4575ab75af44a10f3032891684d99e10ef2e8a56083c",
+     "gitOid": null
+    },
+    {
+     "path": "S3CFM.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+     "size": 146892256,
+     "sha256": "2a72532fb156146047009691be34aa22dd8fc62216fa96707f408db5a1d10dcc",
+     "gitOid": null
+    },
+    {
+     "path": "S3CFM.mlpackage/Manifest.json",
+     "size": 617,
+     "sha256": null,
+     "gitOid": "bf804dcd3891c1ebdd130d72cea2b979287df11c"
+    },
+    {
+     "path": "S3Encoder.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+     "size": 276050,
+     "sha256": "a5c31ad671dcfc899d1634c886d2d48688c948b11e2e397d9c1d05e7ee757c07",
+     "gitOid": null
+    },
+    {
+     "path": "S3Encoder.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+     "size": 92716448,
+     "sha256": "bc7295f1cbf151a39f8d8310410175f7e3451bbd67d2c83845ed0348f4973cb7",
+     "gitOid": null
+    },
+    {
+     "path": "S3Encoder.mlpackage/Manifest.json",
+     "size": 617,
+     "sha256": null,
+     "gitOid": "552053782cb1b8bc3bd9b48a8f22256f4e649819"
+    },
+    {
+     "path": "S3Tokenizer.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+     "size": 109472,
+     "sha256": "8e02f01bdebbb6d8bbf8ad224b6839f9aad9c9ae0f3dcc205c8bf679da2d095e",
+     "gitOid": null
+    },
+    {
+     "path": "S3Tokenizer.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+     "size": 130324928,
+     "sha256": "3c80a10d8e75f79cc5e500c5e07c50db43e4ac27a60925d98130a882579713da",
+     "gitOid": null
+    },
+    {
+     "path": "S3Tokenizer.mlpackage/Manifest.json",
+     "size": 617,
+     "sha256": null,
+     "gitOid": "3d8368b45838d5410777471cbc9bb744ae5b1c3a"
+    },
+    {
+     "path": "S3Vocoder.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+     "size": 216487,
+     "sha256": "90868bf37d0b0651deb1f05cde60bb06a6760d348e93faef460c3efebfb3155f",
+     "gitOid": null
+    },
+    {
+     "path": "S3Vocoder.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+     "size": 35114624,
+     "sha256": "e2b1127d2dcd3a4a4a162d6b379ae353ee36ad8d9bf15ad1d947a22aa94ef06d",
+     "gitOid": null
+    },
+    {
+     "path": "S3Vocoder.mlpackage/Manifest.json",
+     "size": 617,
+     "sha256": null,
+     "gitOid": "89abad81a1c25299e6ba345aaf0e8c2a0121888b"
+    },
+    {
+     "path": "T3LM.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+     "size": 352117,
+     "sha256": "347c926ff65590ee1dd729675310f70a8c7fd951324e7ac694d8a770b086473b",
+     "gitOid": null
+    },
+    {
+     "path": "T3LM.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+     "size": 119997254,
+     "sha256": "f5c5689c98e96830c9040e500b383f8abdf21e078f85fce44539b75519a43ae6",
+     "gitOid": null
+    },
+    {
+     "path": "T3LM.mlpackage/Manifest.json",
+     "size": 617,
+     "sha256": null,
+     "gitOid": "739c67694128bb8d0c499caf3331a2bb5ea82a8e"
+    },
+    {
+     "path": "VELSTM.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+     "size": 12973,
+     "sha256": "f439da5ba19c4c9eb21dbc06b0f72b27b41e178d21769083d25f7a439b95a9b9",
+     "gitOid": null
+    },
+    {
+     "path": "VELSTM.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+     "size": 5682944,
+     "sha256": "95b1a8b8c6b558fafee4a1c784076c8e099070c45958526c9a187c15de55d2d3",
+     "gitOid": null
+    },
+    {
+     "path": "VELSTM.mlpackage/Manifest.json",
+     "size": 617,
+     "sha256": null,
+     "gitOid": "2d5aade7d91a70648fab3d7998b6ff34fdc269c5"
+    },
+    {
+     "path": "VEMel.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+     "size": 5998,
+     "sha256": "92862fbed6d6497d4900071cd5a0e98b1adfd117f7791ae57202c53d3985f333",
+     "gitOid": null
+    },
+    {
+     "path": "VEMel.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+     "size": 338000,
+     "sha256": "af13d7918bf9e9c8e6f8345f7c98c0d2766a9a7f1948b27de6791a282ec5826f",
+     "gitOid": null
+    },
+    {
+     "path": "VEMel.mlpackage/Manifest.json",
+     "size": 617,
+     "sha256": null,
+     "gitOid": "cec3fa1c977174307f18024df1935c2f0e8ca30f"
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 418,
+     "sha256": null,
+     "gitOid": "fd85325cdfafc690469b6f0e8aeb5cf4649c1450"
+    },
+    {
+     "path": "default-conds.safetensors",
+     "size": 164792,
+     "sha256": "32704048c217441907798512e74f9ca0c5b92ec75442ea9c4c5b7261e5810b86",
+     "gitOid": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 456318,
+     "sha256": null,
+     "gitOid": "226b0752cac7789c48f0cb3ec53eda48b7be36cc"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 470,
+     "sha256": null,
+     "gitOid": "b2d2dbc845800c78fe98656af927d831ab4ff7b7"
+    },
+    {
+     "path": "speech_emb.npy",
+     "size": 20161664,
+     "sha256": "6c771ffa53193dae38ddb2ccc967bedd8f8b9eb63e8d61475a531c3ecdd830ae",
+     "gitOid": null
+    },
+    {
+     "path": "spkr_enc_bias.npy",
+     "size": 3200,
+     "sha256": "a831324752fbb6ee83c22082ef2b2b13207fdb4acd2065616387c15aa1a9073f",
+     "gitOid": null
+    },
+    {
+     "path": "spkr_enc_weight.npy",
+     "size": 786560,
+     "sha256": "8e94539f926c05280c5f78d1b74024cb01ca254e330fe80eab963a76a04482bc",
+     "gitOid": null
+    },
+    {
+     "path": "text_emb.npy",
+     "size": 154448000,
+     "sha256": "dfbdc98e23e172f93767414c93675efacecaf662073aa8bbbdd2c3c5c70c879e",
+     "gitOid": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3561468,
+     "sha256": null,
+     "gitOid": "fa612a0b7e6aba75aa1dd369a0aa379a879df6e8"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 376,
+     "sha256": null,
+     "gitOid": "212181e596f0bf7c8ae997598478209090c5faa2"
+    },
+    {
+     "path": "vocab.json",
+     "size": 999186,
+     "sha256": null,
+     "gitOid": "a15dd0028acd1dd2c1c2394c80e1de8f3f12a0e4"
+    }
+   ]
+  },
+  {
+   "repo": "iliasaz/perth-coreml",
+   "revision": "f17228757ad4876c8e13f0cd606758ce1ea5e4de",
+   "license": "MIT",
+   "files": [
+    {
+     "path": "PerthEncoder.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+     "size": 13404,
+     "sha256": "0daf53aba7af9b9b023b3649e9c167eaba3eb3f6e305fca3a4b96219d4d67e31",
+     "gitOid": null
+    },
+    {
+     "path": "PerthEncoder.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+     "size": 4722880,
+     "sha256": "e5a5487bb5fef328296fff2ff7f76ceebfaf822e9dae3b374e3cae116ae095eb",
+     "gitOid": null
+    },
+    {
+     "path": "PerthEncoder.mlpackage/Manifest.json",
+     "size": 617,
+     "sha256": null,
+     "gitOid": "1711843151ae773fc1ea123829e48fb972d95ed7"
+    },
+    {
+     "path": "perth_assets.json",
+     "size": 42263,
+     "sha256": null,
+     "gitOid": "7ae9b7997fc8b41c5eb29826300c1f9ec65caaa2"
+    },
+    {
+     "path": "perth_resampler.json",
+     "size": 4075,
+     "sha256": null,
+     "gitOid": "52d73ce6604a39cc64c46168d911984465f8b4ff"
+    }
+   ]
+  }
+ ]
+}

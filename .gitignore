@@ -13,3 +13,8 @@ xcuserdata/
 
 # macOS
 .DS_Store
+
+# Chatterbox voice models (fetched by `make voice-models`, ~720 MB)
+VoiceModels/.downloads/
+VoiceModels/ChatterboxNano/*
+!VoiceModels/ChatterboxNano/README.md

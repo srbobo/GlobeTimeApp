@@ -12,11 +12,13 @@ final class AppModel {
     }
 
     private(set) var state: State = .loading
-    private(set) var voices: [VoiceDescriptor] = []
     let configuration: AppConfiguration
     let settings: AppSettings
     let profiles: ProfileStore
+    let familyVoices: FamilyVoiceStore
     let speaker: SpeechSpeaking
+    /// The real voice; nil under tests, which use a silent speaker.
+    let voice: ChatterboxSpeaker?
     private let store: KeyValueStoring
 
     init(configuration: AppConfiguration = .current) {
@@ -25,8 +27,61 @@ final class AppModel {
         self.store = store
         settings = AppSettings(store: store)
         profiles = ProfileStore(store: store)
-        speaker = configuration.isUITesting ? SilentSpeaker() : AVSpeechSpeaker()
+        let voicesDirectory = configuration.usesSilentSpeech
+            ? FileManager.default.temporaryDirectory.appendingPathComponent("FamilyVoices-\(UUID().uuidString)")
+            : FamilyVoiceStore.defaultDirectory()
+        let familyVoices = FamilyVoiceStore(store: store, directory: voicesDirectory)
+        self.familyVoices = familyVoices
+        if configuration.usesSilentSpeech {
+            voice = nil
+            speaker = SilentSpeaker()
+        } else {
+            let voice = ChatterboxSpeaker(synthesizer: ChatterboxEngine(), output: SpeechAudioPlayer(),
+                                          cache: SpeechAudioCache()) { [weak familyVoices] voiceId in
+                AppModel.resolve(voiceId: voiceId, familyVoices: familyVoices)
+            }
+            self.voice = voice
+            speaker = voice
+        }
         AppModel.seed(profiles, from: configuration)
+    }
+
+    /// Every voice the Settings picker offers.
+    var voiceChoices: [VoiceChoice] {
+        VoiceCatalog.choices(family: familyVoices.voices)
+    }
+
+    var voiceStatus: VoiceEngineStatus {
+        voice?.status ?? .ready
+    }
+
+    static func resolve(voiceId: String, familyVoices: FamilyVoiceStore?) -> ChatterboxSpeaker.ResolvedVoice {
+        let choice = VoiceCatalog.choice(id: voiceId, family: familyVoices?.voices ?? [])
+        switch choice.source {
+        case .narrator:
+            return ChatterboxSpeaker.ResolvedVoice(conds: nil, cacheKey: "narrator", tone: choice.tone)
+        case .family(let id):
+            return ChatterboxSpeaker.ResolvedVoice(conds: familyVoices?.condsURL(for: id), cacheKey: id.uuidString,
+                                                   tone: choice.tone)
+        }
+    }
+
+    /// Clones a grown-up's reading into a new family voice and selects it.
+    func addFamilyVoice(name: String, recording: URL, seconds: Double) async throws -> FamilyVoice? {
+        let conds = FileManager.default.temporaryDirectory.appendingPathComponent("\(UUID().uuidString)-conds.safetensors")
+        defer { try? FileManager.default.removeItem(at: conds) }
+        try await voice?.cloneVoice(from: recording, to: conds)
+        guard let added = try familyVoices.add(name: name, condsFile: conds, recordingSeconds: seconds) else { return nil }
+        settings.voiceId = VoiceCatalog.familyChoice(for: added).id
+        return added
+    }
+
+    func deleteFamilyVoice(id: UUID) {
+        if settings.voiceId == VoiceCatalog.familyPrefix + id.uuidString {
+            settings.voiceId = VoiceCatalog.defaultVoiceId
+        }
+        familyVoices.delete(id: id)
+        voice?.forgetAudio(cacheKey: id.uuidString)
     }
 
     /// Texture size: sharper on iPad, lighter on iPhone.
@@ -55,8 +110,8 @@ final class AppModel {
             let session = GameSession(resolver: LandingResolver(atlas: atlas), facts: BundleFactRepository(), speaker: speaker,
                                       settings: settings, profiles: profiles, store: store, generator: factGenerator)
             AppModel.wire(session: session, globe: globe)
-            voices = configuration.isUITesting ? [] : VoiceSelector.rankedVoices(from: AVSpeechSpeaker.installedVoices())
             state = .ready(session: session, globe: globe)
+            await voice?.prepare()
         } catch {
             state = .failed("Globe Time could not load its map. \(error.localizedDescription)")
         }

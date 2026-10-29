@@ -8,49 +8,14 @@ struct SettingsSheet: View {
     @State private var confirmReset = false
     @State private var editingExplorer: ExplorerProfile?
     @State private var explorerToDelete: ExplorerProfile?
-
-    private var settings: AppSettings { model.settings }
+    @State private var recordingVoice = false
+    @State private var voiceToDelete: FamilyVoice?
 
     var body: some View {
         NavigationStack {
             Form {
-                Section("Voice") {
-                    if model.voices.isEmpty {
-                        Text("Using the best voice on this device.")
-                            .foregroundStyle(.secondary)
-                    } else {
-                        Picker("Reader", selection: voiceBinding) {
-                            Text("Best available").tag("")
-                            ForEach(model.voices) { voice in
-                                Text("\(voice.name) · \(voice.qualityTitle)").tag(voice.identifier)
-                            }
-                        }
-                        .accessibilityIdentifier("settings.voice")
-                    }
-                    VStack(alignment: .leading) {
-                        Text("Reading speed")
-                        Slider(value: rateBinding, in: VoiceSettings.minimumRate...VoiceSettings.maximumRate) {
-                            Text("Reading speed")
-                        } minimumValueLabel: {
-                            Image(systemName: "tortoise.fill")
-                        } maximumValueLabel: {
-                            Image(systemName: "hare.fill")
-                        }
-                        .accessibilityIdentifier("settings.rate")
-                    }
-                    Toggle("Read facts aloud automatically", isOn: autoReadBinding)
-                        .accessibilityIdentifier("settings.autoRead")
-                    Button {
-                        session.speak("Hello! I am so excited for Globe Time tonight.")
-                    } label: {
-                        Label("Try the voice", systemImage: "speaker.wave.2.fill")
-                    }
-                    .accessibilityIdentifier("settings.tryVoice")
-                    Text("For the most natural voice, download a Premium or Enhanced English voice in "
-                         + "Settings › Accessibility › Spoken Content › Voices.")
-                        .font(.footnote)
-                        .foregroundStyle(.secondary)
-                }
+                VoiceSection(model: model, session: session)
+                FamilyVoicesSection(model: model, isRecording: $recordingVoice, voiceToDelete: $voiceToDelete)
 
                 Section("Explorers") {
                     ForEach(model.profiles.profiles) { profile in
@@ -94,7 +59,8 @@ struct SettingsSheet: View {
                     Text("Globe Time keeps a family tradition going: spin the globe, stop it with a finger, "
                          + "and learn something wonderful about wherever you land.")
                         .font(.footnote)
-                    Text("Map shapes from Natural Earth (public domain). Voices by Apple, on your device.")
+                    Text("Map shapes from Natural Earth (public domain). Voice by Chatterbox from Resemble AI (MIT), "
+                         + "running entirely on this device.")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                 }
@@ -109,6 +75,20 @@ struct SettingsSheet: View {
             }
             .sheet(item: $editingExplorer) { profile in
                 ProfileEditorView(profiles: model.profiles, editing: profile)
+            }
+            .sheet(isPresented: $recordingVoice) {
+                VoiceRecordingView(model: model)
+            }
+            .confirmationDialog("Delete \(voiceToDelete?.name ?? "this voice")?",
+                                isPresented: Binding(get: { voiceToDelete != nil }, set: { if !$0 { voiceToDelete = nil } }),
+                                titleVisibility: .visible) {
+                Button("Delete", role: .destructive) {
+                    if let voice = voiceToDelete { model.deleteFamilyVoice(id: voice.id) }
+                    voiceToDelete = nil
+                }
+                Button("Cancel", role: .cancel) { voiceToDelete = nil }
+            } message: {
+                Text("Globe Time will go back to the narrator voice. You can record it again any time.")
             }
             .confirmationDialog("Delete \(explorerToDelete?.name ?? "explorer")?",
                                 isPresented: Binding(get: { explorerToDelete != nil }, set: { if !$0 { explorerToDelete = nil } }),
@@ -131,18 +111,5 @@ struct SettingsSheet: View {
                 Text("Every fact goes back to zero stars, and the quiz locks again. The streak is kept.")
             }
         }
-    }
-
-    private var voiceBinding: Binding<String> {
-        Binding(get: { settings.voiceIdentifier ?? "" },
-                set: { settings.voiceIdentifier = $0.isEmpty ? nil : $0 })
-    }
-
-    private var rateBinding: Binding<Double> {
-        Binding(get: { settings.speechRate }, set: { settings.speechRate = $0 })
-    }
-
-    private var autoReadBinding: Binding<Bool> {
-        Binding(get: { settings.autoRead }, set: { settings.autoRead = $0 })
     }
 }

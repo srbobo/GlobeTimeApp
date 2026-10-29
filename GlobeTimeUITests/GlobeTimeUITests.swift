@@ -87,6 +87,34 @@ final class GlobeTimeUITests: GlobeTimeUITestCase {
         XCTAssertTrue(panel("ready").waitForExistence(timeout: 3))
     }
 
+    func testVoicePickerAndFamilyVoiceRecorder() {
+        launchAsExplorer()
+        app.buttons["settings.button"].tap()
+        XCTAssertTrue(element("settings.voice").waitForExistence(timeout: 5))
+        element("settings.voice").tap()
+        for tone in ["Storyteller", "Bedtime", "Adventure"] {
+            XCTAssertTrue(app.buttons["Narrator · \(tone)"].waitForExistence(timeout: 3), "missing \(tone) narrator")
+        }
+        app.buttons["Narrator · Bedtime"].tap()
+        XCTAssertTrue(app.staticTexts["Slow and calm, with long pauses"].waitForExistence(timeout: 3))
+
+        let record = app.buttons["settings.recordVoice"]
+        for _ in 0..<4 where !(record.exists && record.isHittable) {
+            app.swipeUp()
+        }
+        record.tap()
+        XCTAssertTrue(app.navigationBars["New family voice"].waitForExistence(timeout: 5))
+        let script = app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH %@", "Hello, explorers!")).firstMatch
+        XCTAssertTrue(script.waitForExistence(timeout: 3), "the grown-up sees the story to read")
+        XCTAssertFalse(app.buttons["voiceRecord.record"].isEnabled, "recording waits for permission")
+        XCTAssertFalse(app.buttons["voiceRecord.save"].isEnabled)
+        element("voiceRecord.consent").switches.firstMatch.tap()
+        XCTAssertTrue(app.buttons["voiceRecord.record"].isEnabled)
+        XCTAssertFalse(app.buttons["voiceRecord.save"].isEnabled, "nothing recorded yet")
+        app.buttons["voiceRecord.cancel"].tap()
+        XCTAssertTrue(app.navigationBars["Settings"].waitForExistence(timeout: 5))
+    }
+
     func testLandscapeLayoutStillWorks() {
         XCUIDevice.shared.orientation = .landscapeLeft
         defer { XCUIDevice.shared.orientation = .portrait }

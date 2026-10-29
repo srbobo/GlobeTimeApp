@@ -7,7 +7,7 @@ IPAD_DEST ?= platform=iOS Simulator,name=iPad Pro 11-inch (M5)
 DERIVED   := build/DerivedData
 XCB       := xcodebuild -project $(PROJECT) -scheme $(SCHEME) -derivedDataPath $(DERIVED)
 
-.PHONY: help build test ui-test test-all test-ipad lint data validate-facts icon clean
+.PHONY: help build test ui-test test-all test-ipad lint data validate-facts voice-models icon clean
 
 help:
 	@echo "make build          build the app for the iPhone simulator"
@@ -18,6 +18,7 @@ help:
 	@echo "make lint           run the zero-dependency Swift linter (fails on findings)"
 	@echo "make data           rebuild map resources from Natural Earth"
 	@echo "make validate-facts validate every fact file and report catalog coverage"
+	@echo "make voice-models   download and compile the Chatterbox voice models (~720 MB)"
 	@echo "make icon           repaint the app icon"
 
 build:
@@ -43,6 +44,9 @@ data:
 
 validate-facts:
 	python3 Scripts/validate_facts.py
+
+voice-models:
+	python3 Scripts/fetch_voice_models.py
 
 icon:
 	swift Scripts/make_app_icon.swift GlobeTime/Assets.xcassets/AppIcon.appiconset/AppIcon.png

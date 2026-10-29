@@ -18,6 +18,8 @@ struct AppConfiguration: Equatable, Sendable {
     }
 
     var isUITesting = false
+    /// True when the app is only hosting unit tests, so it should not load the voice.
+    var isUnitTestHost = false
     /// Central United States, so the family sees home first.
     var initialCenter = GeoCoordinate(latitude: 35, longitude: -95)
     var randomSeed: UInt64?
@@ -71,7 +73,14 @@ struct AppConfiguration: Equatable, Sendable {
         return true
     }
 
-    static let current = AppConfiguration.parse(arguments: ProcessInfo.processInfo.arguments)
+    /// Tests never load the 750 MB voice model; they use a silent speaker.
+    var usesSilentSpeech: Bool { isUITesting || isUnitTestHost }
+
+    static let current: AppConfiguration = {
+        var config = AppConfiguration.parse(arguments: ProcessInfo.processInfo.arguments)
+        config.isUnitTestHost = ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] != nil
+        return config
+    }()
 }
 
 extension AppConfiguration.SeedExplorer {

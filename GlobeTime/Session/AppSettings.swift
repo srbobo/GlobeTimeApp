@@ -6,19 +6,22 @@ import Observation
 @Observable
 final class AppSettings {
     enum Keys {
-        static let voiceIdentifier = "settings.voiceIdentifier"
-        static let speechRate = "settings.speechRate"
+        static let voiceId = "settings.voiceId"
+        static let voiceSpeed = "settings.voiceSpeed"
         static let autoRead = "settings.autoRead"
+        /// Written by versions that used Apple's system voices; removed on launch.
+        static let legacyKeys = ["settings.voiceIdentifier", "settings.speechRate"]
     }
 
     private let store: KeyValueStoring
 
-    var voiceIdentifier: String? {
-        didSet { store.set(voiceIdentifier, forKey: Keys.voiceIdentifier) }
+    /// A `VoiceChoice.id`. An id that no longer exists reads with the default narrator.
+    var voiceId: String {
+        didSet { store.set(voiceId, forKey: Keys.voiceId) }
     }
 
-    var speechRate: Double {
-        didSet { store.set(speechRate, forKey: Keys.speechRate) }
+    var voiceSpeed: Double {
+        didSet { store.set(voiceSpeed, forKey: Keys.voiceSpeed) }
     }
 
     var autoRead: Bool {
@@ -27,12 +30,13 @@ final class AppSettings {
 
     init(store: KeyValueStoring) {
         self.store = store
-        voiceIdentifier = store.string(forKey: Keys.voiceIdentifier)
-        speechRate = store.double(forKey: Keys.speechRate) ?? VoiceSettings.default.rate
+        for key in Keys.legacyKeys { store.set(nil as String?, forKey: key) }
+        voiceId = store.string(forKey: Keys.voiceId) ?? VoiceCatalog.defaultVoiceId
+        voiceSpeed = store.double(forKey: Keys.voiceSpeed) ?? VoiceSettings.default.speed
         autoRead = store.bool(forKey: Keys.autoRead) ?? true
     }
 
     var voiceSettings: VoiceSettings {
-        VoiceSettings(voiceIdentifier: voiceIdentifier, rate: speechRate, pitch: VoiceSettings.default.pitch)
+        VoiceSettings(voiceId: voiceId, speed: voiceSpeed)
     }
 }

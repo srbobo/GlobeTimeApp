@@ -88,22 +88,38 @@ final class AppModelSeedTests: XCTestCase {
 final class AppSettingsTests: XCTestCase {
     func testDefaults() {
         let settings = AppSettings(store: InMemoryStore())
-        XCTAssertNil(settings.voiceIdentifier)
-        XCTAssertEqual(settings.speechRate, VoiceSettings.default.rate)
+        XCTAssertEqual(settings.voiceId, VoiceCatalog.defaultVoiceId)
+        XCTAssertEqual(settings.voiceSpeed, VoiceSettings.default.speed)
         XCTAssertTrue(settings.autoRead)
     }
 
     func testChangesPersistToTheStore() {
         let store = InMemoryStore()
         let settings = AppSettings(store: store)
-        settings.voiceIdentifier = "com.apple.voice.premium.en-US.Zoe"
-        settings.speechRate = 0.55
+        settings.voiceId = "narrator.bedtime"
+        settings.voiceSpeed = 0.9
         settings.autoRead = false
         let reloaded = AppSettings(store: store)
-        XCTAssertEqual(reloaded.voiceIdentifier, "com.apple.voice.premium.en-US.Zoe")
-        XCTAssertEqual(reloaded.speechRate, 0.55)
+        XCTAssertEqual(reloaded.voiceId, "narrator.bedtime")
+        XCTAssertEqual(reloaded.voiceSpeed, 0.9)
         XCTAssertFalse(reloaded.autoRead)
-        XCTAssertEqual(reloaded.voiceSettings, VoiceSettings(voiceIdentifier: "com.apple.voice.premium.en-US.Zoe", rate: 0.55, pitch: 1.0))
+        XCTAssertEqual(reloaded.voiceSettings, VoiceSettings(voiceId: "narrator.bedtime", speed: 0.9))
+    }
+
+    func testSystemVoiceSettingsFromOlderVersionsAreRemoved() {
+        let store = InMemoryStore()
+        store.set("com.apple.voice.premium.en-US.Zoe", forKey: "settings.voiceIdentifier")
+        store.set(0.55, forKey: "settings.speechRate")
+        let settings = AppSettings(store: store)
+        XCTAssertNil(store.string(forKey: "settings.voiceIdentifier"))
+        XCTAssertNil(store.double(forKey: "settings.speechRate"))
+        XCTAssertEqual(settings.voiceSpeed, 1.0, "the old AVSpeech rate scale is not reused as a speed")
+    }
+
+    func testSpeedIsClampedToTheSliderRange() {
+        XCTAssertEqual(VoiceSettings(voiceId: "x", speed: 3).clampedSpeed, VoiceSettings.maximumSpeed)
+        XCTAssertEqual(VoiceSettings(voiceId: "x", speed: 0.1).clampedSpeed, VoiceSettings.minimumSpeed)
+        XCTAssertEqual(VoiceSettings.default.clampedSpeed, 1.0)
     }
 
     func testUserDefaultsStoreRoundTrips() {

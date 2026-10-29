@@ -57,9 +57,12 @@ written for elementary-school listeners. See [docs/FACT_STYLE_GUIDE.md](docs/FAC
 The globe texture is painted at launch from the same polygons used for hit testing, so the
 picture under the pin always matches the lookup.
 
-## Zero third-party dependencies
+## Dependencies
 
-Runtime: SwiftUI, SceneKit, AVFoundation (speech), CoreGraphics. No packages.
+Runtime: SwiftUI, SceneKit, AVFoundation, Core ML, CoreGraphics, plus one Swift package for the
+voice: [`chatterbox-coreml`](https://github.com/iliasaz/chatterbox-coreml) (MIT, pinned to a
+commit) and its dependencies (`swift-transformers`, `swift-safetensors`, `swift-huggingface`,
+`perth-coreml`, `ruaccent-coreml`). Everything else is first-party.
 Tooling: Xcode, Swift scripts, and Python's standard library. Map data is public domain
 (Natural Earth).
 
@@ -71,7 +74,8 @@ GlobeTime/                 app target (Xcode 16+ synchronized folder)
   Models/                  GeoLevel, FactTopic, Fact/Place, CatalogEntry, GeoCoordinate, City, Landing
   Geo/                     GeoJSON decoding, point-in-polygon, WorldAtlas lookups, LandingResolver, ocean fallback
   Globe/                   SphereMath, SphereMesh, GlobePhysics, GlobeTextureRenderer, GlobeScene, GlobeController
-  Speech/                  SpeechSpeaking protocol, AVSpeechSpeaker, SilentSpeaker, VoiceSelector, CaptionHighlighter
+  Speech/                  Chatterbox engine and speaker, audio player and cache, caption timing,
+                           voice catalog, family voices, recorder, SilentSpeaker
   Session/                 GameSession state machine, FactPicker, FactRepository, AppSettings, stores
   Explorers/               profiles, per-explorer progress, streak math, avatar artwork, picker/editor/log views
   Quiz/                    FactMasker, QuizBuilder, QuizSession, QuizView
@@ -90,6 +94,7 @@ docs/                      fact style guide
 Requires Xcode 26 (iOS 17+ deployment target).
 
 ```bash
+make voice-models   # download + compile the Chatterbox voice models (~720 MB, once)
 make build          # build for the iPhone simulator
 make test           # unit tests
 make ui-test        # end-to-end UI tests
@@ -119,11 +124,20 @@ place three stars), `-pastStreakDays <n>` (pretend the explorer played the previ
 
 ## Voice
 
-Facts are read by Apple's on-device neural text-to-speech. The app picks the best installed
-English voice automatically (Premium > Enhanced > Standard, skipping novelty voices).
-For the most natural sound, download a Premium voice such as Ava or Zoe in
-*Settings › Accessibility › Spoken Content › Voices › English*. The reader, reading speed, and
-auto-read can be changed in the app's settings.
+Facts are read by **Chatterbox Nano** (Resemble AI, MIT), running entirely on the device through
+Core ML. Nothing is sent over the network. Run `make voice-models` once before building: it
+downloads the files pinned in `Scripts/voice_models.lock.json`, checks their checksums, and
+compiles them into `VoiceModels/ChatterboxNano` (bundled into the app, not committed).
+
+- **Narrator tones:** Storyteller, Bedtime, and Adventure use Chatterbox's built-in voice with
+  different pacing, pauses, and expressiveness.
+- **Family voices:** in Settings, a grown-up reads a short story for about 30 seconds and the
+  app clones their voice on the device. Only the voice file is kept; the recording is deleted.
+  Every utterance carries Resemble AI's inaudible Perth watermark.
+- Each sentence is generated while the previous one plays and is cached, so repeated facts play
+  instantly. Captions highlight words using timings estimated from each sentence's audio.
+- The first launch compiles the model for the Neural Engine (up to about a minute); later
+  launches load in a second or two.
 
 ## Adding or editing facts
 
