@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-europe",
   "facts": [
-    { "topic": "geography", "text": "Slovakia is a small country in the heart of Europe with no sea coast. It is packed with mountains, castles, caves, and deep green forests." },
-    { "topic": "geography", "text": "The High Tatras are Slovakia's tallest mountains. The highest peak, Gerlach, rises about 8,700 feet, and the jagged tops look like a dragon's back against the sky." },
-    { "topic": "geography", "text": "The Danube River flows right through Bratislava, the capital. Bratislava is the only capital city in the world that touches two other countries, Austria and Hungary." },
-    { "topic": "science", "text": "Slovakia has more than 6,000 caves hiding under its hills. In the Dobsinska Ice Cave, the floor is covered in thick ice all year long, even in summer." },
-    { "topic": "population", "text": "About 5 and a half million people live in Slovakia. The biggest city is Bratislava, with about half a million people living along the Danube." },
-    { "topic": "language", "text": "People in Slovakia speak Slovak. It is so close to Czech, spoken next door, that Slovaks and Czechs can chat with each other, each speaking their own language." },
-    { "topic": "food", "text": "Slovakia's national dish is bryndzove halushky, soft potato dumplings covered in tangy sheep cheese and topped with crispy bacon bits." },
-    { "topic": "holidays", "text": "On Christmas Eve in Slovakia, families eat a sour cabbage soup called kapustnica and fried fish. Some people put a fish scale under their plate for good luck in the new year." },
-    { "topic": "religion", "text": "Most people in Slovakia are Roman Catholic, and the countryside is dotted with churches. In the east, there are old churches built entirely of wood, with wooden roofs and towers." },
-    { "topic": "landmarks", "text": "In the town of Levoca, the church of Saint James holds the tallest wooden altar in the world, about 60 feet high, carved more than 500 years ago by a man called Master Paul." },
-    { "topic": "landmarks", "text": "Spis Castle is one of the biggest castle ruins in Central Europe. It sprawls across a hilltop, covering an area as big as several soccer fields." },
-    { "topic": "landmarks", "text": "Bratislava Castle sits on a hill above the Danube. It is a big white square building with four corner towers, and some people say it looks like an upside-down table." },
-    { "topic": "animals", "text": "More than a thousand brown bears live in Slovakia's mountain forests. Hikers in the Tatras sometimes spot a bear munching berries on a far hillside." },
-    { "topic": "animals", "text": "The Tatra chamois is a nimble mountain goat found only in the Tatra Mountains. It hops from rock to rock on cliffs where people could never walk." },
-    { "topic": "music", "text": "The fujara is a giant Slovak shepherd's flute, sometimes taller than the person playing it. Its deep, echoing notes used to drift across the mountain meadows." },
-    { "topic": "culture", "text": "In the village of Cicmany, the dark wooden houses are painted with white patterns that look like lace or snowflakes. The designs copy the embroidery on local folk costumes." },
-    { "topic": "history", "text": "For nearly 300 years, kings and queens of Hungary were crowned in Bratislava's Saint Martin's Cathedral. A golden crown still sits on top of the church tower to remember it." },
-    { "topic": "history", "text": "Slovakia and the Czech Republic used to be one country called Czechoslovakia. They peacefully split into two separate countries in 1993." },
-    { "topic": "science", "text": "A Slovak inventor named Stefan Banic designed one of the first working parachutes more than 100 years ago and gave his invention to the United States Army." },
-    { "topic": "sports", "text": "Ice hockey is Slovakia's favorite sport. In winter, kids lace up skates on frozen ponds and rinks, and the whole country cheers for the national hockey team." },
-    { "topic": "government", "text": "Bratislava is the capital of Slovakia. The country's flag has white, blue, and red stripes with a shield showing a white double cross on three blue hills." },
-    { "topic": "fun", "text": "In Bratislava, a bronze statue of a worker named Cumil peeks out of a manhole in the sidewalk. People love to pose with him, and some say rubbing his head brings luck." },
-    { "topic": "holidays", "text": "On December 6, Slovak children clean their boots and leave them in the window. In the morning they find them filled with sweets from Saint Nicholas." },
-    { "topic": "people", "text": "Pop artist Andy Warhol's parents came from a tiny village in eastern Slovakia. A museum in the nearby town of Medzilaborce shows his colorful paintings." },
-    { "topic": "geography", "text": "Slovak Paradise National Park has hiking trails that climb right up waterfalls using wooden ladders, metal steps, and chains bolted to the rocks." }
+    {
+      "topic": "geography",
+      "text": "Slovakia is a small country in the heart of Europe with no sea coast. It is packed with mountains, castles, caves, and deep green forests.",
+      "levels": {
+        "starter": "Slovakia is small. It has lots of castles and caves!",
+        "early": "Slovakia is a small country in Europe with no sea. It has mountains, castles, caves, and forests!",
+        "growing": "In the heart of Europe sits Slovakia, a small country with no sea coast. It is full of mountains, castles, caves, and deep green forests!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The High Tatras are Slovakia's tallest mountains. The highest peak, Gerlach, rises about 8,700 feet, and the jagged tops look like a dragon's back against the sky.",
+      "levels": {
+        "starter": "The High Tatras are tall mountains. Their tops look like a dragon's back!",
+        "early": "The High Tatras are Slovakia's tallest mountains. Their jagged tops look like a dragon's back!",
+        "growing": "The High Tatras are Slovakia's tallest mountains. The highest peak, Gerlach, rises about 8,700 feet. Their jagged tops look like a dragon's back!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Danube River flows right through Bratislava, the capital. Bratislava is the only capital city in the world that touches two other countries, Austria and Hungary.",
+      "levels": {
+        "starter": "Bratislava touches two other countries! No other capital does.",
+        "early": "Bratislava is the capital of Slovakia. It touches both Austria and Hungary! No other capital touches two countries.",
+        "growing": "The Danube River flows right through Bratislava, the capital. It is the world's only capital that touches two other countries, Austria and Hungary."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Slovakia has more than 6,000 caves hiding under its hills. In the Dobsinska Ice Cave, the floor is covered in thick ice all year long, even in summer.",
+      "levels": {
+        "starter": "Slovakia has lots of caves. One has ice all year!",
+        "early": "Slovakia has more than 6,000 caves. The Dobsinska Ice Cave stays icy, even in summer!",
+        "growing": "More than 6,000 caves hide under Slovakia's hills. In the Dobsinska Ice Cave, thick ice covers the floor all year, even in summer!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 5 and a half million people live in Slovakia. The biggest city is Bratislava, with about half a million people living along the Danube.",
+      "levels": {
+        "starter": "Lots of people live in Slovakia. Bratislava is the biggest city!",
+        "early": "About 5 and a half million people live in Slovakia. Bratislava is the biggest city!",
+        "growing": "About 5 and a half million people live in Slovakia. About half a million of them live in Bratislava, the biggest city, along the Danube."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Slovakia speak Slovak. It is so close to Czech, spoken next door, that Slovaks and Czechs can chat with each other, each speaking their own language.",
+      "levels": {
+        "starter": "People in Slovakia speak Slovak. It is close to Czech!",
+        "early": "People in Slovakia speak Slovak. Slovaks and Czechs can chat, each using their own language!",
+        "growing": "People in Slovakia speak Slovak, which is very close to Czech. Slovaks and Czechs can chat with each other, each speaking their own language!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Slovakia's national dish is bryndzove halushky, soft potato dumplings covered in tangy sheep cheese and topped with crispy bacon bits.",
+      "levels": {
+        "starter": "Halushky are soft potato dumplings. They have cheese on top!",
+        "early": "Slovakia's national dish is potato dumplings with sheep cheese. Crispy bacon bits go on top!",
+        "growing": "Slovakia's national dish is bryndzove halushky. These are soft potato dumplings with tangy sheep cheese and crispy bacon bits on top."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Christmas Eve in Slovakia, families eat a sour cabbage soup called kapustnica and fried fish. Some people put a fish scale under their plate for good luck in the new year.",
+      "levels": {
+        "starter": "On Christmas Eve, families eat cabbage soup. Some keep a fish scale for luck!",
+        "early": "On Christmas Eve, Slovaks eat cabbage soup and fried fish. Some put a fish scale under their plate for luck!",
+        "growing": "Slovak families eat fried fish and a sour cabbage soup called kapustnica on Christmas Eve. Some put a fish scale under their plate for good luck in the new year."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Slovakia are Roman Catholic, and the countryside is dotted with churches. In the east, there are old churches built entirely of wood, with wooden roofs and towers.",
+      "levels": {
+        "starter": "Most people in Slovakia are Catholic. Some old churches are all wood!",
+        "early": "Most people in Slovakia are Roman Catholic. Some old churches in the east are all wood!",
+        "growing": "Most people in Slovakia are Roman Catholic, and churches dot the countryside. In the east, some old churches are built entirely of wood, roofs and towers too."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the town of Levoca, the church of Saint James holds the tallest wooden altar in the world, about 60 feet high, carved more than 500 years ago by a man called Master Paul.",
+      "levels": {
+        "starter": "Levoca has the world's tallest wooden altar! It is very old.",
+        "early": "The tallest wooden altar in the world is in Levoca. It is about 60 feet high!",
+        "growing": "In Levoca, the church of Saint James holds the world's tallest wooden altar. It is about 60 feet high. Master Paul carved it more than 500 years ago."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Spis Castle is one of the biggest castle ruins in Central Europe. It sprawls across a hilltop, covering an area as big as several soccer fields.",
+      "levels": {
+        "starter": "Spis Castle is a huge old ruin. It covers a whole hill!",
+        "early": "Spis Castle is one of Central Europe's biggest castle ruins. It spreads across a whole hilltop!",
+        "growing": "Spis Castle is one of the biggest castle ruins in Central Europe. It sprawls across a hilltop, covering as much ground as several soccer fields."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Bratislava Castle sits on a hill above the Danube. It is a big white square building with four corner towers, and some people say it looks like an upside-down table.",
+      "levels": {
+        "starter": "Bratislava Castle is big and white. Some call it an upside-down table!",
+        "early": "Bratislava Castle is a big white square with four towers. Some say it looks like an upside-down table!",
+        "growing": "Bratislava Castle sits on a hill above the Danube. It is a big white square building with four corner towers. Some people say it looks like an upside-down table!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "More than a thousand brown bears live in Slovakia's mountain forests. Hikers in the Tatras sometimes spot a bear munching berries on a far hillside.",
+      "levels": {
+        "starter": "Lots of brown bears live in Slovakia. They munch on berries!",
+        "early": "More than a thousand brown bears live in Slovakia's forests. Hikers sometimes see one eating berries!",
+        "growing": "More than a thousand brown bears live in Slovakia's mountain forests. In the Tatras, hikers sometimes spot a bear munching berries on a far hillside."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Tatra chamois is a nimble mountain goat found only in the Tatra Mountains. It hops from rock to rock on cliffs where people could never walk.",
+      "levels": {
+        "starter": "The Tatra chamois is a mountain goat. It hops on cliffs!",
+        "early": "The Tatra chamois lives only in the Tatra Mountains. This nimble goat hops on cliffs!",
+        "growing": "The Tatra chamois is a nimble mountain goat that lives only in the Tatra Mountains. It hops from rock to rock on cliffs where people could never walk."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The fujara is a giant Slovak shepherd's flute, sometimes taller than the person playing it. Its deep, echoing notes used to drift across the mountain meadows.",
+      "levels": {
+        "starter": "The fujara is a giant flute. It can be taller than its player!",
+        "early": "The fujara is a giant Slovak flute. It is sometimes taller than the person playing it!",
+        "growing": "The fujara is a giant shepherd's flute from Slovakia, sometimes taller than its player. Its deep, echoing notes once drifted across the mountain meadows."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In the village of Cicmany, the dark wooden houses are painted with white patterns that look like lace or snowflakes. The designs copy the embroidery on local folk costumes.",
+      "levels": {
+        "starter": "In Cicmany, dark houses have white designs. They look like snowflakes!",
+        "early": "In Cicmany, dark wooden houses are painted with white patterns. They look like lace or snowflakes!",
+        "growing": "In the village of Cicmany, dark wooden houses have white patterns like lace or snowflakes. The designs copy the embroidery on local folk costumes."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "For nearly 300 years, kings and queens of Hungary were crowned in Bratislava's Saint Martin's Cathedral. A golden crown still sits on top of the church tower to remember it.",
+      "levels": {
+        "starter": "Kings and queens were crowned in Bratislava. A gold crown sits on the church!",
+        "early": "Kings and queens of Hungary were crowned in Bratislava. A golden crown sits on the church tower!",
+        "growing": "For nearly 300 years, Hungary's kings and queens were crowned in Bratislava's Saint Martin's Cathedral. A golden crown sits on top of the church tower to remember it."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Slovakia and the Czech Republic used to be one country called Czechoslovakia. They peacefully split into two separate countries in 1993.",
+      "levels": {
+        "starter": "Slovakia was once part of Czechoslovakia. It split in two peacefully.",
+        "early": "Slovakia and the Czech Republic used to be one country. In 1993, they split peacefully into two.",
+        "growing": "Slovakia and the Czech Republic were once a single country called Czechoslovakia. In 1993, they peacefully split into two separate countries."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A Slovak inventor named Stefan Banic designed one of the first working parachutes more than 100 years ago and gave his invention to the United States Army.",
+      "levels": {
+        "starter": "Stefan Banic made an early parachute. He gave it to the US Army!",
+        "early": "Stefan Banic designed one of the first working parachutes! He gave it to the United States Army.",
+        "growing": "Over 100 years ago, Slovak inventor Stefan Banic designed one of the first working parachutes. He gave his invention to the United States Army."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Ice hockey is Slovakia's favorite sport. In winter, kids lace up skates on frozen ponds and rinks, and the whole country cheers for the national hockey team.",
+      "levels": {
+        "starter": "Slovakia loves ice hockey best! Kids skate on frozen ponds.",
+        "early": "Ice hockey is Slovakia's favorite sport. In winter, kids skate on frozen ponds!",
+        "growing": "Ice hockey is Slovakia's favorite sport. In winter, kids lace up skates on frozen ponds and rinks. The whole country cheers for the national hockey team!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Bratislava is the capital of Slovakia. The country's flag has white, blue, and red stripes with a shield showing a white double cross on three blue hills.",
+      "levels": {
+        "starter": "Bratislava is the capital of Slovakia. The flag is white, blue, and red.",
+        "early": "Bratislava is Slovakia's capital. The flag has white, blue, and red stripes.",
+        "growing": "Bratislava is the capital of Slovakia. Its flag has white, blue, and red stripes. A shield on it shows a white double cross on three blue hills."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "In Bratislava, a bronze statue of a worker named Cumil peeks out of a manhole in the sidewalk. People love to pose with him, and some say rubbing his head brings luck.",
+      "levels": {
+        "starter": "Bratislava has a peeking statue! People love to pose with him.",
+        "early": "A statue named Cumil peeks out of a Bratislava manhole! People love to pose with him.",
+        "growing": "In Bratislava, a bronze statue of a worker named Cumil peeks out of a manhole. People love to pose with him, and some say rubbing his head brings luck."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On December 6, Slovak children clean their boots and leave them in the window. In the morning they find them filled with sweets from Saint Nicholas.",
+      "levels": {
+        "starter": "Slovak kids put boots in the window. They find sweets in the morning!",
+        "early": "On December 6, Slovak kids put boots in the window. In the morning, the boots are full of sweets!",
+        "growing": "On December 6, Slovak children clean their boots and set them in the window. The next morning, they find them full of sweets from Saint Nicholas!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Pop artist Andy Warhol's parents came from a tiny village in eastern Slovakia. A museum in the nearby town of Medzilaborce shows his colorful paintings.",
+      "levels": {
+        "starter": "Andy Warhol made bright art. His parents came from Slovakia!",
+        "early": "Andy Warhol's parents came from a tiny village in Slovakia. A museum nearby shows his colorful paintings!",
+        "growing": "The parents of pop artist Andy Warhol came from a tiny village in eastern Slovakia. A museum in nearby Medzilaborce shows his colorful paintings."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Slovak Paradise National Park has hiking trails that climb right up waterfalls using wooden ladders, metal steps, and chains bolted to the rocks.",
+      "levels": {
+        "starter": "In Slovak Paradise, trails go up waterfalls! Hikers use ladders.",
+        "early": "Slovak Paradise National Park has trails that climb up waterfalls! Hikers use ladders, steps, and chains.",
+        "growing": "In Slovak Paradise National Park, hiking trails climb right up waterfalls. Hikers use wooden ladders, metal steps, and chains bolted to the rocks."
+      }
+    }
   ]
 }

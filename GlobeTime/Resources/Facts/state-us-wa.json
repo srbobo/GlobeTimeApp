@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "Mount Rainier is a volcano covered in glaciers that rises about 14,400 feet above the land. On clear days you can see it from Seattle, 60 miles away." },
-    { "topic": "geography", "text": "The Hoh Rain Forest on the Olympic Peninsula gets about 12 feet of rain every year. Moss hangs from the trees like green curtains." },
-    { "topic": "geography", "text": "The Cascade Mountains split Washington in two. The west side is wet and green, while the east side is dry with golden wheat fields." },
-    { "topic": "geography", "text": "Puget Sound is a big inlet of the Pacific Ocean dotted with islands. Washington's ferries carry millions of cars and people across it every year." },
-    { "topic": "population", "text": "About seven million people live in Washington. Seattle is the biggest city, and Olympia is the capital." },
-    { "topic": "language", "text": "Washington is the only state named after a president. The city of Seattle is named after Chief Seattle, a leader of the Duwamish and Suquamish people." },
-    { "topic": "culture", "text": "People in Seattle love coffee. The city is full of coffee shops, and one of the biggest coffee companies in the world started at Pike Place Market." },
-    { "topic": "culture", "text": "Native peoples of Washington's coast carve tall totem poles and paddle long cedar canoes, carrying on traditions that are thousands of years old." },
-    { "topic": "food", "text": "Washington grows more apples than any other state. In the fall, the orchards of the Yakima and Wenatchee valleys are heavy with red and green fruit." },
-    { "topic": "food", "text": "Salmon is a favorite food in Washington. It is often grilled on a plank of cedar wood, the way Native people have cooked it for generations." },
-    { "topic": "food", "text": "Most of the sweet cherries and red raspberries grown in the United States come from farms in Washington." },
-    { "topic": "religion", "text": "Many people in Washington are Christian. In Seattle you can also find Buddhist temples, Sikh gurdwaras, and mosques, because families from many lands live there." },
-    { "topic": "history", "text": "In 1805, the explorers Lewis and Clark reached the Pacific Ocean at the mouth of the Columbia River after a long journey across the continent." },
-    { "topic": "history", "text": "Washington became the 42nd state in 1889, after years of being a faraway territory where loggers, fishermen, and farmers settled." },
-    { "topic": "landmarks", "text": "The Space Needle in Seattle is about 605 feet tall and looks like a flying saucer on a stand. It was built for a World's Fair." },
-    { "topic": "landmarks", "text": "At Pike Place Market in Seattle, fish sellers toss big salmon through the air to each other while shoppers cheer." },
-    { "topic": "landmarks", "text": "Grand Coulee Dam on the Columbia River is one of the biggest concrete structures in the country, and it makes electricity for millions of homes." },
-    { "topic": "science", "text": "In 1980, Mount Saint Helens erupted and blew off its top. Scientists have watched plants and animals slowly return to the mountain ever since." },
-    { "topic": "science", "text": "Washington makes more electricity from flowing water than any other state, thanks to its powerful rivers and big dams." },
-    { "topic": "animals", "text": "Orcas, the black and white whales, swim in the waters of Puget Sound. They live in family groups called pods and talk to each other with clicks and whistles." },
-    { "topic": "animals", "text": "The Olympic marmot lives only in the Olympic Mountains of Washington and nowhere else in the world. It whistles loudly to warn its friends." },
-    { "topic": "sports", "text": "Football fans in Seattle call themselves the Twelves. They cheer so loudly that their noise has been picked up by earthquake sensors!" },
-    { "topic": "music", "text": "Jimi Hendrix, one of the greatest guitar players ever, was born in Seattle. The city is also famous for a loud, fuzzy style of rock music called grunge." },
-    { "topic": "people", "text": "Bill Gates was born in Seattle and started a computer software company nearby that helped put a computer in homes all over the world." },
-    { "topic": "fun", "text": "Under a bridge in Seattle lives the Fremont Troll, a giant concrete troll clutching a real car in one hand. Kids love to climb on it." }
+    {
+      "topic": "geography",
+      "text": "Mount Rainier is a volcano covered in glaciers that rises about 14,400 feet above the land. On clear days you can see it from Seattle, 60 miles away.",
+      "levels": {
+        "starter": "Mount Rainier is a big volcano. It is covered in ice!",
+        "early": "Mount Rainier is a volcano covered in glaciers. It is about 14,400 feet tall! You can see it from Seattle.",
+        "growing": "Mount Rainier is a volcano covered in glaciers, about 14,400 feet tall. On clear days, you can see it from Seattle, 60 miles away!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Hoh Rain Forest on the Olympic Peninsula gets about 12 feet of rain every year. Moss hangs from the trees like green curtains.",
+      "levels": {
+        "starter": "The Hoh Rain Forest is so wet! Moss hangs from the trees.",
+        "early": "The Hoh Rain Forest is very wet. It gets about 12 feet of rain each year! Moss hangs like green curtains.",
+        "growing": "Each year, the Hoh Rain Forest gets about 12 feet of rain. It is on the Olympic Peninsula. Moss hangs from the trees like green curtains."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Cascade Mountains split Washington in two. The west side is wet and green, while the east side is dry with golden wheat fields.",
+      "levels": {
+        "starter": "Mountains split Washington in two. One side is wet. One side is dry!",
+        "early": "The Cascade Mountains split Washington in two. The west side is wet and green. The east side is dry!",
+        "growing": "The Cascade Mountains split Washington in two. The west side is wet and green. The east side is dry, with golden wheat fields."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Puget Sound is a big inlet of the Pacific Ocean dotted with islands. Washington's ferries carry millions of cars and people across it every year.",
+      "levels": {
+        "starter": "Puget Sound has lots of islands. Ferries carry cars across it!",
+        "early": "Puget Sound is a big inlet of the Pacific Ocean. Ferries carry millions of cars and people across it!",
+        "growing": "Puget Sound is a big inlet of the Pacific Ocean dotted with islands. Every year, Washington's ferries carry millions of cars and people across it."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About seven million people live in Washington. Seattle is the biggest city, and Olympia is the capital.",
+      "levels": {
+        "starter": "Lots of people live in Washington. Seattle is the biggest city!",
+        "early": "About seven million people live in Washington. Seattle is the biggest city. Olympia is the capital.",
+        "growing": "About seven million people live in Washington. Seattle is its biggest city, but Olympia is its capital."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Washington is the only state named after a president. The city of Seattle is named after Chief Seattle, a leader of the Duwamish and Suquamish people.",
+      "levels": {
+        "starter": "Washington is named for a president! No other state is.",
+        "early": "Washington is the only state named after a president. Seattle is named after Chief Seattle.",
+        "growing": "Washington is the only state named after a president. Seattle is named after Chief Seattle, a leader of the Duwamish and Suquamish people."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "People in Seattle love coffee. The city is full of coffee shops, and one of the biggest coffee companies in the world started at Pike Place Market.",
+      "levels": {
+        "starter": "People in Seattle love coffee! There are lots of coffee shops.",
+        "early": "People in Seattle love coffee. The city is full of coffee shops! A huge coffee company started at Pike Place Market.",
+        "growing": "People in Seattle love coffee, and the city is full of coffee shops. One of the biggest coffee companies in the world started at Pike Place Market!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Native peoples of Washington's coast carve tall totem poles and paddle long cedar canoes, carrying on traditions that are thousands of years old.",
+      "levels": {
+        "starter": "Washington's Native people carve totem poles. They paddle long canoes!",
+        "early": "Native peoples of Washington's coast carve tall totem poles. They paddle long cedar canoes. These traditions are thousands of years old!",
+        "growing": "Native peoples of Washington's coast carve tall totem poles and paddle long cedar canoes. These traditions are thousands of years old!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Washington grows more apples than any other state. In the fall, the orchards of the Yakima and Wenatchee valleys are heavy with red and green fruit.",
+      "levels": {
+        "starter": "Washington grows lots of apples! No state grows more. They are red and green.",
+        "early": "Washington grows more apples than any other state. In fall, orchards are heavy with red and green fruit!",
+        "growing": "Washington grows more apples than any other state. In the fall, orchards in the Yakima and Wenatchee valleys are heavy with fruit."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Salmon is a favorite food in Washington. It is often grilled on a plank of cedar wood, the way Native people have cooked it for generations.",
+      "levels": {
+        "starter": "Salmon is a favorite food in Washington! It cooks on a wood board.",
+        "early": "Salmon is a favorite food in Washington. It is often grilled on a plank of cedar wood!",
+        "growing": "Salmon is a favorite food in Washington. It is often grilled on a plank of cedar wood. Native people have cooked it this way for generations."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Most of the sweet cherries and red raspberries grown in the United States come from farms in Washington.",
+      "levels": {
+        "starter": "Lots of cherries come from Washington! Red berries do too.",
+        "early": "Most of America's sweet cherries come from Washington. So do most red raspberries!",
+        "growing": "Farms in Washington grow most of America's sweet cherries and red raspberries!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Washington are Christian. In Seattle you can also find Buddhist temples, Sikh gurdwaras, and mosques, because families from many lands live there.",
+      "levels": {
+        "starter": "Many people in Washington are Christian. Seattle has temples and mosques too.",
+        "early": "Many people in Washington are Christian. Seattle has Buddhist temples, Sikh gurdwaras, and mosques. Families from many lands live there.",
+        "growing": "Many people in Washington are Christian. You can also find Buddhist temples, Sikh gurdwaras, and mosques in Seattle. That is because families from many lands live there."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1805, the explorers Lewis and Clark reached the Pacific Ocean at the mouth of the Columbia River after a long journey across the continent.",
+      "levels": {
+        "starter": "Lewis and Clark went across the land. They reached the Pacific Ocean!",
+        "early": "Explorers Lewis and Clark crossed the continent. They reached the Pacific Ocean at the Columbia River!",
+        "growing": "In 1805, explorers Lewis and Clark finished a long journey across the continent. They reached the Pacific Ocean at the mouth of the Columbia River."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Washington became the 42nd state in 1889, after years of being a faraway territory where loggers, fishermen, and farmers settled.",
+      "levels": {
+        "starter": "Washington became a state long ago. Farmers and fishers lived there.",
+        "early": "Washington became the 42nd state in 1889. Before that, loggers, fishermen, and farmers settled there.",
+        "growing": "Washington became the 42nd state in 1889. Before that, it was a faraway territory where loggers, fishermen, and farmers settled."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Space Needle in Seattle is about 605 feet tall and looks like a flying saucer on a stand. It was built for a World's Fair.",
+      "levels": {
+        "starter": "The Space Needle is very tall. It looks like a flying saucer!",
+        "early": "The Space Needle in Seattle is about 605 feet tall. It looks like a flying saucer on a stand!",
+        "growing": "The Space Needle in Seattle is about 605 feet tall. It was built for a World's Fair. It looks like a flying saucer on a stand!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "At Pike Place Market in Seattle, fish sellers toss big salmon through the air to each other while shoppers cheer.",
+      "levels": {
+        "starter": "Fish fly at Pike Place Market! Sellers toss them to each other.",
+        "early": "Fish sellers at Pike Place Market toss big salmon. They throw them to each other! Shoppers cheer.",
+        "growing": "At Seattle's Pike Place Market, fish sellers toss big salmon through the air. They throw them to each other while shoppers cheer!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Grand Coulee Dam on the Columbia River is one of the biggest concrete structures in the country, and it makes electricity for millions of homes.",
+      "levels": {
+        "starter": "Grand Coulee Dam is very big. It makes power for homes!",
+        "early": "Grand Coulee Dam is on the Columbia River. It is huge! It makes electricity for millions of homes.",
+        "growing": "Grand Coulee Dam is on the Columbia River. It is one of the biggest concrete structures in the country. It makes electricity for millions of homes!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "In 1980, Mount Saint Helens erupted and blew off its top. Scientists have watched plants and animals slowly return to the mountain ever since.",
+      "levels": {
+        "starter": "Mount Saint Helens blew its top! Plants and animals slowly came back.",
+        "early": "Mount Saint Helens erupted in 1980. It blew off its top! Plants and animals have slowly come back.",
+        "growing": "In 1980, Mount Saint Helens erupted and blew off its top. Since then, scientists have watched plants and animals slowly return to the mountain."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Washington makes more electricity from flowing water than any other state, thanks to its powerful rivers and big dams.",
+      "levels": {
+        "starter": "Washington makes power from rivers! No state makes more.",
+        "early": "No state makes more power from flowing water than Washington! It has strong rivers and big dams.",
+        "growing": "Washington makes more electricity from flowing water than any other state. That is thanks to its powerful rivers and big dams!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Orcas, the black and white whales, swim in the waters of Puget Sound. They live in family groups called pods and talk to each other with clicks and whistles.",
+      "levels": {
+        "starter": "Orcas swim in Puget Sound. They live in families. They talk with clicks!",
+        "early": "Orcas are black and white whales in Puget Sound. They live in family groups called pods. They talk with clicks and whistles!",
+        "growing": "Orcas, the black and white whales, swim in the waters of Puget Sound. They live in family groups called pods and talk with clicks and whistles."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Olympic marmot lives only in the Olympic Mountains of Washington and nowhere else in the world. It whistles loudly to warn its friends.",
+      "levels": {
+        "starter": "The Olympic marmot lives only in Washington! It whistles loudly.",
+        "early": "The Olympic marmot lives only in Washington's Olympic Mountains. It whistles loudly to warn its friends!",
+        "growing": "The Olympic marmot lives in Washington's Olympic Mountains and nowhere else in the world. It whistles loudly to warn its friends!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Football fans in Seattle call themselves the Twelves. They cheer so loudly that their noise has been picked up by earthquake sensors!",
+      "levels": {
+        "starter": "Seattle football fans are very loud! Earthquake tools can hear them!",
+        "early": "Seattle football fans call themselves the Twelves. They cheer so loudly that earthquake sensors pick it up!",
+        "growing": "Football fans in Seattle call themselves the Twelves. Their cheering is so loud that earthquake sensors have picked up the noise!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Jimi Hendrix, one of the greatest guitar players ever, was born in Seattle. The city is also famous for a loud, fuzzy style of rock music called grunge.",
+      "levels": {
+        "starter": "Jimi Hendrix was born in Seattle. He played guitar so well!",
+        "early": "Jimi Hendrix was one of the best guitar players ever. He was born in Seattle! The city is famous for grunge music.",
+        "growing": "Jimi Hendrix, one of the greatest guitar players ever, was born in Seattle. The city is also famous for grunge, a loud and fuzzy style of rock music."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Bill Gates was born in Seattle and started a computer software company nearby that helped put a computer in homes all over the world.",
+      "levels": {
+        "starter": "Bill Gates was born in Seattle. He helped put computers in homes!",
+        "early": "Bill Gates was born in Seattle. He started a computer company nearby. It helped put computers in homes everywhere!",
+        "growing": "Bill Gates was born in Seattle. He started a computer software company nearby. It helped put computers in homes all over the world!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Under a bridge in Seattle lives the Fremont Troll, a giant concrete troll clutching a real car in one hand. Kids love to climb on it.",
+      "levels": {
+        "starter": "A big troll sits under a bridge! Kids love to climb on it.",
+        "early": "The Fremont Troll lives under a bridge in Seattle. It is a giant concrete troll holding a real car!",
+        "growing": "Under a bridge in Seattle lives the Fremont Troll, a giant concrete troll. It clutches a real car in one hand, and kids love to climb on it!"
+      }
+    }
   ]
 }

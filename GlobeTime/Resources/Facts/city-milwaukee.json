@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-wi",
   "facts": [
-    { "topic": "geography", "text": "Milwaukee sits on the western shore of Lake Michigan, a lake so enormous that you cannot see across it. Standing on the beach, it looks just like an ocean." },
-    { "topic": "geography", "text": "Three rivers flow together in the middle of Milwaukee and empty into Lake Michigan. A walking path called the Riverwalk follows the water right through downtown." },
-    { "topic": "landmarks", "text": "The Milwaukee Art Museum has a pair of giant white wings on its roof that open each morning and fold up each night. From tip to tip they stretch wider than a jumbo jet!" },
-    { "topic": "landmarks", "text": "Milwaukee's City Hall has a tall clock tower with a pointy green top. When it was finished long ago, it was one of the tallest buildings in the whole world." },
-    { "topic": "landmarks", "text": "The Mitchell Park Domes are three giant glass bubbles, each seven stories high. One is hot and sandy like a desert, one is a steamy rainforest, and one changes with the seasons." },
-    { "topic": "population", "text": "About 570,000 people live in Milwaukee, which makes it the largest city in Wisconsin. Even so, the state capital is a different city called Madison." },
-    { "topic": "food", "text": "Milwaukee loves frozen custard, a treat like ice cream but even thicker and creamier because it is made with egg yolks. Custard stands all over town serve a new flavor every day." },
-    { "topic": "food", "text": "Cheese curds are a favorite snack in Milwaukee. Fresh ones squeak against your teeth when you bite them, and fried ones come out hot, golden, and gooey." },
-    { "topic": "food", "text": "On Friday nights, many Milwaukee families go out for a fish fry, a plate of crispy fried fish with potato pancakes and coleslaw. It is a tradition that is more than a hundred years old." },
-    { "topic": "culture", "text": "Milwaukee is called the City of Festivals. All summer long, the lakefront hosts parties celebrating Polish, German, Irish, Italian, and Mexican culture, with food, music, and dancing." },
-    { "topic": "music", "text": "Summerfest in Milwaukee is one of the biggest music festivals on Earth. For about eleven days, hundreds of bands play on stages beside Lake Michigan." },
-    { "topic": "music", "text": "Polka music, with its bouncy accordion tunes, came to Milwaukee with German and Polish families long ago. People still hop and twirl to polkas at festivals in the city." },
-    { "topic": "language", "text": "The name Milwaukee comes from a Native American word that is often said to mean gathering place by the water. People in the city speak English, and many families also speak Spanish." },
-    { "topic": "religion", "text": "Milwaukee has many beautiful old churches built by immigrant families. The Basilica of Saint Josaphat has a huge dome and was built using stones from an old post office in Chicago." },
-    { "topic": "history", "text": "Milwaukee started as three rival little towns run by three stubborn men. They built their streets to not line up, which is why some bridges downtown still cross the river at odd angles." },
-    { "topic": "history", "text": "Harley-Davidson motorcycles were born in Milwaukee, when two friends built their first motorbike in a tiny wooden shed. There is a whole museum of shiny motorcycles in the city." },
-    { "topic": "science", "text": "The first typewriter that really worked well was invented in Milwaukee. Its inventor arranged the letters in the pattern that computer keyboards still use, starting with Q, W, E, R, T, Y." },
-    { "topic": "sports", "text": "At Milwaukee Brewers baseball games, people dressed as giant sausages race around the field between innings. Fans cheer for the hot dog, the bratwurst, or the Polish sausage to win." },
-    { "topic": "sports", "text": "Milwaukee's basketball team is the Bucks, named after the deer that live in the Wisconsin woods. The team's mascot is a big friendly deer named Bango." },
-    { "topic": "sports", "text": "The Brewers play in a stadium with a giant roof that slides open on sunny days and closes when it rains or snows, so the baseball game can always go on." },
-    { "topic": "animals", "text": "At the Milwaukee Public Museum, you can walk into a warm garden where hundreds of live butterflies flutter around you, and one might even land right on your shoulder." },
-    { "topic": "people", "text": "Gene Wilder, the actor who played Willy Wonka in the famous chocolate factory movie, was born and grew up in Milwaukee." },
-    { "topic": "people", "text": "Golda Meir grew up in Milwaukee and went to school there as a girl. She later moved far away and became the prime minister of Israel, one of the first women to lead a country." },
-    { "topic": "fun", "text": "A bronze statue of the Fonz, a cool character from the old television show Happy Days, stands along the Milwaukee Riverwalk giving two thumbs up. The show was set in Milwaukee." },
-    { "topic": "government", "text": "Milwaukee is run by a mayor and a group of leaders called the Common Council. Each council member speaks for one part of the city at meetings in the old City Hall." }
+    {
+      "topic": "geography",
+      "text": "Milwaukee sits on the western shore of Lake Michigan, a lake so enormous that you cannot see across it. Standing on the beach, it looks just like an ocean.",
+      "levels": {
+        "starter": "Milwaukee is by a huge lake. It looks like the ocean!",
+        "early": "Milwaukee sits on Lake Michigan. The lake is so big you cannot see across it! It looks like an ocean.",
+        "growing": "Milwaukee sits on the western shore of Lake Michigan. The lake is so enormous that you cannot see across it. From the beach, it looks just like an ocean!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Three rivers flow together in the middle of Milwaukee and empty into Lake Michigan. A walking path called the Riverwalk follows the water right through downtown.",
+      "levels": {
+        "starter": "Three rivers meet in Milwaukee! A path runs by the water.",
+        "early": "Three rivers flow together in Milwaukee and into Lake Michigan. The Riverwalk path follows the water downtown!",
+        "growing": "In the middle of Milwaukee, three rivers flow together and empty into Lake Michigan. A walking path called the Riverwalk follows the water through downtown!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Milwaukee Art Museum has a pair of giant white wings on its roof that open each morning and fold up each night. From tip to tip they stretch wider than a jumbo jet!",
+      "levels": {
+        "starter": "The art museum has giant wings! They open and close each day.",
+        "early": "The Milwaukee Art Museum has giant wings on its roof! They open each morning and fold up at night.",
+        "growing": "The Milwaukee Art Museum has giant white wings that open and close each day. From tip to tip, they stretch wider than a jumbo jet!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Milwaukee's City Hall has a tall clock tower with a pointy green top. When it was finished long ago, it was one of the tallest buildings in the whole world.",
+      "levels": {
+        "starter": "Milwaukee's City Hall has a clock tower! Its pointy top is green.",
+        "early": "Milwaukee's City Hall has a tall clock tower. Long ago, it was among the world's tallest buildings!",
+        "growing": "Milwaukee's City Hall has a tall clock tower with a pointy green top. When it was finished long ago, it was one of the world's tallest buildings!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Mitchell Park Domes are three giant glass bubbles, each seven stories high. One is hot and sandy like a desert, one is a steamy rainforest, and one changes with the seasons.",
+      "levels": {
+        "starter": "The Domes are three big glass bubbles! One is like a desert.",
+        "early": "The Mitchell Park Domes are three giant glass bubbles. One is a desert, and one is a rainforest!",
+        "growing": "The Mitchell Park Domes are three giant glass bubbles, each seven stories high. One is a hot, sandy desert, and one is a steamy rainforest. The third changes with the seasons!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 570,000 people live in Milwaukee, which makes it the largest city in Wisconsin. Even so, the state capital is a different city called Madison.",
+      "levels": {
+        "starter": "Milwaukee is the biggest city in Wisconsin! But it is not the capital.",
+        "early": "About 570,000 people live in Milwaukee. It is the largest city in Wisconsin! But the capital is Madison.",
+        "growing": "About 570,000 people live in Milwaukee, the largest city in Wisconsin. Even so, the state capital is a different city called Madison."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Milwaukee loves frozen custard, a treat like ice cream but even thicker and creamier because it is made with egg yolks. Custard stands all over town serve a new flavor every day.",
+      "levels": {
+        "starter": "Milwaukee loves frozen custard! It is like thick ice cream.",
+        "early": "Milwaukee loves frozen custard. It is like ice cream but thicker and creamier! Stands serve a new flavor every day.",
+        "growing": "Milwaukee loves frozen custard, a treat like ice cream but thicker and creamier. It is made with egg yolks. Custard stands all over town serve a new flavor every day!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Cheese curds are a favorite snack in Milwaukee. Fresh ones squeak against your teeth when you bite them, and fried ones come out hot, golden, and gooey.",
+      "levels": {
+        "starter": "Fresh cheese curds squeak when you bite! Milwaukee loves them.",
+        "early": "Cheese curds are a favorite Milwaukee snack. Fresh ones squeak against your teeth! Fried ones are hot and gooey.",
+        "growing": "Cheese curds are a favorite snack in Milwaukee. Fresh ones squeak against your teeth when you bite them. Fried ones come out hot, golden, and gooey!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "On Friday nights, many Milwaukee families go out for a fish fry, a plate of crispy fried fish with potato pancakes and coleslaw. It is a tradition that is more than a hundred years old.",
+      "levels": {
+        "starter": "On Friday nights, Milwaukee families eat fish! The fish is crispy and fried.",
+        "early": "Many Milwaukee families go out for a Friday fish fry. They eat crispy fried fish! This tradition is over 100 years old.",
+        "growing": "On Friday nights, many Milwaukee families go out for a fish fry. They eat crispy fried fish with potato pancakes and coleslaw. The tradition is over 100 years old!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Milwaukee is called the City of Festivals. All summer long, the lakefront hosts parties celebrating Polish, German, Irish, Italian, and Mexican culture, with food, music, and dancing.",
+      "levels": {
+        "starter": "Milwaukee is the City of Festivals! There are parties all summer.",
+        "early": "Milwaukee is called the City of Festivals. All summer, the lakefront has parties with food and music!",
+        "growing": "Milwaukee is called the City of Festivals. All summer long, the lakefront hosts parties celebrating Polish, German, Irish, Italian, and Mexican culture. They have food, music, and dancing!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Summerfest in Milwaukee is one of the biggest music festivals on Earth. For about eleven days, hundreds of bands play on stages beside Lake Michigan.",
+      "levels": {
+        "starter": "Summerfest is a giant music party! Lots of bands play by the lake.",
+        "early": "Summerfest in Milwaukee is a giant music festival! Hundreds of bands play for about eleven days.",
+        "growing": "Summerfest is one of the biggest music festivals on Earth, and it happens in Milwaukee! Hundreds of bands play on stages beside Lake Michigan for about eleven days."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Polka music, with its bouncy accordion tunes, came to Milwaukee with German and Polish families long ago. People still hop and twirl to polkas at festivals in the city.",
+      "levels": {
+        "starter": "Milwaukee loves bouncy polka music! People hop and twirl to it.",
+        "early": "German and Polish families brought polka music to Milwaukee. People still hop and twirl to polkas!",
+        "growing": "Long ago, German and Polish families brought polka music to Milwaukee. Its bouncy accordion tunes still make people hop and twirl at festivals!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Milwaukee comes from a Native American word that is often said to mean gathering place by the water. People in the city speak English, and many families also speak Spanish.",
+      "levels": {
+        "starter": "Milwaukee's name comes from a Native word. It may mean gathering place by water!",
+        "early": "The name Milwaukee comes from a Native American word. It may mean gathering place by the water!",
+        "growing": "The name Milwaukee comes from a Native American word. It is often said to mean gathering place by the water. People there speak English, and many also speak Spanish."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Milwaukee has many beautiful old churches built by immigrant families. The Basilica of Saint Josaphat has a huge dome and was built using stones from an old post office in Chicago.",
+      "levels": {
+        "starter": "A Milwaukee church has a huge dome! Its stones came from a post office.",
+        "early": "The Basilica of Saint Josaphat has a huge dome. It was built with stones from an old post office!",
+        "growing": "Milwaukee has many beautiful old churches built by immigrant families. The Basilica of Saint Josaphat has a huge dome. It was built using stones from an old post office in Chicago!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Milwaukee started as three rival little towns run by three stubborn men. They built their streets to not line up, which is why some bridges downtown still cross the river at odd angles.",
+      "levels": {
+        "starter": "Milwaukee began as three little towns. Their streets did not line up!",
+        "early": "Milwaukee started as three rival towns. Their streets did not line up! So some bridges cross the river at odd angles.",
+        "growing": "Milwaukee started as three rival towns run by three stubborn men. They built their streets to not line up. That is why some bridges downtown cross the river at odd angles!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Harley-Davidson motorcycles were born in Milwaukee, when two friends built their first motorbike in a tiny wooden shed. There is a whole museum of shiny motorcycles in the city.",
+      "levels": {
+        "starter": "Harley-Davidson bikes began in Milwaukee! Two friends built one in a shed.",
+        "early": "Harley-Davidson motorcycles were born in Milwaukee! Two friends built the first one in a tiny shed.",
+        "growing": "Harley-Davidson motorcycles were born in Milwaukee. Two friends built their first motorbike in a tiny wooden shed. Now the city has a whole museum of shiny motorcycles!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The first typewriter that really worked well was invented in Milwaukee. Its inventor arranged the letters in the pattern that computer keyboards still use, starting with Q, W, E, R, T, Y.",
+      "levels": {
+        "starter": "The first good typewriter came from Milwaukee! Its letter order is still used.",
+        "early": "The first typewriter that worked well was invented in Milwaukee. Computer keyboards still use its letter pattern!",
+        "growing": "The first typewriter that really worked well was invented in Milwaukee. Its inventor arranged the letters in the pattern that keyboards still use. It starts with Q, W, E, R, T, Y!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "At Milwaukee Brewers baseball games, people dressed as giant sausages race around the field between innings. Fans cheer for the hot dog, the bratwurst, or the Polish sausage to win.",
+      "levels": {
+        "starter": "At Brewers games, people dress as sausages. Then they race!",
+        "early": "At Milwaukee Brewers games, people dressed as giant sausages race! Fans cheer for their favorite.",
+        "growing": "Between innings at Brewers baseball games, people dressed as giant sausages race around the field. Fans cheer for the hot dog, bratwurst, or Polish sausage!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Milwaukee's basketball team is the Bucks, named after the deer that live in the Wisconsin woods. The team's mascot is a big friendly deer named Bango.",
+      "levels": {
+        "starter": "The Bucks play basketball in Milwaukee! Their mascot is a deer named Bango.",
+        "early": "Milwaukee's basketball team is the Bucks. They are named after deer in the Wisconsin woods! Their mascot is Bango.",
+        "growing": "Milwaukee's basketball team is the Bucks. The name comes from the deer that live in the Wisconsin woods. Their mascot is a big, friendly deer named Bango!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The Brewers play in a stadium with a giant roof that slides open on sunny days and closes when it rains or snows, so the baseball game can always go on.",
+      "levels": {
+        "starter": "The Brewers have a roof that moves! It closes when it rains.",
+        "early": "The Brewers' stadium has a giant roof that slides open! It closes when it rains or snows.",
+        "growing": "The Brewers' stadium has a giant sliding roof. It opens on sunny days and closes when it rains or snows. So the baseball game can always go on!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "At the Milwaukee Public Museum, you can walk into a warm garden where hundreds of live butterflies flutter around you, and one might even land right on your shoulder.",
+      "levels": {
+        "starter": "Live butterflies fly all around you! One might land on you.",
+        "early": "The Milwaukee Public Museum has a warm butterfly garden. Hundreds of live butterflies flutter around you! One might land on your shoulder.",
+        "growing": "At the Milwaukee Public Museum, you can walk into a warm butterfly garden. Hundreds of live butterflies flutter around you, and one might even land on your shoulder!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Gene Wilder, the actor who played Willy Wonka in the famous chocolate factory movie, was born and grew up in Milwaukee.",
+      "levels": {
+        "starter": "Gene Wilder grew up in Milwaukee! He played Willy Wonka.",
+        "early": "Gene Wilder was born and grew up in Milwaukee. He played Willy Wonka in a famous movie!",
+        "growing": "Gene Wilder was born and grew up in Milwaukee. He was the actor who played Willy Wonka in the famous chocolate factory movie!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Golda Meir grew up in Milwaukee and went to school there as a girl. She later moved far away and became the prime minister of Israel, one of the first women to lead a country.",
+      "levels": {
+        "starter": "Golda Meir went to school in Milwaukee. Later, she led Israel!",
+        "early": "Golda Meir went to school in Milwaukee as a girl. Later, she became the leader of Israel!",
+        "growing": "Golda Meir grew up in Milwaukee. Later, she moved far away and became the prime minister of Israel. She was one of the first women to lead a country!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "A bronze statue of the Fonz, a cool character from the old television show Happy Days, stands along the Milwaukee Riverwalk giving two thumbs up. The show was set in Milwaukee.",
+      "levels": {
+        "starter": "The Fonz statue gives two thumbs up! It stands in Milwaukee.",
+        "early": "A bronze Fonz statue stands on the Milwaukee Riverwalk. He gives two thumbs up!",
+        "growing": "A bronze statue of the Fonz stands along the Milwaukee Riverwalk, giving two thumbs up. He was a cool character on the TV show Happy Days. The show was set in Milwaukee!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Milwaukee is run by a mayor and a group of leaders called the Common Council. Each council member speaks for one part of the city at meetings in the old City Hall.",
+      "levels": {
+        "starter": "Milwaukee has a mayor. Leaders help run the city too.",
+        "early": "Milwaukee is run by a mayor and the Common Council. They meet in the old City Hall!",
+        "growing": "Milwaukee is run by a mayor and a group of leaders called the Common Council. Each council member speaks for one part of the city. They meet in the old City Hall."
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-nm",
   "facts": [
-    { "topic": "geography", "text": "Albuquerque sits in the high desert of New Mexico, about a mile above sea level, with the Rio Grande river flowing right through the middle of town." },
-    { "topic": "geography", "text": "The Sandia Mountains rise more than 10,000 feet on the east side of Albuquerque. Sandia means watermelon in Spanish, and at sunset the mountains glow pink." },
-    { "topic": "geography", "text": "On the west side of Albuquerque are five small volcanoes that stopped erupting long ago, and you can hike right up to their tops." },
-    { "topic": "population", "text": "More than half a million people live in Albuquerque, making it the biggest city in New Mexico, even bigger than the capital, Santa Fe." },
-    { "topic": "government", "text": "Albuquerque is not the capital of New Mexico. Santa Fe is the capital, but Albuquerque is where most of the state's people live and work." },
-    { "topic": "landmarks", "text": "The Sandia Peak Tramway in Albuquerque is one of the longest cable car rides in the world, carrying people 2.7 miles up the mountain." },
-    { "topic": "landmarks", "text": "Old Town Albuquerque has a shady plaza and adobe buildings, and the San Felipe de Neri church there has held services since 1793." },
-    { "topic": "landmarks", "text": "Petroglyph National Monument on the edge of Albuquerque has more than 20,000 pictures of animals, people, and symbols carved into black volcanic rocks hundreds of years ago." },
-    { "topic": "language", "text": "English and Spanish are both spoken all over Albuquerque, and Spanish has been heard in the Rio Grande valley for more than 400 years." },
-    { "topic": "language", "text": "Albuquerque was named after a Spanish duke, and the name used to have an extra letter r in it, Alburquerque, before the spelling was shortened." },
-    { "topic": "food", "text": "Restaurants in Albuquerque ask Red or green? That means which kind of chile sauce you want. If you want both, you say Christmas!" },
-    { "topic": "food", "text": "Every fall, Albuquerque smells wonderful as green chiles roast in big spinning cages outside grocery stores and parking lots." },
-    { "topic": "food", "text": "Sopaipillas are puffy fried pillows of dough served in Albuquerque with honey, and biscochitos are crisp anise and cinnamon cookies loved at Christmas." },
-    { "topic": "religion", "text": "On Christmas Eve, people in Albuquerque line sidewalks and rooftops with luminarias, paper bags with candles inside, to light the way to church." },
-    { "topic": "religion", "text": "The Pueblo peoples who have lived near Albuquerque for centuries keep sacred dances and ceremonies that follow the seasons of planting and harvest." },
-    { "topic": "culture", "text": "Every October, hundreds of hot air balloons rise over Albuquerque at sunrise during the Balloon Fiesta, the largest balloon festival in the world." },
-    { "topic": "culture", "text": "Albuquerque hosts the Gathering of Nations each spring, where Native American dancers and drummers from hundreds of tribes come together in a giant powwow." },
-    { "topic": "history", "text": "Albuquerque was founded in 1706 by Spanish settlers who built a small village around a plaza and church beside the Rio Grande." },
-    { "topic": "history", "text": "The famous Route 66 highway ran right through Albuquerque, and its main street still glows with old neon motel and diner signs." },
-    { "topic": "animals", "text": "Roadrunners dash across yards in Albuquerque, and every winter thousands of sandhill cranes come to rest in the cottonwood forest along the Rio Grande." },
-    { "topic": "sports", "text": "Albuquerque's baseball team is called the Isotopes, a name borrowed from a made up team on the cartoon show The Simpsons." },
-    { "topic": "science", "text": "A wind pattern called the Albuquerque Box lets balloons drift one way low in the sky and float back the other way up high, landing near where they started." },
-    { "topic": "science", "text": "Microsoft, one of the biggest computer companies in the world, was started in Albuquerque in 1975 by two young friends named Bill Gates and Paul Allen." },
-    { "topic": "music", "text": "Albuquerque holds one of the biggest flamenco festivals outside of Spain, with dancers stamping their feet to fast guitar music every summer." },
-    { "topic": "fun", "text": "In old cartoons, Bugs Bunny often pops out of a hole and says he should have taken a left turn at Albuquerque, which made the city famous to kids everywhere." }
+    {
+      "topic": "geography",
+      "text": "Albuquerque sits in the high desert of New Mexico, about a mile above sea level, with the Rio Grande river flowing right through the middle of town.",
+      "levels": {
+        "starter": "Albuquerque is in a high desert. A river runs through the middle!",
+        "early": "Albuquerque is in the high desert of New Mexico. It is about a mile up! The Rio Grande flows through the middle.",
+        "growing": "Albuquerque sits in the high desert of New Mexico, about a mile above sea level. The Rio Grande river flows right through the middle of town."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Sandia Mountains rise more than 10,000 feet on the east side of Albuquerque. Sandia means watermelon in Spanish, and at sunset the mountains glow pink.",
+      "levels": {
+        "starter": "The Sandia Mountains glow pink at sunset! Sandia means watermelon.",
+        "early": "The Sandia Mountains rise more than 10,000 feet by Albuquerque. Sandia means watermelon in Spanish! At sunset, they glow pink.",
+        "growing": "The Sandia Mountains rise more than 10,000 feet on the east side of Albuquerque. Sandia means watermelon in Spanish. At sunset, the mountains glow pink!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "On the west side of Albuquerque are five small volcanoes that stopped erupting long ago, and you can hike right up to their tops.",
+      "levels": {
+        "starter": "Albuquerque has five small volcanoes. They stopped long ago. You can hike up!",
+        "early": "Albuquerque has five small volcanoes on its west side. They stopped erupting long ago. You can hike to their tops!",
+        "growing": "On the west side of Albuquerque are five small volcanoes. They stopped erupting long ago, and you can hike right up to their tops!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than half a million people live in Albuquerque, making it the biggest city in New Mexico, even bigger than the capital, Santa Fe.",
+      "levels": {
+        "starter": "Lots of people live in Albuquerque! It is New Mexico's biggest city.",
+        "early": "More than half a million people live in Albuquerque. It is the biggest city in New Mexico!",
+        "growing": "More than half a million people live in Albuquerque. That makes it the biggest city in New Mexico. It is even bigger than the capital, Santa Fe!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Albuquerque is not the capital of New Mexico. Santa Fe is the capital, but Albuquerque is where most of the state's people live and work.",
+      "levels": {
+        "starter": "Albuquerque is not the capital. Santa Fe is! But lots of people live there.",
+        "early": "Albuquerque is not the capital of New Mexico. Santa Fe is! But Albuquerque is where most people live and work.",
+        "growing": "Santa Fe is the capital of New Mexico, not Albuquerque. But Albuquerque is where most of the state's people live and work."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Sandia Peak Tramway in Albuquerque is one of the longest cable car rides in the world, carrying people 2.7 miles up the mountain.",
+      "levels": {
+        "starter": "A cable car rides up the mountain! It is a very long ride.",
+        "early": "The Sandia Peak Tramway goes up a mountain in Albuquerque. It is one of the world's longest cable car rides!",
+        "growing": "In Albuquerque, the Sandia Peak Tramway carries people 2.7 miles up the mountain. It is one of the longest cable car rides in the world!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Old Town Albuquerque has a shady plaza and adobe buildings, and the San Felipe de Neri church there has held services since 1793.",
+      "levels": {
+        "starter": "Old Town has a shady plaza. Its church is very old!",
+        "early": "Old Town Albuquerque has a shady plaza and adobe buildings. Its church has held services since 1793!",
+        "growing": "Old Town Albuquerque has a shady plaza and adobe buildings. The San Felipe de Neri church there has held services since 1793!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Petroglyph National Monument on the edge of Albuquerque has more than 20,000 pictures of animals, people, and symbols carved into black volcanic rocks hundreds of years ago.",
+      "levels": {
+        "starter": "Black rocks near Albuquerque have pictures! Some show animals and people.",
+        "early": "Petroglyph National Monument is near Albuquerque. It has more than 20,000 pictures carved into black rocks!",
+        "growing": "Petroglyph National Monument is on the edge of Albuquerque. It has more than 20,000 pictures carved into black volcanic rocks. They show animals, people, and symbols from long ago."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English and Spanish are both spoken all over Albuquerque, and Spanish has been heard in the Rio Grande valley for more than 400 years.",
+      "levels": {
+        "starter": "People in Albuquerque speak English and Spanish. Spanish has been there a long time!",
+        "early": "People all over Albuquerque speak English and Spanish. Spanish has been heard there for more than 400 years!",
+        "growing": "English and Spanish are both spoken all over Albuquerque. Spanish has been heard in the Rio Grande valley for more than 400 years!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Albuquerque was named after a Spanish duke, and the name used to have an extra letter r in it, Alburquerque, before the spelling was shortened.",
+      "levels": {
+        "starter": "Albuquerque is named for a Spanish duke. Its name once had an extra r!",
+        "early": "Albuquerque was named after a Spanish duke. Its name once had an extra r! It was spelled Alburquerque.",
+        "growing": "Albuquerque was named after a Spanish duke. The name used to have an extra letter r in it, Alburquerque. Later, the spelling was shortened."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Restaurants in Albuquerque ask Red or green? That means which kind of chile sauce you want. If you want both, you say Christmas!",
+      "levels": {
+        "starter": "Albuquerque has red or green chile sauce. Want both? Say Christmas!",
+        "early": "Restaurants in Albuquerque ask, Red or green? They mean which chile sauce you want. If you want both, say Christmas!",
+        "growing": "Restaurants in Albuquerque ask, Red or green? That means which kind of chile sauce you want. If you want both, you say Christmas!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Every fall, Albuquerque smells wonderful as green chiles roast in big spinning cages outside grocery stores and parking lots.",
+      "levels": {
+        "starter": "Green chiles roast each fall. Albuquerque smells so good!",
+        "early": "Every fall, Albuquerque smells wonderful! Green chiles roast in big spinning cages outside stores.",
+        "growing": "Every fall, Albuquerque smells wonderful. Green chiles roast in big spinning cages outside grocery stores and in parking lots!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Sopaipillas are puffy fried pillows of dough served in Albuquerque with honey, and biscochitos are crisp anise and cinnamon cookies loved at Christmas.",
+      "levels": {
+        "starter": "Sopaipillas are puffy dough with honey. Biscochitos are crisp cookies!",
+        "early": "In Albuquerque, puffy sopaipillas come with honey. Biscochitos are crisp cookies loved at Christmas!",
+        "growing": "Sopaipillas are puffy fried pillows of dough served in Albuquerque with honey. Biscochitos are crisp anise and cinnamon cookies loved at Christmas."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "On Christmas Eve, people in Albuquerque line sidewalks and rooftops with luminarias, paper bags with candles inside, to light the way to church.",
+      "levels": {
+        "starter": "Bags with candles glow on Christmas Eve. They light the way to church.",
+        "early": "On Christmas Eve, people in Albuquerque set out luminarias. These are paper bags with candles inside! They light the way to church.",
+        "growing": "On Christmas Eve, people in Albuquerque line sidewalks and rooftops with luminarias. These paper bags with candles inside light the way to church."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "The Pueblo peoples who have lived near Albuquerque for centuries keep sacred dances and ceremonies that follow the seasons of planting and harvest.",
+      "levels": {
+        "starter": "Pueblo peoples live near Albuquerque. Their sacred dances follow the seasons!",
+        "early": "The Pueblo peoples have lived near Albuquerque for centuries. Their sacred dances follow the seasons of planting and harvest.",
+        "growing": "The Pueblo peoples have lived near Albuquerque for centuries. They keep sacred dances and ceremonies that follow the seasons of planting and harvest."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every October, hundreds of hot air balloons rise over Albuquerque at sunrise during the Balloon Fiesta, the largest balloon festival in the world.",
+      "levels": {
+        "starter": "Lots of balloons rise over Albuquerque! It is the biggest balloon party.",
+        "early": "Every October, hundreds of hot air balloons rise over Albuquerque. This is the Balloon Fiesta, the biggest in the world!",
+        "growing": "Every October, hundreds of hot air balloons rise over Albuquerque at sunrise. This is the Balloon Fiesta, the largest balloon festival in the world!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Albuquerque hosts the Gathering of Nations each spring, where Native American dancers and drummers from hundreds of tribes come together in a giant powwow.",
+      "levels": {
+        "starter": "Each spring, Albuquerque has a giant powwow! Dancers come from lots of tribes.",
+        "early": "Each spring, Albuquerque hosts the Gathering of Nations. It is a giant powwow! Dancers and drummers come from hundreds of tribes.",
+        "growing": "Each spring, Albuquerque hosts the Gathering of Nations, a giant powwow. Native American dancers and drummers from hundreds of tribes come together there."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Albuquerque was founded in 1706 by Spanish settlers who built a small village around a plaza and church beside the Rio Grande.",
+      "levels": {
+        "starter": "Spanish settlers started Albuquerque long ago. They built a small village!",
+        "early": "Spanish settlers founded Albuquerque in 1706. They built a village by the Rio Grande. It had a plaza and a church.",
+        "growing": "Albuquerque was founded in 1706 by Spanish settlers. They built a small village around a plaza and church beside the Rio Grande."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The famous Route 66 highway ran right through Albuquerque, and its main street still glows with old neon motel and diner signs.",
+      "levels": {
+        "starter": "Route 66 ran through Albuquerque! Old signs still glow there.",
+        "early": "The famous Route 66 highway ran right through Albuquerque. Its main street still glows with old neon signs!",
+        "growing": "The famous Route 66 highway ran right through Albuquerque. Its main street still glows with old neon signs from motels and diners!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Roadrunners dash across yards in Albuquerque, and every winter thousands of sandhill cranes come to rest in the cottonwood forest along the Rio Grande.",
+      "levels": {
+        "starter": "Roadrunners dash across yards in Albuquerque! Cranes come to rest each winter.",
+        "early": "Roadrunners dash across yards in Albuquerque! In winter, thousands of sandhill cranes come to rest there.",
+        "growing": "Roadrunners dash across yards in Albuquerque. Every winter, thousands of sandhill cranes come to the city. They rest in the cottonwood forest along the Rio Grande."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Albuquerque's baseball team is called the Isotopes, a name borrowed from a made up team on the cartoon show The Simpsons.",
+      "levels": {
+        "starter": "Albuquerque's baseball team is the Isotopes! The name is from a cartoon.",
+        "early": "Albuquerque's baseball team is called the Isotopes. The name comes from a made-up team on The Simpsons!",
+        "growing": "Albuquerque's baseball team is called the Isotopes. The name was borrowed from a made-up team on the cartoon show The Simpsons!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A wind pattern called the Albuquerque Box lets balloons drift one way low in the sky and float back the other way up high, landing near where they started.",
+      "levels": {
+        "starter": "The Albuquerque Box is a special wind. Balloons go out and come back!",
+        "early": "Albuquerque has a wind pattern called the Albuquerque Box. Low winds push balloons one way. High winds bring them back!",
+        "growing": "A wind pattern called the Albuquerque Box lets balloons drift one way down low. Up high, they float back the other way. They can land near where they started!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Microsoft, one of the biggest computer companies in the world, was started in Albuquerque in 1975 by two young friends named Bill Gates and Paul Allen.",
+      "levels": {
+        "starter": "Two friends started Microsoft in Albuquerque! It is a big computer company.",
+        "early": "Microsoft is a huge computer company. Two young friends started it in Albuquerque in 1975! They were Bill Gates and Paul Allen.",
+        "growing": "Microsoft is one of the biggest computer companies in the world. Two young friends, Bill Gates and Paul Allen, started it in Albuquerque in 1975!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Albuquerque holds one of the biggest flamenco festivals outside of Spain, with dancers stamping their feet to fast guitar music every summer.",
+      "levels": {
+        "starter": "Flamenco dancers stamp their feet in Albuquerque! They dance to fast guitar music.",
+        "early": "Albuquerque has a huge flamenco festival every summer! Few places outside Spain have a bigger one. Dancers stamp to fast guitar music!",
+        "growing": "Every summer, Albuquerque holds one of the biggest flamenco festivals outside of Spain. Dancers stamp their feet to fast guitar music!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "In old cartoons, Bugs Bunny often pops out of a hole and says he should have taken a left turn at Albuquerque, which made the city famous to kids everywhere.",
+      "levels": {
+        "starter": "Bugs Bunny pops out of a hole. He should have turned left at Albuquerque!",
+        "early": "In old cartoons, Bugs Bunny pops out of a hole. He says he should have turned left at Albuquerque!",
+        "growing": "In old cartoons, Bugs Bunny often pops out of a hole. He says he should have taken a left turn at Albuquerque! That made the city famous to kids everywhere."
+      }
+    }
   ]
 }

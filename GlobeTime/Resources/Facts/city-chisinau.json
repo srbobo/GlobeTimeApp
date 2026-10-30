@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-mda",
   "facts": [
-    { "topic": "geography", "text": "Chisinau is the capital of Moldova, a small country in Eastern Europe tucked between Romania and Ukraine. The city sits on gentle hills near the middle of the country." },
-    { "topic": "geography", "text": "Rolling hills covered with grapevines, orchards, and fields of sunflowers surround Chisinau. In summer, the countryside around the city glows yellow." },
-    { "topic": "geography", "text": "Chisinau is one of the greenest capital cities in Europe. It has many parks and lakes, and shady chestnut and linden trees line the streets." },
-    { "topic": "geography", "text": "In the middle of Chisinau is a park with a big lake where people row boats in summer. A long outdoor staircase with little waterfalls leads down to the shore." },
-    { "topic": "population", "text": "More than half a million people live in Chisinau. It is by far the largest city in Moldova, and about one out of every five Moldovans lives there." },
-    { "topic": "language", "text": "People in Chisinau speak Romanian, and many also speak Russian. The city's name is said kee-shee-NOW, and to say hello you can say buna." },
-    { "topic": "language", "text": "The name Chisinau is thought to come from old words meaning new spring, because the first village grew up around a spring of fresh water." },
-    { "topic": "history", "text": "Chisinau was first written about in 1436, when it was just a small village beside a river. It took hundreds of years to grow into a capital city." },
-    { "topic": "history", "text": "About 200 years ago, the famous Russian poet Alexander Pushkin lived in Chisinau for three years. The little house where he stayed is now a museum." },
-    { "topic": "people", "text": "Stephen the Great ruled this land more than 500 years ago and built many churches. A statue of him holding a cross and a sword stands at the entrance to Chisinau's central park." },
-    { "topic": "landmarks", "text": "In the heart of Chisinau stands a white Triumphal Arch built in 1840. Behind it rise the bell tower and dome of the city's Nativity Cathedral, surrounded by a leafy park." },
-    { "topic": "landmarks", "text": "Chisinau's central park is more than 200 years old. Along one path, called the Alley of Classics, stand stone busts of famous writers and poets." },
-    { "topic": "landmarks", "text": "Chisinau's Central Market is a huge open-air market where farmers sell cherries, honey, pickles, fresh cheese, and mountains of walnuts." },
-    { "topic": "landmarks", "text": "Just outside Chisinau, there is an underground town of tunnels more than 120 miles long. The tunnels have street names, and cars drive through them past millions of bottles kept cool in the dark." },
-    { "topic": "culture", "text": "On special days, people in Chisinau wear traditional white blouses and shirts covered with colorful embroidery of flowers and geometric patterns stitched by hand." },
-    { "topic": "culture", "text": "Moldovans are famous for welcoming guests. In Chisinau, a visitor is quickly offered a seat, a plate of food, and a glass of something to drink." },
-    { "topic": "food", "text": "A favorite food in Chisinau is mamaliga, a soft yellow cornmeal porridge served with salty sheep cheese and sour cream. It is a lot like polenta." },
-    { "topic": "food", "text": "Placinte are flat, round pastries sold all over Chisinau, stuffed with cheese, potatoes, cabbage, or sweet cherries, and eaten warm with your hands." },
-    { "topic": "food", "text": "Sarmale are little rolls of cabbage or grape leaves stuffed with rice and meat. Families in Chisinau make big pots of them for holidays and birthdays." },
-    { "topic": "religion", "text": "Most people in Chisinau are Orthodox Christians. Easter is the biggest holiday of the year, and families dye eggs red and greet each other with the words Christ is risen." },
-    { "topic": "holidays", "text": "On the first day of March, people in Chisinau pin a tiny red and white string called a martisor to their coats. At the end of the month, they tie it to a blossoming tree for good luck." },
-    { "topic": "animals", "text": "Moldova's flag and coat of arms show the head of an aurochs, a giant wild ox that once roamed Moldova's forests, with a star shining between its horns." },
-    { "topic": "science", "text": "Chisinau has one of the biggest fleets of trolleybuses in Europe. These electric buses get their power from wires strung above the streets, so they are quiet and clean." },
-    { "topic": "music", "text": "At weddings and festivals in Chisinau, everyone joins hands in a big circle and dances the hora, stepping and spinning together to fast fiddle and accordion music." },
-    { "topic": "government", "text": "Chisinau is where Moldova's president and parliament work. The Parliament building faces a wide square where the whole city gathers for concerts and parades." }
+    {
+      "topic": "geography",
+      "text": "Chisinau is the capital of Moldova, a small country in Eastern Europe tucked between Romania and Ukraine. The city sits on gentle hills near the middle of the country.",
+      "levels": {
+        "starter": "Chisinau is the capital of Moldova. The city sits on hills!",
+        "early": "Chisinau is the capital of Moldova. Moldova is a small country between Romania and Ukraine. The city sits on gentle hills.",
+        "growing": "Chisinau is the capital of Moldova, a small country in Eastern Europe. Moldova is tucked between Romania and Ukraine. The city sits on gentle hills near the middle of the country."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Rolling hills covered with grapevines, orchards, and fields of sunflowers surround Chisinau. In summer, the countryside around the city glows yellow.",
+      "levels": {
+        "starter": "Sunflowers grow near Chisinau. In summer, the land glows yellow!",
+        "early": "Hills with grapevines and sunflowers surround Chisinau. In summer, the land around the city glows yellow!",
+        "growing": "Chisinau is surrounded by rolling hills of grapevines, orchards, and sunflower fields. In summer, the countryside around the city glows yellow!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Chisinau is one of the greenest capital cities in Europe. It has many parks and lakes, and shady chestnut and linden trees line the streets.",
+      "levels": {
+        "starter": "Chisinau is a very green city! It has lots of parks.",
+        "early": "Chisinau is one of the greenest capitals in Europe. It has many parks, lakes, and shady trees!",
+        "growing": "Chisinau is one of the greenest capital cities in Europe. It has many parks and lakes, and shady chestnut and linden trees line its streets."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "In the middle of Chisinau is a park with a big lake where people row boats in summer. A long outdoor staircase with little waterfalls leads down to the shore.",
+      "levels": {
+        "starter": "Chisinau has a lake in a park. People row boats on it!",
+        "early": "A park in Chisinau's middle has a big lake. People row boats on it in summer!",
+        "growing": "In the middle of Chisinau, a park has a big lake. People row boats there in summer. A long staircase with little waterfalls leads down to the shore!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than half a million people live in Chisinau. It is by far the largest city in Moldova, and about one out of every five Moldovans lives there.",
+      "levels": {
+        "starter": "Chisinau is Moldova's biggest city by far! Lots of people live there.",
+        "early": "More than half a million people live in Chisinau. It is the biggest city in Moldova by far!",
+        "growing": "More than half a million people live in Chisinau. It is by far the largest city in Moldova. About one out of every five Moldovans lives there!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Chisinau speak Romanian, and many also speak Russian. The city's name is said kee-shee-NOW, and to say hello you can say buna.",
+      "levels": {
+        "starter": "People in Chisinau speak Romanian. To say hi, say buna!",
+        "early": "People in Chisinau speak Romanian, and many speak Russian too. To say hello, you can say buna!",
+        "growing": "People in Chisinau speak Romanian, and many also speak Russian. You say the city's name like kee-shee-NOW. To say hello, you can say buna!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Chisinau is thought to come from old words meaning new spring, because the first village grew up around a spring of fresh water.",
+      "levels": {
+        "starter": "Chisinau may mean new spring! The first village grew by a spring.",
+        "early": "Chisinau's name may mean new spring. The first village grew up around a fresh spring!",
+        "growing": "People think the name Chisinau comes from old words meaning new spring. The first village grew up around a spring of fresh water."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Chisinau was first written about in 1436, when it was just a small village beside a river. It took hundreds of years to grow into a capital city.",
+      "levels": {
+        "starter": "Chisinau was a small village long ago. It grew into a capital city!",
+        "early": "Chisinau was first written about in 1436. Back then, it was a small village by a river.",
+        "growing": "In 1436, Chisinau was first written about. It was just a small village beside a river. It took hundreds of years to become a capital city!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "About 200 years ago, the famous Russian poet Alexander Pushkin lived in Chisinau for three years. The little house where he stayed is now a museum.",
+      "levels": {
+        "starter": "A famous poet lived in Chisinau. His house is a museum now!",
+        "early": "The poet Alexander Pushkin lived in Chisinau for three years. His little house is now a museum!",
+        "growing": "Alexander Pushkin, a famous Russian poet, lived in Chisinau for three years. That was about 200 years ago! His little house there is now a museum."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Stephen the Great ruled this land more than 500 years ago and built many churches. A statue of him holding a cross and a sword stands at the entrance to Chisinau's central park.",
+      "levels": {
+        "starter": "Stephen the Great ruled long ago. His statue is in Chisinau!",
+        "early": "Stephen the Great ruled this land over 500 years ago. He built many churches. His statue stands at Chisinau's central park!",
+        "growing": "Stephen the Great ruled this land over 500 years ago and built many churches. His statue holds a cross and a sword. It stands at the entrance to Chisinau's central park."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the heart of Chisinau stands a white Triumphal Arch built in 1840. Behind it rise the bell tower and dome of the city's Nativity Cathedral, surrounded by a leafy park.",
+      "levels": {
+        "starter": "Chisinau has a big white arch. A church stands behind it!",
+        "early": "A white Triumphal Arch stands in the heart of Chisinau. Behind it is a cathedral with a bell tower.",
+        "growing": "A white Triumphal Arch built in 1840 stands in the heart of Chisinau. Behind it rise the bell tower and dome of Nativity Cathedral, in a leafy park."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Chisinau's central park is more than 200 years old. Along one path, called the Alley of Classics, stand stone busts of famous writers and poets.",
+      "levels": {
+        "starter": "Chisinau's main park is very old! Statues of writers line a path.",
+        "early": "Chisinau's central park is over 200 years old. One path has stone busts of famous writers!",
+        "growing": "Chisinau's central park is more than 200 years old. One path is called the Alley of Classics. Stone busts of famous writers and poets stand along it!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Chisinau's Central Market is a huge open-air market where farmers sell cherries, honey, pickles, fresh cheese, and mountains of walnuts.",
+      "levels": {
+        "starter": "Chisinau has a huge outdoor market! Farmers sell cherries and honey there.",
+        "early": "Chisinau's Central Market is huge and open-air. Farmers sell cherries, honey, cheese, and piles of walnuts!",
+        "growing": "Chisinau's Central Market is a huge open-air market. Farmers sell cherries, honey, pickles, fresh cheese, and mountains of walnuts there!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Just outside Chisinau, there is an underground town of tunnels more than 120 miles long. The tunnels have street names, and cars drive through them past millions of bottles kept cool in the dark.",
+      "levels": {
+        "starter": "Near Chisinau is an underground town! Cars drive in its tunnels.",
+        "early": "Near Chisinau, there are tunnels over 120 miles long! They have street names, and cars drive in them!",
+        "growing": "Just outside Chisinau is an underground town of tunnels more than 120 miles long. The tunnels have street names! Cars drive past millions of bottles kept cool in the dark."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "On special days, people in Chisinau wear traditional white blouses and shirts covered with colorful embroidery of flowers and geometric patterns stitched by hand.",
+      "levels": {
+        "starter": "On special days, people wear white shirts. Flowers are sewn on by hand!",
+        "early": "On special days, people in Chisinau wear white shirts. They have colorful flowers stitched by hand!",
+        "growing": "On special days, people in Chisinau wear traditional white blouses and shirts. They are covered with colorful embroidery of flowers and geometric patterns, stitched by hand!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Moldovans are famous for welcoming guests. In Chisinau, a visitor is quickly offered a seat, a plate of food, and a glass of something to drink.",
+      "levels": {
+        "starter": "Moldovans welcome guests! In Chisinau, you get food fast.",
+        "early": "Moldovans are famous for welcoming guests. A visitor in Chisinau gets food and a drink fast!",
+        "growing": "Moldovans are famous for welcoming guests. Visitors in Chisinau are quickly offered a seat, a plate of food, and a drink!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite food in Chisinau is mamaliga, a soft yellow cornmeal porridge served with salty sheep cheese and sour cream. It is a lot like polenta.",
+      "levels": {
+        "starter": "People in Chisinau love mamaliga. It is soft and yellow!",
+        "early": "A favorite food in Chisinau is mamaliga. It is soft corn porridge with cheese and sour cream!",
+        "growing": "A favorite food in Chisinau is mamaliga, a soft yellow cornmeal porridge much like polenta. People eat it with salty sheep cheese and sour cream!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Placinte are flat, round pastries sold all over Chisinau, stuffed with cheese, potatoes, cabbage, or sweet cherries, and eaten warm with your hands.",
+      "levels": {
+        "starter": "You can get placinte all over Chisinau. You eat them with your hands!",
+        "early": "Placinte are flat, round pastries sold all over Chisinau. They are stuffed with cheese, potatoes, or cherries!",
+        "growing": "Flat, round pastries called placinte are sold all over Chisinau. They are stuffed with cheese, potatoes, cabbage, or sweet cherries. People eat them warm with their hands!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Sarmale are little rolls of cabbage or grape leaves stuffed with rice and meat. Families in Chisinau make big pots of them for holidays and birthdays.",
+      "levels": {
+        "starter": "Sarmale are little cabbage rolls. Chisinau families make big pots!",
+        "early": "Sarmale are little rolls of cabbage or grape leaves. They hold rice and meat. Families in Chisinau make them for holidays.",
+        "growing": "Sarmale are little rolls of cabbage or grape leaves. Each one is stuffed with rice and meat. For holidays and birthdays, Chisinau families cook big pots of them!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Chisinau are Orthodox Christians. Easter is the biggest holiday of the year, and families dye eggs red and greet each other with the words Christ is risen.",
+      "levels": {
+        "starter": "Easter is a big day in Chisinau. Families dye eggs red!",
+        "early": "Most people in Chisinau are Orthodox Christians. Easter is their biggest holiday. Families dye eggs red!",
+        "growing": "Most people in Chisinau are Orthodox Christians. Easter is the biggest holiday of the year! Families dye eggs red and greet each other by saying Christ is risen."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On the first day of March, people in Chisinau pin a tiny red and white string called a martisor to their coats. At the end of the month, they tie it to a blossoming tree for good luck.",
+      "levels": {
+        "starter": "People wear a martisor in March. It is red and white!",
+        "early": "In March, Chisinau people wear a martisor. This string is red and white. Later, they tie it to a tree for luck!",
+        "growing": "On March 1, people in Chisinau pin a martisor to their coats. This tiny string is red and white. At month's end, they tie it to a blossoming tree for good luck!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Moldova's flag and coat of arms show the head of an aurochs, a giant wild ox that once roamed Moldova's forests, with a star shining between its horns.",
+      "levels": {
+        "starter": "Moldova's flag has a big ox head! A star is between its horns.",
+        "early": "Moldova's flag shows the head of an aurochs. That was a giant wild ox! A star shines between its horns.",
+        "growing": "Moldova's flag and coat of arms show the head of an aurochs. A star shines between its horns. The aurochs was a giant wild ox that once roamed Moldova's forests."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Chisinau has one of the biggest fleets of trolleybuses in Europe. These electric buses get their power from wires strung above the streets, so they are quiet and clean.",
+      "levels": {
+        "starter": "Chisinau has lots of electric buses. They run on wires!",
+        "early": "Chisinau has one of the biggest trolleybus fleets in Europe. These buses get power from wires overhead!",
+        "growing": "Chisinau has one of the biggest fleets of trolleybuses in Europe. These electric buses get power from wires above the streets. That makes them quiet and clean!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "At weddings and festivals in Chisinau, everyone joins hands in a big circle and dances the hora, stepping and spinning together to fast fiddle and accordion music.",
+      "levels": {
+        "starter": "In Chisinau, people dance in a circle! They hold hands and spin.",
+        "early": "At weddings in Chisinau, everyone dances the hora. They hold hands in a big circle!",
+        "growing": "At weddings and festivals in Chisinau, everyone dances the hora. They join hands in a big circle. They step and spin to fast fiddle and accordion music!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Chisinau is where Moldova's president and parliament work. The Parliament building faces a wide square where the whole city gathers for concerts and parades.",
+      "levels": {
+        "starter": "Moldova's leaders work in Chisinau. There are concerts in the big square!",
+        "early": "Moldova's president and parliament work in Chisinau. People gather in a big square for concerts!",
+        "growing": "Chisinau is where Moldova's president and parliament work. The Parliament building faces a wide square. The whole city gathers there for concerts and parades!"
+      }
+    }
   ]
 }

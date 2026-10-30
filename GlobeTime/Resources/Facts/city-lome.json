@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-tgo",
   "facts": [
-    { "topic": "geography", "text": "Lomé sits on the Atlantic coast of West Africa, on a bay called the Gulf of Guinea. Long sandy beaches lined with coconut palms stretch along the edge of the city." },
-    { "topic": "geography", "text": "Lomé is one of the only capital cities in the world built right against a border. The western edge of the city touches the country of Ghana, and people walk across every day." },
-    { "topic": "population", "text": "About 2 million people live in and around Lomé, which is roughly one out of every four people in Togo. It is by far the biggest city in the country." },
-    { "topic": "language", "text": "French is the official language in Lomé, but most people also speak Ewe or Mina, two African languages that are closely related." },
-    { "topic": "language", "text": "The name Lomé comes from an Ewe phrase meaning among the alo trees, because the first village here was built in a grove of those small trees." },
-    { "topic": "religion", "text": "In Lomé, Christians, Muslims, and followers of Vodun live side by side. Vodun is a traditional religion that honors spirits of nature and respected ancestors." },
-    { "topic": "landmarks", "text": "The Sacred Heart Cathedral in the middle of Lomé was built in 1902. Its white and red brick towers rise above the busy market streets." },
-    { "topic": "landmarks", "text": "The Grand Market of Lomé is a three-story building and the streets around it, packed with sellers of cloth, spices, shoes, baskets, and just about everything else." },
-    { "topic": "landmarks", "text": "The Independence Monument in Lomé is a tall white sculpture built to celebrate the day Togo became its own country. People gather there for national holidays." },
-    { "topic": "landmarks", "text": "The tallest building in Togo stands in Lomé: a round hotel tower with about 36 floors that can be seen from all over the city." },
-    { "topic": "culture", "text": "The cloth sellers of Lomé's Grand Market became so successful that people nicknamed them the Nana Benz, after the fancy cars they could afford to buy." },
-    { "topic": "culture", "text": "People in Lomé wear clothes sewn from pagne, a bright cotton cloth printed with bold patterns. Mothers use a length of it to tie their babies safely onto their backs." },
-    { "topic": "food", "text": "A favorite meal in Lomé is fufu, a soft dough made by pounding boiled yams, eaten by pinching off a piece and dipping it into a spicy soup." },
-    { "topic": "food", "text": "Street vendors in Lomé sell koliko, crispy fried yam sticks like fries, along with grilled fish fresh from the ocean and coconuts chopped open to drink." },
-    { "topic": "food", "text": "Because of its French history, Lomé has bakeries on many corners selling long crusty baguettes, which people buy fresh every morning." },
-    { "topic": "history", "text": "Lomé was founded by Ewe people in the 1700s. In 1897 it became the capital of a German colony, and some buildings from that time still stand in the old town." },
-    { "topic": "history", "text": "Lomé grew into an important port because ships could anchor near the shore. Long ago, a long wooden pier reached out into the ocean so goods could be loaded onto boats." },
-    { "topic": "science", "text": "Lomé has one of the only natural deep-water harbors in West Africa. Enormous container ships from around the world dock there to unload cars, food, and machines." },
-    { "topic": "fun", "text": "The fastest way to get around Lomé is on a zemidjan, a motorcycle taxi. The name comes from words meaning take me quickly, and thousands of them zip through the streets." },
-    { "topic": "people", "text": "Each morning, fishermen in Lomé paddle long wooden canoes out through the waves, then a whole team hauls the heavy nets back onto the beach, singing as they pull." },
-    { "topic": "animals", "text": "Sea turtles crawl onto quiet beaches near Lomé at night to bury their eggs in the sand. Local groups work to protect the nests until the babies hatch and scurry to the sea." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Lomé. The national stadium seats about 30,000 fans, and Emmanuel Adebayor, one of Africa's most famous players, grew up in the city." },
-    { "topic": "music", "text": "Drumming is at the heart of music in Lomé. Ewe drummers play many drums at once in patterns so complex that music teachers around the world study them." },
-    { "topic": "holidays", "text": "On April 27, Togo's Independence Day, Lomé fills with parades, marching bands, and flags in green, yellow, red, and white, and families celebrate with big meals." },
-    { "topic": "government", "text": "Lomé is the capital of Togo. The president and the lawmakers work in the city, and embassies from many countries stand along its wide seaside boulevard." }
+    {
+      "topic": "geography",
+      "text": "Lomé sits on the Atlantic coast of West Africa, on a bay called the Gulf of Guinea. Long sandy beaches lined with coconut palms stretch along the edge of the city.",
+      "levels": {
+        "starter": "Lomé is by the ocean! Palm trees line its beaches.",
+        "early": "Lomé sits on the Atlantic coast of West Africa. Long sandy beaches stretch along the city!",
+        "growing": "Lomé is on West Africa's Atlantic coast, by a bay called the Gulf of Guinea. Long sandy beaches with coconut palms stretch along the city's edge."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Lomé is one of the only capital cities in the world built right against a border. The western edge of the city touches the country of Ghana, and people walk across every day.",
+      "levels": {
+        "starter": "Lomé is right next to Ghana! People walk across each day.",
+        "early": "Few capitals in the world sit right on a border. Lomé does! People walk across to Ghana every day.",
+        "growing": "Lomé is one of the only world capitals built right against a border. The western edge of the city touches Ghana. People walk across every day!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 2 million people live in and around Lomé, which is roughly one out of every four people in Togo. It is by far the biggest city in the country.",
+      "levels": {
+        "starter": "Lomé is the biggest city in Togo! Lots of people live there.",
+        "early": "About 2 million people live in and around Lomé. That is about one of every four people in Togo!",
+        "growing": "About 2 million people live in and around Lomé. That is roughly one out of every four people in Togo! Lomé is by far Togo's biggest city."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "French is the official language in Lomé, but most people also speak Ewe or Mina, two African languages that are closely related.",
+      "levels": {
+        "starter": "People in Lomé speak French! Most speak Ewe or Mina too.",
+        "early": "French is the official language in Lomé. Most people also speak Ewe or Mina!",
+        "growing": "French is the official language in Lomé. Most people also speak Ewe or Mina, two African languages that are closely related."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Lomé comes from an Ewe phrase meaning among the alo trees, because the first village here was built in a grove of those small trees.",
+      "levels": {
+        "starter": "Lomé means among the alo trees! The first village sat among them.",
+        "early": "In Ewe, Lomé means among the alo trees. The first village stood among those small trees!",
+        "growing": "The name Lomé comes from an Ewe phrase that means among the alo trees. That is because the first village grew up in a grove of those small trees."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "In Lomé, Christians, Muslims, and followers of Vodun live side by side. Vodun is a traditional religion that honors spirits of nature and respected ancestors.",
+      "levels": {
+        "starter": "People of many faiths live in Lomé. Vodun is one of them!",
+        "early": "In Lomé, Christians, Muslims, and Vodun followers live together. Vodun honors spirits of nature and ancestors.",
+        "growing": "Christians, Muslims, and followers of Vodun live side by side in Lomé. Vodun is a traditional religion that honors nature spirits and respected ancestors."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Sacred Heart Cathedral in the middle of Lomé was built in 1902. Its white and red brick towers rise above the busy market streets.",
+      "levels": {
+        "starter": "Lomé has an old church! It has red and white towers.",
+        "early": "The Sacred Heart Cathedral in Lomé was built in 1902. Its towers are white and red!",
+        "growing": "Built in 1902, the Sacred Heart Cathedral stands in the middle of Lomé. Its white and red brick towers rise above the busy market streets."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Grand Market of Lomé is a three-story building and the streets around it, packed with sellers of cloth, spices, shoes, baskets, and just about everything else.",
+      "levels": {
+        "starter": "Lomé has a big market! You can buy just about anything.",
+        "early": "The Grand Market of Lomé is three stories tall. It is packed with sellers of just about everything!",
+        "growing": "The Grand Market of Lomé is a three-story building plus the streets around it. It is packed with sellers of cloth, spices, shoes, baskets, and just about everything else!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Independence Monument in Lomé is a tall white sculpture built to celebrate the day Togo became its own country. People gather there for national holidays.",
+      "levels": {
+        "starter": "Lomé has a tall white statue. It is for Togo's Independence Day!",
+        "early": "The Independence Monument in Lomé is a tall white sculpture. It celebrates the day Togo became its own country!",
+        "growing": "The Independence Monument in Lomé is a tall white sculpture. It was built to celebrate the day Togo became its own country. On national holidays, people gather around it."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The tallest building in Togo stands in Lomé: a round hotel tower with about 36 floors that can be seen from all over the city.",
+      "levels": {
+        "starter": "Togo's tallest building is in Lomé! It is a round hotel.",
+        "early": "Togo's tallest building stands in Lomé. It is a round hotel tower with about 36 floors!",
+        "growing": "The tallest building in Togo is a round hotel tower in Lomé. It has about 36 floors and can be seen from all over the city."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The cloth sellers of Lomé's Grand Market became so successful that people nicknamed them the Nana Benz, after the fancy cars they could afford to buy.",
+      "levels": {
+        "starter": "Cloth sellers in Lomé did very well! People called them Nana Benz.",
+        "early": "Cloth sellers in Lomé's Grand Market did very well. They were nicknamed the Nana Benz, after fancy cars!",
+        "growing": "The cloth sellers of Lomé's Grand Market became very successful. People nicknamed them the Nana Benz, after the fancy cars they could afford to buy!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "People in Lomé wear clothes sewn from pagne, a bright cotton cloth printed with bold patterns. Mothers use a length of it to tie their babies safely onto their backs.",
+      "levels": {
+        "starter": "People in Lomé wear bright cloth! It holds babies on moms' backs.",
+        "early": "People in Lomé wear clothes of pagne, a bright cloth. Mothers use it to tie babies onto their backs!",
+        "growing": "People in Lomé wear clothes sewn from pagne, a bright cotton cloth with bold patterns. Mothers also tie their babies safely onto their backs with a length of it."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite meal in Lomé is fufu, a soft dough made by pounding boiled yams, eaten by pinching off a piece and dipping it into a spicy soup.",
+      "levels": {
+        "starter": "Fufu is soft dough made of yams! You dip it in soup.",
+        "early": "Fufu is a favorite meal in Lomé. It is soft dough made by pounding yams. You dip pieces into spicy soup!",
+        "growing": "A favorite meal in Lomé is fufu, a soft dough made by pounding boiled yams. To eat it, you pinch off a piece and dip it into a spicy soup."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Street vendors in Lomé sell koliko, crispy fried yam sticks like fries, along with grilled fish fresh from the ocean and coconuts chopped open to drink.",
+      "levels": {
+        "starter": "Koliko are crispy yam fries! People sell them on the street.",
+        "early": "Street sellers in Lomé sell koliko, crispy fried yam sticks. They also sell grilled fish and coconuts!",
+        "growing": "Street vendors in Lomé sell koliko, crispy fried yam sticks that are like fries. They also sell grilled fish fresh from the ocean, and coconuts chopped open to drink!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Because of its French history, Lomé has bakeries on many corners selling long crusty baguettes, which people buy fresh every morning.",
+      "levels": {
+        "starter": "Lomé has lots of bakeries! People buy long bread each morning.",
+        "early": "Because of its French history, Lomé has many bakeries. People buy fresh baguettes there every morning!",
+        "growing": "Lomé has a French history, so bakeries stand on many corners. They sell long, crusty baguettes, which people buy fresh every morning."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Lomé was founded by Ewe people in the 1700s. In 1897 it became the capital of a German colony, and some buildings from that time still stand in the old town.",
+      "levels": {
+        "starter": "Ewe people started Lomé long ago! Some old buildings still stand.",
+        "early": "Lomé was founded by Ewe people in the 1700s. Later, it became the capital of a German colony.",
+        "growing": "Ewe people founded Lomé in the 1700s. In 1897, it became the capital of a German colony. Some buildings from that time still stand in the old town."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Lomé grew into an important port because ships could anchor near the shore. Long ago, a long wooden pier reached out into the ocean so goods could be loaded onto boats.",
+      "levels": {
+        "starter": "Ships could stop close to Lomé! A long pier went out to sea.",
+        "early": "Lomé became an important port. Ships could anchor near the shore! Long ago, a wooden pier reached far into the ocean.",
+        "growing": "Ships could anchor near Lomé's shore, so it grew into an important port. Long ago, a long wooden pier stretched out into the ocean. Goods were loaded onto boats from it."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Lomé has one of the only natural deep-water harbors in West Africa. Enormous container ships from around the world dock there to unload cars, food, and machines.",
+      "levels": {
+        "starter": "Huge ships come to Lomé! They bring cars and food.",
+        "early": "Lomé has one of West Africa's only natural deep harbors. Huge ships from around the world dock there!",
+        "growing": "In West Africa, natural deep-water harbors are rare, and Lomé has one of them. Giant container ships from all over the world unload cars, food, and machines there."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The fastest way to get around Lomé is on a zemidjan, a motorcycle taxi. The name comes from words meaning take me quickly, and thousands of them zip through the streets.",
+      "levels": {
+        "starter": "Motorbike taxis zip around Lomé! Their name means take me quickly.",
+        "early": "A zemidjan is a motorcycle taxi in Lomé. It is the fastest way around! The name means take me quickly.",
+        "growing": "The fastest way to get around Lomé is on a zemidjan, a motorcycle taxi. Its name comes from words meaning take me quickly. Thousands of them zip through the streets!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Each morning, fishermen in Lomé paddle long wooden canoes out through the waves, then a whole team hauls the heavy nets back onto the beach, singing as they pull.",
+      "levels": {
+        "starter": "Fishermen in Lomé paddle out each morning! Then they sing as they pull nets.",
+        "early": "Each morning, Lomé fishermen paddle canoes through the waves. Then a team pulls in the nets, singing!",
+        "growing": "Each morning, fishermen in Lomé paddle long wooden canoes out through the waves. Later, a team hauls the heavy nets back onto the beach, singing as they pull!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Sea turtles crawl onto quiet beaches near Lomé at night to bury their eggs in the sand. Local groups work to protect the nests until the babies hatch and scurry to the sea.",
+      "levels": {
+        "starter": "Sea turtles bury eggs near Lomé! People keep the nests safe.",
+        "early": "Sea turtles bury eggs on quiet beaches near Lomé. Local groups keep the nests safe until babies hatch!",
+        "growing": "Sea turtles crawl onto quiet beaches near Lomé at night. They bury their eggs in the sand. Local groups protect the nests until the babies hatch and scurry to the sea!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Lomé. The national stadium seats about 30,000 fans, and Emmanuel Adebayor, one of Africa's most famous players, grew up in the city.",
+      "levels": {
+        "starter": "Soccer is the top sport in Lomé! A famous player grew up there.",
+        "early": "Soccer is the favorite sport in Lomé. Emmanuel Adebayor, a famous soccer star, grew up there!",
+        "growing": "Soccer is the favorite sport in Lomé, and the national stadium seats about 30,000 fans. Emmanuel Adebayor, one of Africa's most famous players, grew up in the city!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Drumming is at the heart of music in Lomé. Ewe drummers play many drums at once in patterns so complex that music teachers around the world study them.",
+      "levels": {
+        "starter": "Drums are the heart of Lomé's music! Ewe drummers play many at once.",
+        "early": "Ewe drummers in Lomé play many drums at once. Music teachers around the world study their patterns!",
+        "growing": "Drumming is at the heart of music in Lomé. Ewe drummers play many drums at once. Their patterns are so complex that music teachers around the world study them!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On April 27, Togo's Independence Day, Lomé fills with parades, marching bands, and flags in green, yellow, red, and white, and families celebrate with big meals.",
+      "levels": {
+        "starter": "Togo has Independence Day in April! Lomé has big parades.",
+        "early": "On April 27, Togo's Independence Day, Lomé fills with parades! Families celebrate with big meals.",
+        "growing": "April 27 is Togo's Independence Day. Lomé fills with parades, marching bands, and flags in green, yellow, red, and white. Families celebrate with big meals!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Lomé is the capital of Togo. The president and the lawmakers work in the city, and embassies from many countries stand along its wide seaside boulevard.",
+      "levels": {
+        "starter": "Lomé is the capital of Togo! The president works there.",
+        "early": "Lomé is the capital of Togo. The president and lawmakers work in the city!",
+        "growing": "Lomé is the capital of Togo, where the president and the lawmakers work. Embassies from many countries stand along its wide seaside boulevard."
+      }
+    }
   ]
 }

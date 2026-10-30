@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-are",
   "facts": [
-    { "topic": "geography", "text": "Abu Dhabi is built on an island in the Persian Gulf, and bridges connect it to the sandy desert of the Arabian Peninsula on the mainland." },
-    { "topic": "geography", "text": "Summers in Abu Dhabi are some of the hottest in the world, often above 100 degrees Fahrenheit, so many people stay indoors in the middle of the day." },
-    { "topic": "population", "text": "About 1.5 million people live in Abu Dhabi, and many of them moved there from countries all over the world to work." },
-    { "topic": "government", "text": "Abu Dhabi is the capital of the United Arab Emirates, a country made of seven smaller states called emirates that joined together." },
-    { "topic": "landmarks", "text": "The Sheikh Zayed Grand Mosque in Abu Dhabi has 82 gleaming white domes and room for more than 40,000 people to pray at once." },
-    { "topic": "landmarks", "text": "The Louvre Abu Dhabi museum sits under a giant silver dome with holes in it, so sunlight falls through like a shower of light, the way it does under palm trees." },
-    { "topic": "landmarks", "text": "Qasr Al Hosn is the oldest stone building in Abu Dhabi, a fort built about 250 years ago to guard the only fresh water well on the island." },
-    { "topic": "language", "text": "Arabic is the official language in Abu Dhabi, but English is spoken almost everywhere because people from so many countries live there." },
-    { "topic": "language", "text": "The name Abu Dhabi means Father of the Gazelle in Arabic, and a legend says hunters following a gazelle discovered the island's fresh water." },
-    { "topic": "food", "text": "Families in Abu Dhabi welcome guests with sweet dates and tiny cups of Arabic coffee flavored with a spice called cardamom." },
-    { "topic": "food", "text": "A favorite treat in Abu Dhabi is luqaimat, little fried dough balls that are crunchy outside, soft inside, and dripping with date syrup." },
-    { "topic": "food", "text": "Camel milk is sold in grocery stores in Abu Dhabi, and some shops even make camel milk ice cream and chocolate." },
-    { "topic": "religion", "text": "Most people in Abu Dhabi are Muslim, and five times a day the call to prayer rings out from mosques all over the city." },
-    { "topic": "religion", "text": "During the holy month of Ramadan, people in Abu Dhabi do not eat from sunrise to sunset, then share a big evening meal called iftar with family and neighbors." },
-    { "topic": "culture", "text": "Falconry is a treasured tradition in Abu Dhabi, and the city even has a special falcon hospital where trained birds get checkups." },
-    { "topic": "culture", "text": "Long before oil was found, families in Abu Dhabi made their living by diving for pearls in the warm waters of the Gulf." },
-    { "topic": "history", "text": "About 250 years ago, Abu Dhabi was just a small fishing village of palm-frond huts gathered around a well of fresh water." },
-    { "topic": "history", "text": "Oil was discovered near Abu Dhabi in the 1950s, and within a few decades the quiet village grew into a city of shining skyscrapers." },
-    { "topic": "animals", "text": "The waters around Abu Dhabi are home to dugongs, gentle sea animals that look a bit like walruses without tusks and graze on sea grass." },
-    { "topic": "animals", "text": "Thousands of pink flamingos gather at the salt lakes and mangrove forests on the edge of Abu Dhabi." },
-    { "topic": "sports", "text": "On Yas Island in Abu Dhabi, race cars zoom around the Yas Marina track, and a huge hotel stretches right over part of the course." },
-    { "topic": "sports", "text": "Camel racing is a popular sport near Abu Dhabi, and tiny robot jockeys ride on the camels' backs while owners drive alongside shouting encouragement." },
-    { "topic": "fun", "text": "Ferrari World in Abu Dhabi has one of the fastest roller coasters on Earth, which shoots riders to about 150 miles per hour in under 5 seconds." },
-    { "topic": "science", "text": "The Capital Gate tower in Abu Dhabi was built to lean 18 degrees on purpose, more than four times as much as the Leaning Tower of Pisa." },
-    { "topic": "holidays", "text": "On December 2, Abu Dhabi celebrates National Day with fireworks, parades, and cars decorated in the red, green, white, and black of the flag." }
+    {
+      "topic": "geography",
+      "text": "Abu Dhabi is built on an island in the Persian Gulf, and bridges connect it to the sandy desert of the Arabian Peninsula on the mainland.",
+      "levels": {
+        "starter": "Abu Dhabi is on an island. Bridges go to the desert!",
+        "early": "Abu Dhabi is on an island in the Persian Gulf. Bridges link it to the sandy desert on the mainland!",
+        "growing": "Abu Dhabi is built on an island in the Persian Gulf. Bridges connect it to the sandy desert of the Arabian Peninsula."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Summers in Abu Dhabi are some of the hottest in the world, often above 100 degrees Fahrenheit, so many people stay indoors in the middle of the day.",
+      "levels": {
+        "starter": "Summers in Abu Dhabi are very hot. Many people stay inside!",
+        "early": "Abu Dhabi has some of the world's hottest summers! It is often over 100 degrees. Many people stay inside at midday.",
+        "growing": "Summers in Abu Dhabi are some of the hottest in the world. It is often above 100 degrees Fahrenheit! Many people stay indoors in the middle of the day."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 1.5 million people live in Abu Dhabi, and many of them moved there from countries all over the world to work.",
+      "levels": {
+        "starter": "Lots of people live in Abu Dhabi. Many came from far away!",
+        "early": "About 1.5 million people live in Abu Dhabi. Many moved there from all over the world to work!",
+        "growing": "About 1.5 million people live in Abu Dhabi. Many of them moved there to work, from countries all over the world."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Abu Dhabi is the capital of the United Arab Emirates, a country made of seven smaller states called emirates that joined together.",
+      "levels": {
+        "starter": "Abu Dhabi is a capital city. Its country has seven parts!",
+        "early": "Abu Dhabi is the capital of the United Arab Emirates. That country is made of seven small states!",
+        "growing": "Abu Dhabi is the capital of the United Arab Emirates. The country is made of seven smaller states called emirates, which joined together."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Sheikh Zayed Grand Mosque in Abu Dhabi has 82 gleaming white domes and room for more than 40,000 people to pray at once.",
+      "levels": {
+        "starter": "Abu Dhabi has a big mosque. It has lots of white domes!",
+        "early": "The Sheikh Zayed Grand Mosque has 82 white domes. More than 40,000 people can pray there at once!",
+        "growing": "The Sheikh Zayed Grand Mosque in Abu Dhabi has 82 gleaming white domes. It has room for more than 40,000 people to pray at once!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Louvre Abu Dhabi museum sits under a giant silver dome with holes in it, so sunlight falls through like a shower of light, the way it does under palm trees.",
+      "levels": {
+        "starter": "The Louvre Abu Dhabi has a dome. Sun falls through holes in it!",
+        "early": "The Louvre Abu Dhabi museum has a giant silver dome. Sunlight falls through its holes like a shower!",
+        "growing": "The Louvre Abu Dhabi museum sits under a giant silver dome full of holes. Sunlight falls through like a shower of light, just like under palm trees!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Qasr Al Hosn is the oldest stone building in Abu Dhabi, a fort built about 250 years ago to guard the only fresh water well on the island.",
+      "levels": {
+        "starter": "Qasr Al Hosn is an old fort. It guarded the only water well!",
+        "early": "Qasr Al Hosn is Abu Dhabi's oldest stone building. This fort guarded the island's only fresh water well!",
+        "growing": "Qasr Al Hosn is the oldest stone building in Abu Dhabi. It is a fort built about 250 years ago. It guarded the only fresh water well on the island."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Arabic is the official language in Abu Dhabi, but English is spoken almost everywhere because people from so many countries live there.",
+      "levels": {
+        "starter": "People speak Arabic in Abu Dhabi. Lots speak English too!",
+        "early": "Arabic is the official language in Abu Dhabi. But English is spoken almost everywhere!",
+        "growing": "Arabic is the official language in Abu Dhabi. English is spoken almost everywhere too, because people from so many countries live there."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Abu Dhabi means Father of the Gazelle in Arabic, and a legend says hunters following a gazelle discovered the island's fresh water.",
+      "levels": {
+        "starter": "Abu Dhabi means Father of the Gazelle! A story says one led to water.",
+        "early": "Abu Dhabi means Father of the Gazelle in Arabic. A legend says hunters followed a gazelle to fresh water!",
+        "growing": "In Arabic, the name Abu Dhabi means Father of the Gazelle. A legend says hunters following a gazelle discovered the island's fresh water."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Families in Abu Dhabi welcome guests with sweet dates and tiny cups of Arabic coffee flavored with a spice called cardamom.",
+      "levels": {
+        "starter": "Guests in Abu Dhabi get sweet dates. They get tiny cups of coffee too!",
+        "early": "Families in Abu Dhabi welcome guests with sweet dates. They also serve tiny cups of Arabic coffee!",
+        "growing": "Families in Abu Dhabi welcome guests with sweet dates. They also serve tiny cups of Arabic coffee, flavored with a spice called cardamom."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite treat in Abu Dhabi is luqaimat, little fried dough balls that are crunchy outside, soft inside, and dripping with date syrup.",
+      "levels": {
+        "starter": "Luqaimat are little fried dough balls. They drip with date syrup!",
+        "early": "A favorite treat in Abu Dhabi is luqaimat. They are little fried dough balls. They drip with date syrup!",
+        "growing": "A favorite treat in Abu Dhabi is luqaimat, little balls of fried dough. They are crunchy outside, soft inside, and dripping with date syrup!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Camel milk is sold in grocery stores in Abu Dhabi, and some shops even make camel milk ice cream and chocolate.",
+      "levels": {
+        "starter": "Shops in Abu Dhabi sell camel milk. Some make camel milk ice cream!",
+        "early": "You can buy camel milk in Abu Dhabi stores. Some shops make camel milk ice cream and chocolate!",
+        "growing": "Camel milk is sold in grocery stores in Abu Dhabi. Some shops even turn it into camel milk ice cream and chocolate!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Abu Dhabi are Muslim, and five times a day the call to prayer rings out from mosques all over the city.",
+      "levels": {
+        "starter": "Most people in Abu Dhabi are Muslim. Mosques call them to pray!",
+        "early": "Most people in Abu Dhabi are Muslim. Five times a day, the call to prayer rings out!",
+        "growing": "Most people in Abu Dhabi are Muslim. Five times a day, the call to prayer rings out from mosques across the city."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "During the holy month of Ramadan, people in Abu Dhabi do not eat from sunrise to sunset, then share a big evening meal called iftar with family and neighbors.",
+      "levels": {
+        "starter": "No food by day in Ramadan! Then families share a big meal.",
+        "early": "In Ramadan, people do not eat from sunrise to sunset. Then they share a big meal called iftar!",
+        "growing": "Ramadan is a holy month. People in Abu Dhabi do not eat from sunrise to sunset. Then they share a big evening meal called iftar with family and neighbors."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Falconry is a treasured tradition in Abu Dhabi, and the city even has a special falcon hospital where trained birds get checkups.",
+      "levels": {
+        "starter": "People in Abu Dhabi love falcons. There is a falcon hospital!",
+        "early": "Falconry is a special tradition in Abu Dhabi. The city even has a hospital for falcons!",
+        "growing": "Falconry is a treasured tradition in Abu Dhabi. The city even has a special falcon hospital, where trained birds get checkups!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Long before oil was found, families in Abu Dhabi made their living by diving for pearls in the warm waters of the Gulf.",
+      "levels": {
+        "starter": "Abu Dhabi families dove for pearls. That was before oil!",
+        "early": "Long before oil, families in Abu Dhabi dove for pearls. They made a living in the warm Gulf!",
+        "growing": "Long before oil was found, families in Abu Dhabi made their living from pearls. They dove for them in the warm waters of the Gulf."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "About 250 years ago, Abu Dhabi was just a small fishing village of palm-frond huts gathered around a well of fresh water.",
+      "levels": {
+        "starter": "Abu Dhabi was once a small village. Huts were made of palm leaves!",
+        "early": "Long ago, Abu Dhabi was a small fishing village. Palm-leaf huts sat around a well of fresh water.",
+        "growing": "About 250 years ago, Abu Dhabi was just a small fishing village. It had palm-frond huts gathered around a well of fresh water."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Oil was discovered near Abu Dhabi in the 1950s, and within a few decades the quiet village grew into a city of shining skyscrapers.",
+      "levels": {
+        "starter": "Oil was found near Abu Dhabi. The village grew into a big city!",
+        "early": "Oil was found near Abu Dhabi in the 1950s. Within a few decades, it became a city of skyscrapers!",
+        "growing": "Oil was discovered near Abu Dhabi in the 1950s. Within a few decades, the quiet village grew into a city of shining skyscrapers!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The waters around Abu Dhabi are home to dugongs, gentle sea animals that look a bit like walruses without tusks and graze on sea grass.",
+      "levels": {
+        "starter": "Dugongs swim near Abu Dhabi. They eat sea grass!",
+        "early": "Gentle dugongs live in the waters around Abu Dhabi. They look a bit like walruses with no tusks!",
+        "growing": "Dugongs live in the waters around Abu Dhabi. These gentle sea animals look a bit like walruses without tusks. They graze on sea grass!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Thousands of pink flamingos gather at the salt lakes and mangrove forests on the edge of Abu Dhabi.",
+      "levels": {
+        "starter": "Pink flamingos come to Abu Dhabi! Lots stand by salt lakes.",
+        "early": "Thousands of pink flamingos gather near Abu Dhabi. They visit salt lakes and mangrove forests!",
+        "growing": "Thousands of pink flamingos gather on the edge of Abu Dhabi. They flock to its salt lakes and mangrove forests."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "On Yas Island in Abu Dhabi, race cars zoom around the Yas Marina track, and a huge hotel stretches right over part of the course.",
+      "levels": {
+        "starter": "Race cars zoom on Yas Island. A hotel goes over the track!",
+        "early": "Race cars zoom around a track on Yas Island. A huge hotel stretches over part of it!",
+        "growing": "On Yas Island in Abu Dhabi, race cars zoom around the Yas Marina track. A huge hotel stretches right over part of the course!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Camel racing is a popular sport near Abu Dhabi, and tiny robot jockeys ride on the camels' backs while owners drive alongside shouting encouragement.",
+      "levels": {
+        "starter": "Camels race near Abu Dhabi. Tiny robots ride them!",
+        "early": "Camel racing is popular near Abu Dhabi. Tiny robot jockeys ride on the camels!",
+        "growing": "Camel racing is a popular sport near Abu Dhabi. Tiny robot jockeys ride on the camels' backs! Owners drive alongside, shouting encouragement."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Ferrari World in Abu Dhabi has one of the fastest roller coasters on Earth, which shoots riders to about 150 miles per hour in under 5 seconds.",
+      "levels": {
+        "starter": "Ferrari World has a roller coaster. It goes super fast!",
+        "early": "Ferrari World has one of Earth's fastest roller coasters! It goes about 150 miles per hour.",
+        "growing": "Ferrari World in Abu Dhabi has one of the fastest roller coasters on Earth. It shoots riders to about 150 miles per hour in under 5 seconds!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Capital Gate tower in Abu Dhabi was built to lean 18 degrees on purpose, more than four times as much as the Leaning Tower of Pisa.",
+      "levels": {
+        "starter": "The Capital Gate tower leans a lot! It was built that way.",
+        "early": "The Capital Gate tower in Abu Dhabi leans on purpose. It leans over four times as much as Pisa's tower!",
+        "growing": "The Capital Gate tower in Abu Dhabi was built to lean 18 degrees on purpose. That is more than four times as much as the Leaning Tower of Pisa!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On December 2, Abu Dhabi celebrates National Day with fireworks, parades, and cars decorated in the red, green, white, and black of the flag.",
+      "levels": {
+        "starter": "On National Day, Abu Dhabi has fireworks! Cars are dressed in flag colors.",
+        "early": "On December 2, Abu Dhabi has National Day. There are fireworks, parades, and decorated cars!",
+        "growing": "On December 2, Abu Dhabi celebrates National Day with fireworks and parades. Cars are decorated in the red, green, white, and black of the flag!"
+      }
+    }
   ]
 }

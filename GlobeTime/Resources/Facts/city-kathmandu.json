@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-npl",
   "facts": [
-    { "topic": "geography", "text": "Kathmandu lies in a bowl-shaped valley in the Himalayas, about 4,600 feet (1,400 meters) above sea level. On clear mornings you can see snowy white peaks floating above the hills." },
-    { "topic": "geography", "text": "Mount Everest, the highest mountain in the world, stands about 100 miles east of Kathmandu. Nearly every climber who tries to reach its top begins the journey in this city." },
-    { "topic": "population", "text": "Kathmandu is the capital and largest city of Nepal, with about 1 million people in the city itself and about 3 million in the whole valley around it." },
-    { "topic": "history", "text": "Kathmandu gets its name from the Kasthamandap, a wooden pavilion that stood in the heart of the old city for hundreds of years. Its name means wooden shelter." },
-    { "topic": "history", "text": "The Newar people built Kathmandu's old city, with its brick palaces, carved wooden windows, and tiered pagoda temples. Many of these treasures are more than 500 years old." },
-    { "topic": "landmarks", "text": "Swayambhunath is a gleaming white dome temple on a hilltop reached by 365 steep steps. It is nicknamed the Monkey Temple because hundreds of monkeys live there." },
-    { "topic": "landmarks", "text": "Boudhanath, on the edge of Kathmandu, is one of the biggest Buddhist stupas in the world. Pilgrims walk around its huge white dome in a clockwise circle, spinning prayer wheels as they go." },
-    { "topic": "landmarks", "text": "Kathmandu Durbar Square is a plaza of old royal palaces and temples with roofs stacked like wedding cakes. Pigeons swirl around the carved wooden beams." },
-    { "topic": "culture", "text": "In Kathmandu, a young girl is chosen to be the Kumari, a living goddess. She lives in a special palace in Durbar Square and sometimes appears at a carved window to greet visitors." },
-    { "topic": "culture", "text": "People in Kathmandu greet each other by pressing their palms together and saying namaste. Festivals are so frequent that locals joke there are more festivals than days in the year." },
-    { "topic": "food", "text": "Momos are Kathmandu's favorite snack. These little steamed dumplings are filled with spiced vegetables or meat and dipped in a tangy tomato sauce." },
-    { "topic": "food", "text": "Most families in Kathmandu eat dal bhat twice a day: a plate of rice with lentil soup, curried vegetables, and spicy pickle, often with second helpings." },
-    { "topic": "language", "text": "Nepali is the main language spoken in Kathmandu, written in a curvy script called Devanagari. The Newar people of the old city also speak their own language, Nepal Bhasa." },
-    { "topic": "religion", "text": "Hindu and Buddhist traditions blend together in Kathmandu. Many families visit both Hindu temples and Buddhist shrines, and some holy places are shared by everyone." },
-    { "topic": "religion", "text": "Pashupatinath, on the banks of the Bagmati River, is one of the most important Hindu temples in the world, dedicated to the god Shiva. Its roof is covered in gold." },
-    { "topic": "religion", "text": "Buddhist monks in maroon robes live in monasteries near Boudhanath. Colorful prayer flags flutter overhead, and people believe the wind carries their prayers out into the world." },
-    { "topic": "animals", "text": "Rhesus monkeys rule the Monkey Temple in Kathmandu. They scamper up the steps, splash in the water tanks, and snatch snacks from visitors who are not paying attention!" },
-    { "topic": "holidays", "text": "During the autumn festival of Tihar, dogs in Kathmandu get a special day. People hang flower garlands around their necks, dab red powder on their foreheads, and feed them treats." },
-    { "topic": "holidays", "text": "Each autumn, the Indra Jatra festival fills Kathmandu's old streets with masked dancers, and the Kumari is pulled through town on a tall wooden chariot while huge crowds cheer." },
-    { "topic": "sports", "text": "When the monsoon rains end in autumn, kids in Kathmandu climb onto rooftops to fly kites during the Dashain festival. The sky fills with hundreds of colorful paper kites." },
-    { "topic": "music", "text": "During festivals, groups of Newar musicians march through Kathmandu's narrow lanes beating huge barrel drums called dhimay and clashing brass cymbals." },
-    { "topic": "science", "text": "Scientists say the Kathmandu Valley was once a giant lake. Over thousands of years the water drained away, leaving thick black clay that the city's potters still use." },
-    { "topic": "government", "text": "Singha Durbar, a vast white palace with hundreds of rooms, holds many of Nepal's government offices. Nepal's lawmakers also meet in Kathmandu." },
-    { "topic": "people", "text": "About 750 years ago, a young Newar artist from the Kathmandu Valley named Araniko traveled all the way to China, where he designed a famous white stupa that still stands in Beijing." },
-    { "topic": "fun", "text": "Painted on the golden towers of Kathmandu's stupas are giant pairs of eyes that gaze out in all four directions. Between the eyes is a curly shape that is the Nepali number one." }
+    {
+      "topic": "geography",
+      "text": "Kathmandu lies in a bowl-shaped valley in the Himalayas, about 4,600 feet (1,400 meters) above sea level. On clear mornings you can see snowy white peaks floating above the hills.",
+      "levels": {
+        "starter": "Kathmandu is in a bowl-shaped valley. Snowy peaks float above the hills!",
+        "early": "Kathmandu lies in a valley shaped like a bowl. On clear mornings, you can see snowy white peaks!",
+        "growing": "Kathmandu lies in a bowl-shaped valley in the Himalayas, about 4,600 feet above sea level. On clear mornings, snowy white peaks seem to float above the hills."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Mount Everest, the highest mountain in the world, stands about 100 miles east of Kathmandu. Nearly every climber who tries to reach its top begins the journey in this city.",
+      "levels": {
+        "starter": "Mount Everest is the tallest peak! Most climbers start in Kathmandu.",
+        "early": "Mount Everest is the highest mountain in the world. Nearly every climber starts the trip in Kathmandu!",
+        "growing": "Mount Everest, the highest mountain in the world, is about 100 miles east of Kathmandu. Nearly every climber who tries to reach its top starts the journey here."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Kathmandu is the capital and largest city of Nepal, with about 1 million people in the city itself and about 3 million in the whole valley around it.",
+      "levels": {
+        "starter": "Kathmandu is the capital of Nepal. It is the biggest city there!",
+        "early": "Kathmandu is the capital and biggest city of Nepal. About 1 million people live in the city!",
+        "growing": "Kathmandu is the capital and largest city of Nepal. About 1 million people live in the city itself. About 3 million live in the whole valley around it."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Kathmandu gets its name from the Kasthamandap, a wooden pavilion that stood in the heart of the old city for hundreds of years. Its name means wooden shelter.",
+      "levels": {
+        "starter": "A wooden shelter gave Kathmandu its name! It stood in the old city.",
+        "early": "Kathmandu got its name from the Kasthamandap. It was a wooden building in the old city. Its name means wooden shelter!",
+        "growing": "Kathmandu gets its name from the Kasthamandap, a wooden pavilion. It stood in the heart of the old city for hundreds of years. Its name means wooden shelter."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The Newar people built Kathmandu's old city, with its brick palaces, carved wooden windows, and tiered pagoda temples. Many of these treasures are more than 500 years old.",
+      "levels": {
+        "starter": "The Newar people built old Kathmandu. They carved wood windows. Many are very old!",
+        "early": "The Newar people built Kathmandu's old city. It has brick palaces and carved wooden windows. Many are over 500 years old!",
+        "growing": "The Newar people built Kathmandu's old city. It has brick palaces, carved wooden windows, and tiered pagoda temples. Many are more than 500 years old!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Swayambhunath is a gleaming white dome temple on a hilltop reached by 365 steep steps. It is nicknamed the Monkey Temple because hundreds of monkeys live there.",
+      "levels": {
+        "starter": "Kathmandu has a Monkey Temple! Lots of monkeys live there.",
+        "early": "Swayambhunath is a white temple on a hill. You climb 365 steps to get there! It is called the Monkey Temple.",
+        "growing": "To reach the gleaming white dome of Swayambhunath, you climb 365 steep steps. It is called the Monkey Temple because hundreds of monkeys live there."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Boudhanath, on the edge of Kathmandu, is one of the biggest Buddhist stupas in the world. Pilgrims walk around its huge white dome in a clockwise circle, spinning prayer wheels as they go.",
+      "levels": {
+        "starter": "Boudhanath has a huge white dome! People walk around it.",
+        "early": "Boudhanath is one of the world's biggest Buddhist stupas. People walk around it and spin prayer wheels!",
+        "growing": "On the edge of Kathmandu stands Boudhanath, one of the world's biggest Buddhist stupas. Pilgrims walk around its huge white dome in a clockwise circle, spinning prayer wheels."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Kathmandu Durbar Square is a plaza of old royal palaces and temples with roofs stacked like wedding cakes. Pigeons swirl around the carved wooden beams.",
+      "levels": {
+        "starter": "Kathmandu has old palaces. Their roofs stack like cakes! Pigeons fly all around.",
+        "early": "Durbar Square in Kathmandu has old palaces and temples. Their roofs are stacked like wedding cakes! Pigeons swirl around.",
+        "growing": "Kathmandu Durbar Square is a plaza full of old royal palaces and temples. Their roofs are stacked like wedding cakes, and pigeons swirl around the carved wooden beams."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Kathmandu, a young girl is chosen to be the Kumari, a living goddess. She lives in a special palace in Durbar Square and sometimes appears at a carved window to greet visitors.",
+      "levels": {
+        "starter": "A girl in Kathmandu is the Kumari. She is a living goddess.",
+        "early": "A young girl in Kathmandu is chosen as the Kumari. She is a living goddess. Sometimes she greets visitors from a window!",
+        "growing": "In Kathmandu, a young girl is chosen to be the Kumari, a living goddess. She lives in a special palace in Durbar Square. Sometimes she greets visitors from a carved window."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "People in Kathmandu greet each other by pressing their palms together and saying namaste. Festivals are so frequent that locals joke there are more festivals than days in the year.",
+      "levels": {
+        "starter": "People in Kathmandu say namaste. They have so many festivals!",
+        "early": "In Kathmandu, people press their palms together and say namaste. Locals joke there are more festivals than days!",
+        "growing": "In Kathmandu, people greet each other by saying namaste with their palms pressed together. Locals joke that there are more festivals than days in the year!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Momos are Kathmandu's favorite snack. These little steamed dumplings are filled with spiced vegetables or meat and dipped in a tangy tomato sauce.",
+      "levels": {
+        "starter": "People in Kathmandu love momos! They are little dumplings.",
+        "early": "Momos are Kathmandu's favorite snack. They are little steamed dumplings. People dip them in tomato sauce!",
+        "growing": "Kathmandu's favorite snack is momos. These little steamed dumplings are filled with spiced vegetables or meat. People dip them in a tangy tomato sauce."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Most families in Kathmandu eat dal bhat twice a day: a plate of rice with lentil soup, curried vegetables, and spicy pickle, often with second helpings.",
+      "levels": {
+        "starter": "In Kathmandu, most families eat dal bhat. They have it twice a day!",
+        "early": "Most families in Kathmandu eat dal bhat twice a day. It is rice with lentil soup and vegetables!",
+        "growing": "Most families in Kathmandu eat dal bhat twice a day. It is a plate of rice with lentil soup, curried vegetables, and spicy pickle. Many people take second helpings!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Nepali is the main language spoken in Kathmandu, written in a curvy script called Devanagari. The Newar people of the old city also speak their own language, Nepal Bhasa.",
+      "levels": {
+        "starter": "People in Kathmandu speak Nepali. Its letters are curvy!",
+        "early": "Nepali is the main language in Kathmandu. It is written in curvy letters. The Newar people also speak Nepal Bhasa!",
+        "growing": "Nepali is the main language spoken in Kathmandu. It is written in a curvy script called Devanagari. In the old city, the Newar people also speak their own language, Nepal Bhasa."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Hindu and Buddhist traditions blend together in Kathmandu. Many families visit both Hindu temples and Buddhist shrines, and some holy places are shared by everyone.",
+      "levels": {
+        "starter": "Hindu and Buddhist ways mix in Kathmandu. Some holy places are for all!",
+        "early": "Hindu and Buddhist ways blend together in Kathmandu. Many families visit both temples and shrines! Some holy places are shared by all.",
+        "growing": "In Kathmandu, Hindu and Buddhist traditions blend together. Many families visit both Hindu temples and Buddhist shrines. Some holy places are shared by everyone."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Pashupatinath, on the banks of the Bagmati River, is one of the most important Hindu temples in the world, dedicated to the god Shiva. Its roof is covered in gold.",
+      "levels": {
+        "starter": "Pashupatinath is a very special Hindu temple. Its roof is gold!",
+        "early": "Pashupatinath sits by the Bagmati River. It is one of the world's most important Hindu temples. Its roof is covered in gold!",
+        "growing": "Pashupatinath stands on the banks of the Bagmati River. It is one of the world's most important Hindu temples. It honors the god Shiva, and its roof is covered in gold."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Buddhist monks in maroon robes live in monasteries near Boudhanath. Colorful prayer flags flutter overhead, and people believe the wind carries their prayers out into the world.",
+      "levels": {
+        "starter": "Monks in red robes live near Boudhanath. Prayer flags flap in the wind!",
+        "early": "Buddhist monks in maroon robes live near Boudhanath. Bright prayer flags flutter above. People believe the wind carries their prayers!",
+        "growing": "Buddhist monks in maroon robes live in monasteries near Boudhanath. Colorful prayer flags flutter above them. People believe the wind carries their prayers out into the world."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Rhesus monkeys rule the Monkey Temple in Kathmandu. They scamper up the steps, splash in the water tanks, and snatch snacks from visitors who are not paying attention!",
+      "levels": {
+        "starter": "Monkeys rule the Monkey Temple in Kathmandu! They grab snacks.",
+        "early": "Monkeys rule the Monkey Temple in Kathmandu. They splash in the water. They grab snacks from visitors!",
+        "growing": "Rhesus monkeys rule the Monkey Temple in Kathmandu. They scamper up the steps and splash in the water tanks. They even snatch snacks from visitors who are not paying attention!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "During the autumn festival of Tihar, dogs in Kathmandu get a special day. People hang flower garlands around their necks, dab red powder on their foreheads, and feed them treats.",
+      "levels": {
+        "starter": "In Kathmandu, dogs get a special day! They get flowers and treats.",
+        "early": "During Tihar, dogs in Kathmandu get a special day. People hang flowers on them and feed them treats!",
+        "growing": "During the autumn festival of Tihar, dogs in Kathmandu get a special day. People hang flower garlands around their necks and dab red powder on their foreheads. They get treats, too!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Each autumn, the Indra Jatra festival fills Kathmandu's old streets with masked dancers, and the Kumari is pulled through town on a tall wooden chariot while huge crowds cheer.",
+      "levels": {
+        "starter": "Masked dancers fill Kathmandu's streets! Big crowds cheer.",
+        "early": "During Indra Jatra, masked dancers fill Kathmandu's old streets. The Kumari rides on a tall wooden chariot! Crowds cheer.",
+        "growing": "Each autumn, the Indra Jatra festival fills Kathmandu's old streets with masked dancers. The Kumari is pulled through town on a tall wooden chariot. Huge crowds cheer!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "When the monsoon rains end in autumn, kids in Kathmandu climb onto rooftops to fly kites during the Dashain festival. The sky fills with hundreds of colorful paper kites.",
+      "levels": {
+        "starter": "Kids in Kathmandu fly kites from roofs! The sky fills with kites.",
+        "early": "During Dashain, kids in Kathmandu fly kites from rooftops. Hundreds of paper kites fill the sky!",
+        "growing": "When the monsoon rains end in autumn, it is time for the Dashain festival. Kids in Kathmandu climb onto rooftops to fly kites. Hundreds of colorful paper kites fill the sky!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "During festivals, groups of Newar musicians march through Kathmandu's narrow lanes beating huge barrel drums called dhimay and clashing brass cymbals.",
+      "levels": {
+        "starter": "Drummers march in Kathmandu! They beat huge drums.",
+        "early": "During festivals, Newar musicians march through Kathmandu. They beat huge drums and clash cymbals!",
+        "growing": "During festivals, groups of Newar musicians march through Kathmandu's narrow lanes. They beat huge barrel drums called dhimay and clash brass cymbals."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Scientists say the Kathmandu Valley was once a giant lake. Over thousands of years the water drained away, leaving thick black clay that the city's potters still use.",
+      "levels": {
+        "starter": "Kathmandu's valley was once a lake! Scientists say so. Potters use its black clay.",
+        "early": "Scientists say the Kathmandu Valley was once a giant lake. The water drained away. Potters still use the black clay it left!",
+        "growing": "Scientists say the Kathmandu Valley was once a giant lake. Over thousands of years, the water drained away. It left thick black clay that the city's potters still use."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Singha Durbar, a vast white palace with hundreds of rooms, holds many of Nepal's government offices. Nepal's lawmakers also meet in Kathmandu.",
+      "levels": {
+        "starter": "Kathmandu has a huge white palace. It has hundreds of rooms!",
+        "early": "Singha Durbar is a huge white palace in Kathmandu. Many government offices are inside! Nepal's lawmakers also meet in the city.",
+        "growing": "Singha Durbar is a vast white palace in Kathmandu with hundreds of rooms. It holds many of Nepal's government offices. Nepal's lawmakers also meet in the city."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "About 750 years ago, a young Newar artist from the Kathmandu Valley named Araniko traveled all the way to China, where he designed a famous white stupa that still stands in Beijing.",
+      "levels": {
+        "starter": "Araniko was an artist from Kathmandu. He went all the way to China!",
+        "early": "Araniko was an artist from the Kathmandu Valley. He went all the way to China! He designed a stupa in Beijing.",
+        "growing": "Araniko was a young Newar artist from the Kathmandu Valley. About 750 years ago, he traveled all the way to China. He designed a famous white stupa that still stands in Beijing."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Painted on the golden towers of Kathmandu's stupas are giant pairs of eyes that gaze out in all four directions. Between the eyes is a curly shape that is the Nepali number one.",
+      "levels": {
+        "starter": "Big eyes are painted on Kathmandu's stupas! They look all around.",
+        "early": "Giant eyes are painted on Kathmandu's stupas. They look out in all four directions! Between them is the Nepali number one.",
+        "growing": "Giant pairs of eyes are painted on the golden towers of Kathmandu's stupas. They gaze out in all four directions. Between the eyes is a curly shape, the Nepali number one."
+      }
+    }
   ]
 }

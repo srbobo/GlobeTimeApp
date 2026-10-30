@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-tx",
   "facts": [
-    { "topic": "geography", "text": "Houston is in southeast Texas, about 50 miles from the Gulf of Mexico. The land is flat and low, with slow, winding creeks called bayous, so it is nicknamed the Bayou City." },
-    { "topic": "geography", "text": "Houston covers more than 600 square miles. That is more land than the cities of New York, Boston, and San Francisco put together!" },
-    { "topic": "population", "text": "About 2.3 million people live in Houston. It is the biggest city in Texas and one of the four biggest cities in the whole United States." },
-    { "topic": "culture", "text": "Houston is one of the most diverse cities in America. People from all over the world live there, and more than 100 different languages are spoken in its homes." },
-    { "topic": "landmarks", "text": "Astronauts train at the Johnson Space Center in Houston and talk to Mission Control there from space. That is why the first word spoken from the surface of the Moon was Houston!" },
-    { "topic": "landmarks", "text": "The San Jacinto Monument just east of Houston is a stone tower topped with a giant star. At 567 feet, it is even taller than the Washington Monument." },
-    { "topic": "landmarks", "text": "The Astrodome in Houston was the first stadium in the world with a roof over the whole field. When it opened in 1965, people called it the Eighth Wonder of the World." },
-    { "topic": "landmarks", "text": "Downtown Houston has a system of tunnels about 6 miles long connecting its buildings underground, so people can walk to lunch in air conditioning on hot days." },
-    { "topic": "culture", "text": "Every spring, Houston holds one of the biggest rodeos in the world. For about three weeks there are bull riders, barrel racers, a giant barbecue contest, and concerts." },
-    { "topic": "food", "text": "Fajitas, sizzling strips of grilled beef wrapped in warm tortillas, became famous at a Houston restaurant, and now people eat them all over the world." },
-    { "topic": "food", "text": "Houston has one of the biggest Vietnamese communities in the United States. Its cooks invented a spicy garlic-butter way of cooking crawfish that people line up for." },
-    { "topic": "food", "text": "Texas barbecue is a big deal in Houston. Beef brisket is smoked slowly for many hours over wood until it is tender, then sliced and served with pickles and white bread." },
-    { "topic": "religion", "text": "Houston has churches of every size, including one of the biggest in the country that meets in a former basketball arena. The area also has mosques, synagogues, and a white marble Hindu temple carved by hand." },
-    { "topic": "language", "text": "Houston's name is pronounced HEW-stun. In New York there is a street spelled exactly the same way, but New Yorkers say it HOUSE-ton!" },
-    { "topic": "history", "text": "Houston was founded in 1836 and named after Sam Houston, the general who led the Texas army to win independence from Mexico that same year." },
-    { "topic": "history", "text": "Even though Houston is 50 miles from the sea, it has one of the busiest ports in the United States. A deep channel was dug so that huge ships could sail right up to the city." },
-    { "topic": "science", "text": "The Texas Medical Center in Houston is the largest group of hospitals and medical schools in the world. More people work there than in many whole towns." },
-    { "topic": "science", "text": "At the Johnson Space Center in Houston, astronauts practice spacewalks in a giant pool holding 6 million gallons of water, with a full-size copy of the space station at the bottom." },
-    { "topic": "animals", "text": "At dusk, about 250,000 bats fly out from under a bridge in Houston to hunt for mosquitoes. People gather on the bridge to watch the swirling cloud." },
-    { "topic": "animals", "text": "Alligators live in the bayous and marshes around Houston. At a state park nearby, kids can spot them sunning themselves on the banks." },
-    { "topic": "sports", "text": "Houston's baseball team is called the Astros, after the astronauts who train in the city, and its basketball team is called the Rockets." },
-    { "topic": "music", "text": "The singer Beyonce was born in Houston and sang in church and talent shows there as a girl before she became one of the most famous performers in the world." },
-    { "topic": "holidays", "text": "Every spring, Houston holds the Art Car Parade, where hundreds of cars decorated to look like dragons, sharks, and giant bugs roll through the streets." },
-    { "topic": "government", "text": "Houston is the biggest city in Texas, but it is not the capital. That job belongs to Austin, although Houston was the capital of Texas for two years in the 1830s." },
-    { "topic": "fun", "text": "Houston has a fountain called the Waterwall, a curved wall 64 feet high with water pouring down every inch of it. Standing in front of it sounds like a roaring waterfall." }
+    {
+      "topic": "geography",
+      "text": "Houston is in southeast Texas, about 50 miles from the Gulf of Mexico. The land is flat and low, with slow, winding creeks called bayous, so it is nicknamed the Bayou City.",
+      "levels": {
+        "starter": "Houston is the Bayou City! Bayous are slow creeks.",
+        "early": "Houston is in Texas, near the Gulf of Mexico. Its land is flat and low. It is called the Bayou City!",
+        "growing": "Houston is in southeast Texas, about 50 miles from the Gulf of Mexico. Its flat, low land has slow, winding creeks called bayous. So it is nicknamed the Bayou City!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Houston covers more than 600 square miles. That is more land than the cities of New York, Boston, and San Francisco put together!",
+      "levels": {
+        "starter": "Houston is huge! Three big cities could fit inside it.",
+        "early": "Houston covers more than 600 square miles. New York, Boston, and San Francisco together have less land!",
+        "growing": "Houston covers more than 600 square miles. That is more land than New York, Boston, and San Francisco put together!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 2.3 million people live in Houston. It is the biggest city in Texas and one of the four biggest cities in the whole United States.",
+      "levels": {
+        "starter": "Houston is the biggest city in Texas! Lots of people live there.",
+        "early": "More than 2 million people live in Houston. It is the biggest city in Texas!",
+        "growing": "About 2.3 million people live in Houston. It is the biggest city in Texas. It is also one of the four biggest cities in the United States!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Houston is one of the most diverse cities in America. People from all over the world live there, and more than 100 different languages are spoken in its homes.",
+      "levels": {
+        "starter": "Houston has people from all over! They speak lots of languages.",
+        "early": "People from all over the world live in Houston. More than 100 languages are spoken in its homes!",
+        "growing": "Houston is one of the most diverse cities in America. People from all over the world live there. They speak more than 100 different languages at home!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Astronauts train at the Johnson Space Center in Houston and talk to Mission Control there from space. That is why the first word spoken from the surface of the Moon was Houston!",
+      "levels": {
+        "starter": "Astronauts train in Houston. The first Moon word was Houston!",
+        "early": "Astronauts train in Houston. They talk to Mission Control there from space. The first word said on the Moon was Houston!",
+        "growing": "Astronauts train at the Johnson Space Center in Houston. From space, they talk to Mission Control there. That is why the first word spoken from the Moon was Houston!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The San Jacinto Monument just east of Houston is a stone tower topped with a giant star. At 567 feet, it is even taller than the Washington Monument.",
+      "levels": {
+        "starter": "A giant star tops this stone tower! It is near Houston.",
+        "early": "The San Jacinto Monument is a stone tower. A giant star sits on top! It is taller than the Washington Monument.",
+        "growing": "The San Jacinto Monument is just east of Houston. It is a stone tower topped with a giant star. At 567 feet, it is even taller than the Washington Monument!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Astrodome in Houston was the first stadium in the world with a roof over the whole field. When it opened in 1965, people called it the Eighth Wonder of the World.",
+      "levels": {
+        "starter": "Houston's Astrodome had a roof! It covered the whole field. It was the first!",
+        "early": "Houston's Astrodome opened in 1965. No stadium had covered its whole field before! People called it the Eighth Wonder of the World.",
+        "growing": "Houston's Astrodome was the world's first stadium with a roof over the whole field. When it opened in 1965, people called it the Eighth Wonder of the World."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Downtown Houston has a system of tunnels about 6 miles long connecting its buildings underground, so people can walk to lunch in air conditioning on hot days.",
+      "levels": {
+        "starter": "Houston has tunnels under the city! People walk in them on hot days.",
+        "early": "Downtown Houston has about 6 miles of tunnels underground. People walk through them to stay cool on hot days!",
+        "growing": "Downtown Houston has about 6 miles of tunnels connecting its buildings underground. On hot days, people can walk to lunch in air conditioning!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every spring, Houston holds one of the biggest rodeos in the world. For about three weeks there are bull riders, barrel racers, a giant barbecue contest, and concerts.",
+      "levels": {
+        "starter": "Houston has a huge rodeo each spring! There are bull riders and music.",
+        "early": "Every spring, Houston holds a giant rodeo. It lasts about three weeks! There are bull riders, barbecue, and concerts.",
+        "growing": "Every spring, Houston holds one of the biggest rodeos in the world. For about three weeks, there are bull riders, barrel racers, a barbecue contest, and concerts."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fajitas, sizzling strips of grilled beef wrapped in warm tortillas, became famous at a Houston restaurant, and now people eat them all over the world.",
+      "levels": {
+        "starter": "Fajitas got famous in Houston! Now people eat them everywhere.",
+        "early": "Fajitas are sizzling strips of grilled beef in warm tortillas. They became famous at a Houston restaurant!",
+        "growing": "Fajitas are sizzling strips of grilled beef wrapped in warm tortillas. They became famous at a Houston restaurant. Now people eat them all over the world!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Houston has one of the biggest Vietnamese communities in the United States. Its cooks invented a spicy garlic-butter way of cooking crawfish that people line up for.",
+      "levels": {
+        "starter": "Many Vietnamese people live in Houston. Their cooks made spicy garlic crawfish!",
+        "early": "Houston has one of the biggest Vietnamese communities in America. Its cooks invented spicy garlic-butter crawfish. People line up for it!",
+        "growing": "Houston has one of the biggest Vietnamese communities in the United States. Its cooks invented a spicy garlic-butter way of cooking crawfish. People line up for it!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Texas barbecue is a big deal in Houston. Beef brisket is smoked slowly for many hours over wood until it is tender, then sliced and served with pickles and white bread.",
+      "levels": {
+        "starter": "Houston loves barbecue! The beef cooks for hours and hours.",
+        "early": "Houston loves Texas barbecue. Beef brisket is smoked slowly for many hours! It is served with pickles and white bread.",
+        "growing": "Houston loves Texas barbecue. Beef brisket is smoked slowly over wood for many hours until it is tender. Then it is sliced and served with pickles and white bread."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Houston has churches of every size, including one of the biggest in the country that meets in a former basketball arena. The area also has mosques, synagogues, and a white marble Hindu temple carved by hand.",
+      "levels": {
+        "starter": "Houston has many places to worship. One church meets in an old arena!",
+        "early": "Houston has churches, mosques, synagogues, and a Hindu temple. One huge church meets in an old basketball arena!",
+        "growing": "One of the biggest churches in the country meets in a former Houston basketball arena. The area also has mosques, synagogues, and a white marble Hindu temple carved by hand."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Houston's name is pronounced HEW-stun. In New York there is a street spelled exactly the same way, but New Yorkers say it HOUSE-ton!",
+      "levels": {
+        "starter": "We say Houston like HEW-stun. A New York street is said HOUSE-ton!",
+        "early": "Houston is said like HEW-stun. New York has a street with the same spelling. But New Yorkers say HOUSE-ton!",
+        "growing": "Houston's name is pronounced HEW-stun. New York has a street spelled exactly the same way. But New Yorkers say it HOUSE-ton!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Houston was founded in 1836 and named after Sam Houston, the general who led the Texas army to win independence from Mexico that same year.",
+      "levels": {
+        "starter": "Houston is named after Sam Houston. He led the Texas army.",
+        "early": "Houston was started in 1836. It was named after Sam Houston. He led Texas to win independence from Mexico.",
+        "growing": "Houston was founded in 1836. It was named after Sam Houston, a general. That same year, he led the Texas army to win independence from Mexico."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Even though Houston is 50 miles from the sea, it has one of the busiest ports in the United States. A deep channel was dug so that huge ships could sail right up to the city.",
+      "levels": {
+        "starter": "Houston is far from the sea. But big ships still come!",
+        "early": "Houston is 50 miles from the sea. But it has a very busy port! A deep channel lets big ships sail in.",
+        "growing": "Houston is 50 miles from the sea. Yet it has one of the country's busiest ports! A deep channel was dug so huge ships could sail right up to the city."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Texas Medical Center in Houston is the largest group of hospitals and medical schools in the world. More people work there than in many whole towns.",
+      "levels": {
+        "starter": "Houston has the world's biggest medical center! Many, many people work there.",
+        "early": "The world's biggest group of hospitals is in Houston! More people work there than in many towns.",
+        "growing": "Houston's Texas Medical Center is the world's largest group of hospitals and medical schools. More people work there than in many whole towns."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "At the Johnson Space Center in Houston, astronauts practice spacewalks in a giant pool holding 6 million gallons of water, with a full-size copy of the space station at the bottom.",
+      "levels": {
+        "starter": "Astronauts practice in a giant pool! A space station model is inside.",
+        "early": "Astronauts practice spacewalks in a giant pool. It holds 6 million gallons of water! A space station copy is at the bottom.",
+        "growing": "At Houston's Johnson Space Center, astronauts practice spacewalks in a giant pool. It holds 6 million gallons of water. A full-size copy of the space station sits at the bottom!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "At dusk, about 250,000 bats fly out from under a bridge in Houston to hunt for mosquitoes. People gather on the bridge to watch the swirling cloud.",
+      "levels": {
+        "starter": "Lots of bats fly from a bridge! They eat bugs. People watch!",
+        "early": "At dusk, about 250,000 bats fly from a Houston bridge. They hunt for mosquitoes! People watch the swirling cloud.",
+        "growing": "At dusk, about 250,000 bats fly out from under a bridge in Houston. They are off to hunt mosquitoes! People gather on the bridge to watch the swirling cloud."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Alligators live in the bayous and marshes around Houston. At a state park nearby, kids can spot them sunning themselves on the banks.",
+      "levels": {
+        "starter": "Alligators live near Houston! Kids can spot them in the sun.",
+        "early": "Alligators live in the bayous and marshes around Houston. Kids can spot them sunning on the banks!",
+        "growing": "Alligators live in the bayous and marshes around Houston. At a nearby state park, kids can spot them sunning themselves on the banks."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Houston's baseball team is called the Astros, after the astronauts who train in the city, and its basketball team is called the Rockets.",
+      "levels": {
+        "starter": "The Astros play ball in Houston. Their name comes from astronauts!",
+        "early": "Houston's baseball team is the Astros. It is named after astronauts who train in Houston! The basketball team is the Rockets.",
+        "growing": "Houston's baseball team is called the Astros, after the astronauts who train in the city. Its basketball team is called the Rockets!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The singer Beyonce was born in Houston and sang in church and talent shows there as a girl before she became one of the most famous performers in the world.",
+      "levels": {
+        "starter": "Beyonce was born in Houston! She sang there as a girl.",
+        "early": "Beyonce was born in Houston. As a girl, she sang in church and talent shows. She became world famous!",
+        "growing": "The singer Beyonce was born in Houston. As a girl, she sang in church and talent shows there. She became one of the most famous performers in the world!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every spring, Houston holds the Art Car Parade, where hundreds of cars decorated to look like dragons, sharks, and giant bugs roll through the streets.",
+      "levels": {
+        "starter": "Some cars look like dragons and sharks! They roll in a big parade.",
+        "early": "Every spring, Houston has the Art Car Parade. Hundreds of cars look like dragons, sharks, and giant bugs!",
+        "growing": "Every spring, Houston holds the Art Car Parade. Hundreds of cars roll through the streets, decorated like dragons, sharks, and giant bugs!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Houston is the biggest city in Texas, but it is not the capital. That job belongs to Austin, although Houston was the capital of Texas for two years in the 1830s.",
+      "levels": {
+        "starter": "Houston is not the capital of Texas. Austin is! But Houston once was.",
+        "early": "Houston is the biggest city in Texas. But the capital is Austin! Houston was the capital for two years long ago.",
+        "growing": "Houston is the biggest city in Texas, but it is not the capital. That job belongs to Austin. Still, Houston was the capital for two years in the 1830s!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Houston has a fountain called the Waterwall, a curved wall 64 feet high with water pouring down every inch of it. Standing in front of it sounds like a roaring waterfall.",
+      "levels": {
+        "starter": "Water pours down a giant wall! It sounds like a waterfall.",
+        "early": "Houston has a fountain called the Waterwall. Water pours down a wall 64 feet high! It sounds like a roaring waterfall.",
+        "growing": "Houston has a fountain called the Waterwall, a curved wall 64 feet high. Water pours down every inch of it. Standing in front of it sounds like a roaring waterfall!"
+      }
+    }
   ]
 }

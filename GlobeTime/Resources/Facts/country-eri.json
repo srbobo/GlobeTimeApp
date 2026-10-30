@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-africa",
   "facts": [
-    { "topic": "geography", "text": "Eritrea sits on the eastern edge of Africa, and its long coastline runs along the warm, salty Red Sea." },
-    { "topic": "geography", "text": "The name Eritrea comes from an old Greek word for the Red Sea, so the country is named after the water beside it." },
-    { "topic": "landmarks", "text": "The capital city, Asmara, is famous for its beautiful old buildings, including a gas station shaped like an airplane with wings that stretch over the pumps!" },
-    { "topic": "landmarks", "text": "Asmara sits high up on a plateau, more than 7,000 feet above sea level, so the air there is cool and fresh even though the coast below is very hot." },
-    { "topic": "geography", "text": "Part of Eritrea is one of the hottest and lowest places on Earth, the Danakil Depression, where some land lies far below the level of the sea." },
-    { "topic": "geography", "text": "Eritrea has more than 350 islands in the Red Sea, and most of them belong to a group called the Dahlak Islands." },
-    { "topic": "animals", "text": "Coral reefs around the Dahlak Islands are home to colorful fish, sea turtles, and gentle dolphins swimming in the clear water." },
-    { "topic": "animals", "text": "Camels are an important animal in Eritrea, and families in dry areas use them to carry heavy loads across the hot land." },
-    { "topic": "animals", "text": "Eritrea has one of the few wild elephant herds in the Horn of Africa, and they roam the river valleys in the southwest of the country." },
-    { "topic": "food", "text": "A favorite food in Eritrea is injera, a soft, spongy flatbread that families tear with their hands and use to scoop up spicy stews." },
-    { "topic": "food", "text": "Eritrean families often share one big platter of food, with everyone sitting together and eating from the same dish." },
-    { "topic": "food", "text": "Coffee is a special treat in Eritrea, and making it for guests can take an hour, with beans roasted fresh so the whole house smells wonderful." },
-    { "topic": "language", "text": "People in Eritrea speak nine different languages, and the most common ones are Tigrinya and Arabic." },
-    { "topic": "language", "text": "Tigrinya is written with an alphabet called Geez, which has more than 200 beautiful curvy letters!" },
-    { "topic": "culture", "text": "Eritrean women often wear a long white dress with colorful borders for special days, and it is called a zuria." },
-    { "topic": "culture", "text": "Bicycle racing is loved in Eritrea, and on weekends you can see racers zooming along the roads around Asmara." },
-    { "topic": "religion", "text": "About half the people in Eritrea are Christian and about half are Muslim, and churches and mosques stand side by side in the towns." },
-    { "topic": "religion", "text": "Many Christians in Eritrea belong to an ancient church that has been part of the country for more than 1,500 years." },
-    { "topic": "population", "text": "About 3 to 4 million people live in Eritrea, which is fewer than the number of people living in the city of Los Angeles." },
-    { "topic": "history", "text": "A long time ago, a kingdom called Aksum ruled this land, and its people traded gold and ivory with ships from faraway places." },
-    { "topic": "history", "text": "The port city of Massawa has traded with sailors from Arabia, India, and Europe for hundreds and hundreds of years." },
-    { "topic": "sports", "text": "Eritrea has produced some of Africa's best bicycle racers, and some have competed in the famous Tour de France." },
-    { "topic": "sports", "text": "Long distance running is popular in Eritrea, and the high mountain air helps runners build strong lungs." },
-    { "topic": "music", "text": "Eritrean music often uses a stringed instrument called the krar, which looks a bit like a small harp and is plucked with the fingers." },
-    { "topic": "fun", "text": "Did you know an old railway in Eritrea climbs from the sea all the way up to Asmara, twisting through more than 30 tunnels on the way?" }
+    {
+      "topic": "geography",
+      "text": "Eritrea sits on the eastern edge of Africa, and its long coastline runs along the warm, salty Red Sea.",
+      "levels": {
+        "starter": "Eritrea is in Africa. It is by the Red Sea!",
+        "early": "Eritrea sits on the east edge of Africa. Its long coast runs along the warm Red Sea!",
+        "growing": "Eritrea sits on the eastern edge of Africa. Its long coastline runs along the warm, salty Red Sea."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The name Eritrea comes from an old Greek word for the Red Sea, so the country is named after the water beside it.",
+      "levels": {
+        "starter": "Eritrea is named after the Red Sea! The sea is next to it.",
+        "early": "The name Eritrea comes from an old Greek word. The word was a name for the Red Sea!",
+        "growing": "The name Eritrea comes from an old Greek word for the Red Sea. So the country is named after the water right beside it!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The capital city, Asmara, is famous for its beautiful old buildings, including a gas station shaped like an airplane with wings that stretch over the pumps!",
+      "levels": {
+        "starter": "Asmara has old buildings. One gas station looks like a plane!",
+        "early": "Asmara is the capital city. It has a gas station shaped like an airplane! Its wings stretch over the pumps.",
+        "growing": "The capital city, Asmara, is famous for its beautiful old buildings. One is a gas station shaped like an airplane! Its wings stretch over the pumps."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Asmara sits high up on a plateau, more than 7,000 feet above sea level, so the air there is cool and fresh even though the coast below is very hot.",
+      "levels": {
+        "starter": "Asmara is up high. Its air is cool. The coast is hot!",
+        "early": "Asmara sits more than 7,000 feet high. Its air is cool and fresh. But the coast below is very hot!",
+        "growing": "Asmara sits high on a plateau, more than 7,000 feet above sea level. So its air stays cool and fresh, while the coast below is very hot!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Part of Eritrea is one of the hottest and lowest places on Earth, the Danakil Depression, where some land lies far below the level of the sea.",
+      "levels": {
+        "starter": "The Danakil is so hot! Some land is lower than the sea!",
+        "early": "The Danakil Depression is one of Earth's hottest places. Some land there lies far below sea level!",
+        "growing": "The Danakil Depression in Eritrea is one of the hottest and lowest places on Earth. Some of its land lies far below sea level!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Eritrea has more than 350 islands in the Red Sea, and most of them belong to a group called the Dahlak Islands.",
+      "levels": {
+        "starter": "Eritrea has lots of islands! Most are the Dahlak Islands.",
+        "early": "Eritrea has more than 350 islands in the Red Sea. Most are part of the Dahlak Islands!",
+        "growing": "There are more than 350 Eritrean islands in the Red Sea. Most of them belong to a group called the Dahlak Islands."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Coral reefs around the Dahlak Islands are home to colorful fish, sea turtles, and gentle dolphins swimming in the clear water.",
+      "levels": {
+        "starter": "Fish and turtles swim by the reefs. Dolphins swim there too!",
+        "early": "Coral reefs ring the Dahlak Islands. Colorful fish, sea turtles, and dolphins live there!",
+        "growing": "Coral reefs surround the Dahlak Islands. Colorful fish, sea turtles, and gentle dolphins swim there in the clear water!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Camels are an important animal in Eritrea, and families in dry areas use them to carry heavy loads across the hot land.",
+      "levels": {
+        "starter": "Camels help families here. They carry big loads!",
+        "early": "Camels are important in Eritrea. Families in dry places use them to carry heavy loads!",
+        "growing": "In Eritrea, camels are an important animal. Families in dry areas use them to carry heavy loads across the hot land."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Eritrea has one of the few wild elephant herds in the Horn of Africa, and they roam the river valleys in the southwest of the country.",
+      "levels": {
+        "starter": "Wild elephants live in Eritrea! They roam by rivers.",
+        "early": "Few wild elephant herds live in the Horn of Africa. Eritrea has one of them!",
+        "growing": "Eritrea has one of the few wild elephant herds in the Horn of Africa. The elephants roam the river valleys in the southwest of the country."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite food in Eritrea is injera, a soft, spongy flatbread that families tear with their hands and use to scoop up spicy stews.",
+      "levels": {
+        "starter": "Injera is soft bread. People use it to scoop up stew!",
+        "early": "Injera is a soft, spongy flatbread. Families tear it by hand and scoop up spicy stews!",
+        "growing": "A favorite food in Eritrea is injera, a soft and spongy flatbread. Families tear it with their hands and use it to scoop up spicy stews."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Eritrean families often share one big platter of food, with everyone sitting together and eating from the same dish.",
+      "levels": {
+        "starter": "Families share one big plate. They all eat from it!",
+        "early": "Eritrean families often share one big platter. Everyone sits together and eats from the same dish!",
+        "growing": "Eritrean families often eat from one big shared platter. Everyone sits close together around the same dish."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Coffee is a special treat in Eritrea, and making it for guests can take an hour, with beans roasted fresh so the whole house smells wonderful.",
+      "levels": {
+        "starter": "Coffee is a special treat. The house smells so good!",
+        "early": "Coffee is a special treat in Eritrea. Making it for guests can take an hour! The fresh beans smell wonderful.",
+        "growing": "In Eritrea, coffee is a special treat. Making it for guests can take an hour! The beans are roasted fresh, so the whole house smells wonderful."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Eritrea speak nine different languages, and the most common ones are Tigrinya and Arabic.",
+      "levels": {
+        "starter": "People here speak nine languages! That is a lot.",
+        "early": "People in Eritrea speak nine different languages! The most common are Tigrinya and Arabic.",
+        "growing": "Nine different languages are spoken in Eritrea. The most common ones are Tigrinya and Arabic."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Tigrinya is written with an alphabet called Geez, which has more than 200 beautiful curvy letters!",
+      "levels": {
+        "starter": "Tigrinya has curvy letters. There are lots of them!",
+        "early": "Tigrinya is written with an alphabet called Geez. It has more than 200 curvy letters!",
+        "growing": "The Tigrinya language uses an alphabet called Geez. It has more than 200 beautiful, curvy letters!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Eritrean women often wear a long white dress with colorful borders for special days, and it is called a zuria.",
+      "levels": {
+        "starter": "On special days women wear white dresses. They have bright edges.",
+        "early": "A zuria is a long white dress. Women often wear it on special days!",
+        "growing": "Eritrean women often wear a zuria on special days. It is a long white dress with colorful borders."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Bicycle racing is loved in Eritrea, and on weekends you can see racers zooming along the roads around Asmara.",
+      "levels": {
+        "starter": "People here love bike races! Racers zoom by on weekends.",
+        "early": "Bike racing is loved in Eritrea. On weekends, racers zoom along the roads near Asmara!",
+        "growing": "Eritreans love bicycle racing. On weekends, you can see racers zooming along the roads around Asmara!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "About half the people in Eritrea are Christian and about half are Muslim, and churches and mosques stand side by side in the towns.",
+      "levels": {
+        "starter": "Christians and Muslims live here. Churches and mosques sit side by side!",
+        "early": "About half of Eritreans are Christian. About half are Muslim. Churches and mosques stand side by side!",
+        "growing": "In Eritrea, about half the people are Christian and about half are Muslim. In the towns, churches and mosques stand side by side."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many Christians in Eritrea belong to an ancient church that has been part of the country for more than 1,500 years.",
+      "levels": {
+        "starter": "Many Christians here belong to a church. It is very, very old!",
+        "early": "Many Christians in Eritrea belong to an ancient church. It has been here for over 1,500 years!",
+        "growing": "Many Eritrean Christians belong to a very old church. This ancient church has been part of the country for more than 1,500 years!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 3 to 4 million people live in Eritrea, which is fewer than the number of people living in the city of Los Angeles.",
+      "levels": {
+        "starter": "Los Angeles has more people than Eritrea! That is one city.",
+        "early": "About 3 to 4 million people live in Eritrea. That is fewer than in Los Angeles!",
+        "growing": "About 3 to 4 million people live in Eritrea. That is fewer people than live in the city of Los Angeles!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "A long time ago, a kingdom called Aksum ruled this land, and its people traded gold and ivory with ships from faraway places.",
+      "levels": {
+        "starter": "Long ago Aksum ruled this land. People traded gold with ships!",
+        "early": "Long ago, a kingdom called Aksum ruled this land. Its people traded gold and ivory with ships!",
+        "growing": "A long time ago, the kingdom of Aksum ruled this land. Its people traded gold and ivory with ships that came from faraway places."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The port city of Massawa has traded with sailors from Arabia, India, and Europe for hundreds and hundreds of years.",
+      "levels": {
+        "starter": "Massawa is a port by the sea. Sailors from far away trade there!",
+        "early": "Massawa is a port city. Sailors from Arabia, India, and Europe have traded there. They have come for hundreds of years!",
+        "growing": "For hundreds and hundreds of years, the port city of Massawa has traded with sailors. They came from Arabia, India, and Europe!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Eritrea has produced some of Africa's best bicycle racers, and some have competed in the famous Tour de France.",
+      "levels": {
+        "starter": "Some great bike racers are from here. Some raced in France!",
+        "early": "Some of Africa's best bike racers come from Eritrea. Some have raced in the Tour de France!",
+        "growing": "Eritrea has produced some of the best bicycle racers in Africa. Some have even competed in the famous Tour de France!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Long distance running is popular in Eritrea, and the high mountain air helps runners build strong lungs.",
+      "levels": {
+        "starter": "Many people here love to run far. The high air makes lungs strong!",
+        "early": "Many people in Eritrea like to run long races. The high mountain air helps them build strong lungs!",
+        "growing": "Long distance running is a popular sport in Eritrea. Up in the high mountains, the air helps runners build strong lungs."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Eritrean music often uses a stringed instrument called the krar, which looks a bit like a small harp and is plucked with the fingers.",
+      "levels": {
+        "starter": "Music here uses the krar. It looks a bit like a harp!",
+        "early": "Eritrean music often uses the krar. It looks a bit like a small harp. You pluck it with your fingers!",
+        "growing": "Eritrean music often uses a stringed instrument called the krar. It looks a bit like a small harp, and players pluck it with their fingers."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Did you know an old railway in Eritrea climbs from the sea all the way up to Asmara, twisting through more than 30 tunnels on the way?",
+      "levels": {
+        "starter": "An old train climbs up to Asmara. It goes through lots of tunnels!",
+        "early": "An old railway climbs from the sea up to Asmara. It twists through more than 30 tunnels!",
+        "growing": "An old railway in Eritrea climbs from the sea all the way up to Asmara. On the way, it twists through more than 30 tunnels!"
+      }
+    }
   ]
 }

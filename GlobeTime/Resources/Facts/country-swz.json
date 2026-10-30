@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-africa",
   "facts": [
-    { "topic": "geography", "text": "Eswatini is a small kingdom in southern Africa, about the size of New Jersey. It is almost completely surrounded by South Africa, with Mozambique along its eastern edge." },
-    { "topic": "geography", "text": "Eswatini has cool green mountains in the west and hot, flat lowlands in the east. You can drive from one to the other in a couple of hours and feel the weather change." },
-    { "topic": "landmarks", "text": "Sibebe Rock near Mbabane is a giant dome of granite rising about 1,000 feet above the valley. It is one of the largest single rocks in the whole world." },
-    { "topic": "landmarks", "text": "The Ezulwini Valley, whose name means Valley of Heaven, lies between Mbabane and Manzini. It is full of craft markets, hot springs, and views of rolling green hills." },
-    { "topic": "landmarks", "text": "Mantenga Falls is a wide, roaring waterfall in the Ezulwini Valley. Nearby, a cultural village shows how Swazi families lived in beehive-shaped grass huts." },
-    { "topic": "population", "text": "A little more than 1 million people live in Eswatini. Mbabane is the capital where the government offices are, and Manzini is the busiest city for shopping and buses." },
-    { "topic": "language", "text": "People in Eswatini speak siSwati and English. The name Eswatini means land of the Swazi people. The country used to be called Swaziland." },
-    { "topic": "language", "text": "In siSwati, you say sawubona to greet one person. It means I see you, a warm way of saying hello that shows you really notice the other person." },
-    { "topic": "food", "text": "The everyday food of Eswatini is a thick corn porridge. Families eat it with their hands, rolling it into a ball and dipping it in stews of beans, greens, or meat." },
-    { "topic": "food", "text": "Emasi is a favorite drink in Eswatini. It is thick, sour milk that tastes a little like yogurt, and people often pour it over corn porridge or eat it with sugar." },
-    { "topic": "food", "text": "Fields of tall sugar cane grow in Eswatini's warm lowlands. The country makes lots of sugar, and kids sometimes chew a piece of raw cane for its sweet juice." },
-    { "topic": "religion", "text": "Most people in Eswatini are Christians. Many families also honor their ancestors in traditional ways, so church on Sunday and old family customs often go together." },
-    { "topic": "culture", "text": "Every year, thousands of girls and young women in Eswatini gather for the Reed Dance. They cut tall reeds, carry them to the queen mother, and dance in bright beaded outfits." },
-    { "topic": "culture", "text": "Swazi men perform a stomping dance called sibhaca. Dancers wear animal skins and kick their legs high in the air before slamming their feet down to the beat of drums." },
-    { "topic": "government", "text": "Eswatini is one of the few countries in Africa still led by a king. Traditional ceremonies, royal villages, and the king's cattle are an important part of life." },
-    { "topic": "government", "text": "Eswatini has two capital cities. Mbabane is where the government offices are, and the nearby village of Lobamba is home to the royal family and the parliament." },
-    { "topic": "animals", "text": "In Hlane Royal National Park, visitors can see lions, elephants, and white rhinos. The park's name means wilderness, and giant old trees shade the waterholes." },
-    { "topic": "animals", "text": "At Mlilwane Wildlife Sanctuary, there are no dangerous predators, so people can walk or ride bicycles right past zebras, warthogs, and antelope." },
-    { "topic": "animals", "text": "The purple-crested turaco is a beautiful bird of Eswatini with red feathers hiding under its wings. Its feathers are so prized that only royalty may wear them." },
-    { "topic": "history", "text": "Ngwenya Mine in Eswatini is one of the oldest mines on Earth. About 40,000 years ago, people dug there for red and shiny minerals to use as body paint and decoration." },
-    { "topic": "history", "text": "Eswatini became an independent country in 1968 after many years under British rule. It celebrates Independence Day every September." },
-    { "topic": "music", "text": "A traditional Swazi instrument called the makhweyane is a bow with a single string and a hollow gourd. Players tap the string with a stick and sing along." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Eswatini, and kids play it everywhere. Each year, hundreds of people also climb Sibebe Rock together in a big hike called the Sibebe Survivor." },
-    { "topic": "holidays", "text": "The most important ceremony in Eswatini is the Incwala, held around the end of December. People sing, dance, and taste the first fruits of the harvest." },
-    { "topic": "fun", "text": "In Eswatini, crafters make candles shaped like elephants, giraffes, and hippos, and glass artists turn old bottles into tiny glass animals. Both are famous souvenirs." }
+    {
+      "topic": "geography",
+      "text": "Eswatini is a small kingdom in southern Africa, about the size of New Jersey. It is almost completely surrounded by South Africa, with Mozambique along its eastern edge.",
+      "levels": {
+        "starter": "Eswatini is a small kingdom in Africa. South Africa is almost all around it!",
+        "early": "Eswatini is a small kingdom in southern Africa. It is about the size of New Jersey! South Africa almost surrounds it.",
+        "growing": "Eswatini is a small kingdom in southern Africa, about the size of New Jersey. South Africa almost surrounds it, and Mozambique lies along its eastern edge."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Eswatini has cool green mountains in the west and hot, flat lowlands in the east. You can drive from one to the other in a couple of hours and feel the weather change.",
+      "levels": {
+        "starter": "Eswatini's west is cool and green. Its east is hot and flat!",
+        "early": "Eswatini's west has cool green mountains. The east is hot and flat! Drive a couple of hours and feel it change.",
+        "growing": "Eswatini has cool green mountains in the west and hot, flat lowlands in the east. A drive between them takes just a couple of hours. You can feel the weather change!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Sibebe Rock near Mbabane is a giant dome of granite rising about 1,000 feet above the valley. It is one of the largest single rocks in the whole world.",
+      "levels": {
+        "starter": "Sibebe Rock is a giant stone dome. It rises high over a valley!",
+        "early": "Sibebe Rock is a giant dome of granite. It is near Mbabane. It is one of the world's largest single rocks!",
+        "growing": "Sibebe Rock, near Mbabane, is a granite dome rising about 1,000 feet above the valley. It is one of the largest single rocks in the whole world!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Ezulwini Valley, whose name means Valley of Heaven, lies between Mbabane and Manzini. It is full of craft markets, hot springs, and views of rolling green hills.",
+      "levels": {
+        "starter": "Ezulwini means Valley of Heaven! It has hot springs.",
+        "early": "The name Ezulwini Valley means Valley of Heaven. It has craft markets, hot springs, and green hills!",
+        "growing": "Between Mbabane and Manzini lies the Ezulwini Valley. Its name means Valley of Heaven! Visitors find craft markets, hot springs, and views of rolling green hills."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Mantenga Falls is a wide, roaring waterfall in the Ezulwini Valley. Nearby, a cultural village shows how Swazi families lived in beehive-shaped grass huts.",
+      "levels": {
+        "starter": "Mantenga Falls is wide and loud! Grass huts look like beehives nearby.",
+        "early": "Mantenga Falls is a wide, roaring waterfall. A nearby village shows old Swazi grass huts. They are shaped like beehives!",
+        "growing": "In the Ezulwini Valley, Mantenga Falls is a wide, roaring waterfall. A cultural village nearby shows how Swazi families once lived in beehive-shaped grass huts."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "A little more than 1 million people live in Eswatini. Mbabane is the capital where the government offices are, and Manzini is the busiest city for shopping and buses.",
+      "levels": {
+        "starter": "Mbabane is the capital of Eswatini. Manzini is busy with shops and buses!",
+        "early": "A little more than 1 million people live in Eswatini. Mbabane is the capital. Manzini is busiest for shopping!",
+        "growing": "A little more than 1 million people live in Eswatini. The government offices are in the capital, Mbabane. Manzini is the busiest city for shopping and buses."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Eswatini speak siSwati and English. The name Eswatini means land of the Swazi people. The country used to be called Swaziland.",
+      "levels": {
+        "starter": "People in Eswatini speak siSwati and English. It used to be Swaziland!",
+        "early": "People in Eswatini speak siSwati and English. Eswatini means land of the Swazi people! It used to be called Swaziland.",
+        "growing": "People in Eswatini speak siSwati and English. The country's name means land of the Swazi people. It used to be called Swaziland."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "In siSwati, you say sawubona to greet one person. It means I see you, a warm way of saying hello that shows you really notice the other person.",
+      "levels": {
+        "starter": "In siSwati, hello is sawubona. It means I see you!",
+        "early": "In siSwati, you say sawubona to greet one person. It means I see you! It is a warm hello.",
+        "growing": "In siSwati, you greet one person by saying sawubona. It means I see you. It is a warm hello that shows you really notice the other person."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The everyday food of Eswatini is a thick corn porridge. Families eat it with their hands, rolling it into a ball and dipping it in stews of beans, greens, or meat.",
+      "levels": {
+        "starter": "People in Eswatini eat thick corn porridge. They eat it with their hands!",
+        "early": "The everyday food of Eswatini is thick corn porridge. Families roll it into balls and dip it in stew!",
+        "growing": "The everyday food of Eswatini is a thick corn porridge. Families eat it with their hands, rolling it into a ball. They dip it in stews of beans, greens, or meat."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Emasi is a favorite drink in Eswatini. It is thick, sour milk that tastes a little like yogurt, and people often pour it over corn porridge or eat it with sugar.",
+      "levels": {
+        "starter": "Emasi is thick, sour milk. It tastes a bit like yogurt!",
+        "early": "Emasi is a favorite drink in Eswatini. It is thick, sour milk, a bit like yogurt! People pour it over porridge.",
+        "growing": "Emasi is a favorite drink in Eswatini. It is thick, sour milk that tastes a little like yogurt. People often pour it over corn porridge or eat it with sugar."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fields of tall sugar cane grow in Eswatini's warm lowlands. The country makes lots of sugar, and kids sometimes chew a piece of raw cane for its sweet juice.",
+      "levels": {
+        "starter": "Sugar cane grows tall in Eswatini. Some kids chew it for sweet juice!",
+        "early": "Tall sugar cane grows in Eswatini's warm lowlands. The country makes lots of sugar! Kids sometimes chew raw cane for its juice.",
+        "growing": "Fields of tall sugar cane grow in Eswatini's warm lowlands. The country makes lots of sugar! Kids sometimes chew a piece of raw cane for its sweet juice."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Eswatini are Christians. Many families also honor their ancestors in traditional ways, so church on Sunday and old family customs often go together.",
+      "levels": {
+        "starter": "Most people in Eswatini are Christians. Many also honor their ancestors!",
+        "early": "Most people in Eswatini are Christians. Many families also honor their ancestors in old ways. Church and old customs often go together!",
+        "growing": "Most people in Eswatini are Christians. Many families also honor their ancestors in traditional ways. So Sunday church and old family customs often go together."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every year, thousands of girls and young women in Eswatini gather for the Reed Dance. They cut tall reeds, carry them to the queen mother, and dance in bright beaded outfits.",
+      "levels": {
+        "starter": "Girls in Eswatini do the Reed Dance! They carry tall reeds.",
+        "early": "Each year, thousands of girls join the Reed Dance! They carry tall reeds to the queen mother. They dance in bright beads!",
+        "growing": "Every year, thousands of girls and young women in Eswatini gather for the Reed Dance. They carry tall reeds to the queen mother. They dance in bright beaded outfits!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Swazi men perform a stomping dance called sibhaca. Dancers wear animal skins and kick their legs high in the air before slamming their feet down to the beat of drums.",
+      "levels": {
+        "starter": "Swazi men do a stomping dance! They kick their legs up high.",
+        "early": "Swazi men do a stomping dance called sibhaca. They kick high, then slam their feet down! Drums keep the beat.",
+        "growing": "Swazi men perform a stomping dance called sibhaca. Wearing animal skins, they kick their legs high in the air. Then they slam their feet down to the beat of drums!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Eswatini is one of the few countries in Africa still led by a king. Traditional ceremonies, royal villages, and the king's cattle are an important part of life.",
+      "levels": {
+        "starter": "Eswatini still has a king! Few countries in Africa do.",
+        "early": "Eswatini is still led by a king! Few countries in Africa are. Royal ceremonies are a big part of life.",
+        "growing": "Eswatini is still led by a king, and few other African countries are. Traditional ceremonies, royal villages, and the king's cattle are a big part of life there."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Eswatini has two capital cities. Mbabane is where the government offices are, and the nearby village of Lobamba is home to the royal family and the parliament.",
+      "levels": {
+        "starter": "Eswatini has two capitals! The royal family lives in Lobamba.",
+        "early": "Eswatini has two capital cities. Mbabane has the government offices. Lobamba is home to the royal family!",
+        "growing": "Eswatini has two capital cities. Mbabane is where the government offices are. The nearby village of Lobamba is home to the royal family and the parliament."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In Hlane Royal National Park, visitors can see lions, elephants, and white rhinos. The park's name means wilderness, and giant old trees shade the waterholes.",
+      "levels": {
+        "starter": "Lions and elephants live in Hlane Park! Big old trees give shade.",
+        "early": "Hlane Royal National Park has lions, elephants, and white rhinos! Its name means wilderness.",
+        "growing": "Visitors to Hlane Royal National Park can see lions, elephants, and white rhinos. The park's name means wilderness, and giant old trees shade its waterholes."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "At Mlilwane Wildlife Sanctuary, there are no dangerous predators, so people can walk or ride bicycles right past zebras, warthogs, and antelope.",
+      "levels": {
+        "starter": "Mlilwane has no big predators. You can bike past zebras!",
+        "early": "Mlilwane Wildlife Sanctuary has no dangerous predators. People can walk or bike right past zebras!",
+        "growing": "There are no dangerous predators at Mlilwane Wildlife Sanctuary. So people can walk or ride bicycles right past zebras, warthogs, and antelope!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The purple-crested turaco is a beautiful bird of Eswatini with red feathers hiding under its wings. Its feathers are so prized that only royalty may wear them.",
+      "levels": {
+        "starter": "The turaco is a pretty bird. Only royals may wear its feathers!",
+        "early": "The purple-crested turaco is a beautiful bird of Eswatini. It hides red feathers under its wings! Only royalty may wear its feathers.",
+        "growing": "The purple-crested turaco is a beautiful bird of Eswatini. Red feathers hide under its wings! These feathers are so prized that only royalty may wear them."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Ngwenya Mine in Eswatini is one of the oldest mines on Earth. About 40,000 years ago, people dug there for red and shiny minerals to use as body paint and decoration.",
+      "levels": {
+        "starter": "Ngwenya Mine is very, very old! People dug there for red paint.",
+        "early": "Ngwenya Mine is one of Earth's oldest mines! People dug there about 40,000 years ago. They used red minerals as body paint.",
+        "growing": "Ngwenya Mine is one of the oldest mines on Earth. About 40,000 years ago, people dug there for red and shiny minerals. They used them as body paint and decoration."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Eswatini became an independent country in 1968 after many years under British rule. It celebrates Independence Day every September.",
+      "levels": {
+        "starter": "Eswatini became its own country. It celebrates each September!",
+        "early": "Eswatini was under British rule for many years. It became independent in 1968! Independence Day is in September.",
+        "growing": "After many years under British rule, Eswatini became an independent country in 1968. It celebrates Independence Day every September."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "A traditional Swazi instrument called the makhweyane is a bow with a single string and a hollow gourd. Players tap the string with a stick and sing along.",
+      "levels": {
+        "starter": "The makhweyane has just one string! Players tap it and sing.",
+        "early": "The makhweyane is a bow with one string. It has a hollow gourd! Players tap it with a stick and sing.",
+        "growing": "The makhweyane is a traditional Swazi instrument. It is a bow with a single string and a hollow gourd. Players tap the string with a stick and sing along!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Eswatini, and kids play it everywhere. Each year, hundreds of people also climb Sibebe Rock together in a big hike called the Sibebe Survivor.",
+      "levels": {
+        "starter": "Kids in Eswatini play soccer everywhere! Lots of people hike up Sibebe Rock.",
+        "early": "Soccer is the favorite sport in Eswatini. Each year, hundreds of people climb Sibebe Rock together!",
+        "growing": "Soccer is Eswatini's favorite sport, and kids play it everywhere. Each year, hundreds of people also climb Sibebe Rock together. The big hike is called the Sibebe Survivor!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "The most important ceremony in Eswatini is the Incwala, held around the end of December. People sing, dance, and taste the first fruits of the harvest.",
+      "levels": {
+        "starter": "Incwala is Eswatini's top ceremony! People sing, dance, and taste first fruits!",
+        "early": "The Incwala is the most important ceremony in Eswatini. People sing, dance, and taste the first fruits!",
+        "growing": "The Incwala, held around the end of December, is the most important ceremony in Eswatini. People sing, dance, and taste the first fruits of the harvest."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "In Eswatini, crafters make candles shaped like elephants, giraffes, and hippos, and glass artists turn old bottles into tiny glass animals. Both are famous souvenirs.",
+      "levels": {
+        "starter": "In Eswatini, candles look like elephants! Old bottles become glass animals.",
+        "early": "In Eswatini, crafters make candles shaped like elephants and hippos. Glass artists turn old bottles into tiny animals!",
+        "growing": "Crafters in Eswatini make candles shaped like elephants, giraffes, and hippos. Glass artists turn old bottles into tiny glass animals. Both are famous souvenirs!"
+      }
+    }
   ]
 }

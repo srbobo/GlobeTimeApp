@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-africa",
   "facts": [
-    { "topic": "population", "text": "Nigeria has more people than any other country in Africa, more than 200 million! About one in every six Africans lives in Nigeria." },
-    { "topic": "population", "text": "Lagos is one of the biggest cities in the whole world. It spreads across islands and lagoons on the coast, and more than 10 million people live there." },
-    { "topic": "geography", "text": "Nigeria sits on the west coast of Africa along the Gulf of Guinea. It has sandy beaches, rainforests, grasslands, and dry lands near the Sahara." },
-    { "topic": "geography", "text": "The Niger River and the Benue River meet in the middle of Nigeria, then flow south as one river into a huge delta of swamps and mangrove forests." },
-    { "topic": "landmarks", "text": "Zuma Rock is a giant rock near Abuja that rises about 2,400 feet above the ground around it. Some people see a face in its side, and it appears on Nigerian money." },
-    { "topic": "landmarks", "text": "The city of Kano has ancient walls made of mud that once stretched for miles around it. Kano has been a busy trading town for about 1,000 years." },
-    { "topic": "language", "text": "English is the official language of Nigeria, but people speak more than 500 different languages! The biggest are Hausa, Yoruba, and Igbo." },
-    { "topic": "religion", "text": "About half of Nigerians are Muslim and about half are Christian. Muslims mostly live in the north and Christians mostly in the south, and both celebrate their holidays with big feasts." },
-    { "topic": "food", "text": "Jollof rice is Nigeria's favorite dish, rice cooked in a spicy tomato sauce until it turns bright orange. Nigerians and Ghanaians argue about who makes it best!" },
-    { "topic": "food", "text": "Suya is spicy grilled meat on a stick, dusted with ground peanuts and pepper. People buy it from street grills in the evening." },
-    { "topic": "animals", "text": "Yankari National Park in Nigeria has elephants, baboons, and hippos. It also has a warm spring where the water stays about 88 degrees all year, perfect for swimming." },
-    { "topic": "animals", "text": "The rarest gorillas in the world, the Cross River gorillas, live in the misty mountains on Nigeria's border with Cameroon. Only a few hundred are left." },
-    { "topic": "culture", "text": "Nigeria makes thousands of movies every year. Its movie industry is nicknamed Nollywood, and it is one of the biggest in the world." },
-    { "topic": "culture", "text": "In Nigeria, children show respect to elders when they greet them. Yoruba girls kneel and boys bow down low to say good morning." },
-    { "topic": "music", "text": "Yoruba drummers play talking drums shaped like hourglasses. By squeezing the cords on the side, they change the pitch so the drum seems to speak words." },
-    { "topic": "music", "text": "Afrobeats, a happy dance music from Nigeria, is played in clubs and on radios all over the world. It mixes African rhythms with pop and hip hop." },
-    { "topic": "history", "text": "About 2,000 years ago, the Nok people of Nigeria made clay sculptures of heads with big eyes. They are some of the oldest sculptures in Africa south of the Sahara." },
-    { "topic": "history", "text": "The ancient kingdom of Benin, in southern Nigeria, made beautiful sculptures out of bronze and brass hundreds of years ago. Many are in museums around the world." },
-    { "topic": "history", "text": "Nigeria became an independent country on October 1, 1960, after being ruled by Britain. October 1 is a national holiday every year." },
-    { "topic": "government", "text": "Abuja became Nigeria's capital in 1991. It was built from scratch in the center of the country so that it would be easy for everyone to reach." },
-    { "topic": "sports", "text": "Soccer is Nigeria's favorite sport. The national team, the Super Eagles, won the Olympic gold medal in 1996, the first African team to do so." },
-    { "topic": "people", "text": "Wole Soyinka, a Nigerian writer of plays and poems, was the first African to win the Nobel Prize in Literature. Chinua Achebe wrote the famous novel Things Fall Apart." },
-    { "topic": "fun", "text": "The town of Igbo-Ora in Nigeria is called the twin capital of the world because so many twins are born there." },
-    { "topic": "holidays", "text": "At the Argungu Fishing Festival, thousands of fishermen jump into the river at the same moment with nets and gourds. Whoever catches the biggest fish wins." },
-    { "topic": "science", "text": "Nigeria has lots of oil deep underground and under the sea near the Niger Delta. It is one of the biggest oil producers in Africa." }
+    {
+      "topic": "population",
+      "text": "Nigeria has more people than any other country in Africa, more than 200 million! About one in every six Africans lives in Nigeria.",
+      "levels": {
+        "starter": "Nigeria has the most people in Africa!",
+        "early": "Nigeria has more people than any other country in Africa. That is more than 200 million!",
+        "growing": "Nigeria has more people than any other country in Africa, more than 200 million! About one in every six Africans lives there."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Lagos is one of the biggest cities in the whole world. It spreads across islands and lagoons on the coast, and more than 10 million people live there.",
+      "levels": {
+        "starter": "Lagos is a very big city. It spreads over islands!",
+        "early": "Lagos is one of the biggest cities in the world. More than 10 million people live there!",
+        "growing": "Lagos is one of the biggest cities in the whole world. It spreads across islands and lagoons on the coast. More than 10 million people live there!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Nigeria sits on the west coast of Africa along the Gulf of Guinea. It has sandy beaches, rainforests, grasslands, and dry lands near the Sahara.",
+      "levels": {
+        "starter": "Nigeria is in west Africa. It has beaches and rainforests!",
+        "early": "Nigeria sits on the west coast of Africa. It has beaches, rainforests, and grasslands!",
+        "growing": "Nigeria sits on Africa's west coast, along the Gulf of Guinea. It has sandy beaches, rainforests, grasslands, and dry lands near the Sahara."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Niger River and the Benue River meet in the middle of Nigeria, then flow south as one river into a huge delta of swamps and mangrove forests.",
+      "levels": {
+        "starter": "Two rivers meet in Nigeria. Then they flow as one!",
+        "early": "The Niger and Benue Rivers meet in Nigeria. Then they flow south as one river!",
+        "growing": "The Niger River and the Benue River meet in the middle of Nigeria. As one river, they flow south into a huge delta of swamps and mangrove forests."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Zuma Rock is a giant rock near Abuja that rises about 2,400 feet above the ground around it. Some people see a face in its side, and it appears on Nigerian money.",
+      "levels": {
+        "starter": "Zuma Rock is a giant rock. Some see a face on it!",
+        "early": "Zuma Rock is a giant rock near Abuja. Some people see a face in its side!",
+        "growing": "Zuma Rock, near Abuja, rises about 2,400 feet above the ground around it. Some people see a face in its side, and it is on Nigerian money!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The city of Kano has ancient walls made of mud that once stretched for miles around it. Kano has been a busy trading town for about 1,000 years.",
+      "levels": {
+        "starter": "Kano has very old walls. They are made of mud!",
+        "early": "Kano has very old walls made of mud. It has been a trading town for about 1,000 years!",
+        "growing": "The city of Kano has ancient mud walls that once stretched for miles around it. Kano has been a busy trading town for about 1,000 years."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is the official language of Nigeria, but people speak more than 500 different languages! The biggest are Hausa, Yoruba, and Igbo.",
+      "levels": {
+        "starter": "People in Nigeria speak lots of languages! English is the main one.",
+        "early": "English is the official language of Nigeria. But people there speak more than 500 languages!",
+        "growing": "English is Nigeria's official language, but people speak more than 500 different languages! The biggest are Hausa, Yoruba, and Igbo."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "About half of Nigerians are Muslim and about half are Christian. Muslims mostly live in the north and Christians mostly in the south, and both celebrate their holidays with big feasts.",
+      "levels": {
+        "starter": "About half of Nigerians are Muslim. About half are Christian!",
+        "early": "About half of Nigerians are Muslim. About half are Christian. Both celebrate holidays with big feasts!",
+        "growing": "About half of Nigerians are Muslim and about half are Christian. Muslims mostly live in the north, and Christians mostly in the south. Both celebrate holidays with big feasts!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Jollof rice is Nigeria's favorite dish, rice cooked in a spicy tomato sauce until it turns bright orange. Nigerians and Ghanaians argue about who makes it best!",
+      "levels": {
+        "starter": "Jollof rice is orange and spicy! Nigeria loves it.",
+        "early": "Jollof rice is Nigeria's favorite dish. It is rice cooked in a spicy tomato sauce!",
+        "growing": "Jollof rice is Nigeria's favorite dish. The rice cooks in a spicy tomato sauce until it turns bright orange. Nigerians and Ghanaians argue about who makes it best!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Suya is spicy grilled meat on a stick, dusted with ground peanuts and pepper. People buy it from street grills in the evening.",
+      "levels": {
+        "starter": "Suya is spicy meat on a stick. People buy it in the evening!",
+        "early": "Suya is spicy grilled meat on a stick. It is dusted with ground peanuts and pepper!",
+        "growing": "Suya is spicy grilled meat on a stick, dusted with ground peanuts and pepper. In the evening, people buy it from street grills."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Yankari National Park in Nigeria has elephants, baboons, and hippos. It also has a warm spring where the water stays about 88 degrees all year, perfect for swimming.",
+      "levels": {
+        "starter": "Yankari Park has elephants and hippos. It has a warm spring too!",
+        "early": "Yankari National Park has elephants, baboons, and hippos. Its warm spring is great for swimming!",
+        "growing": "Yankari National Park in Nigeria has elephants, baboons, and hippos. It also has a warm spring that stays about 88 degrees all year. It is perfect for swimming!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The rarest gorillas in the world, the Cross River gorillas, live in the misty mountains on Nigeria's border with Cameroon. Only a few hundred are left.",
+      "levels": {
+        "starter": "The rarest gorillas live in Nigeria. They live up in the mist!",
+        "early": "Cross River gorillas are the rarest gorillas in the world. They live in misty mountains in Nigeria!",
+        "growing": "Cross River gorillas are the rarest gorillas in the world. They live in misty mountains on Nigeria's border with Cameroon. Only a few hundred are left."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Nigeria makes thousands of movies every year. Its movie industry is nicknamed Nollywood, and it is one of the biggest in the world.",
+      "levels": {
+        "starter": "Nigeria makes lots of movies! People call it Nollywood.",
+        "early": "Nigeria makes thousands of movies every year! Its movie business is called Nollywood.",
+        "growing": "Nigeria makes thousands of movies every year. Its movie industry, nicknamed Nollywood, is one of the biggest in the world."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Nigeria, children show respect to elders when they greet them. Yoruba girls kneel and boys bow down low to say good morning.",
+      "levels": {
+        "starter": "Nigerian kids greet elders with respect. Yoruba girls kneel. Boys bow!",
+        "early": "In Nigeria, children show respect when they greet elders. Yoruba girls kneel and boys bow low!",
+        "growing": "In Nigeria, children show respect when they greet their elders. To say good morning, Yoruba girls kneel and boys bow down low."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Yoruba drummers play talking drums shaped like hourglasses. By squeezing the cords on the side, they change the pitch so the drum seems to speak words.",
+      "levels": {
+        "starter": "Some drums seem to talk! They are shaped like an hourglass.",
+        "early": "Yoruba drummers play talking drums shaped like hourglasses. The drums seem to speak words!",
+        "growing": "Yoruba drummers play talking drums shaped like hourglasses. Squeezing the side cords changes the pitch. Then the drum seems to speak words!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Afrobeats, a happy dance music from Nigeria, is played in clubs and on radios all over the world. It mixes African rhythms with pop and hip hop.",
+      "levels": {
+        "starter": "Afrobeats is happy dance music. It is from Nigeria!",
+        "early": "Afrobeats is happy dance music from Nigeria. People play it all over the world!",
+        "growing": "Afrobeats is a happy dance music from Nigeria. Clubs and radios all over the world play it. It mixes African rhythms with pop and hip hop."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "About 2,000 years ago, the Nok people of Nigeria made clay sculptures of heads with big eyes. They are some of the oldest sculptures in Africa south of the Sahara.",
+      "levels": {
+        "starter": "The Nok made clay heads long ago. They have big eyes.",
+        "early": "About 2,000 years ago, the Nok people made clay heads. The heads have big eyes!",
+        "growing": "About 2,000 years ago, the Nok people of Nigeria made clay heads with big eyes. These are some of the oldest sculptures in Africa south of the Sahara."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The ancient kingdom of Benin, in southern Nigeria, made beautiful sculptures out of bronze and brass hundreds of years ago. Many are in museums around the world.",
+      "levels": {
+        "starter": "Long ago, Benin was a kingdom. It made beautiful metal art!",
+        "early": "The old kingdom of Benin was in southern Nigeria. It made beautiful bronze and brass art!",
+        "growing": "The ancient kingdom of Benin was in southern Nigeria. Hundreds of years ago, it made beautiful sculptures of bronze and brass. Many are in museums around the world."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Nigeria became an independent country on October 1, 1960, after being ruled by Britain. October 1 is a national holiday every year.",
+      "levels": {
+        "starter": "Nigeria became its own country long ago! October 1 is a big day.",
+        "early": "Nigeria became independent on October 1, 1960. Before that, Britain ruled it! October 1 is a holiday each year.",
+        "growing": "Nigeria became an independent country on October 1, 1960. Before that, it was ruled by Britain. October 1 is a national holiday every year."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Abuja became Nigeria's capital in 1991. It was built from scratch in the center of the country so that it would be easy for everyone to reach.",
+      "levels": {
+        "starter": "Abuja is Nigeria's capital. It was built in the middle!",
+        "early": "Abuja became Nigeria's capital in 1991. It was built new in the middle of Nigeria!",
+        "growing": "Abuja became Nigeria's capital in 1991. It was built from scratch in the center of the country. That way, it would be easy for everyone to reach."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is Nigeria's favorite sport. Its Olympic team won the gold medal in 1996, the first African team to win Olympic soccer gold.",
+      "levels": {
+        "starter": "Nigeria loves soccer! Its team won a gold medal.",
+        "early": "Soccer is Nigeria's favorite sport. Its Olympic team won soccer gold in 1996!",
+        "growing": "Soccer is Nigeria's favorite sport. In 1996, its Olympic team won the gold medal. It was the first African team to win Olympic soccer gold!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Wole Soyinka, a Nigerian writer of plays and poems, was the first African to win the Nobel Prize in Literature. Chinua Achebe wrote the famous novel Things Fall Apart.",
+      "levels": {
+        "starter": "Wole Soyinka won a big writing prize! No African won it before him.",
+        "early": "Nigerian writer Wole Soyinka won the Nobel Prize in Literature. He was the first African to win it!",
+        "growing": "Nigerian writer Wole Soyinka was the first African to win the Nobel Prize in Literature. Chinua Achebe wrote the famous novel Things Fall Apart."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The town of Igbo-Ora in Nigeria is called the twin capital of the world because so many twins are born there.",
+      "levels": {
+        "starter": "Igbo-Ora has so many twins! It is the twin capital.",
+        "early": "Igbo-Ora is called the twin capital of the world. So many twins are born there!",
+        "growing": "The town of Igbo-Ora in Nigeria is called the twin capital of the world. That is because so many twins are born there!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "At the Argungu Fishing Festival, thousands of fishermen jump into the river at the same moment with nets and gourds. Whoever catches the biggest fish wins.",
+      "levels": {
+        "starter": "Fishermen all jump in a river! The biggest fish wins.",
+        "early": "Thousands of fishermen jump into a river at once! It is the Argungu Fishing Festival. The biggest fish wins!",
+        "growing": "At the Argungu Fishing Festival, thousands of fishermen jump into the river at once. They carry nets and gourds, and whoever catches the biggest fish wins!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Nigeria has lots of oil deep underground and under the sea near the Niger Delta. It is one of the biggest oil producers in Africa.",
+      "levels": {
+        "starter": "Nigeria has lots of oil! It is deep underground.",
+        "early": "Nigeria has lots of oil deep underground. It is one of the biggest oil producers in Africa!",
+        "growing": "Nigeria has lots of oil deep underground and under the sea near the Niger Delta. It is one of Africa's biggest oil producers."
+      }
+    }
   ]
 }

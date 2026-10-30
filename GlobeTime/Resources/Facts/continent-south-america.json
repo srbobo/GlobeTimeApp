@@ -4,30 +4,230 @@
   "level": "continent",
   "parentId": null,
   "facts": [
-    { "topic": "geography", "text": "South America is the fourth biggest continent and has 12 countries. One of them, Brazil, is so big that it covers almost half of the whole continent." },
-    { "topic": "geography", "text": "The Amazon rainforest is the biggest rainforest on Earth. It is home to about one out of every ten kinds of animals and plants known in the whole world." },
-    { "topic": "geography", "text": "The Amazon River carries more water than any other river on Earth. In some places it is so wide that you cannot see the other side, and it is about 4,000 miles long." },
-    { "topic": "geography", "text": "The Andes are the longest mountain range on land, running about 4,300 miles down the western side of South America. Their tallest peak, Aconcagua, is almost 23,000 feet high." },
-    { "topic": "landmarks", "text": "Angel Falls in Venezuela is the tallest waterfall in the world. Its water drops more than 3,200 feet, almost 20 times higher than Niagara Falls." },
-    { "topic": "landmarks", "text": "Machu Picchu is an ancient stone city built by the Inca people high in the mountains of Peru. Its stones fit together so well that you cannot slide a knife between them." },
-    { "topic": "landmarks", "text": "A giant statue called Christ the Redeemer stands on a mountaintop above Rio de Janeiro, Brazil. It is about 125 feet tall with its base, and its open arms stretch 92 feet wide." },
-    { "topic": "animals", "text": "Llamas and alpacas live high in the Andes mountains. People have used llamas to carry heavy loads for thousands of years, and soft alpaca wool is spun into warm sweaters." },
-    { "topic": "animals", "text": "The capybara is the biggest rodent in the world. It is about the size of a large dog, loves to swim, and is so calm that birds and other animals often sit on its back." },
-    { "topic": "animals", "text": "The green anaconda of South America is the heaviest snake in the world. It can grow longer than a car and weigh more than 200 pounds, and it spends most of its time in the water." },
-    { "topic": "animals", "text": "The Galapagos Islands, which belong to Ecuador, are home to giant tortoises that can weigh more than 500 pounds and live for more than 100 years." },
-    { "topic": "population", "text": "About 430 million people live in South America. About half of them live in just one country, Brazil." },
-    { "topic": "population", "text": "São Paulo, Brazil, is the biggest city in South America, with more than 20 million people in and around it. Buenos Aires, Lima and Bogotá are also huge cities." },
-    { "topic": "language", "text": "Spanish is the main language in most South American countries. In Brazil, people speak Portuguese, and Brazil has more Portuguese speakers than any other country, even Portugal." },
-    { "topic": "language", "text": "Millions of people in the Andes still speak Quechua, the language of the ancient Inca. In Paraguay, most people speak Guarani, a native language, as well as Spanish." },
-    { "topic": "culture", "text": "On the wide grassy plains of Argentina and Uruguay, cowboys called gauchos ride horses and herd cattle. They are famous for their skill with horses and for their big outdoor barbecues." },
-    { "topic": "music", "text": "The tango was born in Buenos Aires, Argentina, and the samba comes from Brazil, while musicians in the Andes play sweet-sounding pan flutes." },
-    { "topic": "food", "text": "Potatoes were first grown in the Andes mountains thousands of years ago. Farmers in Peru still grow thousands of different kinds, in colors like purple, red and yellow." },
-    { "topic": "food", "text": "Favorite foods in South America include empanadas, little pastries stuffed with meat or cheese, and ceviche, fresh fish cured with lime juice. In Argentina, families gather for a big barbecue called an asado." },
-    { "topic": "religion", "text": "Most people in South America are Christian, and many are Catholic. Almost every town has a church on its main square, and towns hold colorful festivals to honor their saints." },
-    { "topic": "history", "text": "Before Europeans arrived, the Inca ruled a huge empire that stretched 2,500 miles along the Andes. They built thousands of miles of stone roads and kept records with knotted strings called quipu." },
-    { "topic": "holidays", "text": "Carnival in Rio de Janeiro, Brazil, is one of the biggest parties on Earth. For days, dancers in sparkling costumes parade through the streets to the beat of samba drums." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in South America. Brazil, Argentina and Uruguay have all won the World Cup, and children play on beaches, in streets and in dusty fields everywhere." },
-    { "topic": "fun", "text": "Lake Titicaca, between Peru and Bolivia, is about 12,500 feet above the sea. The Uros people live there on floating islands they build out of reeds, and even their boats are made of reeds." },
-    { "topic": "science", "text": "A young scientist named Charles Darwin visited the Galapagos Islands long ago. The unusual birds and tortoises he saw there helped him understand how animals slowly change over time." }
+    {
+      "topic": "geography",
+      "text": "South America is the fourth biggest continent and has 12 countries. One of them, Brazil, is so big that it covers almost half of the whole continent.",
+      "levels": {
+        "starter": "South America has 12 countries. Brazil is so big!",
+        "early": "South America has 12 countries. Brazil covers almost half of it!",
+        "growing": "South America is the fourth biggest continent, with 12 countries. Brazil is so big that it covers almost half of it!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Amazon rainforest is the biggest rainforest on Earth. It is home to about one out of every ten kinds of animals and plants known in the whole world.",
+      "levels": {
+        "starter": "The Amazon is a big, big rainforest. Lots of animals live there!",
+        "early": "The Amazon is the biggest rainforest on Earth. It is home to lots of animals and plants!",
+        "growing": "The Amazon is the biggest rainforest on Earth. About one out of every ten known kinds of animals and plants lives there!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Amazon River carries more water than any other river on Earth. In some places it is so wide that you cannot see the other side, and it is about 4,000 miles long.",
+      "levels": {
+        "starter": "The Amazon River is very long. In spots, you can not see across!",
+        "early": "The Amazon River carries more water than any other river. It is about 4,000 miles long!",
+        "growing": "The Amazon River carries more water than any other river on Earth. In some places, you cannot see the other side!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Andes are the longest mountain range on land, running about 4,300 miles down the western side of South America. Their tallest peak, Aconcagua, is almost 23,000 feet high.",
+      "levels": {
+        "starter": "The Andes are long, tall mountains. They go down South America.",
+        "early": "The Andes are the longest mountains on land. Their top peak is Aconcagua!",
+        "growing": "The Andes are the longest mountain range on land, about 4,300 miles long. Their tallest peak, Aconcagua, is almost 23,000 feet high!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Angel Falls in Venezuela is the tallest waterfall in the world. Its water drops more than 3,200 feet, almost 20 times higher than Niagara Falls.",
+      "levels": {
+        "starter": "Angel Falls is the tallest waterfall. The water drops so far!",
+        "early": "Angel Falls in Venezuela is the tallest waterfall. Its water drops more than 3,200 feet!",
+        "growing": "Angel Falls in Venezuela is the tallest waterfall in the world. Its water drops almost 20 times higher than Niagara Falls!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Machu Picchu is an ancient stone city built by the Inca people high in the mountains of Peru. Its stones fit together so well that you cannot slide a knife between them.",
+      "levels": {
+        "starter": "Machu Picchu is an old stone city. It is up on a mountain!",
+        "early": "The Inca built Machu Picchu high up in Peru. Its stones fit so well!",
+        "growing": "Machu Picchu is an ancient stone city built by the Inca in Peru. Its stones fit so well you cannot slide a knife between them!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A giant statue called Christ the Redeemer stands on a mountaintop above Rio de Janeiro, Brazil. It is about 125 feet tall with its base, and its open arms stretch 92 feet wide.",
+      "levels": {
+        "starter": "A big statue stands on a mountain. Its arms are open wide!",
+        "early": "A giant statue stands above Rio de Janeiro. Its open arms stretch 92 feet wide!",
+        "growing": "A giant statue called Christ the Redeemer stands above Rio de Janeiro, Brazil. It is about 125 feet tall with its base!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Llamas and alpacas live high in the Andes mountains. People have used llamas to carry heavy loads for thousands of years, and soft alpaca wool is spun into warm sweaters.",
+      "levels": {
+        "starter": "Llamas live up in the Andes. Llamas can carry big loads!",
+        "early": "Llamas and alpacas live high in the Andes. Llamas carry heavy loads. Alpaca wool makes warm sweaters!",
+        "growing": "Llamas and alpacas live high in the Andes. People have used llamas to carry heavy loads for thousands of years!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The capybara is the biggest rodent in the world. It is about the size of a large dog, loves to swim, and is so calm that birds and other animals often sit on its back.",
+      "levels": {
+        "starter": "Capybaras are as big as dogs! Birds sit on them.",
+        "early": "The capybara is the biggest rodent in the world. It is so calm that birds sit on its back!",
+        "growing": "The capybara is the biggest rodent in the world. It is about the size of a large dog and loves to swim!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The green anaconda of South America is the heaviest snake in the world. It can grow longer than a car and weigh more than 200 pounds, and it spends most of its time in the water.",
+      "levels": {
+        "starter": "The green anaconda is a big snake. It likes to be in water.",
+        "early": "The green anaconda is the heaviest snake in the world. It can grow longer than a car!",
+        "growing": "The green anaconda of South America is the heaviest snake in the world. It can weigh more than 200 pounds and lives mostly in water."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Galapagos Islands, which belong to Ecuador, are home to giant tortoises that can weigh more than 500 pounds and live for more than 100 years.",
+      "levels": {
+        "starter": "Big tortoises live on the Galapagos Islands. They live a long time!",
+        "early": "Giant tortoises live on the Galapagos Islands. They can live for more than 100 years!",
+        "growing": "The Galapagos Islands belong to Ecuador. Their giant tortoises can weigh over 500 pounds. They can live past 100 years!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 430 million people live in South America. About half of them live in just one country, Brazil.",
+      "levels": {
+        "starter": "Lots of people live in South America. Half live in Brazil!",
+        "early": "About 430 million people live in South America. About half of them live in Brazil!",
+        "growing": "About 430 million people live in South America. About half of them live in just one country, Brazil!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "São Paulo, Brazil, is the biggest city in South America, with more than 20 million people in and around it. Buenos Aires, Lima and Bogotá are also huge cities.",
+      "levels": {
+        "starter": "São Paulo is a big, big city. It is in Brazil!",
+        "early": "São Paulo, Brazil, is the biggest city in South America. More than 20 million people live there!",
+        "growing": "São Paulo, Brazil, is the biggest city in South America. More than 20 million people live in and around it!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Spanish is the main language in most South American countries. In Brazil, people speak Portuguese, and Brazil has more Portuguese speakers than any other country, even Portugal.",
+      "levels": {
+        "starter": "Lots of people speak Spanish here. In Brazil, they speak Portuguese!",
+        "early": "Most countries here speak Spanish. Brazil speaks Portuguese. It has more speakers than Portugal!",
+        "growing": "Spanish is the main language in most South American countries. Brazil speaks Portuguese and has more Portuguese speakers than any other country!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Millions of people in the Andes still speak Quechua, the language of the ancient Inca. In Paraguay, most people speak Guarani, a native language, as well as Spanish.",
+      "levels": {
+        "starter": "People in the Andes speak Quechua. The Inca spoke it long ago!",
+        "early": "Millions of people in the Andes still speak Quechua. It was the language of the Inca!",
+        "growing": "Millions of people in the Andes still speak Quechua, the Inca language. In Paraguay, most people speak Guarani as well as Spanish."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "On the wide grassy plains of Argentina and Uruguay, cowboys called gauchos ride horses and herd cattle. They are famous for their skill with horses and for their big outdoor barbecues.",
+      "levels": {
+        "starter": "Gauchos are cowboys. They ride horses and herd cows!",
+        "early": "In Argentina and Uruguay, gauchos ride horses and herd cattle. They have big barbecues!",
+        "growing": "On the grassy plains of Argentina and Uruguay, gauchos ride horses and herd cattle. They are famous for big outdoor barbecues!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The tango was born in Buenos Aires, Argentina, and the samba comes from Brazil, while musicians in the Andes play sweet-sounding pan flutes.",
+      "levels": {
+        "starter": "The tango is a dance from Argentina. Brazil has the samba!",
+        "early": "The tango was born in Buenos Aires. The samba comes from Brazil. The Andes have pan flutes!",
+        "growing": "The tango was born in Buenos Aires, Argentina, and the samba comes from Brazil. In the Andes, musicians play sweet pan flutes."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Potatoes were first grown in the Andes mountains thousands of years ago. Farmers in Peru still grow thousands of different kinds, in colors like purple, red and yellow.",
+      "levels": {
+        "starter": "Potatoes first grew in the Andes. Some are purple!",
+        "early": "Potatoes were first grown in the Andes long ago. Farmers in Peru grow purple, red and yellow ones!",
+        "growing": "Potatoes were first grown in the Andes thousands of years ago. Farmers in Peru still grow thousands of kinds, in many colors!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Favorite foods in South America include empanadas, little pastries stuffed with meat or cheese, and ceviche, fresh fish cured with lime juice. In Argentina, families gather for a big barbecue called an asado.",
+      "levels": {
+        "starter": "Empanadas are yummy. They have meat or cheese inside!",
+        "early": "People in South America love empanadas. These little pastries have meat or cheese inside!",
+        "growing": "Favorite foods include empanadas, little pastries stuffed with meat or cheese, and ceviche. In Argentina, families gather for a barbecue called an asado."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in South America are Christian, and many are Catholic. Almost every town has a church on its main square, and towns hold colorful festivals to honor their saints.",
+      "levels": {
+        "starter": "Many towns have a church. They have fun parties for saints!",
+        "early": "Most people in South America are Christian. Almost every town has a church on its main square.",
+        "growing": "Most people in South America are Christian, and many are Catholic. Towns hold colorful festivals to honor their saints."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Before Europeans arrived, the Inca ruled a huge empire that stretched 2,500 miles along the Andes. They built thousands of miles of stone roads and kept records with knotted strings called quipu.",
+      "levels": {
+        "starter": "The Inca made long stone roads. They used knots to keep track!",
+        "early": "The Inca ruled a huge empire along the Andes. They built many miles of stone roads!",
+        "growing": "Before Europeans came, the Inca ruled a huge empire along the Andes. They kept records with knotted strings called quipu!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Carnival in Rio de Janeiro, Brazil, is one of the biggest parties on Earth. For days, dancers in sparkling costumes parade through the streets to the beat of samba drums.",
+      "levels": {
+        "starter": "Rio has a big, big party. People dance in the street!",
+        "early": "Rio has one of the biggest parties on Earth. It is called Carnival. Dancers parade for days!",
+        "growing": "Carnival in Rio de Janeiro is one of the biggest parties on Earth. For days, dancers in sparkling costumes parade to samba drums!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in South America. Brazil, Argentina and Uruguay have all won the World Cup, and children play on beaches, in streets and in dusty fields everywhere.",
+      "levels": {
+        "starter": "Kids here love to play soccer. They play on the beach!",
+        "early": "Soccer is the favorite sport in South America. Brazil, Argentina and Uruguay have won the World Cup!",
+        "growing": "Soccer is the favorite sport in South America. Children play on beaches, in streets and in dusty fields everywhere."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Lake Titicaca, between Peru and Bolivia, is about 12,500 feet above the sea. The Uros people live there on floating islands they build out of reeds, and even their boats are made of reeds.",
+      "levels": {
+        "starter": "Some people live on islands that float. They make them from reeds!",
+        "early": "Lake Titicaca is very high up. The Uros people live on islands made of reeds. They float!",
+        "growing": "Lake Titicaca, between Peru and Bolivia, is about 12,500 feet above the sea. The Uros people live there on floating reed islands!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A young scientist named Charles Darwin visited the Galapagos Islands long ago. The unusual birds and tortoises he saw there helped him understand how animals slowly change over time.",
+      "levels": {
+        "starter": "Charles Darwin went to the Galapagos. He saw odd birds there!",
+        "early": "Charles Darwin visited the Galapagos Islands long ago. The birds and tortoises there helped him learn!",
+        "growing": "Long ago, a young scientist named Charles Darwin visited the Galapagos Islands. Its birds and tortoises helped him see how animals slowly change."
+      }
+    }
   ]
 }

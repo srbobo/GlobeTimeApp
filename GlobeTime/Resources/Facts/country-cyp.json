@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-asia",
   "facts": [
-    { "topic": "geography", "text": "Cyprus is an island in the far eastern corner of the Mediterranean Sea. It is the third largest island in that sea, after Sicily and Sardinia." },
-    { "topic": "geography", "text": "The Troodos Mountains rise in the middle of Cyprus. The tallest peak, Mount Olympus, is about 6,400 feet high, and it gets enough snow in winter for skiing!" },
-    { "topic": "geography", "text": "Cyprus is one of the sunniest places in Europe, with sunshine on more than 300 days each year. Summers are hot and dry, and the sea stays warm into November." },
-    { "topic": "language", "text": "People in Cyprus speak Greek and Turkish, and almost everyone learns English too. Many signs are written in both Greek letters and English." },
-    { "topic": "population", "text": "About 1.2 million people live on the island of Cyprus. The capital, Nicosia, sits in the middle of the island, far from the sea." },
-    { "topic": "landmarks", "text": "The ancient city of Kourion has a huge stone theater built by the Greeks and Romans. Plays and concerts still happen there on summer evenings." },
-    { "topic": "landmarks", "text": "Near Paphos, beautiful floor mosaics made of thousands of tiny colored stones show scenes from old Greek stories. They are about 1,800 years old." },
-    { "topic": "landmarks", "text": "Kolossi Castle near Limassol is a square stone tower built by knights about 600 years ago. It was once surrounded by fields of sugar cane." },
-    { "topic": "culture", "text": "Cyprus is known as the island of Aphrodite. In Greek myths, the goddess of love and beauty was born from the sea foam near a big rock you can still visit." },
-    { "topic": "culture", "text": "In the village of Lefkara, women have made fine white lace by hand for hundreds of years. A story says Leonardo da Vinci bought some for a cathedral in Milan." },
-    { "topic": "culture", "text": "Cypriot families love long Sunday lunches that last all afternoon, with grandparents, aunts, uncles, and cousins all crowded around one big table." },
-    { "topic": "food", "text": "Halloumi is a squeaky white cheese from Cyprus that can be grilled or fried without melting. It is the island's most famous food." },
-    { "topic": "food", "text": "A Cypriot meze is a meal of many little dishes brought out one after another, sometimes 20 or more, with dips, salads, grilled meats, and warm bread." },
-    { "topic": "food", "text": "Cyprus is famous for sweets like loukoumi, soft jelly squares dusted with sugar, and soutzoukos, a chewy treat of almonds coated in thick grape syrup." },
-    { "topic": "religion", "text": "Most people in Cyprus are Greek Orthodox Christians. Painted churches in the Troodos Mountains are covered inside with colorful pictures of Bible stories hundreds of years old." },
-    { "topic": "holidays", "text": "Easter is the biggest holiday of the year in Cyprus. Families dye eggs red, bake sweet cheese pastries, and light candles together at midnight." },
-    { "topic": "history", "text": "Cyprus has been lived on for more than 10,000 years. Ancient Greeks, Egyptians, Persians, Romans, Crusaders, Venetians, Ottomans, and the British all ruled here at different times." },
-    { "topic": "history", "text": "The ancient Romans mined so much copper from Cyprus that the metal was named after the island. The word copper comes from the old Latin name for Cyprus." },
-    { "topic": "animals", "text": "The Cyprus mouflon is a wild sheep with big curling horns that lives only in the Troodos forests. It is the island's national animal." },
-    { "topic": "animals", "text": "Green sea turtles and loggerhead turtles lay their eggs on Cypriot beaches, and in winter thousands of flamingos arrive at the salt lakes near Larnaca." },
-    { "topic": "animals", "text": "Cats are everywhere in Cyprus! An old story says a Roman empress sent a shipload of cats to the island long ago to chase away snakes." },
-    { "topic": "science", "text": "The salt lake near Larnaca dries up in summer and leaves a shining white crust. For hundreds of years, people collected the salt and sold it far across the sea." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Cyprus, and the warm sea makes swimming, sailing, and windsurfing popular all year round." },
-    { "topic": "government", "text": "Cyprus is one of the few countries whose flag shows a map of itself. The island is drawn in copper orange, with two green olive branches for peace below it." },
-    { "topic": "people", "text": "Zeno, a philosopher born in Cyprus more than 2,000 years ago, started a way of thinking called Stoicism, about staying calm no matter what happens." }
+    {
+      "topic": "geography",
+      "text": "Cyprus is an island in the far eastern corner of the Mediterranean Sea. It is the third largest island in that sea, after Sicily and Sardinia.",
+      "levels": {
+        "starter": "Cyprus is a big island. It is in the Mediterranean Sea!",
+        "early": "Cyprus is an island in the Mediterranean Sea. It is the third largest island in that sea!",
+        "growing": "Cyprus is an island in the far eastern corner of the Mediterranean Sea. Only Sicily and Sardinia are bigger islands in that sea."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Troodos Mountains rise in the middle of Cyprus. The tallest peak, Mount Olympus, is about 6,400 feet high, and it gets enough snow in winter for skiing!",
+      "levels": {
+        "starter": "Mount Olympus is in Cyprus. You can ski there in winter!",
+        "early": "The Troodos Mountains rise in the middle of Cyprus. In winter, Mount Olympus gets snow for skiing!",
+        "growing": "The Troodos Mountains rise in the middle of Cyprus. Their tallest peak, Mount Olympus, is about 6,400 feet high. It gets enough snow in winter for skiing!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Cyprus is one of the sunniest places in Europe, with sunshine on more than 300 days each year. Summers are hot and dry, and the sea stays warm into November.",
+      "levels": {
+        "starter": "Cyprus is very sunny. The sea stays warm a long time!",
+        "early": "Cyprus is one of the sunniest places in Europe. The sun shines more than 300 days a year!",
+        "growing": "Cyprus is one of the sunniest places in Europe. The sun shines on more than 300 days each year! Summers are hot and dry, and the sea stays warm into November."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Cyprus speak Greek and Turkish, and almost everyone learns English too. Many signs are written in both Greek letters and English.",
+      "levels": {
+        "starter": "People in Cyprus speak Greek and Turkish. Most learn English too!",
+        "early": "People in Cyprus speak Greek and Turkish. Almost everyone learns English too! Many signs are in Greek and English.",
+        "growing": "In Cyprus, people speak Greek and Turkish. Almost everyone learns English too! Many signs are written in Greek letters and in English."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 1.2 million people live on the island of Cyprus. The capital, Nicosia, sits in the middle of the island, far from the sea.",
+      "levels": {
+        "starter": "Lots of people live on Cyprus. Nicosia is far from the sea!",
+        "early": "About 1.2 million people live in Cyprus. The capital, Nicosia, is in the middle of the island!",
+        "growing": "About 1.2 million people live on the island of Cyprus. The capital, Nicosia, sits in the middle of the island. It is far from the sea."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The ancient city of Kourion has a huge stone theater built by the Greeks and Romans. Plays and concerts still happen there on summer evenings.",
+      "levels": {
+        "starter": "Kourion has a very old theater. Plays still go on there!",
+        "early": "The old city of Kourion has a huge stone theater. Plays still happen there on summer nights!",
+        "growing": "Long ago, the Greeks and Romans built a huge stone theater in Kourion. On summer evenings, plays and concerts still happen there!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Near Paphos, beautiful floor mosaics made of thousands of tiny colored stones show scenes from old Greek stories. They are about 1,800 years old.",
+      "levels": {
+        "starter": "Old floors in Cyprus have tiny stones. They make pictures!",
+        "early": "Near Paphos, old floors are made of tiny colored stones. They show scenes from old Greek stories!",
+        "growing": "Near Paphos are beautiful floor mosaics made of thousands of tiny colored stones. They are about 1,800 years old and show scenes from old Greek stories."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Kolossi Castle near Limassol is a square stone tower built by knights about 600 years ago. It was once surrounded by fields of sugar cane.",
+      "levels": {
+        "starter": "Knights built a stone tower in Cyprus. It is very old!",
+        "early": "Kolossi Castle is a square stone tower. Knights built it about 600 years ago!",
+        "growing": "Kolossi Castle near Limassol is a square stone tower. Knights built it about 600 years ago, and fields of sugar cane once surrounded it."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Cyprus is known as the island of Aphrodite. In Greek myths, the goddess of love and beauty was born from the sea foam near a big rock you can still visit.",
+      "levels": {
+        "starter": "Cyprus is the island of Aphrodite. Stories say she rose from the sea!",
+        "early": "Cyprus is known as the island of Aphrodite. In Greek myths, she was born from sea foam!",
+        "growing": "Cyprus is known as the island of Aphrodite. In Greek myths, this goddess of love was born from sea foam by a rock. You can still visit that big rock!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In the village of Lefkara, women have made fine white lace by hand for hundreds of years. A story says Leonardo da Vinci bought some for a cathedral in Milan.",
+      "levels": {
+        "starter": "Women in Lefkara make lace by hand. A story says Leonardo got some!",
+        "early": "Women in Lefkara make fine lace by hand. A story says Leonardo da Vinci bought some!",
+        "growing": "Women in the village of Lefkara have made fine white lace by hand for centuries. A story says Leonardo da Vinci bought some for a cathedral in Milan."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Cypriot families love long Sunday lunches that last all afternoon, with grandparents, aunts, uncles, and cousins all crowded around one big table.",
+      "levels": {
+        "starter": "Sunday lunch in Cyprus is long. It lasts all afternoon!",
+        "early": "Cypriot families love long Sunday lunches. Grandparents, aunts, uncles, and cousins crowd around one table!",
+        "growing": "Cypriot families love long Sunday lunches that last all afternoon. Grandparents, aunts, uncles, and cousins all crowd around one big table!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Halloumi is a squeaky white cheese from Cyprus that can be grilled or fried without melting. It is the island's most famous food.",
+      "levels": {
+        "starter": "Halloumi is a squeaky cheese. Grill it. It will not melt!",
+        "early": "Halloumi is a squeaky white cheese from Cyprus. It can be grilled or fried without melting!",
+        "growing": "Halloumi is Cyprus's most famous food. This squeaky white cheese can be grilled or fried without melting!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A Cypriot meze is a meal of many little dishes brought out one after another, sometimes 20 or more, with dips, salads, grilled meats, and warm bread.",
+      "levels": {
+        "starter": "A meze is lots of little dishes. They keep coming!",
+        "early": "A Cypriot meze is a meal of many little dishes. Sometimes there are 20 or more!",
+        "growing": "A Cypriot meze is a meal of many little dishes brought out one after another. Sometimes there are 20 or more, with dips, salads, meats, and warm bread!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Cyprus is famous for sweets like loukoumi, soft jelly squares dusted with sugar, and soutzoukos, a chewy treat of almonds coated in thick grape syrup.",
+      "levels": {
+        "starter": "Cyprus has soft jelly sweets. They have sugar on top!",
+        "early": "Cyprus is famous for sweets. Loukoumi are soft jelly squares dusted with sugar!",
+        "growing": "Cyprus is famous for sweets. Loukoumi are soft jelly squares dusted with sugar. Soutzoukos is a chewy treat of almonds coated in thick grape syrup."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Cyprus are Greek Orthodox Christians. Painted churches in the Troodos Mountains are covered inside with colorful pictures of Bible stories hundreds of years old.",
+      "levels": {
+        "starter": "Most people in Cyprus are Christian. Old churches have bright art!",
+        "early": "Most people in Cyprus are Greek Orthodox Christians. Some old churches are painted with Bible stories inside!",
+        "growing": "Most people in Cyprus are Greek Orthodox Christians. In the Troodos Mountains, painted churches are covered inside with colorful pictures of Bible stories. The pictures are hundreds of years old."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Easter is the biggest holiday of the year in Cyprus. Families dye eggs red, bake sweet cheese pastries, and light candles together at midnight.",
+      "levels": {
+        "starter": "Easter is the biggest holiday in Cyprus. Families dye eggs red!",
+        "early": "Easter is the biggest holiday of the year in Cyprus. Families dye eggs red and light candles at midnight!",
+        "growing": "In Cyprus, Easter is the biggest holiday of the year. Families dye eggs red and bake sweet cheese pastries. At midnight, they light candles together."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Cyprus has been lived on for more than 10,000 years. Ancient Greeks, Egyptians, Persians, Romans, Crusaders, Venetians, Ottomans, and the British all ruled here at different times.",
+      "levels": {
+        "starter": "Cyprus has had people for so long! Many groups ruled it.",
+        "early": "People have lived on Cyprus for more than 10,000 years. Many different groups ruled it over time!",
+        "growing": "People have lived on Cyprus for more than 10,000 years. Greeks, Egyptians, Romans, Venetians, Ottomans, the British, and others all ruled here at different times."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The ancient Romans mined so much copper from Cyprus that the metal was named after the island. The word copper comes from the old Latin name for Cyprus.",
+      "levels": {
+        "starter": "Copper got its name from Cyprus! Romans dug lots of it there.",
+        "early": "Long ago, Romans dug lots of copper from Cyprus. The word copper comes from the island's old name!",
+        "growing": "The ancient Romans mined lots and lots of copper from Cyprus. In fact, the metal was named after the island! The word comes from Cyprus's old Latin name."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Cyprus mouflon is a wild sheep with big curling horns that lives only in the Troodos forests. It is the island's national animal.",
+      "levels": {
+        "starter": "The mouflon is a wild sheep. It lives only in Cyprus!",
+        "early": "The Cyprus mouflon is a wild sheep with curly horns. It lives only in the Troodos forests!",
+        "growing": "The Cyprus mouflon is the island's national animal. This wild sheep with big curling horns lives only in the Troodos forests."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Green sea turtles and loggerhead turtles lay their eggs on Cypriot beaches, and in winter thousands of flamingos arrive at the salt lakes near Larnaca.",
+      "levels": {
+        "starter": "Sea turtles lay eggs in Cyprus. Lots of flamingos come too!",
+        "early": "Sea turtles lay their eggs on Cypriot beaches. In winter, thousands of flamingos arrive!",
+        "growing": "Green sea turtles and loggerhead turtles lay their eggs on Cypriot beaches. In winter, thousands of flamingos come to the salt lakes near Larnaca."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Cats are everywhere in Cyprus! An old story says a Roman empress sent a shipload of cats to the island long ago to chase away snakes.",
+      "levels": {
+        "starter": "Cats are all over Cyprus! A story says they came by ship.",
+        "early": "Cats are everywhere in Cyprus! An old story says a Roman empress sent them. She sent them to chase away snakes.",
+        "growing": "Cats are everywhere in Cyprus! An old story says a Roman empress sent a shipload of cats long ago. The cats were meant to chase away snakes."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The salt lake near Larnaca dries up in summer and leaves a shining white crust. For hundreds of years, people collected the salt and sold it far across the sea.",
+      "levels": {
+        "starter": "A lake in Cyprus dries up. It leaves white salt!",
+        "early": "The salt lake near Larnaca dries up in summer. It leaves a shiny white crust!",
+        "growing": "The salt lake near Larnaca dries up in summer and leaves a shining white crust. For hundreds of years, people collected the salt and sold it far away."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Cyprus, and the warm sea makes swimming, sailing, and windsurfing popular all year round.",
+      "levels": {
+        "starter": "Cyprus loves soccer. People swim all year too!",
+        "early": "Soccer is the favorite sport in Cyprus. The warm sea makes swimming popular all year!",
+        "growing": "Soccer is the favorite sport in Cyprus. Thanks to the warm sea, swimming, sailing, and windsurfing are popular all year round."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Cyprus is one of the few countries whose flag shows a map of itself. The island is drawn in copper orange, with two green olive branches for peace below it.",
+      "levels": {
+        "starter": "Cyprus has a map on its flag! Few flags do.",
+        "early": "The flag of Cyprus shows a map of the island! Few flags do that. Two olive branches stand for peace.",
+        "growing": "Cyprus is one of the few countries whose flag shows a map of itself. The island is copper orange, with two green olive branches for peace below."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Zeno, a philosopher born in Cyprus more than 2,000 years ago, started a way of thinking called Stoicism, about staying calm no matter what happens.",
+      "levels": {
+        "starter": "Zeno was born in Cyprus long ago. He had ideas about staying calm!",
+        "early": "Zeno was born in Cyprus over 2,000 years ago. He started a way of thinking about staying calm!",
+        "growing": "Zeno, a philosopher, was born in Cyprus more than 2,000 years ago. He started Stoicism, a way of thinking about staying calm no matter what happens."
+      }
+    }
   ]
 }

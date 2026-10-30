@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-pri",
   "facts": [
-    { "topic": "history", "text": "San Juan was founded by Spanish settlers in 1521, which makes it one of the oldest cities built by Europeans anywhere in the Americas." },
-    { "topic": "history", "text": "Long ago the island was called San Juan and the city was called Puerto Rico, but over time people swapped the two names, and they have stayed swapped ever since!" },
-    { "topic": "landmarks", "text": "El Morro is a giant stone fort at the tip of Old San Juan with walls up to 18 feet thick, and families love to fly kites on the big grassy lawn in front of it." },
-    { "topic": "landmarks", "text": "Castillo San Cristobal in San Juan is the largest fort the Spanish ever built in the Americas, with tunnels, ramps and lookout towers to explore." },
-    { "topic": "landmarks", "text": "The streets of Old San Juan are paved with blue-gray cobblestones that came over on ships from Spain hundreds of years ago, and they still shine after it rains." },
-    { "topic": "culture", "text": "Old San Juan is famous for its buildings painted in candy colors like pink, yellow, turquoise and lime green, with wooden balconies hanging over the narrow streets." },
-    { "topic": "culture", "text": "Little stone lookout boxes called garitas sit along the old city walls of San Juan, and their shape has become a beloved symbol of all of Puerto Rico." },
-    { "topic": "geography", "text": "San Juan sits on the north coast of Puerto Rico, and the oldest part of the city is on a small island connected to the rest of the city by bridges." },
-    { "topic": "geography", "text": "The weather in San Juan is warm all year long, with ocean breezes and sunshine, so people can go to the beach in December just as easily as in July." },
-    { "topic": "population", "text": "About 340,000 people live in San Juan, and when you count all the towns around it, the area is home to more than 2 million people." },
-    { "topic": "language", "text": "People in San Juan speak Spanish and English, and both languages are official in Puerto Rico, so street signs and school lessons can be in either one." },
-    { "topic": "religion", "text": "Most people in San Juan are Catholic, and the San Juan Cathedral is one of the oldest churches in the Americas, with the explorer Ponce de Leon buried inside." },
-    { "topic": "food", "text": "A favorite dish in San Juan is mofongo, made by mashing fried green plantains with garlic into a tasty mound that is often filled with chicken or shrimp." },
-    { "topic": "food", "text": "On hot days in San Juan, kids line up at pushcarts for piraguas, cones of shaved ice shaped like little pyramids and drizzled with fruity syrups." },
-    { "topic": "food", "text": "Families in San Juan love arroz con gandules, rice cooked with pigeon peas and pork, and crispy fried plantain slices called tostones on the side." },
-    { "topic": "animals", "text": "At night in San Juan you can hear tiny frogs called coquis singing ko-kee, ko-kee, from the trees, and the sound helps many Puerto Ricans fall asleep." },
-    { "topic": "animals", "text": "Dozens of friendly cats live along the walking path below the old walls of San Juan, lounging in the sun while pelicans dive for fish in the bay nearby." },
-    { "topic": "sports", "text": "Baseball is huge in San Juan, and the great player Roberto Clemente, who grew up right next door in Carolina, has a stadium and a sports city named after him." },
-    { "topic": "music", "text": "San Juan is a city of music, where salsa bands play on the plazas and a bouncy style called reggaeton was born in the city's neighborhoods." },
-    { "topic": "holidays", "text": "On the night of June 23, people in San Juan head to the beach at midnight and fall backward into the ocean waves three times for good luck." },
-    { "topic": "holidays", "text": "Every January, Old San Juan throws a giant street party for Saint Sebastian, with parades, music and dancers wearing enormous papier-mache heads." },
-    { "topic": "holidays", "text": "On the night before Three Kings Day, children in San Juan put grass in a shoebox under their beds to feed the camels of the three kings who bring presents." },
-    { "topic": "government", "text": "The governor of Puerto Rico lives in La Fortaleza in San Juan, a blue mansion built in the 1500s that is the oldest governor's home still in use in the Americas." },
-    { "topic": "fun", "text": "Huge cruise ships dock right beside Old San Juan, so visitors can step off the boat and walk straight into streets that are almost 500 years old." },
-    { "topic": "people", "text": "People from San Juan and all of Puerto Rico are United States citizens, and the island's capital city has given the world singers, athletes and astronauts." }
+    {
+      "topic": "history",
+      "text": "San Juan was founded by Spanish settlers in 1521, which makes it one of the oldest cities built by Europeans anywhere in the Americas.",
+      "levels": {
+        "starter": "San Juan is a very old city! Spanish settlers built it.",
+        "early": "Spanish settlers founded San Juan in 1521. Few cities built by Europeans in the Americas are older!",
+        "growing": "Spanish settlers founded San Juan in 1521. That makes it one of the oldest cities built by Europeans anywhere in the Americas."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago the island was called San Juan and the city was called Puerto Rico, but over time people swapped the two names, and they have stayed swapped ever since!",
+      "levels": {
+        "starter": "The island was once called San Juan! The names got swapped.",
+        "early": "Long ago, the island was called San Juan. The city was called Puerto Rico! Then people swapped the names.",
+        "growing": "Long ago, the island was called San Juan, and the city was called Puerto Rico. Over time, people swapped the two names, and they stayed that way!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "El Morro is a giant stone fort at the tip of Old San Juan with walls up to 18 feet thick, and families love to fly kites on the big grassy lawn in front of it.",
+      "levels": {
+        "starter": "El Morro is a giant stone fort. Families fly kites there!",
+        "early": "El Morro is a giant stone fort. Its walls are up to 18 feet thick! Families fly kites on its lawn.",
+        "growing": "El Morro is a giant stone fort at the tip of Old San Juan. Its walls are up to 18 feet thick. Families love flying kites on its big grassy lawn!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Castillo San Cristobal in San Juan is the largest fort the Spanish ever built in the Americas, with tunnels, ramps and lookout towers to explore.",
+      "levels": {
+        "starter": "Castillo San Cristobal is a huge fort. It has tunnels to explore!",
+        "early": "Castillo San Cristobal is in San Juan. Spain never built a bigger fort in the Americas! It has tunnels to explore.",
+        "growing": "Castillo San Cristobal is in San Juan. It is the largest fort the Spanish ever built in the Americas! It has tunnels, ramps, and lookout towers to explore."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The streets of Old San Juan are paved with blue-gray cobblestones that came over on ships from Spain hundreds of years ago, and they still shine after it rains.",
+      "levels": {
+        "starter": "Old San Juan has blue-gray stone streets. They shine after it rains!",
+        "early": "The streets of Old San Juan have blue-gray stones. They came on ships from Spain long ago!",
+        "growing": "Old San Juan's streets are paved with blue-gray cobblestones. They came on ships from Spain hundreds of years ago. They still shine after it rains!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Old San Juan is famous for its buildings painted in candy colors like pink, yellow, turquoise and lime green, with wooden balconies hanging over the narrow streets.",
+      "levels": {
+        "starter": "Old San Juan has candy colors! Walls are pink, yellow, and green.",
+        "early": "Old San Juan's buildings are painted in candy colors. Wooden balconies hang over the narrow streets!",
+        "growing": "Old San Juan is famous for its candy-colored buildings. They are painted pink, yellow, turquoise, and lime green. Wooden balconies hang over the narrow streets."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Little stone lookout boxes called garitas sit along the old city walls of San Juan, and their shape has become a beloved symbol of all of Puerto Rico.",
+      "levels": {
+        "starter": "Garitas are little stone lookout boxes. They are a symbol of Puerto Rico!",
+        "early": "Garitas are little stone lookout boxes on San Juan's walls. Their shape is a beloved symbol of Puerto Rico!",
+        "growing": "Little stone lookout boxes called garitas sit along San Juan's old city walls. Their shape has become a beloved symbol of all of Puerto Rico."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "San Juan sits on the north coast of Puerto Rico, and the oldest part of the city is on a small island connected to the rest of the city by bridges.",
+      "levels": {
+        "starter": "San Juan is on the north coast. The old part is on an island!",
+        "early": "San Juan is on Puerto Rico's north coast. Its oldest part sits on a small island! Bridges link it to the rest.",
+        "growing": "San Juan sits on the north coast of Puerto Rico. The oldest part of the city is on a small island. Bridges connect it to the rest of San Juan."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The weather in San Juan is warm all year long, with ocean breezes and sunshine, so people can go to the beach in December just as easily as in July.",
+      "levels": {
+        "starter": "San Juan is warm all year! Beach days come in December too.",
+        "early": "San Juan is warm all year long. You can go to the beach in December too!",
+        "growing": "The weather in San Juan is warm all year, with ocean breezes and sunshine. People can go to the beach in December just as easily as in July!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 340,000 people live in San Juan, and when you count all the towns around it, the area is home to more than 2 million people.",
+      "levels": {
+        "starter": "Lots of people live in San Juan. Even more live around it!",
+        "early": "About 340,000 people live in San Juan. More than 2 million live in the whole area!",
+        "growing": "About 340,000 people live in San Juan. Counting the towns around it, the area has more than 2 million people."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in San Juan speak Spanish and English, and both languages are official in Puerto Rico, so street signs and school lessons can be in either one.",
+      "levels": {
+        "starter": "People here speak Spanish and English! Both are official in Puerto Rico.",
+        "early": "People in San Juan speak Spanish and English. Both languages are official in Puerto Rico!",
+        "growing": "People in San Juan speak Spanish and English. Both are official languages in Puerto Rico. Street signs and school lessons can be in either one."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in San Juan are Catholic, and the San Juan Cathedral is one of the oldest churches in the Americas, with the explorer Ponce de Leon buried inside.",
+      "levels": {
+        "starter": "Most people in San Juan are Catholic. Its cathedral is very old!",
+        "early": "Most people in San Juan are Catholic. Its cathedral is one of the oldest in the Americas!",
+        "growing": "Most people in San Juan are Catholic. The San Juan Cathedral is one of the oldest churches in the Americas. The explorer Ponce de Leon is buried inside."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite dish in San Juan is mofongo, made by mashing fried green plantains with garlic into a tasty mound that is often filled with chicken or shrimp.",
+      "levels": {
+        "starter": "Mofongo is made of mashed plantains. It is often filled with chicken!",
+        "early": "A favorite dish in San Juan is mofongo. It is fried green plantains mashed with garlic!",
+        "growing": "A favorite dish in San Juan is mofongo. Fried green plantains are mashed with garlic into a tasty mound. It is often filled with chicken or shrimp."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "On hot days in San Juan, kids line up at pushcarts for piraguas, cones of shaved ice shaped like little pyramids and drizzled with fruity syrups.",
+      "levels": {
+        "starter": "Piraguas are shaved ice cones. They have fruity syrup on top!",
+        "early": "On hot days, San Juan kids line up for piraguas. These shaved ice cones are shaped like pyramids!",
+        "growing": "On hot days in San Juan, kids line up at pushcarts for piraguas. These cones of shaved ice are shaped like little pyramids and drizzled with fruity syrups."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Families in San Juan love arroz con gandules, rice cooked with pigeon peas and pork, and crispy fried plantain slices called tostones on the side.",
+      "levels": {
+        "starter": "San Juan loves rice and peas! Crispy tostones go on the side.",
+        "early": "Families in San Juan love arroz con gandules. It is rice cooked with pigeon peas and pork!",
+        "growing": "Families in San Juan love arroz con gandules, rice cooked with pigeon peas and pork. On the side are crispy fried plantain slices called tostones."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "At night in San Juan you can hear tiny frogs called coquis singing ko-kee, ko-kee, from the trees, and the sound helps many Puerto Ricans fall asleep.",
+      "levels": {
+        "starter": "Tiny frogs sing ko-kee at night! The sound helps people sleep.",
+        "early": "At night in San Juan, tiny frogs sing ko-kee! They are called coquis. The sound helps many Puerto Ricans fall asleep.",
+        "growing": "At night in San Juan, tiny frogs called coquis sing ko-kee, ko-kee from the trees. Their song helps many Puerto Ricans fall asleep."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Dozens of friendly cats live along the walking path below the old walls of San Juan, lounging in the sun while pelicans dive for fish in the bay nearby.",
+      "levels": {
+        "starter": "Many cats rest by the old walls! Pelicans dive for fish nearby.",
+        "early": "Dozens of friendly cats live below San Juan's old walls. They lounge in the sun while pelicans dive for fish!",
+        "growing": "Dozens of friendly cats live along the walking path below San Juan's old walls. They lounge in the sun while pelicans dive for fish in the bay nearby."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Baseball is huge in San Juan, and the great player Roberto Clemente, who grew up right next door in Carolina, has a stadium and a sports city named after him.",
+      "levels": {
+        "starter": "Baseball is big in San Juan! Roberto Clemente was a great player.",
+        "early": "Baseball is huge in San Juan. The star Roberto Clemente grew up next door in Carolina. A stadium is named after him!",
+        "growing": "Baseball is huge in San Juan. The great player Roberto Clemente grew up right next door in Carolina. A stadium and a sports city are named after him."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "San Juan is a city of music, where salsa bands play on the plazas and a bouncy style called reggaeton was born in the city's neighborhoods.",
+      "levels": {
+        "starter": "San Juan is a city of music! Salsa bands play in the plazas.",
+        "early": "San Juan is a city of music! Salsa bands play on the plazas. Reggaeton was born here too!",
+        "growing": "San Juan is a city of music, where salsa bands play on the plazas. A bouncy style called reggaeton was born in the city's neighborhoods."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On the night of June 23, people in San Juan head to the beach at midnight and fall backward into the ocean waves three times for good luck.",
+      "levels": {
+        "starter": "People go to the beach at midnight. They fall back into waves for luck!",
+        "early": "On June 23 at midnight, people go to the beach. They fall backward into the waves three times for luck!",
+        "growing": "At midnight on June 23, people in San Juan head to the beach. They fall backward into the ocean waves three times for good luck!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every January, Old San Juan throws a giant street party for Saint Sebastian, with parades, music and dancers wearing enormous papier-mache heads.",
+      "levels": {
+        "starter": "San Juan has a giant street party! Dancers wear huge heads.",
+        "early": "Every January, Old San Juan throws a giant street party. Dancers wear enormous papier-mache heads!",
+        "growing": "Every January, Old San Juan throws a giant street party for Saint Sebastian. There are parades, music, and dancers wearing enormous papier-mache heads!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On the night before Three Kings Day, children in San Juan put grass in a shoebox under their beds to feed the camels of the three kings who bring presents.",
+      "levels": {
+        "starter": "Kids put grass in a shoebox! It is for the camels.",
+        "early": "Before Three Kings Day, kids put grass in a shoebox. It is for the camels of the three kings!",
+        "growing": "Before Three Kings Day, children in San Juan put grass in a shoebox. It goes under their beds to feed the camels of the three kings. The kings bring presents!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The governor of Puerto Rico lives in La Fortaleza in San Juan, a blue mansion built in the 1500s that is the oldest governor's home still in use in the Americas.",
+      "levels": {
+        "starter": "The governor lives in a blue mansion. It is very old!",
+        "early": "The governor of Puerto Rico lives in La Fortaleza. This blue mansion was built in the 1500s!",
+        "growing": "Puerto Rico's governor lives in La Fortaleza, a blue mansion built in the 1500s. It is the oldest governor's home still in use in the Americas."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Huge cruise ships dock right beside Old San Juan, so visitors can step off the boat and walk straight into streets that are almost 500 years old.",
+      "levels": {
+        "starter": "Cruise ships dock by Old San Juan! Its streets are very old.",
+        "early": "Huge cruise ships dock right beside Old San Juan. Visitors walk off into streets almost 500 years old!",
+        "growing": "Huge cruise ships dock right beside Old San Juan. Visitors can step off the boat into streets that are almost 500 years old!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "People from San Juan and all of Puerto Rico are United States citizens, and the island's capital city has given the world singers, athletes and astronauts.",
+      "levels": {
+        "starter": "Puerto Ricans are United States citizens! San Juan has given the world singers.",
+        "early": "People from San Juan are United States citizens. The city has given the world singers, athletes, and astronauts!",
+        "growing": "People from San Juan and the rest of Puerto Rico are United States citizens. Singers, athletes, and astronauts have all come from this capital city!"
+      }
+    }
   ]
 }

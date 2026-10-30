@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-cze",
   "facts": [
-    { "topic": "government", "text": "Prague is the capital of the Czech Republic, and the president works inside Prague Castle, high on a hill above the city. Czechs call their city Praha." },
-    { "topic": "population", "text": "About 1.3 million people live in Prague, more than one out of every ten people in the whole country." },
-    { "topic": "geography", "text": "The Vltava River curves through the middle of Prague. Swans paddle along its banks, and little paddleboats shaped like cars and swans float past the bridges." },
-    { "topic": "geography", "text": "Prague is built on hills on both sides of its river, so the city is full of staircases, lookouts, and winding streets that suddenly open onto wide views." },
-    { "topic": "culture", "text": "Prague is nicknamed the City of a Hundred Spires, but that number is way too small. Hundreds and hundreds of towers and steeples poke up above the red rooftops." },
-    { "topic": "landmarks", "text": "Prague Castle is one of the biggest castle complexes in the world, about the size of seven football fields. Guards in blue uniforms switch places every hour at its gates." },
-    { "topic": "landmarks", "text": "Thirty statues of saints watch over the Charles Bridge, a stone bridge more than 600 years old. No cars are allowed, so it fills with walkers, musicians, and artists." },
-    { "topic": "landmarks", "text": "Prague's Astronomical Clock is about 600 years old. Every hour, little figures of the twelve apostles parade past its windows while a skeleton pulls a bell rope." },
-    { "topic": "landmarks", "text": "The Dancing House is a wavy glass and concrete building that looks like two dancers twirling. People nicknamed it Fred and Ginger after two famous movie dancers." },
-    { "topic": "landmarks", "text": "On Petrin Hill stands a lookout tower that looks like a tiny Eiffel Tower. A little cable railway carries visitors up the hill to climb it." },
-    { "topic": "history", "text": "More than 650 years ago, a king named Charles the Fourth made Prague one of the most important cities in Europe and started its university, the oldest in Central Europe." },
-    { "topic": "history", "text": "Did you know the first stone of the Charles Bridge was laid at exactly 5:31 in the morning on July 9, 1357? The king chose that moment because its numbers read the same forward and backward." },
-    { "topic": "religion", "text": "Saint Vitus Cathedral inside Prague Castle took almost 600 years to finish. Its stained glass windows fill the inside with colored light." },
-    { "topic": "religion", "text": "In Prague's old Jewish Quarter stands the Old New Synagogue, built more than 700 years ago. It is one of the oldest synagogues in Europe still used for prayer." },
-    { "topic": "fun", "text": "An old Prague legend tells of the Golem, a giant made of river clay by a wise rabbi to protect the city. Some say the Golem still sleeps in a synagogue attic." },
-    { "topic": "language", "text": "Czech people say ahoj to greet friends, just like sailors, even though their country has no sea at all!" },
-    { "topic": "food", "text": "On Prague's streets, bakers wrap dough around a spinning stick and roast it over coals to make trdelnik, a sweet, crunchy chimney cake rolled in sugar and cinnamon." },
-    { "topic": "food", "text": "A favorite Prague dinner is svickova, tender beef in a creamy vegetable sauce with soft bread dumplings and a spoonful of cranberries on top." },
-    { "topic": "food", "text": "Czech kids love fruit dumplings for dinner, soft dough balls stuffed with plums or apricots and sprinkled with sugar and melted butter." },
-    { "topic": "science", "text": "Two famous stargazers, Tycho Brahe and Johannes Kepler, studied the planets in Prague about 400 years ago. Kepler figured out there that planets move in oval paths." },
-    { "topic": "music", "text": "Mozart loved Prague, and the city loved him back. One of his most famous operas was performed for the very first time in a theater that still stands here." },
-    { "topic": "animals", "text": "The Prague Zoo helped save the Przewalski's horse, a stocky wild horse that was almost gone from the Earth. The zoo even flew horses back to Mongolia to run free again." },
-    { "topic": "sports", "text": "Ice hockey is the favorite sport in Prague, and fans fill the arena to cheer for the two big city teams, Sparta and Slavia, who are fierce rivals." },
-    { "topic": "holidays", "text": "On the evening of December 5, Saint Nicholas walks the streets of Prague with an angel and a devil, handing out sweets to children who have been good." },
-    { "topic": "people", "text": "The writer Franz Kafka was born in Prague and lived almost his whole life here. A giant shiny statue of his head, made of moving metal layers, turns and twists downtown." }
+    {
+      "topic": "government",
+      "text": "Prague is the capital of the Czech Republic, and the president works inside Prague Castle, high on a hill above the city. Czechs call their city Praha.",
+      "levels": {
+        "starter": "Prague is the Czech capital! The president works in a castle.",
+        "early": "Prague is the capital of the Czech Republic. The president works in a castle on a hill! Czechs call it Praha.",
+        "growing": "Prague is the capital of the Czech Republic. The president works inside Prague Castle, high on a hill above the city. Czechs call their city Praha."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 1.3 million people live in Prague, more than one out of every ten people in the whole country.",
+      "levels": {
+        "starter": "Lots of people live in Prague! It is a big city.",
+        "early": "Over a million people live in Prague. That is over one in ten people in the country!",
+        "growing": "About 1.3 million people live in Prague. That is more than one out of every ten people in the whole country!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Vltava River curves through the middle of Prague. Swans paddle along its banks, and little paddleboats shaped like cars and swans float past the bridges.",
+      "levels": {
+        "starter": "A river curves through Prague. Swans swim on it!",
+        "early": "The Vltava River curves through Prague. Swans paddle along it. Little boats shaped like cars and swans float by!",
+        "growing": "The Vltava River curves through the middle of Prague. Swans paddle along its banks. Little paddleboats shaped like cars and swans float past the bridges!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Prague is built on hills on both sides of its river, so the city is full of staircases, lookouts, and winding streets that suddenly open onto wide views.",
+      "levels": {
+        "starter": "Prague is built on hills. It has lots of stairs!",
+        "early": "Prague is built on hills by its river. It has lots of stairs and winding streets! Some open onto wide views.",
+        "growing": "Prague is built on hills on both sides of its river. It is full of staircases, lookouts, and winding streets. Some streets suddenly open onto wide views!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Prague is nicknamed the City of a Hundred Spires, but that number is way too small. Hundreds and hundreds of towers and steeples poke up above the red rooftops.",
+      "levels": {
+        "starter": "Prague has so many towers! They poke up over red roofs.",
+        "early": "Prague is called the City of a Hundred Spires. But it has many hundreds of towers! They poke above red roofs.",
+        "growing": "Prague is nicknamed the City of a Hundred Spires. But that number is way too small! Hundreds and hundreds of towers poke up above its red rooftops."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Prague Castle is one of the biggest castle complexes in the world, about the size of seven football fields. Guards in blue uniforms switch places every hour at its gates.",
+      "levels": {
+        "starter": "Prague Castle is huge! Guards in blue switch places each hour.",
+        "early": "Prague Castle is one of the world's biggest castles. It is about as big as seven football fields!",
+        "growing": "Prague Castle is one of the world's biggest castle complexes. It is about the size of seven football fields! Guards in blue uniforms switch places every hour at its gates."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Thirty statues of saints watch over the Charles Bridge, a stone bridge more than 600 years old. No cars are allowed, so it fills with walkers, musicians, and artists.",
+      "levels": {
+        "starter": "Thirty statues watch over a stone bridge! No cars can go on it.",
+        "early": "Thirty statues of saints stand on the Charles Bridge. It is over 600 years old! No cars are allowed on it.",
+        "growing": "The Charles Bridge is a stone bridge more than 600 years old. Thirty statues of saints watch over it. No cars are allowed, so walkers, musicians, and artists fill it!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Prague's Astronomical Clock is about 600 years old. Every hour, little figures of the twelve apostles parade past its windows while a skeleton pulls a bell rope.",
+      "levels": {
+        "starter": "Prague has a very old clock! Each hour, little figures parade by.",
+        "early": "Prague's Astronomical Clock is about 600 years old. Every hour, little figures parade past its windows! A skeleton rings a bell.",
+        "growing": "Prague's Astronomical Clock is about 600 years old. Every hour, little figures of the twelve apostles parade past its windows. Meanwhile, a skeleton pulls a bell rope!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Dancing House is a wavy glass and concrete building that looks like two dancers twirling. People nicknamed it Fred and Ginger after two famous movie dancers.",
+      "levels": {
+        "starter": "The Dancing House looks like two dancers! It is wavy.",
+        "early": "The Dancing House is a wavy building in Prague. It looks like two dancers twirling! People call it Fred and Ginger.",
+        "growing": "The Dancing House is a wavy building of glass and concrete. It looks like two dancers twirling! People nicknamed it Fred and Ginger, after two famous movie dancers."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "On Petrin Hill stands a lookout tower that looks like a tiny Eiffel Tower. A little cable railway carries visitors up the hill to climb it.",
+      "levels": {
+        "starter": "Petrin Hill has a lookout tower. It looks like a tiny Eiffel Tower!",
+        "early": "Petrin Hill has a tower like a tiny Eiffel Tower! A little cable railway carries visitors up the hill.",
+        "growing": "A lookout tower on Petrin Hill looks like a tiny Eiffel Tower. To reach it, visitors can ride a little cable railway up the hill!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "More than 650 years ago, a king named Charles the Fourth made Prague one of the most important cities in Europe and started its university, the oldest in Central Europe.",
+      "levels": {
+        "starter": "Long ago, King Charles made Prague special. He started a university there!",
+        "early": "King Charles the Fourth made Prague very important. He started its university, the oldest in Central Europe!",
+        "growing": "King Charles the Fourth lived more than 650 years ago. He made Prague one of the most important cities in Europe. He also started its university, the oldest in Central Europe."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Did you know the first stone of the Charles Bridge was laid at exactly 5:31 in the morning on July 9, 1357? The king chose that moment because its numbers read the same forward and backward.",
+      "levels": {
+        "starter": "Charles Bridge began at a special time. It reads the same both ways!",
+        "early": "The Charles Bridge was started at a special time. The king picked a time that reads the same backward!",
+        "growing": "The first stone of the Charles Bridge was laid on July 9, 1357. It was 5:31 in the morning. The king picked it because the numbers read the same both ways!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Saint Vitus Cathedral inside Prague Castle took almost 600 years to finish. Its stained glass windows fill the inside with colored light.",
+      "levels": {
+        "starter": "Saint Vitus Cathedral took ages! Its windows fill it with color.",
+        "early": "Saint Vitus Cathedral is inside Prague Castle. It took almost 600 years to finish! Its glass windows glow with color.",
+        "growing": "Saint Vitus Cathedral, inside Prague Castle, took almost 600 years to finish. Its stained glass windows fill the inside with colored light!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "In Prague's old Jewish Quarter stands the Old New Synagogue, built more than 700 years ago. It is one of the oldest synagogues in Europe still used for prayer.",
+      "levels": {
+        "starter": "Prague has a very old synagogue! People still pray there.",
+        "early": "The Old New Synagogue is over 700 years old. It is one of Europe's oldest still used for prayer!",
+        "growing": "The Old New Synagogue in Prague's old Jewish Quarter was built over 700 years ago. It is one of Europe's oldest synagogues that is still used for prayer!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "An old Prague legend tells of the Golem, a giant made of river clay by a wise rabbi to protect the city. Some say the Golem still sleeps in a synagogue attic.",
+      "levels": {
+        "starter": "Prague has an old story. It is about a clay giant!",
+        "early": "A Prague legend tells of the Golem, a clay giant. A wise rabbi made it to protect the city!",
+        "growing": "An old Prague legend tells of the Golem, a giant made of river clay. A wise rabbi made him to protect the city. Some say he still sleeps in a synagogue attic!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Czech people say ahoj to greet friends, just like sailors, even though their country has no sea at all!",
+      "levels": {
+        "starter": "Czech people say ahoj, like sailors! But they have no sea.",
+        "early": "Czech people greet friends with ahoj, just like sailors! But their country has no sea at all.",
+        "growing": "Czech people say ahoj to greet friends, just like sailors do. Yet their country has no sea at all!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "On Prague's streets, bakers wrap dough around a spinning stick and roast it over coals to make trdelnik, a sweet, crunchy chimney cake rolled in sugar and cinnamon.",
+      "levels": {
+        "starter": "Prague bakers roll dough on a stick! It comes out sweet and crunchy.",
+        "early": "On Prague's streets, bakers wrap dough around a spinning stick. They roast it to make trdelnik! It is rolled in sugar.",
+        "growing": "On Prague's streets, bakers wrap dough around a spinning stick and roast it over coals. This makes trdelnik, a sweet, crunchy chimney cake rolled in sugar and cinnamon!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite Prague dinner is svickova, tender beef in a creamy vegetable sauce with soft bread dumplings and a spoonful of cranberries on top.",
+      "levels": {
+        "starter": "Svickova is a favorite Prague dinner! It is beef in creamy sauce.",
+        "early": "A favorite Prague dinner is svickova. It is tender beef in a creamy sauce! It comes with bread dumplings.",
+        "growing": "A favorite Prague dinner is svickova, tender beef in a creamy vegetable sauce. It comes with soft bread dumplings and a spoonful of cranberries on top!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Czech kids love fruit dumplings for dinner, soft dough balls stuffed with plums or apricots and sprinkled with sugar and melted butter.",
+      "levels": {
+        "starter": "Czech kids love fruit dumplings! Some have plums inside.",
+        "early": "Czech kids love fruit dumplings for dinner! They are soft dough balls filled with plums or apricots.",
+        "growing": "Czech kids love fruit dumplings for dinner. These soft dough balls are stuffed with plums or apricots. Sugar and melted butter go on top!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Two famous stargazers, Tycho Brahe and Johannes Kepler, studied the planets in Prague about 400 years ago. Kepler figured out there that planets move in oval paths.",
+      "levels": {
+        "starter": "Two star watchers studied planets in Prague. One found that planets move in ovals!",
+        "early": "Tycho Brahe and Johannes Kepler studied planets in Prague. Kepler figured out that planets move in ovals!",
+        "growing": "Tycho Brahe and Johannes Kepler studied the planets in Prague about 400 years ago. While there, Kepler figured out that planets move in oval paths!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Mozart loved Prague, and the city loved him back. One of his most famous operas was performed for the very first time in a theater that still stands here.",
+      "levels": {
+        "starter": "Mozart loved Prague! It loved him back.",
+        "early": "Mozart loved Prague, and Prague loved him back! One of his famous operas was first played here.",
+        "growing": "Mozart loved Prague, and the city loved him back. One of his most famous operas was first performed here. The theater still stands!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Prague Zoo helped save the Przewalski's horse, a stocky wild horse that was almost gone from the Earth. The zoo even flew horses back to Mongolia to run free again.",
+      "levels": {
+        "starter": "Prague Zoo helped save a wild horse! Some went back home to run free.",
+        "early": "The Prague Zoo helped save a wild horse. It was almost gone from the Earth! The zoo flew some back to Mongolia.",
+        "growing": "The Prague Zoo helped save the Przewalski's horse. This stocky wild horse was almost gone from the Earth. The zoo even flew some back to Mongolia to run free!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Ice hockey is the favorite sport in Prague, and fans fill the arena to cheer for the two big city teams, Sparta and Slavia, who are fierce rivals.",
+      "levels": {
+        "starter": "Prague loves ice hockey! Fans fill the arena to cheer.",
+        "early": "Ice hockey is the favorite sport in Prague. Fans cheer for two big teams, Sparta and Slavia! They are fierce rivals.",
+        "growing": "Ice hockey is the favorite sport in Prague. Fans pack the arena for the two big city teams, Sparta and Slavia. They are fierce rivals!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On the evening of December 5, Saint Nicholas walks the streets of Prague with an angel and a devil, handing out sweets to children who have been good.",
+      "levels": {
+        "starter": "Saint Nicholas walks in Prague! He gives sweets to good kids.",
+        "early": "On December 5, Saint Nicholas walks the streets of Prague. He gives sweets to children who have been good!",
+        "growing": "On the evening of December 5, Saint Nicholas walks the streets of Prague. An angel and a devil walk with him. He hands out sweets to children who have been good!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "The writer Franz Kafka was born in Prague and lived almost his whole life here. A giant shiny statue of his head, made of moving metal layers, turns and twists downtown.",
+      "levels": {
+        "starter": "Franz Kafka was a writer from Prague. A big statue of his head turns!",
+        "early": "The writer Franz Kafka was born in Prague. A giant shiny statue of his head twists and turns!",
+        "growing": "The writer Franz Kafka was born and lived almost his whole life in Prague. Downtown, a giant shiny statue of his head twists and turns. It has moving metal layers!"
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "North Dakota sits right in the middle of North America, and a stone marker in the town of Rugby claims to be the center of the whole continent." },
-    { "topic": "geography", "text": "Most of North Dakota is flat prairie, but in the west there are the Badlands, with colorful hills and strange rock shapes carved by wind and water." },
-    { "topic": "geography", "text": "The Red River forms North Dakota's eastern border, and it is unusual because it flows north toward Canada instead of south." },
-    { "topic": "landmarks", "text": "Theodore Roosevelt National Park in North Dakota is where a future president once lived as a rancher and fell in love with wild places." },
-    { "topic": "landmarks", "text": "The town of Jamestown, North Dakota, has a giant statue of a buffalo that is 26 feet tall and 46 feet long, bigger than a real school bus." },
-    { "topic": "landmarks", "text": "Along a road in North Dakota called the Enchanted Highway, you can see some of the biggest metal sculptures in the world, including huge grasshoppers and geese." },
-    { "topic": "animals", "text": "Bison, wild horses, prairie dogs, and elk all live in Theodore Roosevelt National Park in North Dakota." },
-    { "topic": "animals", "text": "North Dakota has more wildlife refuges than any other state, and millions of ducks and geese stop there every spring and fall." },
-    { "topic": "population", "text": "Fewer than one million people live in North Dakota, and its biggest city, Fargo, has only about 130,000 people." },
-    { "topic": "culture", "text": "Many families in North Dakota have Norwegian and German roots, and towns celebrate with festivals full of old world food, music, and dancing." },
-    { "topic": "culture", "text": "North Dakota is a farming state where kids often help on family farms, and the county fair is one of the biggest events of the summer." },
-    { "topic": "food", "text": "A favorite food in North Dakota is knoephla soup, a creamy soup with little dumplings and potatoes that German families brought from Europe." },
-    { "topic": "food", "text": "North Dakota grows more sunflowers than almost any other state, and their seeds become snacks and sunflower oil for cooking." },
-    { "topic": "food", "text": "Lefse is a soft, thin potato flatbread from Norway that many North Dakota families roll up with butter and sugar, especially at the holidays." },
-    { "topic": "religion", "text": "Many people in North Dakota are Christian, and the state has lots of Lutheran and Catholic churches, often with tall white steeples rising over the prairie." },
-    { "topic": "language", "text": "English is the main language in North Dakota, and some people also speak Native American languages like Lakota, Dakota, and Hidatsa." },
-    { "topic": "history", "text": "Lewis and Clark spent a long cold winter in North Dakota a long time ago, building a fort near a village of the Mandan people." },
-    { "topic": "history", "text": "A Native American woman named Sakakawea joined the Lewis and Clark expedition in North Dakota and helped guide them west." },
-    { "topic": "science", "text": "North Dakota has very cold winters and hot summers, and temperatures there have swung from 60 below zero to more than 120 degrees." },
-    { "topic": "government", "text": "Bismarck is the capital of North Dakota, and its state capitol building is a tall tower nicknamed the Skyscraper on the Prairie." },
-    { "topic": "sports", "text": "Ice hockey is a favorite sport in North Dakota, where many kids learn to skate on frozen ponds and outdoor rinks in the long winter." },
-    { "topic": "people", "text": "Theodore Roosevelt said he would never have become president without his time living in North Dakota." },
-    { "topic": "music", "text": "The famous band leader Lawrence Welk, who had a popular music show on television for many years, grew up on a farm in North Dakota." },
-    { "topic": "fun", "text": "North Dakota is nicknamed the Peace Garden State because of a beautiful garden on its border with Canada that celebrates friendship between the two countries." },
-    { "topic": "fun", "text": "Did you know North Dakota has a giant sculpture of a cow named Salem Sue that is 38 feet tall and can be seen from miles away?" }
+    {
+      "topic": "geography",
+      "text": "North Dakota sits right in the middle of North America, and a stone marker in the town of Rugby claims to be the center of the whole continent.",
+      "levels": {
+        "starter": "Rugby has a stone marker. North America's middle is here, it says!",
+        "early": "North Dakota sits in the middle of North America. A stone marker in Rugby claims to be the center!",
+        "growing": "North Dakota sits right in the middle of North America. A stone marker in Rugby claims to be the center of the whole continent."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Most of North Dakota is flat prairie, but in the west there are the Badlands, with colorful hills and strange rock shapes carved by wind and water.",
+      "levels": {
+        "starter": "Most of North Dakota is flat. The Badlands have strange rocks!",
+        "early": "Most of North Dakota is flat prairie. In the west are the Badlands. Wind and water carved strange rock shapes there!",
+        "growing": "Most of North Dakota is flat prairie. But the west has the Badlands, with colorful hills. Wind and water carved strange rock shapes there."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Red River forms North Dakota's eastern border, and it is unusual because it flows north toward Canada instead of south.",
+      "levels": {
+        "starter": "The Red River is in North Dakota. It flows north to Canada!",
+        "early": "The Red River forms North Dakota's east border. It flows north toward Canada, not south!",
+        "growing": "The Red River forms North Dakota's eastern border. It is unusual because it flows north toward Canada instead of south!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Theodore Roosevelt National Park in North Dakota is where a future president once lived as a rancher and fell in love with wild places.",
+      "levels": {
+        "starter": "Theodore Roosevelt once lived in North Dakota. He loved its wild land!",
+        "early": "Theodore Roosevelt National Park is in North Dakota. A future president lived there as a rancher. He loved the wild places!",
+        "growing": "Theodore Roosevelt National Park is in North Dakota. A future president once lived there as a rancher. He fell in love with wild places."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The town of Jamestown, North Dakota, has a giant statue of a buffalo that is 26 feet tall and 46 feet long, bigger than a real school bus.",
+      "levels": {
+        "starter": "Jamestown has a giant buffalo statue. It is bigger than a school bus!",
+        "early": "Jamestown, North Dakota, has a giant buffalo statue. It is 26 feet tall! That is bigger than a school bus.",
+        "growing": "The town of Jamestown, North Dakota, has a giant buffalo statue. It is 26 feet tall and 46 feet long, bigger than a real school bus!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Along a road in North Dakota called the Enchanted Highway, you can see some of the biggest metal sculptures in the world, including huge grasshoppers and geese.",
+      "levels": {
+        "starter": "The Enchanted Highway has huge metal grasshoppers! It has giant geese too.",
+        "early": "Along the Enchanted Highway, you can see giant metal sculptures. There are huge grasshoppers and geese!",
+        "growing": "A North Dakota road is called the Enchanted Highway. Along it are some of the biggest metal sculptures in the world. They include huge grasshoppers and geese!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Bison, wild horses, prairie dogs, and elk all live in Theodore Roosevelt National Park in North Dakota.",
+      "levels": {
+        "starter": "Bison live in Theodore Roosevelt National Park. So do wild horses!",
+        "early": "Bison and wild horses live in Theodore Roosevelt National Park. Prairie dogs and elk live there too!",
+        "growing": "Theodore Roosevelt National Park is in North Dakota. Bison, wild horses, prairie dogs, and elk all live there!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "North Dakota has more wildlife refuges than any other state, and millions of ducks and geese stop there every spring and fall.",
+      "levels": {
+        "starter": "Many ducks and geese visit North Dakota! They come in spring and fall.",
+        "early": "North Dakota has more wildlife refuges than any other state. Each spring and fall, millions of ducks and geese visit!",
+        "growing": "North Dakota has more wildlife refuges than any other state. These are safe places for wild animals. Every spring and fall, millions of ducks and geese stop there!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Fewer than one million people live in North Dakota, and its biggest city, Fargo, has only about 130,000 people.",
+      "levels": {
+        "starter": "Not many people live in North Dakota. Fargo is its biggest city.",
+        "early": "Fewer than one million people live in North Dakota. Its biggest city, Fargo, has about 130,000 people.",
+        "growing": "Fewer than one million people live in all of North Dakota. Its biggest city, Fargo, has only about 130,000 people!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Many families in North Dakota have Norwegian and German roots, and towns celebrate with festivals full of old world food, music, and dancing.",
+      "levels": {
+        "starter": "Many folks have German or Norwegian roots. Towns have big festivals!",
+        "early": "Many families in North Dakota have Norwegian and German roots. Towns hold festivals with food, music, and dancing!",
+        "growing": "Many families in North Dakota have Norwegian and German roots. Towns celebrate with festivals full of old world food, music, and dancing!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "North Dakota is a farming state where kids often help on family farms, and the county fair is one of the biggest events of the summer.",
+      "levels": {
+        "starter": "Kids help on farms in North Dakota. Summer brings the big county fair!",
+        "early": "North Dakota is a farming state. Kids often help on their family farms. The county fair is a big summer event!",
+        "growing": "Kids in North Dakota, a farming state, often help on family farms. One of the biggest summer events is the county fair!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite food in North Dakota is knoephla soup, a creamy soup with little dumplings and potatoes that German families brought from Europe.",
+      "levels": {
+        "starter": "Knoephla soup is creamy. It has little dumplings in it!",
+        "early": "Knoephla soup is a North Dakota favorite. It is creamy, with little dumplings and potatoes. German families brought it from Europe.",
+        "growing": "Knoephla soup is a favorite food in North Dakota. This creamy soup with little dumplings and potatoes was brought from Europe by German families."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "North Dakota grows more sunflowers than almost any other state, and their seeds become snacks and sunflower oil for cooking.",
+      "levels": {
+        "starter": "North Dakota grows lots of sunflowers. The seeds become snacks!",
+        "early": "North Dakota grows more sunflowers than almost any other state. The seeds become snacks and cooking oil!",
+        "growing": "North Dakota grows more sunflowers than almost any other state. Their seeds are turned into snacks and sunflower oil for cooking."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Lefse is a soft, thin potato flatbread from Norway that many North Dakota families roll up with butter and sugar, especially at the holidays.",
+      "levels": {
+        "starter": "Lefse is a soft, thin bread. Families roll it with butter and sugar!",
+        "early": "Lefse is a soft, thin potato bread from Norway. North Dakota families roll it up with butter and sugar!",
+        "growing": "Lefse is a soft, thin potato flatbread from Norway. Many North Dakota families roll it up with butter and sugar, especially at the holidays."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in North Dakota are Christian, and the state has lots of Lutheran and Catholic churches, often with tall white steeples rising over the prairie.",
+      "levels": {
+        "starter": "Many people in North Dakota are Christian. Many churches here have tall white towers!",
+        "early": "Many people in North Dakota are Christian. There are lots of Lutheran and Catholic churches. Many have tall white steeples!",
+        "growing": "Many people in North Dakota are Christian. The state has lots of Lutheran and Catholic churches. Their tall white steeples often rise over the prairie."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is the main language in North Dakota, and some people also speak Native American languages like Lakota, Dakota, and Hidatsa.",
+      "levels": {
+        "starter": "People in North Dakota speak English. Some speak Lakota or Dakota too!",
+        "early": "English is the main language in North Dakota. Some people also speak Lakota, Dakota, or Hidatsa. These are Native American languages.",
+        "growing": "English is the main language in North Dakota. Some people also speak Native American languages like Lakota, Dakota, and Hidatsa."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Lewis and Clark spent a long cold winter in North Dakota a long time ago, building a fort near a village of the Mandan people.",
+      "levels": {
+        "starter": "Lewis and Clark built a fort here. It was a cold winter!",
+        "early": "Lewis and Clark spent a cold winter in North Dakota. They built a fort near a Mandan village!",
+        "growing": "A long time ago, Lewis and Clark spent a long, cold winter in North Dakota. They built a fort near a village of the Mandan people."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "A Native American woman named Sakakawea joined the Lewis and Clark expedition in North Dakota and helped guide them west.",
+      "levels": {
+        "starter": "Sakakawea joined Lewis and Clark. She helped show them the way west!",
+        "early": "Sakakawea was a Native American woman. She joined Lewis and Clark in North Dakota. She helped guide them west!",
+        "growing": "A Native American woman named Sakakawea joined the Lewis and Clark expedition in North Dakota. She helped guide them west."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "North Dakota has very cold winters and hot summers, and temperatures there have swung from 60 below zero to more than 120 degrees.",
+      "levels": {
+        "starter": "North Dakota winters are very cold. Summers can be very hot!",
+        "early": "North Dakota has very cold winters and hot summers. It has been 60 below zero and over 120 degrees!",
+        "growing": "North Dakota has very cold winters and hot summers. Temperatures there have swung from 60 below zero to more than 120 degrees!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Bismarck is the capital of North Dakota, and its state capitol building is a tall tower nicknamed the Skyscraper on the Prairie.",
+      "levels": {
+        "starter": "Bismarck is the capital of North Dakota. The state building is a tall tower!",
+        "early": "Bismarck is the capital of North Dakota. Its capitol building is a tall tower. People call it the Skyscraper on the Prairie!",
+        "growing": "Bismarck is the capital of North Dakota. Its state capitol building is a tall tower nicknamed the Skyscraper on the Prairie!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Ice hockey is a favorite sport in North Dakota, where many kids learn to skate on frozen ponds and outdoor rinks in the long winter.",
+      "levels": {
+        "starter": "Kids in North Dakota love hockey. They skate on frozen ponds!",
+        "early": "Ice hockey is a favorite sport in North Dakota. Many kids learn to skate on frozen ponds!",
+        "growing": "Ice hockey is a favorite sport in North Dakota. In the long winter, many kids learn to skate on frozen ponds and outdoor rinks."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Theodore Roosevelt said he would never have become president without his time living in North Dakota.",
+      "levels": {
+        "starter": "Theodore Roosevelt lived in North Dakota. He said it helped make him president!",
+        "early": "Theodore Roosevelt once lived in North Dakota. He said he would not have become president without it!",
+        "growing": "Theodore Roosevelt once lived in North Dakota. Later, he said he would never have become president without his time there."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The famous band leader Lawrence Welk, who had a popular music show on television for many years, grew up on a farm in North Dakota.",
+      "levels": {
+        "starter": "Lawrence Welk grew up on a farm. He had a TV music show!",
+        "early": "Lawrence Welk grew up on a North Dakota farm. He became a famous band leader. He had a popular TV music show!",
+        "growing": "Lawrence Welk grew up on a farm in North Dakota. He became a famous band leader. His popular music show was on television for many years."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "North Dakota is nicknamed the Peace Garden State because of a beautiful garden on its border with Canada that celebrates friendship between the two countries.",
+      "levels": {
+        "starter": "North Dakota is the Peace Garden State. Its garden is for friendship with Canada!",
+        "early": "North Dakota is the Peace Garden State. Its garden on the Canada border celebrates friendship!",
+        "growing": "North Dakota is nicknamed the Peace Garden State. A beautiful garden on its border with Canada celebrates friendship between the two countries."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Did you know North Dakota has a giant sculpture of a cow named Salem Sue that is 38 feet tall and can be seen from miles away?",
+      "levels": {
+        "starter": "Salem Sue is a giant cow statue! You can see her from far away.",
+        "early": "North Dakota has a giant cow statue named Salem Sue. She is 38 feet tall! You can see her from miles away.",
+        "growing": "North Dakota has a giant sculpture of a cow named Salem Sue. She is 38 feet tall and can be seen from miles away!"
+      }
+    }
   ]
 }

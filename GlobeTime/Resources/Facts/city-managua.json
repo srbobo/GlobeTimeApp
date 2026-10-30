@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-nic",
   "facts": [
-    { "topic": "geography", "text": "Managua sits on the southern shore of a big lake called Lake Managua, and across the water you can see the smoking cone of Momotombo volcano." },
-    { "topic": "geography", "text": "Managua is one of the few cities in the world with lakes right inside it. Several round crater lakes, called lagunas, fill old volcano pits in the middle of the neighborhoods." },
-    { "topic": "population", "text": "About 1 million people live in Managua, and it is by far the biggest city in Nicaragua, with about one out of every six Nicaraguans living there." },
-    { "topic": "language", "text": "People in Managua speak Spanish, and they proudly call themselves Nicas for short. Nicaraguans also call themselves pinoleros, after a favorite corn drink called pinolillo." },
-    { "topic": "history", "text": "Near the lakeshore in Managua are human footprints pressed into volcanic mud about 2,000 years ago by a group of people walking together, and they are still there for visitors to see." },
-    { "topic": "history", "text": "Managua became Nicaragua's capital in 1852 because two bigger cities, Leon and Granada, kept arguing over which should be capital, so a town in between was chosen instead." },
-    { "topic": "history", "text": "A powerful earthquake long ago knocked down most of Managua's old downtown, so the city was rebuilt spread out, with low buildings and wide spaces instead of skyscrapers." },
-    { "topic": "landmarks", "text": "Managua's new cathedral looks like no other church. Its roof is covered with 63 round domes that look like little hills, and it is painted a sandy color." },
-    { "topic": "landmarks", "text": "The National Palace of Culture in Managua is a grand white building with tall columns that is now a museum full of paintings, ancient pottery, and treasures from Nicaragua's past." },
-    { "topic": "landmarks", "text": "The Ruben Dario National Theater sits by the lakeshore in Managua. It is named for Nicaragua's most beloved poet and hosts plays, ballets, and concerts." },
-    { "topic": "landmarks", "text": "On top of a hill in the middle of Managua is the Tiscapa Lagoon, a round lake in an old volcano crater, with a lookout where you can see the whole city and the big lake beyond." },
-    { "topic": "food", "text": "Nearly everyone in Managua eats gallo pinto, which means spotted rooster. It is rice and red beans fried together, often served for breakfast with eggs and tortillas." },
-    { "topic": "food", "text": "A nacatamal is a Managua weekend treat: corn dough filled with pork, rice, potatoes, and vegetables, wrapped in a banana leaf and steamed for hours." },
-    { "topic": "food", "text": "In the evenings, street grills called fritangas pop up on Managua corners, cooking grilled meat, fried plantains, and crispy cheese for families to take home." },
-    { "topic": "culture", "text": "Every August, Managua celebrates its patron saint, Santo Domingo, with a parade where a tiny statue of the saint is carried through the streets as dancers and crowds follow." },
-    { "topic": "religion", "text": "Most people in Managua are Christian, many Catholic and many Evangelical, and churches big and small fill with music on Sundays." },
-    { "topic": "animals", "text": "Nicaragua's national bird, the guardabarranco, has a turquoise and green body and a long tail with two feathery paddles at the end, and it can be spotted in parks around Managua." },
-    { "topic": "animals", "text": "Just outside Managua is a nature reserve called Chocoyero, where hundreds of green parakeets called chocoyos nest in holes in a tall cliff and fly out squawking at sunrise." },
-    { "topic": "sports", "text": "Baseball is the number one sport in Managua. The city's big baseball stadium is named for Dennis Martinez, the first Nicaraguan to play in the Major Leagues." },
-    { "topic": "music", "text": "In Managua, you will often hear the marimba, a wooden xylophone played with soft mallets, at parties and festivals, sometimes with guitars playing alongside." },
-    { "topic": "science", "text": "The crater lakes inside Managua were made long ago by volcanic explosions that blew holes in the ground, and rain slowly filled them with water." },
-    { "topic": "government", "text": "Managua is Nicaragua's capital, where the president and the National Assembly, the country's lawmakers, do their work." },
-    { "topic": "people", "text": "Ruben Dario, one of the most famous poets ever to write in Spanish, was Nicaraguan, and Managua honors him with its national theater and a grand monument by the lake." },
-    { "topic": "fun", "text": "Managua has almost no street names or house numbers! People give directions using landmarks, saying things like two blocks toward the lake from the big tree." },
-    { "topic": "holidays", "text": "Every December 7th, Managua explodes with joy for La Griteria, when families go door to door singing to the Virgin Mary and are given candy, fruit, and little toys." }
+    {
+      "topic": "geography",
+      "text": "Managua sits on the southern shore of a big lake called Lake Managua, and across the water you can see the smoking cone of Momotombo volcano.",
+      "levels": {
+        "starter": "Managua sits by a big lake. A volcano smokes across the water!",
+        "early": "Managua sits on the shore of Lake Managua. Across the water is a smoking volcano called Momotombo!",
+        "growing": "Managua sits on the southern shore of Lake Managua. Across the water, you can see the smoking cone of Momotombo volcano!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Managua is one of the few cities in the world with lakes right inside it. Several round crater lakes, called lagunas, fill old volcano pits in the middle of the neighborhoods.",
+      "levels": {
+        "starter": "Managua has lakes right in the city! They fill old volcano pits.",
+        "early": "Few cities in the world have lakes inside, like Managua! Round crater lakes fill old volcano pits.",
+        "growing": "Managua is one of the few cities in the world with lakes right inside it. Round crater lakes called lagunas fill old volcano pits among the neighborhoods."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 1 million people live in Managua, and it is by far the biggest city in Nicaragua, with about one out of every six Nicaraguans living there.",
+      "levels": {
+        "starter": "Lots of people live in Managua. It is the biggest city in Nicaragua!",
+        "early": "About 1 million people live in Managua. It is by far the biggest city in Nicaragua!",
+        "growing": "About 1 million people live in Managua, by far the biggest city in Nicaragua. About one out of every six Nicaraguans lives there!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Managua speak Spanish, and they proudly call themselves Nicas for short. Nicaraguans also call themselves pinoleros, after a favorite corn drink called pinolillo.",
+      "levels": {
+        "starter": "People in Managua speak Spanish. They call themselves Nicas!",
+        "early": "People in Managua speak Spanish. They proudly call themselves Nicas for short! They also say pinoleros, after a corn drink.",
+        "growing": "People in Managua speak Spanish and proudly call themselves Nicas for short. Nicaraguans also call themselves pinoleros, after a favorite corn drink called pinolillo."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Near the lakeshore in Managua are human footprints pressed into volcanic mud about 2,000 years ago by a group of people walking together, and they are still there for visitors to see.",
+      "levels": {
+        "starter": "Very old footprints are in Managua! People walked in mud long ago.",
+        "early": "In Managua, you can see very old human footprints! People pressed them into volcanic mud about 2,000 years ago.",
+        "growing": "Near the lakeshore in Managua are human footprints about 2,000 years old. A group of people walking together pressed them into volcanic mud. Visitors can still see them!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Managua became Nicaragua's capital in 1852 because two bigger cities, Leon and Granada, kept arguing over which should be capital, so a town in between was chosen instead.",
+      "levels": {
+        "starter": "Two cities wanted to be the capital. So Managua got to be it!",
+        "early": "Leon and Granada both wanted to be the capital. So Managua, a town in between, was picked in 1852!",
+        "growing": "Leon and Granada, two bigger cities, kept arguing over which should be Nicaragua's capital. So in 1852, Managua, a town in between, was chosen instead!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "A powerful earthquake long ago knocked down most of Managua's old downtown, so the city was rebuilt spread out, with low buildings and wide spaces instead of skyscrapers.",
+      "levels": {
+        "starter": "A big quake hit Managua long ago. It was built again low and wide!",
+        "early": "Long ago, an earthquake knocked down most of Managua's downtown. The city was rebuilt with low buildings and wide spaces.",
+        "growing": "A powerful earthquake long ago knocked down most of Managua's old downtown. So the city was rebuilt spread out. It has low buildings and wide spaces instead of skyscrapers."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Managua's new cathedral looks like no other church. Its roof is covered with 63 round domes that look like little hills, and it is painted a sandy color.",
+      "levels": {
+        "starter": "Managua's new church has lots of domes! They look like little hills.",
+        "early": "Managua's new cathedral has 63 round domes on its roof. They look like little hills!",
+        "growing": "Managua's new cathedral looks like no other church. Its roof has 63 round domes that look like little hills. The church is painted a sandy color."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The National Palace of Culture in Managua is a grand white building with tall columns that is now a museum full of paintings, ancient pottery, and treasures from Nicaragua's past.",
+      "levels": {
+        "starter": "Managua has a grand white museum. It holds old treasures!",
+        "early": "Managua's National Palace of Culture is a grand white building. It is now a museum of paintings and old pottery!",
+        "growing": "The National Palace of Culture in Managua is a grand white building with tall columns. It is now a museum full of paintings, ancient pottery, and treasures from Nicaragua's past."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Ruben Dario National Theater sits by the lakeshore in Managua. It is named for Nicaragua's most beloved poet and hosts plays, ballets, and concerts.",
+      "levels": {
+        "starter": "Managua has a theater by the lake. It has plays and ballets!",
+        "early": "Managua's Ruben Dario National Theater sits by the lake. It is named for Nicaragua's most loved poet!",
+        "growing": "The Ruben Dario National Theater sits by the lakeshore in Managua. Named for Nicaragua's most beloved poet, it hosts plays, ballets, and concerts."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "On top of a hill in the middle of Managua is the Tiscapa Lagoon, a round lake in an old volcano crater, with a lookout where you can see the whole city and the big lake beyond.",
+      "levels": {
+        "starter": "Managua has a lake on a hill! You can see the whole city.",
+        "early": "Tiscapa Lagoon sits on a hill in Managua. It fills an old volcano crater! You can see the whole city.",
+        "growing": "Tiscapa Lagoon, on a hill in the middle of Managua, fills an old volcano crater. From its lookout, you can see the whole city and the big lake beyond!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Nearly everyone in Managua eats gallo pinto, which means spotted rooster. It is rice and red beans fried together, often served for breakfast with eggs and tortillas.",
+      "levels": {
+        "starter": "People in Managua eat gallo pinto. It is rice and beans!",
+        "early": "Nearly everyone in Managua eats gallo pinto. That means spotted rooster! It is rice and red beans fried together.",
+        "growing": "Nearly everyone in Managua eats gallo pinto, which means spotted rooster. This rice and red bean dish is often served for breakfast with eggs and tortillas."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A nacatamal is a Managua weekend treat: corn dough filled with pork, rice, potatoes, and vegetables, wrapped in a banana leaf and steamed for hours.",
+      "levels": {
+        "starter": "Nacatamal is a weekend treat in Managua. It is wrapped in a banana leaf.",
+        "early": "A nacatamal is a Managua weekend treat. Corn dough is filled with pork and rice. Then it steams in a banana leaf!",
+        "growing": "A nacatamal is a Managua weekend treat. Corn dough is filled with pork, rice, potatoes, and vegetables. Then it is wrapped in a banana leaf and steamed for hours!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "In the evenings, street grills called fritangas pop up on Managua corners, cooking grilled meat, fried plantains, and crispy cheese for families to take home.",
+      "levels": {
+        "starter": "Grills pop up in Managua each evening! They cook meat and crispy cheese.",
+        "early": "Each evening, street grills called fritangas pop up in Managua. They cook meat, plantains, and crispy cheese!",
+        "growing": "In the evenings, street grills called fritangas pop up on Managua corners. They cook grilled meat, fried plantains, and crispy cheese for families to take home."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every August, Managua celebrates its patron saint, Santo Domingo, with a parade where a tiny statue of the saint is carried through the streets as dancers and crowds follow.",
+      "levels": {
+        "starter": "Each August, Managua has a parade. A tiny statue is carried along!",
+        "early": "Every August, Managua celebrates its saint, Santo Domingo. A tiny statue of him is carried through the streets!",
+        "growing": "Every August, Managua celebrates its patron saint, Santo Domingo, with a parade. A tiny statue of the saint is carried through the streets. Dancers and crowds follow along!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Managua are Christian, many Catholic and many Evangelical, and churches big and small fill with music on Sundays.",
+      "levels": {
+        "starter": "Most people in Managua are Christian. Churches fill with music on Sundays!",
+        "early": "Most people in Managua are Christian. Many are Catholic, and many are Evangelical. Churches fill with music on Sundays!",
+        "growing": "Most people in Managua are Christian, and many are Catholic or Evangelical. On Sundays, churches big and small fill with music."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Nicaragua's national bird, the guardabarranco, has a turquoise and green body and a long tail with two feathery paddles at the end, and it can be spotted in parks around Managua.",
+      "levels": {
+        "starter": "The guardabarranco is a bird of Nicaragua. Its long tail has two paddles!",
+        "early": "Nicaragua's national bird is the guardabarranco. It is turquoise and green! Look for it in Managua's parks.",
+        "growing": "Nicaragua's national bird, the guardabarranco, has a turquoise and green body. Its long tail ends in two feathery paddles. You can spot it in parks around Managua!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Just outside Managua is a nature reserve called Chocoyero, where hundreds of green parakeets called chocoyos nest in holes in a tall cliff and fly out squawking at sunrise.",
+      "levels": {
+        "starter": "Green birds nest in a big cliff. They squawk at sunrise near Managua!",
+        "early": "Chocoyero is a nature reserve near Managua. Hundreds of green parakeets nest in a tall cliff. They fly out squawking at sunrise!",
+        "growing": "Just outside Managua is a nature reserve called Chocoyero. Hundreds of green parakeets called chocoyos nest in holes in a tall cliff. They fly out squawking at sunrise!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Baseball is the number one sport in Managua. The city's big baseball stadium is named for Dennis Martinez, the first Nicaraguan to play in the Major Leagues.",
+      "levels": {
+        "starter": "Baseball is the top sport in Managua! Its ballpark is named for a star.",
+        "early": "Baseball is number one in Managua. Its stadium is named for Dennis Martinez. He was the first Nicaraguan in the Major Leagues!",
+        "growing": "Baseball is the number one sport in Managua. The city's big baseball stadium is named for Dennis Martinez. He was the first Nicaraguan to play in the Major Leagues!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "In Managua, you will often hear the marimba, a wooden xylophone played with soft mallets, at parties and festivals, sometimes with guitars playing alongside.",
+      "levels": {
+        "starter": "In Managua you will hear the marimba. It is made of wood!",
+        "early": "In Managua, you will often hear the marimba. It is a wooden xylophone played with soft mallets!",
+        "growing": "In Managua, you will often hear the marimba at parties and festivals. It is a wooden xylophone played with soft mallets, sometimes with guitars playing along."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The crater lakes inside Managua were made long ago by volcanic explosions that blew holes in the ground, and rain slowly filled them with water.",
+      "levels": {
+        "starter": "Long ago, volcanoes blew holes in Managua. Rain filled them up!",
+        "early": "The crater lakes in Managua were made by volcano blasts. Rain slowly filled the holes with water!",
+        "growing": "Long ago, volcanic explosions blew holes in the ground where Managua is. Rain slowly filled them with water, making the crater lakes inside the city."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Managua is Nicaragua's capital, where the president and the National Assembly, the country's lawmakers, do their work.",
+      "levels": {
+        "starter": "Managua is the capital of Nicaragua. The president works there!",
+        "early": "Managua is Nicaragua's capital. The president and lawmakers work there.",
+        "growing": "Managua is the capital of Nicaragua. The president works there, and so does the National Assembly, the country's lawmakers."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Ruben Dario, one of the most famous poets ever to write in Spanish, was Nicaraguan, and Managua honors him with its national theater and a grand monument by the lake.",
+      "levels": {
+        "starter": "Ruben Dario was a famous poet. Managua honors him!",
+        "early": "Ruben Dario was a very famous poet from Nicaragua. Managua honors him with a theater and a monument!",
+        "growing": "Ruben Dario was from Nicaragua. He is one of the most famous poets ever to write in Spanish. Managua honors him with its national theater and a grand monument by the lake."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Managua has almost no street names or house numbers! People give directions using landmarks, saying things like two blocks toward the lake from the big tree.",
+      "levels": {
+        "starter": "Managua has almost no street names! People use landmarks instead.",
+        "early": "Managua has almost no street names or house numbers! People give directions using landmarks instead.",
+        "growing": "Managua has almost no street names or house numbers! People give directions using landmarks, like two blocks toward the lake from the big tree."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every December 7th, Managua explodes with joy for La Griteria, when families go door to door singing to the Virgin Mary and are given candy, fruit, and little toys.",
+      "levels": {
+        "starter": "Families in Managua sing door to door. They get candy and toys!",
+        "early": "Every December 7, Managua has La Griteria. Families sing door to door to the Virgin Mary. They get candy, fruit, and toys!",
+        "growing": "Every December 7, Managua bursts with joy for La Griteria. Families go door to door singing to the Virgin Mary. They are given candy, fruit, and little toys!"
+      }
+    }
   ]
 }

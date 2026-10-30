@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-europe",
   "facts": [
-    { "topic": "geography", "text": "Estonia is a small country in northern Europe on the shore of the Baltic Sea, right across the water from Finland." },
-    { "topic": "geography", "text": "More than 2,000 islands belong to Estonia, and the biggest one, Saaremaa, has windmills, old stone churches, and a crater made by a meteorite." },
-    { "topic": "geography", "text": "About half of Estonia is covered in forest, and it also has wide, squishy bogs where people walk on wooden boardwalks." },
-    { "topic": "geography", "text": "Estonia is very flat. Its highest hill is only about 1,000 feet tall, lower than many city skyscrapers." },
-    { "topic": "landmarks", "text": "The old town of Tallinn, the capital, still has its stone walls and pointed red-roofed towers from the Middle Ages, like a storybook town." },
-    { "topic": "landmarks", "text": "The Tallinn TV Tower is more than 1,000 feet tall, and visitors can ride up to a viewing deck with a glass floor to peek far below." },
-    { "topic": "food", "text": "Estonians love dark rye bread, and many families say a meal is not complete without a thick slice of it." },
-    { "topic": "food", "text": "A favorite Estonian snack is kohuke, a sweet little bar of soft cheese covered in chocolate that kids grab from the fridge." },
-    { "topic": "food", "text": "Some people in Tallinn say their city invented marzipan, a sweet almond candy, hundreds of years ago in an old pharmacy." },
-    { "topic": "language", "text": "The Estonian language is a close cousin of Finnish, but it is very different from the languages spoken in most of Europe." },
-    { "topic": "language", "text": "Estonian has words with lots of vowels in a row. The word for the edge of the ice has four letter a's with dots, one right after another!" },
-    { "topic": "culture", "text": "Every five years, tens of thousands of Estonians gather on a huge stage in Tallinn to sing together at a giant song festival." },
-    { "topic": "culture", "text": "Estonians invented a sport called kiiking, where a person stands on a giant swing and pumps until they swing all the way over the top!" },
-    { "topic": "culture", "text": "Saunas are a big part of life in Estonia, and families sit in the hot steam and then cool off in a lake or even in snow." },
-    { "topic": "religion", "text": "Many people in Estonia do not belong to a religion, but there are beautiful old Lutheran and Orthodox churches in towns across the country." },
-    { "topic": "population", "text": "Only about 1.3 million people live in Estonia, which is fewer than the number of people in many single big cities around the world." },
-    { "topic": "history", "text": "Hundreds of years ago, Tallinn was a busy trading port where ships brought furs, wax, and salt to merchants from across Europe." },
-    { "topic": "history", "text": "Estonians sang their way to freedom. A long time ago huge crowds gathered to sing patriotic songs, and people call it the Singing Revolution." },
-    { "topic": "animals", "text": "Estonia's forests are home to brown bears, lynx, wolves, and moose, and there are more bears here than in most of Europe." },
-    { "topic": "animals", "text": "The barn swallow is Estonia's national bird, and every spring these swift little fliers return to build mud nests under rooftops." },
-    { "topic": "science", "text": "Estonia was the first country in the world to let people vote in a national election over the internet." },
-    { "topic": "science", "text": "The video calling program Skype was built by engineers in Estonia, which helped the small country become known for technology." },
-    { "topic": "holidays", "text": "On Midsummer Eve in June, Estonians light big bonfires and stay up almost all night, because the sun barely sets at that time of year." },
-    { "topic": "holidays", "text": "At Christmas in Estonia, many children recite a poem or sing a song before Santa will hand over a present." },
-    { "topic": "government", "text": "Estonia's parliament meets in a pink castle on a hill in Tallinn, which might be the prettiest government building you will ever see." }
+    {
+      "topic": "geography",
+      "text": "Estonia is a small country in northern Europe on the shore of the Baltic Sea, right across the water from Finland.",
+      "levels": {
+        "starter": "Estonia is a small country. Finland is across the sea!",
+        "early": "Estonia is a small country by the Baltic Sea. Finland is right across the water!",
+        "growing": "Estonia is a small country in northern Europe, on the shore of the Baltic Sea. Finland is right across the water!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "More than 2,000 islands belong to Estonia, and the biggest one, Saaremaa, has windmills, old stone churches, and a crater made by a meteorite.",
+      "levels": {
+        "starter": "Estonia has lots of islands! A space rock hit one of them.",
+        "early": "More than 2,000 islands belong to Estonia. The biggest, Saaremaa, has a crater made by a meteorite!",
+        "growing": "More than 2,000 islands belong to Estonia. The biggest one, Saaremaa, has windmills and old stone churches. It even has a crater made by a meteorite!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "About half of Estonia is covered in forest, and it also has wide, squishy bogs where people walk on wooden boardwalks.",
+      "levels": {
+        "starter": "Estonia has lots of trees. People walk on boards over squishy bogs!",
+        "early": "About half of Estonia is forest. It has squishy bogs, too. People cross them on wooden boardwalks!",
+        "growing": "About half of Estonia is covered in forest. It also has wide, squishy bogs, where people walk on wooden boardwalks."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Estonia is very flat. Its highest hill is only about 1,000 feet tall, lower than many city skyscrapers.",
+      "levels": {
+        "starter": "Estonia is very flat! Its top hill is low. Many towers are taller!",
+        "early": "Estonia is very flat. Its highest hill is only about 1,000 feet tall. Many skyscrapers are taller!",
+        "growing": "Estonia is very flat. Its highest hill is only about 1,000 feet tall. That is lower than many city skyscrapers!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The old town of Tallinn, the capital, still has its stone walls and pointed red-roofed towers from the Middle Ages, like a storybook town.",
+      "levels": {
+        "starter": "Old Tallinn is like a storybook town! It has old stone walls.",
+        "early": "The old town of Tallinn still has its stone walls. Its pointed towers have red roofs!",
+        "growing": "The old town of Tallinn still has its stone walls from the Middle Ages. Its pointed, red-roofed towers make it look like a storybook town!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Tallinn TV Tower is more than 1,000 feet tall, and visitors can ride up to a viewing deck with a glass floor to peek far below.",
+      "levels": {
+        "starter": "The Tallinn TV Tower is very tall. Its floor up top is glass!",
+        "early": "The Tallinn TV Tower is more than 1,000 feet tall. Up high, a glass floor lets you peek down!",
+        "growing": "The Tallinn TV Tower is more than 1,000 feet tall. Visitors can ride up to a viewing deck. Its glass floor lets them peek far below!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Estonians love dark rye bread, and many families say a meal is not complete without a thick slice of it.",
+      "levels": {
+        "starter": "Estonians love dark rye bread! Many say a meal needs it.",
+        "early": "Estonians love dark rye bread. Many families say every meal needs a thick slice!",
+        "growing": "Estonians love dark rye bread. Many families say a meal is not complete without a thick slice of it!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite Estonian snack is kohuke, a sweet little bar of soft cheese covered in chocolate that kids grab from the fridge.",
+      "levels": {
+        "starter": "Kohuke is a sweet cheese bar. It has chocolate on it!",
+        "early": "Kohuke is a favorite snack in Estonia. It is soft, sweet cheese covered in chocolate!",
+        "growing": "Kohuke is a favorite Estonian snack. It is a sweet little bar of soft cheese covered in chocolate. Kids grab it from the fridge!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Some people in Tallinn say their city invented marzipan, a sweet almond candy, hundreds of years ago in an old pharmacy.",
+      "levels": {
+        "starter": "Some say Tallinn made the first marzipan! It is a sweet almond candy.",
+        "early": "Some people in Tallinn say their city invented marzipan. It is a sweet almond candy!",
+        "growing": "Marzipan is a sweet almond candy. Some people in Tallinn say it was invented in their city's old pharmacy. They say it happened hundreds of years ago!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The Estonian language is a close cousin of Finnish, but it is very different from the languages spoken in most of Europe.",
+      "levels": {
+        "starter": "Estonian and Finnish are close cousins! Most of Europe talks very differently.",
+        "early": "Estonian is a close cousin of Finnish. But it is not like most languages in Europe!",
+        "growing": "The Estonian language is a close cousin of Finnish. But it is very different from the languages spoken in most of Europe."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Estonian has words with lots of vowels in a row. The word for the edge of the ice has four letter a's with dots, one right after another!",
+      "levels": {
+        "starter": "Estonian words can have lots of vowels. One has four a's with dots!",
+        "early": "Estonian has words with many vowels in a row. The word for ice edge has four a's together!",
+        "growing": "Estonian has words with lots of vowels together. The word for the edge of the ice has four dotted a's in a row!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every five years, tens of thousands of Estonians gather on a huge stage in Tallinn to sing together at a giant song festival.",
+      "levels": {
+        "starter": "Lots of Estonians sing together! They meet on a huge stage.",
+        "early": "Every five years, Estonians gather in Tallinn to sing. Tens of thousands sing together on a huge stage!",
+        "growing": "Every five years, tens of thousands of Estonians gather in Tallinn for a song festival. They all sing together on a huge stage!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Estonians invented a sport called kiiking, where a person stands on a giant swing and pumps until they swing all the way over the top!",
+      "levels": {
+        "starter": "Kiiking is a sport from Estonia. Your swing goes over the top!",
+        "early": "Estonians invented a sport called kiiking. You stand on a giant swing. Then you swing all the way over the top!",
+        "growing": "Estonians invented a sport called kiiking. A person stands on a giant swing and pumps. Then they swing all the way over the top!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Saunas are a big part of life in Estonia, and families sit in the hot steam and then cool off in a lake or even in snow.",
+      "levels": {
+        "starter": "Families in Estonia sit in hot saunas. Then they cool off in snow!",
+        "early": "In Estonia, families sit in hot saunas. Then they cool off in a lake or even snow!",
+        "growing": "Saunas are a big part of life in Estonia. Families sit in the hot steam. Then they cool off in a lake or even in snow!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Estonia do not belong to a religion, but there are beautiful old Lutheran and Orthodox churches in towns across the country.",
+      "levels": {
+        "starter": "Many Estonians have no religion. Lots of towns have an old church!",
+        "early": "Many people in Estonia do not belong to a religion. But there are beautiful old churches in many towns!",
+        "growing": "Many people in Estonia do not belong to a religion. Still, beautiful old Lutheran and Orthodox churches stand in towns across the country."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Only about 1.3 million people live in Estonia, which is fewer than the number of people in many single big cities around the world.",
+      "levels": {
+        "starter": "Not many people live in Estonia. Many big cities have more!",
+        "early": "Only about 1.3 million people live in Estonia. Many big cities have more people than that!",
+        "growing": "Only about 1.3 million people live in Estonia. That is fewer than in many big cities around the world!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Hundreds of years ago, Tallinn was a busy trading port where ships brought furs, wax, and salt to merchants from across Europe.",
+      "levels": {
+        "starter": "Long ago, ships came to Tallinn. They brought furs and salt!",
+        "early": "Hundreds of years ago, Tallinn was a busy port. Ships brought furs, wax, and salt to trade!",
+        "growing": "Hundreds of years ago, Tallinn was a busy trading port. Ships brought furs, wax, and salt to merchants from across Europe."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Estonians sang their way to freedom. A long time ago huge crowds gathered to sing patriotic songs, and people call it the Singing Revolution.",
+      "levels": {
+        "starter": "Estonians sang their way to freedom! Big crowds sang songs.",
+        "early": "Estonians sang their way to freedom! Long ago, huge crowds gathered to sing. People call it the Singing Revolution.",
+        "growing": "Estonians sang their way to freedom. A long time ago, huge crowds gathered to sing patriotic songs. People call it the Singing Revolution."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Estonia's forests are home to brown bears, lynx, wolves, and moose, and there are more bears here than in most of Europe.",
+      "levels": {
+        "starter": "Bears and moose live in Estonia! Most of Europe has fewer bears.",
+        "early": "Brown bears, lynx, wolves, and moose live in Estonia's forests. It has more bears than most of Europe!",
+        "growing": "Estonia's forests are home to brown bears, lynx, wolves, and moose. There are more bears here than in most of Europe!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The barn swallow is Estonia's national bird, and every spring these swift little fliers return to build mud nests under rooftops.",
+      "levels": {
+        "starter": "The barn swallow is Estonia's bird. It makes a nest of mud!",
+        "early": "The barn swallow is the national bird of Estonia. Every spring, swallows come back to build mud nests!",
+        "growing": "Estonia's national bird is the barn swallow. These swift little fliers come back every spring to build mud nests under rooftops!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Estonia was the first country in the world to let people vote in a national election over the internet.",
+      "levels": {
+        "starter": "People in Estonia can vote online! Estonia did it first in the world.",
+        "early": "Estonia was the first country to let people vote online. It was for a national election!",
+        "growing": "Estonia was the first country in the world to let people vote over the internet. It was in a national election!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The video calling program Skype was built by engineers in Estonia, which helped the small country become known for technology.",
+      "levels": {
+        "starter": "Skype was made in Estonia! It is for video calls.",
+        "early": "Engineers in Estonia built Skype for video calls. It helped Estonia become known for technology!",
+        "growing": "Engineers in Estonia built the video calling program Skype. It helped the small country become known for technology."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Midsummer Eve in June, Estonians light big bonfires and stay up almost all night, because the sun barely sets at that time of year.",
+      "levels": {
+        "starter": "On Midsummer Eve, Estonians light big fires! The sun barely sets.",
+        "early": "On Midsummer Eve, Estonians light big bonfires. They stay up almost all night. The sun barely sets!",
+        "growing": "On Midsummer Eve in June, Estonians light big bonfires and stay up almost all night. At that time of year, the sun barely sets!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "At Christmas in Estonia, many children recite a poem or sing a song before Santa will hand over a present.",
+      "levels": {
+        "starter": "Many kids in Estonia sing for Santa! Then they get a gift.",
+        "early": "Many Estonian children say a poem or sing for Santa. Then Santa gives them a present!",
+        "growing": "At Christmas in Estonia, many children recite a poem or sing a song for Santa. Only then will he hand over a present!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Estonia's parliament meets in a pink castle on a hill in Tallinn, which might be the prettiest government building you will ever see.",
+      "levels": {
+        "starter": "Estonia's leaders meet in a pink castle! It sits on a hill.",
+        "early": "Estonia's parliament meets in a pink castle in Tallinn. It sits on a hill!",
+        "growing": "Estonia's parliament meets in a pink castle on a hill in Tallinn. It might be the prettiest government building you will ever see!"
+      }
+    }
   ]
 }

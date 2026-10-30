@@ -26,7 +26,8 @@ make a child say "whoa!" or "I want to go there!"
 ```
 
 - `id`, `name`, `level`, and `parentId` must match `GlobeTime/Resources/Geo/catalog.json` exactly.
-- `facts` must contain exactly 25 objects, each with only `topic` and `text`.
+- `facts` must contain exactly 25 objects, each with `topic`, `text`, and `levels` (the three easier
+  reading-level versions of `text`; see `docs/READING_LEVELS_GUIDE.md`).
 
 ## Topics
 

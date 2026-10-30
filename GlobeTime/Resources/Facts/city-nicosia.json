@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-cyp",
   "facts": [
-    { "topic": "geography", "text": "Nicosia is the capital of Cyprus, an island in the eastern Mediterranean Sea. It is the only big city on the island that is not on the coast, sitting instead on a wide, flat plain in the middle." },
-    { "topic": "geography", "text": "From Nicosia you can see two mountain ranges. The long, jagged Kyrenia Mountains rise to the north, and the taller Troodos Mountains sit to the southwest." },
-    { "topic": "government", "text": "Nicosia is the only capital city in the world that is divided in two. A line with checkpoints runs through the middle, with Greek-speaking Cypriots living mostly on one side and Turkish-speaking Cypriots on the other." },
-    { "topic": "language", "text": "People in Nicosia speak Greek and Turkish, the two official languages of Cyprus, and most people also speak English very well. In Greek the city is called Lefkosia, and in Turkish it is Lefkosha." },
-    { "topic": "population", "text": "About 300,000 people live in Nicosia and the neighborhoods around it, making it the biggest city in Cyprus." },
-    { "topic": "landmarks", "text": "Old Nicosia is wrapped in giant stone walls built about 450 years ago by the Venetians. From above, the walls form a circle with eleven pointed bastions, so the old city looks like a snowflake or a star." },
-    { "topic": "landmarks", "text": "Three gates lead into the old walled city of Nicosia. The biggest, the Famagusta Gate, has a long arched stone tunnel that is now used for concerts and art shows." },
-    { "topic": "landmarks", "text": "The Selimiye Mosque in Nicosia started life about 800 years ago as a tall Gothic cathedral. Later, two slender minarets were added, so it looks like a European church and a mosque at the same time." },
-    { "topic": "religion", "text": "Most Greek Cypriots in Nicosia are Orthodox Christians, and most Turkish Cypriots are Muslim. Church bells and the call to prayer can both be heard across the old city." },
-    { "topic": "history", "text": "Nicosia has been the capital of Cyprus for about 1,000 years. Before that, an ancient town called Ledra stood here, and one of the city's main shopping streets is still named Ledra Street." },
-    { "topic": "landmarks", "text": "The Buyuk Han in Nicosia is an old inn built more than 400 years ago for traveling merchants and their camels. Its courtyard is now full of little craft shops and cafes." },
-    { "topic": "history", "text": "The Cyprus Museum in Nicosia holds treasures found all over the island, including about 2,000 small clay statues more than 2,500 years old, discovered standing together around an ancient altar." },
-    { "topic": "food", "text": "Halloumi is the famous cheese of Cyprus. In Nicosia, it is grilled until golden and squeaks a little between your teeth when you bite it." },
-    { "topic": "food", "text": "A favorite treat in Nicosia is loukoumades, little balls of fried dough soaked in honey syrup and sprinkled with cinnamon." },
-    { "topic": "people", "text": "In Nicosia, children call their grandmother yiayia and their grandfather pappous in Greek, or nene and dede in Turkish, and grandparents are at the heart of every family celebration." },
-    { "topic": "culture", "text": "In Nicosia's old coffee shops, called kafeneia, friends sip tiny cups of thick Cypriot coffee and play fast games of tavli, which is like backgammon." },
-    { "topic": "science", "text": "Cyprus gets more than 300 days of sunshine a year, and on nearly every rooftop in Nicosia you can see a solar water heater, a tank that uses the sun's rays to make hot water for baths and showers." },
-    { "topic": "science", "text": "The island of Cyprus was so rich in copper in ancient times that the metal may have gotten its name from the island. Ancient Cypriots dug the shiny metal from mines and traded it across the sea." },
-    { "topic": "animals", "text": "Cats are everywhere in Nicosia, dozing on warm stone walls and in sunny doorways. Legend says cats were first brought to Cyprus more than 1,500 years ago to chase away snakes." },
-    { "topic": "animals", "text": "The Cyprus mouflon, a wild sheep with big curling horns, lives in the mountains about an hour's drive from Nicosia and is the national animal of Cyprus." },
-    { "topic": "sports", "text": "Soccer is the most popular sport in Nicosia, and the city's teams play in the GSP Stadium, the biggest stadium in Cyprus." },
-    { "topic": "music", "text": "At weddings and festivals in Nicosia, musicians play the violin and the laouto, a long-necked lute, while everyone joins hands and dances in a circle." },
-    { "topic": "holidays", "text": "Easter is the biggest holiday for Greek Cypriots in Nicosia. Families bake flaounes, cheesy pastries with raisins, and at midnight on Easter Eve, everyone lights candles outside church." },
-    { "topic": "holidays", "text": "Turkish Cypriot families in Nicosia celebrate Bayram, the holiday that ends the fasting month of Ramadan, by visiting relatives, giving children sweets and coins, and sharing big meals." },
-    { "topic": "fun", "text": "From Nicosia, it takes about an hour to drive to the ski slopes on Mount Olympus in winter, or less than an hour to reach a sandy beach." }
+    {
+      "topic": "geography",
+      "text": "Nicosia is the capital of Cyprus, an island in the eastern Mediterranean Sea. It is the only big city on the island that is not on the coast, sitting instead on a wide, flat plain in the middle.",
+      "levels": {
+        "starter": "Nicosia is the capital of Cyprus. It is not by the sea!",
+        "early": "Nicosia is the capital of Cyprus, an island. No other big city there is away from the coast!",
+        "growing": "Nicosia is the capital of Cyprus, an island in the Mediterranean. It is the island's only big city away from the coast. It sits on a wide, flat plain in the middle!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "From Nicosia you can see two mountain ranges. The long, jagged Kyrenia Mountains rise to the north, and the taller Troodos Mountains sit to the southwest.",
+      "levels": {
+        "starter": "You can see mountains from Nicosia! There are two big ranges.",
+        "early": "From Nicosia, you can see two mountain ranges. The Kyrenia Mountains are to the north!",
+        "growing": "From Nicosia, you can see two mountain ranges. The long, jagged Kyrenia Mountains rise to the north. The taller Troodos Mountains sit to the southwest."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Nicosia is the only capital city in the world that is divided in two. A line with checkpoints runs through the middle, with Greek-speaking Cypriots living mostly on one side and Turkish-speaking Cypriots on the other.",
+      "levels": {
+        "starter": "Nicosia is split in two! No other capital is like that.",
+        "early": "Nicosia is split in two. No other capital in the world is! A line with checkpoints runs through the middle.",
+        "growing": "Nicosia is the only capital in the world that is divided in two. A line with checkpoints runs through it. Greek-speaking Cypriots live mostly on one side, Turkish-speaking ones on the other."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Nicosia speak Greek and Turkish, the two official languages of Cyprus, and most people also speak English very well. In Greek the city is called Lefkosia, and in Turkish it is Lefkosha.",
+      "levels": {
+        "starter": "People in Nicosia speak Greek and Turkish. Many speak English too!",
+        "early": "People in Nicosia speak Greek and Turkish. In Greek, the city is called Lefkosia!",
+        "growing": "Greek and Turkish are the two official languages of Cyprus. Most people in Nicosia also speak English very well. In Greek the city is Lefkosia, and in Turkish it is Lefkosha."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 300,000 people live in Nicosia and the neighborhoods around it, making it the biggest city in Cyprus.",
+      "levels": {
+        "starter": "Nicosia is the biggest city in Cyprus! Lots of people live there.",
+        "early": "About 300,000 people live in and around Nicosia. It is the biggest city in Cyprus!",
+        "growing": "About 300,000 people live in Nicosia and the neighborhoods around it. That makes it the biggest city in Cyprus!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Old Nicosia is wrapped in giant stone walls built about 450 years ago by the Venetians. From above, the walls form a circle with eleven pointed bastions, so the old city looks like a snowflake or a star.",
+      "levels": {
+        "starter": "Old Nicosia has big stone walls. From above, they look like a star!",
+        "early": "Giant stone walls wrap around old Nicosia. From above, they look like a snowflake or a star!",
+        "growing": "Venetians built giant stone walls around old Nicosia about 450 years ago. From above, the walls form a circle with eleven pointed bastions. So the old city looks like a star!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Three gates lead into the old walled city of Nicosia. The biggest, the Famagusta Gate, has a long arched stone tunnel that is now used for concerts and art shows.",
+      "levels": {
+        "starter": "Old Nicosia has three gates. One has a long stone tunnel!",
+        "early": "Three gates lead into old Nicosia. The biggest gate has a long stone tunnel! Now it holds concerts and art shows.",
+        "growing": "Three gates lead into the old walled city of Nicosia. The biggest is the Famagusta Gate, with a long arched stone tunnel. It is now used for concerts and art shows!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Selimiye Mosque in Nicosia started life about 800 years ago as a tall Gothic cathedral. Later, two slender minarets were added, so it looks like a European church and a mosque at the same time.",
+      "levels": {
+        "starter": "The Selimiye Mosque was once a church. It looks like both!",
+        "early": "The Selimiye Mosque in Nicosia started as a cathedral. Now it looks like a church and a mosque!",
+        "growing": "The Selimiye Mosque in Nicosia began about 800 years ago as a tall Gothic cathedral. Later, two slender minarets were added. It looks like a European church and a mosque at once!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most Greek Cypriots in Nicosia are Orthodox Christians, and most Turkish Cypriots are Muslim. Church bells and the call to prayer can both be heard across the old city.",
+      "levels": {
+        "starter": "In Nicosia, you can hear church bells. You hear the call to prayer too!",
+        "early": "Nicosia has Christians and Muslims. You can hear church bells and the call to prayer!",
+        "growing": "Most Greek Cypriots in Nicosia are Orthodox Christians, and most Turkish Cypriots are Muslim. Across the old city, you can hear both church bells and the call to prayer!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Nicosia has been the capital of Cyprus for about 1,000 years. Before that, an ancient town called Ledra stood here, and one of the city's main shopping streets is still named Ledra Street.",
+      "levels": {
+        "starter": "Nicosia has been the capital for ages! Ledra Street has an old name.",
+        "early": "Nicosia has been the capital for about 1,000 years. Before that, an old town called Ledra stood here!",
+        "growing": "Nicosia has been the capital of Cyprus for about 1,000 years. Before that, an ancient town called Ledra stood here. A main shopping street is still named Ledra Street!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Buyuk Han in Nicosia is an old inn built more than 400 years ago for traveling merchants and their camels. Its courtyard is now full of little craft shops and cafes.",
+      "levels": {
+        "starter": "The Buyuk Han is an old inn. Camels once stayed there!",
+        "early": "The Buyuk Han is an inn over 400 years old. It was built for traders and their camels!",
+        "growing": "The Buyuk Han in Nicosia is an inn built more than 400 years ago. It was made for traveling merchants and their camels. Now its courtyard has craft shops and cafes!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The Cyprus Museum in Nicosia holds treasures found all over the island, including about 2,000 small clay statues more than 2,500 years old, discovered standing together around an ancient altar.",
+      "levels": {
+        "starter": "A museum in Nicosia has old treasures! It has lots of tiny clay statues.",
+        "early": "The Cyprus Museum holds about 2,000 small clay statues. They are more than 2,500 years old!",
+        "growing": "The Cyprus Museum in Nicosia holds treasures from across the island. They include about 2,000 small clay statues over 2,500 years old. They were found standing together around an ancient altar!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Halloumi is the famous cheese of Cyprus. In Nicosia, it is grilled until golden and squeaks a little between your teeth when you bite it.",
+      "levels": {
+        "starter": "Halloumi is a cheese from Cyprus. It squeaks when you bite it!",
+        "early": "Halloumi is the famous cheese of Cyprus. In Nicosia, it is grilled until golden. It squeaks when you bite it!",
+        "growing": "Halloumi is the famous cheese of Cyprus. In Nicosia, people grill it until it turns golden. When you bite it, it squeaks a little between your teeth!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite treat in Nicosia is loukoumades, little balls of fried dough soaked in honey syrup and sprinkled with cinnamon.",
+      "levels": {
+        "starter": "Loukoumades are little balls of fried dough. They are soaked in honey!",
+        "early": "Loukoumades are a favorite treat in Nicosia. They are fried dough balls soaked in honey syrup!",
+        "growing": "A favorite treat in Nicosia is loukoumades. These little balls of fried dough are soaked in honey syrup. Then they are sprinkled with cinnamon!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "In Nicosia, children call their grandmother yiayia and their grandfather pappous in Greek, or nene and dede in Turkish, and grandparents are at the heart of every family celebration.",
+      "levels": {
+        "starter": "In Greek, grandma is yiayia! In Turkish, she is nene.",
+        "early": "In Nicosia, kids call grandma yiayia in Greek. In Turkish, they call her nene!",
+        "growing": "In Nicosia, children call their grandmother yiayia and their grandfather pappous in Greek. In Turkish, they say nene and dede. Grandparents are at the heart of every family celebration!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Nicosia's old coffee shops, called kafeneia, friends sip tiny cups of thick Cypriot coffee and play fast games of tavli, which is like backgammon.",
+      "levels": {
+        "starter": "Friends sip tiny cups of coffee. They play fast board games!",
+        "early": "Friends meet in Nicosia's old coffee shops. They sip tiny cups of coffee and play tavli!",
+        "growing": "In Nicosia's old coffee shops, called kafeneia, friends sip tiny cups of thick Cypriot coffee. They also play fast games of tavli, which is like backgammon!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Cyprus gets more than 300 days of sunshine a year, and on nearly every rooftop in Nicosia you can see a solar water heater, a tank that uses the sun's rays to make hot water for baths and showers.",
+      "levels": {
+        "starter": "Cyprus is sunny most days! The sun warms bath water in Nicosia.",
+        "early": "Cyprus gets more than 300 sunny days a year. Nearly every roof in Nicosia heats water with the sun!",
+        "growing": "Cyprus gets more than 300 days of sunshine a year. On nearly every rooftop in Nicosia is a solar water heater. It uses the sun's rays to make hot water for baths!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The island of Cyprus was so rich in copper in ancient times that the metal may have gotten its name from the island. Ancient Cypriots dug the shiny metal from mines and traded it across the sea.",
+      "levels": {
+        "starter": "Cyprus had lots of copper long ago. Copper may be named for it!",
+        "early": "Long ago, Cyprus had lots of copper. The metal's name may have come from the island!",
+        "growing": "In ancient times, Cyprus was very rich in copper. The metal may even have gotten its name from the island! Ancient Cypriots dug it from mines and traded it across the sea."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Cats are everywhere in Nicosia, dozing on warm stone walls and in sunny doorways. Legend says cats were first brought to Cyprus more than 1,500 years ago to chase away snakes.",
+      "levels": {
+        "starter": "Cats are everywhere in Nicosia! They nap in the sun.",
+        "early": "Cats nap on warm walls all over Nicosia. A legend says cats came to Cyprus to chase snakes!",
+        "growing": "Cats are everywhere in Nicosia, dozing on warm stone walls and in sunny doorways. Legend says cats first came to Cyprus over 1,500 years ago. They were brought to chase away snakes!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Cyprus mouflon, a wild sheep with big curling horns, lives in the mountains about an hour's drive from Nicosia and is the national animal of Cyprus.",
+      "levels": {
+        "starter": "The mouflon is a wild sheep. It has big curly horns!",
+        "early": "The mouflon is a wild sheep with big curling horns. It is the national animal of Cyprus!",
+        "growing": "The Cyprus mouflon is a wild sheep with big curling horns. It lives in the mountains, about an hour's drive from Nicosia. It is the national animal of Cyprus!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the most popular sport in Nicosia, and the city's teams play in the GSP Stadium, the biggest stadium in Cyprus.",
+      "levels": {
+        "starter": "Soccer is big in Nicosia! Teams play in a huge stadium.",
+        "early": "Soccer is the most popular sport in Nicosia. Its teams play in the biggest stadium in Cyprus!",
+        "growing": "Soccer is the most popular sport in Nicosia. The city's teams play in the GSP Stadium. It is the biggest stadium in all of Cyprus!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "At weddings and festivals in Nicosia, musicians play the violin and the laouto, a long-necked lute, while everyone joins hands and dances in a circle.",
+      "levels": {
+        "starter": "At weddings, people dance in a circle! They hold hands.",
+        "early": "At weddings in Nicosia, musicians play the violin. Everyone joins hands and dances in a circle!",
+        "growing": "At weddings and festivals in Nicosia, musicians play the violin and the laouto. The laouto is a long-necked lute. Everyone joins hands and dances in a circle!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Easter is the biggest holiday for Greek Cypriots in Nicosia. Families bake flaounes, cheesy pastries with raisins, and at midnight on Easter Eve, everyone lights candles outside church.",
+      "levels": {
+        "starter": "Easter is a big holiday in Nicosia. People light candles at midnight!",
+        "early": "Easter is the biggest holiday for Greek Cypriots in Nicosia. Families bake cheesy pastries with raisins!",
+        "growing": "For Greek Cypriots in Nicosia, Easter is the biggest holiday. Families bake flaounes, cheesy pastries with raisins. At midnight on Easter Eve, everyone lights candles outside church!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Turkish Cypriot families in Nicosia celebrate Bayram, the holiday that ends the fasting month of Ramadan, by visiting relatives, giving children sweets and coins, and sharing big meals.",
+      "levels": {
+        "starter": "At Bayram, kids get sweets and coins! Families share big meals.",
+        "early": "Turkish Cypriot families in Nicosia celebrate Bayram. Kids get sweets and coins, and families share big meals!",
+        "growing": "In Nicosia, Turkish Cypriot families celebrate Bayram. This holiday ends the fasting month of Ramadan. Families visit relatives, share big meals, and give children sweets and coins!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "From Nicosia, it takes about an hour to drive to the ski slopes on Mount Olympus in winter, or less than an hour to reach a sandy beach.",
+      "levels": {
+        "starter": "From Nicosia, you can go skiing! You can go to the beach too.",
+        "early": "Ski slopes are about an hour from Nicosia. A sandy beach is even closer!",
+        "growing": "In winter, the ski slopes on Mount Olympus are about an hour's drive from Nicosia. A sandy beach is less than an hour away!"
+      }
+    }
   ]
 }

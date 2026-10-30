@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-ak",
   "facts": [
-    { "topic": "geography", "text": "Anchorage sits on the southern coast of Alaska beside a long arm of the sea called Cook Inlet, with the snowy Chugach Mountains rising right behind the city." },
-    { "topic": "geography", "text": "The city of Anchorage covers so much land that it is bigger than the whole state of Rhode Island, and most of that land is wild mountains and forest." },
-    { "topic": "geography", "text": "On a clear day, people in Anchorage can see Denali, the tallest mountain in North America, even though it is about 130 miles away." },
-    { "topic": "population", "text": "Almost 300,000 people live in Anchorage, which is about 4 out of every 10 people in all of Alaska." },
-    { "topic": "government", "text": "Anchorage is the biggest city in Alaska, but it is not the capital. The capital is Juneau, a smaller town far to the south that you cannot even reach by road." },
-    { "topic": "landmarks", "text": "Lake Hood in Anchorage is the busiest floatplane base in the world, with hundreds of small planes taking off and landing on the water every summer day." },
-    { "topic": "landmarks", "text": "The Tony Knowles Coastal Trail winds 11 miles along the shore of Anchorage, and bikers and walkers often have to share the path with moose." },
-    { "topic": "landmarks", "text": "At the Alaska Native Heritage Center in Anchorage, visitors walk among traditional homes of Alaska's Native peoples and watch dancers in fur and beaded clothing." },
-    { "topic": "language", "text": "The land around Anchorage is the home of the Dena'ina people, and their language gives names to many creeks, mountains, and places in the area." },
-    { "topic": "language", "text": "Anchorage is one of the most diverse cities in America, and students in its schools speak more than 100 different languages at home." },
-    { "topic": "food", "text": "In summer, people in downtown Anchorage catch big salmon right in Ship Creek, just a few blocks from office buildings and hotels." },
-    { "topic": "food", "text": "Street carts in Anchorage sell reindeer sausage hot dogs topped with grilled onions, a favorite snack for locals and visitors alike." },
-    { "topic": "food", "text": "Kids in Anchorage pick wild blueberries on the mountainsides in late summer, and families bake them into muffins and pancakes." },
-    { "topic": "religion", "text": "In Eklutna, on the edge of Anchorage, an old Russian Orthodox church stands beside dozens of brightly painted little spirit houses that honor Dena'ina ancestors." },
-    { "topic": "religion", "text": "Anchorage has churches of many kinds, and Russian Orthodox churches with their rounded onion domes remind people that Alaska once belonged to Russia." },
-    { "topic": "culture", "text": "Every winter Anchorage throws a festival called Fur Rondy, with snow sculptures, sled dog races, and even a Running of the Reindeer down the main street." },
-    { "topic": "culture", "text": "In late June, the sun shines in Anchorage for more than 19 hours a day, and kids play outside at ten o'clock at night in broad daylight." },
-    { "topic": "history", "text": "In 1778 the English explorer Captain James Cook sailed into the waters by Anchorage looking for a shortcut across North America, but he had to turn his ship around." },
-    { "topic": "history", "text": "Anchorage began in 1915 as a tent city for workers building the Alaska Railroad, and the railroad still runs through downtown." },
-    { "topic": "animals", "text": "More than a thousand moose live in Anchorage, and they wander through yards, cross busy streets, and nibble on gardens as if they own the place." },
-    { "topic": "animals", "text": "White beluga whales swim in the waters beside Anchorage, and people watch for them from a lookout called Beluga Point along the highway." },
-    { "topic": "sports", "text": "The famous Iditarod sled dog race begins each March with a ceremonial start in downtown Anchorage, where teams of eager huskies dash down snowy streets." },
-    { "topic": "science", "text": "Anchorage sits almost halfway between Asia and the eastern United States by air, so giant cargo planes stop there to refuel, making its airport one of the busiest for cargo in the world." },
-    { "topic": "science", "text": "Turnagain Arm near Anchorage has one of the biggest tides in the world, and sometimes the incoming tide rushes in as a single wave called a bore tide that surfers ride." },
-    { "topic": "fun", "text": "On winter nights, the northern lights sometimes ripple green and pink across the sky over Anchorage." }
+    {
+      "topic": "geography",
+      "text": "Anchorage sits on the southern coast of Alaska beside a long arm of the sea called Cook Inlet, with the snowy Chugach Mountains rising right behind the city.",
+      "levels": {
+        "starter": "Anchorage is by the sea. Snowy mountains rise behind it!",
+        "early": "Anchorage is on the south coast of Alaska. Snowy mountains rise right behind the city!",
+        "growing": "Anchorage sits on the southern coast of Alaska beside Cook Inlet. Cook Inlet is a long arm of the sea. The snowy Chugach Mountains rise right behind the city."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The city of Anchorage covers so much land that it is bigger than the whole state of Rhode Island, and most of that land is wild mountains and forest.",
+      "levels": {
+        "starter": "Anchorage is a very big city. It has lots of wild land!",
+        "early": "Anchorage is bigger than the whole state of Rhode Island! Most of it is wild mountains and forest.",
+        "growing": "The city of Anchorage is bigger than the whole state of Rhode Island! Most of that land is wild mountains and forest."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "On a clear day, people in Anchorage can see Denali, the tallest mountain in North America, even though it is about 130 miles away.",
+      "levels": {
+        "starter": "From Anchorage, you can see Denali. It is so tall!",
+        "early": "On a clear day, you can see Denali from Anchorage. It is the tallest mountain in North America!",
+        "growing": "From Anchorage on a clear day, you can see Denali. It is the tallest mountain in North America, about 130 miles away!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Almost 300,000 people live in Anchorage, which is about 4 out of every 10 people in all of Alaska.",
+      "levels": {
+        "starter": "Many Alaskans live in Anchorage!",
+        "early": "Almost 300,000 people live in Anchorage. That is about 4 out of 10 Alaskans!",
+        "growing": "Almost 300,000 people live in Anchorage. That is about 4 out of every 10 people in all of Alaska."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Anchorage is the biggest city in Alaska, but it is not the capital. The capital is Juneau, a smaller town far to the south that you cannot even reach by road.",
+      "levels": {
+        "starter": "Anchorage is the biggest city in Alaska. But it is not the capital!",
+        "early": "Anchorage is the biggest city in Alaska. But the capital is Juneau, a smaller town.",
+        "growing": "Anchorage is the biggest city in Alaska, but it is not the capital. The capital is Juneau, a smaller town you cannot even reach by road!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Lake Hood in Anchorage is the busiest floatplane base in the world, with hundreds of small planes taking off and landing on the water every summer day.",
+      "levels": {
+        "starter": "Lots of planes land on the lake. They float!",
+        "early": "Lake Hood in Anchorage is the busiest floatplane base anywhere! Small planes land on the water.",
+        "growing": "Lake Hood in Anchorage is the busiest floatplane base in the world. Hundreds of small planes take off and land on the water every summer day."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Tony Knowles Coastal Trail winds 11 miles along the shore of Anchorage, and bikers and walkers often have to share the path with moose.",
+      "levels": {
+        "starter": "People bike by the sea. Moose use the path too!",
+        "early": "A long trail winds along the shore in Anchorage. Bikers often share it with moose!",
+        "growing": "The Tony Knowles Coastal Trail winds 11 miles along the shore of Anchorage. Bikers and walkers often share the path with moose!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "At the Alaska Native Heritage Center in Anchorage, visitors walk among traditional homes of Alaska's Native peoples and watch dancers in fur and beaded clothing.",
+      "levels": {
+        "starter": "Dancers wear fur and beads. You can see Native homes too!",
+        "early": "The Alaska Native Heritage Center is in Anchorage. You can see Native homes and dancers in fur!",
+        "growing": "At the Alaska Native Heritage Center in Anchorage, visitors walk among traditional Native homes. They watch dancers in fur and beaded clothing."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The land around Anchorage is the home of the Dena'ina people, and their language gives names to many creeks, mountains, and places in the area.",
+      "levels": {
+        "starter": "The Dena'ina people live here. Their words name many places!",
+        "early": "The land around Anchorage is home to the Dena'ina people. Their language names many creeks and mountains!",
+        "growing": "The land around Anchorage is the home of the Dena'ina people. Their language gives names to many creeks, mountains, and places in the area."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Anchorage is one of the most diverse cities in America, and students in its schools speak more than 100 different languages at home.",
+      "levels": {
+        "starter": "Kids in Anchorage speak lots of languages!",
+        "early": "Students in Anchorage speak more than 100 languages at home!",
+        "growing": "Anchorage is one of the most diverse cities in America. Students in its schools speak more than 100 different languages at home."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "In summer, people in downtown Anchorage catch big salmon right in Ship Creek, just a few blocks from office buildings and hotels.",
+      "levels": {
+        "starter": "People catch big fish in the city!",
+        "early": "In summer, people catch big salmon in downtown Anchorage. It is near office buildings!",
+        "growing": "In summer, people in downtown Anchorage catch big salmon right in Ship Creek. It is just a few blocks from office buildings and hotels."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Street carts in Anchorage sell reindeer sausage hot dogs topped with grilled onions, a favorite snack for locals and visitors alike.",
+      "levels": {
+        "starter": "Try a reindeer hot dog here!",
+        "early": "Street carts in Anchorage sell reindeer sausage hot dogs. They come with grilled onions!",
+        "growing": "Street carts in Anchorage sell reindeer sausage hot dogs with grilled onions. Locals and visitors alike love this snack."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Kids in Anchorage pick wild blueberries on the mountainsides in late summer, and families bake them into muffins and pancakes.",
+      "levels": {
+        "starter": "Kids pick blueberries on the hills. Yum!",
+        "early": "Kids in Anchorage pick wild blueberries in late summer. Families bake them into muffins!",
+        "growing": "Kids in Anchorage pick wild blueberries on the mountainsides in late summer. Families bake them into muffins and pancakes."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "In Eklutna, on the edge of Anchorage, an old Russian Orthodox church stands beside dozens of brightly painted little spirit houses that honor Dena'ina ancestors.",
+      "levels": {
+        "starter": "Eklutna has bright little spirit houses. They honor family from long ago.",
+        "early": "In Eklutna, an old church stands by little spirit houses. They are painted bright colors.",
+        "growing": "In Eklutna, an old Russian Orthodox church stands beside dozens of little spirit houses. The brightly painted houses honor Dena'ina ancestors."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Anchorage has churches of many kinds, and Russian Orthodox churches with their rounded onion domes remind people that Alaska once belonged to Russia.",
+      "levels": {
+        "starter": "Some churches here have round domes. They look like onions!",
+        "early": "Anchorage has many kinds of churches. Some have domes shaped like onions!",
+        "growing": "Anchorage has churches of many kinds. Russian Orthodox churches with round onion domes remind people that Alaska once belonged to Russia."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every winter Anchorage throws a festival called Fur Rondy, with snow sculptures, sled dog races, and even a Running of the Reindeer down the main street.",
+      "levels": {
+        "starter": "Fur Rondy is a fun winter party. Reindeer run down the street!",
+        "early": "Every winter, Anchorage has a festival called Fur Rondy. There are snow sculptures and reindeer runs!",
+        "growing": "Every winter, Anchorage throws a festival called Fur Rondy. It has snow sculptures, sled dog races, and even a Running of the Reindeer!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In late June, the sun shines in Anchorage for more than 19 hours a day, and kids play outside at ten o'clock at night in broad daylight.",
+      "levels": {
+        "starter": "In June, it is light at night! Kids play out late.",
+        "early": "In late June, Anchorage gets over 19 hours of sun! Kids play outside at ten at night!",
+        "growing": "In late June, the sun shines in Anchorage for more than 19 hours a day. Kids play outside at ten o'clock at night in daylight!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1778 the English explorer Captain James Cook sailed into the waters by Anchorage looking for a shortcut across North America, but he had to turn his ship around.",
+      "levels": {
+        "starter": "A ship came here long ago. It had to turn back!",
+        "early": "Long ago, Captain James Cook sailed near Anchorage. He wanted a shortcut but had to turn back.",
+        "growing": "In 1778, the explorer Captain James Cook sailed into the waters by Anchorage. He was looking for a shortcut across North America, but he had to turn around."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Anchorage began in 1915 as a tent city for workers building the Alaska Railroad, and the railroad still runs through downtown.",
+      "levels": {
+        "starter": "Anchorage began as a town of tents! Trains still run here.",
+        "early": "Anchorage began as a tent city for railroad workers. The railroad still runs downtown!",
+        "growing": "Anchorage began in 1915 as a tent city for workers building the Alaska Railroad. The railroad still runs through downtown."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "More than a thousand moose live in Anchorage, and they wander through yards, cross busy streets, and nibble on gardens as if they own the place.",
+      "levels": {
+        "starter": "Lots of moose live in Anchorage. They eat from gardens!",
+        "early": "More than a thousand moose live in Anchorage. They wander through yards and nibble gardens!",
+        "growing": "More than a thousand moose live in Anchorage. They wander through yards and cross busy streets. They nibble on gardens as if they own the place!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "White beluga whales swim in the waters beside Anchorage, and people watch for them from a lookout called Beluga Point along the highway.",
+      "levels": {
+        "starter": "White whales swim near Anchorage!",
+        "early": "White beluga whales swim near Anchorage. People watch for them at Beluga Point!",
+        "growing": "White beluga whales swim in the waters beside Anchorage. People watch for them from a lookout called Beluga Point along the highway."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The famous Iditarod sled dog race begins each March with a ceremonial start in downtown Anchorage, where teams of eager huskies dash down snowy streets.",
+      "levels": {
+        "starter": "A big dog sled race starts here. The dogs dash!",
+        "early": "The Iditarod sled dog race starts in Anchorage each March. Huskies dash down snowy streets!",
+        "growing": "The famous Iditarod sled dog race begins each March in downtown Anchorage. Teams of eager huskies dash down the snowy streets."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Anchorage sits almost halfway between Asia and the eastern United States by air, so giant cargo planes stop there to refuel, making its airport one of the busiest for cargo in the world.",
+      "levels": {
+        "starter": "Big planes stop in Anchorage. They fill up on fuel!",
+        "early": "Giant cargo planes stop in Anchorage for fuel. Its airport is one of the busiest for cargo!",
+        "growing": "By air, Anchorage is almost halfway between Asia and the eastern United States. So giant cargo planes stop there to refuel. Its airport is one of the busiest for cargo anywhere!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Turnagain Arm near Anchorage has one of the biggest tides in the world, and sometimes the incoming tide rushes in as a single wave called a bore tide that surfers ride.",
+      "levels": {
+        "starter": "The tide here is very big. Surfers ride it!",
+        "early": "Turnagain Arm has one of the biggest tides on Earth. Sometimes it rushes in as one wave. Surfers ride it!",
+        "growing": "Turnagain Arm near Anchorage has one of the biggest tides in the world. Sometimes the tide rushes in as one wave called a bore tide. Surfers ride it!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "On winter nights, the northern lights sometimes ripple green and pink across the sky over Anchorage.",
+      "levels": {
+        "starter": "The sky can glow green and pink!",
+        "early": "On winter nights, northern lights ripple over Anchorage. They can be green and pink!",
+        "growing": "On winter nights, the northern lights sometimes ripple across the sky over Anchorage. They glow green and pink!"
+      }
+    }
   ]
 }

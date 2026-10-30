@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-oceania",
   "facts": [
-    { "topic": "geography", "text": "Papua New Guinea covers the eastern half of New Guinea, the second biggest island in the world, plus about 600 smaller islands." },
-    { "topic": "geography", "text": "Steep mountains, deep valleys, and thick rainforest cover much of the country. Mount Wilhelm, the highest peak, is about 14,800 feet tall." },
-    { "topic": "geography", "text": "The Sepik River winds for about 700 miles through swamps and forests. Villages along its banks are famous for wood carving." },
-    { "topic": "language", "text": "More than 800 languages are spoken in Papua New Guinea, more than in any other country on Earth." },
-    { "topic": "language", "text": "Tok Pisin, one of the country's official languages, is made from English and local words. Children are pikinini, and thank you is tenkyu." },
-    { "topic": "culture", "text": "In the Highlands, people gather for sing-sings, big festivals where groups wear feathers, shells, and painted faces and dance to drums." },
-    { "topic": "culture", "text": "The Huli people of the Highlands are famous for their fancy wigs made of their own hair and decorated with bright flowers and feathers." },
-    { "topic": "culture", "text": "Along the Sepik River, people build tall spirit houses with soaring pointed roofs and carved wooden posts." },
-    { "topic": "culture", "text": "Pigs are so valued in the Highlands that they are given as gifts at weddings and feasts, and a family's wealth is often counted in pigs." },
-    { "topic": "food", "text": "A favorite feast is a mumu, where meat, sweet potatoes, and greens are cooked on hot stones in a pit in the ground." },
-    { "topic": "food", "text": "Sweet potatoes, called kaukau, are the most important food in the Highlands, and farmers there grow dozens of kinds." },
-    { "topic": "religion", "text": "Most people in Papua New Guinea are Christian, and many also keep traditional beliefs about ancestors and nature spirits." },
-    { "topic": "population", "text": "About 10 million people live in Papua New Guinea, and most of them live in small villages rather than in cities." },
-    { "topic": "population", "text": "Port Moresby, the capital, sits on the southern coast. Few roads connect it to the rest of the country, so people often fly between towns." },
-    { "topic": "animals", "text": "Papua New Guinea is home to dozens of kinds of birds of paradise, with feathers in brilliant colors and fancy dances to show them off." },
-    { "topic": "animals", "text": "Tree kangaroos live in the rainforests, climbing trunks with strong arms and hopping along the branches." },
-    { "topic": "animals", "text": "The Queen Alexandra's birdwing, the largest butterfly in the world, lives only in Papua New Guinea. Its wings can stretch almost a foot wide." },
-    { "topic": "landmarks", "text": "The Parliament House in Port Moresby is shaped like a traditional spirit house, with a giant decorated front covered in colorful designs." },
-    { "topic": "geography", "text": "The town of Rabaul sits beside a harbor ringed by volcanoes. One of them, Tavurvur, sometimes puffs out smoke and ash." },
-    { "topic": "science", "text": "The coral reefs of Papua New Guinea are part of the Coral Triangle, where more kinds of fish and coral live than almost anywhere else in the oceans." },
-    { "topic": "history", "text": "People have lived on New Guinea for more than 40,000 years. Farmers in the Kuk valley were growing crops about 7,000 years ago, among the first in the world." },
-    { "topic": "sports", "text": "Rugby league is the most popular sport in Papua New Guinea. It is the only country where rugby league is the national sport." },
-    { "topic": "music", "text": "Kundu drums, shaped like hourglasses with lizard skin stretched over the top, keep the beat at dances and ceremonies." },
-    { "topic": "fun", "text": "The flag of Papua New Guinea shows a golden bird of paradise and the stars of the Southern Cross. It was designed by a 15-year-old schoolgirl!" },
-    { "topic": "holidays", "text": "Independence Day on September 16 is celebrated with sing-sings, parades, and flags waving in every town." }
+    {
+      "topic": "geography",
+      "text": "Papua New Guinea covers the eastern half of New Guinea, the second biggest island in the world, plus about 600 smaller islands.",
+      "levels": {
+        "starter": "Papua New Guinea shares a huge island! It has many small islands too.",
+        "early": "Papua New Guinea covers the east half of New Guinea. That is the second biggest island in the world!",
+        "growing": "Papua New Guinea covers the eastern half of New Guinea. New Guinea is the second biggest island in the world! The country also has about 600 smaller islands."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Steep mountains, deep valleys, and thick rainforest cover much of the country. Mount Wilhelm, the highest peak, is about 14,800 feet tall.",
+      "levels": {
+        "starter": "Papua New Guinea has steep mountains! It has thick forests too.",
+        "early": "Papua New Guinea has steep mountains and thick rainforest. Mount Wilhelm is the highest peak!",
+        "growing": "Much of Papua New Guinea is covered in steep mountains, deep valleys, and thick rainforest. Its highest peak, Mount Wilhelm, is about 14,800 feet tall."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Sepik River winds for about 700 miles through swamps and forests. Villages along its banks are famous for wood carving.",
+      "levels": {
+        "starter": "The Sepik River winds a long way! People by it carve wood.",
+        "early": "The Sepik River winds for about 700 miles. Villages along it are famous for wood carving!",
+        "growing": "The Sepik River winds for about 700 miles through swamps and forests. The villages along its banks are famous for wood carving."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "More than 800 languages are spoken in Papua New Guinea, more than in any other country on Earth.",
+      "levels": {
+        "starter": "Papua New Guinea has so many languages! No country has more.",
+        "early": "More than 800 languages are spoken in Papua New Guinea. No other country on Earth has more!",
+        "growing": "People in Papua New Guinea speak more than 800 languages. That is more than in any other country on Earth!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Tok Pisin, one of the country's official languages, is made from English and local words. Children are pikinini, and thank you is tenkyu.",
+      "levels": {
+        "starter": "In Tok Pisin, thank you is tenkyu! Kids are pikinini.",
+        "early": "Tok Pisin mixes English and local words. Children are pikinini, and thank you is tenkyu!",
+        "growing": "Tok Pisin is one of the country's official languages. It is made from English and local words. Children are pikinini, and thank you is tenkyu!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In the Highlands, people gather for sing-sings, big festivals where groups wear feathers, shells, and painted faces and dance to drums.",
+      "levels": {
+        "starter": "In the Highlands, people dance at sing-sings! They wear face paint.",
+        "early": "In the Highlands, people gather for big festivals called sing-sings. They dance to drums in feathers and shells!",
+        "growing": "In the Highlands, people gather for big festivals called sing-sings. Groups wear feathers, shells, and painted faces, and they dance to drums!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Huli people of the Highlands are famous for their fancy wigs made of their own hair and decorated with bright flowers and feathers.",
+      "levels": {
+        "starter": "The Huli people make fancy wigs! They use their own hair.",
+        "early": "The Huli people are famous for fancy wigs. The wigs are made of their own hair!",
+        "growing": "The Huli people of the Highlands are famous for their fancy wigs. They make them from their own hair, decorated with bright flowers and feathers!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Along the Sepik River, people build tall spirit houses with soaring pointed roofs and carved wooden posts.",
+      "levels": {
+        "starter": "Sepik River people build tall spirit houses! Their roofs are tall and pointed.",
+        "early": "Along the Sepik River, people build tall spirit houses. They have soaring pointed roofs!",
+        "growing": "Along the Sepik River, people build tall spirit houses. These have soaring pointed roofs and carved wooden posts."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Pigs are so valued in the Highlands that they are given as gifts at weddings and feasts, and a family's wealth is often counted in pigs.",
+      "levels": {
+        "starter": "Pigs are very special in the Highlands! People give them as gifts.",
+        "early": "Pigs are given as gifts at weddings and feasts. Highland families often count their wealth in pigs!",
+        "growing": "Pigs are highly valued in the Highlands. They are given as gifts at weddings and feasts. A family's wealth is often counted in pigs!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite feast is a mumu, where meat, sweet potatoes, and greens are cooked on hot stones in a pit in the ground.",
+      "levels": {
+        "starter": "A mumu feast cooks in the ground! Hot stones cook the food.",
+        "early": "A mumu is a favorite feast. Meat and sweet potatoes cook on hot stones underground!",
+        "growing": "A favorite feast is a mumu. Meat, sweet potatoes, and greens cook on hot stones in a pit underground!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Sweet potatoes, called kaukau, are the most important food in the Highlands, and farmers there grow dozens of kinds.",
+      "levels": {
+        "starter": "Sweet potatoes are called kaukau! Farmers grow lots of kinds.",
+        "early": "In the Highlands, sweet potatoes are called kaukau. They are the most important food there!",
+        "growing": "Sweet potatoes, called kaukau, are the most important food in the Highlands. Farmers there grow dozens of different kinds!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Papua New Guinea are Christian, and many also keep traditional beliefs about ancestors and nature spirits.",
+      "levels": {
+        "starter": "In Papua New Guinea, most are Christian. Many also keep old beliefs.",
+        "early": "Most people in Papua New Guinea are Christian. Many also keep old beliefs about ancestors and nature spirits.",
+        "growing": "Most people in Papua New Guinea are Christian. Many also keep traditional beliefs about ancestors and nature spirits."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 10 million people live in Papua New Guinea, and most of them live in small villages rather than in cities.",
+      "levels": {
+        "starter": "Papua New Guinea has lots of people! Most people live in small villages.",
+        "early": "About 10 million people live in Papua New Guinea. Most live in small villages, not cities!",
+        "growing": "About 10 million people live in Papua New Guinea. Most of them live in small villages instead of cities."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Port Moresby, the capital, sits on the southern coast. Few roads connect it to the rest of the country, so people often fly between towns.",
+      "levels": {
+        "starter": "Port Moresby is the capital. Few roads go there. People often fly!",
+        "early": "Port Moresby, the capital, sits on the southern coast. Few roads lead there, so people often fly!",
+        "growing": "Port Moresby, the capital, sits on the southern coast. Few roads connect it to the rest of the country. People often fly between towns instead!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Papua New Guinea is home to dozens of kinds of birds of paradise, with feathers in brilliant colors and fancy dances to show them off.",
+      "levels": {
+        "starter": "Papua New Guinea has birds of paradise! They dance to show off.",
+        "early": "Papua New Guinea has many kinds of birds of paradise. They do fancy dances to show off their bright feathers!",
+        "growing": "Papua New Guinea is home to dozens of kinds of birds of paradise. Their feathers come in brilliant colors, and they do fancy dances to show them off!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Tree kangaroos live in the rainforests, climbing trunks with strong arms and hopping along the branches.",
+      "levels": {
+        "starter": "Some kangaroos live in trees! They climb and hop up high.",
+        "early": "Tree kangaroos live in the rainforests. They climb with strong arms and hop along branches!",
+        "growing": "Tree kangaroos live in the rainforests of Papua New Guinea. They climb trunks with their strong arms and hop along the branches!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Queen Alexandra's birdwing, the largest butterfly in the world, lives only in Papua New Guinea. Its wings can stretch almost a foot wide.",
+      "levels": {
+        "starter": "Papua New Guinea has the biggest butterfly! It lives nowhere else.",
+        "early": "Queen Alexandra's birdwing is the world's largest butterfly. It lives only in Papua New Guinea! Its wings are almost a foot wide.",
+        "growing": "The largest butterfly in the world is Queen Alexandra's birdwing. It lives only in Papua New Guinea. Its wings can stretch almost a foot wide!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Parliament House in Port Moresby is shaped like a traditional spirit house, with a giant decorated front covered in colorful designs.",
+      "levels": {
+        "starter": "Parliament House looks like a spirit house! Its front is full of bright designs.",
+        "early": "The Parliament House is shaped like a spirit house. Its giant front has colorful designs!",
+        "growing": "The Parliament House in Port Moresby is shaped like a traditional spirit house. Its giant decorated front is covered in colorful designs!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The town of Rabaul sits beside a harbor ringed by volcanoes. One of them, Tavurvur, sometimes puffs out smoke and ash.",
+      "levels": {
+        "starter": "Volcanoes ring the town of Rabaul! One sometimes puffs out smoke.",
+        "early": "Rabaul sits by a harbor ringed by volcanoes. One of them, Tavurvur, sometimes puffs out smoke and ash!",
+        "growing": "The town of Rabaul sits beside a harbor that is ringed by volcanoes. One of them, called Tavurvur, sometimes puffs out smoke and ash!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The coral reefs of Papua New Guinea are part of the Coral Triangle, where more kinds of fish and coral live than almost anywhere else in the oceans.",
+      "levels": {
+        "starter": "Its reefs have many kinds of fish! Few spots in the ocean have more.",
+        "early": "Papua New Guinea's reefs are part of the Coral Triangle. Almost nowhere in the oceans has more kinds of fish!",
+        "growing": "The coral reefs of Papua New Guinea are part of the Coral Triangle. More kinds of fish and coral live there than almost anywhere else in the oceans!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "People have lived on New Guinea for more than 40,000 years. Farmers in the Kuk valley were growing crops about 7,000 years ago, among the first in the world.",
+      "levels": {
+        "starter": "People lived in New Guinea long ago! Some were among the first farmers.",
+        "early": "People have lived on New Guinea for over 40,000 years! Farmers there were among the first in the world.",
+        "growing": "People have lived on New Guinea for more than 40,000 years. In the Kuk valley, farmers were growing crops about 7,000 years ago. They were among the first in the world!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Rugby league is the most popular sport in Papua New Guinea. It is the only country where rugby league is the national sport.",
+      "levels": {
+        "starter": "Papua New Guinea loves rugby league! It is the national sport.",
+        "early": "Rugby league is Papua New Guinea's most popular sport. No other country has it as the national sport!",
+        "growing": "Rugby league is the most popular sport in Papua New Guinea. No other country has rugby league as its national sport!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Kundu drums, shaped like hourglasses with lizard skin stretched over the top, keep the beat at dances and ceremonies.",
+      "levels": {
+        "starter": "Kundu drums are shaped like hourglasses! They keep the beat at dances.",
+        "early": "Kundu drums are shaped like hourglasses. Lizard skin is stretched over the top! They keep the beat at dances.",
+        "growing": "Kundu drums are shaped like hourglasses, with lizard skin stretched over the top. They keep the beat at dances and ceremonies!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The flag of Papua New Guinea shows a golden bird of paradise and the stars of the Southern Cross. It was designed by a 15-year-old schoolgirl!",
+      "levels": {
+        "starter": "The flag shows a golden bird! It has stars too. A schoolgirl made it.",
+        "early": "Papua New Guinea's flag has a golden bird and stars. A 15-year-old schoolgirl designed it!",
+        "growing": "Papua New Guinea's flag shows a golden bird of paradise. It also has the stars of the Southern Cross. A 15-year-old schoolgirl designed it!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Independence Day on September 16 is celebrated with sing-sings, parades, and flags waving in every town.",
+      "levels": {
+        "starter": "Independence Day has sing-sings and parades! Flags wave in every town.",
+        "early": "Independence Day is on September 16. Every town celebrates with sing-sings, parades, and flags!",
+        "growing": "Papua New Guinea celebrates Independence Day on September 16. There are sing-sings and parades, and flags wave in every town!"
+      }
+    }
   ]
 }

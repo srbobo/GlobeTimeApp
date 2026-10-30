@@ -4,30 +4,230 @@
   "level": "ocean",
   "parentId": null,
   "facts": [
-    { "topic": "geography", "text": "The Arctic Ocean is the smallest and shallowest of the world's oceans. It sits at the very top of the globe, all around the North Pole." },
-    { "topic": "geography", "text": "There is no land at the North Pole. It is in the middle of the Arctic Ocean, and the ice there is floating on top of deep, dark water, about two and a half miles deep." },
-    { "topic": "geography", "text": "The Arctic Ocean is the least salty ocean. Huge rivers in Russia and Canada pour fresh water into it, and melting ice adds even more." },
-    { "topic": "geography", "text": "Five countries touch the Arctic Ocean: Russia, Canada, the United States through Alaska, Norway, and Denmark through Greenland. Greenland is the biggest island in the world." },
-    { "topic": "science", "text": "In winter, most of the Arctic Ocean freezes over, and the ice can grow more than 10 feet thick. In summer, much of it melts back into open water." },
-    { "topic": "science", "text": "When seawater freezes, most of the salt gets squeezed out. That means old Arctic sea ice is almost fresh, and explorers have melted it to make drinking water." },
-    { "topic": "science", "text": "On dark Arctic nights, glowing curtains of green and pink light called the northern lights ripple across the sky. They happen when tiny bits from the sun hit the air high above the Earth." },
-    { "topic": "science", "text": "A compass needle does not point to the North Pole. It points to a nearby spot called the magnetic north pole, which slowly wanders across the Arctic from year to year." },
-    { "topic": "animals", "text": "Polar bears are the biggest bears on Earth. Under their white fur, their skin is black, and they are such strong swimmers that they can paddle through the Arctic Ocean for days." },
-    { "topic": "animals", "text": "Narwhals are whales with a single long tooth that sticks out of their heads like a sword, up to 10 feet long. People call them the unicorns of the sea." },
-    { "topic": "animals", "text": "Walruses have two long ivory tusks and whiskery faces. They can weigh as much as a car, and thousands of them pile together on Arctic beaches to rest." },
-    { "topic": "animals", "text": "Beluga whales are pure white and love to chirp, whistle and squeak. They make so many sounds that sailors nicknamed them the canaries of the sea." },
-    { "topic": "animals", "text": "The Arctic tern is a small seabird that flies from the Arctic to Antarctica and back every single year. In its lifetime, it may fly as far as three trips to the Moon and back." },
-    { "topic": "history", "text": "In 1958, an American submarine called the Nautilus traveled underneath the Arctic ice and became the first ship to cross the North Pole. The crew cheered as they passed below it." },
-    { "topic": "history", "text": "In 1893, an explorer named Fridtjof Nansen let his ship Fram freeze into the Arctic ice on purpose. The ice carried the ship slowly across the ocean for three years, just as he planned." },
-    { "topic": "fun", "text": "Lots of stories say Santa Claus lives at the North Pole. If he did, his workshop would have to float, because there is no land there, only ice drifting on the ocean!" },
-    { "topic": "fun", "text": "Every time zone on Earth meets at the North Pole. If you stood there, you could pick any time you liked, and every step you took would be heading south." },
-    { "topic": "people", "text": "Matthew Henson was an American explorer who traveled to the far north many times. He learned to speak Inuktitut, drive a dog sled and build igloos, and in 1909 he reached the area near the North Pole." },
-    { "topic": "landmarks", "text": "On the Arctic islands of Svalbard, a vault dug deep into a frozen mountain stores seeds from crops all over the world. The cold keeps the seeds safe for hundreds of years." },
-    { "topic": "culture", "text": "The Inuit people have lived along the Arctic Ocean for thousands of years. They invented the kayak, built snow houses called igloos for winter hunting trips, and traveled by dog sled." },
-    { "topic": "language", "text": "The words kayak and igloo both come from the Inuit languages spoken around the Arctic. In Inuktitut, the word igloo simply means house." },
-    { "topic": "food", "text": "People of the Arctic have traditionally eaten fish, seal and whale, foods full of energy to keep them warm. In the short summer, they gather sweet berries from the tundra." },
-    { "topic": "population", "text": "About 4 million people live in the Arctic region. The biggest city north of the Arctic Circle is Murmansk, in Russia, where the sun does not rise for weeks in the middle of winter." },
-    { "topic": "sports", "text": "Dog sledding is a favorite sport in the Arctic. Teams of strong, furry huskies pull sleds across the snow, and some races cover hundreds of miles over many days." },
-    { "topic": "music", "text": "Inuit throat singing is a musical game usually played by two women. They stand face to face, making deep rhythmic sounds back and forth, until one of them laughs or runs out of breath." }
+    {
+      "topic": "geography",
+      "text": "The Arctic Ocean is the smallest and shallowest of the world's oceans. It sits at the very top of the globe, all around the North Pole.",
+      "levels": {
+        "starter": "The Arctic Ocean is the smallest ocean. It is all around the North Pole!",
+        "early": "The Arctic Ocean is the smallest and shallowest ocean. It sits all around the North Pole!",
+        "growing": "The Arctic Ocean is the smallest and shallowest of the world's oceans. It sits at the very top of the globe, around the North Pole."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "There is no land at the North Pole. It is in the middle of the Arctic Ocean, and the ice there is floating on top of deep, dark water, about two and a half miles deep.",
+      "levels": {
+        "starter": "The North Pole has no land! Its ice floats on deep water.",
+        "early": "The North Pole has no land. The ice there floats on deep, dark water! It is over two miles deep.",
+        "growing": "The North Pole is in the middle of the Arctic Ocean, with no land. Its ice floats on deep, dark water about two and a half miles deep."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Arctic Ocean is the least salty ocean. Huge rivers in Russia and Canada pour fresh water into it, and melting ice adds even more.",
+      "levels": {
+        "starter": "The Arctic is the least salty ocean! Rivers pour fresh water into it.",
+        "early": "The Arctic Ocean is the least salty ocean. Big rivers pour fresh water into it! Melting ice adds more.",
+        "growing": "The Arctic Ocean is the least salty ocean. Huge rivers in Russia and Canada pour fresh water into it. Melting ice adds even more!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Five countries touch the Arctic Ocean: Russia, Canada, the United States through Alaska, Norway, and Denmark through Greenland. Greenland is the biggest island in the world.",
+      "levels": {
+        "starter": "Five countries touch the Arctic Ocean. Greenland is the world's biggest island!",
+        "early": "Five countries touch the Arctic Ocean. One is the United States, through Alaska! Greenland is the biggest island in the world.",
+        "growing": "Five countries touch the Arctic Ocean: Russia, Canada, the United States, Norway, and Denmark. Denmark touches it through Greenland, the biggest island in the world!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "In winter, most of the Arctic Ocean freezes over, and the ice can grow more than 10 feet thick. In summer, much of it melts back into open water.",
+      "levels": {
+        "starter": "Most of the Arctic freezes in winter! Much of it melts in summer.",
+        "early": "In winter, most of the Arctic Ocean freezes. The ice can be over 10 feet thick! Much of it melts in summer.",
+        "growing": "In winter, most of the Arctic Ocean freezes over. The ice can grow more than 10 feet thick! In summer, much of it melts into open water."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "When seawater freezes, most of the salt gets squeezed out. That means old Arctic sea ice is almost fresh, and explorers have melted it to make drinking water.",
+      "levels": {
+        "starter": "Old Arctic sea ice is almost fresh! Explorers melt it to drink.",
+        "early": "When seawater freezes, most of the salt gets pushed out. Old Arctic ice is almost fresh! Explorers have melted it to drink.",
+        "growing": "When seawater freezes, most of the salt gets squeezed out. That means old Arctic sea ice is almost fresh. Explorers have melted it to make drinking water!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "On dark Arctic nights, glowing curtains of green and pink light called the northern lights ripple across the sky. They happen when tiny bits from the sun hit the air high above the Earth.",
+      "levels": {
+        "starter": "Green and pink lights fill the sky! They are the northern lights.",
+        "early": "On dark Arctic nights, the northern lights glow. Green and pink light ripples across the sky!",
+        "growing": "On dark Arctic nights, the northern lights ripple across the sky in green and pink. They happen when tiny bits from the sun hit the air high above Earth."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A compass needle does not point to the North Pole. It points to a nearby spot called the magnetic north pole, which slowly wanders across the Arctic from year to year.",
+      "levels": {
+        "starter": "A compass points near the North Pole. Not right at it!",
+        "early": "A compass needle does not point to the North Pole. It points to the magnetic north pole nearby!",
+        "growing": "A compass needle does not point to the North Pole. It points to a nearby spot called the magnetic north pole. That spot slowly wanders across the Arctic from year to year!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Polar bears are the biggest bears on Earth. Under their white fur, their skin is black, and they are such strong swimmers that they can paddle through the Arctic Ocean for days.",
+      "levels": {
+        "starter": "Polar bears are the biggest bears! Their skin is black under the fur.",
+        "early": "Polar bears are the biggest bears on Earth. Their skin is black under their white fur! They can swim for days.",
+        "growing": "Polar bears are the biggest bears on Earth. Under their white fur, their skin is black! They swim so well that they can paddle through the ocean for days."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Narwhals are whales with a single long tooth that sticks out of their heads like a sword, up to 10 feet long. People call them the unicorns of the sea.",
+      "levels": {
+        "starter": "Narwhals have one long tooth. It sticks out like a sword!",
+        "early": "Narwhals are whales with one long tooth. It sticks out like a sword! People call them unicorns of the sea.",
+        "growing": "Narwhals are whales with one long tooth that sticks out like a sword. It can be up to 10 feet long! People call them the unicorns of the sea."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Walruses have two long ivory tusks and whiskery faces. They can weigh as much as a car, and thousands of them pile together on Arctic beaches to rest.",
+      "levels": {
+        "starter": "Walruses have two long tusks. Some weigh as much as a car!",
+        "early": "Walruses have two long tusks and whiskery faces. They can weigh as much as a car! Thousands rest together on beaches.",
+        "growing": "Walruses have two long ivory tusks and whiskery faces. They can weigh as much as a car! Thousands of them pile together on Arctic beaches to rest."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Beluga whales are pure white and love to chirp, whistle and squeak. They make so many sounds that sailors nicknamed them the canaries of the sea.",
+      "levels": {
+        "starter": "Beluga whales are white. They chirp and squeak a lot!",
+        "early": "Beluga whales are pure white. They chirp, whistle, and squeak! Sailors call them the canaries of the sea.",
+        "growing": "Pure white beluga whales love to chirp, whistle, and squeak. Sailors nicknamed them the canaries of the sea because they make so many sounds!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Arctic tern is a small seabird that flies from the Arctic to Antarctica and back every single year. In its lifetime, it may fly as far as three trips to the Moon and back.",
+      "levels": {
+        "starter": "Arctic terns fly to Antarctica and back! They do this every year.",
+        "early": "The Arctic tern is a small seabird. Every year, it flies to Antarctica and back!",
+        "growing": "The Arctic tern is a small seabird. Each year, it flies to Antarctica and back. In its lifetime, it may fly as far as the Moon and back three times!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1958, an American submarine called the Nautilus traveled underneath the Arctic ice and became the first ship to cross the North Pole. The crew cheered as they passed below it.",
+      "levels": {
+        "starter": "A submarine went under the Arctic ice! It was first under the North Pole.",
+        "early": "In 1958, the submarine Nautilus went under the Arctic ice. It was the first ship to cross the North Pole!",
+        "growing": "In 1958, an American submarine called the Nautilus traveled under the Arctic ice. It became the first ship to cross the North Pole, and the crew cheered!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1893, an explorer named Fridtjof Nansen let his ship Fram freeze into the Arctic ice on purpose. The ice carried the ship slowly across the ocean for three years, just as he planned.",
+      "levels": {
+        "starter": "Nansen let his ship freeze on purpose! The ice carried it for years.",
+        "early": "Fridtjof Nansen froze his ship in the ice on purpose! The ice carried it across the ocean for three years.",
+        "growing": "In 1893, Fridtjof Nansen let his ship Fram freeze into the Arctic ice on purpose. Just as he planned, the ice carried the ship across the ocean for three years!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Lots of stories say Santa Claus lives at the North Pole. If he did, his workshop would have to float, because there is no land there, only ice drifting on the ocean!",
+      "levels": {
+        "starter": "Is Santa at the North Pole? His workshop would have to float!",
+        "early": "Lots of stories say Santa lives at the North Pole. If so, his workshop would have to float!",
+        "growing": "Lots of stories say Santa Claus lives at the North Pole. If he did, his workshop would have to float. There is no land there, only ice drifting on the ocean!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Every time zone on Earth meets at the North Pole. If you stood there, you could pick any time you liked, and every step you took would be heading south.",
+      "levels": {
+        "starter": "Stand at the North Pole. Pick any time you like! Every step goes south.",
+        "early": "Every time zone on Earth meets at the North Pole. You could pick any time you like! Every step would go south.",
+        "growing": "All of Earth's time zones meet at the North Pole. If you stood there, you could pick any time you liked. Every step you took would head south!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Matthew Henson was an American explorer who traveled to the far north many times. He learned to speak Inuktitut, drive a dog sled and build igloos, and in 1909 he reached the area near the North Pole.",
+      "levels": {
+        "starter": "Matthew Henson went far north many times. He learned to build igloos!",
+        "early": "Matthew Henson was an American explorer. He learned to speak Inuktitut and build igloos! In 1909, he got near the North Pole.",
+        "growing": "Matthew Henson was an American explorer who went far north many times. He learned to drive a dog sled and build igloos. In 1909, he reached the area near the North Pole."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "On the Arctic islands of Svalbard, a vault dug deep into a frozen mountain stores seeds from crops all over the world. The cold keeps the seeds safe for hundreds of years.",
+      "levels": {
+        "starter": "A frozen mountain holds a seed vault! The cold keeps the seeds safe.",
+        "early": "Svalbard has a vault inside a frozen mountain. It stores crop seeds from all over the world! The cold keeps them safe.",
+        "growing": "On the Arctic islands of Svalbard, a vault in a frozen mountain stores seeds. They come from crops all over the world. The cold keeps them safe for hundreds of years!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Inuit people have lived along the Arctic Ocean for thousands of years. They invented the kayak, built snow houses called igloos for winter hunting trips, and traveled by dog sled.",
+      "levels": {
+        "starter": "The Inuit made the first kayaks! They built igloos too.",
+        "early": "The Inuit invented the kayak! They built igloos and traveled by dog sled.",
+        "growing": "The Inuit have lived along the Arctic Ocean for thousands of years. They invented the kayak and traveled by dog sled. For winter hunting trips, they built snow houses called igloos!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The words kayak and igloo both come from the Inuit languages spoken around the Arctic. In Inuktitut, the word igloo simply means house.",
+      "levels": {
+        "starter": "Kayak and igloo are Inuit words! Igloo just means house.",
+        "early": "The words kayak and igloo come from Inuit languages. In Inuktitut, igloo simply means house!",
+        "growing": "Both kayak and igloo come from the Inuit languages spoken around the Arctic. In Inuktitut, the word igloo simply means house!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "People of the Arctic have traditionally eaten fish, seal and whale, foods full of energy to keep them warm. In the short summer, they gather sweet berries from the tundra.",
+      "levels": {
+        "starter": "Fish and seal are old Arctic foods. They keep people warm!",
+        "early": "Arctic people have long eaten fish, seal, and whale. These foods give energy to keep them warm!",
+        "growing": "People of the Arctic have traditionally eaten fish, seal, and whale. These foods give energy to keep them warm. In the short summer, they gather sweet berries from the tundra."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 4 million people live in the Arctic region. The biggest city north of the Arctic Circle is Murmansk, in Russia, where the sun does not rise for weeks in the middle of winter.",
+      "levels": {
+        "starter": "Murmansk is a big Arctic city. It has weeks with no sun!",
+        "early": "The biggest city north of the Arctic Circle is Murmansk. In midwinter, the sun hides there for weeks!",
+        "growing": "About 4 million people live in the Arctic region. Murmansk, in Russia, is the biggest city north of the Arctic Circle. The sun does not rise there for weeks in midwinter!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Dog sledding is a favorite sport in the Arctic. Teams of strong, furry huskies pull sleds across the snow, and some races cover hundreds of miles over many days.",
+      "levels": {
+        "starter": "Huskies pull sleds across the snow! Some races last many days.",
+        "early": "Dog sledding is a favorite sport in the Arctic. Strong huskies pull sleds across the snow! Some races cover hundreds of miles.",
+        "growing": "Dog sledding is a favorite sport in the Arctic. Teams of strong, furry huskies pull sleds across the snow. Some races cover hundreds of miles over many days!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Inuit throat singing is a musical game usually played by two women. They stand face to face, making deep rhythmic sounds back and forth, until one of them laughs or runs out of breath.",
+      "levels": {
+        "starter": "Inuit throat singing is a game! It ends when one singer laughs.",
+        "early": "Inuit throat singing is a game, usually for two women. They make deep sounds until one of them laughs!",
+        "growing": "Inuit throat singing is a game usually played by two women. Face to face, they trade deep, rhythmic sounds. It ends when one laughs or runs out of breath!"
+      }
+    }
   ]
 }

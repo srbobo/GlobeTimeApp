@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-mdg",
   "facts": [
-    { "topic": "geography", "text": "Antananarivo sits high in the center of Madagascar, about 4,200 feet above sea level, spread across twelve hills surrounded by bright green rice fields." },
-    { "topic": "geography", "text": "Because Antananarivo is so high up, its weather is mild and pleasant, with cool nights even though Madagascar is a tropical island." },
-    { "topic": "population", "text": "More than a million people live in Antananarivo, and it is by far the largest city in Madagascar." },
-    { "topic": "government", "text": "Antananarivo is the capital of Madagascar, and the country's lawmakers meet in a building right next to the city zoo." },
-    { "topic": "landmarks", "text": "The Rova, the old palace of the kings and queens of Madagascar, sits on the highest hill in Antananarivo and can be seen from almost everywhere in the city." },
-    { "topic": "landmarks", "text": "Lake Anosy in the middle of Antananarivo is shaped like a heart, and every October the jacaranda trees around it burst into purple blossoms." },
-    { "topic": "landmarks", "text": "Antananarivo is a city of staircases. Long stone stairways climb its hills, and people hurry up and down them to get to markets, schools, and homes." },
-    { "topic": "landmarks", "text": "Near Antananarivo is Ambohimanga, a sacred royal hill with a gate that was once closed each night by rolling a giant stone disk that took about 40 men to move." },
-    { "topic": "language", "text": "People in Antananarivo speak Malagasy, a language more closely related to languages of Indonesia than to any African language, because the first settlers sailed from far across the Indian Ocean." },
-    { "topic": "language", "text": "Antananarivo means City of the Thousand in Malagasy, and locals shorten the long name to just Tana." },
-    { "topic": "food", "text": "In Antananarivo, rice is eaten at nearly every meal, often with romazava, a stew of beef and leafy greens that is Madagascar's national dish." },
-    { "topic": "food", "text": "Street sellers in Antananarivo offer koba, a sweet cake of peanuts, bananas, and rice flour wrapped in banana leaves and steamed for hours." },
-    { "topic": "food", "text": "For breakfast, people in Antananarivo buy mofo gasy, little round rice flour pancakes cooked in special pans and eaten warm." },
-    { "topic": "religion", "text": "Many people in Antananarivo are Christian, and on Sunday mornings the hills ring with church bells and the voices of choirs." },
-    { "topic": "religion", "text": "Families in Antananarivo also honor their ancestors, and the old stone family tombs on the hillsides are treated with great respect." },
-    { "topic": "culture", "text": "Performers called hira gasy travel around Antananarivo in bright red coats and straw hats, mixing songs, dances, and speeches full of wise sayings." },
-    { "topic": "culture", "text": "Houses in the old part of Antananarivo are built of red brick with wooden balconies, so the hillsides look warm and rosy in the afternoon sun." },
-    { "topic": "history", "text": "Antananarivo was founded around 1610 by a king who placed a thousand soldiers on the hill to guard it, which is how the city got its name." },
-    { "topic": "history", "text": "In the 1800s, the kings and queens of Madagascar ruled the island from Antananarivo, and a grand stone palace was built for them on the city's highest hill." },
-    { "topic": "animals", "text": "At Tsimbazaza Zoo in Antananarivo, kids can see lemurs, chameleons, and the shy aye-aye, a lemur with huge eyes and a long skinny finger for digging out bugs." },
-    { "topic": "animals", "text": "Humped cattle called zebu pull wooden carts through the streets around Antananarivo, and a zebu head appears on the country's official seal." },
-    { "topic": "sports", "text": "Rugby is wildly popular in Antananarivo, and the national soccer team is nicknamed the Barea after the zebu cattle that are a symbol of Madagascar." },
-    { "topic": "sports", "text": "Fanorona is a board game invented in Madagascar hundreds of years ago, and people in Antananarivo still play it on boards scratched into stone or wood." },
-    { "topic": "music", "text": "The valiha, a zither made from a bamboo tube with strings running along the outside, is Madagascar's national instrument and is played at celebrations in Antananarivo." },
-    { "topic": "holidays", "text": "On the night before Independence Day, June 26, children in Antananarivo parade through the streets carrying glowing paper lanterns." }
+    {
+      "topic": "geography",
+      "text": "Antananarivo sits high in the center of Madagascar, about 4,200 feet above sea level, spread across twelve hills surrounded by bright green rice fields.",
+      "levels": {
+        "starter": "Antananarivo is up high. It sits on twelve hills!",
+        "early": "Antananarivo is high up in Madagascar. It is spread over twelve hills. Green rice fields are all around!",
+        "growing": "Antananarivo sits high in the middle of Madagascar, about 4,200 feet above sea level. It spreads across twelve hills with bright green rice fields all around."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Because Antananarivo is so high up, its weather is mild and pleasant, with cool nights even though Madagascar is a tropical island.",
+      "levels": {
+        "starter": "Antananarivo is up high. So its nights are cool!",
+        "early": "Madagascar is a tropical island. But Antananarivo is high up, so its nights are cool!",
+        "growing": "Antananarivo is so high up that its weather is mild and pleasant. Its nights are cool, even though Madagascar is a tropical island."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than a million people live in Antananarivo, and it is by far the largest city in Madagascar.",
+      "levels": {
+        "starter": "Lots of people live in Antananarivo. It is the biggest city in Madagascar!",
+        "early": "More than a million people live in Antananarivo. It is the biggest city in Madagascar by far!",
+        "growing": "Over a million people call Antananarivo home. It is by far the largest city in Madagascar."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Antananarivo is the capital of Madagascar, and the country's lawmakers meet in a building right next to the city zoo.",
+      "levels": {
+        "starter": "Antananarivo is the capital of Madagascar. Lawmakers meet next to the zoo!",
+        "early": "Antananarivo is the capital of Madagascar. Its lawmakers meet right next to the city zoo!",
+        "growing": "Antananarivo is the capital of Madagascar. The country's lawmakers meet in a building right beside the city zoo!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Rova, the old palace of the kings and queens of Madagascar, sits on the highest hill in Antananarivo and can be seen from almost everywhere in the city.",
+      "levels": {
+        "starter": "The Rova is an old palace. It is up on the highest hill!",
+        "early": "The Rova is an old royal palace. It sits on the highest hill in Antananarivo. You can see it from almost everywhere!",
+        "growing": "The Rova is the old palace of Madagascar's kings and queens. It sits on the highest hill in Antananarivo. You can see it from almost everywhere in the city!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Lake Anosy in the middle of Antananarivo is shaped like a heart, and every October the jacaranda trees around it burst into purple blossoms.",
+      "levels": {
+        "starter": "Lake Anosy is shaped like a heart! Purple flowers bloom by it.",
+        "early": "Lake Anosy in Antananarivo is shaped like a heart. Each October, the trees around it bloom purple!",
+        "growing": "Lake Anosy, in the middle of Antananarivo, is shaped like a heart. Every October, the jacaranda trees around it burst into purple flowers!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Antananarivo is a city of staircases. Long stone stairways climb its hills, and people hurry up and down them to get to markets, schools, and homes.",
+      "levels": {
+        "starter": "Antananarivo is a city of stairs. People hurry up and down!",
+        "early": "Antananarivo is a city of stairs. Long stone steps climb its hills. People hurry up and down them!",
+        "growing": "Antananarivo is a city of staircases. Long stone stairways climb its hills. People hurry up and down them to reach markets, schools, and homes."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Near Antananarivo is Ambohimanga, a sacred royal hill with a gate that was once closed each night by rolling a giant stone disk that took about 40 men to move.",
+      "levels": {
+        "starter": "Ambohimanga is a royal hill. A giant stone shut its gate!",
+        "early": "Ambohimanga is a royal hill. Long ago, a giant stone closed its gate each night. About 40 men rolled it!",
+        "growing": "Ambohimanga is a sacred royal hill near Antananarivo. Its gate was once closed each night with a giant stone disk. It took about 40 men to roll it!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Antananarivo speak Malagasy, a language more closely related to languages of Indonesia than to any African language, because the first settlers sailed from far across the Indian Ocean.",
+      "levels": {
+        "starter": "People in Antananarivo speak Malagasy. The first settlers sailed from far away!",
+        "early": "People in Antananarivo speak Malagasy. It is related to languages of Indonesia! The first settlers sailed across the Indian Ocean.",
+        "growing": "People in Antananarivo speak Malagasy. It is more closely related to languages of Indonesia than to any African language! The first settlers sailed from far across the Indian Ocean."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Antananarivo means City of the Thousand in Malagasy, and locals shorten the long name to just Tana.",
+      "levels": {
+        "starter": "Antananarivo is a long name. People just say Tana!",
+        "early": "Antananarivo means City of the Thousand. People there just call it Tana!",
+        "growing": "In Malagasy, Antananarivo means City of the Thousand. Locals shorten the long name to just Tana."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "In Antananarivo, rice is eaten at nearly every meal, often with romazava, a stew of beef and leafy greens that is Madagascar's national dish.",
+      "levels": {
+        "starter": "People in Antananarivo eat lots of rice. They have it at almost every meal!",
+        "early": "In Antananarivo, rice is eaten at almost every meal. It often comes with romazava, a beef and greens stew!",
+        "growing": "In Antananarivo, rice is eaten at nearly every meal. It often comes with romazava, a stew of beef and leafy greens. Romazava is Madagascar's national dish!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Street sellers in Antananarivo offer koba, a sweet cake of peanuts, bananas, and rice flour wrapped in banana leaves and steamed for hours.",
+      "levels": {
+        "starter": "Koba is a sweet cake. It has bananas and peanuts!",
+        "early": "Street sellers in Antananarivo sell koba. This sweet cake has peanuts and bananas. It steams for hours in banana leaves!",
+        "growing": "Street sellers in Antananarivo offer koba, a sweet cake of peanuts, bananas, and rice flour. It is wrapped in banana leaves and steamed for hours."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "For breakfast, people in Antananarivo buy mofo gasy, little round rice flour pancakes cooked in special pans and eaten warm.",
+      "levels": {
+        "starter": "Mofo gasy are little pancakes. People eat them warm in the morning!",
+        "early": "For breakfast, people in Antananarivo buy mofo gasy. These are little round rice pancakes. They are eaten warm!",
+        "growing": "For breakfast, people in Antananarivo buy mofo gasy. These little round pancakes are made of rice flour and cooked in special pans. They are eaten warm."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Antananarivo are Christian, and on Sunday mornings the hills ring with church bells and the voices of choirs.",
+      "levels": {
+        "starter": "Many people in Antananarivo are Christian. Church bells ring on Sunday!",
+        "early": "Many people in Antananarivo are Christian. On Sunday mornings, church bells ring and choirs sing!",
+        "growing": "Many people in Antananarivo are Christian. On Sunday mornings, the hills ring with church bells and singing choirs."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Families in Antananarivo also honor their ancestors, and the old stone family tombs on the hillsides are treated with great respect.",
+      "levels": {
+        "starter": "Families in Antananarivo honor their ancestors. Old stone tombs sit on the hills.",
+        "early": "Families in Antananarivo honor their ancestors. Old stone family tombs dot the hillsides. People treat them with great respect.",
+        "growing": "Families in Antananarivo also honor their ancestors. Old stone family tombs stand on the hillsides, and people treat them with great respect."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Performers called hira gasy travel around Antananarivo in bright red coats and straw hats, mixing songs, dances, and speeches full of wise sayings.",
+      "levels": {
+        "starter": "Hira gasy are singers in red coats. They wear straw hats!",
+        "early": "Hira gasy performers wear bright red coats and straw hats. They sing, dance, and give speeches in Antananarivo!",
+        "growing": "Performers called hira gasy travel around Antananarivo in bright red coats and straw hats. Their shows mix songs, dances, and speeches full of wise sayings."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Houses in the old part of Antananarivo are built of red brick with wooden balconies, so the hillsides look warm and rosy in the afternoon sun.",
+      "levels": {
+        "starter": "Old houses in Antananarivo are red brick. The hills look rosy in the sun!",
+        "early": "Old houses in Antananarivo are red brick with wooden balconies. The hills look warm and rosy in the afternoon sun!",
+        "growing": "In the old part of Antananarivo, houses are built of red brick with wooden balconies. In the afternoon sun, the hillsides look warm and rosy."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Antananarivo was founded around 1610 by a king who placed a thousand soldiers on the hill to guard it, which is how the city got its name.",
+      "levels": {
+        "starter": "A king put guards on the hill. That gave the city its name!",
+        "early": "A king founded Antananarivo around 1610. He placed a thousand soldiers on the hill. That gave the city its name!",
+        "growing": "Antananarivo was founded around 1610 by a king. He placed a thousand soldiers on the hill to guard it. That is how the city got its name!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In the 1800s, the kings and queens of Madagascar ruled the island from Antananarivo, and a grand stone palace was built for them on the city's highest hill.",
+      "levels": {
+        "starter": "Kings and queens ruled from Antananarivo. They had a big stone palace!",
+        "early": "In the 1800s, kings and queens ruled Madagascar from Antananarivo. A grand stone palace was built on the highest hill.",
+        "growing": "In the 1800s, the kings and queens of Madagascar ruled the island from Antananarivo. A grand stone palace was built for them on the city's highest hill."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "At Tsimbazaza Zoo in Antananarivo, kids can see lemurs, chameleons, and the shy aye-aye, a lemur with huge eyes and a long skinny finger for digging out bugs.",
+      "levels": {
+        "starter": "Kids can see lemurs at the zoo! The aye-aye has huge eyes.",
+        "early": "At Tsimbazaza Zoo, kids can see lemurs. The shy aye-aye has huge eyes! It digs out bugs with a long finger.",
+        "growing": "At Tsimbazaza Zoo in Antananarivo, kids can see lemurs, chameleons, and the shy aye-aye. This lemur has huge eyes and a long, skinny finger for digging out bugs."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Humped cattle called zebu pull wooden carts through the streets around Antananarivo, and a zebu head appears on the country's official seal.",
+      "levels": {
+        "starter": "Zebu are cattle with humps. They pull carts in the streets!",
+        "early": "Zebu are cattle with humps. They pull wooden carts around Antananarivo. A zebu head is on the country's seal!",
+        "growing": "Humped cattle called zebu pull wooden carts through the streets around Antananarivo. A zebu head even appears on Madagascar's official seal!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Rugby is wildly popular in Antananarivo, and the national soccer team is nicknamed the Barea after the zebu cattle that are a symbol of Madagascar.",
+      "levels": {
+        "starter": "People in Antananarivo love rugby! Madagascar's soccer team is the Barea.",
+        "early": "Rugby is very popular in Antananarivo. Madagascar's soccer team is called the Barea. That name comes from zebu cattle!",
+        "growing": "Rugby is wildly popular in Antananarivo. The national soccer team is nicknamed the Barea. That name comes from zebu cattle, a symbol of Madagascar."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Fanorona is a board game invented in Madagascar hundreds of years ago, and people in Antananarivo still play it on boards scratched into stone or wood.",
+      "levels": {
+        "starter": "Fanorona is a very old board game. People still play it!",
+        "early": "Fanorona is a board game from Madagascar. It is hundreds of years old! People in Antananarivo still play it.",
+        "growing": "Fanorona is a board game invented in Madagascar hundreds of years ago. People in Antananarivo still play it on boards scratched into stone or wood."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The valiha, a zither made from a bamboo tube with strings running along the outside, is Madagascar's national instrument and is played at celebrations in Antananarivo.",
+      "levels": {
+        "starter": "The valiha is made from bamboo. It has strings on the outside!",
+        "early": "The valiha is made from a bamboo tube. Its strings run along the outside! It is Madagascar's national instrument.",
+        "growing": "The valiha is Madagascar's national instrument. It is a zither made from a bamboo tube, with strings running along the outside. People play it at celebrations in Antananarivo."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On the night before Independence Day, June 26, children in Antananarivo parade through the streets carrying glowing paper lanterns.",
+      "levels": {
+        "starter": "Kids in Antananarivo carry glowing lanterns! It is the night before Independence Day.",
+        "early": "On the night before Independence Day, kids in Antananarivo parade. They carry glowing paper lanterns!",
+        "growing": "On the night before Independence Day, June 26, children in Antananarivo parade through the streets. They carry glowing paper lanterns!"
+      }
+    }
   ]
 }

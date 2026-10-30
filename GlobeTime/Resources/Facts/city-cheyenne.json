@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-wy",
   "facts": [
-    { "topic": "geography", "text": "Cheyenne is the capital of Wyoming. It sits on the wide, grassy high plains in the southeast corner of the state, close to both Colorado and Nebraska." },
-    { "topic": "geography", "text": "Cheyenne sits more than a mile above sea level, at about 6,100 feet. That is even higher than Denver, the famous Mile High City just to the south." },
-    { "topic": "geography", "text": "The wind almost never stops blowing in Cheyenne. It is one of the windiest cities in the whole United States, so hold on to your hat!" },
-    { "topic": "geography", "text": "From Cheyenne you can see the first ridge of the Rocky Mountains rising to the west, often with snow on top even in late spring." },
-    { "topic": "population", "text": "About 65,000 people live in Cheyenne. It is the biggest city in Wyoming, which has fewer people than any other state in the country." },
-    { "topic": "language", "text": "Cheyenne is said SHY-ann. The city is named after the Cheyenne people, a Native American nation of the Great Plains, whose own name for themselves is Tsitsistas." },
-    { "topic": "history", "text": "Cheyenne was born in 1867 when the railroad arrived. Thousands of people showed up so fast to build the tracks that it was nicknamed the Magic City of the Plains." },
-    { "topic": "history", "text": "In the 1880s, cattle ranchers in Cheyenne grew so rich that they built fancy mansions and a grand club downtown. Some said it was one of the wealthiest towns in the world for its size." },
-    { "topic": "government", "text": "Lawmakers meeting in Cheyenne made Wyoming the first place in the United States where women could vote, back in 1869. That is why Wyoming is called the Equality State." },
-    { "topic": "people", "text": "Nellie Tayloe Ross took her oath of office in Cheyenne in 1925 and became the very first woman to serve as governor of any state in America." },
-    { "topic": "landmarks", "text": "The Wyoming State Capitol in Cheyenne has a dome covered in real gold leaf. It shines so brightly in the sun that you can spot it from far across the prairie." },
-    { "topic": "landmarks", "text": "Cheyenne's old train station is a huge sandstone building with a clock tower, built in 1886. Now it is a museum where kids can see model trains and real railroad tools." },
-    { "topic": "landmarks", "text": "In a Cheyenne park stands a Big Boy, one of the largest steam locomotives ever built. It is about 132 feet long and weighed about 1.2 million pounds with its coal car." },
-    { "topic": "landmarks", "text": "Giant cowboy boots, each about 8 feet tall and painted by local artists, stand on street corners all around downtown Cheyenne." },
-    { "topic": "culture", "text": "Every July, Cheyenne hosts Cheyenne Frontier Days, the biggest outdoor rodeo in the world. Cowboys ride bucking horses, and parades of old wagons roll through downtown." },
-    { "topic": "culture", "text": "Cowboy hats, boots, and belt buckles are everyday clothes in Cheyenne. The silhouette of a cowboy on a bucking horse is on every Wyoming license plate." },
-    { "topic": "food", "text": "During Frontier Days, Cheyenne serves free pancake breakfasts to tens of thousands of people. The batter is mixed in clean cement mixers, and cooks flip the pancakes high in the air." },
-    { "topic": "food", "text": "Wyoming is cattle country, so a Cheyenne dinner often means a big steak or a burger, sometimes made from bison, with baked beans and cornbread on the side." },
-    { "topic": "religion", "text": "Most people in Cheyenne are Christian, and the city has beautiful old stone churches downtown that were built more than 100 years ago, when the railroad town was young." },
-    { "topic": "animals", "text": "Pronghorn antelope graze on the plains around Cheyenne. They are the fastest land animals in North America and can run about 55 miles per hour." },
-    { "topic": "animals", "text": "Just south of Cheyenne, a ranch keeps a herd of bison. Visitors ride a little train out to the pasture and feed the shaggy giants right from their hands." },
-    { "topic": "science", "text": "Cheyenne is home to a supercomputer center where one of the fastest computers in the world helps scientists study weather, storms, and the climate of the whole planet." },
-    { "topic": "sports", "text": "Rodeo is the favorite sport in Cheyenne. Riders try to stay on a bucking bull for eight seconds, and cowgirls race horses around barrels at top speed." },
-    { "topic": "fun", "text": "Trains still rumble right through the middle of Cheyenne day and night. Long freight trains with more than 100 cars are a normal sight downtown." },
-    { "topic": "holidays", "text": "On a chilly evening in late November, Cheyenne holds a Christmas parade with floats covered in twinkling lights and horses wearing jingling bells." }
+    {
+      "topic": "geography",
+      "text": "Cheyenne is the capital of Wyoming. It sits on the wide, grassy high plains in the southeast corner of the state, close to both Colorado and Nebraska.",
+      "levels": {
+        "starter": "Cheyenne is the capital of Wyoming. It sits on grassy plains!",
+        "early": "Cheyenne is the capital of Wyoming. It sits on wide, grassy plains near Colorado and Nebraska.",
+        "growing": "Cheyenne is the capital of Wyoming. It sits on the wide, grassy high plains in the state's southeast corner. Colorado and Nebraska are close by."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Cheyenne sits more than a mile above sea level, at about 6,100 feet. That is even higher than Denver, the famous Mile High City just to the south.",
+      "levels": {
+        "starter": "Cheyenne is very high up. It is higher than Denver!",
+        "early": "Cheyenne sits about 6,100 feet above sea level. That is even higher than Denver!",
+        "growing": "Cheyenne sits more than a mile above sea level, at about 6,100 feet. That is even higher than Denver, the Mile High City to the south!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The wind almost never stops blowing in Cheyenne. It is one of the windiest cities in the whole United States, so hold on to your hat!",
+      "levels": {
+        "starter": "It is very windy in Cheyenne. Hold on to your hat!",
+        "early": "The wind almost never stops in Cheyenne! It is one of the windiest cities in America.",
+        "growing": "The wind almost never stops blowing in Cheyenne. It is one of the windiest cities in the whole country. Hold on to your hat!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "From Cheyenne you can see the first ridge of the Rocky Mountains rising to the west, often with snow on top even in late spring.",
+      "levels": {
+        "starter": "You can see mountains from Cheyenne. They have snow on top!",
+        "early": "From Cheyenne, you can see the Rockies to the west. They often have snow on top!",
+        "growing": "To the west of Cheyenne, the first ridge of the Rocky Mountains rises up. It often has snow on top, even in late spring!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 65,000 people live in Cheyenne. It is the biggest city in Wyoming, which has fewer people than any other state in the country.",
+      "levels": {
+        "starter": "Cheyenne is the biggest city in Wyoming. No state has fewer people!",
+        "early": "About 65,000 people live in Cheyenne. It is the biggest city in Wyoming! No state has fewer people than Wyoming.",
+        "growing": "About 65,000 people live in Cheyenne, the biggest city in Wyoming. Wyoming has fewer people than any other state in the country."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Cheyenne is said SHY-ann. The city is named after the Cheyenne people, a Native American nation of the Great Plains, whose own name for themselves is Tsitsistas.",
+      "levels": {
+        "starter": "You say Cheyenne like SHY-ann. It is named for a Native nation!",
+        "early": "Cheyenne is said SHY-ann. The city is named for the Cheyenne people! They call themselves Tsitsistas.",
+        "growing": "Cheyenne is said SHY-ann. It is named after the Cheyenne people, a Native American nation of the Great Plains. Their own name for themselves is Tsitsistas."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Cheyenne was born in 1867 when the railroad arrived. Thousands of people showed up so fast to build the tracks that it was nicknamed the Magic City of the Plains.",
+      "levels": {
+        "starter": "Cheyenne grew up fast when trains came. It was called the Magic City!",
+        "early": "Cheyenne began when the railroad came. Thousands of people showed up so fast! It was called the Magic City of the Plains.",
+        "growing": "Cheyenne was born in 1867 when the railroad arrived. Thousands of people rushed in to build the tracks. It grew so fast that it was nicknamed the Magic City of the Plains!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In the 1880s, cattle ranchers in Cheyenne grew so rich that they built fancy mansions and a grand club downtown. Some said it was one of the wealthiest towns in the world for its size.",
+      "levels": {
+        "starter": "Cheyenne ranchers once got very rich! They built fancy big houses.",
+        "early": "Long ago, cattle ranchers in Cheyenne grew very rich. They built fancy mansions and a grand club!",
+        "growing": "In the 1880s, cattle ranchers in Cheyenne grew so rich that they built fancy mansions. Some said it was one of the wealthiest towns in the world for its size!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Lawmakers meeting in Cheyenne made Wyoming the first place in the United States where women could vote, back in 1869. That is why Wyoming is called the Equality State.",
+      "levels": {
+        "starter": "Wyoming let women vote first in America! It is the Equality State.",
+        "early": "Lawmakers in Cheyenne let Wyoming women vote. It was the first place in America to do this! It is the Equality State.",
+        "growing": "In 1869, lawmakers in Cheyenne let women in Wyoming vote. No other place in the United States had done that yet! That is why it is called the Equality State."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Nellie Tayloe Ross took her oath of office in Cheyenne in 1925 and became the very first woman to serve as governor of any state in America.",
+      "levels": {
+        "starter": "Nellie Tayloe Ross became governor in Cheyenne. She was the first woman ever!",
+        "early": "Nellie Tayloe Ross became governor in Cheyenne in 1925. She was the first woman governor of any state!",
+        "growing": "In 1925, Nellie Tayloe Ross took her oath of office in Cheyenne. She became the very first woman to serve as governor of any state in America!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Wyoming State Capitol in Cheyenne has a dome covered in real gold leaf. It shines so brightly in the sun that you can spot it from far across the prairie.",
+      "levels": {
+        "starter": "The capitol dome is real gold! It shines from far away.",
+        "early": "The capitol dome in Cheyenne is covered in real gold! You can spot it shining from far away.",
+        "growing": "The Wyoming State Capitol in Cheyenne has a dome covered in real gold leaf. It shines so brightly that you can spot it from far across the prairie!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Cheyenne's old train station is a huge sandstone building with a clock tower, built in 1886. Now it is a museum where kids can see model trains and real railroad tools.",
+      "levels": {
+        "starter": "Cheyenne has an old train station. Now it is a museum!",
+        "early": "Cheyenne's old train station has a big clock tower. Now it is a museum with model trains!",
+        "growing": "Cheyenne's old train station is a sandstone building with a clock tower, built in 1886. Now it is a museum where kids can see model trains and real railroad tools."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In a Cheyenne park stands a Big Boy, one of the largest steam locomotives ever built. It is about 132 feet long and weighed about 1.2 million pounds with its coal car.",
+      "levels": {
+        "starter": "A giant steam train sits in Cheyenne. It is called Big Boy!",
+        "early": "A train called Big Boy stands in a Cheyenne park. It is one of the biggest steam trains ever!",
+        "growing": "A Big Boy stands in a Cheyenne park. It is one of the largest steam locomotives ever built, about 132 feet long. With its coal car, it weighed about 1.2 million pounds!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Giant cowboy boots, each about 8 feet tall and painted by local artists, stand on street corners all around downtown Cheyenne.",
+      "levels": {
+        "starter": "Giant cowboy boots stand all over Cheyenne. Artists painted them!",
+        "early": "Giant cowboy boots stand on street corners in Cheyenne! Each one is about 8 feet tall. Local artists painted them.",
+        "growing": "Giant cowboy boots, each about 8 feet tall, stand on street corners around downtown Cheyenne. Local artists painted them."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every July, Cheyenne hosts Cheyenne Frontier Days, the biggest outdoor rodeo in the world. Cowboys ride bucking horses, and parades of old wagons roll through downtown.",
+      "levels": {
+        "starter": "Cheyenne has the biggest outdoor rodeo! It is in July.",
+        "early": "Every July, Cheyenne has Frontier Days. It is the biggest outdoor rodeo in the world! Old wagons roll through town.",
+        "growing": "Cheyenne Frontier Days is the biggest outdoor rodeo in the world. It happens every July. Cowboys ride bucking horses, and old wagons parade through downtown!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Cowboy hats, boots, and belt buckles are everyday clothes in Cheyenne. The silhouette of a cowboy on a bucking horse is on every Wyoming license plate.",
+      "levels": {
+        "starter": "Cheyenne folks wear cowboy hats every day! Car plates there show a cowboy.",
+        "early": "In Cheyenne, people wear cowboy hats and boots every day. Wyoming license plates show a cowboy on a bucking horse!",
+        "growing": "Cowboy hats, boots, and belt buckles are everyday clothes in Cheyenne. Every Wyoming license plate shows the shape of a cowboy on a bucking horse!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "During Frontier Days, Cheyenne serves free pancake breakfasts to tens of thousands of people. The batter is mixed in clean cement mixers, and cooks flip the pancakes high in the air.",
+      "levels": {
+        "starter": "Cheyenne gives out free pancakes! Cooks flip them up high.",
+        "early": "During Frontier Days, Cheyenne serves free pancakes! The batter is mixed in clean cement mixers. Cooks flip pancakes high in the air!",
+        "growing": "During Frontier Days, Cheyenne serves free pancake breakfasts to tens of thousands of people. The batter is mixed in clean cement mixers, and cooks flip the pancakes high!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Wyoming is cattle country, so a Cheyenne dinner often means a big steak or a burger, sometimes made from bison, with baked beans and cornbread on the side.",
+      "levels": {
+        "starter": "Wyoming has lots of cattle. Dinner is often a big steak!",
+        "early": "Wyoming is cattle country. In Cheyenne, dinner is often a big steak or burger! It may come with cornbread.",
+        "growing": "Wyoming is cattle country. In Cheyenne, dinner often means a big steak or a burger, sometimes made from bison. Baked beans and cornbread go on the side!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Cheyenne are Christian, and the city has beautiful old stone churches downtown that were built more than 100 years ago, when the railroad town was young.",
+      "levels": {
+        "starter": "Cheyenne has old stone churches. They are very pretty!",
+        "early": "Most people in Cheyenne are Christian. Downtown has beautiful stone churches over 100 years old!",
+        "growing": "Most people in Cheyenne are Christian. The city's beautiful old stone churches downtown are more than 100 years old. They were built when the railroad town was young."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Pronghorn antelope graze on the plains around Cheyenne. They are the fastest land animals in North America and can run about 55 miles per hour.",
+      "levels": {
+        "starter": "Pronghorn live near Cheyenne. They run very, very fast!",
+        "early": "Pronghorn antelope eat grass near Cheyenne. They can run about 55 miles per hour! No land animal in North America is faster.",
+        "growing": "Pronghorn antelope graze on the plains around Cheyenne. They are the fastest land animals in North America. They can run about 55 miles per hour!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Just south of Cheyenne, a ranch keeps a herd of bison. Visitors ride a little train out to the pasture and feed the shaggy giants right from their hands.",
+      "levels": {
+        "starter": "Feed bison from your hand near Cheyenne! A little train takes you there.",
+        "early": "A ranch near Cheyenne has a herd of bison. A little train takes visitors out. They feed the bison by hand!",
+        "growing": "Just south of Cheyenne, a ranch keeps a herd of bison. Visitors ride a little train out to the pasture. Then they feed the shaggy giants right from their hands!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Cheyenne is home to a supercomputer center where one of the fastest computers in the world helps scientists study weather, storms, and the climate of the whole planet.",
+      "levels": {
+        "starter": "Cheyenne has a super fast computer. It helps study the weather!",
+        "early": "Cheyenne has one of the fastest computers in the world! It helps scientists study weather and storms.",
+        "growing": "Cheyenne is home to a supercomputer center. There, one of the world's fastest computers helps scientists study weather and storms. It helps them study the climate of the whole planet too."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Rodeo is the favorite sport in Cheyenne. Riders try to stay on a bucking bull for eight seconds, and cowgirls race horses around barrels at top speed.",
+      "levels": {
+        "starter": "Cheyenne loves rodeo! Riders try to stay on a bull.",
+        "early": "Rodeo is the favorite sport in Cheyenne. Riders try to ride a bucking bull for eight seconds! Cowgirls race horses around barrels.",
+        "growing": "Rodeo is the favorite sport in Cheyenne. Riders try to stay on a bucking bull for eight seconds. Cowgirls race horses around barrels at top speed!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Trains still rumble right through the middle of Cheyenne day and night. Long freight trains with more than 100 cars are a normal sight downtown.",
+      "levels": {
+        "starter": "Trains rumble through Cheyenne day and night! Some are very long.",
+        "early": "Trains rumble right through Cheyenne day and night! Some freight trains have more than 100 cars.",
+        "growing": "Day and night, trains rumble right through the middle of Cheyenne. Downtown, it is normal to see long freight trains with more than 100 cars!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On a chilly evening in late November, Cheyenne holds a Christmas parade with floats covered in twinkling lights and horses wearing jingling bells.",
+      "levels": {
+        "starter": "Cheyenne has a Christmas parade! Horses wear jingle bells.",
+        "early": "In late November, Cheyenne holds a Christmas parade. Floats twinkle with lights, and horses wear jingling bells!",
+        "growing": "On a chilly evening in late November, Cheyenne holds a Christmas parade. Floats are covered in twinkling lights, and horses wear jingling bells!"
+      }
+    }
   ]
 }

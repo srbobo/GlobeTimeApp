@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "Missouri is in the middle of the United States. The Mississippi River runs along its eastern edge, and the Missouri River flows across the state to meet it near Saint Louis." },
-    { "topic": "geography", "text": "The Ozark Mountains cover southern Missouri with rolling hills, clear springs, and thick forests. The state has more than 7,000 caves, which is why it is called the Cave State." },
-    { "topic": "population", "text": "About 6 million people live in Missouri. The two biggest cities are Kansas City and Saint Louis, one on each side of the state." },
-    { "topic": "culture", "text": "Missouri's nickname is the Show-Me State. People from Missouri are known for not believing something until they see it with their own eyes." },
-    { "topic": "food", "text": "Kansas City is famous for barbecue. Meat is smoked slowly for hours and covered in thick, sweet, tomato-based sauce." },
-    { "topic": "food", "text": "Toasted ravioli was invented in Saint Louis. The little pasta pillows are breaded and fried until crispy, then dipped in tomato sauce." },
-    { "topic": "food", "text": "The ice cream cone became popular at a World's Fair in Saint Louis in 1904, when a waffle seller rolled his waffles into cones to hold ice cream." },
-    { "topic": "language", "text": "People in Missouri even disagree about how to say the state's name. Some say Missour-ee, and others say Missour-uh. Both are fine!" },
-    { "topic": "religion", "text": "Most people in Missouri who follow a religion are Christian. Saint Louis has a famous cathedral whose walls and ceilings are covered with millions of tiny glass mosaic tiles." },
-    { "topic": "landmarks", "text": "The Gateway Arch in Saint Louis is 630 feet tall, the tallest monument in the United States. Tiny tram cars carry visitors up inside the arch to windows at the very top." },
-    { "topic": "culture", "text": "Kansas City is called the City of Fountains because it has more than 200 fountains splashing in its parks, plazas, and streets." },
-    { "topic": "history", "text": "In 1804, the explorers Lewis and Clark set off from near Saint Louis in boats, heading up the Missouri River to explore the unknown West." },
-    { "topic": "history", "text": "The Pony Express started in Saint Joseph, Missouri in 1860. Riders on fast horses carried mail all the way to California in about ten days." },
-    { "topic": "history", "text": "Long ago, pioneer families loaded covered wagons in Independence, Missouri and set out on the Oregon, California, and Santa Fe Trails to find new homes out West." },
-    { "topic": "animals", "text": "The Missouri mule is the state animal. Mules are strong, smart, and a little stubborn, and long ago they pulled wagons west and plowed the farms." },
-    { "topic": "animals", "text": "In the clear, cold streams of the Ozarks lives the hellbender, a wrinkly salamander that can grow almost two feet long. Some people call it the snot otter!" },
-    { "topic": "science", "text": "Missouri's caves were carved by water slowly dissolving limestone over millions of years. Some have rooms as big as a school gym and rivers running through them." },
-    { "topic": "geography", "text": "Lake of the Ozarks is a huge lake made by people when they dammed a river. Its twisting shoreline is more than 1,100 miles long, longer than the coast of California." },
-    { "topic": "sports", "text": "Kansas City is home to the Negro Leagues Baseball Museum, which tells the story of great Black baseball players from long ago, like the pitcher Satchel Paige." },
-    { "topic": "music", "text": "Scott Joplin, the King of Ragtime, wrote his bouncy piano tune the Maple Leaf Rag while living in Sedalia, Missouri." },
-    { "topic": "people", "text": "Mark Twain grew up in Hannibal, Missouri, on the banks of the Mississippi River. His adventures there inspired his famous books about Tom Sawyer and Huckleberry Finn." },
-    { "topic": "people", "text": "Walt Disney spent part of his childhood in the small town of Marceline, Missouri. He said Main Street at Disneyland was inspired by its main street." },
-    { "topic": "government", "text": "Missouri's capital is Jefferson City, named after President Thomas Jefferson. The Capitol building sits on a bluff looking out over the Missouri River." },
-    { "topic": "holidays", "text": "Every Thanksgiving night, Kansas City flips a switch and lights up miles of colorful Christmas lights that outline the buildings of the Country Club Plaza." },
-    { "topic": "fun", "text": "Missouri has towns with some very funny names. There is a town called Peculiar, and another called Tightwad!" }
+    {
+      "topic": "geography",
+      "text": "Missouri is in the middle of the United States. The Mississippi River runs along its eastern edge, and the Missouri River flows across the state to meet it near Saint Louis.",
+      "levels": {
+        "starter": "Missouri is in the middle of America. Two big rivers meet there!",
+        "early": "Missouri is in the middle of the United States. The Missouri River meets the Mississippi near Saint Louis!",
+        "growing": "Missouri is in the middle of the United States. The Mississippi River runs along its east side. The Missouri River flows across the state to meet it near Saint Louis."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Ozark Mountains cover southern Missouri with rolling hills, clear springs, and thick forests. The state has more than 7,000 caves, which is why it is called the Cave State.",
+      "levels": {
+        "starter": "Missouri has lots of caves. It is the Cave State!",
+        "early": "The Ozark Mountains have hills, springs, and forests. Missouri has more than 7,000 caves! It is called the Cave State.",
+        "growing": "The Ozark Mountains cover southern Missouri with rolling hills, clear springs, and thick forests. The state has more than 7,000 caves, so it is called the Cave State."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 6 million people live in Missouri. The two biggest cities are Kansas City and Saint Louis, one on each side of the state.",
+      "levels": {
+        "starter": "Lots of people live in Missouri. It has two big cities!",
+        "early": "About 6 million people live in Missouri. Its biggest cities are Kansas City and Saint Louis!",
+        "growing": "About 6 million people live in Missouri. Its two biggest cities are Kansas City and Saint Louis. They sit on opposite sides of the state!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Missouri's nickname is the Show-Me State. People from Missouri are known for not believing something until they see it with their own eyes.",
+      "levels": {
+        "starter": "Missouri is the Show-Me State. People there want to see it first!",
+        "early": "Missouri is called the Show-Me State. People there believe things only when they see them!",
+        "growing": "Missouri's nickname is the Show-Me State. People from Missouri are known for not believing something until they see it themselves!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Kansas City is famous for barbecue. Meat is smoked slowly for hours and covered in thick, sweet, tomato-based sauce.",
+      "levels": {
+        "starter": "Kansas City has yummy barbecue. The sauce is sweet!",
+        "early": "Kansas City is famous for barbecue. The meat is smoked slowly for hours! It has thick, sweet sauce.",
+        "growing": "Kansas City is famous for barbecue. Meat is smoked slowly for hours, then covered in thick, sweet sauce made with tomatoes."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Toasted ravioli was invented in Saint Louis. The little pasta pillows are breaded and fried until crispy, then dipped in tomato sauce.",
+      "levels": {
+        "starter": "Toasted ravioli came from Saint Louis. It is fried and crispy!",
+        "early": "Toasted ravioli was invented in Saint Louis. The little pasta pillows are fried until crispy!",
+        "growing": "Toasted ravioli was invented in Saint Louis. The little pasta pillows are breaded and fried until crispy. Then they are dipped in tomato sauce!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The ice cream cone became popular at a World's Fair in Saint Louis in 1904, when a waffle seller rolled his waffles into cones to hold ice cream.",
+      "levels": {
+        "starter": "A man rolled waffles into cones. He put ice cream in them!",
+        "early": "A waffle seller rolled his waffles into cones. They held ice cream! This happened at a fair in Saint Louis.",
+        "growing": "The ice cream cone became popular at a World's Fair in Saint Louis in 1904. A waffle seller rolled his waffles into cones to hold ice cream!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Missouri even disagree about how to say the state's name. Some say Missour-ee, and others say Missour-uh. Both are fine!",
+      "levels": {
+        "starter": "Some say Missour-ee. Some say Missour-uh. Both are fine!",
+        "early": "People in Missouri say its name in two ways. Some say Missour-ee, others Missour-uh. Both are fine!",
+        "growing": "People in Missouri even disagree about how to say the state's name. Some say Missour-ee, while others say Missour-uh. Both are fine!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Missouri who follow a religion are Christian. Saint Louis has a famous cathedral whose walls and ceilings are covered with millions of tiny glass mosaic tiles.",
+      "levels": {
+        "starter": "A famous church is in Saint Louis. Its walls have tiny glass tiles!",
+        "early": "Most people in Missouri who follow a religion are Christian. A Saint Louis cathedral is covered in tiny glass tiles!",
+        "growing": "Most people in Missouri who follow a religion are Christian. Saint Louis has a famous cathedral. Its walls and ceilings are covered with millions of tiny glass tiles!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Gateway Arch in Saint Louis is 630 feet tall, the tallest monument in the United States. Tiny tram cars carry visitors up inside the arch to windows at the very top.",
+      "levels": {
+        "starter": "The Gateway Arch is very tall. You can ride up inside it!",
+        "early": "The Gateway Arch in Saint Louis is 630 feet tall. Tiny tram cars carry people up inside it!",
+        "growing": "The Gateway Arch in Saint Louis is 630 feet tall. It is the tallest monument in the United States! Tiny tram cars carry visitors up inside to windows at the top."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Kansas City is called the City of Fountains because it has more than 200 fountains splashing in its parks, plazas, and streets.",
+      "levels": {
+        "starter": "Kansas City has lots of fountains. It is the City of Fountains!",
+        "early": "Kansas City is called the City of Fountains. It has more than 200 fountains!",
+        "growing": "Kansas City is called the City of Fountains. More than 200 fountains splash in its parks, plazas, and streets!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1804, the explorers Lewis and Clark set off from near Saint Louis in boats, heading up the Missouri River to explore the unknown West.",
+      "levels": {
+        "starter": "Lewis and Clark set off in boats. They went to explore the West!",
+        "early": "Lewis and Clark set off in boats near Saint Louis. They went up the Missouri River to explore the West!",
+        "growing": "In 1804, the explorers Lewis and Clark set off in boats from near Saint Louis. They headed up the Missouri River to explore the unknown West."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The Pony Express started in Saint Joseph, Missouri in 1860. Riders on fast horses carried mail all the way to California in about ten days.",
+      "levels": {
+        "starter": "The Pony Express began in Missouri. Riders on fast horses took mail!",
+        "early": "The Pony Express started in Saint Joseph, Missouri. Riders on fast horses carried mail to California. It took about ten days!",
+        "growing": "The Pony Express started in Saint Joseph, Missouri in 1860. Riders on fast horses carried mail all the way to California in about ten days!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, pioneer families loaded covered wagons in Independence, Missouri and set out on the Oregon, California, and Santa Fe Trails to find new homes out West.",
+      "levels": {
+        "starter": "Families packed covered wagons in Missouri. Then they went west!",
+        "early": "Long ago, pioneer families loaded covered wagons in Independence, Missouri. They went west to find new homes!",
+        "growing": "Long ago, pioneer families loaded covered wagons in Independence, Missouri. They set out on the Oregon, California, and Santa Fe Trails. They hoped to find new homes out West!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Missouri mule is the state animal. Mules are strong, smart, and a little stubborn, and long ago they pulled wagons west and plowed the farms.",
+      "levels": {
+        "starter": "The mule is the Missouri animal. Mules are strong and smart!",
+        "early": "The Missouri mule is the state animal. Mules are strong, smart, and a little stubborn! Long ago, they pulled wagons west.",
+        "growing": "The Missouri mule is the state animal. Mules are strong, smart, and a little stubborn. Long ago, they pulled wagons west and plowed the farms!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In the clear, cold streams of the Ozarks lives the hellbender, a wrinkly salamander that can grow almost two feet long. Some people call it the snot otter!",
+      "levels": {
+        "starter": "The hellbender lives in cold streams. Some call it the snot otter!",
+        "early": "The hellbender is a wrinkly salamander in the Ozarks. It can grow almost two feet long! Some call it the snot otter.",
+        "growing": "The hellbender, a wrinkly salamander, lives in the cold streams of the Ozarks. It can grow almost two feet long. Some people call it the snot otter!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Missouri's caves were carved by water slowly dissolving limestone over millions of years. Some have rooms as big as a school gym and rivers running through them.",
+      "levels": {
+        "starter": "Water made Missouri's caves. Some are as big as a gym!",
+        "early": "Water slowly carved Missouri's caves. Some rooms are as big as a school gym! Some caves have rivers inside.",
+        "growing": "Missouri's caves were carved by water slowly dissolving limestone over millions of years. Some caves have rooms as big as a school gym, with rivers running through them!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Lake of the Ozarks is a huge lake made by people when they dammed a river. Its twisting shoreline is more than 1,100 miles long, longer than the coast of California.",
+      "levels": {
+        "starter": "People made Lake of the Ozarks. It is a huge lake!",
+        "early": "People made Lake of the Ozarks by damming a river. Its shore is over 1,100 miles! That is longer than California's coast.",
+        "growing": "Lake of the Ozarks is a huge lake made by people who dammed a river. Its twisting shoreline is more than 1,100 miles long, longer than the coast of California!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Kansas City is home to the Negro Leagues Baseball Museum, which tells the story of great Black baseball players from long ago, like the pitcher Satchel Paige.",
+      "levels": {
+        "starter": "Kansas City has a baseball museum. It tells about great Black players!",
+        "early": "Kansas City has the Negro Leagues Baseball Museum. It tells about great Black players from long ago!",
+        "growing": "Kansas City is home to the Negro Leagues Baseball Museum. It tells the story of great Black baseball players from long ago, like Satchel Paige."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Scott Joplin, the King of Ragtime, wrote his bouncy piano tune the Maple Leaf Rag while living in Sedalia, Missouri.",
+      "levels": {
+        "starter": "Scott Joplin was the King of Ragtime. He made a bouncy piano song!",
+        "early": "Scott Joplin was the King of Ragtime. He wrote the Maple Leaf Rag in Sedalia, Missouri!",
+        "growing": "Scott Joplin, the King of Ragtime, lived in Sedalia, Missouri. There he wrote his bouncy piano tune, the Maple Leaf Rag!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Mark Twain grew up in Hannibal, Missouri, on the banks of the Mississippi River. His adventures there inspired his famous books about Tom Sawyer and Huckleberry Finn.",
+      "levels": {
+        "starter": "Mark Twain grew up in Missouri. He wrote about Tom Sawyer!",
+        "early": "Mark Twain grew up in Hannibal, by the Mississippi River. His adventures there inspired his Tom Sawyer books!",
+        "growing": "Mark Twain grew up in Hannibal, Missouri, beside the Mississippi River. His adventures there gave him ideas for his books about Tom Sawyer and Huckleberry Finn!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Walt Disney spent part of his childhood in the small town of Marceline, Missouri. He said Main Street at Disneyland was inspired by its main street.",
+      "levels": {
+        "starter": "Walt Disney was a kid in Marceline. It gave him ideas for Disneyland!",
+        "early": "Walt Disney lived in Marceline, Missouri, as a boy. He said its main street inspired Main Street at Disneyland!",
+        "growing": "Walt Disney spent part of his childhood in the small town of Marceline, Missouri. He said its main street inspired Main Street at Disneyland!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Missouri's capital is Jefferson City, named after President Thomas Jefferson. The Capitol building sits on a bluff looking out over the Missouri River.",
+      "levels": {
+        "starter": "Jefferson City is Missouri's capital. It was named for a president!",
+        "early": "Missouri's capital is Jefferson City. It is named after President Thomas Jefferson! The Capitol looks out over the Missouri River.",
+        "growing": "Missouri's capital is Jefferson City, named after President Thomas Jefferson. The Capitol building sits on a bluff above the Missouri River."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every Thanksgiving night, Kansas City flips a switch and lights up miles of colorful Christmas lights that outline the buildings of the Country Club Plaza.",
+      "levels": {
+        "starter": "Kansas City turns on lots of lights. It happens on Thanksgiving!",
+        "early": "Every Thanksgiving night, Kansas City flips a switch. Miles of colorful Christmas lights glow!",
+        "growing": "Every Thanksgiving night, Kansas City flips a switch. Miles of colorful Christmas lights outline the buildings of the Country Club Plaza!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Missouri has towns with some very funny names. There is a town called Peculiar, and another called Tightwad!",
+      "levels": {
+        "starter": "Missouri has funny town names. One is Peculiar! Another is Tightwad.",
+        "early": "Missouri has towns with very funny names. There is a town called Peculiar, and one called Tightwad!",
+        "growing": "Missouri has some towns with very funny names. One town is called Peculiar, and another is called Tightwad!"
+      }
+    }
   ]
 }

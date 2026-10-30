@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-europe",
   "facts": [
-    { "topic": "geography", "text": "Bulgaria is in southeastern Europe, with the Black Sea on its east side. The wide Danube River forms its northern border, and the Balkan Mountains run right through the middle of the country." },
-    { "topic": "geography", "text": "Musala, in Bulgaria's Rila Mountains, is the highest peak in the whole Balkan Peninsula. It is about 9,600 feet tall, and snow stays on top for much of the year." },
-    { "topic": "population", "text": "About 7 million people live in Bulgaria. The biggest city is the capital, Sofia, which sits at the foot of Vitosha Mountain, where people can go skiing within sight of the city." },
-    { "topic": "language", "text": "Bulgarians speak Bulgarian and write it with the Cyrillic alphabet, which was developed in Bulgaria more than 1,000 years ago. The word for yes is da, and the word for no is ne." },
-    { "topic": "holidays", "text": "On May 24, Bulgarians celebrate their alphabet, their books, and their teachers. Schoolchildren carry flowers and parade through the streets to honor learning." },
-    { "topic": "religion", "text": "Most people in Bulgaria are Eastern Orthodox Christians. Their churches have golden domes and glowing painted pictures called icons, and Easter is the most important holiday of the year." },
-    { "topic": "landmarks", "text": "Rila Monastery is tucked high in the mountains. It has black and white striped arches, colorful painted walls, and was first founded by a hermit more than 1,000 years ago." },
-    { "topic": "landmarks", "text": "The Alexander Nevsky Cathedral in Sofia is one of the largest Eastern Orthodox churches in the world. Its big domes are covered in real gold and shine in the sunlight." },
-    { "topic": "landmarks", "text": "Plovdiv is one of the oldest cities in Europe, where people have lived for about 6,000 years. Its ancient Roman theater is still used for concerts and plays." },
-    { "topic": "landmarks", "text": "The Belogradchik Rocks are giant red stone towers that look like people, animals, and castles. Legends say they were once living beings that turned to stone." },
-    { "topic": "culture", "text": "Bulgaria's Rose Valley grows roses used in the finest perfumes. Pickers gather the petals at dawn, and it takes about 3,000 pounds of petals to make just one pound of rose oil." },
-    { "topic": "culture", "text": "On March 1, Bulgarians give each other red and white yarn bracelets called martenitsi. You wear yours until you see a stork or a blooming tree, and then you tie it onto a branch for good luck." },
-    { "topic": "culture", "text": "In Bulgaria, people nod their heads to mean no and shake their heads to mean yes, which is the opposite of what Americans do. Visitors often get very confused!" },
-    { "topic": "food", "text": "Bulgaria is famous for yogurt. A special kind of friendly bacteria used to make it is even named after the country, and Bulgarians eat yogurt with almost every meal." },
-    { "topic": "food", "text": "Shopska salad is Bulgaria's favorite salad, made of tomatoes, cucumbers, peppers, and crumbly white cheese. Its red, green, and white colors match the Bulgarian flag." },
-    { "topic": "food", "text": "Banitsa is a flaky pastry filled with cheese and eggs. On New Year's Day, families hide lucky charms inside, and whoever finds one in their slice gets good luck all year." },
-    { "topic": "music", "text": "Bulgarian folk singers are known for their amazing harmonies. One Bulgarian folk song was placed on a golden record and sent into outer space on the Voyager spacecraft!" },
-    { "topic": "culture", "text": "In winter, Bulgarian men called kukeri dress in shaggy fur costumes, wooden masks, and giant clanking bells. They dance through villages to chase away bad luck and welcome spring." },
-    { "topic": "history", "text": "Bulgaria was founded in the year 681, making it one of the oldest countries in Europe. It has kept the same name for more than 1,300 years." },
-    { "topic": "history", "text": "Long before Bulgaria existed, a people called the Thracians lived here. They made beautiful treasures of pure gold, including cups and jugs shaped like animals, that are still being dug up." },
-    { "topic": "sports", "text": "Bulgarians are proud of their athletes in rhythmic gymnastics, wrestling, and weightlifting. Soccer and volleyball are also favorite sports to play and watch." },
-    { "topic": "animals", "text": "Brown bears, wolves, and wild goats called chamois live in Bulgaria's mountains. Along the Danube, rare Dalmatian pelicans with huge pouchy beaks raise their chicks in a nature reserve." },
-    { "topic": "geography", "text": "Bulgaria's Black Sea coast has long golden beaches with names like Sunny Beach and Golden Sands. Families come from all over Europe to swim in the warm water in summer." },
-    { "topic": "science", "text": "John Atanasoff, the son of a Bulgarian immigrant, helped build one of the very first electronic computers. Bulgarians honor him as one of the fathers of the computer." },
-    { "topic": "fun", "text": "Sofia's city motto is It Grows but Does Not Age. The city is named after an old church called Saint Sofia, which has stood there for about 1,500 years." }
+    {
+      "topic": "geography",
+      "text": "Bulgaria is in southeastern Europe, with the Black Sea on its east side. The wide Danube River forms its northern border, and the Balkan Mountains run right through the middle of the country.",
+      "levels": {
+        "starter": "Bulgaria is in Europe. It is by the Black Sea!",
+        "early": "Bulgaria is in southeastern Europe, by the Black Sea. The Danube River runs along its north side! Mountains run through the middle.",
+        "growing": "Bulgaria is in southeastern Europe, with the Black Sea to the east. The wide Danube River forms its northern border. The Balkan Mountains run right through the middle!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Musala, in Bulgaria's Rila Mountains, is the highest peak in the whole Balkan Peninsula. It is about 9,600 feet tall, and snow stays on top for much of the year.",
+      "levels": {
+        "starter": "Musala is a very tall peak. It is often snowy on top!",
+        "early": "Musala is the highest peak on the Balkan Peninsula! Snow stays on top much of the year.",
+        "growing": "Musala, in Bulgaria's Rila Mountains, is the highest peak in the whole Balkan Peninsula. It is about 9,600 feet tall, with snow on top for much of the year."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 7 million people live in Bulgaria. The biggest city is the capital, Sofia, which sits at the foot of Vitosha Mountain, where people can go skiing within sight of the city.",
+      "levels": {
+        "starter": "Sofia is the biggest city in Bulgaria. People ski close by!",
+        "early": "About 7 million people live in Bulgaria. Sofia is the capital and biggest city. People can ski on a mountain nearby!",
+        "growing": "About 7 million people live in Bulgaria. Its biggest city is the capital, Sofia, at the foot of Vitosha Mountain. People can ski there within sight of the city!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Bulgarians speak Bulgarian and write it with the Cyrillic alphabet, which was developed in Bulgaria more than 1,000 years ago. The word for yes is da, and the word for no is ne.",
+      "levels": {
+        "starter": "In Bulgaria, yes is da. No is ne!",
+        "early": "Bulgarians write with the Cyrillic alphabet. It was made in Bulgaria over 1,000 years ago! Yes is da, and no is ne.",
+        "growing": "Bulgarians speak Bulgarian and write it with the Cyrillic alphabet. That alphabet was developed in Bulgaria more than 1,000 years ago. Yes is da, and no is ne!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On May 24, Bulgarians celebrate their alphabet, their books, and their teachers. Schoolchildren carry flowers and parade through the streets to honor learning.",
+      "levels": {
+        "starter": "Bulgaria has a day to honor teachers. Kids march with flowers!",
+        "early": "On May 24, Bulgarians celebrate their alphabet, books, and teachers. Kids parade through the streets with flowers!",
+        "growing": "Every May 24 is a day for Bulgaria's alphabet, books, and teachers. Schoolchildren parade through the streets with flowers to honor learning!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Bulgaria are Eastern Orthodox Christians. Their churches have golden domes and glowing painted pictures called icons, and Easter is the most important holiday of the year.",
+      "levels": {
+        "starter": "Most people in Bulgaria are Orthodox Christians. Easter is the big day!",
+        "early": "Most Bulgarians are Eastern Orthodox Christians. Their churches have golden domes and painted icons. Easter is their most important holiday!",
+        "growing": "Most Bulgarians are Eastern Orthodox Christians. Inside golden-domed churches, painted pictures called icons seem to glow. Easter is their most important holiday of the year."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Rila Monastery is tucked high in the mountains. It has black and white striped arches, colorful painted walls, and was first founded by a hermit more than 1,000 years ago.",
+      "levels": {
+        "starter": "Rila Monastery is high in the mountains. It has striped arches!",
+        "early": "Rila Monastery is high in the mountains. It has black and white striped arches! A hermit started it over 1,000 years ago.",
+        "growing": "Rila Monastery is tucked high in the mountains. It has black and white striped arches and colorful painted walls. A hermit founded it more than 1,000 years ago."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Alexander Nevsky Cathedral in Sofia is one of the largest Eastern Orthodox churches in the world. Its big domes are covered in real gold and shine in the sunlight.",
+      "levels": {
+        "starter": "The Alexander Nevsky Cathedral is huge. Its domes are covered in real gold!",
+        "early": "The Alexander Nevsky Cathedral is in Sofia. It is one of the world's largest Eastern Orthodox churches! Its domes have real gold.",
+        "growing": "Sofia's Alexander Nevsky Cathedral is one of the world's largest Eastern Orthodox churches. Its big domes are covered in real gold and shine in the sunlight!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Plovdiv is one of the oldest cities in Europe, where people have lived for about 6,000 years. Its ancient Roman theater is still used for concerts and plays.",
+      "levels": {
+        "starter": "Plovdiv is a very old city. People still use its Roman theater!",
+        "early": "People have lived in Plovdiv for about 6,000 years! Its old Roman theater is still used for shows.",
+        "growing": "Plovdiv is one of the oldest cities in Europe. People have lived there for about 6,000 years! Its ancient Roman theater is still used for concerts and plays."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Belogradchik Rocks are giant red stone towers that look like people, animals, and castles. Legends say they were once living beings that turned to stone.",
+      "levels": {
+        "starter": "The Belogradchik Rocks are tall and red. They look like animals and castles!",
+        "early": "The Belogradchik Rocks are giant red stone towers. They look like people, animals, and castles! Legends say they were once alive.",
+        "growing": "The Belogradchik Rocks are giant red stone towers shaped like people, animals, and castles. Legends say they were once living beings that turned to stone!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Bulgaria's Rose Valley grows roses used in the finest perfumes. Pickers gather the petals at dawn, and it takes about 3,000 pounds of petals to make just one pound of rose oil.",
+      "levels": {
+        "starter": "Bulgaria grows roses for perfume. It takes lots and lots of petals!",
+        "early": "Bulgaria's Rose Valley grows roses for fine perfumes. About 3,000 pounds of petals make one pound of oil!",
+        "growing": "In Bulgaria's Rose Valley, roses are grown for the finest perfumes. Pickers gather the petals at dawn. About 3,000 pounds of petals make just one pound of rose oil!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "On March 1, Bulgarians give each other red and white yarn bracelets called martenitsi. You wear yours until you see a stork or a blooming tree, and then you tie it onto a branch for good luck.",
+      "levels": {
+        "starter": "Bulgarians give red and white bracelets. They go on a tree for luck!",
+        "early": "On March 1, Bulgarians share red and white yarn bracelets. See a stork? Then tie yours onto a tree for luck!",
+        "growing": "On March 1, Bulgarians trade red and white yarn bracelets called martenitsi. Wear yours until you see a stork or a blooming tree. Then tie it onto a branch for good luck!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Bulgaria, people nod their heads to mean no and shake their heads to mean yes, which is the opposite of what Americans do. Visitors often get very confused!",
+      "levels": {
+        "starter": "In Bulgaria, a nod means no! A head shake means yes.",
+        "early": "In Bulgaria, people nod to mean no. They shake their heads to mean yes! Visitors often get confused.",
+        "growing": "In Bulgaria, people nod their heads to mean no and shake them to mean yes. That is the opposite of what Americans do, so visitors often get confused!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Bulgaria is famous for yogurt. A special kind of friendly bacteria used to make it is even named after the country, and Bulgarians eat yogurt with almost every meal.",
+      "levels": {
+        "starter": "Bulgaria is famous for yogurt! People eat it with most meals.",
+        "early": "Bulgaria is famous for yogurt. One kind of good bacteria is named for Bulgaria!",
+        "growing": "Bulgaria is famous for yogurt. A special kind of friendly bacteria used to make it is named after the country! Bulgarians eat yogurt with almost every meal."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Shopska salad is Bulgaria's favorite salad, made of tomatoes, cucumbers, peppers, and crumbly white cheese. Its red, green, and white colors match the Bulgarian flag.",
+      "levels": {
+        "starter": "Shopska salad has tomatoes and cheese. Its colors match the flag!",
+        "early": "Shopska salad is Bulgaria's favorite salad. It has tomatoes, cucumbers, peppers, and white cheese. Its colors match the flag!",
+        "growing": "Shopska salad, Bulgaria's favorite, is made of tomatoes, cucumbers, peppers, and crumbly white cheese. Its red, green, and white colors match the Bulgarian flag!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Banitsa is a flaky pastry filled with cheese and eggs. On New Year's Day, families hide lucky charms inside, and whoever finds one in their slice gets good luck all year.",
+      "levels": {
+        "starter": "Banitsa is a cheese pastry. Find a charm inside for luck!",
+        "early": "Banitsa is a flaky cheese and egg pastry. On New Year's Day, families hide lucky charms inside! Finding one brings good luck.",
+        "growing": "Banitsa is a flaky pastry filled with cheese and eggs. On New Year's Day, families hide lucky charms inside. Whoever finds one in their slice gets good luck all year!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Bulgarian folk singers are known for their amazing harmonies. One Bulgarian folk song was placed on a golden record and sent into outer space on the Voyager spacecraft!",
+      "levels": {
+        "starter": "A Bulgarian song went to space! It is on a gold record.",
+        "early": "Bulgarian folk singers make amazing harmonies. One Bulgarian song went into space! It was on a golden record.",
+        "growing": "Bulgarian folk singers are known for their amazing harmonies. One of their songs was put on a golden record. It flew into outer space on the Voyager spacecraft!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In winter, Bulgarian men called kukeri dress in shaggy fur costumes, wooden masks, and giant clanking bells. They dance through villages to chase away bad luck and welcome spring.",
+      "levels": {
+        "starter": "Kukeri wear fur, masks, and big bells. They chase away bad luck!",
+        "early": "In winter, kukeri wear shaggy fur and wooden masks. They dance with clanking bells to chase away bad luck!",
+        "growing": "In winter, men called kukeri wear shaggy fur costumes, wooden masks, and giant clanking bells. They dance through villages to chase away bad luck and welcome spring!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Bulgaria was founded in the year 681, making it one of the oldest countries in Europe. It has kept the same name for more than 1,300 years.",
+      "levels": {
+        "starter": "Bulgaria is a very old country. Its name has stayed the same!",
+        "early": "Bulgaria began in the year 681. It is one of the oldest countries in Europe! Its name has not changed.",
+        "growing": "Bulgaria was founded in the year 681. That makes it one of the oldest countries in Europe. It has kept the same name for more than 1,300 years!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long before Bulgaria existed, a people called the Thracians lived here. They made beautiful treasures of pure gold, including cups and jugs shaped like animals, that are still being dug up.",
+      "levels": {
+        "starter": "Long ago, the Thracians lived here. They made gold cups shaped like animals!",
+        "early": "Long ago, the Thracians lived here. They made cups and jugs of gold shaped like animals! People are still digging them up.",
+        "growing": "Long before Bulgaria existed, a people called the Thracians lived here. They made treasures of pure gold, like cups and jugs shaped like animals. People are still digging them up!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Bulgarians are proud of their athletes in rhythmic gymnastics, wrestling, and weightlifting. Soccer and volleyball are also favorite sports to play and watch.",
+      "levels": {
+        "starter": "Bulgaria is proud of its gymnasts! People love soccer too.",
+        "early": "Bulgaria is proud of its gymnasts and wrestlers. People love soccer and volleyball too!",
+        "growing": "Bulgaria is proud of its stars in rhythmic gymnastics, wrestling, and weightlifting. People also love to play and watch soccer and volleyball!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Brown bears, wolves, and wild goats called chamois live in Bulgaria's mountains. Along the Danube, rare Dalmatian pelicans with huge pouchy beaks raise their chicks in a nature reserve.",
+      "levels": {
+        "starter": "Bears and wolves live in Bulgaria's mountains. Pelicans have big beaks!",
+        "early": "Brown bears, wolves, and wild goats live in Bulgaria's mountains. Rare pelicans raise chicks by the Danube!",
+        "growing": "Brown bears, wolves, and wild goats called chamois live in Bulgaria's mountains. Along the Danube, rare Dalmatian pelicans with huge, pouchy beaks raise their chicks!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Bulgaria's Black Sea coast has long golden beaches with names like Sunny Beach and Golden Sands. Families come from all over Europe to swim in the warm water in summer.",
+      "levels": {
+        "starter": "Bulgaria has long golden beaches. One is called Sunny Beach!",
+        "early": "Bulgaria's Black Sea coast has long golden beaches. Families from all over Europe swim there in summer!",
+        "growing": "Bulgaria's Black Sea coast has long golden beaches, like Sunny Beach and Golden Sands. In summer, families from all over Europe come to swim in the warm water."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "John Atanasoff, the son of a Bulgarian immigrant, helped build one of the very first electronic computers. Bulgarians honor him as one of the fathers of the computer.",
+      "levels": {
+        "starter": "John Atanasoff helped build an early computer. Bulgaria is proud of him!",
+        "early": "John Atanasoff helped build one of the first computers. Bulgarians call him a father of the computer!",
+        "growing": "John Atanasoff was the son of a Bulgarian immigrant. He helped build one of the first electronic computers. Bulgarians honor him as one of the fathers of the computer."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Sofia's city motto is It Grows but Does Not Age. The city is named after an old church called Saint Sofia, which has stood there for about 1,500 years.",
+      "levels": {
+        "starter": "Sofia is named for an old church. It has stood a very long time!",
+        "early": "Sofia's motto is It Grows but Does Not Age. The city is named after an old church!",
+        "growing": "Sofia's city motto is It Grows but Does Not Age. The city is named after Saint Sofia, a church about 1,500 years old!"
+      }
+    }
   ]
 }

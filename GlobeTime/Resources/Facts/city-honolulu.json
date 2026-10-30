@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-hi",
   "facts": [
-    { "topic": "geography", "text": "Honolulu is on the south shore of Oahu, one of the Hawaiian Islands, out in the middle of the Pacific Ocean. California is about 2,400 miles away." },
-    { "topic": "geography", "text": "Honolulu is the only state capital in the United States that sits on an island. From it, you can fly for hours in any direction and see nothing but ocean." },
-    { "topic": "landmarks", "text": "Diamond Head is a volcano crater that rises right at the edge of Honolulu. Sailors gave it the name when they found sparkling crystals and thought they were diamonds." },
-    { "topic": "landmarks", "text": "Iolani Palace in Honolulu is the only royal palace in the United States. Hawaiian kings and queens lived there, and it had electric lights before the White House did." },
-    { "topic": "landmarks", "text": "Waikiki Beach is Honolulu's most famous stretch of sand. Hawaiian royalty once vacationed there, and now beginners learn to surf on its gentle waves." },
-    { "topic": "landmarks", "text": "Aloha Tower stands by Honolulu's harbor with a clock on each side. For many years it was the tallest building in Hawaii, welcoming ships arriving from far away." },
-    { "topic": "population", "text": "About 350,000 people live in the city of Honolulu, and about a million people live on the whole island of Oahu." },
-    { "topic": "culture", "text": "In Honolulu, people greet friends with a lei, a necklace of fresh flowers, and the word aloha, which can mean hello, goodbye, and love." },
-    { "topic": "culture", "text": "Hula dancers tell stories with their hands, swaying hips, and feet. At sunset on Waikiki Beach, there are free hula shows under the trees." },
-    { "topic": "food", "text": "Shave ice is a favorite treat in Honolulu. It is a fluffy mound of ice drizzled with rainbow syrups, sometimes with a scoop of ice cream hidden at the bottom." },
-    { "topic": "food", "text": "A Honolulu plate lunch has two scoops of rice, a scoop of macaroni salad, and meat like teriyaki chicken, all packed together on one plate." },
-    { "topic": "food", "text": "Poke is a Honolulu favorite made of cubes of fresh raw tuna mixed with seaweed, onions, and soy sauce. Many families pick some up at the grocery store." },
-    { "topic": "religion", "text": "Many people in Honolulu are Christian, and the city also has Buddhist temples and Shinto shrines. Kawaiahao Church downtown was built from about 14,000 blocks of coral rock." },
-    { "topic": "language", "text": "English and Hawaiian are both official languages in Honolulu. The Hawaiian alphabet has only 13 letters, and the name Honolulu means sheltered bay." },
-    { "topic": "language", "text": "Many people in Honolulu also speak Hawaiian Pidgin, a friendly local way of talking. If food tastes amazing, someone might say it is broke da mouth!" },
-    { "topic": "history", "text": "King Kamehameha the First united the Hawaiian Islands and later made Honolulu his home. A golden statue of him stands downtown across from Iolani Palace." },
-    { "topic": "history", "text": "Pearl Harbor is a big natural harbor on the west side of Honolulu where Navy ships dock. Long ago Hawaiians called it Wai Momi, water of pearl, because pearl oysters lived there." },
-    { "topic": "animals", "text": "Green sea turtles called honu swim near Honolulu's beaches, and sometimes a Hawaiian monk seal naps on the sand. It is against the law to touch them." },
-    { "topic": "animals", "text": "Hanauma Bay, near Honolulu, is an old volcano crater filled with sea water. Kids snorkel there among parrotfish and a reef triggerfish with a very long Hawaiian name, the humuhumu." },
-    { "topic": "sports", "text": "Surfing was born in Hawaii, and Duke Kahanamoku of Honolulu, an Olympic swimming champion, taught the world to ride waves. His statue on Waikiki Beach is often draped in leis." },
-    { "topic": "music", "text": "The ukulele, whose name means jumping flea in Hawaiian, is heard all over Honolulu. Its small body and four strings make a bright, happy sound." },
-    { "topic": "science", "text": "Honolulu has one of the most pleasant climates in the world. It is about 80 degrees almost every day of the year, and trade winds blow in from the ocean to keep things fresh." },
-    { "topic": "holidays", "text": "On the eleventh of June, Honolulu celebrates King Kamehameha Day. People drape his statue in long flower leis, and horseback riders in flowing dresses parade through the city." },
-    { "topic": "government", "text": "Honolulu is the capital of Hawaii. The state capitol has no dome and an open center where you can see the sky, and it is surrounded by a pool like an island in the sea." },
-    { "topic": "fun", "text": "Honolulu sees so many rainbows that Hawaii's license plates have a rainbow on them, and the city's college sports teams are called the Rainbow Warriors." }
+    {
+      "topic": "geography",
+      "text": "Honolulu is on the south shore of Oahu, one of the Hawaiian Islands, out in the middle of the Pacific Ocean. California is about 2,400 miles away.",
+      "levels": {
+        "starter": "Honolulu is on the island of Oahu. It is far out in the sea!",
+        "early": "Honolulu is on Oahu, one of the Hawaiian Islands. California is about 2,400 miles away!",
+        "growing": "Honolulu is on the south shore of Oahu, one of the Hawaiian Islands. They sit in the middle of the Pacific Ocean, about 2,400 miles from California."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Honolulu is the only state capital in the United States that sits on an island. From it, you can fly for hours in any direction and see nothing but ocean.",
+      "levels": {
+        "starter": "Honolulu is a capital on an island! The ocean is all around.",
+        "early": "Honolulu is the only state capital on an island. You can fly for hours and see only ocean!",
+        "growing": "Honolulu is the only state capital in the United States that sits on an island. From there, you can fly for hours in any direction and see only ocean!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Diamond Head is a volcano crater that rises right at the edge of Honolulu. Sailors gave it the name when they found sparkling crystals and thought they were diamonds.",
+      "levels": {
+        "starter": "Diamond Head is a volcano crater. Sailors thought they found diamonds there!",
+        "early": "Diamond Head is a volcano crater by Honolulu. Sailors found sparkly crystals there. They thought they were diamonds!",
+        "growing": "Diamond Head is a volcano crater that rises at the edge of Honolulu. Sailors named it after finding sparkling crystals they thought were diamonds!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Iolani Palace in Honolulu is the only royal palace in the United States. Hawaiian kings and queens lived there, and it had electric lights before the White House did.",
+      "levels": {
+        "starter": "Iolani Palace is in Honolulu. Kings and queens lived there!",
+        "early": "Iolani Palace is America's only royal palace. Hawaiian kings and queens lived there! It had electric lights before the White House.",
+        "growing": "Iolani Palace in Honolulu is the only royal palace in the United States. Hawaiian kings and queens lived there. It even had electric lights before the White House did!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Waikiki Beach is Honolulu's most famous stretch of sand. Hawaiian royalty once vacationed there, and now beginners learn to surf on its gentle waves.",
+      "levels": {
+        "starter": "Waikiki Beach is in Honolulu. People learn to surf there!",
+        "early": "Waikiki Beach is Honolulu's most famous beach. Kings and queens once vacationed there! Now beginners learn to surf.",
+        "growing": "Waikiki Beach is Honolulu's most famous stretch of sand. Hawaiian royalty once vacationed there. Now beginners learn to surf on its gentle waves!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Aloha Tower stands by Honolulu's harbor with a clock on each side. For many years it was the tallest building in Hawaii, welcoming ships arriving from far away.",
+      "levels": {
+        "starter": "Aloha Tower is by the harbor. It has a clock on each side!",
+        "early": "Aloha Tower stands by Honolulu's harbor. It has a clock on each side! It welcomed ships from far away.",
+        "growing": "Aloha Tower stands by Honolulu's harbor with a clock on each side. For many years, it was the tallest building in Hawaii!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 350,000 people live in the city of Honolulu, and about a million people live on the whole island of Oahu.",
+      "levels": {
+        "starter": "Lots of people live in Honolulu! Even more live on Oahu.",
+        "early": "About 350,000 people live in Honolulu. About a million people live on the whole island!",
+        "growing": "The city of Honolulu has about 350,000 people. The whole island of Oahu has about a million!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Honolulu, people greet friends with a lei, a necklace of fresh flowers, and the word aloha, which can mean hello, goodbye, and love.",
+      "levels": {
+        "starter": "In Honolulu, friends get a lei. It is made of flowers! They say aloha.",
+        "early": "In Honolulu, people greet friends with a lei. It is a necklace of fresh flowers! Aloha can mean hello, goodbye, and love.",
+        "growing": "In Honolulu, people greet friends with a lei, a necklace of fresh flowers. They also say aloha, which can mean hello, goodbye, and love!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Hula dancers tell stories with their hands, swaying hips, and feet. At sunset on Waikiki Beach, there are free hula shows under the trees.",
+      "levels": {
+        "starter": "Hula dancers tell stories with their hands! You can watch them at the beach.",
+        "early": "Hula dancers tell stories with their hands, hips, and feet. Waikiki Beach has free hula shows at sunset!",
+        "growing": "Hula dancers use their hands, swaying hips, and feet to tell stories. Free hula shows happen at sunset under the trees on Waikiki Beach!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Shave ice is a favorite treat in Honolulu. It is a fluffy mound of ice drizzled with rainbow syrups, sometimes with a scoop of ice cream hidden at the bottom.",
+      "levels": {
+        "starter": "Shave ice is a Honolulu treat! It has rainbow syrup.",
+        "early": "Shave ice is a favorite treat in Honolulu. It is fluffy ice with rainbow syrups! Some hide ice cream at the bottom.",
+        "growing": "Shave ice is a favorite treat in Honolulu. It is a fluffy mound of ice drizzled with rainbow syrups. Sometimes a scoop of ice cream is hidden at the bottom!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A Honolulu plate lunch has two scoops of rice, a scoop of macaroni salad, and meat like teriyaki chicken, all packed together on one plate.",
+      "levels": {
+        "starter": "Honolulu has the plate lunch. It has rice, salad, and meat!",
+        "early": "A Honolulu plate lunch has two scoops of rice. It also has macaroni salad and meat!",
+        "growing": "A Honolulu plate lunch has two scoops of rice and a scoop of macaroni salad. It also has meat like teriyaki chicken, all on one plate!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Poke is a Honolulu favorite made of cubes of fresh raw tuna mixed with seaweed, onions, and soy sauce. Many families pick some up at the grocery store.",
+      "levels": {
+        "starter": "Poke is a Honolulu food. It is made of fresh fish!",
+        "early": "Poke is a Honolulu favorite. It is made of fresh raw tuna cubes. Many families buy it at the grocery store!",
+        "growing": "Poke is a Honolulu favorite made of cubes of fresh raw tuna. The fish is mixed with seaweed, onions, and soy sauce. Many families pick some up at the grocery store!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Honolulu are Christian, and the city also has Buddhist temples and Shinto shrines. Kawaiahao Church downtown was built from about 14,000 blocks of coral rock.",
+      "levels": {
+        "starter": "Many people in Honolulu are Christian. One church is made of coral!",
+        "early": "Many people in Honolulu are Christian. The city also has Buddhist temples and Shinto shrines. One church is built from coral!",
+        "growing": "Many people in Honolulu are Christian. The city also has Buddhist temples and Shinto shrines. Kawaiahao Church downtown was built from about 14,000 blocks of coral rock!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English and Hawaiian are both official languages in Honolulu. The Hawaiian alphabet has only 13 letters, and the name Honolulu means sheltered bay.",
+      "levels": {
+        "starter": "People in Honolulu speak English and Hawaiian. Hawaiian has very few letters!",
+        "early": "English and Hawaiian are both official languages in Honolulu. The Hawaiian alphabet has only 13 letters! Honolulu means sheltered bay.",
+        "growing": "English and Hawaiian are both official languages in Honolulu. The Hawaiian alphabet has only 13 letters. The name Honolulu means sheltered bay!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Many people in Honolulu also speak Hawaiian Pidgin, a friendly local way of talking. If food tastes amazing, someone might say it is broke da mouth!",
+      "levels": {
+        "starter": "Many people in Honolulu speak Pidgin. Yummy food is broke da mouth!",
+        "early": "Many people in Honolulu speak Hawaiian Pidgin. It is a friendly local way of talking. Yummy food is broke da mouth!",
+        "growing": "Lots of people in Honolulu speak Hawaiian Pidgin, a friendly local way of talking. When food tastes amazing, you might hear that it is broke da mouth!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "King Kamehameha the First united the Hawaiian Islands and later made Honolulu his home. A golden statue of him stands downtown across from Iolani Palace.",
+      "levels": {
+        "starter": "King Kamehameha joined the islands. His gold statue is in Honolulu!",
+        "early": "King Kamehameha the First united the Hawaiian Islands. Later he made Honolulu his home. A golden statue of him stands downtown!",
+        "growing": "King Kamehameha the First united the Hawaiian Islands and later made Honolulu his home. A golden statue of him stands downtown, across from Iolani Palace."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Pearl Harbor is a big natural harbor on the west side of Honolulu where Navy ships dock. Long ago Hawaiians called it Wai Momi, water of pearl, because pearl oysters lived there.",
+      "levels": {
+        "starter": "Pearl Harbor is by Honolulu. Pearl oysters once lived there!",
+        "early": "Navy ships dock at Pearl Harbor near Honolulu. Hawaiians called it Wai Momi, water of pearl! Pearl oysters lived there.",
+        "growing": "Pearl Harbor is a big natural harbor in Honolulu where Navy ships dock. Long ago, Hawaiians called it Wai Momi, water of pearl, because pearl oysters lived there."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Green sea turtles called honu swim near Honolulu's beaches, and sometimes a Hawaiian monk seal naps on the sand. It is against the law to touch them.",
+      "levels": {
+        "starter": "Sea turtles swim near Honolulu! Seals nap on the sand. Do not touch them!",
+        "early": "Green sea turtles called honu swim near Honolulu. Sometimes a monk seal naps on the sand! You may not touch them.",
+        "growing": "Green sea turtles called honu swim near Honolulu's beaches. Sometimes a Hawaiian monk seal naps on the sand. It is against the law to touch them!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Hanauma Bay, near Honolulu, is an old volcano crater filled with sea water. Kids snorkel there among parrotfish and a reef triggerfish with a very long Hawaiian name, the humuhumu.",
+      "levels": {
+        "starter": "Hanauma Bay is in an old volcano. Kids swim with fish there!",
+        "early": "Hanauma Bay is a crater full of sea water. Kids snorkel with parrotfish and a fish called the humuhumu!",
+        "growing": "Hanauma Bay, near Honolulu, is an old volcano crater filled with sea water. Kids snorkel among parrotfish and a reef triggerfish with a very long Hawaiian name. It is called the humuhumu!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Surfing was born in Hawaii, and Duke Kahanamoku of Honolulu, an Olympic swimming champion, taught the world to ride waves. His statue on Waikiki Beach is often draped in leis.",
+      "levels": {
+        "starter": "Surfing was born in Hawaii! Duke Kahanamoku taught the world to surf.",
+        "early": "Surfing was born in Hawaii. Duke Kahanamoku of Honolulu taught the world to ride waves! His statue is on Waikiki Beach.",
+        "growing": "Surfing was born in Hawaii. Duke Kahanamoku of Honolulu, an Olympic swimming champion, taught the world to ride waves. His statue on Waikiki Beach is often draped in leis."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The ukulele, whose name means jumping flea in Hawaiian, is heard all over Honolulu. Its small body and four strings make a bright, happy sound.",
+      "levels": {
+        "starter": "The ukulele is small. Its name means jumping flea!",
+        "early": "The ukulele is heard all over Honolulu. Its name means jumping flea in Hawaiian! It has four strings.",
+        "growing": "You hear the ukulele all over Honolulu. Its name means jumping flea in Hawaiian! Its small body and four strings make a bright, happy sound."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Honolulu has one of the most pleasant climates in the world. It is about 80 degrees almost every day of the year, and trade winds blow in from the ocean to keep things fresh.",
+      "levels": {
+        "starter": "Honolulu is warm almost every day! Ocean winds keep it fresh.",
+        "early": "Honolulu has very nice weather. It is about 80 degrees almost every day! Winds from the ocean keep it fresh.",
+        "growing": "Honolulu has one of the most pleasant climates in the world. It is about 80 degrees almost every day. Trade winds from the ocean keep things fresh."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On the eleventh of June, Honolulu celebrates King Kamehameha Day. People drape his statue in long flower leis, and horseback riders in flowing dresses parade through the city.",
+      "levels": {
+        "starter": "Honolulu has a day for King Kamehameha! People put flowers on his statue.",
+        "early": "On June 11, Honolulu celebrates King Kamehameha Day. People drape his statue in long flower leis! Horse riders parade too.",
+        "growing": "On the eleventh of June, Honolulu celebrates King Kamehameha Day. People drape his statue in long flower leis. Horseback riders in flowing dresses parade through the city!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Honolulu is the capital of Hawaii. The state capitol has no dome and an open center where you can see the sky, and it is surrounded by a pool like an island in the sea.",
+      "levels": {
+        "starter": "Honolulu is the capital of Hawaii. The capitol building has no dome!",
+        "early": "Honolulu is the capital of Hawaii. Its capitol has no dome and an open middle! A pool goes all around it.",
+        "growing": "Honolulu is the capital of Hawaii. Its state capitol has no dome, and its open center lets you see the sky. A pool surrounds it, like an island in the sea!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Honolulu sees so many rainbows that Hawaii's license plates have a rainbow on them, and the city's college sports teams are called the Rainbow Warriors.",
+      "levels": {
+        "starter": "Honolulu has lots of rainbows! Hawaii car plates have one too.",
+        "early": "Honolulu sees so many rainbows! Hawaii's license plates have a rainbow on them. The city's college teams are the Rainbow Warriors!",
+        "growing": "Honolulu sees so many rainbows that Hawaii's license plates have a rainbow on them. The city's college sports teams are even called the Rainbow Warriors!"
+      }
+    }
   ]
 }

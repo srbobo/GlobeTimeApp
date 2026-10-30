@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-nc",
   "facts": [
-    { "topic": "geography", "text": "Charlotte is in the middle of North Carolina, in a region of rolling hills called the Piedmont. The mountains are a couple of hours to the west and the beaches a few hours to the east." },
-    { "topic": "geography", "text": "Charlotte sits so close to the South Carolina border that the Carowinds amusement park on the edge of town has the state line running right through it." },
-    { "topic": "geography", "text": "Charlotte is famous for its trees. Tall willow oaks line the streets and spread their branches over the roads like a big green roof." },
-    { "topic": "population", "text": "About 900,000 people live in Charlotte, making it the biggest city in North Carolina. New neighbors move there every single day, so it keeps growing." },
-    { "topic": "history", "text": "Charlotte is named after Queen Charlotte, the wife of a British king from long ago. That is why it is nicknamed the Queen City, and a little crown is its symbol." },
-    { "topic": "history", "text": "In 1799, a boy near Charlotte found a shiny yellow rock as heavy as a bowling ball in a creek. His family used it as a doorstop for years before learning it was a 17-pound gold nugget!" },
-    { "topic": "history", "text": "After gold was found nearby, the United States opened a mint in Charlotte to turn the gold into coins. The old mint building is now an art museum, the first one in North Carolina." },
-    { "topic": "landmarks", "text": "Charlotte's tallest skyscraper stands about 871 feet tall and has a crown-shaped top. People in Charlotte call their downtown Uptown instead." },
-    { "topic": "landmarks", "text": "The United States National Whitewater Center in Charlotte has the world's largest man-made whitewater river. Olympic kayakers train there, and families raft on it for fun." },
-    { "topic": "landmarks", "text": "At Discovery Place in Charlotte, kids can walk through an indoor rainforest, touch sea creatures in an aquarium, and watch lightning crackle in a science show." },
-    { "topic": "landmarks", "text": "The NASCAR Hall of Fame in Charlotte celebrates stock car racing. Visitors can sit in racing simulators and see real race cars that once zoomed around the track." },
-    { "topic": "culture", "text": "Charlotte is one of the biggest banking centers in the United States. Many of the tall towers in Uptown are full of people who help keep the country's money safe." },
-    { "topic": "culture", "text": "Stock car racing is a big part of life in Charlotte. Many racing teams build their cars in shops around the city, and a huge speedway just outside town seats tens of thousands of fans." },
-    { "topic": "food", "text": "Barbecue in Charlotte means slow-cooked pulled pork with a tangy vinegar sauce, served with coleslaw and hush puppies, which are little fried balls of cornbread." },
-    { "topic": "food", "text": "A famous fried chicken and biscuit restaurant chain began in Charlotte, and so did the company that first sold peanut butter sandwich crackers in little packs." },
-    { "topic": "food", "text": "Sweet tea is the drink of choice in Charlotte. It is brewed strong, sweetened while it is hot, and then poured over lots of ice on a warm afternoon." },
-    { "topic": "language", "text": "People in Charlotte speak English with a touch of Southern charm, so you will hear y'all a lot. Many families in the city speak Spanish at home too." },
-    { "topic": "religion", "text": "Charlotte has so many churches that it has been nicknamed the City of Churches. Most people are Christian, and the city also has mosques, temples, and synagogues." },
-    { "topic": "government", "text": "Charlotte is the biggest city in North Carolina, but it is not the state capital. That job belongs to Raleigh. Charlotte has its own mayor and city council to run the city." },
-    { "topic": "sports", "text": "Charlotte's basketball team is called the Hornets. The name goes back more than 200 years, when a British general grumbled that the town fought like a hornet's nest." },
-    { "topic": "sports", "text": "The Carolina Panthers football team plays in a stadium right in Uptown Charlotte, with giant black panther statues guarding the entrances." },
-    { "topic": "science", "text": "A museum in Charlotte keeps the real airplane that a pilot once landed safely on the Hudson River in New York after its engines stopped. Everyone on board was okay, and the plane was headed to Charlotte." },
-    { "topic": "fun", "text": "Charlotte's airport is one of the busiest in the country, and it is famous for its white rocking chairs. Travelers rock and relax while they wait for their planes." },
-    { "topic": "music", "text": "In the 1930s, record companies set up studios in Charlotte hotels. Many early country and gospel songs were recorded there before the music spread across the nation." },
-    { "topic": "holidays", "text": "Every Thanksgiving morning, Charlotte holds a big parade through Uptown with giant balloons, marching bands, and dancers, and families line the streets to watch." }
+    {
+      "topic": "geography",
+      "text": "Charlotte is in the middle of North Carolina, in a region of rolling hills called the Piedmont. The mountains are a couple of hours to the west and the beaches a few hours to the east.",
+      "levels": {
+        "starter": "Charlotte is in North Carolina. It has rolling hills!",
+        "early": "Charlotte is in the middle of North Carolina. Mountains are to the west and beaches to the east!",
+        "growing": "Charlotte is in the middle of North Carolina, in the rolling hills of the Piedmont. The mountains are a couple of hours west, and the beaches a few hours east."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Charlotte sits so close to the South Carolina border that the Carowinds amusement park on the edge of town has the state line running right through it.",
+      "levels": {
+        "starter": "A fun park is by Charlotte. A state line runs right through it!",
+        "early": "Charlotte is very close to South Carolina. The state line runs right through Carowinds, a fun park!",
+        "growing": "Charlotte sits very close to the South Carolina border. The state line runs right through the Carowinds amusement park on the edge of town!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Charlotte is famous for its trees. Tall willow oaks line the streets and spread their branches over the roads like a big green roof.",
+      "levels": {
+        "starter": "Charlotte has lots of tall trees. They make a green roof!",
+        "early": "Charlotte is famous for its trees. Tall willow oaks spread their branches over the roads!",
+        "growing": "Charlotte is famous for its trees. Tall willow oaks line the streets. Their branches spread over the roads like a big green roof!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 900,000 people live in Charlotte, making it the biggest city in North Carolina. New neighbors move there every single day, so it keeps growing.",
+      "levels": {
+        "starter": "Lots of people live in Charlotte. New people come every day!",
+        "early": "About 900,000 people live in Charlotte. It is the biggest city in North Carolina!",
+        "growing": "About 900,000 people live in Charlotte, the biggest city in North Carolina. New neighbors move there every single day, so it keeps growing!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Charlotte is named after Queen Charlotte, the wife of a British king from long ago. That is why it is nicknamed the Queen City, and a little crown is its symbol.",
+      "levels": {
+        "starter": "Charlotte is named for a queen. It is the Queen City!",
+        "early": "Charlotte is named after Queen Charlotte. That is why it is the Queen City! A little crown is its symbol.",
+        "growing": "Charlotte is named after Queen Charlotte, the wife of a British king from long ago. That is why it is called the Queen City. Its symbol is a little crown!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1799, a boy near Charlotte found a shiny yellow rock as heavy as a bowling ball in a creek. His family used it as a doorstop for years before learning it was a 17-pound gold nugget!",
+      "levels": {
+        "starter": "A boy found a big gold rock! It held a door open for years.",
+        "early": "A boy found a heavy yellow rock in a creek. His family used it as a doorstop. It was gold!",
+        "growing": "In 1799, a boy near Charlotte found a shiny yellow rock in a creek. His family used it as a doorstop for years. Then they learned it was a 17-pound gold nugget!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "After gold was found nearby, the United States opened a mint in Charlotte to turn the gold into coins. The old mint building is now an art museum, the first one in North Carolina.",
+      "levels": {
+        "starter": "Gold was found near Charlotte. It was made into coins!",
+        "early": "Gold was found near Charlotte. A mint was built to turn the gold into coins! Now it is an art museum.",
+        "growing": "After gold was found nearby, the United States opened a mint in Charlotte. It turned the gold into coins. The old mint building is now North Carolina's first art museum!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Charlotte's tallest skyscraper stands about 871 feet tall and has a crown-shaped top. People in Charlotte call their downtown Uptown instead.",
+      "levels": {
+        "starter": "Charlotte's tallest tower has a crown top! People call downtown Uptown.",
+        "early": "Charlotte's tallest skyscraper has a top shaped like a crown! People there call downtown Uptown.",
+        "growing": "Charlotte's tallest skyscraper is about 871 feet tall, with a crown-shaped top. People in Charlotte call their downtown Uptown instead!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The United States National Whitewater Center in Charlotte has the world's largest man-made whitewater river. Olympic kayakers train there, and families raft on it for fun.",
+      "levels": {
+        "starter": "Charlotte has a huge man-made river. Families raft on it!",
+        "early": "Charlotte has the world's largest man-made whitewater river. Olympic kayakers train there, and families raft on it!",
+        "growing": "Charlotte's National Whitewater Center has the world's largest man-made whitewater river. Olympic kayakers train there, and families raft on it for fun!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "At Discovery Place in Charlotte, kids can walk through an indoor rainforest, touch sea creatures in an aquarium, and watch lightning crackle in a science show.",
+      "levels": {
+        "starter": "Discovery Place has a rainforest inside! Kids can touch sea animals too.",
+        "early": "Discovery Place in Charlotte has an indoor rainforest. Kids can touch sea creatures too!",
+        "growing": "At Discovery Place in Charlotte, kids can walk through an indoor rainforest. They can touch sea creatures and watch lightning crackle in a science show!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The NASCAR Hall of Fame in Charlotte celebrates stock car racing. Visitors can sit in racing simulators and see real race cars that once zoomed around the track.",
+      "levels": {
+        "starter": "Charlotte has a race car museum! You can see real race cars.",
+        "early": "The NASCAR Hall of Fame is in Charlotte. Visitors can see real race cars!",
+        "growing": "The NASCAR Hall of Fame in Charlotte celebrates stock car racing. Visitors can sit in racing simulators. They can also see real race cars that once zoomed around the track!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Charlotte is one of the biggest banking centers in the United States. Many of the tall towers in Uptown are full of people who help keep the country's money safe.",
+      "levels": {
+        "starter": "Charlotte is a big banking city! Many people there keep money safe.",
+        "early": "Charlotte is one of the biggest banking centers in America. Many people there help keep money safe!",
+        "growing": "Charlotte is one of the biggest banking centers in the United States. Many Uptown towers are full of people who help keep the country's money safe."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Stock car racing is a big part of life in Charlotte. Many racing teams build their cars in shops around the city, and a huge speedway just outside town seats tens of thousands of fans.",
+      "levels": {
+        "starter": "Charlotte loves stock car racing! Lots of fans come to watch.",
+        "early": "Stock car racing is big in Charlotte. Many teams build their cars there! A huge speedway holds lots of fans.",
+        "growing": "Stock car racing is huge in Charlotte. Many racing teams build their cars in shops around the city. A huge speedway outside town seats tens of thousands of fans!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Barbecue in Charlotte means slow-cooked pulled pork with a tangy vinegar sauce, served with coleslaw and hush puppies, which are little fried balls of cornbread.",
+      "levels": {
+        "starter": "Barbecue in Charlotte is pulled pork. It has a tangy sauce!",
+        "early": "Charlotte barbecue is pulled pork with tangy vinegar sauce. Hush puppies are little fried balls of cornbread!",
+        "growing": "Barbecue in Charlotte means slow-cooked pulled pork with a tangy vinegar sauce. It comes with coleslaw and hush puppies, which are little fried balls of cornbread."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A famous fried chicken and biscuit restaurant chain began in Charlotte, and so did the company that first sold peanut butter sandwich crackers in little packs.",
+      "levels": {
+        "starter": "A famous chicken place began in Charlotte. So did a peanut butter cracker company!",
+        "early": "A famous chicken and biscuit chain began in Charlotte. So did the first company to pack peanut butter crackers!",
+        "growing": "A famous fried chicken and biscuit restaurant chain began in Charlotte. So did the company that first sold peanut butter sandwich crackers in little packs!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Sweet tea is the drink of choice in Charlotte. It is brewed strong, sweetened while it is hot, and then poured over lots of ice on a warm afternoon.",
+      "levels": {
+        "starter": "People in Charlotte love sweet tea! It is poured on lots of ice.",
+        "early": "Sweet tea is the top drink in Charlotte. It is made strong, sweetened, and poured over ice!",
+        "growing": "Sweet tea is the drink of choice in Charlotte. It is brewed strong and sweetened while hot. Then it is poured over lots of ice on a warm afternoon!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Charlotte speak English with a touch of Southern charm, so you will hear y'all a lot. Many families in the city speak Spanish at home too.",
+      "levels": {
+        "starter": "People in Charlotte say y'all a lot! Many speak Spanish too.",
+        "early": "People in Charlotte speak English with a Southern touch. You will hear y'all a lot! Many families speak Spanish too.",
+        "growing": "People in Charlotte speak English with a touch of Southern charm. You will hear y'all a lot! Many families there also speak Spanish at home."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Charlotte has so many churches that it has been nicknamed the City of Churches. Most people are Christian, and the city also has mosques, temples, and synagogues.",
+      "levels": {
+        "starter": "Charlotte has so many churches! It is called the City of Churches.",
+        "early": "Charlotte is nicknamed the City of Churches. It has so many! Most people are Christian.",
+        "growing": "Charlotte has so many churches, people call it the City of Churches. Most people there are Christian. The city also has mosques, temples, and synagogues."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Charlotte is the biggest city in North Carolina, but it is not the state capital. That job belongs to Raleigh. Charlotte has its own mayor and city council to run the city.",
+      "levels": {
+        "starter": "Charlotte is big. But it is not the capital! Raleigh is the capital.",
+        "early": "Charlotte is the biggest city in North Carolina. But Raleigh is the state capital! Charlotte has its own mayor.",
+        "growing": "Charlotte is the biggest city in North Carolina, but it is not the state capital. That job belongs to Raleigh. Charlotte has its own mayor and city council."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Charlotte's basketball team is called the Hornets. The name goes back more than 200 years, when a British general grumbled that the town fought like a hornet's nest.",
+      "levels": {
+        "starter": "The Hornets play basketball in Charlotte. The name is very old!",
+        "early": "Charlotte's basketball team is the Hornets. A general said the town fought like a hornet's nest!",
+        "growing": "Charlotte's basketball team is called the Hornets. The name goes back more than 200 years. Back then, a British general grumbled that the town fought like a hornet's nest!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The Carolina Panthers football team plays in a stadium right in Uptown Charlotte, with giant black panther statues guarding the entrances.",
+      "levels": {
+        "starter": "The Panthers play football in Charlotte! Big black panther statues guard the doors.",
+        "early": "The Carolina Panthers play football in Uptown Charlotte. Giant black panther statues guard the doors!",
+        "growing": "The Carolina Panthers football team plays in a stadium right in Uptown Charlotte. Giant black panther statues guard the entrances!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A museum in Charlotte keeps the real airplane that a pilot once landed safely on the Hudson River in New York after its engines stopped. Everyone on board was okay, and the plane was headed to Charlotte.",
+      "levels": {
+        "starter": "A plane landed safely on a river! It is in a Charlotte museum.",
+        "early": "A plane once landed safely on the Hudson River. Everyone was okay! It is in a Charlotte museum.",
+        "growing": "A Charlotte museum keeps a real airplane that once landed safely on the Hudson River. Its engines had stopped, but everyone on board was okay! The plane was headed to Charlotte."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Charlotte's airport is one of the busiest in the country, and it is famous for its white rocking chairs. Travelers rock and relax while they wait for their planes.",
+      "levels": {
+        "starter": "The airport has white rocking chairs! People rock while they wait.",
+        "early": "Charlotte's airport is one of the busiest in the country. It is famous for white rocking chairs!",
+        "growing": "Charlotte's airport is one of the busiest in the country. It is famous for its white rocking chairs, where travelers relax while they wait!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "In the 1930s, record companies set up studios in Charlotte hotels. Many early country and gospel songs were recorded there before the music spread across the nation.",
+      "levels": {
+        "starter": "Songs were recorded in Charlotte hotels! Then the songs spread far.",
+        "early": "Long ago, music studios were set up in Charlotte hotels. Many early country and gospel songs were recorded there!",
+        "growing": "In the 1930s, record companies set up studios in Charlotte hotels. Many early country and gospel songs were recorded there. Then the music spread across the nation!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every Thanksgiving morning, Charlotte holds a big parade through Uptown with giant balloons, marching bands, and dancers, and families line the streets to watch.",
+      "levels": {
+        "starter": "Charlotte has a big parade on Thanksgiving! It has giant balloons.",
+        "early": "Every Thanksgiving morning, Charlotte holds a big parade. It has giant balloons, marching bands, and dancers!",
+        "growing": "Every Thanksgiving morning, Charlotte holds a big parade through Uptown. There are giant balloons, marching bands, and dancers, and families line the streets to watch!"
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "landmarks", "text": "At Mount Rushmore, the faces of four presidents are carved into a granite mountain. Each face is about 60 feet tall, as high as a six-story building!" },
-    { "topic": "landmarks", "text": "Not far from Mount Rushmore, workers are carving the Crazy Horse Memorial, a giant statue of a Lakota leader. His face alone is almost 90 feet tall." },
-    { "topic": "landmarks", "text": "The Corn Palace in Mitchell is a building decorated with giant pictures made entirely of corn. New pictures are made every year." },
-    { "topic": "geography", "text": "Badlands National Park is full of striped hills and sharp rocky spires in colors of pink, tan, and gold." },
-    { "topic": "geography", "text": "The Black Hills are covered in dark pine trees. Black Elk Peak there is the highest mountain in the United States east of the Rocky Mountains." },
-    { "topic": "geography", "text": "The wide Missouri River runs right through the middle of South Dakota, splitting the state into two halves called East River and West River." },
-    { "topic": "population", "text": "Fewer than one million people live in South Dakota, and there are many more cows than people! Sioux Falls is the biggest city." },
-    { "topic": "language", "text": "Most South Dakotans speak English, and many Lakota and Dakota people also speak their own languages. The word Dakota means friend." },
-    { "topic": "culture", "text": "At powwows across South Dakota, Native American families gather to dance in bright feathered outfits while drummers play and sing." },
-    { "topic": "culture", "text": "Every August, hundreds of thousands of motorcycle riders roar into the small town of Sturgis for a huge rally that fills the Black Hills." },
-    { "topic": "food", "text": "Chislic is a favorite South Dakota snack. It is small cubes of meat cooked on a stick and sprinkled with salt." },
-    { "topic": "food", "text": "The official state dessert of South Dakota is kuchen, a sweet cake with fruit or custard that German settlers brought with them." },
-    { "topic": "food", "text": "Fry bread is the official state bread of South Dakota. It is puffy, golden, and often topped with honey or taco fixings." },
-    { "topic": "religion", "text": "Many people in South Dakota are Christian, and for the Lakota people, places like Bear Butte are sacred spots where families go to pray." },
-    { "topic": "religion", "text": "In Rapid City stands a wooden church that is an exact copy of an old Norwegian church, with dragon heads carved on its steep roof." },
-    { "topic": "history", "text": "When gold was found in the Black Hills long ago, thousands of people rushed in and built towns like Deadwood almost overnight." },
-    { "topic": "people", "text": "Laura Ingalls Wilder, who wrote the Little House books, lived in the town of De Smet when she was a girl. You can still visit her family's home." },
-    { "topic": "people", "text": "Sitting Bull, a famous Lakota leader known for his wisdom and courage, was born in what is now South Dakota." },
-    { "topic": "animals", "text": "Custer State Park is home to a herd of about 1,300 bison. Every fall, cowboys on horseback round them all up." },
-    { "topic": "animals", "text": "Prairie dogs live in big underground towns across South Dakota. They stand on their hind legs and bark to warn each other of danger." },
-    { "topic": "science", "text": "At the Mammoth Site in Hot Springs, scientists have found the bones of more than 60 woolly and Columbian mammoths that fell into an ancient sinkhole." },
-    { "topic": "science", "text": "Jewel Cave in the Black Hills is one of the longest caves in the world, with more than 200 miles of passages that sparkle with crystals." },
-    { "topic": "sports", "text": "Rodeo is the official state sport of South Dakota. Cowboys and cowgirls ride bucking horses and rope calves at rodeos all summer long." },
-    { "topic": "holidays", "text": "South Dakota was the first state to celebrate Native American Day, a holiday in October that honors the history and culture of Native peoples." },
-    { "topic": "fun", "text": "The capital of South Dakota is Pierre, but it is pronounced peer, like a dock! It is one of the smallest capital cities in the country." }
+    {
+      "topic": "landmarks",
+      "text": "At Mount Rushmore, the faces of four presidents are carved into a granite mountain. Each face is about 60 feet tall, as high as a six-story building!",
+      "levels": {
+        "starter": "Four faces are carved in a mountain. Each face is very tall!",
+        "early": "Mount Rushmore has the faces of four presidents. They are carved into a mountain! Each face is about 60 feet tall.",
+        "growing": "At Mount Rushmore, the faces of four presidents are carved into a granite mountain. Each face is about 60 feet tall. That is as high as a six-story building!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Not far from Mount Rushmore, workers are carving the Crazy Horse Memorial, a giant statue of a Lakota leader. His face alone is almost 90 feet tall.",
+      "levels": {
+        "starter": "Workers are carving a giant Crazy Horse. His face is huge!",
+        "early": "Workers are carving a giant statue of Crazy Horse. He was a Lakota leader. His face alone is almost 90 feet tall!",
+        "growing": "Near Mount Rushmore, workers are carving the Crazy Horse Memorial. It is a giant statue of a Lakota leader. His face alone is almost 90 feet tall!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Corn Palace in Mitchell is a building decorated with giant pictures made entirely of corn. New pictures are made every year.",
+      "levels": {
+        "starter": "The Corn Palace has corn pictures! New ones are made each year.",
+        "early": "The Corn Palace is in Mitchell. Its giant pictures are made of corn! New ones are made every year.",
+        "growing": "The Corn Palace in Mitchell is decorated with giant pictures. The pictures are made entirely of corn, and new ones are made every year!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Badlands National Park is full of striped hills and sharp rocky spires in colors of pink, tan, and gold.",
+      "levels": {
+        "starter": "The Badlands have striped hills. They are pink and gold!",
+        "early": "Badlands National Park has striped hills and sharp rocks. They come in pink, tan, and gold!",
+        "growing": "Badlands National Park is full of striped hills and sharp rocky spires. They come in colors of pink, tan, and gold!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Black Hills are covered in dark pine trees. Black Elk Peak there is the highest mountain in the United States east of the Rocky Mountains.",
+      "levels": {
+        "starter": "The Black Hills have dark pine trees. Black Elk Peak is very high!",
+        "early": "The Black Hills have dark pine trees. Black Elk Peak is there. It is the highest in America east of the Rockies!",
+        "growing": "The Black Hills are covered in dark pine trees. Black Elk Peak is there. It is the highest mountain in the United States east of the Rockies!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The wide Missouri River runs right through the middle of South Dakota, splitting the state into two halves called East River and West River.",
+      "levels": {
+        "starter": "A big river runs through South Dakota. It splits the state in two!",
+        "early": "The Missouri River runs through the middle of South Dakota. It splits the state into two halves!",
+        "growing": "The wide Missouri River runs right through the middle of South Dakota. It splits the state into two halves called East River and West River."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Fewer than one million people live in South Dakota, and there are many more cows than people! Sioux Falls is the biggest city.",
+      "levels": {
+        "starter": "South Dakota has lots of cows. It has more cows than people!",
+        "early": "Fewer than one million people live in South Dakota. There are many more cows than people!",
+        "growing": "Fewer than one million people live in South Dakota. There are many more cows than people there! Sioux Falls is its biggest city."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most South Dakotans speak English, and many Lakota and Dakota people also speak their own languages. The word Dakota means friend.",
+      "levels": {
+        "starter": "Dakota means friend! Many Lakota people speak their own language.",
+        "early": "Many Lakota and Dakota people speak their own languages. The word Dakota means friend!",
+        "growing": "Most South Dakotans speak English. Many Lakota and Dakota people also speak their own languages. The word Dakota means friend!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "At powwows across South Dakota, Native American families gather to dance in bright feathered outfits while drummers play and sing.",
+      "levels": {
+        "starter": "Families dance at powwows! They wear bright feathers. Drummers play and sing.",
+        "early": "At South Dakota powwows, Native American families dance. They wear bright feathered outfits! Drummers play and sing.",
+        "growing": "At powwows across South Dakota, Native American families gather to dance in bright feathered outfits. Drummers play and sing while they dance."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every August, hundreds of thousands of motorcycle riders roar into the small town of Sturgis for a huge rally that fills the Black Hills.",
+      "levels": {
+        "starter": "Lots of motorcycle riders come to Sturgis! They roar in every August.",
+        "early": "Every August, lots of motorcycle riders roar into Sturgis. The small town has a huge rally!",
+        "growing": "Every August, hundreds of thousands of motorcycle riders roar into the small town of Sturgis. Their huge rally fills the Black Hills!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Chislic is a favorite South Dakota snack. It is small cubes of meat cooked on a stick and sprinkled with salt.",
+      "levels": {
+        "starter": "Chislic is a snack in South Dakota. It is meat on a stick!",
+        "early": "Chislic is a favorite South Dakota snack. It is small cubes of meat on a stick!",
+        "growing": "Chislic is a favorite South Dakota snack. It is small cubes of meat, cooked on a stick and sprinkled with salt."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The official state dessert of South Dakota is kuchen, a sweet cake with fruit or custard that German settlers brought with them.",
+      "levels": {
+        "starter": "Kuchen is a sweet cake with fruit. It is a South Dakota treat!",
+        "early": "The state dessert of South Dakota is kuchen. It is a sweet cake with fruit or custard!",
+        "growing": "South Dakota's official state dessert is kuchen, a sweet cake with fruit or custard. German settlers brought it with them."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fry bread is the official state bread of South Dakota. It is puffy, golden, and often topped with honey or taco fixings.",
+      "levels": {
+        "starter": "Fry bread is puffy and golden. Some people put honey on it!",
+        "early": "Fry bread is the state bread of South Dakota. It is puffy and golden, often with honey on top!",
+        "growing": "Fry bread is the official state bread of South Dakota. It is puffy and golden, and it is often topped with honey or taco fixings."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in South Dakota are Christian, and for the Lakota people, places like Bear Butte are sacred spots where families go to pray.",
+      "levels": {
+        "starter": "Bear Butte is a special place. Lakota families go there to pray.",
+        "early": "Many people in South Dakota are Christian. Bear Butte is a sacred place for the Lakota people. Families go there to pray.",
+        "growing": "Many people in South Dakota are Christian. For the Lakota people, places like Bear Butte are sacred spots. Families go there to pray."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "In Rapid City stands a wooden church that is an exact copy of an old Norwegian church, with dragon heads carved on its steep roof.",
+      "levels": {
+        "starter": "Rapid City has a wood church. Dragon heads are on its roof!",
+        "early": "A church in Rapid City copies an old Norwegian church. Carved dragon heads sit on its steep roof!",
+        "growing": "Rapid City has a wooden church that copies an old Norwegian church exactly. Dragon heads are carved on its steep roof!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "When gold was found in the Black Hills long ago, thousands of people rushed in and built towns like Deadwood almost overnight.",
+      "levels": {
+        "starter": "Gold was found in the Black Hills! Lots of people rushed in.",
+        "early": "Long ago, gold was found in the Black Hills. Thousands of people rushed in! They built towns like Deadwood almost overnight.",
+        "growing": "When gold was found in the Black Hills long ago, thousands of people rushed in. They built towns like Deadwood almost overnight!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Laura Ingalls Wilder, who wrote the Little House books, lived in the town of De Smet when she was a girl. You can still visit her family's home.",
+      "levels": {
+        "starter": "Laura Ingalls Wilder lived in De Smet. You can visit her family's home!",
+        "early": "Laura Ingalls Wilder wrote the Little House books. As a girl, she lived in De Smet! You can visit her family's home.",
+        "growing": "Laura Ingalls Wilder wrote the Little House books. When she was a girl, she lived in the town of De Smet. You can still visit her family's home!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Sitting Bull, a famous Lakota leader known for his wisdom and courage, was born in what is now South Dakota.",
+      "levels": {
+        "starter": "Sitting Bull was a famous Lakota leader. He was wise and brave!",
+        "early": "Sitting Bull was a wise and brave Lakota leader. He was born in what is now South Dakota!",
+        "growing": "Sitting Bull was a famous Lakota leader known for his wisdom and courage. He was born in what is now South Dakota."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Custer State Park is home to a herd of about 1,300 bison. Every fall, cowboys on horseback round them all up.",
+      "levels": {
+        "starter": "Custer State Park has lots of bison! Cowboys round them up each fall.",
+        "early": "Custer State Park has about 1,300 bison. Every fall, cowboys on horses round them all up!",
+        "growing": "Custer State Park is home to a herd of about 1,300 bison. Every fall, cowboys on horseback round up the whole herd!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Prairie dogs live in big underground towns across South Dakota. They stand on their hind legs and bark to warn each other of danger.",
+      "levels": {
+        "starter": "Prairie dogs live under the ground. They bark to warn each other!",
+        "early": "Prairie dogs live in big underground towns in South Dakota. They stand up and bark to warn each other!",
+        "growing": "All across South Dakota, prairie dogs live in big towns under the ground. When there is danger, they stand on their hind legs and bark a warning!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "At the Mammoth Site in Hot Springs, scientists have found the bones of more than 60 woolly and Columbian mammoths that fell into an ancient sinkhole.",
+      "levels": {
+        "starter": "Mammoth bones were found in Hot Springs! There are lots of them.",
+        "early": "In Hot Springs, scientists found bones of over 60 mammoths! The mammoths fell into a sinkhole long ago.",
+        "growing": "At the Mammoth Site in Hot Springs, scientists found bones from over 60 mammoths. Both woolly and Columbian mammoths fell into an ancient sinkhole there."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Jewel Cave in the Black Hills is one of the longest caves in the world, with more than 200 miles of passages that sparkle with crystals.",
+      "levels": {
+        "starter": "Jewel Cave is very, very long! It has shiny crystals.",
+        "early": "Jewel Cave is one of the world's longest caves! Its passages go for over 200 miles. They sparkle with crystals!",
+        "growing": "Jewel Cave in the Black Hills is one of the longest caves in the world. It has more than 200 miles of passages that sparkle with crystals!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Rodeo is the official state sport of South Dakota. Cowboys and cowgirls ride bucking horses and rope calves at rodeos all summer long.",
+      "levels": {
+        "starter": "Rodeo is South Dakota's state sport! Cowboys ride bucking horses.",
+        "early": "Rodeo is the state sport of South Dakota. Cowboys and cowgirls ride bucking horses all summer!",
+        "growing": "Rodeo is the official state sport of South Dakota. All summer long, cowboys and cowgirls ride bucking horses and rope calves at rodeos."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "South Dakota was the first state to celebrate Native American Day, a holiday in October that honors the history and culture of Native peoples.",
+      "levels": {
+        "starter": "Native American Day is in October. South Dakota had it first!",
+        "early": "South Dakota was the first state with Native American Day! This October holiday honors Native peoples.",
+        "growing": "South Dakota was the first state to celebrate Native American Day. This October holiday honors the history and culture of Native peoples."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The capital of South Dakota is Pierre, but it is pronounced peer, like a dock! It is one of the smallest capital cities in the country.",
+      "levels": {
+        "starter": "South Dakota's capital is Pierre. You say it peer, like a dock!",
+        "early": "The capital of South Dakota is Pierre. But you say it peer, like a dock! It is a very small capital.",
+        "growing": "South Dakota's capital is Pierre, but people say it like peer, as in a dock! Pierre is one of the smallest capital cities in the country."
+      }
+    }
   ]
 }

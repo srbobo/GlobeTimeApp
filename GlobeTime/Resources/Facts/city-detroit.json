@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-mi",
   "facts": [
-    { "topic": "geography", "text": "Detroit sits on the Detroit River, a wide river that connects two of the Great Lakes. Big ships pass by the city carrying iron ore and grain." },
-    { "topic": "geography", "text": "Detroit is one of the only places in America where you travel south to reach Canada. The Canadian city of Windsor is right across the river." },
-    { "topic": "language", "text": "The name Detroit comes from a French word that means strait, a narrow strip of water. French explorers named it more than 300 years ago." },
-    { "topic": "language", "text": "English is spoken in Detroit, but the area is also home to one of the largest Arabic-speaking communities in America, and many families speak Spanish or Bengali." },
-    { "topic": "population", "text": "About 630,000 people live in Detroit, the biggest city in Michigan, and more than 4 million live in the city and its suburbs." },
-    { "topic": "religion", "text": "Sainte Anne church in Detroit was started in 1701, making it one of the oldest Catholic churches in America. The area also has famous gospel churches and large mosques." },
-    { "topic": "landmarks", "text": "The Spirit of Detroit is a huge bronze statue of a seated man holding a golden sun. When Detroit teams make the playoffs, the statue gets dressed in a giant jersey!" },
-    { "topic": "landmarks", "text": "Belle Isle is an island park in the Detroit River, bigger than New York's Central Park, with a glass flower house, a beach, and America's oldest aquarium." },
-    { "topic": "landmarks", "text": "The Renaissance Center on Detroit's riverfront is a cluster of glass towers. The tallest one has 73 floors and is the tallest building in Michigan." },
-    { "topic": "landmarks", "text": "Detroit's baseball stadium has a Ferris wheel with cars shaped like baseballs and a carousel where you ride on tigers instead of horses." },
-    { "topic": "culture", "text": "Detroit is called the Motor City because the first factories that built cars by the millions were there. Ford, General Motors, and Chrysler all began in the Detroit area." },
-    { "topic": "culture", "text": "The Detroit Institute of Arts has a room painted floor to ceiling with giant murals of car factory workers, created by the Mexican artist Diego Rivera." },
-    { "topic": "culture", "text": "Eastern Market in Detroit has been open since 1891. Every Saturday, farmers fill its huge sheds with vegetables, flowers, and fresh bread." },
-    { "topic": "food", "text": "Detroit-style pizza is square and thick with crispy, cheesy edges. Legend says it was first baked in steel pans borrowed from car factories." },
-    { "topic": "food", "text": "A coney dog is Detroit's favorite hot dog, covered in meaty chili, mustard, and onions. Two famous coney restaurants downtown sit right next door to each other." },
-    { "topic": "food", "text": "Vernors ginger ale was invented in Detroit in 1866 and is one of the oldest soda pops in America. Pour it over vanilla ice cream and you get a Boston cooler." },
-    { "topic": "music", "text": "Motown Records started in a little house in Detroit in 1959. Stevie Wonder, Diana Ross, and Smokey Robinson all recorded hit songs in its tiny basement studio." },
-    { "topic": "music", "text": "Techno, a kind of electronic dance music heard in clubs around the world, was invented by young musicians in the Detroit area in the 1980s." },
-    { "topic": "science", "text": "The first three-color traffic light, with red, yellow, and green, was invented by a Detroit police officer named William Potts in 1920." },
-    { "topic": "science", "text": "In 1913, Henry Ford's factory near Detroit started building cars on a moving assembly line. It made cars so fast that ordinary families could afford them." },
-    { "topic": "sports", "text": "Detroit calls itself Hockeytown. Red Wings fans have a silly tradition of throwing an octopus onto the ice for good luck during the playoffs." },
-    { "topic": "sports", "text": "The Detroit Lions have played a football game on Thanksgiving Day almost every year since 1934, and families all over America watch it after their turkey dinner." },
-    { "topic": "animals", "text": "Giant lake sturgeon, fish that can grow more than 6 feet long and live over 100 years, swim in the Detroit River right past the city's skyscrapers." },
-    { "topic": "history", "text": "Long ago, Detroit was the last stop on the Underground Railroad. Brave people helped others escape slavery by crossing the river to freedom in Canada." },
-    { "topic": "people", "text": "Rosa Parks, the famous civil rights hero, lived in Detroit for many years, and Charles Lindbergh, the first pilot to fly alone across the Atlantic, was born there." }
+    {
+      "topic": "geography",
+      "text": "Detroit sits on the Detroit River, a wide river that connects two of the Great Lakes. Big ships pass by the city carrying iron ore and grain.",
+      "levels": {
+        "starter": "Detroit sits on a wide river. Big ships go by!",
+        "early": "Detroit sits on the Detroit River. It connects two of the Great Lakes! Big ships pass by the city.",
+        "growing": "Detroit sits on the Detroit River, a wide river that connects two Great Lakes. Big ships pass by the city carrying iron ore and grain!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Detroit is one of the only places in America where you travel south to reach Canada. The Canadian city of Windsor is right across the river.",
+      "levels": {
+        "starter": "Go south from Detroit to reach Canada! Canada is just across the river.",
+        "early": "From Detroit, you travel south to reach Canada! The city of Windsor is right across the river.",
+        "growing": "Detroit is one of the few places in America where you go south to Canada. The Canadian city of Windsor is right across the river."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Detroit comes from a French word that means strait, a narrow strip of water. French explorers named it more than 300 years ago.",
+      "levels": {
+        "starter": "Detroit's name comes from French. It means a narrow strip of water!",
+        "early": "The name Detroit comes from a French word. It means strait, a narrow strip of water!",
+        "growing": "The name Detroit comes from a French word meaning strait, a narrow strip of water. French explorers named it more than 300 years ago!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is spoken in Detroit, but the area is also home to one of the largest Arabic-speaking communities in America, and many families speak Spanish or Bengali.",
+      "levels": {
+        "starter": "People in Detroit speak English. Many speak Arabic too!",
+        "early": "English is spoken in Detroit. Many people there speak Arabic! Some families speak Spanish or Bengali.",
+        "growing": "English is spoken in Detroit. The area is also home to one of America's largest Arabic-speaking communities. Many families speak Spanish or Bengali too!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 630,000 people live in Detroit, the biggest city in Michigan, and more than 4 million live in the city and its suburbs.",
+      "levels": {
+        "starter": "Lots of people live in Detroit. It is Michigan's biggest city!",
+        "early": "Detroit is the biggest city in Michigan. More than 4 million people live in and around it!",
+        "growing": "About 630,000 people live in Detroit, the biggest city in Michigan. More than 4 million live in the city and its suburbs!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Sainte Anne church in Detroit was started in 1701, making it one of the oldest Catholic churches in America. The area also has famous gospel churches and large mosques.",
+      "levels": {
+        "starter": "Detroit has a very old church. It is called Sainte Anne!",
+        "early": "Sainte Anne church in Detroit was started in 1701! It is one of America's oldest Catholic churches.",
+        "growing": "Sainte Anne church in Detroit was started in 1701. It is one of the oldest Catholic churches in America. The area also has famous gospel churches and large mosques."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Spirit of Detroit is a huge bronze statue of a seated man holding a golden sun. When Detroit teams make the playoffs, the statue gets dressed in a giant jersey!",
+      "levels": {
+        "starter": "A big statue holds a gold sun. Sometimes it wears a jersey!",
+        "early": "The Spirit of Detroit is a huge statue. It holds a golden sun! For big games, it wears a giant jersey.",
+        "growing": "The Spirit of Detroit is a huge bronze statue of a seated man. He holds a golden sun. When Detroit teams make the playoffs, he wears a giant jersey!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Belle Isle is an island park in the Detroit River, bigger than New York's Central Park, with a glass flower house, a beach, and America's oldest aquarium.",
+      "levels": {
+        "starter": "Belle Isle is an island park. It has a beach and an aquarium!",
+        "early": "Belle Isle is an island park in the Detroit River. It is bigger than Central Park in New York!",
+        "growing": "Belle Isle is an island park in the Detroit River. It is bigger than New York's Central Park! It has a glass flower house, a beach, and America's oldest aquarium."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Renaissance Center on Detroit's riverfront is a cluster of glass towers. The tallest one has 73 floors and is the tallest building in Michigan.",
+      "levels": {
+        "starter": "Detroit has tall glass towers. One is the tallest in Michigan!",
+        "early": "The Renaissance Center is a group of glass towers. The tallest is the tallest building in Michigan!",
+        "growing": "On Detroit's riverfront stands the Renaissance Center, a cluster of glass towers. Its tallest tower has 73 floors. No building in Michigan is taller!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Detroit's baseball stadium has a Ferris wheel with cars shaped like baseballs and a carousel where you ride on tigers instead of horses.",
+      "levels": {
+        "starter": "Detroit's ballpark has a Ferris wheel! It has tiger rides too.",
+        "early": "Detroit's baseball stadium has a Ferris wheel with baseball-shaped cars. Its carousel has tigers instead of horses!",
+        "growing": "Detroit's baseball stadium has a Ferris wheel with cars shaped like baseballs. It also has a carousel where you ride on tigers instead of horses!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Detroit is called the Motor City because the first factories that built cars by the millions were there. Ford, General Motors, and Chrysler all began in the Detroit area.",
+      "levels": {
+        "starter": "Detroit is the Motor City. Lots of cars were made there!",
+        "early": "Detroit is called the Motor City. The first factories to build millions of cars were there!",
+        "growing": "Detroit is called the Motor City. The first factories that built cars by the millions were there! Ford, General Motors, and Chrysler all began in the Detroit area."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Detroit Institute of Arts has a room painted floor to ceiling with giant murals of car factory workers, created by the Mexican artist Diego Rivera.",
+      "levels": {
+        "starter": "A museum room has giant paintings. They show car workers! Diego Rivera painted them.",
+        "early": "A Detroit art museum has a room of giant murals. They show car factory workers! Diego Rivera painted them.",
+        "growing": "The Detroit Institute of Arts has a room painted floor to ceiling with giant murals. They show car factory workers and were created by the Mexican artist Diego Rivera."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Eastern Market in Detroit has been open since 1891. Every Saturday, farmers fill its huge sheds with vegetables, flowers, and fresh bread.",
+      "levels": {
+        "starter": "Eastern Market is very old! Farmers sell food there on Saturdays.",
+        "early": "Eastern Market in Detroit has been open since 1891! Every Saturday, farmers bring vegetables, flowers, and bread.",
+        "growing": "Detroit's Eastern Market has been open since 1891. On Saturdays, its huge sheds fill up with vegetables, flowers, and fresh bread from farmers!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Detroit-style pizza is square and thick with crispy, cheesy edges. Legend says it was first baked in steel pans borrowed from car factories.",
+      "levels": {
+        "starter": "Detroit pizza is square! Its edges are crispy and cheesy.",
+        "early": "Detroit-style pizza is square and thick. Some say it was first baked in car factory pans!",
+        "growing": "Detroit-style pizza is square and thick, and its edges are crispy and cheesy. According to legend, it was first baked in steel pans borrowed from car factories!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A coney dog is Detroit's favorite hot dog, covered in meaty chili, mustard, and onions. Two famous coney restaurants downtown sit right next door to each other.",
+      "levels": {
+        "starter": "Detroit loves coney dogs! Two coney shops sit side by side.",
+        "early": "A coney dog is Detroit's favorite hot dog. It is covered in chili, mustard, and onions!",
+        "growing": "A coney dog is Detroit's favorite hot dog, covered in meaty chili, mustard, and onions. Downtown, two famous coney restaurants sit right next to each other!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Vernors ginger ale was invented in Detroit in 1866 and is one of the oldest soda pops in America. Pour it over vanilla ice cream and you get a Boston cooler.",
+      "levels": {
+        "starter": "Vernors ginger ale was made in Detroit. It is a very old soda!",
+        "early": "Vernors ginger ale was invented in Detroit long ago. Pour it over vanilla ice cream for a Boston cooler!",
+        "growing": "Vernors ginger ale was invented in Detroit in 1866. It is one of America's oldest sodas! Pour it over vanilla ice cream to make a Boston cooler."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Motown Records started in a little house in Detroit in 1959. Stevie Wonder, Diana Ross, and Smokey Robinson all recorded hit songs in its tiny basement studio.",
+      "levels": {
+        "starter": "Motown began in a little Detroit house! Famous singers sang in its basement.",
+        "early": "Motown Records started in a little house in Detroit. Stars like Stevie Wonder recorded hits in its basement!",
+        "growing": "In 1959, Motown Records started in a little house in Detroit. Stars like Stevie Wonder, Diana Ross, and Smokey Robinson recorded hits in its tiny basement!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Techno, a kind of electronic dance music heard in clubs around the world, was invented by young musicians in the Detroit area in the 1980s.",
+      "levels": {
+        "starter": "Techno music started in Detroit! People dance to it everywhere.",
+        "early": "Techno is a kind of dance music. Young musicians in the Detroit area invented it!",
+        "growing": "Techno is a kind of electronic dance music heard in clubs around the world. It was invented by young musicians in the Detroit area in the 1980s."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The first three-color traffic light, with red, yellow, and green, was invented by a Detroit police officer named William Potts in 1920.",
+      "levels": {
+        "starter": "A Detroit officer made a traffic light. It was the first with three colors!",
+        "early": "William Potts was a Detroit police officer. He invented the first three-color traffic light!",
+        "growing": "In 1920, a Detroit police officer named William Potts invented the first three-color traffic light. It had red, yellow, and green lights!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "In 1913, Henry Ford's factory near Detroit started building cars on a moving assembly line. It made cars so fast that ordinary families could afford them.",
+      "levels": {
+        "starter": "Henry Ford's factory had a moving line. It made cars very fast!",
+        "early": "Henry Ford's factory built cars on a moving assembly line. It made cars so fast that families could buy them!",
+        "growing": "Henry Ford's factory near Detroit began using a moving assembly line in 1913. Cars were made so fast that ordinary families could afford them!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Detroit calls itself Hockeytown. Red Wings fans have a silly tradition of throwing an octopus onto the ice for good luck during the playoffs.",
+      "levels": {
+        "starter": "Detroit is Hockeytown! Fans throw an octopus on the ice.",
+        "early": "Detroit calls itself Hockeytown. Red Wings fans throw an octopus on the ice! It is for good luck.",
+        "growing": "Detroit calls itself Hockeytown. Red Wings fans have a silly tradition. During the playoffs, they throw an octopus onto the ice for good luck!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The Detroit Lions have played a football game on Thanksgiving Day almost every year since 1934, and families all over America watch it after their turkey dinner.",
+      "levels": {
+        "starter": "The Detroit Lions play football on Thanksgiving! Families watch after dinner.",
+        "early": "The Detroit Lions play football on Thanksgiving almost every year. Families watch after their turkey dinner!",
+        "growing": "Since 1934, the Detroit Lions have played football on Thanksgiving almost every year. Families all over America watch it after their turkey dinner!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Giant lake sturgeon, fish that can grow more than 6 feet long and live over 100 years, swim in the Detroit River right past the city's skyscrapers.",
+      "levels": {
+        "starter": "Giant sturgeon swim in the Detroit River. They can live very long!",
+        "early": "Giant lake sturgeon swim in the Detroit River. They can live over 100 years!",
+        "growing": "Giant lake sturgeon swim in the Detroit River, right past the city's skyscrapers. These fish can grow more than 6 feet long and live over 100 years!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, Detroit was the last stop on the Underground Railroad. Brave people helped others escape slavery by crossing the river to freedom in Canada.",
+      "levels": {
+        "starter": "Brave people helped others find freedom. They crossed a river to Canada!",
+        "early": "Detroit was the last stop on the Underground Railroad. Brave people helped others escape slavery by crossing to Canada.",
+        "growing": "Long ago, Detroit was the last stop on the Underground Railroad. From there, brave people helped others escape slavery. They crossed the river to freedom in Canada!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Rosa Parks, the famous civil rights hero, lived in Detroit for many years, and Charles Lindbergh, the first pilot to fly alone across the Atlantic, was born there.",
+      "levels": {
+        "starter": "Rosa Parks lived in Detroit! She was a famous hero.",
+        "early": "Rosa Parks, the civil rights hero, lived in Detroit. Pilot Charles Lindbergh was born there!",
+        "growing": "Rosa Parks, the famous civil rights hero, lived in Detroit for many years. Charles Lindbergh, the first pilot to fly alone across the Atlantic, was born there!"
+      }
+    }
   ]
 }

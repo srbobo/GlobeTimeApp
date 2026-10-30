@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-oceania",
   "facts": [
-    { "topic": "geography", "text": "Fiji is a country of more than 300 islands scattered across the warm South Pacific Ocean, and people live on only about 100 of them." },
-    { "topic": "geography", "text": "The two biggest islands are Viti Levu and Vanua Levu, and the capital city, Suva, sits on the rainy side of Viti Levu." },
-    { "topic": "geography", "text": "The imaginary line where each new day begins on Earth passes right through Fiji, so it is one of the first countries to greet the morning." },
-    { "topic": "geography", "text": "Many of Fiji's islands are old volcanoes, and the tallest mountain, Mount Tomanivi, rises about 4,300 feet above the sea." },
-    { "topic": "landmarks", "text": "In the town of Nadi stands a tall, rainbow colored Hindu temple covered in painted statues, one of the largest in the Southern Hemisphere." },
-    { "topic": "landmarks", "text": "The Sigatoka Sand Dunes are giant hills of sand along the coast of Viti Levu, some taller than a 20-story building." },
-    { "topic": "landmarks", "text": "On the island of Taveuni, a sign marks the spot where the 180th meridian crosses the land, halfway around the world from London." },
-    { "topic": "food", "text": "A favorite Fijian dish is kokoda, fresh fish soaked in lime juice and creamy coconut milk, served cold on a hot day." },
-    { "topic": "food", "text": "For a feast, Fijians cook a lovo. They wrap meat and root vegetables in leaves and bury them over hot stones in the ground for hours." },
-    { "topic": "food", "text": "Coconuts, taro, and cassava are everyday foods in Fiji, and almost every village has coconut palms swaying overhead." },
-    { "topic": "language", "text": "Fijians say Bula to greet each other. It means life, and you will hear it shouted with a big smile everywhere you go." },
-    { "topic": "language", "text": "Three languages are common in Fiji: Fijian, English, and Fiji Hindi, which came with families who arrived from India long ago." },
-    { "topic": "culture", "text": "A special Fijian welcome is the kava ceremony, where a drink made from a plant root is shared from a big wooden bowl and sipped from a coconut shell." },
-    { "topic": "culture", "text": "Both men and women in Fiji wear a wraparound skirt called a sulu, and even police officers wear one with a zigzag hem." },
-    { "topic": "culture", "text": "On the island of Beqa, people perform firewalking, stepping slowly across hot stones with bare feet as part of an ancient tradition." },
-    { "topic": "religion", "text": "Most Fijians are Christian, and on Sunday mornings villages fill with the sound of powerful church singing." },
-    { "topic": "religion", "text": "Many people in Fiji are Hindu or Muslim, and the whole country celebrates the Hindu festival of lights, Diwali, with sweets and glowing lamps." },
-    { "topic": "population", "text": "Fewer than a million people live in Fiji, which is about the same number of people as in the city of San Jose, California." },
-    { "topic": "history", "text": "People first sailed to Fiji more than 3,000 years ago in canoes, crossing hundreds of miles of open ocean by watching the stars and waves." },
-    { "topic": "history", "text": "Long ago, Fijians built huge double-hulled sailing canoes called drua that were among the fastest sailing boats in the Pacific." },
-    { "topic": "animals", "text": "The Fiji crested iguana is a bright green lizard with white stripes that lives only in Fiji and turns darker when it gets upset." },
-    { "topic": "animals", "text": "Fiji is called the soft coral capital of the world, and divers come to see reefs covered in corals that sway like colorful flowers." },
-    { "topic": "animals", "text": "The only mammals that lived in Fiji before people arrived were bats, including big fruit bats that flap across the sky at sunset." },
-    { "topic": "sports", "text": "Rugby is the favorite sport in Fiji, and the national team won the country's very first Olympic gold medal in rugby sevens." },
-    { "topic": "music", "text": "Fijian dances called meke tell stories with hand movements and stomping, while drummers beat a hollowed log drum called a lali." }
+    {
+      "topic": "geography",
+      "text": "Fiji is a country of more than 300 islands scattered across the warm South Pacific Ocean, and people live on only about 100 of them.",
+      "levels": {
+        "starter": "Fiji has lots of islands! People live on only some.",
+        "early": "Fiji has more than 300 islands! People live on only about 100 of them.",
+        "growing": "Fiji is a country of more than 300 islands in the warm South Pacific Ocean. People live on only about 100 of them!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The two biggest islands are Viti Levu and Vanua Levu, and the capital city, Suva, sits on the rainy side of Viti Levu.",
+      "levels": {
+        "starter": "Fiji's capital is Suva. It gets lots of rain!",
+        "early": "Viti Levu and Vanua Levu are Fiji's two biggest islands. The capital, Suva, is on Viti Levu.",
+        "growing": "Fiji's two biggest islands are Viti Levu and Vanua Levu. The capital city, Suva, sits on the rainy side of Viti Levu."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The imaginary line where each new day begins on Earth passes right through Fiji, so it is one of the first countries to greet the morning.",
+      "levels": {
+        "starter": "Each new day starts at a line. The line goes through Fiji!",
+        "early": "The line where each new day begins goes through Fiji. So Fiji is one of the first to see morning!",
+        "growing": "The imaginary line where each new day begins on Earth passes right through Fiji. That makes Fiji one of the first countries to greet the morning!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Many of Fiji's islands are old volcanoes, and the tallest mountain, Mount Tomanivi, rises about 4,300 feet above the sea.",
+      "levels": {
+        "starter": "Many of Fiji's islands are old volcanoes! Fiji's tallest peak is Mount Tomanivi.",
+        "early": "Many of Fiji's islands are old volcanoes. Its tallest mountain is Mount Tomanivi! It is about 4,300 feet high.",
+        "growing": "Many of Fiji's islands are old volcanoes. Its tallest mountain, Mount Tomanivi, rises about 4,300 feet above the sea!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the town of Nadi stands a tall, rainbow colored Hindu temple covered in painted statues, one of the largest in the Southern Hemisphere.",
+      "levels": {
+        "starter": "Nadi has a rainbow temple! It has lots of painted statues.",
+        "early": "A tall Hindu temple in Nadi is rainbow colored. It is covered in painted statues!",
+        "growing": "The town of Nadi has a tall, rainbow colored Hindu temple. Painted statues cover it! It is one of the largest in the Southern Hemisphere."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Sigatoka Sand Dunes are giant hills of sand along the coast of Viti Levu, some taller than a 20-story building.",
+      "levels": {
+        "starter": "The Sigatoka Sand Dunes are huge. Some are taller than a big building!",
+        "early": "The Sigatoka Sand Dunes are giant hills of sand. Some are taller than a 20-story building!",
+        "growing": "The Sigatoka Sand Dunes are giant hills of sand along the coast of Viti Levu. Some of them are taller than a 20-story building!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "On the island of Taveuni, a sign marks the spot where the 180th meridian crosses the land, halfway around the world from London.",
+      "levels": {
+        "starter": "A sign on Taveuni marks a line. London is halfway around the world!",
+        "early": "On Taveuni, a sign marks a special line. It is halfway around the world from London!",
+        "growing": "On the island of Taveuni, a sign marks where the 180th meridian crosses the land. This spot is halfway around the world from London!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite Fijian dish is kokoda, fresh fish soaked in lime juice and creamy coconut milk, served cold on a hot day.",
+      "levels": {
+        "starter": "Kokoda is fish with lime and coconut. It is served cold!",
+        "early": "Kokoda is fresh fish in lime juice and coconut milk. Fijians eat it cold on hot days!",
+        "growing": "A favorite Fijian dish is kokoda. It is fresh fish soaked in lime juice and creamy coconut milk. Fijians serve it cold on hot days!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "For a feast, Fijians cook a lovo. They wrap meat and root vegetables in leaves and bury them over hot stones in the ground for hours.",
+      "levels": {
+        "starter": "Fijians cook a lovo in the ground! Hot stones cook the food.",
+        "early": "For a feast, Fijians cook a lovo. They bury food over hot stones for hours!",
+        "growing": "For a feast, Fijians cook a lovo. They wrap meat and root vegetables in leaves. Then they bury the food over hot stones in the ground for hours!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Coconuts, taro, and cassava are everyday foods in Fiji, and almost every village has coconut palms swaying overhead.",
+      "levels": {
+        "starter": "In Fiji, people eat lots of coconuts. Palm trees sway over almost every village!",
+        "early": "Coconuts, taro, and cassava are everyday foods in Fiji. Coconut palms sway over almost every village!",
+        "growing": "In Fiji, people eat coconuts, taro, and cassava every day. Almost every village has coconut palms swaying overhead!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Fijians say Bula to greet each other. It means life, and you will hear it shouted with a big smile everywhere you go.",
+      "levels": {
+        "starter": "In Fiji, people say Bula! It means life.",
+        "early": "Fijians say Bula to say hello. It means life! You hear it everywhere with a big smile.",
+        "growing": "Fijians greet each other by saying Bula, which means life. You will hear it shouted with a big smile everywhere you go!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Three languages are common in Fiji: Fijian, English, and Fiji Hindi, which came with families who arrived from India long ago.",
+      "levels": {
+        "starter": "Three languages are spoken in Fiji! One came from India.",
+        "early": "Fijian, English, and Fiji Hindi are common in Fiji. Fiji Hindi came with families from India!",
+        "growing": "Three languages are common in Fiji: Fijian, English, and Fiji Hindi. Fiji Hindi came with families who arrived from India long ago."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "A special Fijian welcome is the kava ceremony, where a drink made from a plant root is shared from a big wooden bowl and sipped from a coconut shell.",
+      "levels": {
+        "starter": "Fijians share a drink called kava. They sip it from a coconut shell!",
+        "early": "The kava ceremony is a special Fijian welcome. A root drink is sipped from a coconut shell!",
+        "growing": "A special Fijian welcome is the kava ceremony. A drink made from a plant root is shared from a big wooden bowl. People sip it from a coconut shell!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Both men and women in Fiji wear a wraparound skirt called a sulu, and even police officers wear one with a zigzag hem.",
+      "levels": {
+        "starter": "Fijian men and women wear a sulu. Even police wear one!",
+        "early": "Both men and women wear a sulu. It is a wrap skirt. Even police officers wear one!",
+        "growing": "Both men and women in Fiji wear a wraparound skirt called a sulu. Even police officers wear one, with a zigzag hem!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "On the island of Beqa, people perform firewalking, stepping slowly across hot stones with bare feet as part of an ancient tradition.",
+      "levels": {
+        "starter": "On Beqa, people walk on hot stones! They have bare feet.",
+        "early": "On the island of Beqa, people walk on hot stones! They step slowly with bare feet. It is a very old tradition.",
+        "growing": "On the island of Beqa, people perform firewalking. They step slowly across hot stones with bare feet. It is part of an ancient tradition!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most Fijians are Christian, and on Sunday mornings villages fill with the sound of powerful church singing.",
+      "levels": {
+        "starter": "Most people in Fiji are Christian. On Sunday, you hear singing!",
+        "early": "Most Fijians are Christian. On Sundays, villages fill with loud church singing!",
+        "growing": "Most Fijians are Christian. On Sunday mornings, villages fill with the sound of powerful church singing!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Fiji are Hindu or Muslim, and the whole country celebrates the Hindu festival of lights, Diwali, with sweets and glowing lamps.",
+      "levels": {
+        "starter": "All of Fiji enjoys Diwali! There are sweets and glowing lamps.",
+        "early": "Many people in Fiji are Hindu or Muslim. The whole country celebrates Diwali, the festival of lights!",
+        "growing": "Many people in Fiji are Hindu or Muslim. The whole country celebrates Diwali, the Hindu festival of lights, with sweets and glowing lamps!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Fewer than a million people live in Fiji, which is about the same number of people as in the city of San Jose, California.",
+      "levels": {
+        "starter": "Not many people live in Fiji. San Jose has about as many!",
+        "early": "Fewer than a million people live in Fiji. That is about as many as in San Jose, California!",
+        "growing": "Fewer than a million people live in Fiji. That is about the same number of people as in San Jose, California!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "People first sailed to Fiji more than 3,000 years ago in canoes, crossing hundreds of miles of open ocean by watching the stars and waves.",
+      "levels": {
+        "starter": "People first came to Fiji in canoes! They watched the stars and waves.",
+        "early": "People first sailed to Fiji over 3,000 years ago! They used canoes and watched the stars and waves.",
+        "growing": "People first sailed to Fiji in canoes more than 3,000 years ago. They crossed hundreds of miles of open ocean by watching the stars and waves!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, Fijians built huge double-hulled sailing canoes called drua that were among the fastest sailing boats in the Pacific.",
+      "levels": {
+        "starter": "Long ago, Fijians made big canoes. They were very fast!",
+        "early": "Long ago, Fijians built huge sailing canoes called drua. They were some of the fastest sailboats in the Pacific!",
+        "growing": "Long ago, Fijians built huge double-hulled sailing canoes called drua. They were among the fastest sailing boats in the whole Pacific!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Fiji crested iguana is a bright green lizard with white stripes that lives only in Fiji and turns darker when it gets upset.",
+      "levels": {
+        "starter": "This green lizard lives only in Fiji! It gets darker when upset.",
+        "early": "The Fiji crested iguana is a bright green lizard. It lives only in Fiji. It turns darker when it is upset!",
+        "growing": "The Fiji crested iguana is a bright green lizard with white stripes. It lives only in Fiji, and it turns darker when it gets upset!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Fiji is called the soft coral capital of the world, and divers come to see reefs covered in corals that sway like colorful flowers.",
+      "levels": {
+        "starter": "Fiji has lots of soft coral. It sways like flowers!",
+        "early": "Fiji is called the soft coral capital of the world. Its corals sway like colorful flowers!",
+        "growing": "Fiji is called the soft coral capital of the world. Divers come to see its reefs, where corals sway like colorful flowers!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The only mammals that lived in Fiji before people arrived were bats, including big fruit bats that flap across the sky at sunset.",
+      "levels": {
+        "starter": "Long ago, Fiji's only mammals were bats! Big fruit bats fly at sunset.",
+        "early": "Before people came, the only mammals in Fiji were bats! Big fruit bats flap across the sky at sunset.",
+        "growing": "Before people arrived, the only mammals that lived in Fiji were bats. These included big fruit bats that flap across the sky at sunset!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Rugby is the favorite sport in Fiji, and the national team won the country's very first Olympic gold medal in rugby sevens.",
+      "levels": {
+        "starter": "Fiji loves rugby! The team won Fiji's first Olympic gold.",
+        "early": "Rugby is the favorite sport in Fiji. The team won the country's first Olympic gold medal!",
+        "growing": "Rugby is Fiji's favorite sport. The national team won Fiji's very first Olympic gold medal in rugby sevens!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Fijian dances called meke tell stories with hand movements and stomping, while drummers beat a hollowed log drum called a lali.",
+      "levels": {
+        "starter": "Meke dances tell stories! Drummers beat a log drum.",
+        "early": "Meke dances tell stories with hand moves and stomping. Drummers beat a log drum called a lali!",
+        "growing": "Fijian dances called meke tell stories with hand movements and stomping. Drummers keep time on a hollowed log drum called a lali!"
+      }
+    }
   ]
 }

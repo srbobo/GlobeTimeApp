@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-ca",
   "facts": [
-    { "topic": "landmarks", "text": "The Golden Gate Bridge in San Francisco is painted a bright orange-red color so ships can see it through the thick fog, and it stretches about 1.7 miles across the water." },
-    { "topic": "geography", "text": "San Francisco sits on the tip of a peninsula, with the Pacific Ocean on one side and a big, calm bay on the other, so water is almost all around it." },
-    { "topic": "geography", "text": "San Francisco is famous for its hills, with more than 40 of them inside the city, and some streets are so steep that the sidewalks have stairs built into them." },
-    { "topic": "geography", "text": "Cool fog rolls in from the ocean so often in San Francisco that locals gave it a nickname, Karl, and it can make a summer day feel chilly enough for a jacket." },
-    { "topic": "culture", "text": "San Francisco's cable cars have rolled up and down the steep hills for more than 100 years, pulled along by a thick cable that runs under the street." },
-    { "topic": "landmarks", "text": "Alcatraz is a rocky island in San Francisco Bay that was once a famous prison, and visitors take a boat ride out to explore the old cell blocks." },
-    { "topic": "food", "text": "San Francisco is famous for sourdough bread, a tangy loaf that bakers have been making there since the days of the gold miners." },
-    { "topic": "food", "text": "At Fisherman's Wharf in San Francisco, people eat clam chowder served inside a hollowed-out round loaf of sourdough bread, so you can eat the bowl too!" },
-    { "topic": "food", "text": "Fortune cookies, the crunchy folded cookies with a little paper message inside, became popular in San Francisco, and a bakery in Chinatown still folds them by hand." },
-    { "topic": "culture", "text": "San Francisco's Chinatown is one of the oldest and largest in North America, with red lanterns, dragon gates and shops full of tea and sweets." },
-    { "topic": "population", "text": "About 800,000 people live in San Francisco, packed onto a piece of land only about 7 miles wide, so it is one of the most crowded cities in the United States." },
-    { "topic": "language", "text": "English is the main language in San Francisco, but you will also hear lots of Chinese, Spanish and Tagalog spoken in its many neighborhoods." },
-    { "topic": "religion", "text": "San Francisco is named after Saint Francis, and the city's oldest building is Mission Dolores, a church built by Spanish priests more than 200 years ago." },
-    { "topic": "history", "text": "In 1849, people rushed to San Francisco from all over the world hoping to find gold in California, and the little town grew into a busy city almost overnight." },
-    { "topic": "history", "text": "In 1906, a big earthquake and fire destroyed much of San Francisco, but the people rebuilt their city bigger and stronger than before." },
-    { "topic": "animals", "text": "A noisy crowd of sea lions lounges on the wooden docks at Pier 39 in San Francisco, barking and sunbathing while visitors watch." },
-    { "topic": "animals", "text": "Wild parrots with bright red heads and green bodies fly around San Francisco's Telegraph Hill, squawking as they swoop between the trees." },
-    { "topic": "sports", "text": "San Francisco's baseball team, the Giants, plays in a stadium right next to the bay, where home runs can splash straight into the water." },
-    { "topic": "sports", "text": "The San Francisco 49ers football team is named after the gold miners who rushed to California in 1849 hoping to strike it rich." },
-    { "topic": "landmarks", "text": "Lombard Street in San Francisco has a block so steep that it was built with eight sharp zigzag turns, and cars creep down it very slowly past flower gardens." },
-    { "topic": "science", "text": "The Exploratorium in San Francisco is a hands-on science museum where kids can touch tornados made of fog, play with light and build their own experiments." },
-    { "topic": "people", "text": "Levi Strauss started making tough blue jeans for gold miners in San Francisco, and the company he began still has its home in the city." },
-    { "topic": "fun", "text": "The Painted Ladies are a row of tall, colorful Victorian houses in San Francisco that look like they belong in a storybook, with a view of the skyline behind them." },
-    { "topic": "music", "text": "In the 1960s, San Francisco's Haight-Ashbury neighborhood became famous for music and flowers, and bands played free concerts in Golden Gate Park." },
-    { "topic": "government", "text": "San Francisco's City Hall has a huge golden dome that is even taller than the dome of the United States Capitol in Washington." }
+    {
+      "topic": "landmarks",
+      "text": "The Golden Gate Bridge in San Francisco is painted a bright orange-red color so ships can see it through the thick fog, and it stretches about 1.7 miles across the water.",
+      "levels": {
+        "starter": "The Golden Gate Bridge is orange-red. Ships can see it in fog!",
+        "early": "The Golden Gate Bridge is painted bright orange-red. That way, ships can see it through thick fog!",
+        "growing": "The Golden Gate Bridge in San Francisco is painted a bright orange-red color. That way, ships can see it through the thick fog! It stretches about 1.7 miles across the water."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "San Francisco sits on the tip of a peninsula, with the Pacific Ocean on one side and a big, calm bay on the other, so water is almost all around it.",
+      "levels": {
+        "starter": "San Francisco has water almost all around! The ocean is on one side.",
+        "early": "San Francisco sits on the tip of a peninsula. Water is almost all around it!",
+        "growing": "San Francisco sits on the tip of a peninsula. The Pacific Ocean is on one side, with a big, calm bay on the other. Water is almost all around it!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "San Francisco is famous for its hills, with more than 40 of them inside the city, and some streets are so steep that the sidewalks have stairs built into them.",
+      "levels": {
+        "starter": "San Francisco has lots of hills! Some sidewalks have stairs.",
+        "early": "San Francisco has more than 40 hills! Some streets are so steep, the sidewalks have stairs.",
+        "growing": "San Francisco is famous for its hills, with more than 40 inside the city. Some streets are so steep that the sidewalks have stairs built into them!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Cool fog rolls in from the ocean so often in San Francisco that locals gave it a nickname, Karl, and it can make a summer day feel chilly enough for a jacket.",
+      "levels": {
+        "starter": "Fog comes to San Francisco a lot. People call it Karl!",
+        "early": "Cool fog rolls in from the ocean very often. Locals in San Francisco named it Karl! It can make summer feel chilly.",
+        "growing": "In San Francisco, cool fog rolls in from the ocean very often. Locals even gave it a nickname, Karl! It can make a summer day feel chilly enough for a jacket."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "San Francisco's cable cars have rolled up and down the steep hills for more than 100 years, pulled along by a thick cable that runs under the street.",
+      "levels": {
+        "starter": "Cable cars climb the steep hills! A cable under the street pulls them.",
+        "early": "San Francisco's cable cars have run for over 100 years! A thick cable under the street pulls them.",
+        "growing": "For over 100 years, cable cars have rolled up and down San Francisco's steep hills. A thick cable that runs under the street pulls them along!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Alcatraz is a rocky island in San Francisco Bay that was once a famous prison, and visitors take a boat ride out to explore the old cell blocks.",
+      "levels": {
+        "starter": "Alcatraz is a rocky island. It was once a prison. Boats take visitors there!",
+        "early": "Alcatraz is a rocky island in San Francisco Bay. It was once a famous prison! Visitors ride a boat there.",
+        "growing": "Alcatraz is a rocky island in San Francisco Bay that was once a famous prison. Visitors take a boat ride out to explore the old cell blocks."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "San Francisco is famous for sourdough bread, a tangy loaf that bakers have been making there since the days of the gold miners.",
+      "levels": {
+        "starter": "San Francisco is famous for sourdough bread. It tastes tangy!",
+        "early": "San Francisco is famous for tangy sourdough bread. Bakers have made it there since the gold miners came!",
+        "growing": "San Francisco is famous for sourdough bread, a tangy loaf. Bakers there have been making it since the days of the gold miners!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "At Fisherman's Wharf in San Francisco, people eat clam chowder served inside a hollowed-out round loaf of sourdough bread, so you can eat the bowl too!",
+      "levels": {
+        "starter": "Soup comes in a bread bowl! You can eat the bowl too.",
+        "early": "At Fisherman's Wharf, clam chowder comes in a bread bowl! You can eat the bowl too.",
+        "growing": "At Fisherman's Wharf in San Francisco, people eat clam chowder in a sourdough bread bowl. The bowl is a hollowed-out round loaf, so you can eat it too!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fortune cookies, the crunchy folded cookies with a little paper message inside, became popular in San Francisco, and a bakery in Chinatown still folds them by hand.",
+      "levels": {
+        "starter": "Fortune cookies have a paper message inside! A Chinatown bakery folds them by hand.",
+        "early": "Fortune cookies have a little paper message inside. They became popular in San Francisco!",
+        "growing": "Fortune cookies are crunchy folded cookies with a little paper message inside. They became popular in San Francisco, where a Chinatown bakery still folds them by hand!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "San Francisco's Chinatown is one of the oldest and largest in North America, with red lanterns, dragon gates and shops full of tea and sweets.",
+      "levels": {
+        "starter": "Chinatown has red lanterns and dragon gates! It is very old.",
+        "early": "San Francisco's Chinatown is very old and very big. It has red lanterns and dragon gates!",
+        "growing": "San Francisco's Chinatown is one of the oldest and largest in North America. It has red lanterns, dragon gates, and shops full of tea and sweets!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 800,000 people live in San Francisco, packed onto a piece of land only about 7 miles wide, so it is one of the most crowded cities in the United States.",
+      "levels": {
+        "starter": "Lots of people live in San Francisco. It is very crowded!",
+        "early": "About 800,000 people live in San Francisco. The city is only about 7 miles wide!",
+        "growing": "About 800,000 people live in San Francisco, on land only about 7 miles wide. It is one of the most crowded cities in the United States!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is the main language in San Francisco, but you will also hear lots of Chinese, Spanish and Tagalog spoken in its many neighborhoods.",
+      "levels": {
+        "starter": "People in San Francisco speak English. You can hear Chinese too!",
+        "early": "English is the main language in San Francisco. You will also hear Chinese, Spanish, and Tagalog!",
+        "growing": "English is the main language in San Francisco. In its many neighborhoods, you will also hear lots of Chinese, Spanish, and Tagalog!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "San Francisco is named after Saint Francis, and the city's oldest building is Mission Dolores, a church built by Spanish priests more than 200 years ago.",
+      "levels": {
+        "starter": "San Francisco is named after Saint Francis. Its oldest building is a church!",
+        "early": "San Francisco is named after Saint Francis. Its oldest building is a church called Mission Dolores!",
+        "growing": "San Francisco is named after Saint Francis. Its oldest building is Mission Dolores. Spanish priests built this church more than 200 years ago!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1849, people rushed to San Francisco from all over the world hoping to find gold in California, and the little town grew into a busy city almost overnight.",
+      "levels": {
+        "starter": "Long ago, people rushed to find gold! San Francisco grew very fast.",
+        "early": "In 1849, people rushed to San Francisco for gold. The little town became a busy city almost overnight!",
+        "growing": "In 1849, people rushed to San Francisco from all over the world. They hoped to find gold in California! The little town grew into a busy city almost overnight."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1906, a big earthquake and fire destroyed much of San Francisco, but the people rebuilt their city bigger and stronger than before.",
+      "levels": {
+        "starter": "A big earthquake hit San Francisco. People rebuilt it even bigger!",
+        "early": "A big earthquake and fire hit San Francisco in 1906. People rebuilt the city bigger and stronger!",
+        "growing": "In 1906, a big earthquake and fire destroyed much of San Francisco. But the people rebuilt their city, bigger and stronger than before!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "A noisy crowd of sea lions lounges on the wooden docks at Pier 39 in San Francisco, barking and sunbathing while visitors watch.",
+      "levels": {
+        "starter": "Sea lions bark at Pier 39! They sunbathe on the docks.",
+        "early": "A noisy crowd of sea lions lounges at Pier 39. They bark and sunbathe while visitors watch!",
+        "growing": "At Pier 39, a noisy crowd of sea lions lounges on the docks. They bark and sunbathe while visitors watch!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Wild parrots with bright red heads and green bodies fly around San Francisco's Telegraph Hill, squawking as they swoop between the trees.",
+      "levels": {
+        "starter": "Wild parrots fly around San Francisco! They have red heads.",
+        "early": "Wild parrots fly around Telegraph Hill in San Francisco. They have red heads and green bodies!",
+        "growing": "Wild parrots with bright red heads and green bodies fly around San Francisco's Telegraph Hill. They squawk as they swoop between the trees!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "San Francisco's baseball team, the Giants, plays in a stadium right next to the bay, where home runs can splash straight into the water.",
+      "levels": {
+        "starter": "The Giants play baseball by the bay. Home runs can land in the water!",
+        "early": "San Francisco's baseball team is the Giants. Their stadium is next to the bay. Home runs can splash into the water!",
+        "growing": "San Francisco's baseball team, the Giants, plays in a stadium right next to the bay. Home runs can splash straight into the water!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The San Francisco 49ers football team is named after the gold miners who rushed to California in 1849 hoping to strike it rich.",
+      "levels": {
+        "starter": "The 49ers play football. They are named for gold miners!",
+        "early": "The San Francisco 49ers are named after gold miners. The miners rushed to California in 1849!",
+        "growing": "The San Francisco 49ers football team is named after gold miners. In 1849, those miners rushed to California hoping to strike it rich!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Lombard Street in San Francisco has a block so steep that it was built with eight sharp zigzag turns, and cars creep down it very slowly past flower gardens.",
+      "levels": {
+        "starter": "Lombard Street is very steep. It zigs and zags!",
+        "early": "Lombard Street has a very steep block. It has eight sharp zigzag turns! Cars creep down it slowly.",
+        "growing": "One block of Lombard Street is very steep. Because of that, it was built with eight sharp zigzag turns! Cars creep down it very slowly past flower gardens."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Exploratorium in San Francisco is a hands-on science museum where kids can touch tornados made of fog, play with light and build their own experiments.",
+      "levels": {
+        "starter": "Kids can touch a fog tornado! It is at a science museum.",
+        "early": "The Exploratorium is a hands-on science museum. Kids can touch tornados made of fog!",
+        "growing": "The Exploratorium in San Francisco is a hands-on science museum. Kids can touch tornados made of fog, play with light, and build their own experiments!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Levi Strauss started making tough blue jeans for gold miners in San Francisco, and the company he began still has its home in the city.",
+      "levels": {
+        "starter": "Levi Strauss made tough blue jeans! Gold miners wore them.",
+        "early": "Levi Strauss made tough jeans for gold miners. His company is still in San Francisco!",
+        "growing": "Levi Strauss started making tough blue jeans for gold miners in San Francisco. His company is still based in the city!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The Painted Ladies are a row of tall, colorful Victorian houses in San Francisco that look like they belong in a storybook, with a view of the skyline behind them.",
+      "levels": {
+        "starter": "The Painted Ladies are colorful houses. They look like a picture book!",
+        "early": "The Painted Ladies are a row of tall, colorful houses. They look like they belong in a storybook!",
+        "growing": "The Painted Ladies are a row of tall, colorful Victorian houses in San Francisco. They look like they belong in a storybook, with the city skyline behind them!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "In the 1960s, San Francisco's Haight-Ashbury neighborhood became famous for music and flowers, and bands played free concerts in Golden Gate Park.",
+      "levels": {
+        "starter": "Haight-Ashbury was famous for music and flowers! Bands played for free in a park.",
+        "early": "In the 1960s, Haight-Ashbury became famous for music and flowers. Bands played free concerts in Golden Gate Park!",
+        "growing": "In the 1960s, San Francisco's Haight-Ashbury neighborhood became famous for music and flowers. Bands played free concerts in Golden Gate Park!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "San Francisco's City Hall has a huge golden dome that is even taller than the dome of the United States Capitol in Washington.",
+      "levels": {
+        "starter": "City Hall has a huge gold dome! It is very tall.",
+        "early": "San Francisco's City Hall has a huge golden dome. It is taller than the Capitol dome in Washington!",
+        "growing": "San Francisco's City Hall has a huge golden dome. It is even taller than the dome of the United States Capitol in Washington!"
+      }
+    }
   ]
 }

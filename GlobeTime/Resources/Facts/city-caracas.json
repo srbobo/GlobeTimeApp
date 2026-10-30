@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-ven",
   "facts": [
-    { "topic": "geography", "text": "Caracas is the capital of Venezuela. It fills a long, narrow valley in the mountains of northern Venezuela, about 3,000 feet above the level of the sea." },
-    { "topic": "geography", "text": "A tall green mountain called El Avila stands like a wall along the north side of Caracas. The Caribbean Sea is just on the other side, only a few miles away." },
-    { "topic": "geography", "text": "Even though Caracas is close to the equator, its high valley keeps the weather mild and pleasant all year round, so people call it the city of eternal spring." },
-    { "topic": "landmarks", "text": "A cable car climbs from Caracas up the side of El Avila to more than 7,000 feet. From the top you can see the whole city on one side and the blue sea on the other." },
-    { "topic": "landmarks", "text": "Plaza Bolivar is the heart of old Caracas. In the middle stands a statue of Simon Bolivar on horseback, and the trees around it are full of chattering birds." },
-    { "topic": "landmarks", "text": "The two Parque Central towers in Caracas are about 740 feet tall. When they were finished, they were among the tallest buildings in all of South America." },
-    { "topic": "history", "text": "Caracas was founded more than 450 years ago. The city is named after the Caracas people, who lived in the valley long before any Spanish ships arrived." },
-    { "topic": "history", "text": "Simon Bolivar, the hero who helped free several South American countries, was born in Caracas. The house where he was born is now a museum." },
-    { "topic": "people", "text": "Teresa Carreno, a girl from Caracas, was such an amazing piano player that she performed for President Abraham Lincoln at the White House when she was only nine years old." },
-    { "topic": "culture", "text": "People from Caracas call themselves caraquenos. They are known for friendly greetings and for saying chevere, which means cool or great." },
-    { "topic": "culture", "text": "Caraquenos love their city's parks. In the big Parque del Este, there is a planetarium, a small zoo, and even a full-size copy of the Santa Maria, the ship Columbus sailed." },
-    { "topic": "food", "text": "The favorite food in Caracas is the arepa, a round corn cake that is split open and stuffed with cheese, shredded beef, black beans, or avocado." },
-    { "topic": "food", "text": "A famous arepa filling called Reina Pepiada, made of chicken and avocado, was invented in Caracas. It was named in honor of a beauty queen from Venezuela." },
-    { "topic": "food", "text": "Tequenos are warm sticks of cheese wrapped in dough and fried until golden. They are named after Los Teques, a town right next to Caracas, and no party is complete without them." },
-    { "topic": "language", "text": "People in Caracas speak Spanish. If someone calls you pana, that means they think of you as a good friend." },
-    { "topic": "religion", "text": "Most people in Caracas are Catholic. Every year before Easter, a group called the Palmeros climbs El Avila mountain to gather palm leaves for Palm Sunday, a tradition more than 200 years old." },
-    { "topic": "population", "text": "About 3 million people live in Caracas and the neighborhoods packed into the hills around it. Many homes climb the hillsides in colorful stacks." },
-    { "topic": "government", "text": "Caracas is where Venezuela's government works. The building where the country's lawmakers meet has a shining golden dome in the middle of the old city." },
-    { "topic": "animals", "text": "Flocks of blue and yellow macaws fly freely over Caracas. People put out fruit on their balconies, and the big colorful parrots swoop down to visit each morning." },
-    { "topic": "animals", "text": "In the forest of El Avila, right above the city, live sloths, howler monkeys, and a noisy brown bird called the guacharaca whose loud call wakes people up at dawn." },
-    { "topic": "science", "text": "More than 200 years ago, the famous explorer and scientist Alexander von Humboldt climbed the mountain above Caracas to study its plants and measure the air." },
-    { "topic": "music", "text": "Caracas is home to a famous youth orchestra program where hundreds of thousands of kids have learned to play instruments and perform together on stage." },
-    { "topic": "music", "text": "The joropo is Venezuela's lively folk music, played on a tiny four-string guitar called a cuatro. In Caracas, kids learn to strum it at school and at family parties." },
-    { "topic": "sports", "text": "Baseball is the favorite sport in Caracas. Fans pack the stadium to cheer for the city's team, the Leones, whose name means the Lions." },
-    { "topic": "holidays", "text": "At Christmas, families in Caracas work together to make hallacas, corn dough filled with stew and wrapped in banana leaves. Making them takes a whole day of fun." }
+    {
+      "topic": "geography",
+      "text": "Caracas is the capital of Venezuela. It fills a long, narrow valley in the mountains of northern Venezuela, about 3,000 feet above the level of the sea.",
+      "levels": {
+        "starter": "Caracas is the capital of Venezuela. It sits high up in the mountains!",
+        "early": "Caracas is the capital of Venezuela. It fills a long, narrow valley in the mountains!",
+        "growing": "Caracas is the capital of Venezuela. It fills a long, narrow valley in the mountains of the north. The valley is about 3,000 feet above the sea!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "A tall green mountain called El Avila stands like a wall along the north side of Caracas. The Caribbean Sea is just on the other side, only a few miles away.",
+      "levels": {
+        "starter": "A big green mountain is by Caracas. The sea is just past it!",
+        "early": "El Avila is a tall green mountain by Caracas. It stands like a wall! The Caribbean Sea is just past it.",
+        "growing": "El Avila is a tall green mountain on the north side of Caracas. It stands like a wall! The Caribbean Sea is only a few miles away, on the other side."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Even though Caracas is close to the equator, its high valley keeps the weather mild and pleasant all year round, so people call it the city of eternal spring.",
+      "levels": {
+        "starter": "Caracas has nice weather. It is like spring all year!",
+        "early": "Caracas is near the equator. But its high valley keeps the weather mild. It is called the city of eternal spring!",
+        "growing": "Caracas is close to the equator. Still, its high valley keeps the weather mild and pleasant all year. People call it the city of eternal spring!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A cable car climbs from Caracas up the side of El Avila to more than 7,000 feet. From the top you can see the whole city on one side and the blue sea on the other.",
+      "levels": {
+        "starter": "A cable car goes up the mountain. You can see the sea!",
+        "early": "A cable car climbs from Caracas up El Avila. At the top, you can see the city and sea!",
+        "growing": "A cable car climbs from Caracas up El Avila to more than 7,000 feet. From the top, you see the whole city on one side. The blue sea is on the other!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Plaza Bolivar is the heart of old Caracas. In the middle stands a statue of Simon Bolivar on horseback, and the trees around it are full of chattering birds.",
+      "levels": {
+        "starter": "Plaza Bolivar has a horse statue. Its trees are full of birds!",
+        "early": "Plaza Bolivar is the heart of old Caracas. Its statue shows Simon Bolivar on a horse. Birds chatter in the trees!",
+        "growing": "The heart of old Caracas is Plaza Bolivar. A statue of Simon Bolivar riding a horse stands in the middle. Chattering birds fill the trees all around it!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The two Parque Central towers in Caracas are about 740 feet tall. When they were finished, they were among the tallest buildings in all of South America.",
+      "levels": {
+        "starter": "Caracas has two very tall towers! They are called Parque Central.",
+        "early": "Caracas has two towers about 740 feet tall. When built, they were among the tallest in South America!",
+        "growing": "Caracas has two Parque Central towers, each about 740 feet tall. When they were finished, few buildings in all of South America were as tall!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Caracas was founded more than 450 years ago. The city is named after the Caracas people, who lived in the valley long before any Spanish ships arrived.",
+      "levels": {
+        "starter": "Caracas is very old! It is named for the Caracas people.",
+        "early": "Caracas is more than 450 years old. It is named after the Caracas people. They lived there long before Spanish ships came.",
+        "growing": "Caracas was started more than 450 years ago. It is named after the Caracas people. They lived in the valley long before any Spanish ships arrived."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Simon Bolivar, the hero who helped free several South American countries, was born in Caracas. The house where he was born is now a museum.",
+      "levels": {
+        "starter": "Simon Bolivar was born in Caracas. He was a hero!",
+        "early": "Simon Bolivar was born in Caracas. He helped free several countries! The house where he was born is a museum.",
+        "growing": "Simon Bolivar was born in Caracas. He was a hero who helped free several countries in South America. The house where he was born is now a museum!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Teresa Carreno, a girl from Caracas, was such an amazing piano player that she performed for President Abraham Lincoln at the White House when she was only nine years old.",
+      "levels": {
+        "starter": "Teresa Carreno of Caracas played piano. At nine, she played for Abraham Lincoln!",
+        "early": "Teresa Carreno from Caracas was an amazing piano player. At nine, she played for President Abraham Lincoln!",
+        "growing": "Teresa Carreno, a girl from Caracas, played the piano amazingly well. She performed for President Abraham Lincoln at the White House when she was only nine!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "People from Caracas call themselves caraquenos. They are known for friendly greetings and for saying chevere, which means cool or great.",
+      "levels": {
+        "starter": "People from Caracas say chevere. It means cool!",
+        "early": "People from Caracas call themselves caraquenos. They say chevere, which means cool or great!",
+        "growing": "People from Caracas call themselves caraquenos. They are known for friendly greetings and for saying chevere. It means cool or great!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Caraquenos love their city's parks. In the big Parque del Este, there is a planetarium, a small zoo, and even a full-size copy of the Santa Maria, the ship Columbus sailed.",
+      "levels": {
+        "starter": "Parque del Este has a big ship! It also has a zoo.",
+        "early": "Parque del Este is a big park in Caracas. It has a zoo and a copy of Columbus's ship!",
+        "growing": "People in Caracas love their parks. The big Parque del Este has a planetarium and a small zoo. It even has a full-size copy of the Santa Maria, the ship Columbus sailed!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The favorite food in Caracas is the arepa, a round corn cake that is split open and stuffed with cheese, shredded beef, black beans, or avocado.",
+      "levels": {
+        "starter": "Arepas are corn cakes. They are filled with cheese or beans!",
+        "early": "The favorite food in Caracas is the arepa. It is a corn cake stuffed with cheese or beans!",
+        "growing": "The favorite food in Caracas is the arepa, a round corn cake. It is split open and stuffed with cheese, shredded beef, black beans, or avocado!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A famous arepa filling called Reina Pepiada, made of chicken and avocado, was invented in Caracas. It was named in honor of a beauty queen from Venezuela.",
+      "levels": {
+        "starter": "Reina Pepiada is chicken and avocado. It is named for a beauty queen!",
+        "early": "Reina Pepiada is a filling of chicken and avocado. It was invented in Caracas! It is named for a beauty queen.",
+        "growing": "A famous arepa filling called Reina Pepiada was invented in Caracas. It is made of chicken and avocado. It was named in honor of a beauty queen from Venezuela!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Tequenos are warm sticks of cheese wrapped in dough and fried until golden. They are named after Los Teques, a town right next to Caracas, and no party is complete without them.",
+      "levels": {
+        "starter": "Tequenos are cheese sticks in dough. They are at every party!",
+        "early": "Tequenos are sticks of cheese wrapped in dough and fried. No party is complete without them!",
+        "growing": "Tequenos are warm sticks of cheese wrapped in dough and fried until golden. They are named after Los Teques, a town right next to Caracas. No party is complete without them!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Caracas speak Spanish. If someone calls you pana, that means they think of you as a good friend.",
+      "levels": {
+        "starter": "People in Caracas speak Spanish. Pana means good friend!",
+        "early": "People in Caracas speak Spanish. If someone calls you pana, you are their good friend!",
+        "growing": "In Caracas, people speak Spanish. If someone calls you pana, it means they see you as a good friend!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Caracas are Catholic. Every year before Easter, a group called the Palmeros climbs El Avila mountain to gather palm leaves for Palm Sunday, a tradition more than 200 years old.",
+      "levels": {
+        "starter": "Before Easter, a group climbs El Avila. They gather palm leaves!",
+        "early": "Most people in Caracas are Catholic. Before Easter, the Palmeros climb El Avila for palm leaves!",
+        "growing": "Most people in Caracas are Catholic. Each year before Easter, a group called the Palmeros climbs El Avila. They gather palm leaves for Palm Sunday, a tradition over 200 years old!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 3 million people live in Caracas and the neighborhoods packed into the hills around it. Many homes climb the hillsides in colorful stacks.",
+      "levels": {
+        "starter": "Lots of people live in Caracas. Bright homes stack up the hills!",
+        "early": "About 3 million people live in and around Caracas. Colorful homes climb up the hills!",
+        "growing": "About 3 million people live in Caracas and its nearby hills. Many neighborhoods are packed into those hills. Homes climb the hillsides in colorful stacks!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Caracas is where Venezuela's government works. The building where the country's lawmakers meet has a shining golden dome in the middle of the old city.",
+      "levels": {
+        "starter": "Venezuela's lawmakers meet in Caracas. Their hall has a golden dome!",
+        "early": "Venezuela's government works in Caracas. Lawmakers meet in a building with a golden dome!",
+        "growing": "Caracas is where Venezuela's government works. Its lawmakers meet in a building with a shining golden dome. It stands in the middle of the old city."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Flocks of blue and yellow macaws fly freely over Caracas. People put out fruit on their balconies, and the big colorful parrots swoop down to visit each morning.",
+      "levels": {
+        "starter": "Blue and yellow parrots fly over Caracas! People give them fruit.",
+        "early": "Blue and yellow macaws fly freely over Caracas. People put out fruit, and the parrots swoop down!",
+        "growing": "Flocks of blue and yellow macaws fly freely over Caracas. Each morning, people put fruit on their balconies. The big, colorful parrots swoop down to visit!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In the forest of El Avila, right above the city, live sloths, howler monkeys, and a noisy brown bird called the guacharaca whose loud call wakes people up at dawn.",
+      "levels": {
+        "starter": "Sloths and monkeys live on El Avila! A loud bird wakes people up.",
+        "early": "Sloths and howler monkeys live in the forest above Caracas. A noisy bird wakes people at dawn!",
+        "growing": "Sloths and howler monkeys live in the forest of El Avila, right above the city. A noisy brown bird called the guacharaca wakes people up at dawn!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "More than 200 years ago, the famous explorer and scientist Alexander von Humboldt climbed the mountain above Caracas to study its plants and measure the air.",
+      "levels": {
+        "starter": "Humboldt climbed the mountain by Caracas. He studied its plants!",
+        "early": "Long ago, Alexander von Humboldt climbed the mountain above Caracas. He studied its plants and measured the air!",
+        "growing": "More than 200 years ago, the explorer Alexander von Humboldt climbed the mountain above Caracas. He was a famous scientist. He studied its plants and measured the air!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Caracas is home to a famous youth orchestra program where hundreds of thousands of kids have learned to play instruments and perform together on stage.",
+      "levels": {
+        "starter": "Caracas has a famous kids' orchestra! So many kids have learned to play.",
+        "early": "Caracas is home to a famous youth orchestra program. Hundreds of thousands of kids have learned to play!",
+        "growing": "Caracas is home to a famous youth orchestra program. Through it, hundreds of thousands of kids have learned to play instruments. They perform together on stage!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The joropo is Venezuela's lively folk music, played on a tiny four-string guitar called a cuatro. In Caracas, kids learn to strum it at school and at family parties.",
+      "levels": {
+        "starter": "The cuatro is a tiny guitar. Kids in Caracas learn to play it!",
+        "early": "The joropo is lively music from Venezuela. It is played on a tiny guitar called a cuatro!",
+        "growing": "The joropo is Venezuela's lively folk music. It is played on a tiny four-string guitar called a cuatro. In Caracas, kids learn to strum it at school and at family parties!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Baseball is the favorite sport in Caracas. Fans pack the stadium to cheer for the city's team, the Leones, whose name means the Lions.",
+      "levels": {
+        "starter": "People in Caracas love baseball! Their team name means Lions.",
+        "early": "Baseball is the favorite sport in Caracas. Fans cheer for the Leones, which means the Lions!",
+        "growing": "Baseball is the favorite sport in Caracas. Fans pack the stadium to cheer for the city's team, the Leones. Their name means the Lions!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "At Christmas, families in Caracas work together to make hallacas, corn dough filled with stew and wrapped in banana leaves. Making them takes a whole day of fun.",
+      "levels": {
+        "starter": "At Christmas, people in Caracas make hallacas! They are wrapped in banana leaves.",
+        "early": "At Christmas, families in Caracas make hallacas. They are corn dough wrapped in banana leaves. It takes a whole day of fun!",
+        "growing": "At Christmas, families in Caracas work together to make hallacas. They are corn dough filled with stew and wrapped in banana leaves. Making them takes a whole day of fun!"
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "ocean",
   "parentId": null,
   "facts": [
-    { "topic": "geography", "text": "The Atlantic is the second biggest ocean in the world. It lies between the Americas on one side and Europe and Africa on the other, and it is shaped a little like a giant letter S." },
-    { "topic": "geography", "text": "The Atlantic covers about one fifth of the Earth's surface. It stretches all the way from the icy Arctic in the north to the cold waters around Antarctica in the south." },
-    { "topic": "geography", "text": "Hidden under the Atlantic is the longest mountain range on Earth, the Mid-Atlantic Ridge. It runs about 10,000 miles down the middle of the ocean, and Iceland is one of the few places where it pokes above the water." },
-    { "topic": "geography", "text": "Many famous seas are really parts of the Atlantic, including the Caribbean Sea, the Gulf of Mexico, the Mediterranean Sea and the North Sea." },
-    { "topic": "geography", "text": "The Sargasso Sea, in the middle of the Atlantic, is the only sea in the world with no shoreline at all. Instead of land, it is surrounded by ocean currents, and golden seaweed floats on top of it." },
-    { "topic": "science", "text": "A warm river of water called the Gulf Stream flows through the Atlantic from near Florida toward Europe. It carries so much warmth that it helps keep winters in Western Europe milder." },
-    { "topic": "science", "text": "The Atlantic is slowly getting wider. New sea floor forms along the ridge in the middle, pushing the Americas and Europe about an inch farther apart every year, about as fast as your fingernails grow." },
-    { "topic": "science", "text": "Hurricanes are born over the warm waters of the Atlantic in late summer and fall. Scientists watch them from satellites and give each storm a name from a list that goes in alphabetical order." },
-    { "topic": "animals", "text": "Atlantic puffins are black and white seabirds with bright orange beaks. They dig burrows on cliffs around Iceland, Norway and Maine, and they can hold a dozen little fish in their beaks at once." },
-    { "topic": "animals", "text": "Eels from rivers in both Europe and North America swim thousands of miles to the Sargasso Sea to lay their eggs. The tiny baby eels then drift all the way back with the currents." },
-    { "topic": "animals", "text": "Loggerhead sea turtles hatch on beaches in Florida and crawl into the Atlantic. The babies ride the currents in a huge loop around the ocean that can take years before they return." },
-    { "topic": "animals", "text": "Manatees, sometimes called sea cows, live in the warm shallow waters of Florida and the Caribbean. They are gentle giants that weigh about 1,000 pounds and spend their days munching sea grass." },
-    { "topic": "history", "text": "In 1492, Christopher Columbus and his three ships sailed across the Atlantic from Spain. The crossing from his last stop to the Caribbean islands took more than a month." },
-    { "topic": "history", "text": "In 1866, a cable was laid along the bottom of the Atlantic from Ireland to Canada. For the first time, messages could cross the ocean in minutes instead of weeks by ship." },
-    { "topic": "history", "text": "About 400 years ago, a ship called the Mayflower carried about 100 people across the Atlantic to North America. The stormy trip took more than two months." },
-    { "topic": "fun", "text": "If you dropped a bottle with a note inside into the Atlantic off the coast of Florida, the currents could carry it all the way to the beaches of Europe. It has happened many times!" },
-    { "topic": "fun", "text": "Flying fish in the warm Atlantic leap out of the water and spread their long fins like wings. They can glide above the waves for more than 600 feet, longer than a football field." },
-    { "topic": "people", "text": "In 1932, Amelia Earhart became the first woman to fly an airplane alone across the Atlantic. Her flight from Canada to Ireland took about 15 hours." },
-    { "topic": "landmarks", "text": "The Statue of Liberty stands at the edge of the Atlantic in New York Harbor. For more than 100 years, she has been the first sight of America for millions of people arriving by ship." },
-    { "topic": "culture", "text": "Sailors who crossed the Atlantic on tall ships sang work songs called sea shanties. Singing together helped them pull the heavy ropes in rhythm and made the long voyages less lonely." },
-    { "topic": "food", "text": "The cold waters of the North Atlantic are famous for cod and lobster. Maine lobsters are a favorite summer treat, and in Portugal people love salted cod cooked hundreds of different ways." },
-    { "topic": "language", "text": "The name Atlantic comes from ancient Greek and means the Sea of Atlas. In Greek myths, Atlas was a giant who held up the sky." },
-    { "topic": "population", "text": "Some of the world's biggest cities sit on the shores of the Atlantic, including New York, Rio de Janeiro, Buenos Aires, Lagos and Lisbon." },
-    { "topic": "sports", "text": "Every few years, sailors race across the Atlantic in small boats. Some adventurers have even rowed across it, which takes about two or three months of rowing day and night." },
-    { "topic": "music", "text": "On the Caribbean island of Trinidad, people invented the steel drum by hammering old metal barrels into musical instruments. Its bright, ringing sound is heard all across the Caribbean Sea." }
+    {
+      "topic": "geography",
+      "text": "The Atlantic is the second biggest ocean in the world. It lies between the Americas on one side and Europe and Africa on the other, and it is shaped a little like a giant letter S.",
+      "levels": {
+        "starter": "The Atlantic is a very big ocean! It looks a bit like an S.",
+        "early": "The Atlantic is the second biggest ocean in the world. It is shaped a little like a giant S!",
+        "growing": "The Atlantic is the world's second biggest ocean. It lies between the Americas on one side and Europe and Africa on the other. It is shaped a bit like a giant S!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Atlantic covers about one fifth of the Earth's surface. It stretches all the way from the icy Arctic in the north to the cold waters around Antarctica in the south.",
+      "levels": {
+        "starter": "The Atlantic covers lots of Earth! It runs from ice to ice.",
+        "early": "The Atlantic covers about one fifth of Earth's surface. It goes from the Arctic to Antarctica!",
+        "growing": "The Atlantic covers about one fifth of the Earth's surface. In the north, it starts at the icy Arctic. In the south, it reaches the cold waters around Antarctica."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Hidden under the Atlantic is the longest mountain range on Earth, the Mid-Atlantic Ridge. It runs about 10,000 miles down the middle of the ocean, and Iceland is one of the few places where it pokes above the water.",
+      "levels": {
+        "starter": "Big mountains hide under the Atlantic! In Iceland, they poke out.",
+        "early": "The longest mountain range on Earth is under the Atlantic! It pokes above water in Iceland.",
+        "growing": "The Mid-Atlantic Ridge, the longest mountain range on Earth, hides under the Atlantic. It runs about 10,000 miles! Iceland is one of the few spots where it pokes out."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Many famous seas are really parts of the Atlantic, including the Caribbean Sea, the Gulf of Mexico, the Mediterranean Sea and the North Sea.",
+      "levels": {
+        "starter": "Many seas are part of the Atlantic! One is the Caribbean Sea.",
+        "early": "Many famous seas are really parts of the Atlantic. The Caribbean Sea and the North Sea are two!",
+        "growing": "Many famous seas are really parts of the Atlantic. The Caribbean Sea and the Gulf of Mexico are two. So are the Mediterranean Sea and the North Sea!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Sargasso Sea, in the middle of the Atlantic, is the only sea in the world with no shoreline at all. Instead of land, it is surrounded by ocean currents, and golden seaweed floats on top of it.",
+      "levels": {
+        "starter": "The Sargasso Sea has no shore! Golden seaweed floats on it.",
+        "early": "The Sargasso Sea is the only sea with no shore! Golden seaweed floats on top of it.",
+        "growing": "In the middle of the Atlantic, the Sargasso Sea has no shoreline at all. It is the only sea like that in the world! Instead of land, ocean currents surround it."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A warm river of water called the Gulf Stream flows through the Atlantic from near Florida toward Europe. It carries so much warmth that it helps keep winters in Western Europe milder.",
+      "levels": {
+        "starter": "A warm river flows in the Atlantic! It helps make Europe's winters milder.",
+        "early": "The Gulf Stream is a warm ocean river. It flows from near Florida toward Europe! It helps keep winters there milder.",
+        "growing": "The Gulf Stream is a warm river of water in the Atlantic. It flows from near Florida toward Europe. Its warmth helps keep winters in Western Europe milder."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Atlantic is slowly getting wider. New sea floor forms along the ridge in the middle, pushing the Americas and Europe about an inch farther apart every year, about as fast as your fingernails grow.",
+      "levels": {
+        "starter": "The Atlantic is getting wider! It grows like your fingernails.",
+        "early": "The Atlantic is getting wider! Each year, the two sides move about an inch apart. That is about how fast fingernails grow!",
+        "growing": "New sea floor forms along the ridge in the Atlantic's middle. It pushes the Americas and Europe about an inch apart each year. That is about as fast as your fingernails grow!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Hurricanes are born over the warm waters of the Atlantic in late summer and fall. Scientists watch them from satellites and give each storm a name from a list that goes in alphabetical order.",
+      "levels": {
+        "starter": "Big storms start over the warm sea. Each storm gets a name!",
+        "early": "Hurricanes form over the warm Atlantic in late summer. Each one gets a name, in ABC order!",
+        "growing": "Hurricanes are born over the warm waters of the Atlantic in late summer and fall. Scientists watch them from satellites. Each storm gets a name from a list in alphabetical order!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Atlantic puffins are black and white seabirds with bright orange beaks. They dig burrows on cliffs around Iceland, Norway and Maine, and they can hold a dozen little fish in their beaks at once.",
+      "levels": {
+        "starter": "Puffins have bright orange beaks! They can hold lots of fish.",
+        "early": "Atlantic puffins are black and white with orange beaks. They can hold a dozen fish at once!",
+        "growing": "Atlantic puffins are black and white seabirds with bright orange beaks. They dig burrows on cliffs around Iceland, Norway and Maine. Each can hold a dozen little fish in its beak!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Eels from rivers in both Europe and North America swim thousands of miles to the Sargasso Sea to lay their eggs. The tiny baby eels then drift all the way back with the currents.",
+      "levels": {
+        "starter": "Eels swim very far to lay eggs! The babies float back.",
+        "early": "European and North American eels swim to the Sargasso Sea. They lay their eggs there! The babies drift all the way back.",
+        "growing": "Eels from European and North American rivers lay their eggs in the Sargasso Sea. They swim thousands of miles to get there! The tiny babies ride the currents back."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Loggerhead sea turtles hatch on beaches in Florida and crawl into the Atlantic. The babies ride the currents in a huge loop around the ocean that can take years before they return.",
+      "levels": {
+        "starter": "Baby turtles hatch in Florida! They ride a huge loop.",
+        "early": "Loggerhead sea turtles hatch on beaches in Florida. The babies ride the currents in a huge loop!",
+        "growing": "Loggerhead sea turtles hatch on Florida beaches and crawl into the Atlantic. The babies ride the currents in a huge loop around the ocean. The trip can take years!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Manatees, sometimes called sea cows, live in the warm shallow waters of Florida and the Caribbean. They are gentle giants that weigh about 1,000 pounds and spend their days munching sea grass.",
+      "levels": {
+        "starter": "Manatees are big and gentle! They munch on sea grass.",
+        "early": "Manatees are sometimes called sea cows. They are gentle giants that munch sea grass!",
+        "growing": "Manatees, sometimes called sea cows, live in warm, shallow waters off Florida and the Caribbean. These gentle giants weigh about 1,000 pounds and munch sea grass all day!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1492, Christopher Columbus and his three ships sailed across the Atlantic from Spain. The crossing from his last stop to the Caribbean islands took more than a month.",
+      "levels": {
+        "starter": "Columbus sailed across the Atlantic! The trip took a long time.",
+        "early": "Christopher Columbus sailed across the Atlantic with three ships. The trip took more than a month!",
+        "growing": "In 1492, Christopher Columbus sailed across the Atlantic from Spain with three ships. Getting from his last stop to the Caribbean islands took more than a month!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1866, a cable was laid along the bottom of the Atlantic from Ireland to Canada. For the first time, messages could cross the ocean in minutes instead of weeks by ship.",
+      "levels": {
+        "starter": "A cable was laid under the sea. Messages could cross in minutes!",
+        "early": "A cable was laid along the Atlantic's bottom in 1866. Then messages could cross in minutes, not weeks!",
+        "growing": "In 1866, a cable was laid on the Atlantic floor from Ireland to Canada. For the first time, messages could cross the ocean in minutes instead of weeks!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "About 400 years ago, a ship called the Mayflower carried about 100 people across the Atlantic to North America. The stormy trip took more than two months.",
+      "levels": {
+        "starter": "The Mayflower sailed across the Atlantic! The trip was long and stormy.",
+        "early": "The Mayflower carried about 100 people across the Atlantic. The stormy trip took over two months!",
+        "growing": "About 400 years ago, the Mayflower sailed across the Atlantic to North America. It carried about 100 people, and the stormy trip took more than two months."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "If you dropped a bottle with a note inside into the Atlantic off the coast of Florida, the currents could carry it all the way to the beaches of Europe. It has happened many times!",
+      "levels": {
+        "starter": "A bottle can float very far! It can go from Florida to Europe.",
+        "early": "A bottle dropped near Florida could float to Europe! It has happened many times.",
+        "growing": "Imagine dropping a bottle with a note into the Atlantic near Florida. The currents could carry it all the way to the beaches of Europe. It has happened many times!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Flying fish in the warm Atlantic leap out of the water and spread their long fins like wings. They can glide above the waves for more than 600 feet, longer than a football field.",
+      "levels": {
+        "starter": "Flying fish leap out of the sea! They glide on long fins.",
+        "early": "Flying fish leap out of the water! Their fins spread like wings. They can glide more than 600 feet!",
+        "growing": "Flying fish in the warm Atlantic leap out of the water. Their long fins spread like wings. They can glide more than 600 feet, longer than a football field!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "In 1932, Amelia Earhart became the first woman to fly an airplane alone across the Atlantic. Her flight from Canada to Ireland took about 15 hours.",
+      "levels": {
+        "starter": "Amelia Earhart flew alone across the Atlantic! No woman had done that before.",
+        "early": "Amelia Earhart flew alone across the Atlantic. She was the first woman to do it!",
+        "growing": "In 1932, Amelia Earhart became the first woman to fly alone across the Atlantic. Her flight from Canada to Ireland took about 15 hours."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Statue of Liberty stands at the edge of the Atlantic in New York Harbor. For more than 100 years, she has been the first sight of America for millions of people arriving by ship.",
+      "levels": {
+        "starter": "The Statue of Liberty greets ships! She is the first thing many see.",
+        "early": "The Statue of Liberty stands in New York Harbor. For millions arriving by ship, she was the first sight!",
+        "growing": "The Statue of Liberty stands at the edge of the Atlantic in New York Harbor. For more than 100 years, millions of people arriving by ship have seen her first."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Sailors who crossed the Atlantic on tall ships sang work songs called sea shanties. Singing together helped them pull the heavy ropes in rhythm and made the long voyages less lonely.",
+      "levels": {
+        "starter": "Sailors sang songs called sea shanties! Singing helped them pull ropes.",
+        "early": "Sailors on tall ships sang work songs called sea shanties. The songs helped them pull heavy ropes!",
+        "growing": "Sailors who crossed the Atlantic on tall ships sang work songs called sea shanties. Singing together helped them pull heavy ropes in rhythm. It also made the long trips less lonely!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The cold waters of the North Atlantic are famous for cod and lobster. Maine lobsters are a favorite summer treat, and in Portugal people love salted cod cooked hundreds of different ways.",
+      "levels": {
+        "starter": "Lobsters live in the cold Atlantic! People in Maine love to eat them.",
+        "early": "The cold North Atlantic is famous for cod and lobster. Maine lobsters are a favorite summer treat!",
+        "growing": "The cold waters of the North Atlantic are famous for cod and lobster. In Maine, lobster is a favorite summer treat. In Portugal, people cook salted cod in hundreds of ways!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Atlantic comes from ancient Greek and means the Sea of Atlas. In Greek myths, Atlas was a giant who held up the sky.",
+      "levels": {
+        "starter": "The Atlantic is named for Atlas! In myths, he held up the sky.",
+        "early": "The name Atlantic means the Sea of Atlas. In Greek myths, Atlas held up the sky!",
+        "growing": "The word Atlantic comes from ancient Greek. It means the Sea of Atlas! Atlas was a giant in Greek myths, and he held up the sky."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Some of the world's biggest cities sit on the shores of the Atlantic, including New York, Rio de Janeiro, Buenos Aires, Lagos and Lisbon.",
+      "levels": {
+        "starter": "Big cities sit by the Atlantic! New York is one.",
+        "early": "Some of the world's biggest cities sit on the Atlantic. New York and Lagos are two!",
+        "growing": "Some of the world's biggest cities sit on the shores of the Atlantic. They include New York, Rio de Janeiro, Buenos Aires, Lagos and Lisbon."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Every few years, sailors race across the Atlantic in small boats. Some adventurers have even rowed across it, which takes about two or three months of rowing day and night.",
+      "levels": {
+        "starter": "Sailors race across the Atlantic! Some people even row across.",
+        "early": "Sailors race small boats across the Atlantic. Some people have even rowed across it! Rowing takes about two or three months.",
+        "growing": "Every few years, sailors race across the Atlantic in small boats. Some adventurers have even rowed across it. That takes about two or three months of rowing day and night!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "On the Caribbean island of Trinidad, people invented the steel drum by hammering old metal barrels into musical instruments. Its bright, ringing sound is heard all across the Caribbean Sea.",
+      "levels": {
+        "starter": "The steel drum was made in Trinidad! People made it from old barrels.",
+        "early": "People in Trinidad invented the steel drum. They hammered old metal barrels to make it!",
+        "growing": "On the Caribbean island of Trinidad, people invented the steel drum. They hammered old metal barrels into musical instruments. You can hear its bright, ringing sound all across the Caribbean Sea!"
+      }
+    }
   ]
 }

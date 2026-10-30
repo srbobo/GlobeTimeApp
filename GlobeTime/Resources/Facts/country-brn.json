@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-asia",
   "facts": [
-    { "topic": "geography", "text": "Brunei is a small country on the north coast of Borneo, a huge island in Southeast Asia. It is a little bigger than the state of Delaware and is surrounded by Malaysia and the South China Sea." },
-    { "topic": "geography", "text": "Brunei is split into two separate pieces of land, with a strip of Malaysia in between. A long bridge over the bay now connects the two halves of the country." },
-    { "topic": "population", "text": "Fewer than half a million people live in Brunei. Most of them live in or near the capital city, Bandar Seri Begawan, along the Brunei River." },
-    { "topic": "language", "text": "Malay is the official language of Brunei, and English is taught in every school, so most children grow up speaking both. Street signs are often written in two alphabets." },
-    { "topic": "religion", "text": "Islam is the official religion of Brunei, and most Bruneians are Muslim. The country also has Buddhist and Christian communities, and its mosques are famous for their golden domes." },
-    { "topic": "landmarks", "text": "The Sultan Omar Ali Saifuddien Mosque in the capital has a dome covered in pure gold. It stands beside a lagoon, where a stone copy of a royal boat floats in the water." },
-    { "topic": "landmarks", "text": "Another great mosque in Brunei has 29 golden domes, one for each sultan who has ruled the country over the centuries." },
-    { "topic": "landmarks", "text": "The Sultan's palace is the largest home in the world, with about 1,800 rooms. Once a year, at the end of Ramadan, the doors are opened and thousands of visitors come in to shake the Sultan's hand." },
-    { "topic": "landmarks", "text": "Kampong Ayer is a whole town built on stilts over the Brunei River. It has houses, schools, mosques, and even a fire station on wooden walkways, and people get around in speedy water taxis." },
-    { "topic": "history", "text": "People have lived in the water village of Kampong Ayer for hundreds of years. A European explorer who sailed past in the 1500s called it the Venice of the East." },
-    { "topic": "government", "text": "Brunei is ruled by a sultan, a kind of king. The same royal family has led Brunei for more than 600 years, one of the longest-ruling families in the world." },
-    { "topic": "history", "text": "Long ago, Brunei was a powerful kingdom that ruled over much of the island of Borneo and islands beyond. Brunei became a fully independent country in 1984." },
-    { "topic": "food", "text": "Brunei's national dish is ambuyat, a sticky, stretchy paste made from the sago palm tree. You twirl it around a bamboo fork and dip it into a sour fruit sauce before slurping it up." },
-    { "topic": "food", "text": "Nasi katok is a favorite cheap meal in Brunei: rice, crispy fried chicken, and spicy sauce wrapped in paper. Its name means knock rice, because hungry customers used to knock on the seller's door." },
-    { "topic": "animals", "text": "Proboscis monkeys live in the mangrove forests along Brunei's rivers. The males have huge, droopy noses and round bellies, and they are found only on the island of Borneo." },
-    { "topic": "animals", "text": "Hornbills with giant curved beaks fly over Brunei's rainforest, and crocodiles rest on the muddy riverbanks. Brunei protects most of its forest, so the wild animals have plenty of room." },
-    { "topic": "geography", "text": "Ulu Temburong National Park is Brunei's green jewel. Visitors ride longboats up the river and climb a tower to a walkway about 160 feet above the ground, right in the treetops." },
-    { "topic": "geography", "text": "More than two thirds of Brunei is covered by rainforest, and much of it has never been cut. The highest point is Bukit Pagon, a hill about 6,000 feet tall." },
-    { "topic": "science", "text": "In 1929, oil was discovered under the ground near the town of Seria. Oil and natural gas made Brunei a wealthy country, and the money helps pay for free schools and hospitals." },
-    { "topic": "culture", "text": "At the end of Ramadan, Bruneians celebrate Hari Raya by visiting friends and family in their nicest clothes. Children receive small green packets with money inside." },
-    { "topic": "holidays", "text": "The Sultan's birthday in July is a national holiday in Brunei. There are parades, fireworks, and the streets of the capital are decorated with lights and flags." },
-    { "topic": "sports", "text": "Bruneians enjoy soccer and badminton, as well as sepak takraw, a game like volleyball where players kick a woven rattan ball over the net with their feet and heads." },
-    { "topic": "music", "text": "Traditional Bruneian music is played on the gulingtangan, a row of small brass gongs. Musicians tap out tinkling melodies while bigger gongs and drums keep the beat." },
-    { "topic": "people", "text": "People in Brunei are known for being very polite. It is considered rude to point with a finger, so Bruneians point at things with their thumb instead." },
-    { "topic": "fun", "text": "The full name of the country is Negara Brunei Darussalam, which means Brunei, the Home of Peace. Its yellow flag uses the royal color of the sultans." }
+    {
+      "topic": "geography",
+      "text": "Brunei is a small country on the north coast of Borneo, a huge island in Southeast Asia. It is a little bigger than the state of Delaware and is surrounded by Malaysia and the South China Sea.",
+      "levels": {
+        "starter": "Brunei is a small country. It is on a big island!",
+        "early": "Brunei is a small country on the island of Borneo. Borneo is a huge island in Southeast Asia.",
+        "growing": "Brunei is a small country on the north coast of Borneo, a huge island. It is a little bigger than Delaware. Malaysia and the South China Sea surround it."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Brunei is split into two separate pieces of land, with a strip of Malaysia in between. A long bridge over the bay now connects the two halves of the country.",
+      "levels": {
+        "starter": "Brunei is in two parts. A long bridge joins them!",
+        "early": "Brunei is split into two pieces of land. Malaysia is in between. A long bridge joins them!",
+        "growing": "Brunei is split into two pieces of land, with a strip of Malaysia in between. A long bridge over the bay now joins the two halves!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Fewer than half a million people live in Brunei. Most of them live in or near the capital city, Bandar Seri Begawan, along the Brunei River.",
+      "levels": {
+        "starter": "Not many people live in Brunei. Most live near the capital.",
+        "early": "Fewer than half a million people live in Brunei. Most live near the capital, Bandar Seri Begawan.",
+        "growing": "Fewer than half a million people live in Brunei. Most live in or near the capital, Bandar Seri Begawan, on the Brunei River."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Malay is the official language of Brunei, and English is taught in every school, so most children grow up speaking both. Street signs are often written in two alphabets.",
+      "levels": {
+        "starter": "Most kids in Brunei speak two languages. Signs use two kinds of letters!",
+        "early": "Malay is Brunei's official language. Kids learn English at school too. Signs often use two alphabets.",
+        "growing": "Malay is the official language of Brunei, and every school teaches English. Most children grow up speaking both! Street signs are often written in two alphabets."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Islam is the official religion of Brunei, and most Bruneians are Muslim. The country also has Buddhist and Christian communities, and its mosques are famous for their golden domes.",
+      "levels": {
+        "starter": "Most people in Brunei are Muslim. Brunei is famous for golden domes!",
+        "early": "Most people in Brunei are Muslim. Some are Buddhist or Christian. Its mosques are famous for golden domes!",
+        "growing": "Islam is the official religion of Brunei, and most Bruneians are Muslim. There are also Buddhist and Christian communities. Brunei's mosques are famous for their golden domes!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Sultan Omar Ali Saifuddien Mosque in the capital has a dome covered in pure gold. It stands beside a lagoon, where a stone copy of a royal boat floats in the water.",
+      "levels": {
+        "starter": "One mosque dome is pure gold! A stone boat floats by it.",
+        "early": "One mosque in Brunei has a dome of pure gold! Beside it, a stone royal boat floats in a lagoon.",
+        "growing": "The Sultan Omar Ali Saifuddien Mosque has a dome covered in pure gold. It stands beside a lagoon. A stone copy of a royal boat floats in the water there!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Another great mosque in Brunei has 29 golden domes, one for each sultan who has ruled the country over the centuries.",
+      "levels": {
+        "starter": "Another mosque has lots of gold domes! Each one is for a sultan.",
+        "early": "Another mosque in Brunei has 29 golden domes! There is one for each sultan who has ruled.",
+        "growing": "Another great mosque in Brunei has 29 golden domes. There is one dome for each sultan who has ruled the country over the centuries!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Sultan's palace is the largest home in the world, with about 1,800 rooms. Once a year, at the end of Ramadan, the doors are opened and thousands of visitors come in to shake the Sultan's hand.",
+      "levels": {
+        "starter": "The Sultan's palace is the biggest home! It has lots and lots of rooms.",
+        "early": "The Sultan's palace is the largest home in the world! It has about 1,800 rooms. Once a year, visitors shake his hand.",
+        "growing": "The Sultan's palace is the largest home in the world, with about 1,800 rooms. At the end of Ramadan each year, the doors open. Thousands come to shake the Sultan's hand!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Kampong Ayer is a whole town built on stilts over the Brunei River. It has houses, schools, mosques, and even a fire station on wooden walkways, and people get around in speedy water taxis.",
+      "levels": {
+        "starter": "Kampong Ayer is a town on stilts. It sits over a river!",
+        "early": "Kampong Ayer is a town on stilts over a river! It even has a fire station. People ride water taxis.",
+        "growing": "Kampong Ayer is a whole town built on stilts over the Brunei River. It has houses, schools, mosques, and even a fire station! People zip around in speedy water taxis."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "People have lived in the water village of Kampong Ayer for hundreds of years. A European explorer who sailed past in the 1500s called it the Venice of the East.",
+      "levels": {
+        "starter": "Kampong Ayer is a very old town!",
+        "early": "People have lived in Kampong Ayer for hundreds of years. An explorer called it the Venice of the East!",
+        "growing": "People have lived in the water village of Kampong Ayer for hundreds of years. A European explorer sailed past in the 1500s. The explorer called it the Venice of the East!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Brunei is ruled by a sultan, a kind of king. The same royal family has led Brunei for more than 600 years, one of the longest-ruling families in the world.",
+      "levels": {
+        "starter": "A sultan is like a king. One family has led Brunei for ages!",
+        "early": "Brunei is ruled by a sultan, a kind of king. The same family has led Brunei for over 600 years!",
+        "growing": "A sultan, a kind of king, rules Brunei. The same royal family has led Brunei for more than 600 years. It is one of the longest-ruling families in the world!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, Brunei was a powerful kingdom that ruled over much of the island of Borneo and islands beyond. Brunei became a fully independent country in 1984.",
+      "levels": {
+        "starter": "Long ago, Brunei was a strong kingdom. It ruled much of a big island!",
+        "early": "Long ago, Brunei was a powerful kingdom. It ruled much of Borneo! It became fully independent in 1984.",
+        "growing": "Long ago, Brunei was a powerful kingdom. It ruled over much of the island of Borneo and islands beyond. Brunei became a fully independent country in 1984."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Brunei's national dish is ambuyat, a sticky, stretchy paste made from the sago palm tree. You twirl it around a bamboo fork and dip it into a sour fruit sauce before slurping it up.",
+      "levels": {
+        "starter": "Ambuyat is sticky and stretchy! You twirl it on a fork.",
+        "early": "Ambuyat is Brunei's national dish. It is sticky and stretchy! You twirl it on a bamboo fork.",
+        "growing": "Ambuyat is Brunei's national dish, a sticky, stretchy paste from the sago palm. You twirl it on a bamboo fork. Then dip it in a sour fruit sauce and slurp it up!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Nasi katok is a favorite cheap meal in Brunei: rice, crispy fried chicken, and spicy sauce wrapped in paper. Its name means knock rice, because hungry customers used to knock on the seller's door.",
+      "levels": {
+        "starter": "Nasi katok means knock rice! People used to knock to get it.",
+        "early": "Nasi katok is rice, fried chicken, and spicy sauce. Its name means knock rice! Hungry people knocked on the seller's door.",
+        "growing": "Nasi katok is rice, fried chicken, and spicy sauce wrapped in paper. Its name means knock rice. Hungry customers used to knock on the seller's door!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Proboscis monkeys live in the mangrove forests along Brunei's rivers. The males have huge, droopy noses and round bellies, and they are found only on the island of Borneo.",
+      "levels": {
+        "starter": "Some monkeys here have huge noses! They live only on Borneo.",
+        "early": "Proboscis monkeys live by Brunei's rivers. The males have huge, droopy noses! They live only on Borneo.",
+        "growing": "Proboscis monkeys live in mangrove forests along Brunei's rivers. The males have huge, droopy noses and round bellies. These monkeys are found only on the island of Borneo!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Hornbills with giant curved beaks fly over Brunei's rainforest, and crocodiles rest on the muddy riverbanks. Brunei protects most of its forest, so the wild animals have plenty of room.",
+      "levels": {
+        "starter": "Big-beaked birds fly over the forest. Brunei keeps most of its forest safe!",
+        "early": "Hornbills with giant beaks fly over Brunei's rainforest. Crocodiles rest by the rivers. Brunei protects most of its forest!",
+        "growing": "Hornbills with giant curved beaks fly over Brunei's rainforest. Crocodiles rest on the muddy riverbanks. Most of the forest is protected, so wild animals have lots of room!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Ulu Temburong National Park is Brunei's green jewel. Visitors ride longboats up the river and climb a tower to a walkway about 160 feet above the ground, right in the treetops.",
+      "levels": {
+        "starter": "Ulu Temburong is a green park. People walk up in the treetops!",
+        "early": "In Ulu Temburong National Park, visitors ride longboats. Then they walk high up in the treetops!",
+        "growing": "Ulu Temburong National Park is Brunei's green jewel. Visitors ride longboats up the river. Then they climb a tower to a walkway about 160 feet up in the treetops!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "More than two thirds of Brunei is covered by rainforest, and much of it has never been cut. The highest point is Bukit Pagon, a hill about 6,000 feet tall.",
+      "levels": {
+        "starter": "Most of Brunei is rainforest. Lots of it has never been cut!",
+        "early": "Most of Brunei is covered by rainforest. Much of it has never been cut! The highest point is Bukit Pagon.",
+        "growing": "More than two thirds of Brunei is rainforest. Much of it has never been cut! The highest point is Bukit Pagon, a hill about 6,000 feet tall."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "In 1929, oil was discovered under the ground near the town of Seria. Oil and natural gas made Brunei a wealthy country, and the money helps pay for free schools and hospitals.",
+      "levels": {
+        "starter": "Brunei found oil under the ground. Oil money helps pay for free schools!",
+        "early": "In 1929, oil was found in Brunei. The money helps pay for free schools and hospitals!",
+        "growing": "In 1929, oil was found under the ground near the town of Seria. Oil and natural gas made Brunei a wealthy country. That money helps pay for free schools and hospitals!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "At the end of Ramadan, Bruneians celebrate Hari Raya by visiting friends and family in their nicest clothes. Children receive small green packets with money inside.",
+      "levels": {
+        "starter": "On Hari Raya kids get green packets! There is money inside.",
+        "early": "Bruneians celebrate Hari Raya at the end of Ramadan. They visit family in their nicest clothes. Kids get green money packets!",
+        "growing": "At the end of Ramadan, Bruneians celebrate Hari Raya. They visit friends and family in their nicest clothes. Children receive small green packets with money inside!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "The Sultan's birthday in July is a national holiday in Brunei. There are parades, fireworks, and the streets of the capital are decorated with lights and flags.",
+      "levels": {
+        "starter": "The Sultan's birthday is a holiday! There are big parades.",
+        "early": "The Sultan's birthday in July is a holiday in Brunei. There are parades and fireworks!",
+        "growing": "The Sultan's birthday in July is a national holiday in Brunei. There are parades and fireworks. Lights and flags decorate the streets of the capital!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Bruneians enjoy soccer and badminton, as well as sepak takraw, a game like volleyball where players kick a woven rattan ball over the net with their feet and heads.",
+      "levels": {
+        "starter": "Sepak takraw is like volleyball. You kick the ball with your feet!",
+        "early": "Bruneians play soccer and badminton. They also play sepak takraw. Players kick a ball over a net!",
+        "growing": "Bruneians enjoy soccer and badminton. They also play sepak takraw, a game like volleyball. Players kick a woven rattan ball over the net with their feet and heads!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Traditional Bruneian music is played on the gulingtangan, a row of small brass gongs. Musicians tap out tinkling melodies while bigger gongs and drums keep the beat.",
+      "levels": {
+        "starter": "Brunei's old music uses small gongs. Drums keep the beat!",
+        "early": "The gulingtangan is a row of small brass gongs. Musicians tap out tinkling tunes! Big gongs and drums keep the beat.",
+        "growing": "Traditional music in Brunei is played on the gulingtangan, a row of small brass gongs. Musicians tap out tinkling melodies. Bigger gongs and drums keep the beat!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "People in Brunei are known for being very polite. It is considered rude to point with a finger, so Bruneians point at things with their thumb instead.",
+      "levels": {
+        "starter": "In Brunei, people point with a thumb! Pointing with a finger is rude.",
+        "early": "People in Brunei are very polite. Pointing with a finger is rude. So they point with their thumb!",
+        "growing": "People in Brunei are known for being very polite. It is rude there to point with a finger. Instead, Bruneians point at things with their thumb!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The full name of the country is Negara Brunei Darussalam, which means Brunei, the Home of Peace. Its yellow flag uses the royal color of the sultans.",
+      "levels": {
+        "starter": "Brunei has a long name. It means the Home of Peace!",
+        "early": "Brunei's full name means Brunei, the Home of Peace. Its yellow flag uses the royal color!",
+        "growing": "The country's full name is Negara Brunei Darussalam. It means Brunei, the Home of Peace. Its yellow flag uses the royal color of the sultans!"
+      }
+    }
   ]
 }

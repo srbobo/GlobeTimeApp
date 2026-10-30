@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-or",
   "facts": [
-    { "topic": "geography", "text": "Salem is the capital of Oregon, and it sits on the Willamette River in a green farming valley about 45 miles south of Portland." },
-    { "topic": "geography", "text": "From Salem it is about an hour's drive west to the Pacific Ocean beaches and about an hour east to the snowy Cascade Mountains." },
-    { "topic": "geography", "text": "Salem is nicknamed the Cherry City, and every spring the cherry trees around the Capitol burst into clouds of pink blossoms." },
-    { "topic": "geography", "text": "The valley around Salem is some of the richest farmland in America, with fields of berries, hops, grapes, and hazelnut orchards stretching for miles." },
-    { "topic": "population", "text": "About 175,000 people live in Salem, which makes it one of the three biggest cities in Oregon." },
-    { "topic": "landmarks", "text": "The Oregon State Capitol in Salem is topped with a 23-foot statue of a pioneer covered in shining gold leaf, and visitors can climb 121 steps to stand beside his feet." },
-    { "topic": "landmarks", "text": "In Salem's Riverfront Park stands a giant globe of the Earth about 25 feet across, made from an old paper mill tank covered in thousands of mosaic tiles." },
-    { "topic": "landmarks", "text": "Salem's Riverfront Carousel has horses that were carved and painted by hand by hundreds of volunteers from the town." },
-    { "topic": "landmarks", "text": "Willamette University, right across the street from the Capitol in Salem, is the oldest university in the western United States." },
-    { "topic": "landmarks", "text": "Just south of Salem is the Enchanted Forest, a storybook theme park that one man started building by hand in the woods, with a crooked house and a bobsled ride." },
-    { "topic": "culture", "text": "Every late summer, the Oregon State Fair comes to Salem with farm animals, carnival rides, and blue ribbons for the biggest pumpkins." },
-    { "topic": "culture", "text": "The Elsinore Theatre in Salem was built to look like a castle, and a mighty pipe organ still plays before some of its old-fashioned movie shows." },
-    { "topic": "food", "text": "The marionberry, a big juicy kind of blackberry, was invented in the county where Salem is, and people there bake it into pies and jams." },
-    { "topic": "food", "text": "Almost all of the hazelnuts grown in the United States come from Oregon, and many of those orchards are right around Salem." },
-    { "topic": "language", "text": "People in Salem speak English, and they will tell you the river's name is said wil-LAM-it, and the state is OR-uh-gun, not or-e-GONE." },
-    { "topic": "religion", "text": "Salem was started by Christian missionaries, and its name comes from an old Hebrew word meaning peace, the same word hidden inside Jerusalem." },
-    { "topic": "history", "text": "Pioneers who crossed the country on the Oregon Trail ended their long journey in the valley around Salem, where they started farms." },
-    { "topic": "history", "text": "Two earlier capitol buildings in Salem were lost to fires, so the one standing now was built of strong white marble more than 80 years ago." },
-    { "topic": "animals", "text": "Each winter, thousands of geese fly south to rest in the wildlife refuges just outside Salem, filling the sky with honking." },
-    { "topic": "sports", "text": "Salem has a baseball team called the Volcanoes, named after the snow-capped volcanoes you can see in the mountains to the east." },
-    { "topic": "people", "text": "A boy named A. C. Gilbert was born in Salem and grew up to win an Olympic gold medal in pole vault and invent the Erector Set toy." },
-    { "topic": "science", "text": "The Gilbert House Children's Museum in Salem is packed with hands-on science experiments and has one of the biggest outdoor play structures around." },
-    { "topic": "government", "text": "Oregon's lawmakers meet in the Capitol in Salem, even though Portland, a much bigger city, is less than an hour away." },
-    { "topic": "holidays", "text": "Each December, an old woolen mill in Salem glows with thousands of holiday lights, and families walk the grounds sipping hot cocoa." },
-    { "topic": "fun", "text": "There are more than 20 towns named Salem in the United States, but this one is the Oregon capital famous for cherries, not the spooky one in Massachusetts." }
+    {
+      "topic": "geography",
+      "text": "Salem is the capital of Oregon, and it sits on the Willamette River in a green farming valley about 45 miles south of Portland.",
+      "levels": {
+        "starter": "Salem is the capital of Oregon! It sits on a river.",
+        "early": "Salem is the capital of Oregon. It is on the Willamette River, south of Portland.",
+        "growing": "Salem is the capital of Oregon. It sits on the Willamette River in a green farming valley. Portland is about 45 miles to the north."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "From Salem it is about an hour's drive west to the Pacific Ocean beaches and about an hour east to the snowy Cascade Mountains.",
+      "levels": {
+        "starter": "Salem is near the beach! It is near snowy mountains too.",
+        "early": "From Salem, the ocean beaches are about an hour west. Snowy mountains are about an hour east!",
+        "growing": "From Salem, it is about an hour's drive west to the Pacific Ocean beaches. The snowy Cascade Mountains are about an hour east!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Salem is nicknamed the Cherry City, and every spring the cherry trees around the Capitol burst into clouds of pink blossoms.",
+      "levels": {
+        "starter": "Salem is the Cherry City! Pink flowers bloom in spring.",
+        "early": "Salem is nicknamed the Cherry City. Every spring, the cherry trees bloom with pink blossoms!",
+        "growing": "Salem is nicknamed the Cherry City. Every spring, the cherry trees around the Capitol burst into clouds of pink blossoms."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The valley around Salem is some of the richest farmland in America, with fields of berries, hops, grapes, and hazelnut orchards stretching for miles.",
+      "levels": {
+        "starter": "Farms near Salem grow berries and grapes! The soil is very rich.",
+        "early": "Salem's valley has some of America's richest farmland! Fields of berries, grapes, and hazelnuts stretch for miles.",
+        "growing": "The valley around Salem has some of the richest farmland in America. Fields of berries, hops, grapes, and hazelnut orchards stretch for miles!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 175,000 people live in Salem, which makes it one of the three biggest cities in Oregon.",
+      "levels": {
+        "starter": "Salem is a big city in Oregon! Lots of people live there.",
+        "early": "About 175,000 people live in Salem. It is one of Oregon's three biggest cities!",
+        "growing": "About 175,000 people live in Salem. That makes it one of the three biggest cities in Oregon."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Oregon State Capitol in Salem is topped with a 23-foot statue of a pioneer covered in shining gold leaf, and visitors can climb 121 steps to stand beside his feet.",
+      "levels": {
+        "starter": "A gold pioneer tops the Capitol! You can climb up to his feet.",
+        "early": "Salem's Capitol has a gold pioneer statue on top! You can climb 121 steps to stand by his feet.",
+        "growing": "The Oregon State Capitol in Salem is topped with a 23-foot statue of a pioneer. He is covered in shining gold leaf. Visitors can climb 121 steps to stand beside his feet!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In Salem's Riverfront Park stands a giant globe of the Earth about 25 feet across, made from an old paper mill tank covered in thousands of mosaic tiles.",
+      "levels": {
+        "starter": "Salem has a giant globe! It is covered in lots of tiles.",
+        "early": "Salem's Riverfront Park has a giant globe of the Earth! It is an old tank covered in thousands of tiles.",
+        "growing": "In Salem's Riverfront Park stands a giant globe of the Earth about 25 feet across. It was made from an old paper mill tank covered in thousands of mosaic tiles."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Salem's Riverfront Carousel has horses that were carved and painted by hand by hundreds of volunteers from the town.",
+      "levels": {
+        "starter": "Salem has a carousel! People in town carved its horses.",
+        "early": "Salem's Riverfront Carousel has horses carved by hand! Hundreds of volunteers from the town made them.",
+        "growing": "Salem's Riverfront Carousel has horses that were carved and painted by hand. Hundreds of volunteers from the town did the work!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Willamette University, right across the street from the Capitol in Salem, is the oldest university in the western United States.",
+      "levels": {
+        "starter": "Salem has a very old college! It is next to the Capitol.",
+        "early": "Willamette University is across from the Capitol in Salem. It is the oldest university in the western United States!",
+        "growing": "Willamette University is right across the street from the Capitol in Salem. It is the oldest university in the western United States!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Just south of Salem is the Enchanted Forest, a storybook theme park that one man started building by hand in the woods, with a crooked house and a bobsled ride.",
+      "levels": {
+        "starter": "The Enchanted Forest is a storybook park! One man started it by hand.",
+        "early": "The Enchanted Forest is a storybook park near Salem. One man began building it by hand! It has a crooked house.",
+        "growing": "Just south of Salem is the Enchanted Forest, a storybook theme park. One man started building it by hand in the woods. It has a crooked house and a bobsled ride!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every late summer, the Oregon State Fair comes to Salem with farm animals, carnival rides, and blue ribbons for the biggest pumpkins.",
+      "levels": {
+        "starter": "The state fair comes to Salem! It has rides and big pumpkins.",
+        "early": "Every late summer, the Oregon State Fair comes to Salem. It has farm animals, carnival rides, and blue ribbons!",
+        "growing": "Every late summer, the Oregon State Fair comes to Salem. It has farm animals, carnival rides, and blue ribbons for the biggest pumpkins!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Elsinore Theatre in Salem was built to look like a castle, and a mighty pipe organ still plays before some of its old-fashioned movie shows.",
+      "levels": {
+        "starter": "This Salem theater looks like a castle! A big pipe organ plays there.",
+        "early": "The Elsinore Theatre in Salem looks like a castle! A mighty pipe organ plays before some movies.",
+        "growing": "The Elsinore Theatre in Salem was built to look like a castle. Before some of its old-fashioned movie shows, a mighty pipe organ still plays!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The marionberry, a big juicy kind of blackberry, was invented in the county where Salem is, and people there bake it into pies and jams.",
+      "levels": {
+        "starter": "The marionberry is a big, juicy berry! It came from near Salem.",
+        "early": "The marionberry is a big, juicy kind of blackberry. It was invented near Salem! People bake it into pies.",
+        "growing": "The marionberry is a big, juicy kind of blackberry. It was invented in the county where Salem is. People there bake it into pies and jams!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Almost all of the hazelnuts grown in the United States come from Oregon, and many of those orchards are right around Salem.",
+      "levels": {
+        "starter": "Hazelnuts grow on trees near Salem! Oregon grows almost all American hazelnuts.",
+        "early": "Almost all American hazelnuts come from Oregon! Many of the orchards are right around Salem.",
+        "growing": "Almost all of the hazelnuts grown in the United States come from Oregon. Many of those orchards are right around Salem."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Salem speak English, and they will tell you the river's name is said wil-LAM-it, and the state is OR-uh-gun, not or-e-GONE.",
+      "levels": {
+        "starter": "People in Salem say OR-uh-gun. They do not say or-e-GONE!",
+        "early": "People in Salem speak English. They say the river is wil-LAM-it. The state is OR-uh-gun, not or-e-GONE!",
+        "growing": "People in Salem speak English. They will tell you the river's name is said wil-LAM-it. The state is OR-uh-gun, not or-e-GONE!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Salem was started by Christian missionaries, and its name comes from an old Hebrew word meaning peace, the same word hidden inside Jerusalem.",
+      "levels": {
+        "starter": "Salem means peace! It is an old Hebrew word.",
+        "early": "Christian missionaries started Salem. Its name comes from a Hebrew word for peace! It is hidden in Jerusalem too.",
+        "growing": "Salem was started by Christian missionaries. Its name comes from an old Hebrew word meaning peace. That same word is hidden inside Jerusalem!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Pioneers who crossed the country on the Oregon Trail ended their long journey in the valley around Salem, where they started farms.",
+      "levels": {
+        "starter": "Pioneers came a long way to Salem. They started farms there!",
+        "early": "Pioneers crossed the country on the Oregon Trail. Their long trip ended in the valley around Salem! They started farms there.",
+        "growing": "Pioneers crossed the country on the Oregon Trail. They ended their long journey in the valley around Salem, where they started farms."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Two earlier capitol buildings in Salem were lost to fires, so the one standing now was built of strong white marble more than 80 years ago.",
+      "levels": {
+        "starter": "Two old capitols in Salem burned. The one now is strong marble!",
+        "early": "Two earlier capitols in Salem were lost to fires. So the new one was built of strong white marble!",
+        "growing": "Two earlier capitol buildings in Salem were lost to fires. So the one standing now was built of strong white marble over 80 years ago."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Each winter, thousands of geese fly south to rest in the wildlife refuges just outside Salem, filling the sky with honking.",
+      "levels": {
+        "starter": "Geese rest near Salem each winter! They fill the sky with honking.",
+        "early": "Each winter, thousands of geese rest near Salem! They fill the sky with honking.",
+        "growing": "Each winter, thousands of geese fly south to rest in wildlife refuges near Salem. They fill the sky with honking!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Salem has a baseball team called the Volcanoes, named after the snow-capped volcanoes you can see in the mountains to the east.",
+      "levels": {
+        "starter": "Salem's baseball team is the Volcanoes! Snowy ones stand to the east.",
+        "early": "Salem's baseball team is the Volcanoes. The name comes from snowy volcanoes to the east!",
+        "growing": "Salem has a baseball team called the Volcanoes. It is named after the snow-capped volcanoes in the mountains to the east."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "A boy named A. C. Gilbert was born in Salem and grew up to win an Olympic gold medal in pole vault and invent the Erector Set toy.",
+      "levels": {
+        "starter": "A Salem boy won Olympic gold! He also made the Erector Set.",
+        "early": "A Salem boy grew up to win Olympic gold! He won it in pole vault. He also invented the Erector Set toy!",
+        "growing": "A boy named Alfred Gilbert was born in Salem. He grew up to win an Olympic gold medal in pole vault. He also invented the Erector Set toy!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Gilbert House Children's Museum in Salem is packed with hands-on science experiments and has one of the biggest outdoor play structures around.",
+      "levels": {
+        "starter": "Salem has a kids science museum! It has a huge play area outside.",
+        "early": "The Gilbert House Children's Museum is in Salem. It is packed with hands-on science experiments! It has a big outdoor play area.",
+        "growing": "The Gilbert House Children's Museum in Salem is packed with hands-on science experiments. It also has one of the biggest outdoor play structures around!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Oregon's lawmakers meet in the Capitol in Salem, even though Portland, a much bigger city, is less than an hour away.",
+      "levels": {
+        "starter": "Oregon's lawmakers meet in Salem. Portland is much bigger!",
+        "early": "Oregon's lawmakers meet in the Capitol in Salem. Portland is much bigger and less than an hour away!",
+        "growing": "Oregon's lawmakers meet in the Capitol in Salem. They meet there even though Portland, a much bigger city, is under an hour away!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Each December, an old woolen mill in Salem glows with thousands of holiday lights, and families walk the grounds sipping hot cocoa.",
+      "levels": {
+        "starter": "An old Salem mill glows with lights! Families sip hot cocoa there.",
+        "early": "Each December, an old mill in Salem glows with lights! Families walk around and sip hot cocoa.",
+        "growing": "Each December, an old woolen mill in Salem glows with thousands of holiday lights. Families walk the grounds sipping hot cocoa!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "There are more than 20 towns named Salem in the United States, but this one is the Oregon capital famous for cherries, not the spooky one in Massachusetts.",
+      "levels": {
+        "starter": "Lots of towns are named Salem! This one is famous for cherries.",
+        "early": "There are more than 20 American towns named Salem! This one is Oregon's capital, famous for cherries.",
+        "growing": "There are more than 20 towns named Salem in the United States. This one is the Oregon capital famous for cherries, not the spooky one in Massachusetts!"
+      }
+    }
   ]
 }

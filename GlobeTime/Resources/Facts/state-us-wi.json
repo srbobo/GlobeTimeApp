@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "Wisconsin touches two of the Great Lakes, Lake Michigan and Lake Superior, and it has about 15,000 smaller lakes inside its borders." },
-    { "topic": "geography", "text": "Door County is a long, thin peninsula that pokes into Lake Michigan like a thumb. It has about 300 miles of shoreline and many lighthouses." },
-    { "topic": "geography", "text": "The Apostle Islands in Lake Superior have sea caves carved by waves. In very cold winters, the caves fill with sparkling icicles." },
-    { "topic": "population", "text": "About six million people live in Wisconsin. Milwaukee, on the shore of Lake Michigan, is the biggest city, and Madison is the capital." },
-    { "topic": "language", "text": "Most Wisconsinites speak English, and many towns have German names. Like Rhode Islanders, they call a drinking fountain a bubbler!" },
-    { "topic": "culture", "text": "Wisconsin makes more cheese than any other state, about a quarter of all the cheese in the country. Its nickname is America's Dairyland." },
-    { "topic": "culture", "text": "Many Wisconsin families eat a fish fry on Friday nights, sitting down to crispy fried fish, coleslaw, and rye bread at a local supper club." },
-    { "topic": "food", "text": "Fresh cheese curds are a favorite Wisconsin snack. When they are really fresh, they squeak against your teeth when you bite them!" },
-    { "topic": "food", "text": "Bratwurst is a juicy German sausage that Wisconsinites grill at picnics and ballgames. The town of Sheboygan calls itself the Bratwurst Capital." },
-    { "topic": "food", "text": "Wisconsin grows more cranberries than any other state. In the fall, farmers flood the bogs and the red berries float to the top." },
-    { "topic": "food", "text": "Kringle, a flaky oval pastry filled with fruit or nuts, is the official state pastry. Danish bakers in Racine have been making it for generations." },
-    { "topic": "religion", "text": "Many people in Wisconsin are Christian, especially Lutheran and Catholic. The tall spires of Holy Hill church rise above the forest near Milwaukee." },
-    { "topic": "history", "text": "Wisconsin became the thirtieth state in 1848. Its nickname, the Badger State, comes from early miners who dug into hillsides like badgers." },
-    { "topic": "history", "text": "The Ringling Brothers started their famous circus in the little town of Baraboo. A circus museum there still has old painted wagons and big tents." },
-    { "topic": "history", "text": "The very first kindergarten in the United States opened in Watertown, Wisconsin, in a small house that you can still visit." },
-    { "topic": "landmarks", "text": "The Wisconsin State Capitol in Madison has a white dome almost as tall as the one on the United States Capitol. No building downtown is allowed to be taller." },
-    { "topic": "landmarks", "text": "The Milwaukee Art Museum has giant white wings that open in the morning and close at night, like a bird spreading its feathers." },
-    { "topic": "landmarks", "text": "In Hayward, a fiberglass fish called a muskie is as tall as a four-story building. You can walk right up and stand inside its open mouth!" },
-    { "topic": "animals", "text": "More than a million dairy cows live on Wisconsin farms, and the state is also home to the International Crane Foundation, which cares for all 15 kinds of cranes." },
-    { "topic": "sports", "text": "Green Bay is the smallest city in the country with a major pro football team. Its fans wear foam cheese hats and are called Cheeseheads." },
-    { "topic": "sports", "text": "Every February, thousands of skiers race more than 30 miles through the snowy woods near Hayward in the American Birkebeiner, the biggest cross-country ski race in North America." },
-    { "topic": "music", "text": "Polka is the official state dance of Wisconsin. At festivals, accordion bands play while dancers hop and spin around the floor." },
-    { "topic": "people", "text": "Laura Ingalls Wilder, who wrote Little House in the Big Woods, was born near Pepin, Wisconsin, and the famous magician Harry Houdini grew up in Appleton." },
-    { "topic": "science", "text": "The first practical typewriter was invented in Milwaukee. Its inventor arranged the letters in the QWERTY pattern still used on keyboards everywhere." },
-    { "topic": "holidays", "text": "Each fall, many Wisconsin towns throw Oktoberfest parties with polka bands, bratwurst, and dancing to celebrate the state's German roots." }
+    {
+      "topic": "geography",
+      "text": "Wisconsin touches two of the Great Lakes, Lake Michigan and Lake Superior, and it has about 15,000 smaller lakes inside its borders.",
+      "levels": {
+        "starter": "Wisconsin has lots and lots of lakes! It touches two very big ones.",
+        "early": "Wisconsin touches two Great Lakes. It also has about 15,000 smaller lakes inside it!",
+        "growing": "Wisconsin touches two of the Great Lakes, Lake Michigan and Lake Superior. It also has about 15,000 smaller lakes inside its borders!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Door County is a long, thin peninsula that pokes into Lake Michigan like a thumb. It has about 300 miles of shoreline and many lighthouses.",
+      "levels": {
+        "starter": "Door County looks like a thumb! It pokes into a big lake.",
+        "early": "Door County is a long, thin strip of land. It pokes into Lake Michigan like a thumb! It has many lighthouses.",
+        "growing": "Door County, Wisconsin, is a long, thin peninsula. It pokes into Lake Michigan like a thumb. It has about 300 miles of shoreline and many lighthouses."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Apostle Islands in Lake Superior have sea caves carved by waves. In very cold winters, the caves fill with sparkling icicles.",
+      "levels": {
+        "starter": "Waves carved caves on the Apostle Islands. In cold winters, icicles fill them!",
+        "early": "Waves carved sea caves in the Apostle Islands. In very cold winters, the caves fill with icicles!",
+        "growing": "The Apostle Islands in Lake Superior have sea caves carved by waves. When winters are very cold, the caves fill with sparkling icicles!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About six million people live in Wisconsin. Milwaukee, on the shore of Lake Michigan, is the biggest city, and Madison is the capital.",
+      "levels": {
+        "starter": "Lots of people live in Wisconsin. Milwaukee is the biggest city!",
+        "early": "About six million people live in Wisconsin. Milwaukee is the biggest city. Madison is the capital.",
+        "growing": "About six million people live in Wisconsin. Milwaukee, on the shore of Lake Michigan, is its biggest city. Madison is the capital."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most Wisconsinites speak English, and many towns have German names. Like Rhode Islanders, they call a drinking fountain a bubbler!",
+      "levels": {
+        "starter": "Wisconsin calls a water fountain a bubbler! Many towns have German names.",
+        "early": "Most people in Wisconsin speak English. Many towns have German names. A drinking fountain is called a bubbler!",
+        "growing": "Most people in Wisconsin speak English, and many towns have German names. Like people in Rhode Island, they call a drinking fountain a bubbler!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Wisconsin makes more cheese than any other state, about a quarter of all the cheese in the country. Its nickname is America's Dairyland.",
+      "levels": {
+        "starter": "Wisconsin makes the most cheese! It is called America's Dairyland.",
+        "early": "Wisconsin makes more cheese than any other state. That is about a quarter of the country's cheese! It is called America's Dairyland.",
+        "growing": "Wisconsin makes more cheese than any other state. It makes about a quarter of all the cheese in the country! Its nickname is America's Dairyland."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Many Wisconsin families eat a fish fry on Friday nights, sitting down to crispy fried fish, coleslaw, and rye bread at a local supper club.",
+      "levels": {
+        "starter": "Wisconsin families eat fried fish on Fridays! It is called a fish fry.",
+        "early": "Many Wisconsin families have a fish fry on Friday nights. They eat crispy fish, coleslaw, and rye bread!",
+        "growing": "On Friday nights, many Wisconsin families go to a supper club for a fish fry. They eat crispy fried fish, coleslaw, and rye bread."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fresh cheese curds are a favorite Wisconsin snack. When they are really fresh, they squeak against your teeth when you bite them!",
+      "levels": {
+        "starter": "Cheese curds are a Wisconsin snack. Fresh ones squeak when you bite!",
+        "early": "Fresh cheese curds are a favorite Wisconsin snack. When they are really fresh, they squeak in your teeth!",
+        "growing": "Fresh cheese curds are a favorite snack in Wisconsin. Really fresh ones squeak against your teeth when you bite into them!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Bratwurst is a juicy German sausage that Wisconsinites grill at picnics and ballgames. The town of Sheboygan calls itself the Bratwurst Capital.",
+      "levels": {
+        "starter": "Bratwurst is a juicy sausage. People grill it at picnics!",
+        "early": "Bratwurst is a juicy German sausage. People in Wisconsin grill it at picnics and ballgames!",
+        "growing": "Bratwurst is a juicy German sausage that people in Wisconsin grill at picnics and ballgames. Sheboygan calls itself the Bratwurst Capital!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Wisconsin grows more cranberries than any other state. In the fall, farmers flood the bogs and the red berries float to the top.",
+      "levels": {
+        "starter": "Wisconsin grows the most cranberries! The red berries float on water.",
+        "early": "Wisconsin grows more cranberries than any other state. In fall, farmers flood the bogs. The red berries float to the top!",
+        "growing": "Wisconsin grows more cranberries than any other state. In the fall, farmers flood the bogs, and the red berries float to the top!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Kringle, a flaky oval pastry filled with fruit or nuts, is the official state pastry. Danish bakers in Racine have been making it for generations.",
+      "levels": {
+        "starter": "Kringle is a flaky pastry. It has fruit or nuts inside!",
+        "early": "Kringle is a flaky pastry with fruit or nuts. It is Wisconsin's state pastry! Danish bakers in Racine make it.",
+        "growing": "Kringle is a flaky oval pastry filled with fruit or nuts. It is Wisconsin's official state pastry. Danish bakers in Racine have made it for generations."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Wisconsin are Christian, especially Lutheran and Catholic. The tall spires of Holy Hill church rise above the forest near Milwaukee.",
+      "levels": {
+        "starter": "Holy Hill is a church near Milwaukee. Its tall towers rise over the trees!",
+        "early": "Many people in Wisconsin are Christian. Holy Hill church has tall spires. They rise above the forest!",
+        "growing": "Many people in Wisconsin are Christian, especially Lutheran and Catholic. Near Milwaukee, the tall spires of Holy Hill church rise above the forest."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Wisconsin became the thirtieth state in 1848. Its nickname, the Badger State, comes from early miners who dug into hillsides like badgers.",
+      "levels": {
+        "starter": "Wisconsin is the Badger State. Miners dug into hills like badgers!",
+        "early": "Wisconsin became the thirtieth state in 1848. It is called the Badger State. Early miners dug into hillsides like badgers!",
+        "growing": "Wisconsin became the thirtieth state in 1848. It is nicknamed the Badger State, after early miners who dug into hillsides like badgers."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The Ringling Brothers started their famous circus in the little town of Baraboo. A circus museum there still has old painted wagons and big tents.",
+      "levels": {
+        "starter": "A famous circus began in Baraboo! You can see old circus wagons there.",
+        "early": "The Ringling Brothers started their famous circus in Baraboo. A circus museum there has old painted wagons!",
+        "growing": "In the little town of Baraboo, the Ringling Brothers started their famous circus. Its circus museum still shows old painted wagons and big tents."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The very first kindergarten in the United States opened in Watertown, Wisconsin, in a small house that you can still visit.",
+      "levels": {
+        "starter": "America's first kindergarten was in Watertown! It was a small house.",
+        "early": "America's first kindergarten opened in Watertown, Wisconsin. It was in a small house. You can still visit it!",
+        "growing": "The very first kindergarten in the United States opened in Watertown, Wisconsin. It was in a small house that you can still visit!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Wisconsin State Capitol in Madison has a white dome almost as tall as the one on the United States Capitol. No building downtown is allowed to be taller.",
+      "levels": {
+        "starter": "Madison has a tall white dome. No building near it can be taller!",
+        "early": "Madison's capitol has a white dome. It is almost as tall as the one in Washington! No building downtown can be taller.",
+        "growing": "The Wisconsin State Capitol in Madison has a white dome. It is almost as tall as the dome on the United States Capitol. No building downtown is allowed to be taller."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Milwaukee Art Museum has giant white wings that open in the morning and close at night, like a bird spreading its feathers.",
+      "levels": {
+        "starter": "Milwaukee's art museum has giant wings! They open in the morning.",
+        "early": "The Milwaukee Art Museum has giant white wings. They open in the morning and close at night!",
+        "growing": "The Milwaukee Art Museum has giant white wings. They open each morning and close each night. It looks like a bird spreading its feathers!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In Hayward, a fiberglass fish called a muskie is as tall as a four-story building. You can walk right up and stand inside its open mouth!",
+      "levels": {
+        "starter": "Hayward has a giant fish! You can stand in its mouth.",
+        "early": "Hayward has a fish as tall as a four-story building! You can stand inside its open mouth!",
+        "growing": "Hayward has a fiberglass muskie fish as tall as a four-story building. Visitors can walk up and stand inside its open mouth!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "More than a million dairy cows live on Wisconsin farms, and the state is also home to the International Crane Foundation, which cares for all 15 kinds of cranes.",
+      "levels": {
+        "starter": "Lots of cows live in Wisconsin! A special place cares for cranes.",
+        "early": "More than a million dairy cows live on Wisconsin farms. A crane center cares for all 15 kinds of cranes!",
+        "growing": "More than a million dairy cows live on Wisconsin farms. The International Crane Foundation is there too. It cares for all 15 kinds of cranes."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Green Bay is the smallest city in the country with a major pro football team. Its fans wear foam cheese hats and are called Cheeseheads.",
+      "levels": {
+        "starter": "Green Bay fans wear cheese hats! They are called Cheeseheads.",
+        "early": "Green Bay has a major football team. No smaller city has one! Fans wear foam cheese hats and are called Cheeseheads.",
+        "growing": "Green Bay is the smallest city in the country with a major pro football team. Its fans are called Cheeseheads, and they wear foam cheese hats!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Every February, thousands of skiers race more than 30 miles through the snowy woods near Hayward in the American Birkebeiner, the biggest cross-country ski race in North America.",
+      "levels": {
+        "starter": "Skiers race in the woods near Hayward. It is a huge race!",
+        "early": "Each February, thousands of skiers race near Hayward. They ski more than 30 miles through snowy woods!",
+        "growing": "Every February, thousands of skiers race more than 30 miles through snowy woods near Hayward. The American Birkebeiner is the biggest cross-country ski race in North America!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Polka is the official state dance of Wisconsin. At festivals, accordion bands play while dancers hop and spin around the floor.",
+      "levels": {
+        "starter": "Polka is Wisconsin's state dance! Dancers hop and spin.",
+        "early": "Polka is the official state dance of Wisconsin. Accordion bands play, and dancers hop and spin!",
+        "growing": "Polka is Wisconsin's official state dance. At festivals, accordion bands play while dancers hop and spin around the floor!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Laura Ingalls Wilder, who wrote Little House in the Big Woods, was born near Pepin, Wisconsin, and the famous magician Harry Houdini grew up in Appleton.",
+      "levels": {
+        "starter": "Laura Ingalls Wilder was born in Wisconsin. Harry Houdini grew up there!",
+        "early": "Laura Ingalls Wilder was born near Pepin, Wisconsin. She wrote Little House in the Big Woods. Harry Houdini grew up in Appleton!",
+        "growing": "Laura Ingalls Wilder wrote Little House in the Big Woods. She was born near Pepin, Wisconsin. The famous magician Harry Houdini grew up in Appleton."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The first practical typewriter was invented in Milwaukee. Its inventor arranged the letters in the QWERTY pattern still used on keyboards everywhere.",
+      "levels": {
+        "starter": "The first good typewriter came from Milwaukee! We still use its letter order.",
+        "early": "The first practical typewriter was invented in Milwaukee. Its inventor put the letters in the QWERTY order. Keyboards still use it!",
+        "growing": "The first practical typewriter was invented in Milwaukee. Its inventor arranged the letters in the QWERTY pattern that keyboards everywhere still use!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Each fall, many Wisconsin towns throw Oktoberfest parties with polka bands, bratwurst, and dancing to celebrate the state's German roots.",
+      "levels": {
+        "starter": "Towns throw Oktoberfest parties each fall! People dance to polka.",
+        "early": "Each fall, many Wisconsin towns have Oktoberfest parties. There are polka bands, bratwurst, and dancing! They celebrate German roots.",
+        "growing": "Each fall, many Wisconsin towns throw Oktoberfest parties to celebrate the state's German roots. There are polka bands, bratwurst, and dancing!"
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-ind",
   "facts": [
-    { "topic": "geography", "text": "Mumbai sits on the west coast of India beside the Arabian Sea. The city was built on seven separate islands that were slowly joined together by filling in the water between them." },
-    { "topic": "geography", "text": "Every summer the monsoon arrives in Mumbai, and it rains almost every day for about four months. The city gets more than 7 feet of rain in a year, most of it in that one season." },
-    { "topic": "population", "text": "More than 12 million people live in Mumbai, and more than 20 million live in the city and its suburbs. It is one of the most crowded places on the whole planet." },
-    { "topic": "landmarks", "text": "The Gateway of India is a grand stone arch standing right at the edge of Mumbai's harbor. It was built to welcome a king who arrived by ship, and boats still leave from beside it." },
-    { "topic": "landmarks", "text": "Mumbai's main train station looks more like a palace than a station, with carved stone, pointed arches, and a huge dome. About 3 million people pass through it every single day." },
-    { "topic": "landmarks", "text": "Marine Drive is a long curved road along the sea in Mumbai. At night its streetlights glow in a sparkling arc, which is why people call it the Queen's Necklace." },
-    { "topic": "landmarks", "text": "On an island in Mumbai's harbor are the Elephanta Caves, temples carved into solid rock more than a thousand years ago. One carving shows a giant face with three sides, taller than a house." },
-    { "topic": "landmarks", "text": "The Haji Ali shrine sits on a tiny island just off the coast of Mumbai. People walk out to it along a narrow stone path that disappears under the sea when the tide comes in." },
-    { "topic": "history", "text": "Long ago, the islands of Mumbai belonged to Portugal. They were handed over to England as a wedding present when a Portuguese princess married the English king." },
-    { "topic": "history", "text": "Mumbai is named after Mumba Devi, the goddess of the Koli fishing people who lived on the islands long before it became a big city. For many years it was also called Bombay." },
-    { "topic": "culture", "text": "Mumbai is the home of Bollywood, which makes more movies each year than Hollywood. Bollywood films are famous for their big, colorful singing and dancing scenes." },
-    { "topic": "culture", "text": "Every day in Mumbai, thousands of delivery men called dabbawalas carry hot home-cooked lunches in metal boxes to office workers, using trains and bicycles and almost never mixing one up." },
-    { "topic": "culture", "text": "Mumbai has more buildings in the curvy, colorful Art Deco style than any city in the world except Miami. Many of them line the seaside near Marine Drive." },
-    { "topic": "food", "text": "Vada pav is Mumbai's favorite snack, a spicy fried potato ball tucked into a soft bun with chutney. People call it the Mumbai burger, and it costs less than a dollar." },
-    { "topic": "food", "text": "On Chowpatty Beach in Mumbai, vendors mix up bhel puri, a crunchy snack of puffed rice, chopped onion, tomato, and tangy sauces, served in a cone made of newspaper." },
-    { "topic": "language", "text": "Marathi is the main language of Mumbai's state, but you will also hear Hindi, English, and Gujarati on the streets. Many people in the city speak three or four languages." },
-    { "topic": "religion", "text": "Most people in Mumbai are Hindu, but the city is also home to Muslims, Christians, Jains, Sikhs, Buddhists, and Parsis, who keep sacred fires burning in their temples." },
-    { "topic": "holidays", "text": "During the festival of Ganesh Chaturthi, people in Mumbai parade giant statues of the elephant-headed god Ganesha through the streets with drums and dancing, then carry them into the sea." },
-    { "topic": "animals", "text": "Mumbai has a national park right inside the city where wild leopards live among the trees. It is one of the only big cities in the world with leopards living within its borders." },
-    { "topic": "animals", "text": "Every winter, thousands of pink flamingos fly to the mudflats on the edge of Mumbai to feed. From a distance, the shoreline looks like it has been painted pink." },
-    { "topic": "sports", "text": "Cricket is the heartbeat of Mumbai. Children play it in every lane and on big open fields called maidans, and the city has produced some of the greatest cricket players ever." },
-    { "topic": "science", "text": "Mumbai's local trains carry about 7 million riders every day, more than any other train system in the world. People call the trains the lifeline of the city." },
-    { "topic": "fun", "text": "At Dhobi Ghat in Mumbai, hundreds of washermen scrub clothes by hand in rows of concrete tubs under the open sky. It is one of the biggest outdoor laundries in the world." },
-    { "topic": "music", "text": "The songs from Bollywood movies are recorded in Mumbai studios and sung by people all across India. Many films have a dozen songs, and the dances are copied at weddings everywhere." },
-    { "topic": "government", "text": "Mumbai is the capital of the Indian state of Maharashtra. It is also called the money capital of India, because the country's big banks and stock exchange are there." }
+    {
+      "topic": "geography",
+      "text": "Mumbai sits on the west coast of India beside the Arabian Sea. The city was built on seven separate islands that were slowly joined together by filling in the water between them.",
+      "levels": {
+        "starter": "Mumbai was once seven islands! People filled in the water.",
+        "early": "Mumbai sits by the Arabian Sea. It was built on seven islands! People slowly filled in the water between them.",
+        "growing": "Mumbai sits on the west coast of India, beside the Arabian Sea. It was built on seven separate islands. They were slowly joined together by filling in the water between them."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Every summer the monsoon arrives in Mumbai, and it rains almost every day for about four months. The city gets more than 7 feet of rain in a year, most of it in that one season.",
+      "levels": {
+        "starter": "Summer rain in Mumbai lasts for months! It rains almost every day.",
+        "early": "Every summer, the monsoon comes to Mumbai. It rains for about four months! Mumbai gets over 7 feet of rain a year.",
+        "growing": "Every summer, the monsoon arrives in Mumbai. It rains almost every day for about four months! The city gets more than 7 feet of rain a year, mostly in that season."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 12 million people live in Mumbai, and more than 20 million live in the city and its suburbs. It is one of the most crowded places on the whole planet.",
+      "levels": {
+        "starter": "So many people live in Mumbai! It is very crowded.",
+        "early": "More than 12 million people live in Mumbai. It is one of the most crowded places on Earth!",
+        "growing": "More than 12 million people live in Mumbai. With its suburbs, the total is more than 20 million! It is one of the most crowded places on the whole planet."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Gateway of India is a grand stone arch standing right at the edge of Mumbai's harbor. It was built to welcome a king who arrived by ship, and boats still leave from beside it.",
+      "levels": {
+        "starter": "A huge arch stands by the water. It was built to greet a king!",
+        "early": "The Gateway of India is a big stone arch. It was built to welcome a king. He came by ship!",
+        "growing": "The Gateway of India is a grand stone arch at the edge of Mumbai's harbor. It was built to welcome a king who arrived by ship. Boats still leave from beside it!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Mumbai's main train station looks more like a palace than a station, with carved stone, pointed arches, and a huge dome. About 3 million people pass through it every single day.",
+      "levels": {
+        "starter": "Mumbai's train station looks like a palace! It has a huge dome.",
+        "early": "Mumbai's main train station looks like a palace! It has a huge dome. About 3 million people pass through each day.",
+        "growing": "Mumbai's main train station looks more like a palace than a station. It has carved stone, pointed arches, and a huge dome. About 3 million people pass through it every single day!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Marine Drive is a long curved road along the sea in Mumbai. At night its streetlights glow in a sparkling arc, which is why people call it the Queen's Necklace.",
+      "levels": {
+        "starter": "At night, lights glow by the sea! People call it the Queen's Necklace.",
+        "early": "Marine Drive is a curved road by the sea. At night, its lights sparkle. People call it the Queen's Necklace!",
+        "growing": "Marine Drive is a long, curved road along the sea in Mumbai. At night its streetlights glow in a sparkling arc. That is why people call it the Queen's Necklace!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "On an island in Mumbai's harbor are the Elephanta Caves, temples carved into solid rock more than a thousand years ago. One carving shows a giant face with three sides, taller than a house.",
+      "levels": {
+        "starter": "Caves near Mumbai have rock temples! One face is taller than a house.",
+        "early": "The Elephanta Caves near Mumbai are rock temples. One giant carved face has three sides. It is taller than a house!",
+        "growing": "The Elephanta Caves sit on an island in Mumbai's harbor. These temples were carved into solid rock over 1,000 years ago. One carving shows a giant three-sided face, taller than a house!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Haji Ali shrine sits on a tiny island just off the coast of Mumbai. People walk out to it along a narrow stone path that disappears under the sea when the tide comes in.",
+      "levels": {
+        "starter": "Haji Ali sits on a tiny island. The sea can cover its path!",
+        "early": "The Haji Ali shrine is on a tiny island. People walk to it on a stone path. The tide covers the path!",
+        "growing": "The Haji Ali shrine sits on a tiny island just off the coast of Mumbai. People walk out on a narrow stone path. At high tide, the path disappears under the sea!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, the islands of Mumbai belonged to Portugal. They were handed over to England as a wedding present when a Portuguese princess married the English king.",
+      "levels": {
+        "starter": "Mumbai was once a wedding gift! A princess married a king.",
+        "early": "Long ago, Portugal owned the islands of Mumbai. A Portuguese princess married the English king. The islands were a wedding gift!",
+        "growing": "Long ago, the islands of Mumbai belonged to Portugal. A Portuguese princess married the English king. The islands were handed to England as a wedding present!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Mumbai is named after Mumba Devi, the goddess of the Koli fishing people who lived on the islands long before it became a big city. For many years it was also called Bombay.",
+      "levels": {
+        "starter": "Mumbai is named for a goddess. It was once called Bombay!",
+        "early": "Mumbai is named after Mumba Devi. She is the goddess of the Koli fishing people. The city was also called Bombay!",
+        "growing": "Mumbai is named after Mumba Devi, the goddess of the Koli fishing people. They lived on the islands long before the big city grew. For many years, it was also called Bombay."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Mumbai is the home of Bollywood, which makes more movies each year than Hollywood. Bollywood films are famous for their big, colorful singing and dancing scenes.",
+      "levels": {
+        "starter": "Mumbai is the home of Bollywood! Its movies have singing and dancing.",
+        "early": "Mumbai is the home of Bollywood. It makes more movies than Hollywood! The films are full of singing and dancing.",
+        "growing": "Mumbai is the home of Bollywood. It makes more movies each year than Hollywood! Its films are famous for big, colorful scenes of singing and dancing."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every day in Mumbai, thousands of delivery men called dabbawalas carry hot home-cooked lunches in metal boxes to office workers, using trains and bicycles and almost never mixing one up.",
+      "levels": {
+        "starter": "Dabbawalas bring lunch to workers in Mumbai! They almost never mix one up.",
+        "early": "Dabbawalas carry hot lunches to workers in Mumbai. They use trains and bikes! They almost never mix one up.",
+        "growing": "In Mumbai, thousands of delivery men called dabbawalas bring home-cooked lunches to office workers. The hot food rides in metal boxes on trains and bicycles. They almost never mix one up!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Mumbai has more buildings in the curvy, colorful Art Deco style than any city in the world except Miami. Many of them line the seaside near Marine Drive.",
+      "levels": {
+        "starter": "Mumbai has lots of Art Deco buildings! Only Miami has more.",
+        "early": "Mumbai has lots of curvy, colorful Art Deco buildings. Only Miami has more! Many sit by the sea near Marine Drive.",
+        "growing": "Only Miami has more buildings in the curvy, colorful Art Deco style than Mumbai. Many of Mumbai's Art Deco buildings line the seaside near Marine Drive."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Vada pav is Mumbai's favorite snack, a spicy fried potato ball tucked into a soft bun with chutney. People call it the Mumbai burger, and it costs less than a dollar.",
+      "levels": {
+        "starter": "People call vada pav the Mumbai burger! It is potato in a soft bun.",
+        "early": "Vada pav is Mumbai's favorite snack. It is a spicy potato ball in a soft bun. People call it the Mumbai burger!",
+        "growing": "Vada pav is Mumbai's favorite snack. It is a spicy fried potato ball tucked into a soft bun with chutney. Called the Mumbai burger, it costs less than a dollar!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "On Chowpatty Beach in Mumbai, vendors mix up bhel puri, a crunchy snack of puffed rice, chopped onion, tomato, and tangy sauces, served in a cone made of newspaper.",
+      "levels": {
+        "starter": "Bhel puri is a crunchy snack. It comes in a paper cone!",
+        "early": "On Chowpatty Beach, sellers mix up bhel puri. It is a crunchy snack of puffed rice. It comes in a newspaper cone!",
+        "growing": "On Chowpatty Beach in Mumbai, vendors mix up bhel puri. This crunchy snack has puffed rice, chopped onion, tomato, and tangy sauces. It is served in a cone made of newspaper!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Marathi is the main language of Mumbai's state, but you will also hear Hindi, English, and Gujarati on the streets. Many people in the city speak three or four languages.",
+      "levels": {
+        "starter": "People in Mumbai speak many languages! Many speak three or four.",
+        "early": "Marathi is the main language of Mumbai's state. You also hear Hindi, English, and Gujarati! Many people speak three or four languages.",
+        "growing": "Marathi is the main language of Mumbai's state. On the streets, you will also hear Hindi, English, and Gujarati. Many people in the city speak three or four languages!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Mumbai are Hindu, but the city is also home to Muslims, Christians, Jains, Sikhs, Buddhists, and Parsis, who keep sacred fires burning in their temples.",
+      "levels": {
+        "starter": "Most people in Mumbai are Hindu. Many other faiths are there too!",
+        "early": "Most people in Mumbai are Hindu. Muslims, Christians, Jains, Sikhs, and others live there too. Parsis keep holy fires burning!",
+        "growing": "Most people in Mumbai are Hindu. The city is also home to Muslims, Christians, Jains, Sikhs, Buddhists, and Parsis. Parsis keep sacred fires burning in their temples."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "During the festival of Ganesh Chaturthi, people in Mumbai parade giant statues of the elephant-headed god Ganesha through the streets with drums and dancing, then carry them into the sea.",
+      "levels": {
+        "starter": "Mumbai parades giant Ganesha statues! Then they go into the sea.",
+        "early": "During Ganesh Chaturthi, Mumbai parades giant statues of Ganesha. He is the elephant-headed god. Then the statues go into the sea!",
+        "growing": "During the festival of Ganesh Chaturthi, Mumbai parades giant statues of the elephant-headed god Ganesha. Drums and dancing fill the streets. Then the statues are carried into the sea!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Mumbai has a national park right inside the city where wild leopards live among the trees. It is one of the only big cities in the world with leopards living within its borders.",
+      "levels": {
+        "starter": "Wild leopards live in Mumbai! They live in a park.",
+        "early": "Mumbai has a national park right inside the city. Wild leopards live there! Few big cities have leopards inside them.",
+        "growing": "Mumbai has a national park right inside the city. Wild leopards live there among the trees! It is one of the only big cities in the world with leopards inside it."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Every winter, thousands of pink flamingos fly to the mudflats on the edge of Mumbai to feed. From a distance, the shoreline looks like it has been painted pink.",
+      "levels": {
+        "starter": "Pink flamingos come to Mumbai in winter! The shore looks pink.",
+        "early": "Every winter, thousands of flamingos fly to Mumbai. They come to feed on the mudflats. The shore looks painted pink!",
+        "growing": "Every winter, thousands of pink flamingos fly to the edge of Mumbai. They come to feed on the mudflats. From a distance, the shoreline looks painted pink!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Cricket is the heartbeat of Mumbai. Children play it in every lane and on big open fields called maidans, and the city has produced some of the greatest cricket players ever.",
+      "levels": {
+        "starter": "Kids in Mumbai love cricket! They play it on every street.",
+        "early": "Cricket is the heartbeat of Mumbai. Kids play it in every lane! Some of the greatest players ever came from there.",
+        "growing": "Cricket is the heartbeat of Mumbai. Children play it in every lane and on big open fields called maidans. The city has produced some of the greatest cricket players ever!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Mumbai's local trains carry about 7 million riders every day, more than any other train system in the world. People call the trains the lifeline of the city.",
+      "levels": {
+        "starter": "Lots of people ride trains in Mumbai! People call them the lifeline.",
+        "early": "Mumbai's trains carry about 7 million riders every day! That is more than any other train system.",
+        "growing": "Every day, about 7 million riders take Mumbai's local trains. That is more than any other train system in the world! People call the trains the city's lifeline."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "At Dhobi Ghat in Mumbai, hundreds of washermen scrub clothes by hand in rows of concrete tubs under the open sky. It is one of the biggest outdoor laundries in the world.",
+      "levels": {
+        "starter": "At Dhobi Ghat, men hand-wash clothes! It is a huge laundry.",
+        "early": "At Dhobi Ghat, hundreds of washermen scrub clothes by hand. It is one of the world's biggest outdoor laundries!",
+        "growing": "At Dhobi Ghat, hundreds of washermen scrub clothes by hand in rows of concrete tubs. They work under the open sky. It is one of the biggest outdoor laundries in the world!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The songs from Bollywood movies are recorded in Mumbai studios and sung by people all across India. Many films have a dozen songs, and the dances are copied at weddings everywhere.",
+      "levels": {
+        "starter": "Movie songs are made in Mumbai! People sing them all over India.",
+        "early": "Bollywood songs are recorded in Mumbai. People all over India sing them! Many films have a dozen songs.",
+        "growing": "Songs from Bollywood movies are recorded in Mumbai studios. People all across India sing them! Many films have a dozen songs, and their dances are copied at weddings everywhere."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Mumbai is the capital of the Indian state of Maharashtra. It is also called the money capital of India, because the country's big banks and stock exchange are there.",
+      "levels": {
+        "starter": "Mumbai is a state capital. It is called India's money capital!",
+        "early": "Mumbai is the capital of Maharashtra. It is also called India's money capital. Big banks are there!",
+        "growing": "Mumbai is the capital of the Indian state of Maharashtra. It is also called the money capital of India. The country's big banks and stock exchange are there."
+      }
+    }
   ]
 }

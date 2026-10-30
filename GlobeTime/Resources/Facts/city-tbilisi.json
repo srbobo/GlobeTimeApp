@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-geo",
   "facts": [
-    { "topic": "geography", "text": "Tbilisi is the capital of the country of Georgia, and it stretches along both banks of the Mtkvari River in a valley wrapped by hills, with the Caucasus Mountains not far to the north." },
-    { "topic": "geography", "text": "Tbilisi sits right where Europe and Asia meet, so for thousands of years traders, travelers and ideas from both continents have passed through its streets." },
-    { "topic": "history", "text": "A legend says Tbilisi was founded about 1,500 years ago when King Vakhtang's falcon chased a pheasant into a hot spring, and the king was so amazed by the warm water that he built a city there." },
-    { "topic": "language", "text": "The name Tbilisi comes from the Georgian word for warm, because of the natural hot springs that bubble up in the old part of the city." },
-    { "topic": "landmarks", "text": "In the Abanotubani district of Tbilisi, bathhouses with rounded brick domes sit on top of the hot springs, and people have soaked in the warm, egg-smelling sulfur water there for centuries." },
-    { "topic": "landmarks", "text": "The Narikala Fortress has stood on a hill above Tbilisi's old town for more than 1,500 years, and visitors ride a cable car up to its walls for a view over the whole city." },
-    { "topic": "landmarks", "text": "Near the fortress stands the Mother of Georgia, a giant metal statue of a woman holding a bowl of wine to welcome friends and a sword to warn away enemies." },
-    { "topic": "landmarks", "text": "Tbilisi's Bridge of Peace is a wavy glass and steel footbridge across the river that glows with thousands of tiny lights every night." },
-    { "topic": "culture", "text": "The old houses of Tbilisi have wooden balconies carved like lace and painted blue, green and red, leaning out over narrow, winding streets." },
-    { "topic": "language", "text": "People in Tbilisi speak Georgian, which has its own curly alphabet of 33 letters used nowhere else in the world, with no capital letters at all." },
-    { "topic": "population", "text": "About 1.2 million people live in Tbilisi, which is roughly one third of everyone in the country of Georgia." },
-    { "topic": "religion", "text": "Most people in Tbilisi belong to the Georgian Orthodox Church, and the Holy Trinity Cathedral with its glittering gold dome is one of the tallest Orthodox churches in the world." },
-    { "topic": "food", "text": "Khachapuri is Tbilisi's favorite food, a warm bread filled with melted cheese, and one kind is shaped like a boat with a runny egg and butter in the middle for dipping." },
-    { "topic": "food", "text": "Khinkali are big twisted dumplings full of meat and hot broth, and in Tbilisi you hold one by its knob, bite a hole, slurp the juice, and leave the knob on your plate to count how many you ate." },
-    { "topic": "food", "text": "Churchkhela is a chewy Tbilisi treat that looks like a candle, made by dipping a string of walnuts over and over into thick grape juice until it hardens." },
-    { "topic": "culture", "text": "Georgians have been making wine from grapes for about 8,000 years, longer than anywhere else on Earth, and in Tbilisi you can still see the giant clay pots they bury underground to age it." },
-    { "topic": "culture", "text": "A big Georgian feast is called a supra, and in Tbilisi a leader called the tamada gives toasts all evening while the table overflows with dishes stacked on top of each other." },
-    { "topic": "music", "text": "Georgian singing is famous for three voices weaving together in rich harmony, and one song called Chakrulo was sent into space on the Voyager spacecraft as a greeting from Earth." },
-    { "topic": "sports", "text": "Rugby is one of the most loved sports in Tbilisi, and Georgia's national team is known for its powerful, hard-charging players." },
-    { "topic": "holidays", "text": "Every October, Tbilisi celebrates Tbilisoba, a festival of the city and the grape harvest, with music, dancing, grilled food and strings of churchkhela for sale." },
-    { "topic": "animals", "text": "Street dogs in Tbilisi wear colored tags on their ears to show they have been vaccinated, and neighbors feed and look after them." },
-    { "topic": "animals", "text": "In the Caucasus Mountains north of Tbilisi live brown bears, wolves, lynx and the Caucasian tur, a wild goat with huge curved horns that climbs cliffs with ease." },
-    { "topic": "science", "text": "Tbilisi's hot springs are heated deep underground and come out at about 100 degrees Fahrenheit, as warm as a bath, and the smell of sulfur tells you the water carries minerals from inside the Earth." },
-    { "topic": "fun", "text": "A crooked little clock tower leans over a street in Tbilisi's old town, and every hour a tiny door opens and an angel pops out to ring a bell with a hammer." },
-    { "topic": "people", "text": "Rustaveli Avenue, Tbilisi's grandest street, is named after Shota Rustaveli, a poet who wrote Georgia's most beloved epic story about a knight more than 800 years ago." }
+    {
+      "topic": "geography",
+      "text": "Tbilisi is the capital of the country of Georgia, and it stretches along both banks of the Mtkvari River in a valley wrapped by hills, with the Caucasus Mountains not far to the north.",
+      "levels": {
+        "starter": "Tbilisi is the capital of Georgia. Georgia is a country!",
+        "early": "Tbilisi is the capital of the country of Georgia. It lies on both sides of a river!",
+        "growing": "Tbilisi is the capital of the country of Georgia. It stretches along both banks of the Mtkvari River, in a valley wrapped by hills. The Caucasus Mountains are just to the north."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Tbilisi sits right where Europe and Asia meet, so for thousands of years traders, travelers and ideas from both continents have passed through its streets.",
+      "levels": {
+        "starter": "Tbilisi is where Europe and Asia meet! Travelers have passed through for ages.",
+        "early": "Tbilisi sits where Europe and Asia meet. Traders have passed through for thousands of years!",
+        "growing": "Tbilisi sits right where Europe and Asia meet. For thousands of years, traders, travelers, and ideas from both continents have passed through here!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "A legend says Tbilisi was founded about 1,500 years ago when King Vakhtang's falcon chased a pheasant into a hot spring, and the king was so amazed by the warm water that he built a city there.",
+      "levels": {
+        "starter": "Legend says a falcon found warm water. So a king built a city there!",
+        "early": "A legend says a king's falcon found a hot spring. The amazed king built a city there!",
+        "growing": "A legend says Tbilisi was founded about 1,500 years ago. King Vakhtang's falcon chased a pheasant into a hot spring. Amazed by the warm water, the king built a city there!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Tbilisi comes from the Georgian word for warm, because of the natural hot springs that bubble up in the old part of the city.",
+      "levels": {
+        "starter": "Tbilisi's name means warm! Hot springs bubble up there.",
+        "early": "The name Tbilisi comes from the Georgian word for warm. Hot springs bubble up in the old city!",
+        "growing": "The name Tbilisi comes from the Georgian word for warm. That is because natural hot springs bubble up in the old part of the city!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the Abanotubani district of Tbilisi, bathhouses with rounded brick domes sit on top of the hot springs, and people have soaked in the warm, egg-smelling sulfur water there for centuries.",
+      "levels": {
+        "starter": "Tbilisi has old bathhouses. The warm water smells like eggs!",
+        "early": "In Tbilisi, bathhouses with brick domes sit on hot springs. The warm water smells like eggs!",
+        "growing": "In Tbilisi's Abanotubani district, bathhouses with rounded brick domes sit on the hot springs. For centuries, people have soaked in the warm sulfur water there. It smells like eggs!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Narikala Fortress has stood on a hill above Tbilisi's old town for more than 1,500 years, and visitors ride a cable car up to its walls for a view over the whole city.",
+      "levels": {
+        "starter": "An old fort sits above Tbilisi. A cable car goes up to it!",
+        "early": "Narikala Fortress has stood above Tbilisi for over 1,500 years. Visitors ride a cable car up to see the city!",
+        "growing": "The Narikala Fortress is more than 1,500 years old. It stands on a hill above Tbilisi's old town. Visitors ride a cable car up for a view over the whole city!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Near the fortress stands the Mother of Georgia, a giant metal statue of a woman holding a bowl of wine to welcome friends and a sword to warn away enemies.",
+      "levels": {
+        "starter": "A giant statue stands near the fort. She holds a bowl for friends!",
+        "early": "The Mother of Georgia is a giant metal statue. She holds a bowl of wine for friends!",
+        "growing": "Near the fortress stands the Mother of Georgia, a giant metal statue. She holds a bowl of wine to welcome friends. She also holds a sword to warn away enemies."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Tbilisi's Bridge of Peace is a wavy glass and steel footbridge across the river that glows with thousands of tiny lights every night.",
+      "levels": {
+        "starter": "The Bridge of Peace is wavy glass. It glows at night!",
+        "early": "Tbilisi's Bridge of Peace is wavy and made of glass. It glows with tiny lights every night!",
+        "growing": "Tbilisi's Bridge of Peace is a wavy footbridge made of glass and steel. It crosses the river and glows with thousands of tiny lights every night!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The old houses of Tbilisi have wooden balconies carved like lace and painted blue, green and red, leaning out over narrow, winding streets.",
+      "levels": {
+        "starter": "Old houses in Tbilisi have balconies. They are painted blue and green!",
+        "early": "Old houses in Tbilisi have wooden balconies carved like lace. They lean over narrow streets!",
+        "growing": "The old houses of Tbilisi have wooden balconies carved like lace. They are painted blue, green, and red. They lean out over narrow, winding streets!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Tbilisi speak Georgian, which has its own curly alphabet of 33 letters used nowhere else in the world, with no capital letters at all.",
+      "levels": {
+        "starter": "Georgian has its own curly letters! It has no capital letters.",
+        "early": "People in Tbilisi speak Georgian. It has its own curly alphabet with 33 letters! It has no capital letters.",
+        "growing": "People in Tbilisi speak Georgian. Its curly alphabet of 33 letters is used nowhere else in the world. It has no capital letters at all!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 1.2 million people live in Tbilisi, which is roughly one third of everyone in the country of Georgia.",
+      "levels": {
+        "starter": "Lots of people live in Tbilisi. That is about a third of Georgia!",
+        "early": "About 1.2 million people live in Tbilisi. That is about one in three people in Georgia!",
+        "growing": "About 1.2 million people live in Tbilisi. That is roughly one third of everyone in the whole country of Georgia!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Tbilisi belong to the Georgian Orthodox Church, and the Holy Trinity Cathedral with its glittering gold dome is one of the tallest Orthodox churches in the world.",
+      "levels": {
+        "starter": "Tbilisi has a tall church. Its dome is gold!",
+        "early": "Most people in Tbilisi are Georgian Orthodox. Holy Trinity Cathedral has a glittering gold dome!",
+        "growing": "Most people in Tbilisi belong to the Georgian Orthodox Church. The Holy Trinity Cathedral has a glittering gold dome. It is one of the tallest Orthodox churches in the world!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Khachapuri is Tbilisi's favorite food, a warm bread filled with melted cheese, and one kind is shaped like a boat with a runny egg and butter in the middle for dipping.",
+      "levels": {
+        "starter": "Khachapuri is bread with cheese. One kind looks like a boat!",
+        "early": "Khachapuri is warm bread filled with melted cheese. One kind is shaped like a boat!",
+        "growing": "Khachapuri is Tbilisi's favorite food, a warm bread filled with melted cheese. One kind is shaped like a boat. It has a runny egg and butter in the middle for dipping!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Khinkali are big twisted dumplings full of meat and hot broth, and in Tbilisi you hold one by its knob, bite a hole, slurp the juice, and leave the knob on your plate to count how many you ate.",
+      "levels": {
+        "starter": "Khinkali are big dumplings. You slurp the juice inside!",
+        "early": "Khinkali are big dumplings full of meat and hot broth. You bite a hole and slurp the juice!",
+        "growing": "Khinkali are twisted dumplings full of meat and hot broth. You hold one by its knob, bite a hole, and slurp the juice! Leftover knobs count how many you ate."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Churchkhela is a chewy Tbilisi treat that looks like a candle, made by dipping a string of walnuts over and over into thick grape juice until it hardens.",
+      "levels": {
+        "starter": "Churchkhela looks like a candle! It is nuts dipped in grape juice.",
+        "early": "Churchkhela is a chewy treat that looks like a candle. It is walnuts dipped in grape juice!",
+        "growing": "Churchkhela is a chewy Tbilisi treat that looks like a candle. A string of walnuts is dipped into thick grape juice again and again. At last, it hardens!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Georgians have been making wine from grapes for about 8,000 years, longer than anywhere else on Earth, and in Tbilisi you can still see the giant clay pots they bury underground to age it.",
+      "levels": {
+        "starter": "Georgians have made wine for so long! No place has made it longer.",
+        "early": "Georgians have made wine for about 8,000 years. That is longer than anywhere else on Earth!",
+        "growing": "For about 8,000 years, Georgians have made wine from grapes. No place on Earth has done it longer! In Tbilisi, you can see giant clay pots they bury underground to age it."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "A big Georgian feast is called a supra, and in Tbilisi a leader called the tamada gives toasts all evening while the table overflows with dishes stacked on top of each other.",
+      "levels": {
+        "starter": "A big Georgian feast is a supra! Dishes stack up high.",
+        "early": "A big Georgian feast is called a supra. The table overflows with stacked dishes! A leader called the tamada gives toasts.",
+        "growing": "A big Georgian feast is called a supra. In Tbilisi, a leader called the tamada gives toasts all evening. Meanwhile, the table overflows with dishes stacked on top of each other!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Georgian singing is famous for three voices weaving together in rich harmony, and one song called Chakrulo was sent into space on the Voyager spacecraft as a greeting from Earth.",
+      "levels": {
+        "starter": "A Georgian song went into space! It was a hello from Earth.",
+        "early": "Georgian singing uses three voices together. A song called Chakrulo was sent into space!",
+        "growing": "Georgian singing is famous for three voices weaving together in rich harmony. One song, Chakrulo, was sent into space on the Voyager spacecraft. It was a greeting from Earth!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Rugby is one of the most loved sports in Tbilisi, and Georgia's national team is known for its powerful, hard-charging players.",
+      "levels": {
+        "starter": "People in Tbilisi love rugby! Georgia's team is very strong.",
+        "early": "Rugby is one of the most loved sports in Tbilisi. Georgia's players are known for their power!",
+        "growing": "Rugby is one of the most loved sports in Tbilisi. Georgia's national team is famous for players who are powerful and hard-charging!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every October, Tbilisi celebrates Tbilisoba, a festival of the city and the grape harvest, with music, dancing, grilled food and strings of churchkhela for sale.",
+      "levels": {
+        "starter": "Every October, Tbilisi has a big festival! People dance and eat.",
+        "early": "Every October, Tbilisi celebrates Tbilisoba. It is a festival of the city and grape harvest!",
+        "growing": "Every October, Tbilisi celebrates Tbilisoba, a festival of the city and the grape harvest. There is music, dancing, and grilled food. People sell strings of churchkhela too!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Street dogs in Tbilisi wear colored tags on their ears to show they have been vaccinated, and neighbors feed and look after them.",
+      "levels": {
+        "starter": "Street dogs in Tbilisi wear ear tags. Neighbors feed them!",
+        "early": "Street dogs in Tbilisi wear colored tags on their ears. The tags show they had their shots!",
+        "growing": "Street dogs in Tbilisi wear colored tags on their ears. The tags show they have been vaccinated. Neighbors feed them and look after them!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In the Caucasus Mountains north of Tbilisi live brown bears, wolves, lynx and the Caucasian tur, a wild goat with huge curved horns that climbs cliffs with ease.",
+      "levels": {
+        "starter": "Bears and wolves live in the mountains! Wild goats climb cliffs there.",
+        "early": "Bears, wolves, and lynx live in the mountains near Tbilisi. The tur is a wild goat that climbs cliffs!",
+        "growing": "In the Caucasus Mountains north of Tbilisi live brown bears, wolves, and lynx. The Caucasian tur lives there too. This wild goat has huge curved horns and climbs cliffs with ease!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Tbilisi's hot springs are heated deep underground and come out at about 100 degrees Fahrenheit, as warm as a bath, and the smell of sulfur tells you the water carries minerals from inside the Earth.",
+      "levels": {
+        "starter": "Tbilisi's springs are warm like a bath! The heat comes from deep down.",
+        "early": "Tbilisi's hot springs come out at about 100 degrees Fahrenheit. That is as warm as a bath!",
+        "growing": "Tbilisi's hot springs are heated deep underground. They come out at about 100 degrees Fahrenheit, as warm as a bath. Their sulfur smell shows they carry minerals from inside the Earth!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "A crooked little clock tower leans over a street in Tbilisi's old town, and every hour a tiny door opens and an angel pops out to ring a bell with a hammer.",
+      "levels": {
+        "starter": "Tbilisi has a crooked clock tower. Each hour, an angel pops out!",
+        "early": "In Tbilisi, a crooked clock tower leans over a street. Every hour, an angel pops out to ring a bell!",
+        "growing": "In Tbilisi's old town, a crooked little clock tower leans over a street. Every hour, a tiny door opens. An angel pops out and rings a bell with a hammer!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Rustaveli Avenue, Tbilisi's grandest street, is named after Shota Rustaveli, a poet who wrote Georgia's most beloved epic story about a knight more than 800 years ago.",
+      "levels": {
+        "starter": "Rustaveli Avenue is named for a poet. He wrote about a knight!",
+        "early": "Rustaveli Avenue is Tbilisi's grandest street. It is named after a poet. He wrote a story about a knight!",
+        "growing": "Rustaveli Avenue is Tbilisi's grandest street. It is named after the poet Shota Rustaveli. More than 800 years ago, he wrote Georgia's most beloved epic story, about a knight!"
+      }
+    }
   ]
 }

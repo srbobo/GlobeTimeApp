@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-grl",
   "facts": [
-    { "topic": "geography", "text": "Nuuk is the capital of Greenland, the biggest island in the world. The city sits on the southwest coast, at the mouth of one of the largest fjords on Earth, where mountains rise straight up from the cold sea." },
-    { "topic": "population", "text": "Only about 20,000 people live in Nuuk, which makes it one of the smallest capital cities in the world. Even so, about one out of every three people in Greenland lives there." },
-    { "topic": "language", "text": "People in Nuuk speak Greenlandic, also called Kalaallisut, and most also speak Danish. Greenlandic words can be very long because many little word pieces are glued together into one." },
-    { "topic": "culture", "text": "The name Nuuk means the headland, or the point of land, in Greenlandic. For a long time the town was called Godthab, a Danish name meaning Good Hope." },
-    { "topic": "religion", "text": "Most people in Nuuk are Lutheran Christians. The city's little red wooden cathedral, built in 1849, stands by the harbor with the mountains behind it and is the most photographed building in town." },
-    { "topic": "landmarks", "text": "The houses of Nuuk are painted in bright colors like red, yellow, blue, and green. Long ago, each color told you what a building was for: red for churches and shops, yellow for hospitals, and blue for fish factories." },
-    { "topic": "landmarks", "text": "Katuaq, Nuuk's cultural center, has a wavy wooden front that was designed to look like the northern lights dancing across the sky." },
-    { "topic": "geography", "text": "Nuuk is about as far north as Fairbanks, Alaska, just below the Arctic Circle. The giant Greenland ice sheet, up to 2 miles thick, begins at the far end of Nuuk's long fjord, where glaciers slide down into the sea." },
-    { "topic": "science", "text": "In June, the sun in Nuuk barely sets at all, dipping below the horizon for only a few hours around midnight. In December, there are only about four hours of daylight." },
-    { "topic": "science", "text": "On clear, dark winter nights, the northern lights often shimmer above Nuuk in curtains of green and sometimes pink and purple." },
-    { "topic": "animals", "text": "In summer, humpback whales swim into the fjord right beside Nuuk, and people sometimes spot them blowing spouts of mist from the shore or from the deck of a boat." },
-    { "topic": "animals", "text": "Nuuk has no sled dogs! In Greenland, sled dogs may only be kept in the far north and east, so people in Nuuk get around on snowmobiles and skis in winter instead." },
-    { "topic": "animals", "text": "Arctic foxes, ptarmigans, seals, and big white-tailed eagles live around Nuuk, and black ravens hop along the rooftops calling to each other." },
-    { "topic": "food", "text": "Fresh seafood is the heart of Nuuk cooking. Shrimp, halibut, and cod come straight from the icy sea, and reindeer and musk ox meat come from the land." },
-    { "topic": "food", "text": "Suaasat is Greenland's national dish, a warm, filling soup made with meat, onions, potatoes, and rice. It is perfect for a cold Nuuk evening." },
-    { "topic": "culture", "text": "When someone in Nuuk has a birthday or special day, they hold a kaffemik, an open house where friends and neighbors drop in all day for coffee, cake, and conversation." },
-    { "topic": "culture", "text": "On special days, people in Nuuk wear Greenland's national costume. Women's outfits have wide collars covered in thousands of tiny colorful glass beads and tall white sealskin boots." },
-    { "topic": "history", "text": "People have lived around Nuuk for more than 4,000 years. The first were Inuit ancestors who hunted seals and fished from skin boats along the fjord." },
-    { "topic": "history", "text": "About 1,000 years ago, Viking farmers from Iceland settled in the fjords near Nuuk and kept sheep and cows there for hundreds of years." },
-    { "topic": "history", "text": "The modern town was founded in 1728 by a Danish-Norwegian pastor named Hans Egede. A statue of him stands on a hill above the old harbor." },
-    { "topic": "fun", "text": "No roads connect Nuuk to any other town in Greenland. To travel anywhere else, people must go by boat, airplane, or helicopter." },
-    { "topic": "government", "text": "Greenland has its own parliament that meets in Nuuk to make laws for the island, while also being part of the Kingdom of Denmark." },
-    { "topic": "holidays", "text": "Greenland's National Day is June 21, the longest day of the year. In Nuuk, people wear national costume, raise red and white flags, sing, and share kaffemik cake all day long." },
-    { "topic": "holidays", "text": "In the dark days of December, almost every window in Nuuk glows with a big orange paper star. Many children in Greenland and Denmark believe Santa Claus lives in Greenland!" },
-    { "topic": "sports", "text": "Every winter Nuuk holds a snow festival where teams carve huge sculptures from blocks of snow. People also ski on the small slope at the edge of town and play soccer on gravel fields in summer." }
+    {
+      "topic": "geography",
+      "text": "Nuuk is the capital of Greenland, the biggest island in the world. The city sits on the southwest coast, at the mouth of one of the largest fjords on Earth, where mountains rise straight up from the cold sea.",
+      "levels": {
+        "starter": "Nuuk is in Greenland. Greenland is the world's biggest island!",
+        "early": "Nuuk is the capital of Greenland. Greenland is the world's biggest island! Near Nuuk, mountains rise straight up from the sea.",
+        "growing": "Nuuk is the capital of Greenland, the world's biggest island. It sits at the mouth of one of the largest fjords on Earth. Mountains rise straight up from the cold sea!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Only about 20,000 people live in Nuuk, which makes it one of the smallest capital cities in the world. Even so, about one out of every three people in Greenland lives there.",
+      "levels": {
+        "starter": "Nuuk is a small capital city. But many in Greenland live there!",
+        "early": "About 20,000 people live in Nuuk. It is one of the world's smallest capitals! Still, about one in three Greenlanders lives there.",
+        "growing": "Only about 20,000 people live in Nuuk. That makes it one of the smallest capital cities in the world! Even so, about one in three Greenlanders lives there."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Nuuk speak Greenlandic, also called Kalaallisut, and most also speak Danish. Greenlandic words can be very long because many little word pieces are glued together into one.",
+      "levels": {
+        "starter": "People in Nuuk speak Greenlandic. Its words can be very long!",
+        "early": "People in Nuuk speak Greenlandic, and most speak Danish. Greenlandic words can be very long! Little word pieces are glued together.",
+        "growing": "People in Nuuk speak Greenlandic, also called Kalaallisut, and most speak Danish too. Greenlandic words can be very long, because many little word pieces get glued into one!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The name Nuuk means the headland, or the point of land, in Greenlandic. For a long time the town was called Godthab, a Danish name meaning Good Hope.",
+      "levels": {
+        "starter": "Nuuk means point of land. Its old name meant Good Hope!",
+        "early": "The name Nuuk means the headland, or point of land. For a long time, it was called Godthab!",
+        "growing": "In Greenlandic, the name Nuuk means the headland, or the point of land. For a long time, the town had a Danish name, Godthab, meaning Good Hope."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Nuuk are Lutheran Christians. The city's little red wooden cathedral, built in 1849, stands by the harbor with the mountains behind it and is the most photographed building in town.",
+      "levels": {
+        "starter": "Nuuk has a little red church. People take its picture the most!",
+        "early": "Nuuk's little red cathedral stands by the harbor. It is the most photographed building in town!",
+        "growing": "Most people in Nuuk are Lutheran Christians. The city's little red wooden cathedral, built in 1849, stands by the harbor. It is the most photographed building in town!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The houses of Nuuk are painted in bright colors like red, yellow, blue, and green. Long ago, each color told you what a building was for: red for churches and shops, yellow for hospitals, and blue for fish factories.",
+      "levels": {
+        "starter": "Nuuk's houses are red, yellow, and blue! Long ago, each color had a job.",
+        "early": "Nuuk's houses are painted in bright colors. Long ago, each color told what a building was for! Yellow was for hospitals.",
+        "growing": "Nuuk's houses are painted in bright colors. Long ago, each color showed what a building was for. Red meant churches and shops, yellow meant hospitals, and blue meant fish factories!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Katuaq, Nuuk's cultural center, has a wavy wooden front that was designed to look like the northern lights dancing across the sky.",
+      "levels": {
+        "starter": "Katuaq has a wavy wood front. It looks like the northern lights!",
+        "early": "Katuaq is a culture center in Nuuk. Its wavy wooden front looks like the northern lights!",
+        "growing": "Katuaq is Nuuk's cultural center. Its wavy wooden front was designed to look like dancing northern lights!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Nuuk is about as far north as Fairbanks, Alaska, just below the Arctic Circle. The giant Greenland ice sheet, up to 2 miles thick, begins at the far end of Nuuk's long fjord, where glaciers slide down into the sea.",
+      "levels": {
+        "starter": "Nuuk is far north. Its fjord ends at giant ice!",
+        "early": "Nuuk is just below the Arctic Circle. Nuuk's long fjord ends at a giant ice sheet. Glaciers there slide into the sea!",
+        "growing": "Nuuk is just below the Arctic Circle. The giant Greenland ice sheet begins at the far end of Nuuk's long fjord. It is up to 2 miles thick!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "In June, the sun in Nuuk barely sets at all, dipping below the horizon for only a few hours around midnight. In December, there are only about four hours of daylight.",
+      "levels": {
+        "starter": "In June, Nuuk's sun barely sets! In December, days are short.",
+        "early": "In June, the sun in Nuuk barely sets at all! In December, there are only about four hours of daylight.",
+        "growing": "In June, the sun in Nuuk barely sets. It dips below the horizon for only a few hours around midnight! In December, there are only about four hours of daylight."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "On clear, dark winter nights, the northern lights often shimmer above Nuuk in curtains of green and sometimes pink and purple.",
+      "levels": {
+        "starter": "In winter, green lights glow over Nuuk! They are called northern lights.",
+        "early": "Northern lights often shine over Nuuk on winter nights. They are green, and sometimes pink or purple!",
+        "growing": "On clear, dark winter nights, the northern lights often shimmer above Nuuk. They hang in curtains of green, and sometimes pink and purple!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In summer, humpback whales swim into the fjord right beside Nuuk, and people sometimes spot them blowing spouts of mist from the shore or from the deck of a boat.",
+      "levels": {
+        "starter": "Big whales swim right by Nuuk! They blow mist into the air.",
+        "early": "In summer, humpback whales swim into the fjord by Nuuk. People spot them blowing spouts of mist!",
+        "growing": "In summer, humpback whales swim into the fjord right beside Nuuk. People sometimes spot them blowing misty spouts, from the shore or from a boat!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Nuuk has no sled dogs! In Greenland, sled dogs may only be kept in the far north and east, so people in Nuuk get around on snowmobiles and skis in winter instead.",
+      "levels": {
+        "starter": "Nuuk has no sled dogs! People ride snowmobiles instead.",
+        "early": "Nuuk has no sled dogs! Greenland allows them only in the far north and east. People in Nuuk use snowmobiles and skis!",
+        "growing": "Nuuk has no sled dogs! In Greenland, sled dogs may only be kept in the far north and east. In winter, people in Nuuk get around on snowmobiles and skis instead."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Arctic foxes, ptarmigans, seals, and big white-tailed eagles live around Nuuk, and black ravens hop along the rooftops calling to each other.",
+      "levels": {
+        "starter": "Arctic foxes live near Nuuk! Black ravens hop on roofs.",
+        "early": "Arctic foxes, seals, and big eagles live around Nuuk. Black ravens hop along the rooftops!",
+        "growing": "Arctic foxes, ptarmigans, seals, and big white-tailed eagles live around Nuuk. Black ravens hop along the rooftops, calling to each other!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fresh seafood is the heart of Nuuk cooking. Shrimp, halibut, and cod come straight from the icy sea, and reindeer and musk ox meat come from the land.",
+      "levels": {
+        "starter": "People in Nuuk eat lots of seafood! Shrimp come from the icy sea.",
+        "early": "Seafood is the heart of Nuuk cooking. Shrimp, halibut, and cod come from the icy sea! Reindeer meat comes from the land.",
+        "growing": "In Nuuk, fresh seafood is the heart of cooking. Shrimp, halibut, and cod come straight from the icy sea. Reindeer and musk ox meat come from the land!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Suaasat is Greenland's national dish, a warm, filling soup made with meat, onions, potatoes, and rice. It is perfect for a cold Nuuk evening.",
+      "levels": {
+        "starter": "Suaasat is a warm soup. It is great on cold Nuuk nights!",
+        "early": "Suaasat is Greenland's national dish. This warm soup has meat, onions, potatoes, and rice!",
+        "growing": "Suaasat is Greenland's national dish. This warm, filling soup is made with meat, onions, potatoes, and rice. It is perfect for a cold Nuuk evening!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "When someone in Nuuk has a birthday or special day, they hold a kaffemik, an open house where friends and neighbors drop in all day for coffee, cake, and conversation.",
+      "levels": {
+        "starter": "Nuuk has a party called a kaffemik. Friends drop in for cake!",
+        "early": "On birthdays in Nuuk, people hold a kaffemik. Friends and neighbors drop in all day for cake!",
+        "growing": "When someone in Nuuk has a birthday or special day, they hold a kaffemik. At this open house, friends drop in all day for coffee, cake, and chats!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "On special days, people in Nuuk wear Greenland's national costume. Women's outfits have wide collars covered in thousands of tiny colorful glass beads and tall white sealskin boots.",
+      "levels": {
+        "starter": "People in Nuuk wear special clothes. They have tiny glass beads!",
+        "early": "On special days, people in Nuuk wear Greenland's national costume. Women's collars have thousands of tiny beads!",
+        "growing": "On special days, people in Nuuk wear Greenland's national costume. Women's outfits have wide collars covered in thousands of tiny glass beads. They also have tall white sealskin boots!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "People have lived around Nuuk for more than 4,000 years. The first were Inuit ancestors who hunted seals and fished from skin boats along the fjord.",
+      "levels": {
+        "starter": "People lived near Nuuk long, long ago. They fished from skin boats!",
+        "early": "People have lived around Nuuk for over 4,000 years! The first ones fished from boats made of skin.",
+        "growing": "People have lived around Nuuk for more than 4,000 years. The first were ancestors of the Inuit. They hunted seals and fished from skin boats along the fjord."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "About 1,000 years ago, Viking farmers from Iceland settled in the fjords near Nuuk and kept sheep and cows there for hundreds of years.",
+      "levels": {
+        "starter": "Vikings lived near Nuuk long ago! They kept sheep and cows.",
+        "early": "About 1,000 years ago, Viking farmers came from Iceland. They settled near Nuuk and kept sheep and cows!",
+        "growing": "About 1,000 years ago, Viking farmers from Iceland settled in the fjords near Nuuk. They kept sheep and cows there for hundreds of years!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The modern town was founded in 1728 by a Danish-Norwegian pastor named Hans Egede. A statue of him stands on a hill above the old harbor.",
+      "levels": {
+        "starter": "A pastor started the town of Nuuk. His statue is on a hill!",
+        "early": "Hans Egede started the modern town of Nuuk in 1728. His statue stands on a hill!",
+        "growing": "The modern town of Nuuk was founded in 1728 by Hans Egede, a Danish-Norwegian pastor. A statue of him stands on a hill above the old harbor."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "No roads connect Nuuk to any other town in Greenland. To travel anywhere else, people must go by boat, airplane, or helicopter.",
+      "levels": {
+        "starter": "No roads lead out of Nuuk! People go by boat or plane.",
+        "early": "No roads connect Nuuk to any other town in Greenland. People travel by boat, plane, or helicopter!",
+        "growing": "No roads link Nuuk to any other town in Greenland. To travel anywhere else, people must go by boat, airplane, or helicopter!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Greenland has its own parliament that meets in Nuuk to make laws for the island, while also being part of the Kingdom of Denmark.",
+      "levels": {
+        "starter": "Greenland makes its own laws in Nuuk! It is also in Denmark's kingdom.",
+        "early": "Greenland has its own parliament in Nuuk. It makes laws for the island. Greenland is also in the Kingdom of Denmark.",
+        "growing": "Greenland has its own parliament, which meets in Nuuk to make laws for the island. Greenland is also part of the Kingdom of Denmark."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Greenland's National Day is June 21, the longest day of the year. In Nuuk, people wear national costume, raise red and white flags, sing, and share kaffemik cake all day long.",
+      "levels": {
+        "starter": "Greenland's National Day is in June! Nuuk has flags and cake.",
+        "early": "Greenland's National Day is June 21. It is the longest day of the year! In Nuuk, people sing and share cake.",
+        "growing": "Greenland's National Day is June 21, the longest day of the year. In Nuuk, people wear national costume, raise red and white flags, and sing. They share cake all day long!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "In the dark days of December, almost every window in Nuuk glows with a big orange paper star. Many children in Greenland and Denmark believe Santa Claus lives in Greenland!",
+      "levels": {
+        "starter": "Nuuk windows glow with big paper stars! Many kids think Santa lives in Greenland!",
+        "early": "In December, Nuuk's windows glow with orange paper stars. Many kids believe Santa lives in Greenland!",
+        "growing": "In dark December, almost every window in Nuuk glows with a big orange paper star. Many children in Greenland and Denmark believe Santa Claus lives in Greenland!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Every winter Nuuk holds a snow festival where teams carve huge sculptures from blocks of snow. People also ski on the small slope at the edge of town and play soccer on gravel fields in summer.",
+      "levels": {
+        "starter": "Nuuk has a snow party each winter! Teams make huge snow statues.",
+        "early": "Every winter, Nuuk holds a snow festival. Teams carve huge sculptures from blocks of snow!",
+        "growing": "Every winter, Nuuk holds a snow festival where teams carve huge sculptures from snow blocks. People also ski on a small slope at the edge of town!"
+      }
+    }
   ]
 }

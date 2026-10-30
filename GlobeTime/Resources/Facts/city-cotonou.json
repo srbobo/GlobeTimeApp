@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-ben",
   "facts": [
-    { "topic": "geography", "text": "Cotonou is the biggest city in Benin, a country in West Africa. It is squeezed onto a strip of sand between the Atlantic Ocean and a big lake called Lake Nokoue." },
-    { "topic": "geography", "text": "A channel of water cuts right through the middle of Cotonou, connecting the lake to the sea. Bridges carry cars and motorbikes from one side to the other." },
-    { "topic": "geography", "text": "Cotonou is hot all year long. In winter, a dusty wind called the harmattan blows in from the Sahara Desert and makes the sky look hazy." },
-    { "topic": "government", "text": "Porto-Novo is the official capital of Benin, but Cotonou is where the president and most government offices actually work." },
-    { "topic": "population", "text": "About 700,000 people live inside Cotonou, and more than 2 million live in the city and the busy towns around it." },
-    { "topic": "language", "text": "French is the official language in Cotonou, but most families also speak Fon, Yoruba, or Gun, languages that come from the peoples of Benin." },
-    { "topic": "religion", "text": "People in Cotonou follow many religions. There are Christian churches, mosques, and followers of Vodun, a traditional religion with drumming, dancing, and respect for ancestors." },
-    { "topic": "religion", "text": "Cotonou's Catholic cathedral is hard to miss. It is painted in bold stripes of deep red and white, like a giant candy cane." },
-    { "topic": "landmarks", "text": "Dantokpa Market in Cotonou is one of the biggest open-air markets in West Africa. It sprawls along the lagoon and sells everything from cloth to live chickens." },
-    { "topic": "landmarks", "text": "A giant bronze statue of a woman warrior stands near the sea in Cotonou. It is about 100 feet tall and honors the women soldiers of the old Kingdom of Dahomey." },
-    { "topic": "landmarks", "text": "Fidjrosse Beach in Cotonou is a long stretch of golden sand with coconut palms, where fishermen pull their nets in from the waves." },
-    { "topic": "culture", "text": "Everywhere in Cotonou you see motorcycle taxis called zemidjans. The drivers all wear yellow shirts, so you can spot one in a second." },
-    { "topic": "culture", "text": "People in Cotonou love bright cloth with bold patterns. Tailors in little shops sew dresses and shirts to order, often finishing them the same day." },
-    { "topic": "culture", "text": "Near Cotonou, on Lake Nokoue, is a village called Ganvie where thousands of people live in houses built on stilts and paddle canoes to school and market." },
-    { "topic": "food", "text": "A favorite dinner in Cotonou is a soft corn mash called pate, eaten with a spicy tomato or peanut sauce and a piece of grilled fish from the lagoon." },
-    { "topic": "food", "text": "Street sellers in Cotonou fry up sweet plantains and little doughnuts called beignets, and vendors chop open fresh coconuts so you can drink the juice." },
-    { "topic": "food", "text": "Wagasi is a special cheese from Benin that is fried until golden and crispy on the outside. People in Cotonou eat it with hot sauce." },
-    { "topic": "animals", "text": "Orange-headed lizards called agamas sun themselves on walls all over Cotonou, bobbing their heads up and down like they are doing push-ups." },
-    { "topic": "animals", "text": "White egrets and herons wade in the shallow water of Lake Nokoue near Cotonou, snapping up little fish while fishermen cast their nets." },
-    { "topic": "history", "text": "Long ago, Cotonou was only a small fishing village. Once a port and a channel to the sea were built, it grew into the largest city in Benin." },
-    { "topic": "science", "text": "The port of Cotonou is so important that trucks line up for miles to carry goods from ships to Niger and Burkina Faso, countries that have no coast of their own." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Cotonou, and the city's big Friendship Stadium is where Benin's national team plays its home games." },
-    { "topic": "music", "text": "The Gangbe Brass Band comes from Cotonou. They play trumpets and trombones mixed with African drums, and they have toured all over the world." },
-    { "topic": "holidays", "text": "On the tenth of January, Benin celebrates Vodun Day. In Cotonou and nearby towns, people gather for drumming, dancing, and colorful ceremonies." },
-    { "topic": "fun", "text": "Did you know that in Cotonou you can buy almost anything without leaving your car? Sellers walk between the traffic offering water, snacks, and even toys." }
+    {
+      "topic": "geography",
+      "text": "Cotonou is the biggest city in Benin, a country in West Africa. It is squeezed onto a strip of sand between the Atlantic Ocean and a big lake called Lake Nokoue.",
+      "levels": {
+        "starter": "Cotonou is the biggest city in Benin! It sits on a strip of sand.",
+        "early": "Cotonou is the biggest city in Benin. It is squeezed between the sea and a lake!",
+        "growing": "Cotonou is the biggest city in Benin, a country in West Africa. It is squeezed onto a strip of sand between the Atlantic Ocean and Lake Nokoue."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "A channel of water cuts right through the middle of Cotonou, connecting the lake to the sea. Bridges carry cars and motorbikes from one side to the other.",
+      "levels": {
+        "starter": "Water cuts through Cotonou. Bridges go over it!",
+        "early": "A channel of water cuts through the middle of Cotonou. It joins the lake to the sea!",
+        "growing": "A channel of water cuts through the middle of Cotonou. It connects the lake to the sea. Bridges carry cars and motorbikes from one side to the other."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Cotonou is hot all year long. In winter, a dusty wind called the harmattan blows in from the Sahara Desert and makes the sky look hazy.",
+      "levels": {
+        "starter": "It is hot all year in Cotonou! A dusty wind blows in winter.",
+        "early": "Cotonou is hot all year long. In winter, a dusty wind called the harmattan blows in!",
+        "growing": "Cotonou is hot all year long. In winter, a dusty wind called the harmattan blows in from the Sahara Desert. It makes the sky look hazy."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Porto-Novo is the official capital of Benin, but Cotonou is where the president and most government offices actually work.",
+      "levels": {
+        "starter": "Porto-Novo is the official capital of Benin. But the leaders work in Cotonou!",
+        "early": "Porto-Novo is the official capital of Benin. But the president works in Cotonou!",
+        "growing": "Porto-Novo is the official capital of Benin. But the president and most government offices actually work in Cotonou."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 700,000 people live inside Cotonou, and more than 2 million live in the city and the busy towns around it.",
+      "levels": {
+        "starter": "Lots of people live in Cotonou. Even more live near it!",
+        "early": "About 700,000 people live in Cotonou. More than 2 million live in and around it!",
+        "growing": "About 700,000 people live inside Cotonou. More than 2 million live in the city and the busy towns around it."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "French is the official language in Cotonou, but most families also speak Fon, Yoruba, or Gun, languages that come from the peoples of Benin.",
+      "levels": {
+        "starter": "People in Cotonou speak French. Many speak Fon too!",
+        "early": "French is the official language in Cotonou. Most families also speak Fon, Yoruba, or Gun!",
+        "growing": "French is the official language in Cotonou. Most families also speak Fon, Yoruba, or Gun. These languages come from the peoples of Benin."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "People in Cotonou follow many religions. There are Christian churches, mosques, and followers of Vodun, a traditional religion with drumming, dancing, and respect for ancestors.",
+      "levels": {
+        "starter": "Some people in Cotonou follow Vodun. Others go to churches and mosques!",
+        "early": "People in Cotonou follow many religions. Some follow Vodun, with drumming, dancing, and respect for ancestors.",
+        "growing": "People in Cotonou follow many religions. There are Christian churches and mosques. Vodun is a traditional religion with drumming, dancing, and respect for ancestors."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Cotonou's Catholic cathedral is hard to miss. It is painted in bold stripes of deep red and white, like a giant candy cane.",
+      "levels": {
+        "starter": "A big church in Cotonou is striped! It looks like a candy cane.",
+        "early": "Cotonou's Catholic cathedral is painted in red and white stripes. It looks like a giant candy cane!",
+        "growing": "Cotonou's Catholic cathedral is hard to miss. It is painted in bold red and white stripes, like a giant candy cane!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Dantokpa Market in Cotonou is one of the biggest open-air markets in West Africa. It sprawls along the lagoon and sells everything from cloth to live chickens.",
+      "levels": {
+        "starter": "Dantokpa Market is very, very big! It sells live chickens.",
+        "early": "Cotonou's Dantokpa Market is one of West Africa's biggest. It sells cloth and even live chickens!",
+        "growing": "In Cotonou, Dantokpa Market is one of the biggest open-air markets in West Africa. It stretches along the lagoon and sells everything from cloth to live chickens!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A giant bronze statue of a woman warrior stands near the sea in Cotonou. It is about 100 feet tall and honors the women soldiers of the old Kingdom of Dahomey.",
+      "levels": {
+        "starter": "Look! A giant statue stands in Cotonou. It is a woman warrior.",
+        "early": "A giant statue of a woman warrior stands in Cotonou. It is about 100 feet tall!",
+        "growing": "A giant bronze statue of a woman warrior stands near the sea in Cotonou. It is about 100 feet tall. It honors the women soldiers of the old Kingdom of Dahomey."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Fidjrosse Beach in Cotonou is a long stretch of golden sand with coconut palms, where fishermen pull their nets in from the waves.",
+      "levels": {
+        "starter": "Fidjrosse Beach has gold sand. Fishermen pull in nets!",
+        "early": "Fidjrosse Beach in Cotonou has golden sand and palms. Fishermen pull their nets in from the waves!",
+        "growing": "Fidjrosse Beach in Cotonou is a long stretch of golden sand with coconut palms. There, fishermen pull their nets in from the waves."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Everywhere in Cotonou you see motorcycle taxis called zemidjans. The drivers all wear yellow shirts, so you can spot one in a second.",
+      "levels": {
+        "starter": "Motorbike taxis are all over Cotonou. Drivers wear yellow shirts!",
+        "early": "Cotonou is full of motorcycle taxis called zemidjans. The drivers wear yellow shirts!",
+        "growing": "Motorcycle taxis called zemidjans are everywhere in Cotonou. Their drivers all wear yellow shirts, so they are easy to spot!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "People in Cotonou love bright cloth with bold patterns. Tailors in little shops sew dresses and shirts to order, often finishing them the same day.",
+      "levels": {
+        "starter": "Bright cloth is loved in Cotonou! Tailors sew clothes fast.",
+        "early": "People in Cotonou love bright cloth with bold patterns. Tailors often sew new clothes in just one day!",
+        "growing": "People in Cotonou love bright cloth with bold patterns. In little shops, tailors sew dresses and shirts to order. They often finish them the same day!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Near Cotonou, on Lake Nokoue, is a village called Ganvie where thousands of people live in houses built on stilts and paddle canoes to school and market.",
+      "levels": {
+        "starter": "Houses in Ganvie stand in a lake! People paddle to school.",
+        "early": "Ganvie is a village on Lake Nokoue, near Cotonou. Its houses stand on stilts! People paddle canoes to school.",
+        "growing": "Ganvie is a village on Lake Nokoue, near Cotonou. Thousands of people live there in houses built on stilts. They paddle canoes to school and market!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite dinner in Cotonou is a soft corn mash called pate, eaten with a spicy tomato or peanut sauce and a piece of grilled fish from the lagoon.",
+      "levels": {
+        "starter": "In Cotonou, people eat soft corn mash. It comes with fish!",
+        "early": "Pate is a soft corn mash. It is a favorite dinner in Cotonou! It comes with spicy sauce and fish!",
+        "growing": "A favorite dinner in Cotonou is pate, a soft corn mash. It is eaten with spicy tomato or peanut sauce and grilled fish from the lagoon."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Street sellers in Cotonou fry up sweet plantains and little doughnuts called beignets, and vendors chop open fresh coconuts so you can drink the juice.",
+      "levels": {
+        "starter": "Sellers in Cotonou fry little doughnuts. You can drink from a coconut!",
+        "early": "Street sellers in Cotonou fry sweet plantains and little doughnuts. Others chop open coconuts to drink!",
+        "growing": "Street sellers in Cotonou fry sweet plantains and little doughnuts called beignets. Other vendors chop open fresh coconuts so you can drink the juice."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Wagasi is a special cheese from Benin that is fried until golden and crispy on the outside. People in Cotonou eat it with hot sauce.",
+      "levels": {
+        "starter": "Wagasi is a cheese from Benin. It is fried and crispy!",
+        "early": "Wagasi is a special cheese from Benin. People in Cotonou eat it fried, with hot sauce!",
+        "growing": "Wagasi is a special cheese from Benin. It is fried until it is golden and crispy on the outside. People in Cotonou eat it with hot sauce."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Orange-headed lizards called agamas sun themselves on walls all over Cotonou, bobbing their heads up and down like they are doing push-ups.",
+      "levels": {
+        "starter": "Lizards in Cotonou sit in the sun. They bob like they do push-ups!",
+        "early": "Orange-headed lizards called agamas sun on walls in Cotonou. They bob their heads like they are doing push-ups!",
+        "growing": "Orange-headed lizards called agamas sun themselves on walls all over Cotonou. They bob their heads up and down, as if they are doing push-ups!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "White egrets and herons wade in the shallow water of Lake Nokoue near Cotonou, snapping up little fish while fishermen cast their nets.",
+      "levels": {
+        "starter": "White birds wade in Lake Nokoue. They snap up little fish!",
+        "early": "White egrets and herons wade in Lake Nokoue near Cotonou. They snap up little fish!",
+        "growing": "White egrets and herons wade in the shallow water of Lake Nokoue, near Cotonou. They snap up little fish while fishermen cast their nets."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, Cotonou was only a small fishing village. Once a port and a channel to the sea were built, it grew into the largest city in Benin.",
+      "levels": {
+        "starter": "Cotonou was once a small fishing village. Now it is Benin's biggest city!",
+        "early": "Long ago, Cotonou was a small fishing village. Then a port was built. It grew into Benin's largest city!",
+        "growing": "Long ago, Cotonou was only a small fishing village. Then a port and a channel to the sea were built. It grew into the largest city in Benin!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The port of Cotonou is so important that trucks line up for miles to carry goods from ships to Niger and Burkina Faso, countries that have no coast of their own.",
+      "levels": {
+        "starter": "Trucks line up for miles in Cotonou! They carry goods from ships.",
+        "early": "Cotonou's port is very important. Trucks line up for miles there! They take goods to countries with no coast.",
+        "growing": "The port of Cotonou is very important. Trucks line up for miles to carry goods from ships to Niger and Burkina Faso. Those countries have no coast of their own."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Cotonou, and the city's big Friendship Stadium is where Benin's national team plays its home games.",
+      "levels": {
+        "starter": "Soccer is the top sport in Cotonou. Benin's team plays there!",
+        "early": "Soccer is the favorite sport in Cotonou. Benin's national team plays at Friendship Stadium!",
+        "growing": "In Cotonou, soccer is the favorite sport. Benin's national team plays its home games at the city's big Friendship Stadium."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The Gangbe Brass Band comes from Cotonou. They play trumpets and trombones mixed with African drums, and they have toured all over the world.",
+      "levels": {
+        "starter": "The Gangbe Brass Band is from Cotonou. They play all over the world!",
+        "early": "The Gangbe Brass Band comes from Cotonou. They mix trumpets with African drums! They have played all over the world.",
+        "growing": "The Gangbe Brass Band comes from Cotonou. Its players mix trumpets and trombones with African drums. The band has toured all over the world!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On the tenth of January, Benin celebrates Vodun Day. In Cotonou and nearby towns, people gather for drumming, dancing, and colorful ceremonies.",
+      "levels": {
+        "starter": "In January, Benin has Vodun Day. People drum and dance!",
+        "early": "Benin celebrates Vodun Day in January. In Cotonou, people gather to drum and dance!",
+        "growing": "Vodun Day in Benin falls on the tenth of January. People in Cotonou and nearby towns gather to drum, dance, and hold colorful ceremonies."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Did you know that in Cotonou you can buy almost anything without leaving your car? Sellers walk between the traffic offering water, snacks, and even toys.",
+      "levels": {
+        "starter": "In Cotonou, sellers walk by cars. They sell snacks and toys!",
+        "early": "In Cotonou, you can shop without leaving your car! Sellers walk through traffic with water and snacks.",
+        "growing": "In Cotonou, you can buy almost anything without leaving your car! Sellers walk between the cars, offering water, snacks, and even toys."
+      }
+    }
   ]
 }

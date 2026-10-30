@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "North Carolina stretches from the Atlantic Ocean beaches in the east all the way to the Great Smoky Mountains in the west." },
-    { "topic": "geography", "text": "Mount Mitchell in North Carolina is about 6,700 feet tall, making it the highest mountain east of the Mississippi River." },
-    { "topic": "landmarks", "text": "The Cape Hatteras Lighthouse in North Carolina is about 200 feet tall with black and white stripes, and it is the tallest brick lighthouse in the United States." },
-    { "topic": "landmarks", "text": "The Biltmore Estate in Asheville, North Carolina, is the largest private home in America, with about 250 rooms and 65 fireplaces." },
-    { "topic": "history", "text": "The Wright brothers flew the very first airplane at Kitty Hawk, North Carolina, and their first flight lasted just 12 seconds." },
-    { "topic": "history", "text": "Long ago, pirates like Blackbeard hid among the islands and inlets of the North Carolina coast." },
-    { "topic": "animals", "text": "Wild horses have lived on the Outer Banks islands of North Carolina for hundreds of years, running free on the sandy beaches." },
-    { "topic": "animals", "text": "The Venus flytrap, a plant that snaps shut to catch bugs, grows wild naturally in only one small part of the world, around Wilmington, North Carolina." },
-    { "topic": "population", "text": "About 10 million people live in North Carolina, and Charlotte is its biggest city, with Raleigh as the capital." },
-    { "topic": "culture", "text": "North Carolina is famous for stock car racing, and many of the biggest racing teams have their garages near Charlotte." },
-    { "topic": "culture", "text": "North Carolina is nicknamed the Tar Heel State, a name that goes back to the days when workers made sticky tar from pine trees." },
-    { "topic": "food", "text": "Slow-cooked barbecue is a North Carolina specialty, where pork is cooked over wood for many hours until it is tender and smoky." },
-    { "topic": "food", "text": "Sweet potatoes are North Carolina's official state vegetable, and the state grows more of them than any other state in the country." },
-    { "topic": "food", "text": "The very first Krispy Kreme doughnut shop opened in Winston-Salem, North Carolina, and the shop's hot doughnuts became famous." },
-    { "topic": "religion", "text": "Many people in North Carolina are Christian, and the state is home to lots of churches, including historic Moravian churches in Old Salem." },
-    { "topic": "language", "text": "English is the main language in North Carolina, and the Cherokee people in the western mountains still speak and teach their Cherokee language." },
-    { "topic": "sports", "text": "College basketball is huge in North Carolina, and fans of nearby rival schools in Chapel Hill and Durham cheer with all their hearts." },
-    { "topic": "sports", "text": "Michael Jordan, one of the greatest basketball players ever, grew up in Wilmington, North Carolina, and played college basketball in the state." },
-    { "topic": "science", "text": "The Research Triangle in North Carolina is a place where thousands of scientists work on medicines, computers, and new inventions." },
-    { "topic": "government", "text": "Raleigh is the capital of North Carolina, and it was named after an English explorer named Sir Walter Raleigh." },
-    { "topic": "people", "text": "The famous poet and author Maya Angelou lived and taught in Winston-Salem, North Carolina, for many years." },
-    { "topic": "music", "text": "Bluegrass and old-time fiddle music have deep roots in the mountains of North Carolina, where banjo picking is a proud tradition." },
-    { "topic": "holidays", "text": "Every winter, the town of Wilmington, North Carolina, celebrates the holidays with a boat parade of ships covered in twinkling lights." },
-    { "topic": "fun", "text": "North Carolina's state motto means To Be Rather Than To Seem, which is a fancy way of saying be real, not fake." },
-    { "topic": "fun", "text": "Did you know the Outer Banks of North Carolina are long, thin islands of sand that stick out into the ocean like a bent arm?" }
+    {
+      "topic": "geography",
+      "text": "North Carolina stretches from the Atlantic Ocean beaches in the east all the way to the Great Smoky Mountains in the west.",
+      "levels": {
+        "starter": "North Carolina has beaches. It has big mountains too!",
+        "early": "North Carolina has ocean beaches in the east. It has the Great Smoky Mountains in the west!",
+        "growing": "In the east, North Carolina has Atlantic Ocean beaches. In the west, it reaches all the way to the Great Smoky Mountains."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Mount Mitchell in North Carolina is about 6,700 feet tall, making it the highest mountain east of the Mississippi River.",
+      "levels": {
+        "starter": "Mount Mitchell is very tall. It is in North Carolina!",
+        "early": "Mount Mitchell in North Carolina is about 6,700 feet tall. No mountain east of the Mississippi River is higher!",
+        "growing": "Mount Mitchell in North Carolina is about 6,700 feet tall. It is the highest mountain east of the Mississippi River!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Cape Hatteras Lighthouse in North Carolina is about 200 feet tall with black and white stripes, and it is the tallest brick lighthouse in the United States.",
+      "levels": {
+        "starter": "The Cape Hatteras Lighthouse is so tall. It has black and white stripes!",
+        "early": "The Cape Hatteras Lighthouse is about 200 feet tall. It is the tallest brick lighthouse in America!",
+        "growing": "The Cape Hatteras Lighthouse in North Carolina has black and white stripes. At about 200 feet tall, it is the tallest brick lighthouse in the United States!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Biltmore Estate in Asheville, North Carolina, is the largest private home in America, with about 250 rooms and 65 fireplaces.",
+      "levels": {
+        "starter": "The Biltmore is a huge home. It has lots of rooms!",
+        "early": "The Biltmore Estate is the largest private home in America. It has about 250 rooms!",
+        "growing": "The Biltmore Estate in Asheville, North Carolina, is the largest private home in America. It has about 250 rooms and 65 fireplaces!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The Wright brothers flew the very first airplane at Kitty Hawk, North Carolina, and their first flight lasted just 12 seconds.",
+      "levels": {
+        "starter": "The first plane flew at Kitty Hawk! The flight was very short.",
+        "early": "The Wright brothers flew the first airplane at Kitty Hawk. The flight lasted just 12 seconds!",
+        "growing": "The Wright brothers flew the very first airplane at Kitty Hawk, North Carolina. Their first flight lasted just 12 seconds!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, pirates like Blackbeard hid among the islands and inlets of the North Carolina coast.",
+      "levels": {
+        "starter": "Long ago, pirates hid off North Carolina. One was Blackbeard!",
+        "early": "Long ago, pirates hid along the North Carolina coast. Blackbeard was one of them!",
+        "growing": "Long ago, pirates like Blackbeard hid along the North Carolina coast. They hid among its islands and inlets."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Wild horses have lived on the Outer Banks islands of North Carolina for hundreds of years, running free on the sandy beaches.",
+      "levels": {
+        "starter": "Wild horses live on the Outer Banks. They run free!",
+        "early": "Wild horses run free on the Outer Banks islands. They have lived there for hundreds of years!",
+        "growing": "Wild horses have lived on North Carolina's Outer Banks islands for hundreds of years. They run free on the sandy beaches!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Venus flytrap, a plant that snaps shut to catch bugs, grows wild naturally in only one small part of the world, around Wilmington, North Carolina.",
+      "levels": {
+        "starter": "The Venus flytrap is a plant. It snaps shut on bugs!",
+        "early": "The Venus flytrap snaps shut to catch bugs. It grows wild only near Wilmington, North Carolina!",
+        "growing": "The Venus flytrap is a plant that snaps shut to catch bugs. It grows wild in only one small part of the world, around Wilmington, North Carolina!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 10 million people live in North Carolina, and Charlotte is its biggest city, with Raleigh as the capital.",
+      "levels": {
+        "starter": "Lots of people live in North Carolina. Charlotte is the biggest city!",
+        "early": "About 10 million people live in North Carolina. Charlotte is its biggest city. Raleigh is the capital.",
+        "growing": "About 10 million people live in North Carolina. Charlotte is the biggest city, but Raleigh is the capital."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "North Carolina is famous for stock car racing, and many of the biggest racing teams have their garages near Charlotte.",
+      "levels": {
+        "starter": "North Carolina is famous for car racing! Many teams are near Charlotte.",
+        "early": "North Carolina is famous for stock car racing. Many big racing teams are near Charlotte!",
+        "growing": "North Carolina is famous for stock car racing. Many of the biggest racing teams have their garages near Charlotte."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "North Carolina is nicknamed the Tar Heel State, a name that goes back to the days when workers made sticky tar from pine trees.",
+      "levels": {
+        "starter": "North Carolina is the Tar Heel State. Workers made tar from pine trees!",
+        "early": "North Carolina is called the Tar Heel State. Long ago, workers made sticky tar from pine trees.",
+        "growing": "North Carolina is nicknamed the Tar Heel State. The name goes back to the days when workers made sticky tar from pine trees."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Slow-cooked barbecue is a North Carolina specialty, where pork is cooked over wood for many hours until it is tender and smoky.",
+      "levels": {
+        "starter": "In North Carolina, pork cooks for hours. It gets soft and smoky!",
+        "early": "Slow-cooked barbecue is a North Carolina specialty. Pork cooks over wood for many hours. It gets tender and smoky!",
+        "growing": "Slow-cooked barbecue is a North Carolina specialty. The pork is cooked over wood for many hours until it is tender and smoky."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Sweet potatoes are North Carolina's official state vegetable, and the state grows more of them than any other state in the country.",
+      "levels": {
+        "starter": "North Carolina grows lots of sweet potatoes! No state grows more.",
+        "early": "Sweet potatoes are North Carolina's state vegetable. No other state grows more of them!",
+        "growing": "Sweet potatoes are North Carolina's official state vegetable. The state grows more of them than any other state in the country!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The very first Krispy Kreme doughnut shop opened in Winston-Salem, North Carolina, and the shop's hot doughnuts became famous.",
+      "levels": {
+        "starter": "Krispy Kreme began in North Carolina. Its hot doughnuts got famous!",
+        "early": "The first Krispy Kreme shop opened in Winston-Salem. Its hot doughnuts became famous!",
+        "growing": "The very first Krispy Kreme doughnut shop opened in Winston-Salem, North Carolina. The shop's hot doughnuts became famous."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in North Carolina are Christian, and the state is home to lots of churches, including historic Moravian churches in Old Salem.",
+      "levels": {
+        "starter": "Many people in North Carolina are Christian. There are lots of churches!",
+        "early": "Many people in North Carolina are Christian. The state has lots of churches. Some old Moravian churches are in Old Salem.",
+        "growing": "Many people in North Carolina are Christian, and the state has lots of churches. Historic Moravian churches stand in Old Salem."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is the main language in North Carolina, and the Cherokee people in the western mountains still speak and teach their Cherokee language.",
+      "levels": {
+        "starter": "People in North Carolina speak English. Some speak Cherokee too!",
+        "early": "English is the main language in North Carolina. In the mountains, Cherokee people speak and teach Cherokee!",
+        "growing": "English is the main language in North Carolina. In the western mountains, the Cherokee people still speak and teach their own language."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "College basketball is huge in North Carolina, and fans of nearby rival schools in Chapel Hill and Durham cheer with all their hearts.",
+      "levels": {
+        "starter": "People in North Carolina love basketball! Fans cheer so hard.",
+        "early": "College basketball is huge in North Carolina. Rival fans in Chapel Hill and Durham cheer hard!",
+        "growing": "College basketball is huge in North Carolina. Fans of rival schools in Chapel Hill and Durham cheer with all their hearts!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Michael Jordan, one of the greatest basketball players ever, grew up in Wilmington, North Carolina, and played college basketball in the state.",
+      "levels": {
+        "starter": "Michael Jordan grew up in Wilmington. He was a great basketball player!",
+        "early": "Michael Jordan is one of the best basketball players ever. He grew up in Wilmington, North Carolina!",
+        "growing": "Michael Jordan, one of the greatest basketball players ever, grew up in Wilmington, North Carolina. He also played college basketball in the state."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Research Triangle in North Carolina is a place where thousands of scientists work on medicines, computers, and new inventions.",
+      "levels": {
+        "starter": "Lots of scientists work in North Carolina. They make new things!",
+        "early": "The Research Triangle is in North Carolina. Thousands of scientists there work on new medicines!",
+        "growing": "The Research Triangle in North Carolina is a place where thousands of scientists work. They work on medicines, computers, and new inventions!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Raleigh is the capital of North Carolina, and it was named after an English explorer named Sir Walter Raleigh.",
+      "levels": {
+        "starter": "Raleigh is the capital. It is named for an explorer!",
+        "early": "Raleigh is the capital of North Carolina. It was named after Sir Walter Raleigh, an English explorer!",
+        "growing": "North Carolina's capital is Raleigh. The city was named after an English explorer, Sir Walter Raleigh."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "The famous poet and author Maya Angelou lived and taught in Winston-Salem, North Carolina, for many years.",
+      "levels": {
+        "starter": "Maya Angelou was a poet. She lived in Winston-Salem!",
+        "early": "Maya Angelou was a famous poet and author. She lived and taught in Winston-Salem for many years.",
+        "growing": "The famous poet and author Maya Angelou lived in Winston-Salem, North Carolina. She taught there for many years."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Bluegrass and old-time fiddle music have deep roots in the mountains of North Carolina, where banjo picking is a proud tradition.",
+      "levels": {
+        "starter": "North Carolina has fiddle music. People play banjos too!",
+        "early": "Fiddle music has deep roots in North Carolina's mountains. Banjo picking is a proud tradition there!",
+        "growing": "Bluegrass and old-time fiddle music have deep roots in the mountains of North Carolina. Banjo picking is a proud tradition there!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every winter, the town of Wilmington, North Carolina, celebrates the holidays with a boat parade of ships covered in twinkling lights.",
+      "levels": {
+        "starter": "Wilmington has a boat parade. Boats are covered in lights!",
+        "early": "Every winter, Wilmington has a holiday boat parade. The ships are covered in twinkling lights!",
+        "growing": "Every winter, Wilmington, North Carolina celebrates the holidays with a boat parade. The ships are covered in twinkling lights!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "North Carolina's state motto means To Be Rather Than To Seem, which is a fancy way of saying be real, not fake.",
+      "levels": {
+        "starter": "North Carolina has a motto. It means be real!",
+        "early": "North Carolina's motto means To Be Rather Than To Seem. That means be real, not fake!",
+        "growing": "North Carolina's state motto means To Be Rather Than To Seem. That is a fancy way of saying be real, not fake!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Did you know the Outer Banks of North Carolina are long, thin islands of sand that stick out into the ocean like a bent arm?",
+      "levels": {
+        "starter": "The Outer Banks are thin islands. They are made of sand!",
+        "early": "The Outer Banks are long, thin islands of sand. They stick out into the ocean like a bent arm!",
+        "growing": "Did you know the Outer Banks of North Carolina are long, thin islands of sand? They stick out into the ocean like a bent arm!"
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-est",
   "facts": [
-    { "topic": "geography", "text": "Tallinn is the capital of Estonia, and it sits on the northern coast of the country on the Baltic Sea, with Finland just 50 miles away across the water, about two hours by ferry." },
-    { "topic": "geography", "text": "Tallinn's winters are dark and snowy, with the sun setting in the middle of the afternoon, but in June the sky stays light almost all night long." },
-    { "topic": "landmarks", "text": "Tallinn's Old Town is one of the best-preserved medieval towns in Europe, with a stone wall and more than 20 round towers with pointed red roofs still standing guard." },
-    { "topic": "landmarks", "text": "Tallinn's Town Hall, finished in 1404, is the oldest of its kind in Northern Europe, and a weather vane shaped like an old soldier named Old Thomas has spun on its spire for hundreds of years." },
-    { "topic": "landmarks", "text": "Saint Olaf's Church in Tallinn has a spire so tall that some say it was the tallest building in the whole world about 500 years ago, and it was struck by lightning many times." },
-    { "topic": "landmarks", "text": "The pharmacy on Tallinn's Town Hall Square has been selling medicine since at least 1422, making it one of the oldest pharmacies still open anywhere in Europe." },
-    { "topic": "history", "text": "The name Tallinn probably comes from Estonian words meaning Danish town, because Danish knights built a castle on the hill there in the year 1219." },
-    { "topic": "history", "text": "In the Middle Ages, Tallinn was a busy trading town where merchants from across the Baltic Sea bought and sold furs, salt, grain and wax, and their tall old warehouses still line the streets." },
-    { "topic": "fun", "text": "An old legend says Tallinn must never be finished, because a spirit from Lake Ulemiste asks each year if the city is done, and if anyone ever says yes, he will flood it, so people always answer no!" },
-    { "topic": "population", "text": "About 450,000 people live in Tallinn, which is about one out of every three people in the whole country of Estonia." },
-    { "topic": "language", "text": "People in Tallinn speak Estonian, a language that is related to Finnish and uses lots of vowels, including a word for the edge of the ice that has four letter a's in a row." },
-    { "topic": "culture", "text": "Every five years, Tallinn hosts a giant song festival where choirs from all over Estonia join into one chorus of tens of thousands of singers on a huge open-air stage." },
-    { "topic": "culture", "text": "Estonians in Tallinn love the sauna, sitting in a hot wooden room and then cooling off in the snow or the sea, and many also spend weekends picking wild blueberries and mushrooms in the forest." },
-    { "topic": "food", "text": "Dark, dense black rye bread is on nearly every table in Tallinn, and many Estonians say a meal is not complete without it." },
-    { "topic": "food", "text": "Tallinn claims to be one of the places where marzipan was invented, and shops in the Old Town still shape the sweet almond paste into colorful animals, fruits and flowers." },
-    { "topic": "food", "text": "A favorite snack for kids in Tallinn is kohuke, a little bar of sweet cheese curd covered in chocolate, found in the cooler at every grocery store." },
-    { "topic": "religion", "text": "Many people in Tallinn do not belong to any religion, but the city treasures its old Lutheran churches and the Orthodox cathedral on the hill with its shining black onion domes." },
-    { "topic": "government", "text": "Estonia's parliament meets in Tallinn in a pink castle on Toompea Hill, and every morning at sunrise the blue, black and white flag of Estonia is raised on the castle's Tall Hermann tower." },
-    { "topic": "science", "text": "Tallinn is one of the most digital cities in the world, where people vote, sign papers and even start businesses online, and the video-calling program Skype was created by engineers here." },
-    { "topic": "fun", "text": "Residents of Tallinn ride the city's buses, trams and trolleybuses for free, which was a first for a capital city in Europe." },
-    { "topic": "animals", "text": "The Tallinn Zoo is famous for having one of the largest collections of wild mountain goats and sheep in the world, and it also keeps polar bears that love the cold northern winters." },
-    { "topic": "sports", "text": "Estonians invented a wild sport called kiiking, where a person stands on a giant swing with steel arms and pumps harder and harder until they swing all the way over the top!" },
-    { "topic": "holidays", "text": "Each December, Tallinn's Town Hall Square turns into a Christmas market with a tall tree, wooden stalls, hot drinks and gingerbread, and the city says it put up one of Europe's very first public Christmas trees in 1441." },
-    { "topic": "people", "text": "The legend of Old Thomas says he was a poor boy who won the town's archery contest, so he was made a guard of Tallinn, and his likeness has watched over the city from the Town Hall spire ever since." },
-    { "topic": "music", "text": "Estonia's most famous composer, Arvo Part, lived in Tallinn, and his slow, bell-like music is played by orchestras all over the world." }
+    {
+      "topic": "geography",
+      "text": "Tallinn is the capital of Estonia, and it sits on the northern coast of the country on the Baltic Sea, with Finland just 50 miles away across the water, about two hours by ferry.",
+      "levels": {
+        "starter": "Tallinn is the capital of Estonia. It sits by the sea!",
+        "early": "Tallinn is the capital of Estonia, by the Baltic Sea. Finland is about two hours away by ferry!",
+        "growing": "Tallinn, the capital of Estonia, sits on the country's northern coast by the Baltic Sea. Finland is just 50 miles away across the water, about two hours by ferry."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Tallinn's winters are dark and snowy, with the sun setting in the middle of the afternoon, but in June the sky stays light almost all night long.",
+      "levels": {
+        "starter": "Winter in Tallinn is dark. In June, nights are almost all light!",
+        "early": "Tallinn's winters are dark and snowy. In June, the sky stays light almost all night!",
+        "growing": "Winters in Tallinn are dark and snowy. The sun sets in the middle of the afternoon! But in June, the sky stays light almost all night long."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Tallinn's Old Town is one of the best-preserved medieval towns in Europe, with a stone wall and more than 20 round towers with pointed red roofs still standing guard.",
+      "levels": {
+        "starter": "Tallinn has a very old town. Its wall has towers with red roofs!",
+        "early": "Tallinn's Old Town is one of Europe's best-preserved old towns. It has a stone wall and more than 20 towers!",
+        "growing": "Tallinn's Old Town is one of the best-preserved medieval towns in Europe. A stone wall and more than 20 round towers still stand guard. The towers have pointed red roofs!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Tallinn's Town Hall, finished in 1404, is the oldest of its kind in Northern Europe, and a weather vane shaped like an old soldier named Old Thomas has spun on its spire for hundreds of years.",
+      "levels": {
+        "starter": "Tallinn's Town Hall is very old. Old Thomas spins on top!",
+        "early": "Tallinn's Town Hall is the oldest in Northern Europe. On top spins Old Thomas, a soldier weather vane!",
+        "growing": "Tallinn's Town Hall was finished in 1404. It is the oldest of its kind in Northern Europe. On its spire, a soldier-shaped weather vane called Old Thomas has spun for centuries."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Saint Olaf's Church in Tallinn has a spire so tall that some say it was the tallest building in the whole world about 500 years ago, and it was struck by lightning many times.",
+      "levels": {
+        "starter": "Saint Olaf's Church is very tall! Lightning hit it many times.",
+        "early": "Saint Olaf's Church in Tallinn has a very tall spire. Some say it was once the world's tallest building!",
+        "growing": "Saint Olaf's Church in Tallinn has a very tall spire. Some say it was the tallest building in the whole world about 500 years ago! It was struck by lightning many times."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The pharmacy on Tallinn's Town Hall Square has been selling medicine since at least 1422, making it one of the oldest pharmacies still open anywhere in Europe.",
+      "levels": {
+        "starter": "Tallinn has a very old medicine shop! It is still open after so long!",
+        "early": "A Tallinn pharmacy has sold medicine since at least 1422! It is one of the oldest still open in Europe.",
+        "growing": "A pharmacy on Tallinn's Town Hall Square has sold medicine since at least 1422. It is one of the oldest pharmacies in Europe that is still open."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The name Tallinn probably comes from Estonian words meaning Danish town, because Danish knights built a castle on the hill there in the year 1219.",
+      "levels": {
+        "starter": "Tallinn may mean Danish town. Knights built a castle there!",
+        "early": "The name Tallinn probably means Danish town. Danish knights built a castle there in 1219!",
+        "growing": "The name Tallinn probably comes from Estonian words meaning Danish town. That is because Danish knights built a castle on the hill there in 1219."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In the Middle Ages, Tallinn was a busy trading town where merchants from across the Baltic Sea bought and sold furs, salt, grain and wax, and their tall old warehouses still line the streets.",
+      "levels": {
+        "starter": "Long ago, traders came to Tallinn. They sold furs and salt!",
+        "early": "Long ago, Tallinn was a busy trading town. Merchants bought and sold furs, salt, grain, and wax!",
+        "growing": "In the Middle Ages, Tallinn was a busy trading town. Merchants from across the Baltic Sea bought and sold furs, salt, grain, and wax. Their tall old warehouses still line the streets."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "An old legend says Tallinn must never be finished, because a spirit from Lake Ulemiste asks each year if the city is done, and if anyone ever says yes, he will flood it, so people always answer no!",
+      "levels": {
+        "starter": "A spirit asks if Tallinn is done. People always say no!",
+        "early": "A legend says Tallinn must never be finished! Each year, a lake spirit asks if it is done. People always answer no!",
+        "growing": "A legend says Tallinn must never be finished. A spirit from Lake Ulemiste asks every year if it is done. If anyone says yes, he floods it, so people always say no!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 450,000 people live in Tallinn, which is about one out of every three people in the whole country of Estonia.",
+      "levels": {
+        "starter": "Lots of people live in Tallinn. About one in three Estonians lives there!",
+        "early": "About 450,000 people live in Tallinn. That is about one in three people in Estonia!",
+        "growing": "Tallinn is home to about 450,000 people. That is about one out of every three people in the whole country of Estonia."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Tallinn speak Estonian, a language that is related to Finnish and uses lots of vowels, including a word for the edge of the ice that has four letter a's in a row.",
+      "levels": {
+        "starter": "People in Tallinn speak Estonian. One word has four a's together!",
+        "early": "People in Tallinn speak Estonian. It is related to Finnish. One word has four a's in a row!",
+        "growing": "People in Tallinn speak Estonian, a language related to Finnish that uses lots of vowels. Its word for the edge of the ice has four letter a's in a row!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every five years, Tallinn hosts a giant song festival where choirs from all over Estonia join into one chorus of tens of thousands of singers on a huge open-air stage.",
+      "levels": {
+        "starter": "Tallinn has a giant song festival! Lots and lots of people sing.",
+        "early": "Every five years, Tallinn has a giant song festival. Tens of thousands of people sing as one!",
+        "growing": "Every five years, Tallinn hosts a giant song festival. Choirs from all over Estonia join into one chorus of tens of thousands of singers. They sing on a huge open-air stage!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Estonians in Tallinn love the sauna, sitting in a hot wooden room and then cooling off in the snow or the sea, and many also spend weekends picking wild blueberries and mushrooms in the forest.",
+      "levels": {
+        "starter": "People in Tallinn love the sauna. Then they cool off in the snow!",
+        "early": "People in Tallinn love the sauna, a hot wooden room. Then they cool off in the snow or the sea!",
+        "growing": "Estonians in Tallinn love the sauna. They sit in a hot wooden room, then cool off in snow or the sea. On weekends, many pick wild blueberries and mushrooms."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Dark, dense black rye bread is on nearly every table in Tallinn, and many Estonians say a meal is not complete without it.",
+      "levels": {
+        "starter": "Tallinn loves dark rye bread! Many say a meal needs it.",
+        "early": "Black rye bread is on nearly every table in Tallinn. Many say a meal is not complete without it!",
+        "growing": "In Tallinn, dark and dense black rye bread shows up on nearly every table. Many Estonians feel that no meal is complete without it!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Tallinn claims to be one of the places where marzipan was invented, and shops in the Old Town still shape the sweet almond paste into colorful animals, fruits and flowers.",
+      "levels": {
+        "starter": "Tallinn makes marzipan, a sweet treat. Shops shape it into animals!",
+        "early": "Tallinn says marzipan may have begun there. Old Town shops shape it into colorful animals!",
+        "growing": "Tallinn claims to be one of the places where marzipan was invented. Old Town shops still shape the sweet almond paste into animals, fruits, and flowers."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite snack for kids in Tallinn is kohuke, a little bar of sweet cheese curd covered in chocolate, found in the cooler at every grocery store.",
+      "levels": {
+        "starter": "Kids in Tallinn love kohuke. It is sweet cheese in chocolate!",
+        "early": "Kohuke is a favorite snack for kids in Tallinn. It is sweet cheese curd covered in chocolate!",
+        "growing": "A favorite snack for kids in Tallinn is kohuke. It is a little bar of sweet cheese curd covered in chocolate. Every grocery store has it in the cooler!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Tallinn do not belong to any religion, but the city treasures its old Lutheran churches and the Orthodox cathedral on the hill with its shining black onion domes.",
+      "levels": {
+        "starter": "Tallinn has old churches. One has black onion domes!",
+        "early": "Many people in Tallinn do not belong to a religion. But the city loves its old churches!",
+        "growing": "Many people in Tallinn do not belong to any religion. But the city treasures its old Lutheran churches and the Orthodox cathedral on the hill. The cathedral has shining black onion domes!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Estonia's parliament meets in Tallinn in a pink castle on Toompea Hill, and every morning at sunrise the blue, black and white flag of Estonia is raised on the castle's Tall Hermann tower.",
+      "levels": {
+        "starter": "Estonia's leaders meet in a pink castle! A flag goes up each morning.",
+        "early": "Estonia's parliament meets in a pink castle in Tallinn. Every sunrise, a flag goes up its tower!",
+        "growing": "Estonia's parliament meets in Tallinn in a pink castle on Toompea Hill. Every sunrise, Estonia's blue, black, and white flag is raised on the Tall Hermann tower."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Tallinn is one of the most digital cities in the world, where people vote, sign papers and even start businesses online, and the video-calling program Skype was created by engineers here.",
+      "levels": {
+        "starter": "People in Tallinn do lots online. Skype was made there!",
+        "early": "In Tallinn, people can vote and start businesses online! Skype was created there too.",
+        "growing": "Tallinn is one of the most digital cities in the world. People vote, sign papers, and even start businesses online. Engineers there created the video-calling program Skype!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Residents of Tallinn ride the city's buses, trams and trolleybuses for free, which was a first for a capital city in Europe.",
+      "levels": {
+        "starter": "Buses are free for people in Tallinn! Trams are free too.",
+        "early": "Tallinn residents ride buses and trams for free! Tallinn was the first capital in Europe to do this.",
+        "growing": "Residents of Tallinn ride the city's buses, trams, and trolleybuses for free. It was the first capital city in Europe to do this!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Tallinn Zoo is famous for having one of the largest collections of wild mountain goats and sheep in the world, and it also keeps polar bears that love the cold northern winters.",
+      "levels": {
+        "starter": "Tallinn's zoo has lots of wild goats! It has polar bears too.",
+        "early": "Tallinn's zoo has lots of wild mountain goats and sheep. It also has polar bears that love the cold!",
+        "growing": "The Tallinn Zoo is famous for its wild mountain goats and sheep. Its collection is one of the largest in the world! It also keeps polar bears that love the cold winters."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Estonians invented a wild sport called kiiking, where a person stands on a giant swing with steel arms and pumps harder and harder until they swing all the way over the top!",
+      "levels": {
+        "starter": "Kiiking is a big swing game. You swing all the way over!",
+        "early": "Estonians invented a sport called kiiking. A giant swing goes all the way over the top!",
+        "growing": "Estonians invented a wild sport called kiiking. A person stands on a giant swing with steel arms. They pump harder and harder until they swing all the way over the top!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Each December, Tallinn's Town Hall Square turns into a Christmas market with a tall tree, wooden stalls, hot drinks and gingerbread, and the city says it put up one of Europe's very first public Christmas trees in 1441.",
+      "levels": {
+        "starter": "Tallinn has a Christmas market in December. It has gingerbread!",
+        "early": "Tallinn has a Christmas market each December. It has a tall tree, hot drinks, and gingerbread!",
+        "growing": "Each December, Tallinn's Town Hall Square becomes a Christmas market with gingerbread and hot drinks. The city says it put up one of Europe's first public Christmas trees in 1441!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "The legend of Old Thomas says he was a poor boy who won the town's archery contest, so he was made a guard of Tallinn, and his likeness has watched over the city from the Town Hall spire ever since.",
+      "levels": {
+        "starter": "Old Thomas is a legend in Tallinn. He won an archery contest!",
+        "early": "A legend says Old Thomas was a poor boy. He won an archery contest and became a town guard!",
+        "growing": "In the legend, Old Thomas was a poor boy who won an archery contest. He was made a guard of Tallinn. His likeness has watched from the Town Hall spire ever since!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Estonia's most famous composer, Arvo Part, lived in Tallinn, and his slow, bell-like music is played by orchestras all over the world.",
+      "levels": {
+        "starter": "Arvo Part made slow, bell-like music. He lived in Tallinn!",
+        "early": "Arvo Part is Estonia's most famous composer. He lived in Tallinn! His music sounds like slow bells.",
+        "growing": "Arvo Part, Estonia's most famous composer, lived in Tallinn. His slow, bell-like music is played by orchestras all over the world."
+      }
+    }
   ]
 }

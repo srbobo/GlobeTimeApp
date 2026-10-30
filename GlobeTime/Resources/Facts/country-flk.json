@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-south-america",
   "facts": [
-    { "topic": "geography", "text": "The Falkland Islands sit in the cold South Atlantic Ocean, about 300 miles east of the southern tip of South America." },
-    { "topic": "geography", "text": "There are two big islands, East Falkland and West Falkland, plus hundreds of smaller ones, many with no people on them at all." },
-    { "topic": "geography", "text": "The Falklands are very windy, and almost no trees grow there naturally, so the land is covered in grass, bushes, and rocks." },
-    { "topic": "geography", "text": "Some hillsides in the Falklands have stone runs, which are rivers made of boulders that look like they are flowing slowly downhill." },
-    { "topic": "landmarks", "text": "In Stanley, the capital, there is an arch made from the giant jawbones of two blue whales standing in front of the cathedral." },
-    { "topic": "landmarks", "text": "Christ Church Cathedral in Stanley is the southernmost Anglican cathedral in the whole world." },
-    { "topic": "landmarks", "text": "The houses in Stanley have bright red, green, and blue roofs that make the little town look cheerful even on gray, windy days." },
-    { "topic": "landmarks", "text": "Gypsy Cove, a short walk from Stanley, is a sandy beach where you can watch penguins waddle in and out of the waves." },
-    { "topic": "food", "text": "Islanders love a snack break called smoko, when everyone stops work for tea, cake, and biscuits." },
-    { "topic": "food", "text": "A small red berry called diddle-dee grows wild across the islands, and people pick it to make jam and jelly." },
-    { "topic": "food", "text": "With so many sheep on the islands, lamb and mutton are favorite foods, and fish and chips is popular too." },
-    { "topic": "language", "text": "People in the Falklands speak English, and they call the open countryside outside town the camp, from a Spanish word for field." },
-    { "topic": "language", "text": "Falkland Islanders sometimes call themselves Kelpers, after the long ribbons of kelp seaweed that float along their shores." },
-    { "topic": "culture", "text": "Life in the Falklands feels a lot like a small British village, with cozy pubs, afternoon tea, and gardens behind the houses." },
-    { "topic": "culture", "text": "Sheep farming has been a way of life for more than 150 years, and families on far-away farms travel to town by small plane." },
-    { "topic": "religion", "text": "Most people in the Falklands are Christian, and the stone cathedral in Stanley has been the heart of the community for more than 100 years." },
-    { "topic": "population", "text": "Only about 3,500 people live in the Falkland Islands, and most of them live in the capital town of Stanley." },
-    { "topic": "population", "text": "There are far more penguins than people in the Falklands, with about a million penguins living along the shores!" },
-    { "topic": "history", "text": "The scientist Charles Darwin visited the Falkland Islands long ago on his famous voyage aboard a ship called the Beagle." },
-    { "topic": "history", "text": "Long ago, sailing ships stopped at Stanley to make repairs after rough trips around the stormy tip of South America." },
-    { "topic": "animals", "text": "Five kinds of penguins live in the Falklands, including king penguins and rockhoppers that bounce up cliffs with their feet together." },
-    { "topic": "animals", "text": "Giant elephant seals and sea lions rest on Falkland beaches, and the male elephant seals can weigh as much as a pickup truck." },
-    { "topic": "animals", "text": "A bold bird called the striated caracara lives here. Islanders call it the Johnny Rook, and it loves to steal hats and shiny things." },
-    { "topic": "animals", "text": "Most of the world's black-browed albatrosses nest in the Falklands, and their wings stretch wider than a grown-up is tall." },
-    { "topic": "government", "text": "The Falkland Islands are a British territory, but the islanders choose their own local leaders to run their towns and farms." }
+    {
+      "topic": "geography",
+      "text": "The Falkland Islands sit in the cold South Atlantic Ocean, about 300 miles east of the southern tip of South America.",
+      "levels": {
+        "starter": "The Falklands are in a cold ocean. They are east of South America!",
+        "early": "The Falkland Islands sit in the cold South Atlantic Ocean. They are about 300 miles from South America!",
+        "growing": "The Falkland Islands sit in the cold South Atlantic Ocean. They are about 300 miles east of the southern tip of South America."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "There are two big islands, East Falkland and West Falkland, plus hundreds of smaller ones, many with no people on them at all.",
+      "levels": {
+        "starter": "There are two big islands. There are lots of small ones too!",
+        "early": "The Falklands have two big islands. There are hundreds of small ones too! Many have no people at all.",
+        "growing": "There are two big islands, East Falkland and West Falkland. There are also hundreds of smaller ones, and many have no people on them!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Falklands are very windy, and almost no trees grow there naturally, so the land is covered in grass, bushes, and rocks.",
+      "levels": {
+        "starter": "The Falklands are very windy. Almost no trees grow!",
+        "early": "The Falklands are very windy. Almost no trees grow there on their own! Grass, bushes, and rocks cover the land.",
+        "growing": "The Falklands are very windy, and almost no trees grow there naturally. Instead, the land is covered in grass, bushes, and rocks."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Some hillsides in the Falklands have stone runs, which are rivers made of boulders that look like they are flowing slowly downhill.",
+      "levels": {
+        "starter": "Some hills have rivers of rocks! They look like they flow.",
+        "early": "Some hills in the Falklands have stone runs. They are rivers made of big rocks!",
+        "growing": "Some hillsides in the Falklands have stone runs. These are rivers of boulders that look like they are slowly flowing downhill!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In Stanley, the capital, there is an arch made from the giant jawbones of two blue whales standing in front of the cathedral.",
+      "levels": {
+        "starter": "Stanley has a big arch. It is made of whale bones!",
+        "early": "Stanley has a giant arch. It is made from two blue whales' jawbones!",
+        "growing": "In Stanley, the capital, an arch stands in front of the cathedral. It is made from the giant jawbones of two blue whales!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Christ Church Cathedral in Stanley is the southernmost Anglican cathedral in the whole world.",
+      "levels": {
+        "starter": "Christ Church is in Stanley. No Anglican cathedral is farther south!",
+        "early": "Christ Church Cathedral is in Stanley. It is the southernmost Anglican cathedral in the world!",
+        "growing": "Christ Church Cathedral stands in Stanley. In the whole world, no Anglican cathedral is farther south!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The houses in Stanley have bright red, green, and blue roofs that make the little town look cheerful even on gray, windy days.",
+      "levels": {
+        "starter": "Stanley has bright roofs. Some are red. Some are blue!",
+        "early": "The houses in Stanley have red, green, and blue roofs. They look cheerful on gray days!",
+        "growing": "Houses in Stanley have bright red, green, and blue roofs. They make the little town look cheerful, even on gray, windy days."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Gypsy Cove, a short walk from Stanley, is a sandy beach where you can watch penguins waddle in and out of the waves.",
+      "levels": {
+        "starter": "Gypsy Cove has penguins! They waddle in the waves.",
+        "early": "Gypsy Cove is a sandy beach near Stanley. You can watch penguins waddle in the waves!",
+        "growing": "Gypsy Cove is a sandy beach a short walk from Stanley. There, you can watch penguins waddle in and out of the waves!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Islanders love a snack break called smoko, when everyone stops work for tea, cake, and biscuits.",
+      "levels": {
+        "starter": "Smoko is a snack break. Everyone has tea and cake!",
+        "early": "Islanders love a snack break called smoko. Everyone stops work for tea, cake, and biscuits!",
+        "growing": "Islanders love a snack break called smoko. When it is time, everyone stops work for tea, cake, and biscuits."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A small red berry called diddle-dee grows wild across the islands, and people pick it to make jam and jelly.",
+      "levels": {
+        "starter": "Diddle-dee is a small red berry. People make jam from it!",
+        "early": "A small red berry called diddle-dee grows wild there. People pick it to make jam!",
+        "growing": "A small red berry called diddle-dee grows wild across the islands. People pick it to make jam and jelly."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "With so many sheep on the islands, lamb and mutton are favorite foods, and fish and chips is popular too.",
+      "levels": {
+        "starter": "There are lots of sheep. People like to eat lamb!",
+        "early": "There are so many sheep on the islands! Lamb is a favorite food. Fish and chips is popular too!",
+        "growing": "With so many sheep on the islands, lamb and mutton are favorite foods. Fish and chips is popular too!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in the Falklands speak English, and they call the open countryside outside town the camp, from a Spanish word for field.",
+      "levels": {
+        "starter": "People in the Falklands speak English. Out of town is called the camp!",
+        "early": "People in the Falklands speak English. They call the land outside town the camp!",
+        "growing": "People in the Falklands speak English. They call the open countryside outside town the camp, from a Spanish word for field."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Falkland Islanders sometimes call themselves Kelpers, after the long ribbons of kelp seaweed that float along their shores.",
+      "levels": {
+        "starter": "Kelp floats by the islands. People there are sometimes called Kelpers!",
+        "early": "Falkland Islanders sometimes call themselves Kelpers. The name comes from kelp seaweed by their shores!",
+        "growing": "Falkland Islanders sometimes call themselves Kelpers. The name comes from the long ribbons of kelp seaweed floating along their shores."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Life in the Falklands feels a lot like a small British village, with cozy pubs, afternoon tea, and gardens behind the houses.",
+      "levels": {
+        "starter": "The Falklands feel like a British village. People have tea!",
+        "early": "Life in the Falklands feels like a small British village. There is afternoon tea and gardens!",
+        "growing": "Life in the Falklands feels a lot like a small British village. There are cozy pubs, afternoon tea, and gardens behind the houses."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Sheep farming has been a way of life for more than 150 years, and families on far-away farms travel to town by small plane.",
+      "levels": {
+        "starter": "Families farm sheep there. Some fly to town in small planes!",
+        "early": "People have farmed sheep there for over 150 years. Families on far-away farms fly to town in small planes!",
+        "growing": "Sheep farming has been a way of life there for more than 150 years. Families on far-away farms travel to town by small plane."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in the Falklands are Christian, and the stone cathedral in Stanley has been the heart of the community for more than 100 years.",
+      "levels": {
+        "starter": "Most people there are Christian. Stanley has a stone church!",
+        "early": "Most Falkland Islanders are Christian. Stanley has a stone cathedral. For over 100 years, it has been the town's heart!",
+        "growing": "Most people in the Falklands are Christian. For over 100 years, Stanley's stone cathedral has been the heart of the community."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Only about 3,500 people live in the Falkland Islands, and most of them live in the capital town of Stanley.",
+      "levels": {
+        "starter": "Not many people live in the Falklands. Most live in Stanley!",
+        "early": "Only about 3,500 people live in the Falkland Islands. Most of them live in Stanley!",
+        "growing": "Only about 3,500 people live in the Falkland Islands. Most of them live in Stanley, the capital town."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "There are far more penguins than people in the Falklands, with about a million penguins living along the shores!",
+      "levels": {
+        "starter": "The Falklands have more penguins than people!",
+        "early": "There are far more penguins than people in the Falklands. About a million penguins live there!",
+        "growing": "There are far more penguins than people in the Falklands! About a million penguins live along the shores."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The scientist Charles Darwin visited the Falkland Islands long ago on his famous voyage aboard a ship called the Beagle.",
+      "levels": {
+        "starter": "A famous scientist came to the Falklands. He came on a ship!",
+        "early": "Charles Darwin visited the Falkland Islands long ago. He came on a ship called the Beagle!",
+        "growing": "Long ago, the scientist Charles Darwin visited the Falkland Islands. He came on his famous voyage aboard a ship called the Beagle."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, sailing ships stopped at Stanley to make repairs after rough trips around the stormy tip of South America.",
+      "levels": {
+        "starter": "Long ago, ships stopped at Stanley. They got fixed there!",
+        "early": "Long ago, sailing ships stopped at Stanley for repairs. The trip around South America was rough!",
+        "growing": "Long ago, sailing ships stopped at Stanley to make repairs. They had made rough trips around the stormy tip of South America."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Five kinds of penguins live in the Falklands, including king penguins and rockhoppers that bounce up cliffs with their feet together.",
+      "levels": {
+        "starter": "The Falklands have five kinds of penguins! Some hop up cliffs.",
+        "early": "Five kinds of penguins live in the Falklands. Rockhoppers bounce up cliffs with their feet together!",
+        "growing": "Five kinds of penguins live in the Falklands, including king penguins. Rockhoppers bounce up cliffs with their feet together!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Giant elephant seals and sea lions rest on Falkland beaches, and the male elephant seals can weigh as much as a pickup truck.",
+      "levels": {
+        "starter": "Big seals rest on the beaches. Some weigh as much as a pickup!",
+        "early": "Elephant seals and sea lions rest on Falkland beaches. Males can weigh as much as a pickup truck!",
+        "growing": "Giant elephant seals and sea lions rest on Falkland beaches. The male elephant seals can weigh as much as a pickup truck!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "A bold bird called the striated caracara lives here. Islanders call it the Johnny Rook, and it loves to steal hats and shiny things.",
+      "levels": {
+        "starter": "The Johnny Rook is a bold bird. It steals hats!",
+        "early": "A bold bird called the Johnny Rook lives here. It loves to steal hats and shiny things!",
+        "growing": "A bold bird called the striated caracara lives here. Islanders call it the Johnny Rook. It loves to steal hats and shiny things!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Most of the world's black-browed albatrosses nest in the Falklands, and their wings stretch wider than a grown-up is tall.",
+      "levels": {
+        "starter": "Lots of albatrosses nest in the Falklands. Their wings are very wide!",
+        "early": "Most of the world's black-browed albatrosses nest in the Falklands! Their wings are wider than a grown-up is tall.",
+        "growing": "Most of the world's black-browed albatrosses nest in the Falklands. Their wings stretch wider than a grown-up is tall!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The Falkland Islands are a British territory, but the islanders choose their own local leaders to run their towns and farms.",
+      "levels": {
+        "starter": "The Falklands are British. People pick their own town leaders!",
+        "early": "The Falkland Islands are a British territory. The islanders choose their own local leaders!",
+        "growing": "The Falkland Islands are a British territory. Still, the islanders choose their own local leaders to run their towns and farms."
+      }
+    }
   ]
 }

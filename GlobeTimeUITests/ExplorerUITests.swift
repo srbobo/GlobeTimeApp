@@ -80,6 +80,43 @@ final class ExplorerUITests: GlobeTimeUITestCase {
         XCTAssertTrue(panel("ready").waitForExistence(timeout: 5))
     }
 
+    func testReadingLevelStepsEasierAndHarderOnTheFactCard() {
+        // Kansas facts ship with all four reading levels.
+        launchAsExplorer("Leo:boy:early", center: (latitude: 38.5, longitude: -98.0))
+        landAndChoose("state")
+        let level = element("fact.readingLevel")
+        let text = app.staticTexts["fact.text"]
+        XCTAssertEqual(level.label, "Reading level 2 of 4, Early Reader")
+        let earlyText = text.label
+
+        app.buttons["fact.easier"].tap()
+        XCTAssertEqual(level.label, "Reading level 1 of 4, Starter")
+        XCTAssertNotEqual(text.label, earlyText, "the same fact in easier words")
+        XCTAssertFalse(app.buttons["fact.easier"].isEnabled, "Starter is the easiest")
+
+        for _ in 0..<3 { app.buttons["fact.harder"].tap() }
+        XCTAssertEqual(level.label, "Reading level 4 of 4, Storyteller")
+        XCTAssertFalse(app.buttons["fact.harder"].isEnabled, "Storyteller is the hardest")
+        XCTAssertNotEqual(text.label, earlyText, "back to the original read-aloud text")
+    }
+
+    func testNewExplorerPicksAReadingLevel() {
+        app.launch()
+        XCTAssertTrue(app.staticTexts["editor.title"].waitForExistence(timeout: 20))
+        app.buttons["editor.avatar.girl"].tap()
+        let name = app.textFields["editor.name"]
+        name.tap()
+        name.typeText("Ava")
+        let starter = app.buttons["editor.level.starter"]
+        for _ in 0..<4 where !starter.isHittable { app.swipeUp() }
+        starter.tap()
+        XCTAssertTrue(starter.isSelected)
+        XCTAssertFalse(app.buttons["editor.level.storyteller"].isSelected)
+        for _ in 0..<4 where !app.buttons["editor.save"].isHittable { app.swipeUp() }
+        app.buttons["editor.save"].tap()
+        XCTAssertTrue(panel("ready").waitForExistence(timeout: 20))
+    }
+
     func testDailyStreakGrowsAndShowsInTheExplorerLog() {
         launchAsExplorer(extraArguments: ["-pastStreakDays", "2"])
         XCTAssertTrue(element("explorer.chip").label.contains("2 day streak"))

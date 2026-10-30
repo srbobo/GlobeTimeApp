@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-chl",
   "facts": [
-    { "topic": "geography", "text": "Santiago is the capital of Chile, and it sits in a wide valley with the snowcapped Andes Mountains rising like a giant wall along its eastern edge." },
-    { "topic": "geography", "text": "From Santiago you can ski in the Andes in the morning and reach the Pacific Ocean beaches, about 60 miles away, in time for an afternoon swim." },
-    { "topic": "geography", "text": "Because Santiago is in the Southern Hemisphere, its seasons are flipped, so Christmas comes in the middle of hot summer and July is the snowy ski season." },
-    { "topic": "geography", "text": "The Mapocho River rushes down from the Andes and flows right through the middle of Santiago, carrying melted snow from the mountains." },
-    { "topic": "landmarks", "text": "On top of San Cristobal Hill in Santiago stands a tall white statue of the Virgin Mary, and you can ride an old funicular railway or a cable car up to see her." },
-    { "topic": "landmarks", "text": "Santa Lucia Hill in the middle of Santiago is a rocky park with castle walls, fountains and stairways, and it is the very spot where the city was founded." },
-    { "topic": "landmarks", "text": "The Gran Torre Santiago is one of the tallest buildings in South America, about 980 feet high, with a lookout at the top where the Andes seem close enough to touch." },
-    { "topic": "landmarks", "text": "The president of Chile works in La Moneda, a grand white palace in Santiago that was first built to make coins, and guards in uniform change shifts there with music." },
-    { "topic": "culture", "text": "Chile's national dance is the cueca, and in Santiago couples dance it while waving white handkerchiefs over their heads like fluttering birds." },
-    { "topic": "culture", "text": "The poet Pablo Neruda built a quirky house in Santiago called La Chascona with narrow passages and round windows so that it would feel like a ship." },
-    { "topic": "culture", "text": "Santiago's Metropolitan Park, which covers San Cristobal Hill, is one of the biggest city parks in the world, with a zoo, swimming pools and botanical gardens." },
-    { "topic": "food", "text": "A favorite snack in Santiago is the empanada de pino, a baked pastry stuffed with meat, onions, a hard-boiled egg, an olive and a few raisins." },
-    { "topic": "food", "text": "Santiago has its own kind of hot dog called a completo, piled so high with mashed avocado, tomatoes and mayonnaise that you can barely see the sausage." },
-    { "topic": "food", "text": "On hot summer days, street carts in Santiago sell mote con huesillo, a sweet drink with a whole dried peach and chewy wheat kernels floating in it." },
-    { "topic": "food", "text": "When it rains in Santiago, street vendors fry sopaipillas, round discs of pumpkin dough that people eat hot with mustard or sweet syrup." },
-    { "topic": "population", "text": "About 7 million people live in and around Santiago, which is roughly 4 out of every 10 people in the whole country of Chile." },
-    { "topic": "language", "text": "People in Santiago speak Spanish very fast and add the little word po to the end of sentences for emphasis, so yes becomes si po." },
-    { "topic": "religion", "text": "Most people in Santiago are Catholic, and the Metropolitan Cathedral stands on the main square, the Plaza de Armas, where the city has gathered for hundreds of years." },
-    { "topic": "history", "text": "Santiago was founded in 1541 by a Spanish explorer named Pedro de Valdivia, who chose a spot beside a rocky hill where the Picunche people already lived." },
-    { "topic": "history", "text": "Santiago's Central Market has a fancy iron roof that was made in Scotland and shipped around the world to Chile in the 1870s, and it still shelters busy fish stalls." },
-    { "topic": "animals", "text": "In the Andes above Santiago soar Andean condors, enormous black birds with white collars whose wings stretch about 10 feet from tip to tip." },
-    { "topic": "sports", "text": "Soccer rules in Santiago, where big teams like Colo-Colo and Universidad de Chile fill the National Stadium with singing, flag-waving fans." },
-    { "topic": "science", "text": "Chile's clear desert skies hold some of the biggest telescopes on Earth, and many of the astronomers who run them have their offices in Santiago." },
-    { "topic": "government", "text": "Did you know Chile's lawmakers do not meet in Santiago at all? Their congress building is in the port city of Valparaiso, about 70 miles away." },
-    { "topic": "holidays", "text": "Every September, Santiago celebrates Chile's independence with big party tents called fondas, where families eat empanadas, dance the cueca and fly colorful kites." }
+    {
+      "topic": "geography",
+      "text": "Santiago is the capital of Chile, and it sits in a wide valley with the snowcapped Andes Mountains rising like a giant wall along its eastern edge.",
+      "levels": {
+        "starter": "Santiago is the capital of Chile. Snowy mountains rise like a wall!",
+        "early": "Santiago is the capital of Chile. The snowy Andes stand like a wall beside it!",
+        "growing": "Santiago is the capital of Chile. It sits in a wide valley. The snowcapped Andes Mountains rise like a giant wall along its eastern edge!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "From Santiago you can ski in the Andes in the morning and reach the Pacific Ocean beaches, about 60 miles away, in time for an afternoon swim.",
+      "levels": {
+        "starter": "From Santiago, ski in the morning! Then swim in the sea.",
+        "early": "From Santiago, you can ski in the morning. Then you can swim in the ocean that afternoon!",
+        "growing": "From Santiago, you can ski in the Andes in the morning. The Pacific Ocean beaches are about 60 miles away. You can reach them in time for an afternoon swim!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Because Santiago is in the Southern Hemisphere, its seasons are flipped, so Christmas comes in the middle of hot summer and July is the snowy ski season.",
+      "levels": {
+        "starter": "In Santiago, Christmas is in summer! July is time to ski.",
+        "early": "Santiago's seasons are flipped. Christmas comes in hot summer, and July is snowy!",
+        "growing": "Santiago is in the Southern Hemisphere, so its seasons are flipped. Christmas comes in the middle of hot summer. July is the snowy ski season!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Mapocho River rushes down from the Andes and flows right through the middle of Santiago, carrying melted snow from the mountains.",
+      "levels": {
+        "starter": "A river runs through Santiago. It carries melted snow!",
+        "early": "The Mapocho River rushes down from the mountains. It flows right through the middle of Santiago!",
+        "growing": "The Mapocho River rushes down from the Andes. It flows right through the middle of Santiago, carrying melted snow from the mountains."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "On top of San Cristobal Hill in Santiago stands a tall white statue of the Virgin Mary, and you can ride an old funicular railway or a cable car up to see her.",
+      "levels": {
+        "starter": "Mary's white statue stands on a hill! A cable car goes up to her.",
+        "early": "A tall statue of Mary stands on San Cristobal Hill. You can ride a cable car up to see her!",
+        "growing": "In Santiago, a tall white statue of the Virgin Mary stands on San Cristobal Hill. To see her, ride an old funicular railway or a cable car up the hill!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Santa Lucia Hill in the middle of Santiago is a rocky park with castle walls, fountains and stairways, and it is the very spot where the city was founded.",
+      "levels": {
+        "starter": "Santa Lucia Hill is a rocky park. Santiago began right there!",
+        "early": "Santa Lucia Hill is a rocky park with castle walls. It is where Santiago was founded!",
+        "growing": "In the middle of Santiago, Santa Lucia Hill is a rocky park. It has castle walls, fountains, and stairways. It is the very spot where the city was founded!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Gran Torre Santiago is one of the tallest buildings in South America, about 980 feet high, with a lookout at the top where the Andes seem close enough to touch.",
+      "levels": {
+        "starter": "Gran Torre Santiago is very tall! The mountains look so close.",
+        "early": "Gran Torre Santiago is about 980 feet high! It is one of South America's tallest buildings.",
+        "growing": "At about 980 feet high, Gran Torre Santiago is one of South America's tallest buildings. From its lookout at the top, the Andes seem close enough to touch!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The president of Chile works in La Moneda, a grand white palace in Santiago that was first built to make coins, and guards in uniform change shifts there with music.",
+      "levels": {
+        "starter": "Chile's president works in a white palace. It once made coins!",
+        "early": "Chile's president works in La Moneda, a grand white palace. It was first built to make coins!",
+        "growing": "The president of Chile works in La Moneda, a grand white palace in Santiago. It was first built to make coins. Guards in uniform change shifts there with music!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Chile's national dance is the cueca, and in Santiago couples dance it while waving white handkerchiefs over their heads like fluttering birds.",
+      "levels": {
+        "starter": "The cueca is Chile's dance. People wave white hankies!",
+        "early": "The cueca is Chile's national dance. Couples wave white handkerchiefs over their heads!",
+        "growing": "Chile's national dance is the cueca. In Santiago, couples dance it while waving white handkerchiefs over their heads. They flutter like birds!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The poet Pablo Neruda built a quirky house in Santiago called La Chascona with narrow passages and round windows so that it would feel like a ship.",
+      "levels": {
+        "starter": "A poet built a house in Santiago. It feels like a ship!",
+        "early": "The poet Pablo Neruda built a quirky house in Santiago. It has round windows, like a ship!",
+        "growing": "The poet Pablo Neruda built a quirky house in Santiago called La Chascona. It has narrow passages and round windows, so it feels like a ship!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Santiago's Metropolitan Park, which covers San Cristobal Hill, is one of the biggest city parks in the world, with a zoo, swimming pools and botanical gardens.",
+      "levels": {
+        "starter": "Santiago has a huge park! It has a zoo and pools.",
+        "early": "Santiago's Metropolitan Park covers San Cristobal Hill. Few city parks in the world are bigger! It has a zoo and pools.",
+        "growing": "Santiago's Metropolitan Park covers San Cristobal Hill. It is one of the biggest city parks in the world. It has a zoo, swimming pools, and botanical gardens!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite snack in Santiago is the empanada de pino, a baked pastry stuffed with meat, onions, a hard-boiled egg, an olive and a few raisins.",
+      "levels": {
+        "starter": "An empanada is a baked pastry. It is filled with meat!",
+        "early": "A favorite snack in Santiago is the empanada. It is a pastry stuffed with meat and egg!",
+        "growing": "A favorite snack in Santiago is the empanada de pino. It is a baked pastry. Inside are meat, onions, a hard-boiled egg, an olive, and a few raisins!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Santiago has its own kind of hot dog called a completo, piled so high with mashed avocado, tomatoes and mayonnaise that you can barely see the sausage.",
+      "levels": {
+        "starter": "Santiago has a big hot dog! You can barely see the sausage.",
+        "early": "Santiago has a hot dog called a completo. It is piled high with avocado, tomatoes, and mayo!",
+        "growing": "Santiago has its own kind of hot dog called a completo. It is piled high with mashed avocado, tomatoes, and mayonnaise. You can barely see the sausage!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "On hot summer days, street carts in Santiago sell mote con huesillo, a sweet drink with a whole dried peach and chewy wheat kernels floating in it.",
+      "levels": {
+        "starter": "Carts sell a sweet peach drink! A whole dried peach floats in it.",
+        "early": "On hot days, carts in Santiago sell a sweet drink. It has a dried peach and wheat floating in it!",
+        "growing": "On hot summer days, street carts in Santiago sell mote con huesillo. This sweet drink has a whole dried peach floating in it, plus chewy wheat kernels!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "When it rains in Santiago, street vendors fry sopaipillas, round discs of pumpkin dough that people eat hot with mustard or sweet syrup.",
+      "levels": {
+        "starter": "When it rains, cooks fry pumpkin dough. People eat it hot!",
+        "early": "When it rains in Santiago, vendors fry sopaipillas. They are round discs of pumpkin dough!",
+        "growing": "When it rains in Santiago, street vendors fry sopaipillas. These are round discs of pumpkin dough. People eat them hot with mustard or sweet syrup!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 7 million people live in and around Santiago, which is roughly 4 out of every 10 people in the whole country of Chile.",
+      "levels": {
+        "starter": "Lots of people live in Santiago! About four in ten Chileans live there.",
+        "early": "About 7 million people live in and around Santiago. That is about 4 out of 10 people in Chile!",
+        "growing": "About 7 million people live in and around Santiago. That is roughly 4 out of every 10 people in the whole country of Chile!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Santiago speak Spanish very fast and add the little word po to the end of sentences for emphasis, so yes becomes si po.",
+      "levels": {
+        "starter": "People in Santiago talk fast! Yes is si po.",
+        "early": "People in Santiago speak Spanish very fast. They often add po, so yes becomes si po!",
+        "growing": "People in Santiago speak Spanish very fast. For emphasis, they put the little word po at the end of sentences. So yes becomes si po!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Santiago are Catholic, and the Metropolitan Cathedral stands on the main square, the Plaza de Armas, where the city has gathered for hundreds of years.",
+      "levels": {
+        "starter": "Most people in Santiago are Catholic. The main square has a big church!",
+        "early": "Most people in Santiago are Catholic. A big cathedral stands on the main square!",
+        "growing": "Most people in Santiago are Catholic. The Metropolitan Cathedral stands on the main square, the Plaza de Armas. People in the city have gathered there for hundreds of years!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Santiago was founded in 1541 by a Spanish explorer named Pedro de Valdivia, who chose a spot beside a rocky hill where the Picunche people already lived.",
+      "levels": {
+        "starter": "A Spanish explorer started Santiago. The Picunche people already lived there!",
+        "early": "Santiago was founded in 1541 by a Spanish explorer. The Picunche people already lived there!",
+        "growing": "Santiago was founded in 1541 by Pedro de Valdivia, a Spanish explorer. He chose a spot beside a rocky hill where the Picunche people already lived."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Santiago's Central Market has a fancy iron roof that was made in Scotland and shipped around the world to Chile in the 1870s, and it still shelters busy fish stalls.",
+      "levels": {
+        "starter": "The market roof came from Scotland! Fish are sold under it.",
+        "early": "Santiago's Central Market has a fancy iron roof. It was made in Scotland and shipped to Chile!",
+        "growing": "Santiago's Central Market has a fancy iron roof that was made in Scotland. It was shipped around the world to Chile in the 1870s. It still shelters busy fish stalls!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In the Andes above Santiago soar Andean condors, enormous black birds with white collars whose wings stretch about 10 feet from tip to tip.",
+      "levels": {
+        "starter": "Huge condors fly over the Andes! Their wings are so wide.",
+        "early": "Andean condors soar in the mountains above Santiago. Their wings stretch about 10 feet!",
+        "growing": "Andean condors soar in the Andes above Santiago. These enormous black birds have white collars. Their wings stretch about 10 feet from tip to tip!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer rules in Santiago, where big teams like Colo-Colo and Universidad de Chile fill the National Stadium with singing, flag-waving fans.",
+      "levels": {
+        "starter": "Soccer is huge in Santiago! Fans sing and wave flags.",
+        "early": "Soccer rules in Santiago! Fans fill the National Stadium, singing and waving flags.",
+        "growing": "Soccer rules in Santiago! Big teams like Colo-Colo and Universidad de Chile play in the National Stadium. Singing, flag-waving fans fill the seats!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Chile's clear desert skies hold some of the biggest telescopes on Earth, and many of the astronomers who run them have their offices in Santiago.",
+      "levels": {
+        "starter": "Chile has some of the biggest telescopes! Star experts work in Santiago.",
+        "early": "Chile has some of the biggest telescopes on Earth. Many of the astronomers have offices in Santiago!",
+        "growing": "Under Chile's clear desert skies are some of the biggest telescopes on Earth. Many astronomers who run them work from offices in Santiago!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Did you know Chile's lawmakers do not meet in Santiago at all? Their congress building is in the port city of Valparaiso, about 70 miles away.",
+      "levels": {
+        "starter": "Chile's lawmakers do not meet in Santiago! They meet by the sea.",
+        "early": "Chile's lawmakers do not meet in Santiago at all! They meet in Valparaiso, a port city.",
+        "growing": "Surprise! Chile's lawmakers do not meet in Santiago at all. Their congress building is about 70 miles away, in the port city of Valparaiso."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every September, Santiago celebrates Chile's independence with big party tents called fondas, where families eat empanadas, dance the cueca and fly colorful kites.",
+      "levels": {
+        "starter": "In September, Santiago has a big party! Families fly bright kites.",
+        "early": "Every September, Santiago has a big independence party. Families eat empanadas, dance, and fly kites!",
+        "growing": "Every September, Santiago celebrates Chile's independence with big party tents called fondas. Families eat empanadas, dance the cueca, and fly colorful kites there!"
+      }
+    }
   ]
 }

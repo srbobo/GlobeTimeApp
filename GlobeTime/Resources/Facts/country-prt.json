@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-europe",
   "facts": [
-    { "topic": "geography", "text": "Portugal is at the southwestern edge of Europe, with Spain on one side and the Atlantic Ocean on the other." },
-    { "topic": "geography", "text": "Portugal also includes two groups of islands far out in the Atlantic, the Azores and Madeira. Mount Pico in the Azores is Portugal's highest mountain." },
-    { "topic": "geography", "text": "Cabo da Roca, a windy cliff near Lisbon, is the westernmost point of mainland Europe." },
-    { "topic": "geography", "text": "The Douro River flows between steep hillsides covered in grape vines. Long ago, wooden boats carried barrels of wine down the river to the city of Porto." },
-    { "topic": "landmarks", "text": "Lisbon's Belem Tower rises from the edge of the river like a little stone castle. It was built about 500 years ago to guard the harbor." },
-    { "topic": "landmarks", "text": "Lisbon's little yellow trams rattle up and down steep hills through narrow old streets." },
-    { "topic": "landmarks", "text": "Sintra, near Lisbon, has a fairy-tale palace called Pena Palace, painted bright yellow and red and perched on a hilltop above the forest." },
-    { "topic": "landmarks", "text": "The Vasco da Gama Bridge in Lisbon stretches about 7.5 miles across the river, making it one of the longest bridges in Europe." },
-    { "topic": "history", "text": "About 500 years ago, Portuguese sailors like Vasco da Gama sailed around Africa to India, opening a sea route that changed the world." },
-    { "topic": "history", "text": "Ferdinand Magellan, a Portuguese explorer, led the expedition that first sailed all the way around the world." },
-    { "topic": "history", "text": "Portugal is one of the oldest countries in Europe. Its borders have barely changed in nearly 800 years." },
-    { "topic": "culture", "text": "Portuguese buildings are covered in azulejos, painted ceramic tiles, often blue and white, showing ships, saints, and flowers." },
-    { "topic": "food", "text": "Pasteis de nata are little custard tarts with crispy pastry and a browned, caramel top. Bakers in Lisbon have made them for nearly 200 years." },
-    { "topic": "food", "text": "The Portuguese love codfish so much that they say there are 365 ways to cook bacalhau, one for every day of the year." },
-    { "topic": "religion", "text": "Most Portuguese people are Catholic, and the town of Fatima draws millions of pilgrims each year to its huge shrine." },
-    { "topic": "language", "text": "Portuguese is spoken by more than 250 million people around the world, mostly in Brazil, because Portuguese sailors carried their language across the seas." },
-    { "topic": "language", "text": "In Portuguese, hello is ola, and thank you is obrigado if you are a boy and obrigada if you are a girl." },
-    { "topic": "population", "text": "About 10 million people live in Portugal. Lisbon, the capital, is the biggest city, built on seven hills beside a wide river." },
-    { "topic": "animals", "text": "The Iberian lynx, a spotted wild cat with tufted ears, lives in southern Portugal and Spain and is found nowhere else in the world." },
-    { "topic": "science", "text": "Portugal grows about half of all the cork in the world. The cork is harvested by peeling bark from cork oak trees, which grow it right back without being hurt." },
-    { "topic": "sports", "text": "Soccer is the most loved sport in Portugal, and the whole country cheers for the national team in its red and green jerseys." },
-    { "topic": "music", "text": "Fado is Portugal's soulful music, sung with a round Portuguese guitar, often about the sea and longing for home." },
-    { "topic": "holidays", "text": "On the night of Saint Anthony in June, Lisbon's streets fill with music, grilled sardines, paper decorations, and little pots of basil given as gifts." },
-    { "topic": "fun", "text": "Portugal's flag is green and red with a shield and an armillary sphere, an old tool that sailors used to study the stars." },
-    { "topic": "government", "text": "Portugal is a republic with a president and a parliament that meet in Lisbon, the capital city." }
+    {
+      "topic": "geography",
+      "text": "Portugal is at the southwestern edge of Europe, with Spain on one side and the Atlantic Ocean on the other.",
+      "levels": {
+        "starter": "Portugal is at the edge of Europe. The ocean is next to it!",
+        "early": "Portugal is at the southwest edge of Europe. Spain is on one side. The Atlantic Ocean is on the other!",
+        "growing": "Portugal sits at the southwestern edge of Europe. Spain is on one side, and the Atlantic Ocean is on the other."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Portugal also includes two groups of islands far out in the Atlantic, the Azores and Madeira. Mount Pico in the Azores is Portugal's highest mountain.",
+      "levels": {
+        "starter": "Portugal has islands far out at sea! Its tallest mountain is on one.",
+        "early": "Portugal also has islands far out in the Atlantic. Its highest mountain, Mount Pico, is on one!",
+        "growing": "Far out in the Atlantic, Portugal has two groups of islands, the Azores and Madeira. Portugal's highest mountain, Mount Pico, is in the Azores."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Cabo da Roca, a windy cliff near Lisbon, is the westernmost point of mainland Europe.",
+      "levels": {
+        "starter": "Cabo da Roca is a windy cliff! It is mainland Europe's west tip.",
+        "early": "Cabo da Roca is a windy cliff near Lisbon. It is the westernmost point of mainland Europe!",
+        "growing": "Cabo da Roca is a windy cliff near Lisbon. No point on mainland Europe lies farther west!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Douro River flows between steep hillsides covered in grape vines. Long ago, wooden boats carried barrels of wine down the river to the city of Porto.",
+      "levels": {
+        "starter": "The Douro River goes by steep hills. Grape vines grow there!",
+        "early": "The Douro River flows past steep hills of grape vines. Long ago, boats carried wine to Porto!",
+        "growing": "The Douro River flows between steep hillsides covered in grape vines. Long ago, wooden boats carried barrels of wine down the river to Porto."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Lisbon's Belem Tower rises from the edge of the river like a little stone castle. It was built about 500 years ago to guard the harbor.",
+      "levels": {
+        "starter": "Belem Tower looks like a little castle. It is by the river!",
+        "early": "Lisbon's Belem Tower looks like a little stone castle. It was built to guard the harbor!",
+        "growing": "Lisbon's Belem Tower rises from the river's edge like a little stone castle. It was built about 500 years ago to guard the harbor."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Lisbon's little yellow trams rattle up and down steep hills through narrow old streets.",
+      "levels": {
+        "starter": "Lisbon has little yellow trams. They go up steep hills!",
+        "early": "Lisbon's little yellow trams rattle up and down steep hills! They go through narrow old streets.",
+        "growing": "In Lisbon, little yellow trams rattle up and down steep hills. They roll through narrow old streets."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Sintra, near Lisbon, has a fairy-tale palace called Pena Palace, painted bright yellow and red and perched on a hilltop above the forest.",
+      "levels": {
+        "starter": "Pena Palace looks like a fairy tale! It is yellow and red.",
+        "early": "Sintra has a fairy-tale palace called Pena Palace. It is painted bright yellow and red!",
+        "growing": "Sintra, near Lisbon, has a fairy-tale palace called Pena Palace. Painted bright yellow and red, it sits on a hilltop above the forest."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Vasco da Gama Bridge in Lisbon stretches about 7.5 miles across the river, making it one of the longest bridges in Europe.",
+      "levels": {
+        "starter": "A very long bridge is in Lisbon! It goes over a river.",
+        "early": "Lisbon's Vasco da Gama Bridge is about 7.5 miles long! It is one of Europe's longest bridges.",
+        "growing": "The Vasco da Gama Bridge in Lisbon stretches about 7.5 miles across the river. That makes it one of the longest bridges in Europe!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "About 500 years ago, Portuguese sailors like Vasco da Gama sailed around Africa to India, opening a sea route that changed the world.",
+      "levels": {
+        "starter": "Portugal's sailors went to India by sea! They sailed around Africa.",
+        "early": "About 500 years ago, Vasco da Gama sailed to India. His sea route around Africa changed the world!",
+        "growing": "About 500 years ago, Portuguese sailors like Vasco da Gama sailed around Africa to India. This new sea route changed the world!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Ferdinand Magellan, a Portuguese explorer, led the expedition that first sailed all the way around the world.",
+      "levels": {
+        "starter": "Magellan was from Portugal. His ships went all around the world!",
+        "early": "Ferdinand Magellan was an explorer from Portugal. He led the first trip around the whole world!",
+        "growing": "Ferdinand Magellan was a Portuguese explorer. He led the expedition that first sailed all the way around the world."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Portugal is one of the oldest countries in Europe. Its borders have barely changed in nearly 800 years.",
+      "levels": {
+        "starter": "Portugal is a very old country. Its borders have not moved much!",
+        "early": "Portugal is one of the oldest countries in Europe. Its borders have barely changed in nearly 800 years!",
+        "growing": "Portugal is one of Europe's oldest countries. For nearly 800 years, its borders have barely changed!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Portuguese buildings are covered in azulejos, painted ceramic tiles, often blue and white, showing ships, saints, and flowers.",
+      "levels": {
+        "starter": "Some buildings in Portugal have painted tiles! Many are blue and white.",
+        "early": "Portuguese buildings are covered in painted tiles called azulejos. Many are blue and white!",
+        "growing": "Many Portuguese buildings are covered in azulejos, which are painted ceramic tiles. Often blue and white, they show ships, saints, and flowers."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Pasteis de nata are little custard tarts with crispy pastry and a browned, caramel top. Bakers in Lisbon have made them for nearly 200 years.",
+      "levels": {
+        "starter": "Pasteis de nata are little tarts! They have a crispy crust.",
+        "early": "Pasteis de nata are little custard tarts with crispy pastry. Lisbon bakers have made them for nearly 200 years!",
+        "growing": "Pasteis de nata are little custard tarts. They have crispy pastry and a browned, caramel top. Lisbon bakers have made them for nearly 200 years!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The Portuguese love codfish so much that they say there are 365 ways to cook bacalhau, one for every day of the year.",
+      "levels": {
+        "starter": "People in Portugal love codfish! They cook it lots of ways.",
+        "early": "The Portuguese love codfish, called bacalhau. They say there are 365 ways to cook it!",
+        "growing": "The Portuguese love codfish so much that they have a saying. There are 365 ways to cook bacalhau, one for every day of the year!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most Portuguese people are Catholic, and the town of Fatima draws millions of pilgrims each year to its huge shrine.",
+      "levels": {
+        "starter": "Most people in Portugal are Catholic. Lots visit Fatima!",
+        "early": "Most Portuguese people are Catholic. Millions of pilgrims visit Fatima each year!",
+        "growing": "Most Portuguese people are Catholic. Each year, the town of Fatima draws millions of pilgrims to its huge shrine."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Portuguese is spoken by more than 250 million people around the world, mostly in Brazil, because Portuguese sailors carried their language across the seas.",
+      "levels": {
+        "starter": "Lots of people speak Portuguese! Most are in Brazil.",
+        "early": "More than 250 million people speak Portuguese. Most of them live in Brazil!",
+        "growing": "More than 250 million people around the world speak Portuguese, mostly in Brazil. That is because Portuguese sailors carried their language across the seas."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "In Portuguese, hello is ola, and thank you is obrigado if you are a boy and obrigada if you are a girl.",
+      "levels": {
+        "starter": "Ola means hello. Boys say obrigado for thanks. Girls end it with an a!",
+        "early": "In Portuguese, hello is ola. Boys say thank you with obrigado. Girls say obrigada!",
+        "growing": "In Portuguese, hello is ola. To say thank you, a boy says obrigado and a girl says obrigada."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 10 million people live in Portugal. Lisbon, the capital, is the biggest city, built on seven hills beside a wide river.",
+      "levels": {
+        "starter": "Lots of people live in Portugal. Lisbon is on seven hills!",
+        "early": "About 10 million people live in Portugal. Lisbon, the capital, is built on seven hills!",
+        "growing": "About 10 million people live in Portugal. Lisbon is the capital and the biggest city. It is built on seven hills beside a wide river."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Iberian lynx, a spotted wild cat with tufted ears, lives in southern Portugal and Spain and is found nowhere else in the world.",
+      "levels": {
+        "starter": "The Iberian lynx has tufted ears! It lives only in Portugal and Spain.",
+        "early": "The Iberian lynx is a spotted wild cat. It lives only in Portugal and Spain!",
+        "growing": "The Iberian lynx is a spotted wild cat with tufted ears. It lives in southern Portugal and Spain and nowhere else in the world."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Portugal grows about half of all the cork in the world. The cork is harvested by peeling bark from cork oak trees, which grow it right back without being hurt.",
+      "levels": {
+        "starter": "Portugal grows about half the world's cork! It is bark that grows back.",
+        "early": "Portugal grows about half the world's cork. Cork is bark peeled from cork oak trees. The trees grow it back!",
+        "growing": "Portugal grows about half of all the cork in the world. Workers peel the bark from cork oak trees. The trees grow it right back without being hurt!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the most loved sport in Portugal, and the whole country cheers for the national team in its red and green jerseys.",
+      "levels": {
+        "starter": "Portugal loves soccer! The team wears red and green.",
+        "early": "Soccer is the most loved sport in Portugal. The whole country cheers for the national team!",
+        "growing": "In Portugal, soccer is the most loved sport. The whole country cheers for the national team in its red and green jerseys!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Fado is Portugal's soulful music, sung with a round Portuguese guitar, often about the sea and longing for home.",
+      "levels": {
+        "starter": "Fado is music from Portugal. Many songs are about the sea!",
+        "early": "Fado is Portugal's soulful music. It is often about the sea and missing home!",
+        "growing": "Fado is Portugal's soulful music, sung with a round Portuguese guitar. The songs are often about the sea and longing for home."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On the night of Saint Anthony in June, Lisbon's streets fill with music, grilled sardines, paper decorations, and little pots of basil given as gifts.",
+      "levels": {
+        "starter": "Lisbon has a big party in June! People give little pots of basil.",
+        "early": "On Saint Anthony's night, Lisbon's streets fill with music! People give pots of basil as gifts.",
+        "growing": "On Saint Anthony's night in June, Lisbon's streets fill with music and paper decorations. There are grilled sardines, and people give little pots of basil as gifts."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Portugal's flag is green and red with a shield and an armillary sphere, an old tool that sailors used to study the stars.",
+      "levels": {
+        "starter": "Portugal's flag is green and red. It shows an old sailor tool!",
+        "early": "Portugal's flag is green and red. It shows an old tool sailors used to study stars!",
+        "growing": "Portugal's flag is green and red, with a shield and an armillary sphere. That is an old tool sailors used to study the stars."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Portugal is a republic with a president and a parliament that meet in Lisbon, the capital city.",
+      "levels": {
+        "starter": "Portugal has a president. Leaders meet in Lisbon!",
+        "early": "Portugal is a republic with a president and a parliament. They meet in Lisbon, the capital!",
+        "growing": "Portugal is a republic. Its president and parliament meet in Lisbon, the capital city."
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-oh",
   "facts": [
-    { "topic": "geography", "text": "Cleveland sits on the southern shore of Lake Erie in northeastern Ohio, right where the twisting Cuyahoga River empties into the lake." },
-    { "topic": "geography", "text": "A ring of forest parks circles Cleveland like a giant green necklace. People in the city call it the Emerald Necklace, and it has trails, creeks, and waterfalls." },
-    { "topic": "geography", "text": "Cold winter winds blowing across Lake Erie pick up moisture and dump it on Cleveland as snow. Some winters the city gets more than five feet of snow in all." },
-    { "topic": "population", "text": "About 370,000 people live in the city of Cleveland, and about 2 million live in the towns and suburbs around it." },
-    { "topic": "language", "text": "The name Cuyahoga comes from a Native American word meaning crooked river, and the river really does zigzag back and forth on its way through Cleveland." },
-    { "topic": "language", "text": "People in Cleveland speak English, and they have a special word of their own. They call the strip of grass between the sidewalk and the street a tree lawn." },
-    { "topic": "history", "text": "Cleveland was founded in 1796 by a surveyor named Moses Cleaveland. A story says a newspaper dropped the letter a from his name to make it fit on the page, and the new spelling stuck." },
-    { "topic": "history", "text": "Cleveland installed the first electric traffic light in the United States in 1914. Before that, a police officer stood in the street to direct the cars and wagons." },
-    { "topic": "people", "text": "Superman was created in Cleveland by two high school friends, Jerry Siegel and Joe Shuster. They dreamed up the hero in Jerry's bedroom in the 1930s." },
-    { "topic": "people", "text": "John D. Rockefeller, who became one of the richest people in history, started his oil business in Cleveland when he was still a young man." },
-    { "topic": "landmarks", "text": "The Rock and Roll Hall of Fame sits on Cleveland's lakefront in a building shaped like a glass pyramid, full of guitars, costumes, and gold records." },
-    { "topic": "landmarks", "text": "Terminal Tower rises about 708 feet above Cleveland's Public Square. When it was finished in 1930, it was the tallest building in North America outside of New York City." },
-    { "topic": "landmarks", "text": "The West Side Market in Cleveland has been open since 1912. Under its clock tower, more than 100 stands sell pierogi, sausages, cheeses, and pastries from around the world." },
-    { "topic": "landmarks", "text": "In a Cleveland park stands a giant sculpture of a rubber stamp, 28 feet tall, with the word FREE on the bottom. It is one of the biggest sculptures of an everyday object anywhere." },
-    { "topic": "music", "text": "A Cleveland radio host named Alan Freed helped make the words rock and roll famous in the 1950s, and the very first rock and roll concert was held in Cleveland." },
-    { "topic": "music", "text": "The Cleveland Orchestra is known as one of the best orchestras in the world. In summer it plays outdoors, and families spread blankets on the grass to listen under the stars." },
-    { "topic": "culture", "text": "Cleveland's Playhouse Square is the biggest group of theaters in the United States outside of New York. A giant crystal chandelier hangs over the street outside." },
-    { "topic": "culture", "text": "Families from Poland, Hungary, Slovenia, Italy, and many other countries settled in Cleveland, and their foods, churches, and festivals still fill its neighborhoods." },
-    { "topic": "food", "text": "Life Savers candy was invented in Cleveland in 1912 by a chocolate maker who wanted a candy that would not melt in the summer heat." },
-    { "topic": "food", "text": "A Polish Boy is a Cleveland sandwich made of a grilled sausage in a bun, piled high with french fries, coleslaw, and barbecue sauce. You need a lot of napkins!" },
-    { "topic": "food", "text": "Pierogi are a favorite food in Cleveland. These little dumplings are stuffed with potato, cheese, or sauerkraut, then fried in butter with onions." },
-    { "topic": "religion", "text": "Many people in Cleveland are Christian, and the skyline is dotted with the steeples and golden onion domes of churches built by families who came from all over Europe." },
-    { "topic": "animals", "text": "At the Cleveland Museum of Natural History, you can see Balto, the famous sled dog who helped carry medicine across Alaska to save a town full of sick children." },
-    { "topic": "science", "text": "The Cuyahoga River in Cleveland was once so dirty that it caught fire. People worked hard to clean it up, and now fish swim in it and kayakers paddle through downtown." },
-    { "topic": "sports", "text": "Cleveland cheers for the Browns in football, the Guardians in baseball, and the Cavaliers in basketball. Browns fans are so loud they call their section the Dawg Pound." }
+    {
+      "topic": "geography",
+      "text": "Cleveland sits on the southern shore of Lake Erie in northeastern Ohio, right where the twisting Cuyahoga River empties into the lake.",
+      "levels": {
+        "starter": "Cleveland sits by Lake Erie. A twisty river runs into the lake!",
+        "early": "Cleveland sits on the shore of Lake Erie in Ohio. The twisting Cuyahoga River flows into the lake there!",
+        "growing": "Cleveland sits on the southern shore of Lake Erie in northeastern Ohio. It is right where the twisting Cuyahoga River empties into the lake."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "A ring of forest parks circles Cleveland like a giant green necklace. People in the city call it the Emerald Necklace, and it has trails, creeks, and waterfalls.",
+      "levels": {
+        "starter": "Green parks circle Cleveland like a necklace! They have trails and creeks.",
+        "early": "A ring of forest parks circles Cleveland. People call it the Emerald Necklace! It has trails, creeks, and waterfalls.",
+        "growing": "A ring of forest parks circles Cleveland like a giant green necklace. People call it the Emerald Necklace, and it has trails, creeks, and waterfalls."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Cold winter winds blowing across Lake Erie pick up moisture and dump it on Cleveland as snow. Some winters the city gets more than five feet of snow in all.",
+      "levels": {
+        "starter": "Cold wind blows over the lake. It drops lots of snow on Cleveland!",
+        "early": "Cold winds blow across Lake Erie. They pick up water and drop it as snow! Some winters, Cleveland gets over five feet.",
+        "growing": "Cold winter winds blowing across Lake Erie pick up moisture. Then they dump it on Cleveland as snow! Some winters, the city gets more than five feet in all."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 370,000 people live in the city of Cleveland, and about 2 million live in the towns and suburbs around it.",
+      "levels": {
+        "starter": "Lots of people live in Cleveland. Even more live nearby!",
+        "early": "About 370,000 people live in Cleveland. About 2 million live in the towns around it!",
+        "growing": "The city of Cleveland has about 370,000 people. The towns and suburbs around it have about 2 million!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Cuyahoga comes from a Native American word meaning crooked river, and the river really does zigzag back and forth on its way through Cleveland.",
+      "levels": {
+        "starter": "Cuyahoga means crooked river. The river zigs and zags!",
+        "early": "The name Cuyahoga comes from a Native American word. It means crooked river. The river really does zigzag through Cleveland!",
+        "growing": "The name Cuyahoga comes from a Native American word meaning crooked river. The river really does zigzag back and forth through Cleveland!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Cleveland speak English, and they have a special word of their own. They call the strip of grass between the sidewalk and the street a tree lawn.",
+      "levels": {
+        "starter": "Cleveland has a word all its own. Tree lawn means grass by the street!",
+        "early": "People in Cleveland speak English. They have a special word, tree lawn. It is the grass between the sidewalk and street!",
+        "growing": "People in Cleveland speak English, and they have a special word of their own. They call the grass strip between the sidewalk and the street a tree lawn."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Cleveland was founded in 1796 by a surveyor named Moses Cleaveland. A story says a newspaper dropped the letter a from his name to make it fit on the page, and the new spelling stuck.",
+      "levels": {
+        "starter": "Moses Cleaveland started the city. Its name lost a letter!",
+        "early": "Moses Cleaveland started Cleveland in 1796. A story says a newspaper dropped one letter. The new spelling stuck!",
+        "growing": "Cleveland was founded in 1796 by a surveyor named Moses Cleaveland. A story says a newspaper dropped the a from his name to fit the page. The new spelling stuck!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Cleveland installed the first electric traffic light in the United States in 1914. Before that, a police officer stood in the street to direct the cars and wagons.",
+      "levels": {
+        "starter": "Cleveland had America's first electric traffic light! Police used to direct the cars.",
+        "early": "Cleveland had the first electric traffic light in America. Before that, a police officer directed the cars!",
+        "growing": "In 1914, Cleveland put in the first electric traffic light in the United States. Before that, a police officer stood in the street to direct cars and wagons."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Superman was created in Cleveland by two high school friends, Jerry Siegel and Joe Shuster. They dreamed up the hero in Jerry's bedroom in the 1930s.",
+      "levels": {
+        "starter": "Superman was made up in Cleveland! Two school friends did it.",
+        "early": "Superman was created in Cleveland! Two high school friends dreamed him up in a bedroom.",
+        "growing": "Two high school friends, Jerry Siegel and Joe Shuster, created Superman in Cleveland. They dreamed up the hero in Jerry's bedroom!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "John D. Rockefeller, who became one of the richest people in history, started his oil business in Cleveland when he was still a young man.",
+      "levels": {
+        "starter": "John Rockefeller became very rich! He started his oil business in Cleveland.",
+        "early": "John Rockefeller started an oil business in Cleveland. He was still a young man. He became one of the richest people ever!",
+        "growing": "John Rockefeller started his oil business in Cleveland when he was still a young man. He became one of the richest people in history!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Rock and Roll Hall of Fame sits on Cleveland's lakefront in a building shaped like a glass pyramid, full of guitars, costumes, and gold records.",
+      "levels": {
+        "starter": "Cleveland has a glass pyramid! It is full of rock guitars.",
+        "early": "The Rock and Roll Hall of Fame is in Cleveland. Its building looks like a glass pyramid! It holds guitars and costumes.",
+        "growing": "The Rock and Roll Hall of Fame sits on Cleveland's lakefront. Its building is shaped like a glass pyramid, full of guitars, costumes, and gold records."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Terminal Tower rises about 708 feet above Cleveland's Public Square. When it was finished in 1930, it was the tallest building in North America outside of New York City.",
+      "levels": {
+        "starter": "Terminal Tower is very tall. Only New York had taller ones then!",
+        "early": "Terminal Tower is about 708 feet tall. It was finished in 1930. Back then, only New York City had taller buildings!",
+        "growing": "Terminal Tower rises about 708 feet above Cleveland's Public Square. In 1930, it was the tallest building in North America outside New York City!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The West Side Market in Cleveland has been open since 1912. Under its clock tower, more than 100 stands sell pierogi, sausages, cheeses, and pastries from around the world.",
+      "levels": {
+        "starter": "The West Side Market is very old. It has lots of food stands!",
+        "early": "The West Side Market opened in 1912. Over 100 stands sell pierogi, sausages, and cheese! It has a clock tower.",
+        "growing": "The West Side Market in Cleveland has been open since 1912. Under its clock tower, more than 100 stands sell pierogi, sausages, cheeses, and pastries!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In a Cleveland park stands a giant sculpture of a rubber stamp, 28 feet tall, with the word FREE on the bottom. It is one of the biggest sculptures of an everyday object anywhere.",
+      "levels": {
+        "starter": "A park has a giant rubber stamp! It says FREE on the bottom.",
+        "early": "A Cleveland park has a giant rubber stamp sculpture. It is 28 feet tall! The bottom says FREE.",
+        "growing": "A Cleveland park has a 28-foot-tall rubber stamp sculpture. The word FREE is on the bottom. It is one of the biggest sculptures of an everyday object!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "A Cleveland radio host named Alan Freed helped make the words rock and roll famous in the 1950s, and the very first rock and roll concert was held in Cleveland.",
+      "levels": {
+        "starter": "Cleveland had rock and roll's first concert! It was long ago.",
+        "early": "The first rock and roll concert was in Cleveland! Alan Freed, a radio host, helped make the name famous.",
+        "growing": "Alan Freed was a Cleveland radio host. In the 1950s, he helped make the words rock and roll famous. The very first rock and roll concert was held in Cleveland!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The Cleveland Orchestra is known as one of the best orchestras in the world. In summer it plays outdoors, and families spread blankets on the grass to listen under the stars.",
+      "levels": {
+        "starter": "The Cleveland Orchestra plays outside in summer. People sit on blankets!",
+        "early": "The Cleveland Orchestra is one of the world's best! In summer, families listen on blankets under the stars.",
+        "growing": "The Cleveland Orchestra is known as one of the best orchestras in the world. In summer it plays outdoors, and families listen on blankets under the stars."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Cleveland's Playhouse Square is the biggest group of theaters in the United States outside of New York. A giant crystal chandelier hangs over the street outside.",
+      "levels": {
+        "starter": "Playhouse Square has lots of theaters. A huge crystal light hangs outside!",
+        "early": "Playhouse Square in Cleveland has lots of theaters. Only New York has more! A giant crystal chandelier hangs over the street outside.",
+        "growing": "Cleveland's Playhouse Square is a huge group of theaters. Outside of New York, it is the biggest in the country! A giant crystal chandelier hangs over the street outside."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Families from Poland, Hungary, Slovenia, Italy, and many other countries settled in Cleveland, and their foods, churches, and festivals still fill its neighborhoods.",
+      "levels": {
+        "starter": "Families from many lands came to Cleveland. They brought their foods and festivals!",
+        "early": "Families came to Cleveland from Poland, Hungary, Italy, and more. Their foods, churches, and festivals still fill its neighborhoods!",
+        "growing": "Families from Poland, Hungary, Slovenia, Italy, and many other countries settled in Cleveland. Their foods, churches, and festivals still fill its neighborhoods."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Life Savers candy was invented in Cleveland in 1912 by a chocolate maker who wanted a candy that would not melt in the summer heat.",
+      "levels": {
+        "starter": "Life Savers were first made in Cleveland! They do not melt in the heat.",
+        "early": "Life Savers candy was invented in Cleveland. A chocolate maker wanted candy that would not melt!",
+        "growing": "Life Savers candy was invented in Cleveland in 1912. A chocolate maker wanted a candy that would not melt in the summer heat!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A Polish Boy is a Cleveland sandwich made of a grilled sausage in a bun, piled high with french fries, coleslaw, and barbecue sauce. You need a lot of napkins!",
+      "levels": {
+        "starter": "A Polish Boy is a sausage sandwich. Fries go on top!",
+        "early": "A Polish Boy is a Cleveland sausage in a bun. Fries, coleslaw, and sauce pile on top! You need lots of napkins.",
+        "growing": "In Cleveland, a Polish Boy is a grilled sausage in a bun. French fries, coleslaw, and barbecue sauce are piled high on top. You need a lot of napkins!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Pierogi are a favorite food in Cleveland. These little dumplings are stuffed with potato, cheese, or sauerkraut, then fried in butter with onions.",
+      "levels": {
+        "starter": "Pierogi are little dumplings. They can have potato or cheese inside!",
+        "early": "Pierogi are a favorite food in Cleveland. These little dumplings are stuffed with potato or cheese. Then they are fried in butter.",
+        "growing": "Pierogi are a favorite food in Cleveland. These little dumplings are stuffed with potato, cheese, or sauerkraut. Then they are fried in butter with onions."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Cleveland are Christian, and the skyline is dotted with the steeples and golden onion domes of churches built by families who came from all over Europe.",
+      "levels": {
+        "starter": "Some Cleveland churches have gold onion domes! Families from Europe built them.",
+        "early": "Many people in Cleveland are Christian. Families from all over Europe built churches there. Some have golden onion domes!",
+        "growing": "Many people in Cleveland are Christian. Its skyline is dotted with steeples and golden onion domes. They top churches built by families from all over Europe."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "At the Cleveland Museum of Natural History, you can see Balto, the famous sled dog who helped carry medicine across Alaska to save a town full of sick children.",
+      "levels": {
+        "starter": "Balto helped carry medicine to sick kids! You can see him in Cleveland.",
+        "early": "You can see Balto at a museum in Cleveland. He was a famous sled dog. He helped carry medicine to sick children!",
+        "growing": "At the Cleveland Museum of Natural History, you can see Balto, the famous sled dog. He helped carry medicine across Alaska to save a town full of sick children."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Cuyahoga River in Cleveland was once so dirty that it caught fire. People worked hard to clean it up, and now fish swim in it and kayakers paddle through downtown.",
+      "levels": {
+        "starter": "The dirty river once caught fire! Now fish swim in it.",
+        "early": "The Cuyahoga River was once so dirty it caught fire! People cleaned it up. Now fish swim in it.",
+        "growing": "The Cuyahoga River in Cleveland was once so dirty that it caught fire. People worked hard to clean it up. Now fish swim in it, and kayakers paddle through downtown!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Cleveland cheers for the Browns in football, the Guardians in baseball, and the Cavaliers in basketball. Browns fans are so loud they call their section the Dawg Pound.",
+      "levels": {
+        "starter": "Cleveland fans cheer for the Browns! Their loud section is the Dawg Pound.",
+        "early": "Cleveland cheers for the Browns, the Guardians, and the Cavaliers. Browns fans are very loud. They call their section the Dawg Pound!",
+        "growing": "Cleveland has the Browns in football and the Guardians in baseball. The Cavaliers play basketball. Browns fans are so loud they call their section the Dawg Pound!"
+      }
+    }
   ]
 }

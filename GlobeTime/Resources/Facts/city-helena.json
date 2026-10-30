@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-mt",
   "facts": [
-    { "topic": "geography", "text": "Helena is the capital of Montana. It sits in a valley in the Rocky Mountains, about 4,000 feet above sea level, with pine-covered hills rising right behind downtown." },
-    { "topic": "geography", "text": "The Missouri River flows past Helena just a short drive to the east, at the start of its long journey toward the Mississippi River and the Gulf of Mexico." },
-    { "topic": "geography", "text": "Near Helena, the Missouri River squeezes between tall limestone cliffs at a place called the Gates of the Mountains. Boats take visitors through the canyon in summer." },
-    { "topic": "history", "text": "Helena began in 1864 when four tired gold miners decided to try one last spot. They struck gold, and the little stream became known as Last Chance Gulch." },
-    { "topic": "history", "text": "Helena's main downtown street is still called Last Chance Gulch. It winds and curves because it follows the old path of the stream where miners once panned for gold." },
-    { "topic": "history", "text": "The explorers Lewis and Clark paddled up the Missouri River past where Helena stands more than 200 years ago, and Lewis named the Gates of the Mountains." },
-    { "topic": "population", "text": "About 32,000 people live in Helena. It is one of the smallest state capitals in the United States, but it has a big, golden history." },
-    { "topic": "landmarks", "text": "Montana's State Capitol in Helena has a dome covered in copper, a metal Montana is famous for. On top of the dome stands a statue of a woman holding a torch." },
-    { "topic": "landmarks", "text": "A tall, pointed wooden tower called the Guardian of the Gulch stands on a hill above Helena. Watchers once climbed it to look for fires and ring a bell if they saw smoke." },
-    { "topic": "landmarks", "text": "Reeder's Alley is a lane of tiny brick houses in Helena built for gold miners in the 1870s. They are some of the oldest buildings in the city." },
-    { "topic": "culture", "text": "During the gold rush, Helena had so many rich people that it was said to have more millionaires for its size than any other city in America. Their fancy mansions still line its streets." },
-    { "topic": "culture", "text": "Each summer, Helena holds the Last Chance Stampede and Fair, with a rodeo, farm animals, carnival rides, and fireworks." },
-    { "topic": "food", "text": "Huckleberries grow wild in the mountains around Helena. People pick the little purple berries and bake them into pies, pancakes, and even huckleberry ice cream." },
-    { "topic": "food", "text": "An old-fashioned candy shop in downtown Helena called the Parrot has been making hand-dipped chocolates and serving bowls of chili for about a hundred years." },
-    { "topic": "religion", "text": "Many people in Helena are Christian. The Cathedral of Saint Helena has two pointed spires that rise about 230 feet, and it was modeled after a famous church in Vienna, Austria." },
-    { "topic": "language", "text": "People in Helena speak English. Locals say the name with the stress on the first part, like HEL-uh-nuh, not like the name heh-LEE-nuh." },
-    { "topic": "animals", "text": "Mule deer wander right into Helena's neighborhoods, and bighorn sheep climb the rocky cliffs at the Gates of the Mountains nearby." },
-    { "topic": "animals", "text": "Each autumn, bald eagles gather near Helena at Canyon Ferry Lake to feast on fish, and people come out with binoculars to watch them swoop." },
-    { "topic": "sports", "text": "Mount Helena City Park rises right above downtown, with trails where people hike and ride mountain bikes. In winter, families ski at Great Divide, a short drive from town." },
-    { "topic": "music", "text": "Every summer, Helena's symphony orchestra plays a free outdoor concert under the stars, and thousands of families spread out blankets on the grass to listen." },
-    { "topic": "people", "text": "Gary Cooper, one of the most famous movie stars of old Hollywood, was born in Helena and grew up riding horses on a Montana ranch." },
-    { "topic": "science", "text": "Helena sits just east of the Continental Divide, the line along the Rocky Mountains where rain on one side flows to the Pacific Ocean and rain on the other flows toward the Atlantic." },
-    { "topic": "science", "text": "People dig for sapphires in the gravel along the Missouri River just outside Helena. The sparkling blue stones washed down from the mountains long ago." },
-    { "topic": "government", "text": "Helena became the capital of Montana Territory in 1875, before Montana was even a state. Later it won a famous vote against the town of Anaconda to stay the capital." },
-    { "topic": "fun", "text": "A little tour train that looks like an old steam engine carries visitors around Helena's historic streets in summer, past mansions, the cathedral, and Last Chance Gulch." }
+    {
+      "topic": "geography",
+      "text": "Helena is the capital of Montana. It sits in a valley in the Rocky Mountains, about 4,000 feet above sea level, with pine-covered hills rising right behind downtown.",
+      "levels": {
+        "starter": "Helena is the capital of Montana. It sits in the mountains!",
+        "early": "Helena is the capital of Montana. It sits in a valley in the Rocky Mountains! Pine hills rise behind downtown.",
+        "growing": "Helena is the capital of Montana. It sits in a Rocky Mountain valley, about 4,000 feet above sea level. Pine-covered hills rise right behind downtown."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Missouri River flows past Helena just a short drive to the east, at the start of its long journey toward the Mississippi River and the Gulf of Mexico.",
+      "levels": {
+        "starter": "A big river flows near Helena. It goes a long, long way!",
+        "early": "The Missouri River flows just east of Helena. It goes a long way to the Mississippi River!",
+        "growing": "The Missouri River flows past Helena, just a short drive to the east. It is starting a long journey toward the Mississippi River and the Gulf of Mexico."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Near Helena, the Missouri River squeezes between tall limestone cliffs at a place called the Gates of the Mountains. Boats take visitors through the canyon in summer.",
+      "levels": {
+        "starter": "Near Helena, a river squeezes past cliffs. Boats go through in summer!",
+        "early": "Near Helena, the Missouri River squeezes between tall cliffs. This place is called the Gates of the Mountains!",
+        "growing": "Near Helena, the Missouri River squeezes between tall limestone cliffs. The place is called the Gates of the Mountains. In summer, boats take visitors through the canyon!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Helena began in 1864 when four tired gold miners decided to try one last spot. They struck gold, and the little stream became known as Last Chance Gulch.",
+      "levels": {
+        "starter": "Tired miners took one last try. They found gold in Helena!",
+        "early": "Helena began when four tired miners tried one last spot. They found gold! The stream became Last Chance Gulch.",
+        "growing": "Helena began in 1864, when four tired gold miners decided to try one last spot. They struck gold, and the stream became known as Last Chance Gulch!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Helena's main downtown street is still called Last Chance Gulch. It winds and curves because it follows the old path of the stream where miners once panned for gold.",
+      "levels": {
+        "starter": "Helena's main street is Last Chance Gulch. It curves along an old stream!",
+        "early": "Helena's main street is still called Last Chance Gulch. It curves along the path of an old stream!",
+        "growing": "Helena's main downtown street is still called Last Chance Gulch. It winds and curves along the old stream where miners once panned for gold!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The explorers Lewis and Clark paddled up the Missouri River past where Helena stands more than 200 years ago, and Lewis named the Gates of the Mountains.",
+      "levels": {
+        "starter": "Lewis and Clark paddled near Helena! Lewis named a canyon there.",
+        "early": "Long ago, Lewis and Clark paddled past where Helena is. Lewis named the Gates of the Mountains!",
+        "growing": "More than 200 years ago, the explorers Lewis and Clark paddled up the Missouri River. They passed the spot where Helena stands. Lewis named the Gates of the Mountains!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 32,000 people live in Helena. It is one of the smallest state capitals in the United States, but it has a big, golden history.",
+      "levels": {
+        "starter": "Helena is a small capital. It has a golden past!",
+        "early": "About 32,000 people live in Helena. It is one of the smallest state capitals! But it has a big, golden history.",
+        "growing": "About 32,000 people live in Helena. It is one of the smallest state capitals in the United States. Still, it has a big, golden history!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Montana's State Capitol in Helena has a dome covered in copper, a metal Montana is famous for. On top of the dome stands a statue of a woman holding a torch.",
+      "levels": {
+        "starter": "Helena's capitol has a copper dome. A statue holds a torch on top!",
+        "early": "Montana's State Capitol in Helena has a copper dome. Montana is famous for copper! On top is a statue holding a torch.",
+        "growing": "The dome of Montana's State Capitol in Helena is covered in copper. Montana is famous for this metal. A statue of a woman holding a torch stands on top!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A tall, pointed wooden tower called the Guardian of the Gulch stands on a hill above Helena. Watchers once climbed it to look for fires and ring a bell if they saw smoke.",
+      "levels": {
+        "starter": "A tall wooden tower stands above Helena. Watchers looked for smoke there!",
+        "early": "The Guardian of the Gulch is a tower above Helena. Watchers once rang its bell if they saw smoke!",
+        "growing": "The Guardian of the Gulch is a tall wooden tower on a hill above Helena. Watchers once climbed it to look for fires. They rang a bell if they saw smoke."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Reeder's Alley is a lane of tiny brick houses in Helena built for gold miners in the 1870s. They are some of the oldest buildings in the city.",
+      "levels": {
+        "starter": "Reeder's Alley has tiny brick houses. They were built for gold miners!",
+        "early": "Reeder's Alley has tiny brick houses for gold miners. They are some of Helena's oldest buildings!",
+        "growing": "In the 1870s, tiny brick houses were built for gold miners in Reeder's Alley. This Helena lane has some of the oldest buildings in the city."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "During the gold rush, Helena had so many rich people that it was said to have more millionaires for its size than any other city in America. Their fancy mansions still line its streets.",
+      "levels": {
+        "starter": "Helena once had lots of rich people. Their big houses are still there!",
+        "early": "During the gold rush, Helena had so many rich people! Their fancy mansions still line its streets.",
+        "growing": "During the gold rush, Helena had many rich people. It was said to have more millionaires for its size than any other American city! Their fancy mansions still line its streets."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Each summer, Helena holds the Last Chance Stampede and Fair, with a rodeo, farm animals, carnival rides, and fireworks.",
+      "levels": {
+        "starter": "Helena has a fair every summer. It has rides and fireworks!",
+        "early": "Each summer, Helena holds the Last Chance Stampede and Fair. There is a rodeo, farm animals, rides, and fireworks!",
+        "growing": "Every summer, Helena holds the Last Chance Stampede and Fair. It has a rodeo, farm animals, carnival rides, and fireworks!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Huckleberries grow wild in the mountains around Helena. People pick the little purple berries and bake them into pies, pancakes, and even huckleberry ice cream.",
+      "levels": {
+        "starter": "Little purple berries grow near Helena. People bake them in pies!",
+        "early": "Huckleberries grow wild in the mountains near Helena. People make them into pies, pancakes, and ice cream!",
+        "growing": "Huckleberries grow wild in the mountains around Helena. People pick the little purple berries and bake them into pies and pancakes. They even make huckleberry ice cream!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "An old-fashioned candy shop in downtown Helena called the Parrot has been making hand-dipped chocolates and serving bowls of chili for about a hundred years.",
+      "levels": {
+        "starter": "The Parrot is an old candy shop. It has chocolate and chili!",
+        "early": "The Parrot is an old candy shop in Helena. It has made chocolates and chili for about 100 years!",
+        "growing": "The Parrot is an old-fashioned candy shop in downtown Helena. For about a hundred years, it has made hand-dipped chocolates and served bowls of chili!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Helena are Christian. The Cathedral of Saint Helena has two pointed spires that rise about 230 feet, and it was modeled after a famous church in Vienna, Austria.",
+      "levels": {
+        "starter": "Many people in Helena are Christian. Its big church has two tall spires!",
+        "early": "Many people in Helena are Christian. The Cathedral of Saint Helena has two pointed spires! They are about 230 feet tall.",
+        "growing": "Many people in Helena are Christian. The Cathedral of Saint Helena has two pointed spires about 230 feet tall. It was modeled after a famous church in Vienna, Austria."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Helena speak English. Locals say the name with the stress on the first part, like HEL-uh-nuh, not like the name heh-LEE-nuh.",
+      "levels": {
+        "starter": "People in Helena say HEL-uh-nuh. They do not say heh-LEE-nuh!",
+        "early": "People in Helena speak English. They say the name like HEL-uh-nuh, not heh-LEE-nuh!",
+        "growing": "People in Helena speak English. Locals put the stress on the first part of the name. They say HEL-uh-nuh, not heh-LEE-nuh!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Mule deer wander right into Helena's neighborhoods, and bighorn sheep climb the rocky cliffs at the Gates of the Mountains nearby.",
+      "levels": {
+        "starter": "Deer walk right into Helena! Bighorn sheep climb cliffs nearby.",
+        "early": "Mule deer wander right into Helena's neighborhoods! Bighorn sheep climb the rocky cliffs nearby.",
+        "growing": "Mule deer wander right into Helena's neighborhoods. Nearby, bighorn sheep climb the rocky cliffs at the Gates of the Mountains!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Each autumn, bald eagles gather near Helena at Canyon Ferry Lake to feast on fish, and people come out with binoculars to watch them swoop.",
+      "levels": {
+        "starter": "In fall, bald eagles come near Helena. They swoop down for fish!",
+        "early": "Bald eagles gather at Canyon Ferry Lake near Helena. Each autumn, they feast on fish! People watch them swoop.",
+        "growing": "Each autumn, bald eagles gather at Canyon Ferry Lake near Helena to feast on fish. People come out with binoculars to watch them swoop!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Mount Helena City Park rises right above downtown, with trails where people hike and ride mountain bikes. In winter, families ski at Great Divide, a short drive from town.",
+      "levels": {
+        "starter": "People hike up Mount Helena. In winter, families ski nearby!",
+        "early": "Mount Helena City Park rises right above downtown. People hike and ride bikes on its trails! In winter, families ski nearby.",
+        "growing": "Mount Helena City Park rises right above downtown, with trails for hiking and mountain biking. In winter, families ski at Great Divide, a short drive from town."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Every summer, Helena's symphony orchestra plays a free outdoor concert under the stars, and thousands of families spread out blankets on the grass to listen.",
+      "levels": {
+        "starter": "Helena has free music under the stars! Families sit on blankets to listen.",
+        "early": "Each summer, Helena's orchestra plays free under the stars! Thousands of families sit on blankets to listen.",
+        "growing": "Every summer, Helena's symphony orchestra plays a free outdoor concert under the stars. Thousands of families spread out blankets on the grass to listen."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Gary Cooper, one of the most famous movie stars of old Hollywood, was born in Helena and grew up riding horses on a Montana ranch.",
+      "levels": {
+        "starter": "Gary Cooper was a big movie star. He was born in Helena!",
+        "early": "Gary Cooper was a famous movie star from Helena. He grew up riding horses on a ranch!",
+        "growing": "Gary Cooper was born in Helena and grew up riding horses on a Montana ranch. He became one of the most famous movie stars of old Hollywood!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Helena sits just east of the Continental Divide, the line along the Rocky Mountains where rain on one side flows to the Pacific Ocean and rain on the other flows toward the Atlantic.",
+      "levels": {
+        "starter": "Rain near Helena can go two ways. It can go to two oceans!",
+        "early": "Helena is just east of the Continental Divide. Rain on each side flows to a different ocean!",
+        "growing": "Helena sits just east of the Continental Divide, a line along the Rocky Mountains. Rain on one side flows to the Pacific Ocean. Rain on the other side flows toward the Atlantic!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "People dig for sapphires in the gravel along the Missouri River just outside Helena. The sparkling blue stones washed down from the mountains long ago.",
+      "levels": {
+        "starter": "People dig for sapphires near Helena. They are blue and sparkly!",
+        "early": "People dig for sapphires along the river near Helena. These blue stones washed down from the mountains long ago!",
+        "growing": "Just outside Helena, people dig through the gravel along the Missouri River for sapphires. Long ago, these sparkling blue stones washed down from the mountains!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Helena became the capital of Montana Territory in 1875, before Montana was even a state. Later it won a famous vote against the town of Anaconda to stay the capital.",
+      "levels": {
+        "starter": "Helena became the capital long ago. Later, it won a vote to stay!",
+        "early": "Helena became the capital before Montana was a state! Later, it beat Anaconda in a vote to stay capital.",
+        "growing": "In 1875, Helena became the capital of Montana Territory. That was before Montana was even a state! Later, Helena beat the town of Anaconda in a famous vote to stay the capital."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "A little tour train that looks like an old steam engine carries visitors around Helena's historic streets in summer, past mansions, the cathedral, and Last Chance Gulch.",
+      "levels": {
+        "starter": "A little tour train rolls around Helena. It looks like an old train!",
+        "early": "In summer, a little tour train carries visitors around Helena. It looks like an old steam engine!",
+        "growing": "In summer, a little tour train carries visitors around Helena's historic streets. It looks like an old steam engine! It rolls past mansions, the cathedral, and Last Chance Gulch."
+      }
+    }
   ]
 }

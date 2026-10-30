@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-africa",
   "facts": [
-    { "topic": "geography", "text": "Mozambique is a long country on the southeast coast of Africa. Its beaches face the Indian Ocean along a coastline that stretches more than 1,500 miles." },
-    { "topic": "geography", "text": "The mighty Zambezi River, one of the great rivers of Africa, flows right across Mozambique before it empties into the Indian Ocean." },
-    { "topic": "landmarks", "text": "The whole country is named after a tiny island! The Island of Mozambique has old stone houses and a fort, and people have lived there for hundreds of years." },
-    { "topic": "landmarks", "text": "Maputo, the capital, has a grand old train station with a shiny green dome and fancy ironwork. Many people call it one of the most beautiful stations in the world." },
-    { "topic": "population", "text": "More than 30 million people live in Mozambique. Most families live in the countryside, where they farm corn, cassava, and cashew nuts." },
-    { "topic": "language", "text": "Portuguese is the official language of Mozambique, because sailors from Portugal arrived there long ago. Many people also speak African languages such as Makhuwa and Changana." },
-    { "topic": "religion", "text": "Many people in Mozambique are Christian, and many others are Muslim, especially in the north along the coast. Churches and mosques stand side by side in many towns." },
-    { "topic": "food", "text": "Piri-piri chicken is a famous dish from Mozambique. The chicken is grilled and brushed with a spicy sauce made from tiny red peppers." },
-    { "topic": "food", "text": "A favorite dish called matapa is made from cassava leaves cooked with peanuts and coconut milk. It is often served with rice and shrimp." },
-    { "topic": "food", "text": "Cashew trees grow all over Mozambique, and the country is famous for its cashew nuts. The nuts are roasted and sold as snacks along the roads." },
-    { "topic": "animals", "text": "Gorongosa National Park is home to lions, elephants, hippos, and crocodiles. Scientists and rangers have worked hard to help the animals there grow in number again." },
-    { "topic": "animals", "text": "Gentle sea creatures called dugongs graze on underwater grass near the Bazaruto islands. They look a bit like chubby dolphins and are related to manatees." },
-    { "topic": "animals", "text": "Giant whale sharks, the biggest fish in the world, swim slowly past the beaches near a town called Tofo. They eat only tiny plankton and are harmless to people." },
-    { "topic": "culture", "text": "Women in Mozambique wear bright printed cloths called capulanas. A capulana can be a skirt, a head wrap, a baby carrier, or even a tablecloth!" },
-    { "topic": "culture", "text": "Fishermen along the coast still sail wooden boats called dhows, with one big triangular sail, just as sailors did hundreds of years ago." },
-    { "topic": "music", "text": "The Chopi people of Mozambique play big wooden xylophones called timbila. Whole orchestras of timbila players perform together at celebrations." },
-    { "topic": "music", "text": "Marrabenta is a bouncy dance music that started in Maputo. It mixes traditional rhythms with guitars, and people love dancing to it at parties." },
-    { "topic": "history", "text": "In the year 1498, the Portuguese explorer Vasco da Gama stopped at the Island of Mozambique on his famous voyage to find a sea route to India." },
-    { "topic": "history", "text": "Mozambique became an independent country in 1975 after being ruled by Portugal for hundreds of years." },
-    { "topic": "government", "text": "The capital city of Mozambique is Maputo, which sits in the far south of the country, close to the border with South Africa." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Mozambique. One of the greatest soccer players ever, Eusebio, was born in Maputo and became a superstar in Portugal." },
-    { "topic": "people", "text": "Mia Couto, one of the most famous writers in Africa, comes from Mozambique. He writes magical stories in Portuguese that are read all over the world." },
-    { "topic": "science", "text": "The Cahora Bassa Dam on the Zambezi River is one of the biggest dams in Africa. It uses rushing water to make electricity for Mozambique and its neighbors." },
-    { "topic": "fun", "text": "Say the name slowly: Mo-zam-bique. It has every vowel in the alphabet, a, e, i, o, and u, all tucked inside one word!" },
-    { "topic": "holidays", "text": "On June 25 each year, Mozambique celebrates Independence Day with parades, music, and dancing in the streets." }
+    {
+      "topic": "geography",
+      "text": "Mozambique is a long country on the southeast coast of Africa. Its beaches face the Indian Ocean along a coastline that stretches more than 1,500 miles.",
+      "levels": {
+        "starter": "Mozambique is a long country. It has lots of beaches!",
+        "early": "Mozambique is a long country in Africa. Its beaches face the Indian Ocean!",
+        "growing": "Mozambique is a long country on the southeast coast of Africa. Its beaches face the Indian Ocean along more than 1,500 miles of coast."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The mighty Zambezi River, one of the great rivers of Africa, flows right across Mozambique before it empties into the Indian Ocean.",
+      "levels": {
+        "starter": "The Zambezi is a big river. It goes across Mozambique!",
+        "early": "The Zambezi is one of the great rivers of Africa. It flows across Mozambique into the Indian Ocean!",
+        "growing": "The mighty Zambezi River is one of the great rivers of Africa. It flows right across Mozambique and empties into the Indian Ocean."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The whole country is named after a tiny island! The Island of Mozambique has old stone houses and a fort, and people have lived there for hundreds of years.",
+      "levels": {
+        "starter": "Mozambique is named for a tiny island!",
+        "early": "The whole country is named after a tiny island! The Island of Mozambique has a fort.",
+        "growing": "The whole country is named after a tiny island! The Island of Mozambique has old stone houses and a fort. People have lived there for hundreds of years."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Maputo, the capital, has a grand old train station with a shiny green dome and fancy ironwork. Many people call it one of the most beautiful stations in the world.",
+      "levels": {
+        "starter": "Maputo has a train station. It has a green dome!",
+        "early": "Maputo has a grand old train station. It has a shiny green dome! Many call it very beautiful.",
+        "growing": "Maputo, the capital, has a grand old train station with a shiny green dome. Many people call it one of the most beautiful stations in the world."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 30 million people live in Mozambique. Most families live in the countryside, where they farm corn, cassava, and cashew nuts.",
+      "levels": {
+        "starter": "Lots of people live in Mozambique. Many grow food on farms!",
+        "early": "More than 30 million people live in Mozambique. Most families farm corn, cassava, and cashew nuts!",
+        "growing": "Mozambique has more than 30 million people. Most families live in the countryside. They farm corn, cassava, and cashew nuts."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Portuguese is the official language of Mozambique, because sailors from Portugal arrived there long ago. Many people also speak African languages such as Makhuwa and Changana.",
+      "levels": {
+        "starter": "People in Mozambique speak Portuguese. They speak other languages too!",
+        "early": "Portuguese is the main language of Mozambique. Sailors from Portugal came there long ago!",
+        "growing": "Portuguese is the official language of Mozambique because sailors from Portugal arrived long ago. Many people also speak African languages like Makhuwa and Changana."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Mozambique are Christian, and many others are Muslim, especially in the north along the coast. Churches and mosques stand side by side in many towns.",
+      "levels": {
+        "starter": "Mozambique has churches and mosques. They stand side by side!",
+        "early": "Many people in Mozambique are Christian, and many are Muslim. Churches and mosques stand side by side!",
+        "growing": "Many people in Mozambique are Christian. Many others are Muslim, especially in the north along the coast. In many towns, churches and mosques stand side by side."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Piri-piri chicken is a famous dish from Mozambique. The chicken is grilled and brushed with a spicy sauce made from tiny red peppers.",
+      "levels": {
+        "starter": "Piri-piri chicken is from Mozambique. It is spicy!",
+        "early": "Piri-piri chicken is a famous dish from Mozambique. It has a spicy sauce made from red peppers!",
+        "growing": "Piri-piri chicken is a famous dish from Mozambique. The chicken is grilled and brushed with a spicy sauce of tiny red peppers."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite dish called matapa is made from cassava leaves cooked with peanuts and coconut milk. It is often served with rice and shrimp.",
+      "levels": {
+        "starter": "Matapa is made from leaves. It has coconut milk too!",
+        "early": "Matapa is a favorite dish. It is cassava leaves cooked with peanuts and coconut milk!",
+        "growing": "Matapa is a favorite dish made from cassava leaves, peanuts, and coconut milk. People often eat it with rice and shrimp."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Cashew trees grow all over Mozambique, and the country is famous for its cashew nuts. The nuts are roasted and sold as snacks along the roads.",
+      "levels": {
+        "starter": "Cashew trees grow all over Mozambique. The nuts are sold as snacks!",
+        "early": "Cashew trees grow all over Mozambique. People sell roasted cashews as snacks by the road!",
+        "growing": "Cashew trees grow all over Mozambique, and the country is famous for its cashew nuts. They are roasted and sold as snacks along the roads."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Gorongosa National Park is home to lions, elephants, hippos, and crocodiles. Scientists and rangers have worked hard to help the animals there grow in number again.",
+      "levels": {
+        "starter": "Lions and hippos live in Gorongosa! People work to help them.",
+        "early": "Lions, elephants, and hippos live in Gorongosa National Park. People have worked hard to help them grow in number!",
+        "growing": "Gorongosa National Park is home to lions, elephants, hippos, and crocodiles. Scientists and rangers have worked hard to help the animals grow in number again."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Gentle sea creatures called dugongs graze on underwater grass near the Bazaruto islands. They look a bit like chubby dolphins and are related to manatees.",
+      "levels": {
+        "starter": "Dugongs eat sea grass. They look a bit like chubby dolphins!",
+        "early": "Dugongs are gentle sea animals near the Bazaruto islands. They eat underwater grass! They look a bit like chubby dolphins.",
+        "growing": "Gentle dugongs graze on underwater grass near the Bazaruto islands. They look a bit like chubby dolphins and are related to manatees."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Giant whale sharks, the biggest fish in the world, swim slowly past the beaches near a town called Tofo. They eat only tiny plankton and are harmless to people.",
+      "levels": {
+        "starter": "Whale sharks are huge fish! They do not hurt people.",
+        "early": "Whale sharks are the biggest fish in the world. They swim near Tofo and eat only tiny plankton!",
+        "growing": "Whale sharks, the biggest fish in the world, swim slowly past the beaches near Tofo. They eat only tiny plankton and are harmless to people."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Women in Mozambique wear bright printed cloths called capulanas. A capulana can be a skirt, a head wrap, a baby carrier, or even a tablecloth!",
+      "levels": {
+        "starter": "Women in Mozambique wear bright cloths. A cloth can carry a baby!",
+        "early": "Women in Mozambique wear bright cloths called capulanas. A capulana can be a skirt or a baby carrier!",
+        "growing": "Women in Mozambique wear bright printed cloths called capulanas. A capulana can be a skirt, a baby carrier, or even a tablecloth!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Fishermen along the coast still sail wooden boats called dhows, with one big triangular sail, just as sailors did hundreds of years ago.",
+      "levels": {
+        "starter": "Fishermen sail wooden boats. Each has one big sail!",
+        "early": "Fishermen on the coast still sail wooden boats called dhows. They sail just like long ago!",
+        "growing": "Fishermen along the coast still sail wooden boats called dhows. Each has one big triangle sail, just like sailors used hundreds of years ago."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The Chopi people of Mozambique play big wooden xylophones called timbila. Whole orchestras of timbila players perform together at celebrations.",
+      "levels": {
+        "starter": "The Chopi people play big wooden xylophones!",
+        "early": "The Chopi people play big wooden xylophones called timbila. Whole groups play together at parties!",
+        "growing": "In Mozambique, the Chopi people play big wooden xylophones called timbila. At celebrations, whole orchestras of timbila players perform together!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Marrabenta is a bouncy dance music that started in Maputo. It mixes traditional rhythms with guitars, and people love dancing to it at parties.",
+      "levels": {
+        "starter": "Marrabenta is bouncy dance music. People love to dance to it!",
+        "early": "Marrabenta is bouncy dance music from Maputo. It mixes old beats with guitars!",
+        "growing": "Marrabenta is bouncy dance music that began in Maputo. It mixes traditional rhythms with guitars. People love dancing to it at parties!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In the year 1498, the Portuguese explorer Vasco da Gama stopped at the Island of Mozambique on his famous voyage to find a sea route to India.",
+      "levels": {
+        "starter": "Vasco da Gama stopped in Mozambique! He was sailing to India.",
+        "early": "In 1498, Vasco da Gama stopped in Mozambique. He was looking for a sea route to India!",
+        "growing": "In 1498, the Portuguese explorer Vasco da Gama stopped at the Island of Mozambique. He was on his famous voyage to find a sea route to India."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Mozambique became an independent country in 1975 after being ruled by Portugal for hundreds of years.",
+      "levels": {
+        "starter": "Portugal ruled Mozambique for a long time. Then it became free!",
+        "early": "Portugal ruled Mozambique for hundreds of years. In 1975, it became its own country!",
+        "growing": "Mozambique was ruled by Portugal for hundreds of years. In 1975, it became an independent country."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The capital city of Mozambique is Maputo, which sits in the far south of the country, close to the border with South Africa.",
+      "levels": {
+        "starter": "Maputo is the capital. It is far in the south!",
+        "early": "The capital of Mozambique is Maputo. It is in the far south, near South Africa!",
+        "growing": "Maputo is the capital city of Mozambique. It sits in the far south, close to the border with South Africa."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Mozambique. One of the greatest soccer players ever, Eusebio, was born in Maputo and became a superstar in Portugal.",
+      "levels": {
+        "starter": "People in Mozambique love soccer! A star player was born there.",
+        "early": "Soccer is the favorite sport in Mozambique. The great player Eusebio was born in Maputo!",
+        "growing": "Soccer is the favorite sport in Mozambique. Eusebio, one of the greatest soccer players ever, was born in Maputo. He became a superstar in Portugal!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Mia Couto, one of the most famous writers in Africa, comes from Mozambique. He writes magical stories in Portuguese that are read all over the world.",
+      "levels": {
+        "starter": "Mia Couto is a writer from Mozambique. His stories are magical!",
+        "early": "Mia Couto is a famous writer from Mozambique. People all over the world read his stories!",
+        "growing": "Mia Couto, one of Africa's most famous writers, comes from Mozambique. He writes magical stories in Portuguese that are read all over the world."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Cahora Bassa Dam on the Zambezi River is one of the biggest dams in Africa. It uses rushing water to make electricity for Mozambique and its neighbors.",
+      "levels": {
+        "starter": "Cahora Bassa is a big dam. It makes power from water!",
+        "early": "Cahora Bassa is one of the biggest dams in Africa. Rushing water makes electricity there!",
+        "growing": "The Cahora Bassa Dam is on the Zambezi River. It is one of the biggest dams in Africa. Its rushing water makes electricity for Mozambique and its neighbors."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Say the name slowly: Mo-zam-bique. It has every vowel in the alphabet, a, e, i, o, and u, all tucked inside one word!",
+      "levels": {
+        "starter": "Say Mozambique slowly. It has every vowel!",
+        "early": "Say Mo-zam-bique slowly. It has every vowel: a, e, i, o, and u!",
+        "growing": "Say the name slowly: Mo-zam-bique. It has all five vowels, a, e, i, o, and u, tucked inside one word!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On June 25 each year, Mozambique celebrates Independence Day with parades, music, and dancing in the streets.",
+      "levels": {
+        "starter": "Mozambique has a party in June. People dance in the streets!",
+        "early": "On June 25, Mozambique celebrates Independence Day. There are parades, music, and dancing!",
+        "growing": "Every June 25, Mozambique celebrates Independence Day. There are parades, music, and dancing in the streets!"
+      }
+    }
   ]
 }

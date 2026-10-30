@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-asia",
   "facts": [
-    { "topic": "geography", "text": "The Philippines is made up of more than 7,000 islands in the western Pacific Ocean. Only about 2,000 of them have people living on them." },
-    { "topic": "geography", "text": "The two biggest islands are Luzon in the north, where the capital Manila is, and Mindanao in the south." },
-    { "topic": "geography", "text": "The Philippines has more than 20 active volcanoes. Mayon Volcano is famous for its almost perfectly shaped cone." },
-    { "topic": "landmarks", "text": "The Banaue Rice Terraces were carved into steep mountainsides long ago by the Ifugao people. They look like giant green stairs climbing into the clouds." },
-    { "topic": "landmarks", "text": "The Chocolate Hills on Bohol island are more than 1,000 round grassy hills that turn brown in the dry season, like giant chocolate drops." },
-    { "topic": "landmarks", "text": "The Puerto Princesa Underground River on Palawan flows through a dark cave for about 5 miles before it reaches the sea." },
-    { "topic": "culture", "text": "Filipinos are famous for being friendly and for loving to sing. Karaoke machines can be found in homes all over the islands." },
-    { "topic": "culture", "text": "The jeepney is a colorful, shiny bus decorated with paintings, chrome, and lights. The first jeepneys were made from leftover army jeeps." },
-    { "topic": "culture", "text": "Filipino children show respect to grandparents with a gesture called mano, gently taking the elder's hand and touching it to their forehead." },
-    { "topic": "food", "text": "Adobo is a favorite Filipino dish of chicken or pork simmered in vinegar, soy sauce, garlic, and bay leaves." },
-    { "topic": "food", "text": "Halo-halo, which means mix-mix, is a dessert of shaved ice, sweet beans, jelly, fruit, and purple yam ice cream all mixed together." },
-    { "topic": "religion", "text": "Most Filipinos are Christian, mostly Catholic, making the Philippines one of the biggest Christian countries in Asia. Some Filipinos, especially in the south, are Muslim." },
-    { "topic": "language", "text": "Filipino, based on Tagalog, and English are the two official languages, and more than 170 other languages are spoken across the islands." },
-    { "topic": "language", "text": "Many Filipino words come from Spanish, since Spain ruled the islands for more than 300 years. Even the name Philippines comes from a Spanish king named Philip." },
-    { "topic": "population", "text": "More than 110 million people live in the Philippines. Manila and the cities around it form one of the most crowded places on Earth." },
-    { "topic": "history", "text": "Filipino sailors built wooden boats called balangays more than 1,000 years ago and traveled across the seas to trade with other lands." },
-    { "topic": "animals", "text": "The Philippine eagle is one of the biggest and rarest eagles in the world, with wings about 7 feet across and a shaggy crest of feathers." },
-    { "topic": "animals", "text": "The tarsier is a tiny animal that fits in your hand. Its enormous eyes are each about as big as its brain!" },
-    { "topic": "animals", "text": "Whale sharks, the biggest fish in the world, swim gently through Philippine waters. Some grow as long as a school bus." },
-    { "topic": "science", "text": "The coral reefs around the Philippines are home to more kinds of fish and coral than almost anywhere else on Earth." },
-    { "topic": "sports", "text": "Basketball is the most popular sport in the Philippines, and you can find a hoop in almost every village." },
-    { "topic": "music", "text": "A church near Manila has a pipe organ built about 200 years ago with pipes made of bamboo. It still plays music!" },
-    { "topic": "holidays", "text": "Christmas in the Philippines lasts for months. Carols start in September, and star-shaped lanterns called parols glow outside homes until January." },
-    { "topic": "fun", "text": "Filipino-style spaghetti is sweet, made with banana ketchup and sliced hot dogs, and it is a favorite at kids' birthday parties!" },
-    { "topic": "people", "text": "Jose Rizal, the national hero of the Philippines, was a doctor and writer who could speak more than 20 languages." }
+    {
+      "topic": "geography",
+      "text": "The Philippines is made up of more than 7,000 islands in the western Pacific Ocean. Only about 2,000 of them have people living on them.",
+      "levels": {
+        "starter": "The Philippines has so many islands! People live on only some.",
+        "early": "The Philippines is made of more than 7,000 islands! People live on only about 2,000.",
+        "growing": "More than 7,000 islands in the western Pacific Ocean make up the Philippines. People live on only about 2,000 of them!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The two biggest islands are Luzon in the north, where the capital Manila is, and Mindanao in the south.",
+      "levels": {
+        "starter": "Luzon is a big island. So is Mindanao! Manila is on Luzon.",
+        "early": "The two biggest islands are Luzon and Mindanao. Manila, the capital, is on Luzon!",
+        "growing": "The two biggest islands are Luzon in the north and Mindanao in the south. The capital, Manila, is on Luzon."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Philippines has more than 20 active volcanoes. Mayon Volcano is famous for its almost perfectly shaped cone.",
+      "levels": {
+        "starter": "The Philippines has lots of volcanoes! Mayon is almost a perfect cone.",
+        "early": "The Philippines has more than 20 active volcanoes. Mayon Volcano is almost a perfect cone!",
+        "growing": "There are more than 20 active volcanoes in the Philippines. Mayon Volcano is famous for its cone, which is almost perfectly shaped."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Banaue Rice Terraces were carved into steep mountainsides long ago by the Ifugao people. They look like giant green stairs climbing into the clouds.",
+      "levels": {
+        "starter": "Banaue rice fields look like green stairs! They climb into the clouds.",
+        "early": "The Ifugao people carved the Banaue Rice Terraces long ago. They look like giant green stairs!",
+        "growing": "Long ago, the Ifugao people carved the Banaue Rice Terraces into steep mountainsides. They look like giant green stairs climbing into the clouds!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Chocolate Hills on Bohol island are more than 1,000 round grassy hills that turn brown in the dry season, like giant chocolate drops.",
+      "levels": {
+        "starter": "The Chocolate Hills turn brown! They look like chocolate drops.",
+        "early": "The Chocolate Hills on Bohol are over 1,000 round hills. In the dry season, they turn brown!",
+        "growing": "The Chocolate Hills are more than 1,000 round, grassy hills on Bohol island. In the dry season, they turn brown, like giant chocolate drops!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Puerto Princesa Underground River on Palawan flows through a dark cave for about 5 miles before it reaches the sea.",
+      "levels": {
+        "starter": "Palawan has a river inside a cave! It flows out to the sea.",
+        "early": "A river on Palawan flows through a dark cave. It goes about 5 miles to the sea!",
+        "growing": "The Puerto Princesa Underground River on Palawan flows through a dark cave. It travels about 5 miles before it reaches the sea!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Filipinos are famous for being friendly and for loving to sing. Karaoke machines can be found in homes all over the islands.",
+      "levels": {
+        "starter": "People in the Philippines love to sing! Many homes have karaoke.",
+        "early": "Filipinos are famous for being friendly and singing! Karaoke machines are in homes all over the islands.",
+        "growing": "Filipinos are famous for being friendly and loving to sing. You can find karaoke machines in homes all over the islands!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The jeepney is a colorful, shiny bus decorated with paintings, chrome, and lights. The first jeepneys were made from leftover army jeeps.",
+      "levels": {
+        "starter": "Jeepneys are bright, shiny buses! The first ones were jeeps.",
+        "early": "The jeepney is a colorful bus with paintings and lights. The first ones were made from old army jeeps!",
+        "growing": "The jeepney is a colorful, shiny bus covered in paintings, chrome, and lights. The first jeepneys were made from leftover army jeeps!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Filipino children show respect to grandparents with a gesture called mano, gently taking the elder's hand and touching it to their forehead.",
+      "levels": {
+        "starter": "Kids show respect with the mano. They touch Grandma's hand to their head.",
+        "early": "Filipino kids show respect with the mano. They gently touch a grandparent's hand to their forehead!",
+        "growing": "Filipino children show respect to grandparents with a gesture called mano. They gently take the elder's hand and touch it to their forehead."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Adobo is a favorite Filipino dish of chicken or pork simmered in vinegar, soy sauce, garlic, and bay leaves.",
+      "levels": {
+        "starter": "Adobo is a favorite dish. It is chicken or pork with garlic!",
+        "early": "Adobo is a favorite Filipino dish. Chicken or pork cooks in vinegar and soy sauce.",
+        "growing": "Adobo is a favorite Filipino dish. Chicken or pork is simmered in vinegar, soy sauce, garlic, and bay leaves."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Halo-halo, which means mix-mix, is a dessert of shaved ice, sweet beans, jelly, fruit, and purple yam ice cream all mixed together.",
+      "levels": {
+        "starter": "Halo-halo means mix-mix! It is a cold, sweet treat.",
+        "early": "Halo-halo means mix-mix. It mixes shaved ice, fruit, and purple yam ice cream!",
+        "growing": "Halo-halo means mix-mix! This dessert mixes shaved ice, sweet beans, jelly, fruit, and purple yam ice cream together."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most Filipinos are Christian, mostly Catholic, making the Philippines one of the biggest Christian countries in Asia. Some Filipinos, especially in the south, are Muslim.",
+      "levels": {
+        "starter": "Most people in the Philippines are Christian. Some are Muslim.",
+        "early": "Most Filipinos are Christian, and most of them are Catholic. Some, especially in the south, are Muslim.",
+        "growing": "Most Filipinos are Christian, mostly Catholic. That makes the Philippines one of the biggest Christian countries in Asia. Some Filipinos, especially in the south, are Muslim."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Filipino, based on Tagalog, and English are the two official languages, and more than 170 other languages are spoken across the islands.",
+      "levels": {
+        "starter": "People there speak Filipino and English. There are lots more languages too!",
+        "early": "Filipino and English are the official languages. More than 170 other languages are spoken there too!",
+        "growing": "The two official languages are Filipino, which is based on Tagalog, and English. More than 170 other languages are spoken across the islands!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Many Filipino words come from Spanish, since Spain ruled the islands for more than 300 years. Even the name Philippines comes from a Spanish king named Philip.",
+      "levels": {
+        "starter": "The Philippines is named for King Philip! He was a king of Spain.",
+        "early": "Many Filipino words come from Spanish. The name Philippines comes from a Spanish king named Philip!",
+        "growing": "Spain ruled the islands for more than 300 years. So many Filipino words come from Spanish! Even the name Philippines comes from a Spanish king named Philip."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 110 million people live in the Philippines. Manila and the cities around it form one of the most crowded places on Earth.",
+      "levels": {
+        "starter": "Lots of people live in the Philippines! Manila is very crowded.",
+        "early": "More than 110 million people live in the Philippines. Manila is one of the most crowded places on Earth!",
+        "growing": "The Philippines is home to more than 110 million people. Together, Manila and its nearby cities are one of the most crowded places on Earth!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Filipino sailors built wooden boats called balangays more than 1,000 years ago and traveled across the seas to trade with other lands.",
+      "levels": {
+        "starter": "Long ago, Filipino sailors built boats. They sailed far to trade!",
+        "early": "Long ago, Filipino sailors built wooden boats called balangays. They sailed across the seas to trade!",
+        "growing": "More than 1,000 years ago, Filipino sailors built wooden boats called balangays. They traveled across the seas to trade with other lands!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Philippine eagle is one of the biggest and rarest eagles in the world, with wings about 7 feet across and a shaggy crest of feathers.",
+      "levels": {
+        "starter": "The Philippine eagle is huge! It has shaggy head feathers.",
+        "early": "The Philippine eagle is one of the world's biggest eagles! Its wings are about 7 feet across.",
+        "growing": "The Philippine eagle is one of the biggest and rarest eagles in the world. Its wings are about 7 feet across, and it has a shaggy crest of feathers!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The tarsier is a tiny animal that fits in your hand. Its enormous eyes are each about as big as its brain!",
+      "levels": {
+        "starter": "The tarsier is very tiny! Its eyes are so big.",
+        "early": "The tarsier is tiny enough to fit in your hand. Each eye is about as big as its brain!",
+        "growing": "The tarsier is a tiny animal that can fit in your hand. Each of its enormous eyes is about as big as its brain!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Whale sharks, the biggest fish in the world, swim gently through Philippine waters. Some grow as long as a school bus.",
+      "levels": {
+        "starter": "Whale sharks are the biggest fish! Some are as long as a bus.",
+        "early": "Whale sharks, the biggest fish in the world, swim here. Some are as long as a school bus!",
+        "growing": "Whale sharks are the biggest fish in the world. They swim gently through Philippine waters, and some grow as long as a school bus!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The coral reefs around the Philippines are home to more kinds of fish and coral than almost anywhere else on Earth.",
+      "levels": {
+        "starter": "So many fish live on these reefs! Few places have more kinds.",
+        "early": "The coral reefs around the Philippines are full of life. Almost nowhere has more kinds of fish and coral!",
+        "growing": "Coral reefs lie around the Philippines. They hold more kinds of fish and coral than almost anywhere else on Earth!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Basketball is the most popular sport in the Philippines, and you can find a hoop in almost every village.",
+      "levels": {
+        "starter": "People in the Philippines love basketball! Almost every village has a hoop.",
+        "early": "Basketball is the most popular sport in the Philippines. Almost every village has a hoop!",
+        "growing": "In the Philippines, basketball is the most popular sport. You can find a hoop in almost every village!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "A church near Manila has a pipe organ built about 200 years ago with pipes made of bamboo. It still plays music!",
+      "levels": {
+        "starter": "This organ has bamboo pipes! It is very old and still plays.",
+        "early": "A church near Manila has an organ with bamboo pipes. It is about 200 years old and still plays!",
+        "growing": "A church near Manila has a pipe organ built about 200 years ago. Its pipes are made of bamboo, and it still plays music!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Christmas in the Philippines lasts for months. Carols start in September, and star-shaped lanterns called parols glow outside homes until January.",
+      "levels": {
+        "starter": "Christmas in the Philippines lasts for months! Star lanterns glow outside homes.",
+        "early": "Christmas in the Philippines lasts for months! Carols start in September. Star lanterns glow until January.",
+        "growing": "In the Philippines, Christmas lasts for months! Carols start in September, and star-shaped lanterns called parols glow outside homes until January."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Filipino-style spaghetti is sweet, made with banana ketchup and sliced hot dogs, and it is a favorite at kids' birthday parties!",
+      "levels": {
+        "starter": "Spaghetti here is sweet! It has hot dogs in it.",
+        "early": "Filipino spaghetti is sweet, with banana ketchup and hot dogs. Kids love it at birthday parties!",
+        "growing": "Filipino-style spaghetti is sweet! It is made with banana ketchup and sliced hot dogs. It is a favorite at kids' birthday parties!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Jose Rizal, the national hero of the Philippines, was a doctor and writer who could speak more than 20 languages.",
+      "levels": {
+        "starter": "Jose Rizal is a hero! He spoke lots of languages.",
+        "early": "Jose Rizal is the national hero of the Philippines. He could speak more than 20 languages!",
+        "growing": "Jose Rizal, the national hero of the Philippines, was a doctor and a writer. He could speak more than 20 languages!"
+      }
+    }
   ]
 }

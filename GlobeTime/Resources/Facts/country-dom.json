@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-north-america",
   "facts": [
-    { "topic": "geography", "text": "The Dominican Republic shares the island of Hispaniola with Haiti. It is in the Caribbean Sea, and the Atlantic Ocean washes its northern coast." },
-    { "topic": "geography", "text": "Pico Duarte, in the Dominican Republic, is the tallest mountain in the Caribbean at about 10,100 feet. It gets frosty at the top on winter nights!" },
-    { "topic": "geography", "text": "The Dominican Republic has both the highest and the lowest points in the Caribbean. Lake Enriquillo is a salty lake about 150 feet below sea level." },
-    { "topic": "language", "text": "People speak Spanish in the Dominican Republic. Many also understand English, especially in the beach towns where visitors come to play." },
-    { "topic": "population", "text": "About 11 million people live in the Dominican Republic. The capital, Santo Domingo, is the biggest city in the Caribbean, with about 3 million people in and around it." },
-    { "topic": "landmarks", "text": "Santo Domingo was the first city built by Europeans in the Americas, more than 500 years ago. Its old town has the first cathedral, first hospital, and first university in the New World." },
-    { "topic": "landmarks", "text": "The Columbus Lighthouse in Santo Domingo is a giant building shaped like a cross. On special nights, its lights shine straight up and make a cross in the sky." },
-    { "topic": "landmarks", "text": "Punta Cana has miles of soft white beaches lined with coconut palms, and it is one of the most popular beach spots in the whole Caribbean." },
-    { "topic": "music", "text": "Merengue is the national music and dance of the Dominican Republic. It has a quick two-step beat played on an accordion, a drum, and a metal scraper called a guira." },
-    { "topic": "sports", "text": "Baseball is more than a sport here, it is a way of life. More Major League players come from the Dominican Republic than from any other country outside the United States." },
-    { "topic": "holidays", "text": "Carnival is celebrated every February with parades of dancers in bright costumes and painted masks with horns and bulging eyes." },
-    { "topic": "science", "text": "Larimar, a sky-blue stone, is found only in the Dominican Republic. Jewelers carve it into beautiful necklaces and rings." },
-    { "topic": "fun", "text": "Dominican amber is famous for being very clear, and some of it is even blue. Some pieces hold tiny insects that were trapped in sticky tree sap millions of years ago." },
-    { "topic": "culture", "text": "Family is at the heart of Dominican life. Sunday is for big meals with grandparents, cousins, and neighbors, often with music playing and dancing in the yard." },
-    { "topic": "food", "text": "The national dish is called la bandera, which means the flag. It is white rice, red beans, and stewed meat, and nearly every family eats it for lunch." },
-    { "topic": "food", "text": "Mangu is a breakfast of mashed green plantains topped with fried onions, usually served with fried cheese, eggs, and salami." },
-    { "topic": "food", "text": "Sweet treats include dulce de leche, coconut candies, and fresh tropical fruits like mangoes, papayas, and passion fruit sold from carts in the street." },
-    { "topic": "food", "text": "Cocoa beans grow in the Dominican Republic, and the country is one of the world's biggest growers of organic cocoa for making chocolate." },
-    { "topic": "religion", "text": "Most Dominicans are Roman Catholic. The cathedral in Santo Domingo is the oldest cathedral in the Americas, finished almost 500 years ago." },
-    { "topic": "history", "text": "Christopher Columbus landed on Hispaniola on his first voyage in 1492, and his brother helped start the city of Santo Domingo a few years later." },
-    { "topic": "history", "text": "The Taino people lived on the island long before Europeans came. Words like hammock, hurricane, canoe, and barbecue come from their language." },
-    { "topic": "animals", "text": "Humpback whales swim thousands of miles to Samana Bay every winter to have their babies in the warm, calm water. Thousands of whales come each year." },
-    { "topic": "animals", "text": "The Hispaniolan solenodon, a furry animal with a long wiggly nose that looks a bit like a giant shrew, lives only on this island. It is one of the only mammals with venom in its bite." },
-    { "topic": "animals", "text": "The rhinoceros iguana, with little horns on its nose, and bright hummingbirds live in the Dominican Republic. The national bird is a small brown bird called the palmchat." },
-    { "topic": "government", "text": "The Dominican flag is the only national flag in the world with a Bible on it. The book is shown open in the middle of the shield." }
+    {
+      "topic": "geography",
+      "text": "The Dominican Republic shares the island of Hispaniola with Haiti. It is in the Caribbean Sea, and the Atlantic Ocean washes its northern coast.",
+      "levels": {
+        "starter": "The Dominican Republic is on an island. It shares it with Haiti!",
+        "early": "The Dominican Republic shares an island with Haiti. The island is called Hispaniola.",
+        "growing": "The Dominican Republic shares the island of Hispaniola with Haiti. It is in the Caribbean Sea, with the Atlantic Ocean to the north."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Pico Duarte, in the Dominican Republic, is the tallest mountain in the Caribbean at about 10,100 feet. It gets frosty at the top on winter nights!",
+      "levels": {
+        "starter": "Pico Duarte is very tall. It gets frosty at the top!",
+        "early": "Pico Duarte is the tallest mountain in the Caribbean. Its top gets frosty on winter nights!",
+        "growing": "Pico Duarte, in the Dominican Republic, is the tallest mountain in the Caribbean. It is about 10,100 feet high and gets frosty on winter nights!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Dominican Republic has both the highest and the lowest points in the Caribbean. Lake Enriquillo is a salty lake about 150 feet below sea level.",
+      "levels": {
+        "starter": "Lake Enriquillo is a salty lake. It is lower than the sea!",
+        "early": "The Caribbean's highest and lowest points are both here! Lake Enriquillo is far below sea level.",
+        "growing": "The Dominican Republic has both the highest and lowest points in the Caribbean. Lake Enriquillo, a salty lake, is about 150 feet below sea level!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People speak Spanish in the Dominican Republic. Many also understand English, especially in the beach towns where visitors come to play.",
+      "levels": {
+        "starter": "People here speak Spanish. Many know English too!",
+        "early": "People in the Dominican Republic speak Spanish. Many also understand English!",
+        "growing": "People speak Spanish in the Dominican Republic. Many also understand English, especially in beach towns where visitors come to play."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 11 million people live in the Dominican Republic. The capital, Santo Domingo, is the biggest city in the Caribbean, with about 3 million people in and around it.",
+      "levels": {
+        "starter": "Santo Domingo is a big, big city! It is the capital.",
+        "early": "About 11 million people live in the Dominican Republic. The capital is Santo Domingo.",
+        "growing": "About 11 million people live in the Dominican Republic. The capital, Santo Domingo, is the biggest city in the Caribbean!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Santo Domingo was the first city built by Europeans in the Americas, more than 500 years ago. Its old town has the first cathedral, first hospital, and first university in the New World.",
+      "levels": {
+        "starter": "Santo Domingo is very old! It has the Americas' first hospital.",
+        "early": "Europeans built Santo Domingo more than 500 years ago. It was their first city in the Americas!",
+        "growing": "Santo Domingo was the first city built by Europeans in the Americas. Its old town has the first cathedral, hospital, and university in the New World."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Columbus Lighthouse in Santo Domingo is a giant building shaped like a cross. On special nights, its lights shine straight up and make a cross in the sky.",
+      "levels": {
+        "starter": "This building is shaped like a cross. Lights make a cross in the sky!",
+        "early": "The Columbus Lighthouse is shaped like a cross. On special nights, it makes a cross in the sky!",
+        "growing": "The Columbus Lighthouse in Santo Domingo is a giant building shaped like a cross. On special nights, its lights shine straight up to make a cross in the sky!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Punta Cana has miles of soft white beaches lined with coconut palms, and it is one of the most popular beach spots in the whole Caribbean.",
+      "levels": {
+        "starter": "Punta Cana has soft white beaches. Coconut palms grow there!",
+        "early": "Punta Cana has miles of soft white beaches. It is a very popular beach spot!",
+        "growing": "Punta Cana has miles of soft white beaches lined with coconut palms. It is one of the most popular beach spots in the whole Caribbean."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Merengue is the national music and dance of the Dominican Republic. It has a quick two-step beat played on an accordion, a drum, and a metal scraper called a guira.",
+      "levels": {
+        "starter": "Merengue is music you dance to. Its beat is quick!",
+        "early": "Merengue is the national music and dance here. It has a quick two-step beat!",
+        "growing": "Merengue is the national music and dance of the Dominican Republic. It has a quick two-step beat. Players use an accordion, a drum, and a metal scraper called a guira."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Baseball is more than a sport here, it is a way of life. More Major League players come from the Dominican Republic than from any other country outside the United States.",
+      "levels": {
+        "starter": "People here love baseball! Many top players come from here.",
+        "early": "Baseball is a way of life here. Many Major League players come from the Dominican Republic!",
+        "growing": "In the Dominican Republic, baseball is a way of life. More Major League players come from here than any country but the United States!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Carnival is celebrated every February with parades of dancers in bright costumes and painted masks with horns and bulging eyes.",
+      "levels": {
+        "starter": "Carnival is in February. Dancers wear masks with horns!",
+        "early": "Carnival comes every February. Dancers parade in bright costumes and painted masks!",
+        "growing": "Every February, people celebrate Carnival with parades of dancers in bright costumes. Their painted masks have horns and bulging eyes!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Larimar, a sky-blue stone, is found only in the Dominican Republic. Jewelers carve it into beautiful necklaces and rings.",
+      "levels": {
+        "starter": "Larimar is a sky-blue stone. It is only found here!",
+        "early": "Larimar is a sky-blue stone. It is found only in the Dominican Republic!",
+        "growing": "The sky-blue stone called larimar is found only in the Dominican Republic. Jewelers make it into pretty necklaces and rings."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Dominican amber is famous for being very clear, and some of it is even blue. Some pieces hold tiny insects that were trapped in sticky tree sap millions of years ago.",
+      "levels": {
+        "starter": "Some amber here is blue! Some has tiny bugs inside.",
+        "early": "Dominican amber is very clear, and some is blue. Some pieces hold tiny insects inside!",
+        "growing": "Dominican amber is famous for being very clear, and some is even blue! Some pieces hold tiny insects trapped in tree sap millions of years ago."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Family is at the heart of Dominican life. Sunday is for big meals with grandparents, cousins, and neighbors, often with music playing and dancing in the yard.",
+      "levels": {
+        "starter": "Sunday is for family! They eat a big meal.",
+        "early": "Family is at the heart of Dominican life. Sundays are for big family meals!",
+        "growing": "Family is at the heart of Dominican life. Sundays are for big meals with grandparents, cousins, and neighbors. There is often music and dancing in the yard!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The national dish is called la bandera, which means the flag. It is white rice, red beans, and stewed meat, and nearly every family eats it for lunch.",
+      "levels": {
+        "starter": "The national dish is called the flag! It is rice and beans with meat.",
+        "early": "The national dish is la bandera, which means the flag. It is rice, beans, and meat!",
+        "growing": "The national dish is la bandera, which means the flag. It is white rice, red beans, and stewed meat. Nearly every family eats it for lunch!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Mangu is a breakfast of mashed green plantains topped with fried onions, usually served with fried cheese, eggs, and salami.",
+      "levels": {
+        "starter": "Mangu is a morning meal. It is mashed green plantains!",
+        "early": "Mangu is a breakfast of mashed green plantains. Fried onions go on top!",
+        "growing": "Mangu is a breakfast of mashed green plantains with fried onions on top. It is usually served with fried cheese, eggs, and salami."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Sweet treats include dulce de leche, coconut candies, and fresh tropical fruits like mangoes, papayas, and passion fruit sold from carts in the street.",
+      "levels": {
+        "starter": "People sell fresh fruit from carts! You can get mangoes.",
+        "early": "Sweet treats here include coconut candies and fresh fruit. Mangoes and papayas are sold from street carts!",
+        "growing": "Sweet treats include dulce de leche and coconut candies. Fresh tropical fruits like mangoes, papayas, and passion fruit are sold from street carts!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Cocoa beans grow in the Dominican Republic, and the country is one of the world's biggest growers of organic cocoa for making chocolate.",
+      "levels": {
+        "starter": "Cocoa beans grow here. Chocolate is made from them!",
+        "early": "Cocoa beans grow in the Dominican Republic. They are used to make chocolate!",
+        "growing": "Cocoa beans grow in the Dominican Republic. It is one of the world's biggest growers of organic cocoa for making chocolate."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most Dominicans are Roman Catholic. The cathedral in Santo Domingo is the oldest cathedral in the Americas, finished almost 500 years ago.",
+      "levels": {
+        "starter": "Most people here are Catholic. Santo Domingo has a very old cathedral!",
+        "early": "Most Dominicans are Catholic. Santo Domingo has the oldest cathedral in the Americas!",
+        "growing": "Most Dominicans are Roman Catholic. Santo Domingo's cathedral is the oldest in the Americas, finished almost 500 years ago."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Christopher Columbus landed on Hispaniola on his first voyage in 1492, and his brother helped start the city of Santo Domingo a few years later.",
+      "levels": {
+        "starter": "Christopher Columbus came here long ago. He came by ship!",
+        "early": "Christopher Columbus landed on Hispaniola in 1492. His brother helped start Santo Domingo!",
+        "growing": "Christopher Columbus landed on Hispaniola on his first voyage in 1492. A few years later, his brother helped start the city of Santo Domingo."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The Taino people lived on the island long before Europeans came. Words like hammock, hurricane, canoe, and barbecue come from their language.",
+      "levels": {
+        "starter": "The Taino lived here long ago. Hammock is one of their words!",
+        "early": "The Taino people lived on the island long ago. Hammock and canoe come from their language!",
+        "growing": "The Taino people lived on the island long before Europeans came. Words like hammock, hurricane, canoe, and barbecue come from their language!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Humpback whales swim thousands of miles to Samana Bay every winter to have their babies in the warm, calm water. Thousands of whales come each year.",
+      "levels": {
+        "starter": "Big whales swim here in winter. They have babies!",
+        "early": "Humpback whales swim to Samana Bay every winter. They have their babies in warm water!",
+        "growing": "Every winter, thousands of humpback whales swim thousands of miles to Samana Bay. They have their babies in the warm, calm water."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Hispaniolan solenodon, a furry animal with a long wiggly nose that looks a bit like a giant shrew, lives only on this island. It is one of the only mammals with venom in its bite.",
+      "levels": {
+        "starter": "The solenodon has a long wiggly nose. It lives only here!",
+        "early": "The solenodon is furry with a long, wiggly nose. It lives only on this island!",
+        "growing": "The solenodon looks a bit like a giant shrew with a long, wiggly nose. It lives only on this island. It is one of few mammals with a venom bite!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The rhinoceros iguana, with little horns on its nose, and bright hummingbirds live in the Dominican Republic. The national bird is a small brown bird called the palmchat.",
+      "levels": {
+        "starter": "This iguana has tiny nose horns! Hummingbirds live here too.",
+        "early": "The rhinoceros iguana has little horns on its nose. The national bird is the palmchat.",
+        "growing": "The rhinoceros iguana, with little horns on its nose, lives in the Dominican Republic. So do bright hummingbirds and the national bird, the small brown palmchat."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The Dominican flag is the only national flag in the world with a Bible on it. The book is shown open in the middle of the shield.",
+      "levels": {
+        "starter": "This flag has a Bible on it! It is open in the middle.",
+        "early": "The Dominican flag has a Bible on it. No other country's flag does!",
+        "growing": "Of all the national flags in the world, only the Dominican flag has a Bible. It is shown open in the middle of the shield."
+      }
+    }
   ]
 }

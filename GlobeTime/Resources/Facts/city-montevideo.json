@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-ury",
   "facts": [
-    { "topic": "geography", "text": "Montevideo sits on the shore of the Rio de la Plata, a river mouth so wide that it looks just like the ocean. You cannot see the other side, which is Argentina." },
-    { "topic": "geography", "text": "Montevideo is the southernmost capital city in all of the Americas. Its seasons are flipped from the United States, so Christmas comes in the middle of summer." },
-    { "topic": "geography", "text": "Montevideo has sandy beaches right inside the city. On hot summer days, families walk a few blocks from home, lay out towels, and swim in the river's calm brown water." },
-    { "topic": "landmarks", "text": "The Rambla is a walkway along the water that stretches for more than 13 miles around Montevideo. It is one of the longest sidewalks in the world, and people stroll it every evening." },
-    { "topic": "landmarks", "text": "The Palacio Salvo is a fancy, pointy-topped tower on Montevideo's main square. When it was finished long ago, it was the tallest building in all of South America." },
-    { "topic": "landmarks", "text": "In the middle of Independence Square stands a huge statue of Jose Artigas on horseback. He is the hero of Uruguay, and his tomb is in a quiet room beneath the statue." },
-    { "topic": "landmarks", "text": "Montevideo's Legislative Palace, where laws are made, is built from more than 50 different kinds of marble. Its halls shine with pink, green, white, and gold stone." },
-    { "topic": "landmarks", "text": "Giant letters spelling MONTEVIDEO stand on a beach in the city. Visitors climb on the letters and take pictures with the river sparkling behind them." },
-    { "topic": "history", "text": "A story says the city got its name when a sailor on a Spanish ship spotted the hill by the bay and called out that he saw a mountain. The hill still has an old fort and lighthouse on top." },
-    { "topic": "history", "text": "Montevideo began about 300 years ago as a Spanish fort built to guard the great river. The old gate of the fort still stands at the entrance to the Old Town." },
-    { "topic": "population", "text": "About 1.3 million people live in Montevideo. Nearly half of all the people in Uruguay live in the capital and the towns right around it." },
-    { "topic": "food", "text": "Almost everyone in Montevideo carries a thermos under one arm and sips mate, a warm herbal tea, from a gourd through a metal straw, even while walking down the street." },
-    { "topic": "food", "text": "The chivito is Montevideo's favorite sandwich. It is piled high with thin steak, ham, cheese, lettuce, tomato, and a fried egg, and it is almost too tall to bite." },
-    { "topic": "food", "text": "The Mercado del Puerto is an old iron market hall near the port of Montevideo. Inside, dozens of grills sizzle with meat and vegetables cooking over glowing wood coals." },
-    { "topic": "culture", "text": "Candombe is a drumming tradition that started with African families in Montevideo. Groups of drummers march through the streets playing three sizes of drums in a thunderous rhythm." },
-    { "topic": "holidays", "text": "Montevideo has the longest Carnival in the world, lasting about 40 days. Singing groups called murgas perform in painted faces and glittery costumes on stages all over the city." },
-    { "topic": "language", "text": "People in Montevideo speak Spanish with a special accent. They say the letter combination l-l like sh, so the word for street, calle, sounds like ca-shay." },
-    { "topic": "religion", "text": "Many people in Montevideo are Catholic, but Uruguay keeps religion and government very separate. The Christmas holiday is officially called Family Day there." },
-    { "topic": "sports", "text": "The very first World Cup soccer final was played in Montevideo at the Centenario Stadium, and Uruguay won it. The stadium is still used for big games." },
-    { "topic": "sports", "text": "Montevideo has two famous soccer teams, Penarol and Nacional. Almost everyone in the city grows up cheering for one of them, and their games are the biggest events of the year." },
-    { "topic": "music", "text": "The most famous tango song in the world, La Cumparsita, was written in Montevideo by a young student. Tango dancers still glide to its music in the city's plazas." },
-    { "topic": "animals", "text": "A noisy bird called the tero struts around the parks of Montevideo on long legs. It is Uruguay's national bird, and it screeches loudly whenever anyone comes near its nest." },
-    { "topic": "science", "text": "Montevideo built the very first planetarium in Latin America, a dome where stars are projected on the ceiling. Schoolchildren still visit it to learn about the night sky." },
-    { "topic": "culture", "text": "The Teatro Solis in Montevideo is the oldest theater in Uruguay, with red velvet seats and golden balconies. Ballets, operas, and children's plays are performed there." },
-    { "topic": "government", "text": "Montevideo is the capital of Uruguay. The country's president and lawmakers work in the city, and the Uruguayan flag with its smiling sun flies over the government buildings." }
+    {
+      "topic": "geography",
+      "text": "Montevideo sits on the shore of the Rio de la Plata, a river mouth so wide that it looks just like the ocean. You cannot see the other side, which is Argentina.",
+      "levels": {
+        "starter": "Montevideo sits by a very wide river. It looks like the sea!",
+        "early": "Montevideo sits by the Rio de la Plata. It is so wide it looks like the ocean!",
+        "growing": "Montevideo sits on the shore of the Rio de la Plata. This river mouth is so wide that it looks like the ocean. You cannot see Argentina on the other side!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Montevideo is the southernmost capital city in all of the Americas. Its seasons are flipped from the United States, so Christmas comes in the middle of summer.",
+      "levels": {
+        "starter": "In Montevideo, Christmas comes in summer! It is far, far south.",
+        "early": "No capital in the Americas is farther south than Montevideo! Christmas comes in summer there.",
+        "growing": "Montevideo is the southernmost capital city in all of the Americas. Its seasons are flipped from those in the United States. So Christmas comes in the middle of summer!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Montevideo has sandy beaches right inside the city. On hot summer days, families walk a few blocks from home, lay out towels, and swim in the river's calm brown water.",
+      "levels": {
+        "starter": "Beaches are right in Montevideo! Families walk there to swim.",
+        "early": "Montevideo has sandy beaches right in the city. On hot days, families walk over to swim!",
+        "growing": "Montevideo has sandy beaches right inside the city. On hot summer days, families walk a few blocks from home to swim. The river's water is calm and brown."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Rambla is a walkway along the water that stretches for more than 13 miles around Montevideo. It is one of the longest sidewalks in the world, and people stroll it every evening.",
+      "levels": {
+        "starter": "The Rambla is a very long walkway. People walk on it every evening!",
+        "early": "The Rambla is a walkway by the water in Montevideo. It is one of the longest sidewalks in the world!",
+        "growing": "The Rambla is a walkway along the water in Montevideo, more than 13 miles long. It is one of the longest sidewalks in the world. People stroll it every evening."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Palacio Salvo is a fancy, pointy-topped tower on Montevideo's main square. When it was finished long ago, it was the tallest building in all of South America.",
+      "levels": {
+        "starter": "Palacio Salvo is a pointy tower. It was once South America's tallest!",
+        "early": "Palacio Salvo is a fancy, pointy tower in Montevideo. Long ago, it was the tallest building in South America!",
+        "growing": "Montevideo's main square has a fancy, pointy-topped tower called the Palacio Salvo. Long ago, when it was finished, no building in all of South America was taller!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the middle of Independence Square stands a huge statue of Jose Artigas on horseback. He is the hero of Uruguay, and his tomb is in a quiet room beneath the statue.",
+      "levels": {
+        "starter": "Jose Artigas is Uruguay's hero. His statue shows him on a horse!",
+        "early": "Jose Artigas is the hero of Uruguay. A huge statue shows him on horseback! It stands in Independence Square.",
+        "growing": "A huge statue of Jose Artigas on horseback stands in the middle of Independence Square. He is the hero of Uruguay. His tomb is in a quiet room beneath the statue."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Montevideo's Legislative Palace, where laws are made, is built from more than 50 different kinds of marble. Its halls shine with pink, green, white, and gold stone.",
+      "levels": {
+        "starter": "Laws are made in a stone palace. It shines pink and green!",
+        "early": "Montevideo's Legislative Palace is where laws are made. It is built from more than 50 kinds of marble!",
+        "growing": "Montevideo's Legislative Palace is where laws are made. It is built from more than 50 different kinds of marble. Its halls shine with pink, green, white, and gold stone!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Giant letters spelling MONTEVIDEO stand on a beach in the city. Visitors climb on the letters and take pictures with the river sparkling behind them.",
+      "levels": {
+        "starter": "Big letters on a beach spell MONTEVIDEO! People climb on them.",
+        "early": "Giant letters on a beach spell MONTEVIDEO. Visitors climb on them and take pictures!",
+        "growing": "On a beach in Montevideo, giant letters spell out the city's name. Visitors climb on the letters and snap pictures, with the sparkling river behind them!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "A story says the city got its name when a sailor on a Spanish ship spotted the hill by the bay and called out that he saw a mountain. The hill still has an old fort and lighthouse on top.",
+      "levels": {
+        "starter": "Montevideo's name may come from a sailor! He called a hill a mountain.",
+        "early": "A story says the city's name came from a sailor. He spotted a hill and called it a mountain!",
+        "growing": "A story says the city got its name from a sailor on a Spanish ship. He spotted the hill by the bay and shouted that he saw a mountain!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Montevideo began about 300 years ago as a Spanish fort built to guard the great river. The old gate of the fort still stands at the entrance to the Old Town.",
+      "levels": {
+        "starter": "Long ago, Montevideo was a fort. Its old gate still stands!",
+        "early": "About 300 years ago, Montevideo began as a Spanish fort. Its old gate still stands!",
+        "growing": "Montevideo began about 300 years ago as a Spanish fort. It was built to guard the great river. Its old gate still stands at the entrance to the Old Town."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 1.3 million people live in Montevideo. Nearly half of all the people in Uruguay live in the capital and the towns right around it.",
+      "levels": {
+        "starter": "Lots of people live in Montevideo. Nearly half of Uruguay lives around it!",
+        "early": "More than a million people live in Montevideo. Nearly half of Uruguay lives in or around it!",
+        "growing": "About 1.3 million people live in Montevideo. Nearly half of all Uruguayans live in the capital or the towns around it."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Almost everyone in Montevideo carries a thermos under one arm and sips mate, a warm herbal tea, from a gourd through a metal straw, even while walking down the street.",
+      "levels": {
+        "starter": "Almost everyone in Montevideo sips mate! It is a warm tea.",
+        "early": "Almost everyone in Montevideo sips mate, a warm tea. They drink it through a metal straw, even while walking!",
+        "growing": "Almost everyone in Montevideo carries a thermos under one arm. They sip mate, a warm herbal tea, from a gourd through a metal straw. They even sip while walking!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The chivito is Montevideo's favorite sandwich. It is piled high with thin steak, ham, cheese, lettuce, tomato, and a fried egg, and it is almost too tall to bite.",
+      "levels": {
+        "starter": "The chivito is a very tall sandwich! It has an egg on it.",
+        "early": "The chivito is Montevideo's favorite sandwich. It has steak, ham, cheese, an egg, and more!",
+        "growing": "The chivito is Montevideo's favorite sandwich. It is piled high with thin steak, ham, cheese, lettuce, tomato, and a fried egg. It is almost too tall to bite!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The Mercado del Puerto is an old iron market hall near the port of Montevideo. Inside, dozens of grills sizzle with meat and vegetables cooking over glowing wood coals.",
+      "levels": {
+        "starter": "Grills sizzle in an old market! Meat cooks over hot coals.",
+        "early": "The Mercado del Puerto is an old iron market. Inside, dozens of grills sizzle with meat!",
+        "growing": "Near the port of Montevideo stands the Mercado del Puerto, an old iron market hall. Inside, meat and vegetables sizzle on dozens of grills over glowing wood coals."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Candombe is a drumming tradition that started with African families in Montevideo. Groups of drummers march through the streets playing three sizes of drums in a thunderous rhythm.",
+      "levels": {
+        "starter": "Candombe is a kind of drumming. Drummers march down the street!",
+        "early": "Candombe drumming began with African families in Montevideo. Drummers march through the streets with three sizes of drums!",
+        "growing": "Candombe is a drumming tradition that started with African families in Montevideo. Drummers march through the streets in groups. They play three sizes of drums in a thunderous rhythm!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Montevideo has the longest Carnival in the world, lasting about 40 days. Singing groups called murgas perform in painted faces and glittery costumes on stages all over the city.",
+      "levels": {
+        "starter": "Carnival in Montevideo is very long! It is the world's longest.",
+        "early": "Montevideo has the longest Carnival in the world. It lasts about 40 days! Singers paint their faces.",
+        "growing": "Montevideo has the longest Carnival in the world, lasting about 40 days. Singing groups called murgas wear painted faces and glittery costumes. They perform on stages all over the city!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Montevideo speak Spanish with a special accent. They say the letter combination l-l like sh, so the word for street, calle, sounds like ca-shay.",
+      "levels": {
+        "starter": "People in Montevideo speak Spanish. They say calle like ca-shay!",
+        "early": "People in Montevideo speak Spanish with a special accent. The word for street, calle, sounds like ca-shay!",
+        "growing": "People in Montevideo speak Spanish with a special accent. They say the letters l-l like sh. So the word for street, calle, sounds like ca-shay!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Montevideo are Catholic, but Uruguay keeps religion and government very separate. The Christmas holiday is officially called Family Day there.",
+      "levels": {
+        "starter": "Many people in Montevideo are Catholic. Christmas is officially Family Day there!",
+        "early": "Many people in Montevideo are Catholic. But in Uruguay, Christmas is officially called Family Day!",
+        "growing": "Many people in Montevideo are Catholic. But Uruguay keeps religion and government very separate. Its Christmas holiday is officially called Family Day!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The very first World Cup soccer final was played in Montevideo at the Centenario Stadium, and Uruguay won it. The stadium is still used for big games.",
+      "levels": {
+        "starter": "Uruguay won the first World Cup! The final was in Montevideo.",
+        "early": "The very first World Cup final was played in Montevideo. Uruguay won it! The stadium is still used.",
+        "growing": "The very first World Cup soccer final was played at the Centenario Stadium in Montevideo. Uruguay won it, and the stadium is still used for big games!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Montevideo has two famous soccer teams, Penarol and Nacional. Almost everyone in the city grows up cheering for one of them, and their games are the biggest events of the year.",
+      "levels": {
+        "starter": "Two big soccer teams play in Montevideo! Kids cheer for one.",
+        "early": "Montevideo has two famous soccer teams, Penarol and Nacional. Almost everyone cheers for one of them!",
+        "growing": "Montevideo has two famous soccer teams, Penarol and Nacional. Almost everyone in the city grows up cheering for one of them. Their games are the biggest events of the year!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The most famous tango song in the world, La Cumparsita, was written in Montevideo by a young student. Tango dancers still glide to its music in the city's plazas.",
+      "levels": {
+        "starter": "La Cumparsita is a famous tango song. It was written in Montevideo!",
+        "early": "La Cumparsita is the world's most famous tango song. A student wrote it in Montevideo!",
+        "growing": "The most famous tango song in the world is La Cumparsita. A young student wrote it in Montevideo. Tango dancers still glide to its music in the city's plazas."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "A noisy bird called the tero struts around the parks of Montevideo on long legs. It is Uruguay's national bird, and it screeches loudly whenever anyone comes near its nest.",
+      "levels": {
+        "starter": "The tero bird has long legs. It gets loud near its nest!",
+        "early": "The tero is Uruguay's national bird. It screeches loudly if anyone comes near its nest!",
+        "growing": "A noisy bird called the tero struts around Montevideo's parks on long legs. It is Uruguay's national bird, and it screeches loudly whenever anyone comes near its nest."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Montevideo built the very first planetarium in Latin America, a dome where stars are projected on the ceiling. Schoolchildren still visit it to learn about the night sky.",
+      "levels": {
+        "starter": "A star dome is in Montevideo. It was the first in Latin America!",
+        "early": "Montevideo built the first planetarium in Latin America. Stars are shown on its ceiling!",
+        "growing": "Montevideo built the very first planetarium in Latin America. It is a dome where stars are projected on the ceiling. Schoolchildren still visit to learn about the night sky."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Teatro Solis in Montevideo is the oldest theater in Uruguay, with red velvet seats and golden balconies. Ballets, operas, and children's plays are performed there.",
+      "levels": {
+        "starter": "Uruguay's oldest theater is in Montevideo. It has red seats!",
+        "early": "The Teatro Solis is the oldest theater in Uruguay. Kids can see plays there!",
+        "growing": "The Teatro Solis in Montevideo is the oldest theater in Uruguay. It has red velvet seats and golden balconies. Ballets, operas, and children's plays are performed there."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Montevideo is the capital of Uruguay. The country's president and lawmakers work in the city, and the Uruguayan flag with its smiling sun flies over the government buildings.",
+      "levels": {
+        "starter": "Montevideo is the capital of Uruguay. The flag has a smiling sun!",
+        "early": "Montevideo is the capital of Uruguay. The president and lawmakers work there! The flag has a smiling sun.",
+        "growing": "Montevideo is the capital of Uruguay, where the president and lawmakers work. The Uruguayan flag, with its smiling sun, flies over the government buildings."
+      }
+    }
   ]
 }

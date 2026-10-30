@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-chn",
   "facts": [
-    { "topic": "geography", "text": "Chengdu is in southwestern China, on a wide, flat plain ringed by mountains. The soil is so rich that the area has been called the Land of Plenty for thousands of years." },
-    { "topic": "geography", "text": "Chengdu is often cloudy and misty. There is an old saying that dogs in this part of China bark at the sun, because they see it so rarely!" },
-    { "topic": "population", "text": "More than 16 million people live in Chengdu, making it one of the biggest cities in China. Even so, it is known as a relaxed, slow-paced place." },
-    { "topic": "government", "text": "Chengdu is the capital of Sichuan Province, a part of China where more than 80 million people live, more than in any single state in America." },
-    { "topic": "animals", "text": "Chengdu is the home of the giant panda. At the city's panda base, scientists care for dozens of pandas and the fuzzy babies born there each year." },
-    { "topic": "animals", "text": "A newborn panda is tiny, pink, and about the size of a stick of butter. By the time it grows up, it may eat about 40 pounds of bamboo in a single day." },
-    { "topic": "animals", "text": "Red pandas live at Chengdu's panda base too. They are about the size of a house cat, with rusty red fur and a long striped tail." },
-    { "topic": "landmarks", "text": "Jinli Street in Chengdu looks like a town from long ago, with wooden shops, red lanterns, and stalls selling sugar paintings and puppets." },
-    { "topic": "landmarks", "text": "The Wide and Narrow Alleys are old streets in Chengdu lined with courtyard houses more than 100 years old, where people sip tea and listen to storytellers." },
-    { "topic": "landmarks", "text": "A giant panda sculpture climbs up the outside of a shopping mall in the center of Chengdu, peeking over the roof as if it wants to see what is happening down on the street." },
-    { "topic": "landmarks", "text": "Chengdu has one of the largest buildings in the world. The New Century Global Center is so big that it holds an indoor beach with a fake sun and a glowing sunset wall." },
-    { "topic": "history", "text": "Chengdu is more than 2,300 years old and has kept the same name and the same spot the whole time, which is very rare for a city in China." },
-    { "topic": "history", "text": "About 1,000 years ago, Chengdu became the first place in the world to use paper money. Before that, people had to carry heavy strings of metal coins." },
-    { "topic": "history", "text": "For two thousand years, Chengdu was famous for weaving silk brocade. Weavers rinsed the cloth in the river, and the city is still nicknamed the Brocade City." },
-    { "topic": "history", "text": "Near Chengdu, people dug up bronze masks more than 3,000 years old with huge ears and eyes that stick out like tubes. No one knows exactly who made them or why." },
-    { "topic": "science", "text": "More than 2,200 years ago, people near Chengdu built a clever system that splits a river to water the farms without a dam. It still works and still waters the fields!" },
-    { "topic": "culture", "text": "Chengdu is a city of teahouses. People sit for hours in bamboo chairs, sipping jasmine tea, cracking sunflower seeds, playing games, and chatting with friends." },
-    { "topic": "culture", "text": "In Sichuan opera, performed in Chengdu, actors change their painted masks in the blink of an eye, so fast that nobody can see how it is done." },
-    { "topic": "food", "text": "Chengdu is famous for spicy food. Sichuan peppercorns make your lips tingle and buzz, and red chili peppers add the heat. Locals call the feeling ma la, numbing and spicy." },
-    { "topic": "food", "text": "Mapo tofu, a dish of soft tofu in a spicy red sauce, was invented in Chengdu more than 100 years ago at a tiny restaurant run by a grandmother." },
-    { "topic": "food", "text": "Hot pot is a favorite meal in Chengdu. A big pot of bubbling broth sits in the middle of the table, and everyone dips meat, mushrooms, and vegetables to cook them." },
-    { "topic": "language", "text": "People in Chengdu speak Mandarin Chinese, but with their own local accent and words. When something is comfortable or wonderful, they say it is ba shi." },
-    { "topic": "religion", "text": "Chengdu has Buddhist temples and Taoist temples that are hundreds of years old. At one Taoist temple, visitors rub two bronze goats for good luck." },
-    { "topic": "people", "text": "Du Fu, one of China's most loved poets, lived in a thatched cottage in Chengdu about 1,200 years ago and wrote hundreds of poems there. A park now marks the spot." },
-    { "topic": "holidays", "text": "During Chinese New Year, Chengdu's parks glow with enormous lanterns shaped like pandas, dragons, and flowers, some as tall as a house." }
+    {
+      "topic": "geography",
+      "text": "Chengdu is in southwestern China, on a wide, flat plain ringed by mountains. The soil is so rich that the area has been called the Land of Plenty for thousands of years.",
+      "levels": {
+        "starter": "Chengdu is in China. People call it the Land of Plenty!",
+        "early": "Chengdu sits on a flat plain in China. The soil is so rich! The area is called the Land of Plenty.",
+        "growing": "Chengdu is in southwestern China, on a wide, flat plain ringed by mountains. The soil is very rich. For thousands of years, the area has been called the Land of Plenty!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Chengdu is often cloudy and misty. There is an old saying that dogs in this part of China bark at the sun, because they see it so rarely!",
+      "levels": {
+        "starter": "Chengdu is often cloudy. People say dogs bark at the sun!",
+        "early": "Chengdu is often cloudy and misty. An old saying claims dogs there bark at the sun!",
+        "growing": "Chengdu is often cloudy and misty. An old saying claims that dogs in this part of China bark at the sun. They see it so rarely!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 16 million people live in Chengdu, making it one of the biggest cities in China. Even so, it is known as a relaxed, slow-paced place.",
+      "levels": {
+        "starter": "Lots of people live in Chengdu. But it feels calm and slow!",
+        "early": "More than 16 million people live in Chengdu! Still, it is known as a calm, slow place.",
+        "growing": "More than 16 million people live in Chengdu, one of the biggest cities in China. Even so, it is known as a relaxed, slow-paced place."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Chengdu is the capital of Sichuan Province, a part of China where more than 80 million people live, more than in any single state in America.",
+      "levels": {
+        "starter": "Chengdu is the capital of Sichuan. Lots of people live there!",
+        "early": "Chengdu is the capital of Sichuan Province. More than 80 million people live in Sichuan! That is more than any American state.",
+        "growing": "Chengdu is the capital of Sichuan Province, a part of China. More than 80 million people live there. That is more than in any single state in America!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Chengdu is the home of the giant panda. At the city's panda base, scientists care for dozens of pandas and the fuzzy babies born there each year.",
+      "levels": {
+        "starter": "Chengdu is home to the giant panda! Baby pandas are born there.",
+        "early": "Chengdu is the home of the giant panda. Scientists at the panda base care for dozens of pandas!",
+        "growing": "Chengdu is the home of the giant panda. At the city's panda base, scientists care for dozens of pandas. They also care for the fuzzy babies born there each year!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "A newborn panda is tiny, pink, and about the size of a stick of butter. By the time it grows up, it may eat about 40 pounds of bamboo in a single day.",
+      "levels": {
+        "starter": "A baby panda is tiny and pink. A big one eats lots of bamboo!",
+        "early": "A newborn panda is tiny and pink. Later, it may eat about 40 pounds of bamboo daily!",
+        "growing": "A newborn panda is tiny, pink, and about the size of a stick of butter. Once grown, it may eat about 40 pounds of bamboo in a single day!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Red pandas live at Chengdu's panda base too. They are about the size of a house cat, with rusty red fur and a long striped tail.",
+      "levels": {
+        "starter": "Red pandas live in Chengdu too. They are about cat size!",
+        "early": "Red pandas live at Chengdu's panda base too! They are about as big as a house cat.",
+        "growing": "Red pandas live at Chengdu's panda base too. They are about the size of a house cat. They have rusty red fur and a long striped tail!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Jinli Street in Chengdu looks like a town from long ago, with wooden shops, red lanterns, and stalls selling sugar paintings and puppets.",
+      "levels": {
+        "starter": "Jinli Street looks very old. It has red lanterns!",
+        "early": "Jinli Street in Chengdu looks like an old town. It has wooden shops and red lanterns!",
+        "growing": "Jinli Street in Chengdu looks like a town from long ago. It has wooden shops, red lanterns, and stalls selling sugar paintings and puppets!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Wide and Narrow Alleys are old streets in Chengdu lined with courtyard houses more than 100 years old, where people sip tea and listen to storytellers.",
+      "levels": {
+        "starter": "Chengdu has old streets. People sip tea and hear stories!",
+        "early": "The Wide and Narrow Alleys are old streets in Chengdu. People sip tea and listen to storytellers there!",
+        "growing": "The Wide and Narrow Alleys are old streets in Chengdu. They are lined with courtyard houses more than 100 years old. People sip tea and listen to storytellers there."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A giant panda sculpture climbs up the outside of a shopping mall in the center of Chengdu, peeking over the roof as if it wants to see what is happening down on the street.",
+      "levels": {
+        "starter": "A big panda statue climbs a mall! It peeks over the roof.",
+        "early": "A giant panda sculpture climbs up a mall in Chengdu! It peeks over the roof at the street.",
+        "growing": "A giant panda sculpture climbs up the outside of a shopping mall in central Chengdu. It peeks over the roof as if it wants to see the street below!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Chengdu has one of the largest buildings in the world. The New Century Global Center is so big that it holds an indoor beach with a fake sun and a glowing sunset wall.",
+      "levels": {
+        "starter": "Chengdu has a huge building. It has a beach inside!",
+        "early": "Chengdu has one of the biggest buildings in the world! It has a beach inside with a fake sun!",
+        "growing": "Chengdu has one of the largest buildings in the world. The New Century Global Center even holds an indoor beach! It has a fake sun and a glowing sunset wall."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Chengdu is more than 2,300 years old and has kept the same name and the same spot the whole time, which is very rare for a city in China.",
+      "levels": {
+        "starter": "Chengdu is very old. It still has the same name!",
+        "early": "Chengdu is over 2,300 years old! It has always had the same name and spot. That is rare for a Chinese city.",
+        "growing": "Chengdu is more than 2,300 years old. It has kept the same name and the same spot the whole time. That is very rare for a city in China!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "About 1,000 years ago, Chengdu became the first place in the world to use paper money. Before that, people had to carry heavy strings of metal coins.",
+      "levels": {
+        "starter": "Paper money was first used in Chengdu! No more heavy coins.",
+        "early": "Chengdu was the first place to use paper money! Before, people carried heavy strings of coins.",
+        "growing": "Chengdu was the first place in the world to use paper money. That was about 1,000 years ago! Before that, people had to carry heavy strings of metal coins."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "For two thousand years, Chengdu was famous for weaving silk brocade. Weavers rinsed the cloth in the river, and the city is still nicknamed the Brocade City.",
+      "levels": {
+        "starter": "Chengdu made silk cloth for so long! Its nickname is the Brocade City.",
+        "early": "For two thousand years, Chengdu was famous for silk cloth! It is still called the Brocade City.",
+        "growing": "For two thousand years, Chengdu was famous for weaving silk brocade. Weavers rinsed the cloth in the river. The city is still nicknamed the Brocade City!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Near Chengdu, people dug up bronze masks more than 3,000 years old with huge ears and eyes that stick out like tubes. No one knows exactly who made them or why.",
+      "levels": {
+        "starter": "People dug up old masks near Chengdu. They have huge eyes and ears!",
+        "early": "Old bronze masks were dug up near Chengdu. Their eyes stick out like tubes! No one knows exactly who made them.",
+        "growing": "Near Chengdu, people dug up bronze masks more than 3,000 years old. They have huge ears and eyes that stick out like tubes. No one knows exactly who made them or why."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "More than 2,200 years ago, people near Chengdu built a clever system that splits a river to water the farms without a dam. It still works and still waters the fields!",
+      "levels": {
+        "starter": "Long ago, people split a river. It still waters farms near Chengdu!",
+        "early": "Long ago, people near Chengdu split a river. It waters the farms with no dam! It still works.",
+        "growing": "More than 2,200 years ago, people near Chengdu built a clever water system. It splits a river to water the farms without a dam. It still works!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Chengdu is a city of teahouses. People sit for hours in bamboo chairs, sipping jasmine tea, cracking sunflower seeds, playing games, and chatting with friends.",
+      "levels": {
+        "starter": "Chengdu has lots of tea shops. People sit and chat for hours!",
+        "early": "Chengdu is a city of teahouses. People sit for hours in bamboo chairs. They sip tea and chat with friends!",
+        "growing": "Chengdu is a city of teahouses. People sit for hours in bamboo chairs, sipping jasmine tea and cracking sunflower seeds. They play games and chat with friends!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Sichuan opera, performed in Chengdu, actors change their painted masks in the blink of an eye, so fast that nobody can see how it is done.",
+      "levels": {
+        "starter": "Actors in Chengdu change masks so fast! No one sees how.",
+        "early": "In Chengdu's Sichuan opera, actors change masks in a blink! Nobody can see how it is done.",
+        "growing": "Sichuan opera is performed in Chengdu. Its actors change their painted masks in the blink of an eye! It is so fast that nobody can see how it is done."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Chengdu is famous for spicy food. Sichuan peppercorns make your lips tingle and buzz, and red chili peppers add the heat. Locals call the feeling ma la, numbing and spicy.",
+      "levels": {
+        "starter": "Chengdu has very spicy food! It can make your lips tingle.",
+        "early": "Chengdu is famous for spicy food! Sichuan peppercorns make your lips tingle and buzz. Red chili peppers add heat.",
+        "growing": "Chengdu is famous for spicy food. Sichuan peppercorns make your lips tingle, and red chili peppers add heat. Locals call the feeling ma la, numbing and spicy!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Mapo tofu, a dish of soft tofu in a spicy red sauce, was invented in Chengdu more than 100 years ago at a tiny restaurant run by a grandmother.",
+      "levels": {
+        "starter": "Mapo tofu began in Chengdu. A grandma ran the place!",
+        "early": "Mapo tofu is soft tofu in a spicy red sauce. It was invented at a grandma's tiny restaurant in Chengdu!",
+        "growing": "Mapo tofu is soft tofu in a spicy red sauce. It was invented in Chengdu more than 100 years ago. It came from a tiny restaurant run by a grandmother!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Hot pot is a favorite meal in Chengdu. A big pot of bubbling broth sits in the middle of the table, and everyone dips meat, mushrooms, and vegetables to cook them.",
+      "levels": {
+        "starter": "People in Chengdu love hot pot! You cook food in a big pot.",
+        "early": "Hot pot is a favorite in Chengdu. Everyone cooks food in a bubbling pot at the table!",
+        "growing": "Hot pot is a favorite meal in Chengdu. A big pot of bubbling broth sits in the middle of the table. Everyone dips meat, mushrooms, and vegetables to cook them!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Chengdu speak Mandarin Chinese, but with their own local accent and words. When something is comfortable or wonderful, they say it is ba shi.",
+      "levels": {
+        "starter": "People in Chengdu say ba shi. It means comfy or great!",
+        "early": "People in Chengdu speak Mandarin Chinese with their own accent. When something is great, they say it is ba shi!",
+        "growing": "People in Chengdu speak Mandarin Chinese, but with their own local accent and words. When something is comfortable or wonderful, they say it is ba shi!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Chengdu has Buddhist temples and Taoist temples that are hundreds of years old. At one Taoist temple, visitors rub two bronze goats for good luck.",
+      "levels": {
+        "starter": "Chengdu has very old temples. People rub bronze goats for luck!",
+        "early": "Chengdu has temples that are hundreds of years old. At one, people rub two bronze goats for luck!",
+        "growing": "Chengdu has Buddhist and Taoist temples that are hundreds of years old. At one Taoist temple, visitors rub two bronze goats for good luck!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Du Fu, one of China's most loved poets, lived in a thatched cottage in Chengdu about 1,200 years ago and wrote hundreds of poems there. A park now marks the spot.",
+      "levels": {
+        "starter": "A loved poet lived in Chengdu. He wrote lots of poems!",
+        "early": "Du Fu is one of China's most loved poets. He wrote hundreds of poems in Chengdu long ago!",
+        "growing": "Du Fu, one of China's most loved poets, lived in a thatched cottage in Chengdu. About 1,200 years ago, he wrote hundreds of poems there. A park now marks the spot."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "During Chinese New Year, Chengdu's parks glow with enormous lanterns shaped like pandas, dragons, and flowers, some as tall as a house.",
+      "levels": {
+        "starter": "At New Year, Chengdu parks glow! Some lanterns look like pandas.",
+        "early": "During Chinese New Year, Chengdu's parks glow with huge lanterns! Some are shaped like pandas and dragons.",
+        "growing": "During Chinese New Year, Chengdu's parks glow with enormous lanterns. They are shaped like pandas, dragons, and flowers. Some are as tall as a house!"
+      }
+    }
   ]
 }

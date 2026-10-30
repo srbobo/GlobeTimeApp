@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-mwi",
   "facts": [
-    { "topic": "geography", "text": "Lilongwe is in the middle of Malawi, on a high, grassy plateau about 3,400 feet above sea level. The Lilongwe River winds right through the city." },
-    { "topic": "government", "text": "Lilongwe is the capital of Malawi. The country's offices and parliament sit in an area called Capital Hill, a few miles from the busy Old Town." },
-    { "topic": "population", "text": "About 1 million people live in Lilongwe, making it the biggest city in Malawi. It has grown quickly from a small town into a sprawling capital." },
-    { "topic": "history", "text": "Lilongwe began as a small trading post beside the river in the early 1900s. It became Malawi's capital in 1975, taking over from the older town of Zomba." },
-    { "topic": "language", "text": "People in Lilongwe speak Chichewa and English. In Chichewa, zikomo means thank you, and muli bwanji is how you ask someone how they are doing." },
-    { "topic": "religion", "text": "Most people in Lilongwe are Christian, and the city has many churches, including Maula Cathedral. There are also mosques for the city's Muslim families." },
-    { "topic": "culture", "text": "Malawi is nicknamed the Warm Heart of Africa because its people are known for being so friendly, and visitors to Lilongwe are greeted with big smiles and handshakes." },
-    { "topic": "culture", "text": "Women in Lilongwe often wear a chitenje, a long piece of brightly patterned cloth wrapped as a skirt. It is also used to carry babies snugly on their backs." },
-    { "topic": "food", "text": "The main food in Lilongwe is nsima, a thick, smooth porridge made from corn flour. People roll it into balls with their fingers and dip it into stews of beans, greens, or fish." },
-    { "topic": "food", "text": "Chambo, a tasty fish from Lake Malawi, is a favorite meal in the city. For a snack, kids love mandasi, which are puffy fried doughnuts sold warm at roadside stands." },
-    { "topic": "landmarks", "text": "The Lilongwe Wildlife Centre is a rescue center in the middle of the city where orphaned and injured monkeys, antelope, and other animals are cared for until they can go back to the wild." },
-    { "topic": "landmarks", "text": "The Old Town Market in Lilongwe buzzes with sellers offering tomatoes, dried fish, woven baskets, and bright cloth, all crowded together under umbrellas and tin roofs." },
-    { "topic": "landmarks", "text": "Malawi's lawmakers meet in a grand parliament building in Lilongwe, and the city's national stadium nearby seats about 40,000 fans." },
-    { "topic": "fun", "text": "Lilongwe's neighborhoods are known by numbers instead of names. People say they live in Area 10 or Area 47, and the numbers go all the way past 50!" },
-    { "topic": "fun", "text": "Bicycle taxis are a popular way to get around Lilongwe. The rider sits on a padded seat behind the cyclist, who pedals through the streets for a small fare." },
-    { "topic": "geography", "text": "Lake Malawi, one of the largest lakes in Africa, is about a two-hour drive east of Lilongwe. Families go there to swim, fish, and play on sandy beaches." },
-    { "topic": "animals", "text": "Lake Malawi, near Lilongwe, has more kinds of fish than any other lake on Earth, hundreds of them brightly colored little cichlids that you can see in aquariums around the world." },
-    { "topic": "animals", "text": "Dzalanyama Forest, a short drive from Lilongwe, is a favorite spot for birdwatchers. Hundreds of kinds of birds live there, from tiny sunbirds to bright bee-eaters." },
-    { "topic": "science", "text": "Even though Lilongwe is in the tropics, it sits so high up that nights in June and July can get chilly, with temperatures sometimes dropping into the 40s." },
-    { "topic": "geography", "text": "In September and October, the jacaranda trees of Lilongwe burst into bloom, covering the streets with a carpet of purple flowers." },
-    { "topic": "sports", "text": "Soccer is the most popular sport in Lilongwe, and netball is a big favorite with girls. Children play both on dusty fields after school." },
-    { "topic": "music", "text": "At celebrations around Lilongwe, drummers and masked dancers perform the Gule Wamkulu, a famous dance of the Chewa people, with dancers in wild costumes that spin and leap." },
-    { "topic": "holidays", "text": "Malawi celebrates Independence Day on July 6 with parades and music in Lilongwe. Mother's Day in October is also a national holiday, when children honor their moms." },
-    { "topic": "people", "text": "Many of the people in Lilongwe are Chewa, the largest group in Malawi, whose language, Chichewa, is spoken across the country." },
-    { "topic": "geography", "text": "The Lilongwe River flows through the city and then joins other rivers on its way to Lake Malawi, carrying water from the plateau down to the lake." }
+    {
+      "topic": "geography",
+      "text": "Lilongwe is in the middle of Malawi, on a high, grassy plateau about 3,400 feet above sea level. The Lilongwe River winds right through the city.",
+      "levels": {
+        "starter": "Lilongwe is in the middle of Malawi. A river winds through it!",
+        "early": "Lilongwe is in the middle of Malawi. It sits on high, grassy land. The Lilongwe River winds through it!",
+        "growing": "Lilongwe is in the middle of Malawi. It sits on a high, grassy plateau about 3,400 feet above sea level. The Lilongwe River winds right through the city!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Lilongwe is the capital of Malawi. The country's offices and parliament sit in an area called Capital Hill, a few miles from the busy Old Town.",
+      "levels": {
+        "starter": "Lilongwe is the capital of Malawi! Leaders work on Capital Hill.",
+        "early": "Lilongwe is the capital of Malawi. The parliament and government offices are on Capital Hill!",
+        "growing": "Lilongwe is the capital of Malawi. Its government offices and parliament sit on Capital Hill. That area is a few miles from the busy Old Town."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 1 million people live in Lilongwe, making it the biggest city in Malawi. It has grown quickly from a small town into a sprawling capital.",
+      "levels": {
+        "starter": "Lots of people live in Lilongwe! It is the biggest city in Malawi.",
+        "early": "About 1 million people live in Lilongwe. It is the biggest city in Malawi! It grew fast from a small town.",
+        "growing": "About 1 million people live in Lilongwe, the biggest city in Malawi. It has grown quickly from a small town into a sprawling capital!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Lilongwe began as a small trading post beside the river in the early 1900s. It became Malawi's capital in 1975, taking over from the older town of Zomba.",
+      "levels": {
+        "starter": "Lilongwe began as a small trading spot. Now it is the capital!",
+        "early": "Lilongwe began as a small trading post by the river. It became Malawi's capital in 1975!",
+        "growing": "Lilongwe began as a small trading post beside the river in the early 1900s. In 1975, it became Malawi's capital, taking over from the older town of Zomba."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Lilongwe speak Chichewa and English. In Chichewa, zikomo means thank you, and muli bwanji is how you ask someone how they are doing.",
+      "levels": {
+        "starter": "People in Lilongwe say zikomo. It means thank you!",
+        "early": "People in Lilongwe speak Chichewa and English. In Chichewa, zikomo means thank you! Muli bwanji asks how you are.",
+        "growing": "People in Lilongwe speak Chichewa and English. In Chichewa, zikomo means thank you. To ask how someone is doing, you say muli bwanji!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Lilongwe are Christian, and the city has many churches, including Maula Cathedral. There are also mosques for the city's Muslim families.",
+      "levels": {
+        "starter": "Most people in Lilongwe are Christian. There are mosques too.",
+        "early": "Most people in Lilongwe are Christian. The city has many churches! There are also mosques for Muslim families.",
+        "growing": "Most people in Lilongwe are Christian. The city has many churches, such as Maula Cathedral. It also has mosques for its Muslim families."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Malawi is nicknamed the Warm Heart of Africa because its people are known for being so friendly, and visitors to Lilongwe are greeted with big smiles and handshakes.",
+      "levels": {
+        "starter": "Malawi has a nice nickname. It is the Warm Heart of Africa!",
+        "early": "Malawi is called the Warm Heart of Africa. Its people are known for being friendly! Visitors to Lilongwe get big smiles.",
+        "growing": "Malawi is nicknamed the Warm Heart of Africa. Its people are known for being so friendly! Visitors to Lilongwe are greeted with big smiles and handshakes."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Women in Lilongwe often wear a chitenje, a long piece of brightly patterned cloth wrapped as a skirt. It is also used to carry babies snugly on their backs.",
+      "levels": {
+        "starter": "Women in Lilongwe often wear bright cloth. It can carry babies too!",
+        "early": "Women in Lilongwe often wear a chitenje. It is a long, bright cloth wrapped as a skirt. It also holds babies snugly!",
+        "growing": "Women in Lilongwe often wear a chitenje as a skirt. It is a long piece of brightly patterned cloth. Women also use it to carry babies snugly on their backs!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The main food in Lilongwe is nsima, a thick, smooth porridge made from corn flour. People roll it into balls with their fingers and dip it into stews of beans, greens, or fish.",
+      "levels": {
+        "starter": "Nsima is thick corn porridge. People roll it into balls!",
+        "early": "Lilongwe's main food is nsima, a thick corn porridge. People roll it into balls and dip it in stew!",
+        "growing": "The main food in Lilongwe is nsima, a thick, smooth porridge made from corn flour. People roll it into balls with their fingers and dip it into stews!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Chambo, a tasty fish from Lake Malawi, is a favorite meal in the city. For a snack, kids love mandasi, which are puffy fried doughnuts sold warm at roadside stands.",
+      "levels": {
+        "starter": "Chambo is a tasty lake fish. Kids love puffy doughnuts too!",
+        "early": "Chambo is a tasty fish from Lake Malawi. Kids love mandasi, puffy fried doughnuts sold warm!",
+        "growing": "Chambo, a tasty fish from Lake Malawi, is a favorite meal in Lilongwe. For a snack, kids love mandasi, puffy fried doughnuts sold warm at roadside stands!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Lilongwe Wildlife Centre is a rescue center in the middle of the city where orphaned and injured monkeys, antelope, and other animals are cared for until they can go back to the wild.",
+      "levels": {
+        "starter": "Lilongwe has a center for hurt animals. Then they go back to the wild!",
+        "early": "The Lilongwe Wildlife Centre cares for hurt and orphaned animals. When they are ready, they go back to the wild!",
+        "growing": "The Lilongwe Wildlife Centre is a rescue center in the city. It cares for orphaned and injured monkeys, antelope, and other animals. When ready, they return to the wild!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Old Town Market in Lilongwe buzzes with sellers offering tomatoes, dried fish, woven baskets, and bright cloth, all crowded together under umbrellas and tin roofs.",
+      "levels": {
+        "starter": "Lilongwe has a busy old market! Sellers have tomatoes and fish.",
+        "early": "The Old Town Market in Lilongwe is very busy! Sellers offer tomatoes, dried fish, baskets, and bright cloth.",
+        "growing": "The Old Town Market in Lilongwe buzzes with sellers. They offer tomatoes, dried fish, woven baskets, and bright cloth. Everything is crowded together under umbrellas and tin roofs!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Malawi's lawmakers meet in a grand parliament building in Lilongwe, and the city's national stadium nearby seats about 40,000 fans.",
+      "levels": {
+        "starter": "Malawi's lawmakers meet in Lilongwe! A big stadium is nearby.",
+        "early": "Malawi's lawmakers meet in a grand building in Lilongwe. The national stadium nearby holds about 40,000 fans!",
+        "growing": "Malawi's lawmakers meet in a grand parliament building in Lilongwe. Nearby, the city's national stadium seats about 40,000 fans!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Lilongwe's neighborhoods are known by numbers instead of names. People say they live in Area 10 or Area 47, and the numbers go all the way past 50!",
+      "levels": {
+        "starter": "Parts of Lilongwe have numbers, not names! One is Area 10.",
+        "early": "Lilongwe's neighborhoods have numbers instead of names! People live in places like Area 10 or Area 47.",
+        "growing": "Lilongwe's neighborhoods are known by numbers instead of names. People say they live in Area 10 or Area 47. The numbers go all the way past 50!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Bicycle taxis are a popular way to get around Lilongwe. The rider sits on a padded seat behind the cyclist, who pedals through the streets for a small fare.",
+      "levels": {
+        "starter": "Lilongwe has bike taxis! You sit behind the rider.",
+        "early": "Bicycle taxis are a popular way to get around Lilongwe. You sit on a padded seat behind the cyclist!",
+        "growing": "Bicycle taxis are a popular way to get around Lilongwe. Passengers sit on a padded seat behind the cyclist, who pedals for a small fare."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Lake Malawi, one of the largest lakes in Africa, is about a two-hour drive east of Lilongwe. Families go there to swim, fish, and play on sandy beaches.",
+      "levels": {
+        "starter": "Lake Malawi is a big lake! Families swim and play there.",
+        "early": "Lake Malawi is one of Africa's largest lakes. It is about two hours from Lilongwe. Families swim and fish there!",
+        "growing": "Lake Malawi is one of the largest lakes in Africa. It is about a two-hour drive east of Lilongwe. Families swim, fish, and play on its sandy beaches!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Lake Malawi, near Lilongwe, has more kinds of fish than any other lake on Earth, hundreds of them brightly colored little cichlids that you can see in aquariums around the world.",
+      "levels": {
+        "starter": "Lake Malawi is full of bright fish. No lake has more kinds!",
+        "early": "Lake Malawi is near Lilongwe. No other lake on Earth has more kinds of fish! Many are bright little cichlids.",
+        "growing": "Lake Malawi, near Lilongwe, has more kinds of fish than any other lake on Earth. Hundreds of them are brightly colored little cichlids, found in aquariums around the world!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Dzalanyama Forest, a short drive from Lilongwe, is a favorite spot for birdwatchers. Hundreds of kinds of birds live there, from tiny sunbirds to bright bee-eaters.",
+      "levels": {
+        "starter": "Dzalanyama Forest is full of birds! Some are tiny sunbirds.",
+        "early": "Dzalanyama Forest is a short drive from Lilongwe. Hundreds of kinds of birds live there! Bird fans love it.",
+        "growing": "Birdwatchers love Dzalanyama Forest, a short drive from Lilongwe. Hundreds of kinds of birds live there, like tiny sunbirds and bright bee-eaters!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Even though Lilongwe is in the tropics, it sits so high up that nights in June and July can get chilly, with temperatures sometimes dropping into the 40s.",
+      "levels": {
+        "starter": "Lilongwe is up high. June nights can get chilly!",
+        "early": "Lilongwe is in the tropics, but it sits up high. So June and July nights can get chilly!",
+        "growing": "Even though Lilongwe is in the tropics, it sits very high up. Nights in June and July can get chilly, sometimes dropping into the 40s!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "In September and October, the jacaranda trees of Lilongwe burst into bloom, covering the streets with a carpet of purple flowers.",
+      "levels": {
+        "starter": "Lilongwe's trees bloom purple! The streets get covered in flowers.",
+        "early": "In September and October, Lilongwe's jacaranda trees bloom. Purple flowers cover the streets like a carpet!",
+        "growing": "In September and October, the jacaranda trees of Lilongwe burst into bloom. Their purple flowers cover the streets like a carpet!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the most popular sport in Lilongwe, and netball is a big favorite with girls. Children play both on dusty fields after school.",
+      "levels": {
+        "starter": "Soccer is the top sport in Lilongwe! Girls love netball too.",
+        "early": "Soccer is the most popular sport in Lilongwe. Netball is a big favorite with girls! Kids play after school.",
+        "growing": "Soccer is the most popular sport in Lilongwe. Netball is a big favorite with girls. After school, children play both on dusty fields!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "At celebrations around Lilongwe, drummers and masked dancers perform the Gule Wamkulu, a famous dance of the Chewa people, with dancers in wild costumes that spin and leap.",
+      "levels": {
+        "starter": "Masked dancers spin and leap! The dance is the Gule Wamkulu.",
+        "early": "At celebrations, masked dancers perform the Gule Wamkulu. It is a famous dance of the Chewa people! The dancers spin and leap.",
+        "growing": "At celebrations around Lilongwe, drummers and masked dancers perform the Gule Wamkulu. This famous Chewa dance has dancers in wild costumes who spin and leap!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Malawi celebrates Independence Day on July 6 with parades and music in Lilongwe. Mother's Day in October is also a national holiday, when children honor their moms.",
+      "levels": {
+        "starter": "Malawi has Independence Day in July! Lilongwe has parades and music.",
+        "early": "Malawi celebrates Independence Day on July 6. Lilongwe has parades and music! Mother's Day is a holiday too.",
+        "growing": "Malawi celebrates Independence Day on July 6 with parades and music in Lilongwe. Mother's Day in October is a national holiday too, when children honor their moms!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Many of the people in Lilongwe are Chewa, the largest group in Malawi, whose language, Chichewa, is spoken across the country.",
+      "levels": {
+        "starter": "Many people in Lilongwe are Chewa! Their language is Chichewa.",
+        "early": "Many people in Lilongwe are Chewa. They are the largest group in Malawi! Their language is Chichewa.",
+        "growing": "Many people in Lilongwe are Chewa, the largest group in Malawi. Their language, Chichewa, is spoken across the whole country!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Lilongwe River flows through the city and then joins other rivers on its way to Lake Malawi, carrying water from the plateau down to the lake.",
+      "levels": {
+        "starter": "The Lilongwe River flows through the city. It goes to a big lake!",
+        "early": "The Lilongwe River flows through the city. It joins other rivers on its way to Lake Malawi!",
+        "growing": "The Lilongwe River flows through the city. Then it joins other rivers, carrying water from the plateau down to Lake Malawi!"
+      }
+    }
   ]
 }

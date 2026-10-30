@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-bhs",
   "facts": [
-    { "topic": "geography", "text": "Nassau is the capital of the Bahamas. It sits on an island called New Providence, which is only about 21 miles long and 7 miles wide." },
-    { "topic": "geography", "text": "Just off the shore near Nassau, the sea floor suddenly drops into a deep trench called the Tongue of the Ocean, more than 6,000 feet deep." },
-    { "topic": "population", "text": "About 275,000 people live in and around Nassau. That is about 7 out of every 10 people in the whole country of the Bahamas!" },
-    { "topic": "language", "text": "English is the official language in Nassau, and Bahamians also speak a friendly local dialect with its own special words and sayings." },
-    { "topic": "religion", "text": "Most people in Nassau are Christian, and the city has many churches. On Sunday mornings, singing pours out of their open doors. Christ Church Cathedral downtown is more than 180 years old." },
-    { "topic": "culture", "text": "Junkanoo is Nassau's biggest party. Early on the morning after Christmas and again on New Year's Day, dancers in huge, colorful costumes parade down Bay Street to the beat of goatskin drums, cowbells, and whistles." },
-    { "topic": "food", "text": "Conch, which is pronounced konk, is a big sea snail and the favorite food in Nassau. People eat it chopped up in a tangy salad, fried in crispy fritters, or battered as cracked conch." },
-    { "topic": "food", "text": "A favorite dessert in Nassau is guava duff, a rolled-up cake filled with sweet guava fruit, steamed and served warm with a buttery sauce." },
-    { "topic": "landmarks", "text": "The Queen's Staircase in Nassau is a set of 66 steps carved by hand out of solid limestone rock more than 200 years ago. Tall trees shade the narrow passage, and it feels cool even on hot days." },
-    { "topic": "landmarks", "text": "Nassau has three old stone forts built to protect its harbor. Fort Fincastle on the hill is shaped like the front of a paddle-wheel boat." },
-    { "topic": "history", "text": "About 300 years ago, Nassau was a hideout for real pirates, including the famous Blackbeard. Their ships filled the harbor until the British navy chased them away." },
-    { "topic": "history", "text": "Nassau was named more than 300 years ago after a Dutch prince, William of Orange-Nassau, who had become the king of England." },
-    { "topic": "government", "text": "The buildings around Nassau's Parliament Square are painted bright pink with white trim, and inside them the country's leaders meet to make laws." },
-    { "topic": "animals", "text": "Flamingos are the national bird of the Bahamas. At Ardastra Gardens in Nassau, trained flamingos march in a parade, turning and stopping together on command." },
-    { "topic": "animals", "text": "The warm, clear waters around Nassau are home to sea turtles, stingrays, colorful parrotfish, and reef sharks swimming over coral reefs." },
-    { "topic": "fun", "text": "Nassau is one of the busiest cruise ship ports in the world. On some days, five or six giant ships are docked in the harbor at the same time." },
-    { "topic": "fun", "text": "Paradise Island, connected to Nassau by two bridges, used to be called Hog Island. Its name was changed to sound more inviting to visitors!" },
-    { "topic": "culture", "text": "At Nassau's Straw Market, women weave palm leaves into hats, bags, baskets, and dolls, a craft passed down through Bahamian families for generations." },
-    { "topic": "music", "text": "Rake-and-scrape is the traditional music of the Bahamas. Musicians in Nassau make its rhythm by scraping a handsaw with a screwdriver while a goatskin drum and accordion play along." },
-    { "topic": "sports", "text": "Runners from the Bahamas have won Olympic gold medals in relay races, and young athletes in Nassau train at the national stadium hoping to race for their country one day." },
-    { "topic": "people", "text": "Sidney Poitier spent part of his boyhood in Nassau. He grew up to become a movie star and the first Black actor to win the Academy Award for Best Actor." },
-    { "topic": "science", "text": "The sand on Nassau's beaches is soft and white because it is made from tiny bits of crushed coral and seashells, not from ground-up rock like many other beaches." },
-    { "topic": "science", "text": "The water around Nassau is so clear and shallow that from an airplane the sea looks like it is painted in stripes of turquoise and deep blue." },
-    { "topic": "holidays", "text": "On July 10, Bahamians in Nassau celebrate Independence Day with fireworks over the harbor, flag-raising, and Junkanoo music late into the night." },
-    { "topic": "fun", "text": "In Nassau, cars drive on the left side of the road, just like in Britain, so visitors from the United States have to look the other way before crossing the street." }
+    {
+      "topic": "geography",
+      "text": "Nassau is the capital of the Bahamas. It sits on an island called New Providence, which is only about 21 miles long and 7 miles wide.",
+      "levels": {
+        "starter": "Nassau is the capital of the Bahamas. It is on a small island!",
+        "early": "Nassau is the capital of the Bahamas. It sits on an island called New Providence. It is only about 21 miles long!",
+        "growing": "Nassau, the capital of the Bahamas, sits on an island called New Providence. The island is only about 21 miles long and 7 miles wide!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Just off the shore near Nassau, the sea floor suddenly drops into a deep trench called the Tongue of the Ocean, more than 6,000 feet deep.",
+      "levels": {
+        "starter": "The sea floor near Nassau drops fast. It gets so deep!",
+        "early": "Near Nassau, the sea floor suddenly drops. This deep trench is the Tongue of the Ocean! It is over 6,000 feet deep.",
+        "growing": "Just off the shore near Nassau, the sea floor suddenly drops into a deep trench. It is called the Tongue of the Ocean. It is more than 6,000 feet deep!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 275,000 people live in and around Nassau. That is about 7 out of every 10 people in the whole country of the Bahamas!",
+      "levels": {
+        "starter": "Lots of people live around Nassau. Most people in the Bahamas live there!",
+        "early": "About 275,000 people live in and around Nassau. That is most of the people in the Bahamas!",
+        "growing": "Nassau and the area around it are home to about 275,000 people. That is about 7 out of every 10 people in the whole Bahamas!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is the official language in Nassau, and Bahamians also speak a friendly local dialect with its own special words and sayings.",
+      "levels": {
+        "starter": "People in Nassau speak English. They have fun local words too!",
+        "early": "English is the official language in Nassau. Bahamians also have a friendly local way of talking!",
+        "growing": "English is the official language in Nassau. Bahamians also speak a friendly local dialect that has its own special words and sayings."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Nassau are Christian, and the city has many churches. On Sunday mornings, singing pours out of their open doors. Christ Church Cathedral downtown is more than 180 years old.",
+      "levels": {
+        "starter": "Most people in Nassau are Christian. Singing pours out of churches on Sundays!",
+        "early": "Most people in Nassau are Christian. On Sundays, singing pours out of church doors! Christ Church Cathedral is over 180 years old.",
+        "growing": "Nassau has many churches, and most people there are Christian. Singing pours from their open doors on Sunday mornings. Downtown, Christ Church Cathedral is over 180 years old!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Junkanoo is Nassau's biggest party. Early on the morning after Christmas and again on New Year's Day, dancers in huge, colorful costumes parade down Bay Street to the beat of goatskin drums, cowbells, and whistles.",
+      "levels": {
+        "starter": "Junkanoo is a big party in Nassau. Dancers wear huge costumes!",
+        "early": "Junkanoo is Nassau's biggest party! Dancers in huge costumes parade to drums. It happens after Christmas and on New Year's Day.",
+        "growing": "Junkanoo is Nassau's biggest party. It happens the morning after Christmas and again on New Year's Day. Dancers in huge costumes parade down Bay Street to goatskin drums and cowbells!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Conch, which is pronounced konk, is a big sea snail and the favorite food in Nassau. People eat it chopped up in a tangy salad, fried in crispy fritters, or battered as cracked conch.",
+      "levels": {
+        "starter": "Conch is a big sea snail. People in Nassau love to eat it!",
+        "early": "Conch, said konk, is a big sea snail. It is Nassau's favorite food! People eat it in salads or fried.",
+        "growing": "Conch, pronounced konk, is a big sea snail and the favorite food in Nassau. People eat it in a tangy salad, in crispy fritters, or battered as cracked conch."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite dessert in Nassau is guava duff, a rolled-up cake filled with sweet guava fruit, steamed and served warm with a buttery sauce.",
+      "levels": {
+        "starter": "Nassau has a cake called guava duff. It is warm and sweet!",
+        "early": "Guava duff is a favorite dessert in Nassau. It is a rolled-up cake filled with sweet guava!",
+        "growing": "Guava duff is a favorite dessert in Nassau. This rolled-up cake is filled with sweet guava fruit. It is steamed and served warm with a buttery sauce!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Queen's Staircase in Nassau is a set of 66 steps carved by hand out of solid limestone rock more than 200 years ago. Tall trees shade the narrow passage, and it feels cool even on hot days.",
+      "levels": {
+        "starter": "The Queen's Staircase is in Nassau. People carved each step by hand!",
+        "early": "The Queen's Staircase in Nassau has 66 steps. People carved them by hand from solid rock! Tall trees keep it cool.",
+        "growing": "The Queen's Staircase in Nassau was carved by hand from limestone over 200 years ago. Tall trees shade its 66 steps, so it feels cool even on hot days!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Nassau has three old stone forts built to protect its harbor. Fort Fincastle on the hill is shaped like the front of a paddle-wheel boat.",
+      "levels": {
+        "starter": "Nassau has three old stone forts. One looks like a boat!",
+        "early": "Nassau has three old stone forts that guarded its harbor. Fort Fincastle looks like the front of a paddle-wheel boat!",
+        "growing": "Nassau has three old stone forts, built to protect its harbor. Fort Fincastle, up on the hill, is shaped like the front of a paddle-wheel boat."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "About 300 years ago, Nassau was a hideout for real pirates, including the famous Blackbeard. Their ships filled the harbor until the British navy chased them away.",
+      "levels": {
+        "starter": "Real pirates once hid in Nassau! Blackbeard was one.",
+        "early": "About 300 years ago, real pirates hid in Nassau! Blackbeard was one of them. The British navy chased them away.",
+        "growing": "About 300 years ago, Nassau was a hideout for real pirates, like the famous Blackbeard. Their ships filled the harbor until the British navy chased them away."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Nassau was named more than 300 years ago after a Dutch prince, William of Orange-Nassau, who had become the king of England.",
+      "levels": {
+        "starter": "Nassau is named for a prince. He became a king!",
+        "early": "Nassau got its name from a Dutch prince. He had become king of England! That was over 300 years ago.",
+        "growing": "More than 300 years ago, Nassau was named after a Dutch prince. He was William of Orange-Nassau, who had become the king of England."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The buildings around Nassau's Parliament Square are painted bright pink with white trim, and inside them the country's leaders meet to make laws.",
+      "levels": {
+        "starter": "Nassau has bright pink buildings. Leaders make laws inside!",
+        "early": "The buildings around Parliament Square in Nassau are bright pink! Inside, the country's leaders make laws.",
+        "growing": "The buildings around Nassau's Parliament Square are painted bright pink with white trim. Inside them, the country's leaders meet to make laws."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Flamingos are the national bird of the Bahamas. At Ardastra Gardens in Nassau, trained flamingos march in a parade, turning and stopping together on command.",
+      "levels": {
+        "starter": "Flamingos march in a parade in Nassau! They stop together.",
+        "early": "Flamingos are the national bird of the Bahamas. In Nassau, trained flamingos march in a parade!",
+        "growing": "Flamingos are the national bird of the Bahamas. At Ardastra Gardens in Nassau, trained flamingos march in a parade. They turn and stop together on command!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The warm, clear waters around Nassau are home to sea turtles, stingrays, colorful parrotfish, and reef sharks swimming over coral reefs.",
+      "levels": {
+        "starter": "Sea turtles swim by Nassau. So do stingrays and bright fish!",
+        "early": "Warm, clear waters surround Nassau. Sea turtles, stingrays, and parrotfish swim over coral reefs!",
+        "growing": "The waters around Nassau are warm and clear. Sea turtles, stingrays, colorful parrotfish, and reef sharks swim over coral reefs there."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Nassau is one of the busiest cruise ship ports in the world. On some days, five or six giant ships are docked in the harbor at the same time.",
+      "levels": {
+        "starter": "Lots of giant ships visit Nassau. Some days, many dock at once!",
+        "early": "Nassau has one of the world's busiest cruise ports. Some days, five or six giant ships dock at once!",
+        "growing": "Nassau is one of the busiest cruise ship ports in the world. On some days, five or six giant ships are docked in the harbor together!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Paradise Island, connected to Nassau by two bridges, used to be called Hog Island. Its name was changed to sound more inviting to visitors!",
+      "levels": {
+        "starter": "Paradise Island used to be Hog Island! The name was changed.",
+        "early": "Paradise Island is joined to Nassau by two bridges. It used to be called Hog Island! The name was changed for visitors.",
+        "growing": "Paradise Island is connected to Nassau by two bridges. It used to be called Hog Island! The name was changed to sound more inviting to visitors."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "At Nassau's Straw Market, women weave palm leaves into hats, bags, baskets, and dolls, a craft passed down through Bahamian families for generations.",
+      "levels": {
+        "starter": "Women in Nassau weave palm leaves. They make hats and bags!",
+        "early": "At Nassau's Straw Market, women weave palm leaves. They make hats, bags, baskets, and dolls! This craft is passed down in families.",
+        "growing": "At Nassau's Straw Market, women weave palm leaves into hats, bags, baskets, and dolls. Bahamian families have passed this craft down for generations."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Rake-and-scrape is the traditional music of the Bahamas. Musicians in Nassau make its rhythm by scraping a handsaw with a screwdriver while a goatskin drum and accordion play along.",
+      "levels": {
+        "starter": "Musicians in Nassau scrape a saw! It makes a fun beat.",
+        "early": "Rake-and-scrape is the music of the Bahamas. Players in Nassau scrape a saw with a screwdriver!",
+        "growing": "Rake-and-scrape is the traditional music of the Bahamas. In Nassau, musicians make its rhythm by scraping a handsaw with a screwdriver. A goatskin drum and an accordion play along!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Runners from the Bahamas have won Olympic gold medals in relay races, and young athletes in Nassau train at the national stadium hoping to race for their country one day.",
+      "levels": {
+        "starter": "Runners from the Bahamas have won gold! Young runners in Nassau train hard.",
+        "early": "Runners from the Bahamas have won Olympic gold in relays! Young athletes in Nassau train hard to race one day.",
+        "growing": "Runners from the Bahamas have won Olympic gold medals in relay races. In Nassau, young athletes train at the national stadium. They hope to race for their country one day!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Sidney Poitier spent part of his boyhood in Nassau. He grew up to become a movie star and the first Black actor to win the Academy Award for Best Actor.",
+      "levels": {
+        "starter": "Sidney Poitier was a boy in Nassau. He became a movie star!",
+        "early": "Sidney Poitier lived in Nassau for part of his boyhood. He grew up to be a movie star!",
+        "growing": "Sidney Poitier spent part of his boyhood in Nassau. He became a movie star. He was also the first Black actor to win the Academy Award for Best Actor!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The sand on Nassau's beaches is soft and white because it is made from tiny bits of crushed coral and seashells, not from ground-up rock like many other beaches.",
+      "levels": {
+        "starter": "Nassau has soft white sand. It comes from coral and shells!",
+        "early": "The sand on Nassau's beaches is soft and white. It is made of crushed coral and seashells!",
+        "growing": "The sand on Nassau's beaches is soft and white. It comes from tiny bits of crushed coral and seashells. Many other beaches are made of ground-up rock instead."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The water around Nassau is so clear and shallow that from an airplane the sea looks like it is painted in stripes of turquoise and deep blue.",
+      "levels": {
+        "starter": "The sea by Nassau is so clear! From a plane it looks striped.",
+        "early": "The water around Nassau is very clear and shallow. From an airplane, it looks like blue stripes!",
+        "growing": "The water around Nassau is so clear and shallow! From an airplane, the sea looks painted in stripes of turquoise and deep blue."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On July 10, Bahamians in Nassau celebrate Independence Day with fireworks over the harbor, flag-raising, and Junkanoo music late into the night.",
+      "levels": {
+        "starter": "Nassau has fireworks on Independence Day! The music goes late.",
+        "early": "On July 10, Nassau celebrates Independence Day. There are fireworks over the harbor and Junkanoo music!",
+        "growing": "On July 10, Bahamians in Nassau celebrate Independence Day. There are fireworks over the harbor, flag-raising, and Junkanoo music late into the night!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "In Nassau, cars drive on the left side of the road, just like in Britain, so visitors from the United States have to look the other way before crossing the street.",
+      "levels": {
+        "starter": "Cars in Nassau drive on the left! Look the other way to cross.",
+        "early": "Cars in Nassau drive on the left, like in Britain. Visitors from the United States must look the other way!",
+        "growing": "In Nassau, cars drive on the left side of the road, just like in Britain. So visitors from the United States must look the other way before crossing!"
+      }
+    }
   ]
 }

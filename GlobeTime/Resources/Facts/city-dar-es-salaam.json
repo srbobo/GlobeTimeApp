@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-tza",
   "facts": [
-    { "topic": "language", "text": "The name Dar es Salaam comes from Arabic and means haven of peace. People in the city speak Swahili, and many also speak English." },
-    { "topic": "language", "text": "In Dar es Salaam, people greet each other with jambo or habari, and say asante for thank you. The Swahili word simba means lion, and rafiki means friend." },
-    { "topic": "geography", "text": "Dar es Salaam is the biggest city in Tanzania. It lies on the coast of the Indian Ocean around a deep, calm harbor shaped like a bent arm." },
-    { "topic": "geography", "text": "Dar es Salaam is close to the equator, so the sun rises and sets at almost the same time every day of the year, and it is warm all year round." },
-    { "topic": "geography", "text": "Ferries leave Dar es Salaam for the island of Zanzibar, which is only about two hours away across the sparkling blue water." },
-    { "topic": "government", "text": "Dodoma is the official capital of Tanzania, but Dar es Salaam is the country's largest city, its busiest port, and where much of the government still works." },
-    { "topic": "population", "text": "More than 5 million people live in Dar es Salaam, and it is one of the fastest growing cities in all of Africa." },
-    { "topic": "religion", "text": "In Dar es Salaam, Muslims and Christians live side by side. You can see mosques, a tall Catholic cathedral, a red-roofed Lutheran church, and Hindu temples all near the harbor." },
-    { "topic": "landmarks", "text": "The National Museum in Dar es Salaam keeps some of the oldest human fossils ever found, dug up by scientists in Tanzania's Olduvai Gorge." },
-    { "topic": "landmarks", "text": "Kariakoo Market in Dar es Salaam is a giant maze of stalls where people buy fruit, spices, cloth, shoes, and just about anything else you can think of." },
-    { "topic": "landmarks", "text": "At the Kivukoni fish market in Dar es Salaam, wooden sailboats called dhows bring in the morning catch, and buyers shout out prices for fish and octopus." },
-    { "topic": "landmarks", "text": "Bongoyo Island is a short boat ride from Dar es Salaam. It has white sand, clear water, and a coral reef full of colorful fish to see with a snorkel." },
-    { "topic": "culture", "text": "Tingatinga paintings, with bright colors and cartoon-like animals, were invented in Dar es Salaam in the 1960s by an artist named Edward Tingatinga." },
-    { "topic": "culture", "text": "Women in Dar es Salaam wear colorful cloths called kangas. Each one has a Swahili saying printed along the edge, like a little message to the world." },
-    { "topic": "culture", "text": "Crowded minibuses called dala dalas zip around Dar es Salaam, painted in bright colors and often decorated with pictures of soccer stars." },
-    { "topic": "food", "text": "A favorite street food in Dar es Salaam is chipsi mayai, which is french fries cooked right into an omelet and eaten with hot sauce." },
-    { "topic": "food", "text": "People in Dar es Salaam love nyama choma, meat grilled over hot coals, served with ugali, a thick corn porridge that you eat with your hands." },
-    { "topic": "food", "text": "On the beaches of Dar es Salaam, sellers chop open fresh coconuts to drink, and little fried doughnuts called mandazi are a favorite breakfast with spiced tea." },
-    { "topic": "music", "text": "Bongo Flava, Tanzania's popular music that mixes hip-hop with Swahili singing, was born in Dar es Salaam. Bongo is the city's nickname." },
-    { "topic": "sports", "text": "Dar es Salaam has two famous soccer rivals, Simba and Young Africans. When they play each other, the whole city turns red or yellow and green." },
-    { "topic": "animals", "text": "Along the coast near Dar es Salaam, sea turtles crawl up the beaches at night to lay their eggs, and dolphins sometimes swim beside the boats." },
-    { "topic": "history", "text": "Dar es Salaam began as a fishing village called Mzizima. In the 1860s a sultan from Zanzibar started building a new town and gave it its peaceful name." },
-    { "topic": "science", "text": "For hundreds of years, sailors in Dar es Salaam used the monsoon winds, which blow one way for half the year and the other way for the rest, to sail to Arabia and India." },
-    { "topic": "holidays", "text": "Every July, Dar es Salaam hosts a huge fair called Saba Saba, which means seven seven in Swahili, because it falls on the seventh day of the seventh month." },
-    { "topic": "fun", "text": "Did you know that the words hakuna matata really do mean no worries in Swahili? You might hear them spoken on the streets of Dar es Salaam." }
+    {
+      "topic": "language",
+      "text": "The name Dar es Salaam comes from Arabic and means haven of peace. People in the city speak Swahili, and many also speak English.",
+      "levels": {
+        "starter": "Dar es Salaam means haven of peace! People there speak Swahili.",
+        "early": "The name Dar es Salaam means haven of peace. People there speak Swahili. Many speak English too!",
+        "growing": "Dar es Salaam's name comes from Arabic. It means haven of peace! People there speak Swahili, and many speak English too."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "In Dar es Salaam, people greet each other with jambo or habari, and say asante for thank you. The Swahili word simba means lion, and rafiki means friend.",
+      "levels": {
+        "starter": "In Dar es Salaam, people say jambo. Asante means thank you!",
+        "early": "In Dar es Salaam, people say jambo to greet. Simba means lion, and rafiki means friend!",
+        "growing": "In Dar es Salaam, people greet each other with jambo or habari. They say asante for thank you. In Swahili, simba means lion and rafiki means friend."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Dar es Salaam is the biggest city in Tanzania. It lies on the coast of the Indian Ocean around a deep, calm harbor shaped like a bent arm.",
+      "levels": {
+        "starter": "Dar es Salaam is on the ocean. No city in Tanzania is bigger!",
+        "early": "Dar es Salaam is the biggest city in Tanzania. Its harbor is shaped like a bent arm!",
+        "growing": "Dar es Salaam is the biggest city in Tanzania. It lies on the coast of the Indian Ocean. Its deep, calm harbor is shaped like a bent arm."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Dar es Salaam is close to the equator, so the sun rises and sets at almost the same time every day of the year, and it is warm all year round.",
+      "levels": {
+        "starter": "Dar es Salaam is warm all year. Sunset is almost the same each day!",
+        "early": "Dar es Salaam is near the equator. It is warm all year. Sunrise is at almost the same time every day!",
+        "growing": "Dar es Salaam is close to the equator, so it is warm all year round. The sun rises and sets at almost the same time every day of the year."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Ferries leave Dar es Salaam for the island of Zanzibar, which is only about two hours away across the sparkling blue water.",
+      "levels": {
+        "starter": "Ferries leave Dar es Salaam for Zanzibar! It is an island.",
+        "early": "Ferries leave Dar es Salaam for the island of Zanzibar. The trip takes about two hours!",
+        "growing": "Ferries leave Dar es Salaam for the island of Zanzibar. It is only about two hours away across the sparkling blue water."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Dodoma is the official capital of Tanzania, but Dar es Salaam is the country's largest city, its busiest port, and where much of the government still works.",
+      "levels": {
+        "starter": "Dodoma is the capital of Tanzania. But Dar es Salaam is bigger!",
+        "early": "Dodoma is the official capital of Tanzania. Dar es Salaam is its biggest city. It is the busiest port too!",
+        "growing": "Dodoma is the official capital of Tanzania. But Dar es Salaam is its largest city and busiest port. Much of the government still works there, too."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 5 million people live in Dar es Salaam, and it is one of the fastest growing cities in all of Africa.",
+      "levels": {
+        "starter": "Dar es Salaam is a huge city. It keeps growing fast!",
+        "early": "More than 5 million people live in Dar es Salaam. It is growing very fast!",
+        "growing": "More than 5 million people live in Dar es Salaam. It is one of the fastest growing cities in all of Africa!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "In Dar es Salaam, Muslims and Christians live side by side. You can see mosques, a tall Catholic cathedral, a red-roofed Lutheran church, and Hindu temples all near the harbor.",
+      "levels": {
+        "starter": "Dar es Salaam has mosques and churches. They are near the harbor!",
+        "early": "In Dar es Salaam, Muslims and Christians are neighbors. Mosques, churches, and temples sit near the harbor!",
+        "growing": "In Dar es Salaam, Muslims and Christians live side by side. Near the harbor are mosques, a tall Catholic cathedral, and a red-roofed Lutheran church. There are Hindu temples too!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The National Museum in Dar es Salaam keeps some of the oldest human fossils ever found, dug up by scientists in Tanzania's Olduvai Gorge.",
+      "levels": {
+        "starter": "Dar es Salaam has a museum. It has very old human bones!",
+        "early": "A museum in Dar es Salaam keeps old human fossils. Some are among the oldest ever found!",
+        "growing": "Dar es Salaam's National Museum keeps some of the oldest human fossils ever found. Scientists dug them up in Tanzania's Olduvai Gorge."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Kariakoo Market in Dar es Salaam is a giant maze of stalls where people buy fruit, spices, cloth, shoes, and just about anything else you can think of.",
+      "levels": {
+        "starter": "Kariakoo Market is in Dar es Salaam. You can buy almost anything!",
+        "early": "Kariakoo Market is a maze of stalls. It is in Dar es Salaam. You can buy fruit, spices, and shoes!",
+        "growing": "Kariakoo Market in Dar es Salaam is a giant maze of stalls. People buy fruit, spices, cloth, shoes, and just about anything else you can think of."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "At the Kivukoni fish market in Dar es Salaam, wooden sailboats called dhows bring in the morning catch, and buyers shout out prices for fish and octopus.",
+      "levels": {
+        "starter": "Boats bring fish to Dar es Salaam. People shout out prices!",
+        "early": "Sailboats called dhows bring fish to Dar es Salaam. Buyers shout out prices for fish and octopus!",
+        "growing": "The Kivukoni fish market is in Dar es Salaam. Wooden sailboats called dhows bring in the morning catch there. Buyers shout out prices for fish and octopus!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Bongoyo Island is a short boat ride from Dar es Salaam. It has white sand, clear water, and a coral reef full of colorful fish to see with a snorkel.",
+      "levels": {
+        "starter": "Bongoyo Island has white sand. Bright fish swim there!",
+        "early": "Bongoyo Island is near Dar es Salaam. It has white sand. Its reef is full of colorful fish!",
+        "growing": "Bongoyo Island is a short boat ride from Dar es Salaam. It has white sand and clear water. With a snorkel, you can see a coral reef full of colorful fish!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Tingatinga paintings, with bright colors and cartoon-like animals, were invented in Dar es Salaam in the 1960s by an artist named Edward Tingatinga.",
+      "levels": {
+        "starter": "Tingatinga art began in Dar es Salaam. It has bright animals!",
+        "early": "Tingatinga paintings have bright colors and cartoon-like animals. They were invented in Dar es Salaam!",
+        "growing": "Tingatinga paintings have bright colors and cartoon-like animals. An artist named Edward Tingatinga invented them in Dar es Salaam in the 1960s."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Women in Dar es Salaam wear colorful cloths called kangas. Each one has a Swahili saying printed along the edge, like a little message to the world.",
+      "levels": {
+        "starter": "In Dar es Salaam, women wear kangas. Each kanga has a saying on it!",
+        "early": "Women in Dar es Salaam wear colorful cloths called kangas. Each one has a Swahili saying on it!",
+        "growing": "Women in Dar es Salaam wear colorful cloths called kangas. Each one has a Swahili saying printed along the edge. It is like a little message to the world!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Crowded minibuses called dala dalas zip around Dar es Salaam, painted in bright colors and often decorated with pictures of soccer stars.",
+      "levels": {
+        "starter": "Dala dalas zip around Dar es Salaam! These little buses are bright.",
+        "early": "Busy minibuses called dala dalas zip around Dar es Salaam. Many have pictures of soccer stars!",
+        "growing": "Crowded minibuses called dala dalas zip around Dar es Salaam. They are painted in bright colors and often decorated with pictures of soccer stars."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite street food in Dar es Salaam is chipsi mayai, which is french fries cooked right into an omelet and eaten with hot sauce.",
+      "levels": {
+        "starter": "Chipsi mayai is fries cooked in eggs! It is a street food.",
+        "early": "Chipsi mayai is a street food in Dar es Salaam. It is french fries cooked into an omelet!",
+        "growing": "A favorite street food in Dar es Salaam is chipsi mayai. It is french fries cooked right into an omelet, eaten with hot sauce."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "People in Dar es Salaam love nyama choma, meat grilled over hot coals, served with ugali, a thick corn porridge that you eat with your hands.",
+      "levels": {
+        "starter": "Nyama choma is grilled meat. People in Dar es Salaam love it!",
+        "early": "Dar es Salaam loves nyama choma, meat grilled on coals! You eat it with ugali, a thick corn porridge.",
+        "growing": "People in Dar es Salaam love nyama choma, meat grilled over hot coals. It is served with ugali, a thick corn porridge that you eat with your hands."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "On the beaches of Dar es Salaam, sellers chop open fresh coconuts to drink, and little fried doughnuts called mandazi are a favorite breakfast with spiced tea.",
+      "levels": {
+        "starter": "Sellers chop open coconuts on the beach. You can drink them!",
+        "early": "Sellers chop open fresh coconuts on Dar es Salaam beaches. Little fried doughnuts called mandazi are a favorite breakfast!",
+        "growing": "On the beaches of Dar es Salaam, sellers chop open fresh coconuts to drink. Little fried doughnuts called mandazi are a favorite breakfast with spiced tea."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Bongo Flava, Tanzania's popular music that mixes hip-hop with Swahili singing, was born in Dar es Salaam. Bongo is the city's nickname.",
+      "levels": {
+        "starter": "Bongo Flava began in Dar es Salaam! It is music with hip-hop.",
+        "early": "Bongo Flava mixes hip-hop with Swahili singing. It was born in Dar es Salaam!",
+        "growing": "Bongo Flava is Tanzania's popular music that mixes hip-hop with Swahili singing. It was born in Dar es Salaam, a city nicknamed Bongo."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Dar es Salaam has two famous soccer rivals, Simba and Young Africans. When they play each other, the whole city turns red or yellow and green.",
+      "levels": {
+        "starter": "Dar es Salaam has two soccer rivals! The city turns team colors.",
+        "early": "Simba and Young Africans are rivals in Dar es Salaam. When these soccer teams play, the city turns their colors!",
+        "growing": "Simba and Young Africans are two famous soccer rivals in Dar es Salaam. When they meet, the whole city turns red, or yellow and green!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Along the coast near Dar es Salaam, sea turtles crawl up the beaches at night to lay their eggs, and dolphins sometimes swim beside the boats.",
+      "levels": {
+        "starter": "Turtles lay eggs near Dar es Salaam! Dolphins swim by boats sometimes.",
+        "early": "Sea turtles lay eggs on beaches near Dar es Salaam! Dolphins sometimes swim beside the boats.",
+        "growing": "At night, sea turtles crawl up beaches near Dar es Salaam. They come to lay their eggs! Dolphins sometimes swim beside the boats along the coast."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Dar es Salaam began as a fishing village called Mzizima. In the 1860s a sultan from Zanzibar started building a new town and gave it its peaceful name.",
+      "levels": {
+        "starter": "Dar es Salaam was a fishing village! A sultan gave it its name.",
+        "early": "Dar es Salaam began as a fishing village called Mzizima. A sultan from Zanzibar gave it a peaceful name!",
+        "growing": "Dar es Salaam began as a fishing village called Mzizima. In the 1860s, a sultan from Zanzibar started building a new town. He gave it its peaceful name."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "For hundreds of years, sailors in Dar es Salaam used the monsoon winds, which blow one way for half the year and the other way for the rest, to sail to Arabia and India.",
+      "levels": {
+        "starter": "Dar es Salaam sailors rode the wind. It took them to India!",
+        "early": "Sailors in Dar es Salaam used the monsoon winds. The winds took them to Arabia and India!",
+        "growing": "For hundreds of years, sailors in Dar es Salaam used the monsoon winds. The winds blow one way for half the year, then back. They carried ships to Arabia and India!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every July, Dar es Salaam hosts a huge fair called Saba Saba, which means seven seven in Swahili, because it falls on the seventh day of the seventh month.",
+      "levels": {
+        "starter": "Saba Saba is a big July fair. It means seven seven!",
+        "early": "Dar es Salaam has a huge fair called Saba Saba. Saba Saba means seven seven in Swahili! It falls on July 7.",
+        "growing": "Every July, Dar es Salaam hosts a huge fair called Saba Saba. In Swahili, that means seven seven. It falls on the seventh day of the seventh month!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Did you know that the words hakuna matata really do mean no worries in Swahili? You might hear them spoken on the streets of Dar es Salaam.",
+      "levels": {
+        "starter": "Hakuna matata means no worries! People say it in Dar es Salaam.",
+        "early": "In Swahili, hakuna matata really means no worries! You might hear it in Dar es Salaam.",
+        "growing": "Did you know that hakuna matata really means no worries in Swahili? You might hear those words on the streets of Dar es Salaam!"
+      }
+    }
   ]
 }

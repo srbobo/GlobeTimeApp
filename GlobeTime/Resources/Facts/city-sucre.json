@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-bol",
   "facts": [
-    { "topic": "government", "text": "Sucre is the constitutional capital of Bolivia, where the country's highest court meets, while the president and congress work in the city of La Paz, so Bolivia has two capitals." },
-    { "topic": "culture", "text": "Sucre is nicknamed the White City because the buildings in its historic center are painted bright white, and people keep repainting them so the whole downtown gleams in the sun." },
-    { "topic": "geography", "text": "Sucre sits in a sunny valley in the Andes Mountains about 9,200 feet (2,800 meters) above sea level, higher than many mountain ski towns in the United States." },
-    { "topic": "geography", "text": "Two hills called Churuquella and Sica Sica rise on the edge of Sucre, and a giant statue of Christ stands on top of one of them, looking out over the city." },
-    { "topic": "history", "text": "Bolivia declared its independence in Sucre on August 6, 1825, in a building that is now called the House of Freedom, which visitors can still walk through." },
-    { "topic": "history", "text": "Sucre has had four different names over the centuries, including La Plata and Chuquisaca, and it was finally named after Antonio Jose de Sucre, a general who helped Bolivia become free." },
-    { "topic": "history", "text": "Sucre's university, founded in 1624, is one of the oldest in the Americas, older than any university in the United States." },
-    { "topic": "science", "text": "At the edge of Sucre, a tall cliff at a cement quarry is covered with more than 5,000 dinosaur footprints, left in soft mud about 68 million years ago." },
-    { "topic": "science", "text": "The dinosaur footprint cliff near Sucre was once a flat, muddy lakeshore, but the slow pushing-up of the Andes Mountains tilted it until it stands almost straight up like a wall." },
-    { "topic": "animals", "text": "Next to the footprint cliff, a dinosaur park in Sucre has life-size models of the dinosaurs that walked there, including a long-necked titanosaur as long as several school buses." },
-    { "topic": "landmarks", "text": "Plaza 25 de Mayo is Sucre's main square, shaded by tall palm trees and surrounded by the cathedral and old white buildings with wooden balconies." },
-    { "topic": "landmarks", "text": "From the hilltop monastery of La Recoleta, you can look out over all of Sucre's white walls and red clay roofs, which glow especially pretty at sunset." },
-    { "topic": "population", "text": "About 300,000 people live in Sucre, which is much smaller and quieter than Bolivia's biggest cities, La Paz and Santa Cruz." },
-    { "topic": "language", "text": "People in Sucre speak Spanish, and many also speak Quechua, an ancient language that was spoken by the Inca people long before the Spanish arrived." },
-    { "topic": "religion", "text": "Most people in Sucre are Catholic, and every September the city honors the Virgin of Guadalupe with a huge parade of dancers in sparkling costumes." },
-    { "topic": "food", "text": "A favorite morning snack in Sucre is the saltena, a baked pastry filled with juicy meat, potatoes and vegetables that you have to eat carefully so the soup inside does not spill." },
-    { "topic": "food", "text": "Sucre is famous in Bolivia for its chocolate, and little chocolate shops in the center sell bars and bonbons made right in the city." },
-    { "topic": "food", "text": "At Sucre's central market, vendors blend fresh fruit juices and sell plates of mondongo, a local dish of pork cooked in red chili sauce with corn and potatoes." },
-    { "topic": "culture", "text": "In the nearby town of Tarabuco, people wear leather hats shaped like old Spanish soldiers' helmets and weave colorful cloth, which they sell at a big Sunday market that many Sucre families visit." },
-    { "topic": "culture", "text": "A textile museum in Sucre displays beautiful hand-woven cloth made by Jalq'a and Tarabuco weavers, with patterns of strange animals, birds and twisting shapes." },
-    { "topic": "music", "text": "Street musicians in Sucre play the charango, a tiny guitar with a high, sweet sound, along with pan flutes and drums during festivals." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Sucre, and fans fill the Patria Stadium to cheer for the city's team, Universitario." },
-    { "topic": "holidays", "text": "On August 6, Bolivia's independence day, Sucre fills with parades, marching bands and flags of red, yellow and green, because the country was born in this very city." },
-    { "topic": "people", "text": "Juana Azurduy, a brave woman who led soldiers in the fight for Bolivia's independence, was born in the countryside near Sucre and is honored as a national hero." },
-    { "topic": "fun", "text": "Bolivian mothers often carry babies and groceries in a bright striped cloth called an aguayo tied over their shoulders, a sight you see all over Sucre's markets." }
+    {
+      "topic": "government",
+      "text": "Sucre is the constitutional capital of Bolivia, where the country's highest court meets, while the president and congress work in the city of La Paz, so Bolivia has two capitals.",
+      "levels": {
+        "starter": "Bolivia has two capitals! Sucre is one of them.",
+        "early": "Bolivia has two capitals! Its highest court meets in Sucre. The president works in La Paz.",
+        "growing": "Sucre is the constitutional capital of Bolivia, where the country's highest court meets. The president and congress work in La Paz, so Bolivia has two capitals!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Sucre is nicknamed the White City because the buildings in its historic center are painted bright white, and people keep repainting them so the whole downtown gleams in the sun.",
+      "levels": {
+        "starter": "Sucre is called the White City. Its buildings are bright white!",
+        "early": "Sucre is called the White City. The buildings downtown are painted bright white! People paint them again and again.",
+        "growing": "Sucre is nicknamed the White City. The buildings in its historic center are painted bright white. People keep repainting them, so the whole downtown gleams in the sun!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Sucre sits in a sunny valley in the Andes Mountains about 9,200 feet (2,800 meters) above sea level, higher than many mountain ski towns in the United States.",
+      "levels": {
+        "starter": "Sucre is high in the mountains. It is a sunny place!",
+        "early": "Sucre sits in a sunny valley in the Andes Mountains. It is about 9,200 feet up!",
+        "growing": "Sucre sits in a sunny valley in the Andes, about 9,200 feet above sea level. That is higher than many mountain ski towns in the United States!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Two hills called Churuquella and Sica Sica rise on the edge of Sucre, and a giant statue of Christ stands on top of one of them, looking out over the city.",
+      "levels": {
+        "starter": "Two hills rise by Sucre. A giant statue stands on one!",
+        "early": "Two hills rise on the edge of Sucre. A giant statue of Christ stands on one! It looks over the city.",
+        "growing": "Two hills called Churuquella and Sica Sica rise on the edge of Sucre. A giant statue of Christ stands on top of one, looking out over the city."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Bolivia declared its independence in Sucre on August 6, 1825, in a building that is now called the House of Freedom, which visitors can still walk through.",
+      "levels": {
+        "starter": "Bolivia became free in Sucre! You can visit the House of Freedom.",
+        "early": "Bolivia declared its independence in Sucre in 1825. It happened in the House of Freedom. Visitors can still walk through it!",
+        "growing": "Bolivia declared its independence in Sucre on August 6, 1825. It happened in a building now called the House of Freedom. Visitors can still walk through it!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Sucre has had four different names over the centuries, including La Plata and Chuquisaca, and it was finally named after Antonio Jose de Sucre, a general who helped Bolivia become free.",
+      "levels": {
+        "starter": "Sucre has had four names! It is named after a general.",
+        "early": "Sucre has had four different names! It was finally named after a general named Sucre. He helped Bolivia become free.",
+        "growing": "Sucre has had four names, including La Plata and Chuquisaca. It was finally named after Antonio Jose de Sucre. He was a general who helped Bolivia become free."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Sucre's university, founded in 1624, is one of the oldest in the Americas, older than any university in the United States.",
+      "levels": {
+        "starter": "Sucre has a very, very old college! It opened long, long ago.",
+        "early": "Sucre's university opened in 1624! It is older than any university in the United States.",
+        "growing": "Sucre's university was founded in 1624. It is one of the oldest in the Americas. It is even older than any university in the United States!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "At the edge of Sucre, a tall cliff at a cement quarry is covered with more than 5,000 dinosaur footprints, left in soft mud about 68 million years ago.",
+      "levels": {
+        "starter": "A cliff near Sucre has dino tracks! There are lots of them.",
+        "early": "A cliff near Sucre has over 5,000 dinosaur footprints! They were left in soft mud long, long ago.",
+        "growing": "On the edge of Sucre, a cliff at a cement quarry has dinosaur footprints. There are more than 5,000, left in soft mud about 68 million years ago!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The dinosaur footprint cliff near Sucre was once a flat, muddy lakeshore, but the slow pushing-up of the Andes Mountains tilted it until it stands almost straight up like a wall.",
+      "levels": {
+        "starter": "The footprint cliff was once flat ground. Now it stands up like a wall!",
+        "early": "The cliff near Sucre was once a muddy lakeshore. The rising Andes slowly tilted it up like a wall!",
+        "growing": "The dinosaur footprint cliff near Sucre was once a flat, muddy lakeshore. The slow rise of the Andes Mountains tilted it. Now it stands almost straight up like a wall!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Next to the footprint cliff, a dinosaur park in Sucre has life-size models of the dinosaurs that walked there, including a long-necked titanosaur as long as several school buses.",
+      "levels": {
+        "starter": "Sucre has a dinosaur park! One model is as long as buses.",
+        "early": "A dinosaur park in Sucre has life-size models. One is as long as several school buses!",
+        "growing": "In Sucre, a dinosaur park sits next to the footprint cliff. It has life-size models of the dinosaurs that walked there. One long-necked titanosaur is as long as several school buses!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Plaza 25 de Mayo is Sucre's main square, shaded by tall palm trees and surrounded by the cathedral and old white buildings with wooden balconies.",
+      "levels": {
+        "starter": "Sucre has a main square. Tall palm trees shade it!",
+        "early": "Plaza 25 de Mayo is Sucre's main square. Tall palm trees shade it! Old white buildings stand all around.",
+        "growing": "Plaza 25 de Mayo is Sucre's main square, shaded by tall palm trees. Around it are the cathedral and old white buildings with wooden balconies."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "From the hilltop monastery of La Recoleta, you can look out over all of Sucre's white walls and red clay roofs, which glow especially pretty at sunset.",
+      "levels": {
+        "starter": "A hill looks over all of Sucre! The city glows at sunset.",
+        "early": "From La Recoleta, you can see all of Sucre! Its white walls and red roofs glow at sunset.",
+        "growing": "From the hilltop monastery of La Recoleta, you can look out over all of Sucre. Its white walls and red clay roofs glow especially pretty at sunset."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 300,000 people live in Sucre, which is much smaller and quieter than Bolivia's biggest cities, La Paz and Santa Cruz.",
+      "levels": {
+        "starter": "Sucre is a quiet city. It is smaller than La Paz!",
+        "early": "About 300,000 people live in Sucre. It is smaller and quieter than La Paz!",
+        "growing": "About 300,000 people live in Sucre. It is much smaller and quieter than Bolivia's biggest cities, La Paz and Santa Cruz."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Sucre speak Spanish, and many also speak Quechua, an ancient language that was spoken by the Inca people long before the Spanish arrived.",
+      "levels": {
+        "starter": "People in Sucre speak Spanish. Many speak Quechua too!",
+        "early": "People in Sucre speak Spanish. Many also speak Quechua, a very old language! The Inca people spoke it.",
+        "growing": "People in Sucre speak Spanish, and many also speak Quechua. This ancient language was spoken by the Inca people long before the Spanish arrived."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Sucre are Catholic, and every September the city honors the Virgin of Guadalupe with a huge parade of dancers in sparkling costumes.",
+      "levels": {
+        "starter": "Most people in Sucre are Catholic. Dancers fill a big parade!",
+        "early": "Most people in Sucre are Catholic. Every September, the city has a huge parade! Dancers wear sparkling costumes.",
+        "growing": "Most people in Sucre are Catholic. Every September, the city honors the Virgin of Guadalupe. There is a huge parade of dancers in sparkling costumes!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite morning snack in Sucre is the saltena, a baked pastry filled with juicy meat, potatoes and vegetables that you have to eat carefully so the soup inside does not spill.",
+      "levels": {
+        "starter": "Sucre has a snack called a saltena. It has soup inside!",
+        "early": "In Sucre, saltenas are a favorite morning snack. Eat them carefully, or the soup inside will spill!",
+        "growing": "A favorite morning snack in Sucre is the saltena. It is a baked pastry filled with juicy meat, potatoes, and vegetables. Eat it carefully so the soup inside does not spill!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Sucre is famous in Bolivia for its chocolate, and little chocolate shops in the center sell bars and bonbons made right in the city.",
+      "levels": {
+        "starter": "Sucre is famous for chocolate! Little shops sell it.",
+        "early": "Sucre is famous in Bolivia for its chocolate. Little shops sell bars made right in the city!",
+        "growing": "Sucre is famous in Bolivia for its chocolate. Little chocolate shops in the center sell bars and bonbons made right in the city!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "At Sucre's central market, vendors blend fresh fruit juices and sell plates of mondongo, a local dish of pork cooked in red chili sauce with corn and potatoes.",
+      "levels": {
+        "starter": "Sucre's market sells fresh fruit juice! It sells a pork dish too.",
+        "early": "At Sucre's central market, vendors blend fresh fruit juices. They also sell mondongo, pork in red chili sauce!",
+        "growing": "At Sucre's central market, vendors blend fresh fruit juices. They also sell mondongo, a local dish of pork in red chili sauce. It also has corn and potatoes."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In the nearby town of Tarabuco, people wear leather hats shaped like old Spanish soldiers' helmets and weave colorful cloth, which they sell at a big Sunday market that many Sucre families visit.",
+      "levels": {
+        "starter": "People in Tarabuco wear hats like helmets! Families from Sucre visit its market.",
+        "early": "Tarabuco is a town near Sucre. People there wear hats shaped like old helmets! Many Sucre families visit its Sunday market.",
+        "growing": "In nearby Tarabuco, people wear leather hats shaped like old Spanish soldiers' helmets. They weave colorful cloth and sell it at a big Sunday market. Many Sucre families visit it!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "A textile museum in Sucre displays beautiful hand-woven cloth made by Jalq'a and Tarabuco weavers, with patterns of strange animals, birds and twisting shapes.",
+      "levels": {
+        "starter": "Sucre has a museum of woven cloth! The cloth has strange animals on it.",
+        "early": "A museum in Sucre shows beautiful hand-woven cloth. It has patterns of strange animals and birds!",
+        "growing": "A textile museum in Sucre displays beautiful hand-woven cloth by Jalq'a and Tarabuco weavers. Its patterns show strange animals, birds, and twisting shapes."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Street musicians in Sucre play the charango, a tiny guitar with a high, sweet sound, along with pan flutes and drums during festivals.",
+      "levels": {
+        "starter": "Sucre has a tiny guitar! It sounds high and sweet.",
+        "early": "Street musicians in Sucre play the charango. It is a tiny guitar with a sweet sound! They play pan flutes too.",
+        "growing": "Street musicians in Sucre play the charango. This tiny guitar has a high, sweet sound. During festivals, they also play pan flutes and drums!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Sucre, and fans fill the Patria Stadium to cheer for the city's team, Universitario.",
+      "levels": {
+        "starter": "Soccer is the top sport in Sucre. Fans fill the stadium!",
+        "early": "Soccer is the favorite sport in Sucre. Fans fill Patria Stadium to cheer for Universitario!",
+        "growing": "Sucre's favorite sport is soccer. Fans pack the Patria Stadium to cheer for Universitario, the city's team!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On August 6, Bolivia's independence day, Sucre fills with parades, marching bands and flags of red, yellow and green, because the country was born in this very city.",
+      "levels": {
+        "starter": "Bolivia was born in Sucre! There are parades each August.",
+        "early": "August 6 is Bolivia's independence day. Sucre fills with parades and flags! The country was born right there.",
+        "growing": "On August 6, Bolivia's independence day, Sucre fills with parades and marching bands. Red, yellow, and green flags fly everywhere. That is because the country was born in this very city!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Juana Azurduy, a brave woman who led soldiers in the fight for Bolivia's independence, was born in the countryside near Sucre and is honored as a national hero.",
+      "levels": {
+        "starter": "Juana Azurduy was a brave hero! She was born near Sucre.",
+        "early": "Juana Azurduy was born near Sucre. She was a brave woman who led soldiers! Bolivia honors her as a hero.",
+        "growing": "Juana Azurduy was born in the countryside near Sucre. She was a brave woman who led soldiers in the fight for Bolivia's independence. Bolivia honors her as a national hero."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Bolivian mothers often carry babies and groceries in a bright striped cloth called an aguayo tied over their shoulders, a sight you see all over Sucre's markets.",
+      "levels": {
+        "starter": "Moms carry babies in a striped cloth! You see it in Sucre.",
+        "early": "Bolivian mothers often carry babies in a bright striped cloth. It is called an aguayo! You see them all over Sucre.",
+        "growing": "Bolivian mothers often carry babies and groceries in a bright striped cloth called an aguayo. It is tied over their shoulders, a sight you see all over Sucre's markets."
+      }
+    }
   ]
 }

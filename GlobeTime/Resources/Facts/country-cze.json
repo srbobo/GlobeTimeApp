@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-europe",
   "facts": [
-    { "topic": "geography", "text": "The Czech Republic is a country in the middle of Europe with no coastline at all. It is surrounded by Germany, Poland, Slovakia, and Austria." },
-    { "topic": "geography", "text": "The country has two main regions, Bohemia in the west and Moravia in the east, with rolling hills, deep forests, and thousands of ponds dug long ago for raising fish." },
-    { "topic": "geography", "text": "The highest mountain in the Czech Republic is Mount Snezka, about 5,260 feet high. It sits right on the border with Poland, so you can stand in two countries at once." },
-    { "topic": "language", "text": "People speak Czech, which uses letters with little marks over them that change the sounds. Czech is famous for words with almost no vowels, like zmrzlina, the word for ice cream!" },
-    { "topic": "population", "text": "More than 10 million people live in the Czech Republic. More than a million of them live in Prague, the capital, which sits on the Vltava River." },
-    { "topic": "landmarks", "text": "Prague Castle is one of the largest castle complexes in the world. Rulers have lived there for more than 1,000 years, and it is still the home of the country's president." },
-    { "topic": "landmarks", "text": "The Charles Bridge in Prague is a stone bridge more than 600 years old, lined with 30 statues. Only people may cross it, no cars allowed." },
-    { "topic": "landmarks", "text": "Prague's Astronomical Clock is about 600 years old. Every hour, little figures of the twelve apostles parade past its windows while a golden rooster crows." },
-    { "topic": "landmarks", "text": "Cesky Krumlov is a fairy-tale town with a castle on a hill, red rooftops, and a river that winds in loops around it." },
-    { "topic": "culture", "text": "The Czech Republic has hundreds and hundreds of castles and palaces, more for its size than almost any other country in the world." },
-    { "topic": "culture", "text": "Puppet theater is a treasured Czech tradition. Wooden marionettes on strings have entertained children here for hundreds of years, and Prague is full of puppet shops." },
-    { "topic": "food", "text": "A favorite Czech meal is roast pork with dumplings and sauerkraut. Czech dumplings are soft slices of boiled bread dough, perfect for soaking up gravy." },
-    { "topic": "food", "text": "A popular sweet treat on the streets of Prague is trdelnik, dough wrapped around a wooden stick, roasted over hot coals, and rolled in sugar and cinnamon." },
-    { "topic": "food", "text": "Czech families love kolache, soft round buns with a dent in the middle filled with sweet plum jam, poppy seeds, or cheese." },
-    { "topic": "religion", "text": "Prague has many beautiful old churches, including Saint Vitus Cathedral with its tall spires and stained glass windows. Many Czechs are Christian, and many others follow no religion." },
-    { "topic": "history", "text": "Charles the Fourth, a king of Bohemia, founded Charles University in Prague in 1348. It is one of the oldest universities in all of Europe." },
-    { "topic": "history", "text": "The word robot comes from the Czech language. A writer named Karel Chapek used it about 100 years ago in a play about machines that look like people." },
-    { "topic": "science", "text": "Soft contact lenses were invented by a Czech scientist, Otto Wichterle. He built his first lens-making machine out of a children's building kit on his kitchen table." },
-    { "topic": "science", "text": "Sugar cubes were invented in a small Czech town more than 150 years ago, by a man whose wife had hurt her finger chopping up a big hard block of sugar." },
-    { "topic": "music", "text": "Great composers like Antonin Dvorak and Bedrich Smetana came from this land. Dvorak wrote his famous symphony From the New World while he was living in America." },
-    { "topic": "music", "text": "The polka is a lively dance that began in Bohemia nearly 200 years ago. Its quick hops and spins spread all over Europe and America." },
-    { "topic": "sports", "text": "Ice hockey is the most loved sport in the Czech Republic. Czech teams have won world championships, and kids skate on frozen ponds all winter long." },
-    { "topic": "holidays", "text": "On December 5, Saint Nicholas walks the streets with an angel and a devil. Children who were good get sweets and fruit, and naughty ones get a lump of coal or a potato." },
-    { "topic": "animals", "text": "Deep in Czech forests live red deer, wild boar, and lynx with tufted ears. Beavers, which had disappeared for a long time, have come back to Czech rivers." },
-    { "topic": "fun", "text": "Prague is called the City of a Hundred Spires because of all the pointed towers poking into the sky. Some people say there are really more than 500!" }
+    {
+      "topic": "geography",
+      "text": "The Czech Republic is a country in the middle of Europe with no coastline at all. It is surrounded by Germany, Poland, Slovakia, and Austria.",
+      "levels": {
+        "starter": "The Czech Republic has no sea coast. It is in the middle of Europe.",
+        "early": "The Czech Republic is in the middle of Europe. It has no coastline at all!",
+        "growing": "The Czech Republic is a country in the middle of Europe with no coastline. Germany, Poland, Slovakia, and Austria surround it."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The country has two main regions, Bohemia in the west and Moravia in the east, with rolling hills, deep forests, and thousands of ponds dug long ago for raising fish.",
+      "levels": {
+        "starter": "The Czech Republic has lots of ponds. People dug them for fish!",
+        "early": "The country has two main parts, Bohemia and Moravia. It has hills, forests, and thousands of fish ponds!",
+        "growing": "Its two main regions are Bohemia in the west and Moravia in the east. It has rolling hills and deep forests. Thousands of ponds were dug long ago for raising fish!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The highest mountain in the Czech Republic is Mount Snezka, about 5,260 feet high. It sits right on the border with Poland, so you can stand in two countries at once.",
+      "levels": {
+        "starter": "Mount Snezka is on a border. You can stand in two countries!",
+        "early": "Mount Snezka is the Czech Republic's highest mountain. It is on the Polish border. You can stand in two countries at once!",
+        "growing": "The highest mountain in the Czech Republic is Mount Snezka, about 5,260 feet high. It sits on the Polish border, so you can stand in two countries at once!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People speak Czech, which uses letters with little marks over them that change the sounds. Czech is famous for words with almost no vowels, like zmrzlina, the word for ice cream!",
+      "levels": {
+        "starter": "Czech has marks over some letters. Some words have almost no vowels!",
+        "early": "Czech has little marks over letters that change sounds. Some words have almost no vowels! Ice cream is zmrzlina.",
+        "growing": "People speak Czech, which uses little marks over letters to change the sounds. Czech is famous for words with almost no vowels, like zmrzlina, which means ice cream!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 10 million people live in the Czech Republic. More than a million of them live in Prague, the capital, which sits on the Vltava River.",
+      "levels": {
+        "starter": "Prague is the Czech capital. Lots of people live there!",
+        "early": "More than 10 million people live in the Czech Republic. More than a million live in Prague!",
+        "growing": "More than 10 million people live in the Czech Republic. Over a million of them live in Prague, the capital, on the Vltava River."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Prague Castle is one of the largest castle complexes in the world. Rulers have lived there for more than 1,000 years, and it is still the home of the country's president.",
+      "levels": {
+        "starter": "Prague Castle is huge. Rulers have lived there so long!",
+        "early": "Prague Castle is one of the world's biggest castles. Rulers have lived there for over 1,000 years! The president lives there too.",
+        "growing": "Prague Castle is one of the largest castle complexes in the world. Rulers have lived there for more than 1,000 years. It is still home to the country's president!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Charles Bridge in Prague is a stone bridge more than 600 years old, lined with 30 statues. Only people may cross it, no cars allowed.",
+      "levels": {
+        "starter": "The Charles Bridge is very old. No cars can go on it!",
+        "early": "The Charles Bridge in Prague is over 600 years old. It has 30 statues. No cars are allowed!",
+        "growing": "The Charles Bridge in Prague is a stone bridge more than 600 years old. It is lined with 30 statues, and only people may cross it, not cars!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Prague's Astronomical Clock is about 600 years old. Every hour, little figures of the twelve apostles parade past its windows while a golden rooster crows.",
+      "levels": {
+        "starter": "Prague has a very old clock. Little figures parade by each hour!",
+        "early": "Prague's Astronomical Clock is about 600 years old. Every hour, little figures parade past its windows. A golden rooster crows!",
+        "growing": "Prague's Astronomical Clock is about 600 years old. Every hour, little figures of the twelve apostles parade past its windows. Meanwhile, a golden rooster crows!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Cesky Krumlov is a fairy-tale town with a castle on a hill, red rooftops, and a river that winds in loops around it.",
+      "levels": {
+        "starter": "Cesky Krumlov is like a fairy tale. It has a castle on a hill!",
+        "early": "Cesky Krumlov is a fairy-tale town. It has a castle on a hill and red roofs. A river loops around it!",
+        "growing": "Cesky Krumlov is a fairy-tale town with a castle on a hill and red rooftops. A river winds in loops all around it!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Czech Republic has hundreds and hundreds of castles and palaces, more for its size than almost any other country in the world.",
+      "levels": {
+        "starter": "The Czech Republic has so many castles! It has hundreds.",
+        "early": "The Czech Republic has hundreds of castles and palaces! For its size, few countries have more.",
+        "growing": "The Czech Republic has hundreds and hundreds of castles and palaces. For its size, it has more than almost any other country in the world!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Puppet theater is a treasured Czech tradition. Wooden marionettes on strings have entertained children here for hundreds of years, and Prague is full of puppet shops.",
+      "levels": {
+        "starter": "Puppet shows are a Czech tradition. Prague has lots of puppet shops!",
+        "early": "Puppet shows are a loved Czech tradition. Wooden puppets on strings have amused kids for centuries!",
+        "growing": "Puppet theater is a treasured Czech tradition. Wooden marionettes on strings have entertained children for hundreds of years. Prague is full of puppet shops!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite Czech meal is roast pork with dumplings and sauerkraut. Czech dumplings are soft slices of boiled bread dough, perfect for soaking up gravy.",
+      "levels": {
+        "starter": "Czech dumplings are soft bread slices. They soak up gravy!",
+        "early": "A favorite Czech meal is pork with dumplings and sauerkraut. Each dumpling is soft bread dough. It soaks up gravy!",
+        "growing": "A favorite Czech meal is roast pork with dumplings and sauerkraut. The dumplings are soft slices of boiled bread dough. They are perfect for soaking up gravy!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A popular sweet treat on the streets of Prague is trdelnik, dough wrapped around a wooden stick, roasted over hot coals, and rolled in sugar and cinnamon.",
+      "levels": {
+        "starter": "Trdelnik is a sweet treat in Prague. It is rolled in sugar!",
+        "early": "Trdelnik is a sweet treat in Prague. Dough is wrapped on a stick and roasted. Then it is rolled in sugar!",
+        "growing": "On the streets of Prague, a popular sweet treat is trdelnik. Dough is wrapped around a wooden stick and roasted over hot coals. Then it is rolled in sugar and cinnamon!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Czech families love kolache, soft round buns with a dent in the middle filled with sweet plum jam, poppy seeds, or cheese.",
+      "levels": {
+        "starter": "Czech families love kolache. They are soft buns with jam!",
+        "early": "Czech families love kolache. These soft, round buns have a dent in the middle. It is filled with jam, seeds, or cheese!",
+        "growing": "Czech families love kolache, which are soft round buns with a dent in the middle. The dent is filled with sweet plum jam, poppy seeds, or cheese!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Prague has many beautiful old churches, including Saint Vitus Cathedral with its tall spires and stained glass windows. Many Czechs are Christian, and many others follow no religion.",
+      "levels": {
+        "starter": "Prague has many old churches. Some have tall spires!",
+        "early": "Prague has many old churches. One is Saint Vitus Cathedral, with tall spires! Many Czechs are Christian, and many follow no religion.",
+        "growing": "Prague has many beautiful old churches. Saint Vitus Cathedral has tall spires and stained glass windows. Many Czechs are Christian, and many others follow no religion."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Charles the Fourth, a king of Bohemia, founded Charles University in Prague in 1348. It is one of the oldest universities in all of Europe.",
+      "levels": {
+        "starter": "Charles University in Prague is very old! A king started it.",
+        "early": "King Charles the Fourth founded Charles University in Prague. It is one of the oldest in Europe!",
+        "growing": "In 1348, a king of Bohemia named Charles the Fourth founded Charles University in Prague. It is one of the oldest universities in all of Europe!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The word robot comes from the Czech language. A writer named Karel Chapek used it about 100 years ago in a play about machines that look like people.",
+      "levels": {
+        "starter": "The word robot comes from Czech! A writer used it in a play.",
+        "early": "The word robot comes from the Czech language. A writer named Karel Chapek used it in a play!",
+        "growing": "The word robot comes from the Czech language. About 100 years ago, writer Karel Chapek used it in a play. The play was about machines that look like people."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Soft contact lenses were invented by a Czech scientist, Otto Wichterle. He built his first lens-making machine out of a children's building kit on his kitchen table.",
+      "levels": {
+        "starter": "A Czech scientist made soft contact lenses. He used a kids' toy kit!",
+        "early": "A Czech scientist named Otto Wichterle invented soft contact lenses. His first machine was made from a kids' building kit!",
+        "growing": "Soft contact lenses were invented by a Czech scientist, Otto Wichterle. He built his first lens-making machine from a children's building kit on his kitchen table!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Sugar cubes were invented in a small Czech town more than 150 years ago, by a man whose wife had hurt her finger chopping up a big hard block of sugar.",
+      "levels": {
+        "starter": "The first sugar cubes were Czech! A man made them for his wife.",
+        "early": "Sugar cubes were invented in a Czech town. The inventor's wife hurt her finger chopping a sugar block!",
+        "growing": "Sugar cubes were invented in a small Czech town more than 150 years ago. The inventor's wife had hurt her finger chopping up a big, hard block of sugar!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Great composers like Antonin Dvorak and Bedrich Smetana came from this land. Dvorak wrote his famous symphony From the New World while he was living in America.",
+      "levels": {
+        "starter": "Antonin Dvorak was a great Czech composer. He wrote a famous piece in America!",
+        "early": "Great composers like Antonin Dvorak came from this land. Dvorak wrote a famous symphony while living in America!",
+        "growing": "Great composers like Antonin Dvorak and Bedrich Smetana came from this land. Dvorak wrote his famous symphony From the New World while living in America."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The polka is a lively dance that began in Bohemia nearly 200 years ago. Its quick hops and spins spread all over Europe and America.",
+      "levels": {
+        "starter": "The polka is a fun dance. It began in Bohemia long ago!",
+        "early": "The polka is a lively dance from Bohemia. It began nearly 200 years ago! It spread all over Europe and America.",
+        "growing": "Nearly 200 years ago, a lively dance called the polka began in Bohemia. Its quick hops and spins spread all over Europe and America!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Ice hockey is the most loved sport in the Czech Republic. Czech teams have won world championships, and kids skate on frozen ponds all winter long.",
+      "levels": {
+        "starter": "Czechs love ice hockey most of all! Kids skate on frozen ponds.",
+        "early": "Czechs love ice hockey more than any other sport. Kids skate on frozen ponds all winter long!",
+        "growing": "Ice hockey is the most loved sport in the Czech Republic. Czech teams have won world championships. Kids skate on frozen ponds all winter long!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On December 5, Saint Nicholas walks the streets with an angel and a devil. Children who were good get sweets and fruit, and naughty ones get a lump of coal or a potato.",
+      "levels": {
+        "starter": "Saint Nicholas visits on December 5. Good kids get sweets!",
+        "early": "On December 5, Saint Nicholas walks the streets. Good kids get sweets and fruit! Naughty ones get coal or a potato.",
+        "growing": "On December 5, Saint Nicholas walks the streets with an angel and a devil. Good children get sweets and fruit, and naughty ones get coal or a potato!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Deep in Czech forests live red deer, wild boar, and lynx with tufted ears. Beavers, which had disappeared for a long time, have come back to Czech rivers.",
+      "levels": {
+        "starter": "Deer and lynx live in Czech forests. Beavers are back in the rivers!",
+        "early": "Red deer, wild boar, and lynx live in Czech forests. Beavers were gone a long time. Now they are back!",
+        "growing": "Red deer, wild boar, and lynx with tufted ears live deep in Czech forests. Beavers had disappeared for a long time, but they have come back to Czech rivers!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Prague is called the City of a Hundred Spires because of all the pointed towers poking into the sky. Some people say there are really more than 500!",
+      "levels": {
+        "starter": "Prague has so many pointed towers! Some say there are hundreds.",
+        "early": "Prague is called the City of a Hundred Spires. Some people say there are more than 500!",
+        "growing": "Prague is called the City of a Hundred Spires because of all its pointed towers. Some people say there are really more than 500!"
+      }
+    }
   ]
 }

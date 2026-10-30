@@ -4,30 +4,230 @@
   "level": "continent",
   "parentId": null,
   "facts": [
-    { "topic": "geography", "text": "North America is the third biggest continent. It includes Canada, the United States, Mexico, the countries of Central America, the Caribbean islands and the giant icy island of Greenland." },
-    { "topic": "geography", "text": "The five Great Lakes, on the border between the United States and Canada, hold about one fifth of all the fresh water on the surface of the Earth. Lake Superior is the biggest of the five." },
-    { "topic": "geography", "text": "Denali, in Alaska, is the tallest mountain in North America, about 20,300 feet high. Its name comes from a native Alaskan language and means the high one." },
-    { "topic": "landmarks", "text": "The Grand Canyon in Arizona is about a mile deep and more than 270 miles long. The Colorado River carved it slowly over millions of years." },
-    { "topic": "landmarks", "text": "The Statue of Liberty stands on an island in New York Harbor. It was a gift from France, and from the ground to the tip of her torch it is about 305 feet tall." },
-    { "topic": "landmarks", "text": "Niagara Falls, on the border between the United States and Canada, sends about 750,000 gallons of water crashing down every single second." },
-    { "topic": "landmarks", "text": "At Chichen Itza in Mexico, the Maya people built a stone pyramid about 1,000 years ago. It has 365 steps, one for every day of the year." },
-    { "topic": "animals", "text": "The American bison is the biggest land animal in North America. A grown-up male can weigh 2,000 pounds, and millions of them once roamed the grassy plains." },
-    { "topic": "animals", "text": "Every fall, millions of monarch butterflies fly up to 3,000 miles from Canada and the United States to spend the winter in the mountain forests of Mexico." },
-    { "topic": "animals", "text": "Alligators live in the swamps and rivers of the southeastern United States. The Everglades in Florida is the only place on Earth where alligators and crocodiles live side by side." },
-    { "topic": "population", "text": "About 600 million people live in North America. Most of them live in just three countries: the United States, Mexico and Canada." },
-    { "topic": "population", "text": "Mexico City is one of the biggest cities in the world, with more than 20 million people in and around it. It sits high in the mountains, more than 7,000 feet above the sea." },
-    { "topic": "language", "text": "English, Spanish and French are the most common languages in North America. More people speak Spanish in Mexico than in any other country in the world." },
-    { "topic": "language", "text": "Canada has two official languages, English and French. Hundreds of Indigenous languages, like Navajo, Cree and Nahuatl, are spoken across the continent too." },
-    { "topic": "culture", "text": "Native peoples have lived in North America for thousands of years. There are hundreds of different nations, each with its own stories, dances and traditions, and some carve tall wooden totem poles." },
-    { "topic": "culture", "text": "In Mexico, birthday parties often have a piñata, a colorful paper animal filled with candy that children take turns trying to break open. Mariachi bands with trumpets and violins play at many celebrations." },
-    { "topic": "food", "text": "Corn was first grown in Mexico thousands of years ago. It is made into tortillas, tacos, tamales and popcorn, and it is eaten all over the continent." },
-    { "topic": "food", "text": "Canada makes most of the maple syrup in the world. In early spring, people collect sweet sap from maple trees and boil it down into syrup for pancakes." },
-    { "topic": "religion", "text": "Christianity is the most common religion in North America, but people of many faiths live here, including Jewish, Muslim, Hindu and Buddhist families, and many Native peoples keep their own sacred traditions." },
-    { "topic": "history", "text": "Long before Europeans arrived, the Maya and Aztec peoples built great cities in Mexico and Central America, with tall pyramids, busy markets and their own kinds of writing." },
-    { "topic": "music", "text": "Jazz, blues, rock and roll, country and hip hop music all began in the United States. Jazz was born in New Orleans more than 100 years ago." },
-    { "topic": "sports", "text": "Basketball was invented in Massachusetts by a Canadian teacher who hung up two peach baskets in a gym. Ice hockey is Canada's favorite sport, and baseball is loved across the continent." },
-    { "topic": "science", "text": "Yellowstone was the first national park in the world. It sits on top of a giant volcano, and its most famous geyser, Old Faithful, shoots hot water high into the air about every 90 minutes." },
-    { "topic": "holidays", "text": "In Mexico, families celebrate the Day of the Dead at the start of November. They remember loved ones with bright orange marigolds, candles, sweet bread and sugar skulls." },
-    { "topic": "fun", "text": "The Panama Canal is a water shortcut across Central America. Ships float into giant tubs called locks that lift them up and over the land, saving a trip of thousands of miles around South America." }
+    {
+      "topic": "geography",
+      "text": "North America is the third biggest continent. It includes Canada, the United States, Mexico, the countries of Central America, the Caribbean islands and the giant icy island of Greenland.",
+      "levels": {
+        "starter": "North America is very big. It has a giant icy island!",
+        "early": "North America is the third biggest continent. It has Canada, the United States, and Mexico. It even has icy Greenland!",
+        "growing": "North America is the third biggest continent. It includes Canada, the United States, Mexico, Central America, and the Caribbean islands. It even has giant, icy Greenland!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The five Great Lakes, on the border between the United States and Canada, hold about one fifth of all the fresh water on the surface of the Earth. Lake Superior is the biggest of the five.",
+      "levels": {
+        "starter": "The Great Lakes hold lots of water. Lake Superior is the biggest!",
+        "early": "The five Great Lakes hold so much fresh water! Lake Superior is the biggest of the five.",
+        "growing": "The five Great Lakes sit on the border of the United States and Canada. They hold about one fifth of the fresh water on Earth's surface!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Denali, in Alaska, is the tallest mountain in North America, about 20,300 feet high. Its name comes from a native Alaskan language and means the high one.",
+      "levels": {
+        "starter": "Denali in Alaska is very tall. Its name means the high one!",
+        "early": "Denali in Alaska is the tallest mountain in North America. Its name means the high one!",
+        "growing": "Denali, in Alaska, is North America's tallest mountain. It is about 20,300 feet high! Its name comes from a native Alaskan language and means the high one."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Grand Canyon in Arizona is about a mile deep and more than 270 miles long. The Colorado River carved it slowly over millions of years.",
+      "levels": {
+        "starter": "The Grand Canyon is very deep. A river made it!",
+        "early": "The Grand Canyon in Arizona is about a mile deep! The Colorado River carved it very slowly.",
+        "growing": "The Grand Canyon in Arizona is about a mile deep. It is more than 270 miles long! The Colorado River carved it over millions of years."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Statue of Liberty stands on an island in New York Harbor. It was a gift from France, and from the ground to the tip of her torch it is about 305 feet tall.",
+      "levels": {
+        "starter": "The Statue of Liberty is very tall. It was a gift from France!",
+        "early": "The Statue of Liberty is in New York Harbor. It was a gift from France!",
+        "growing": "The Statue of Liberty stands on an island in New York Harbor. It was a gift from France. From the ground to her torch, it is about 305 feet tall!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Niagara Falls, on the border between the United States and Canada, sends about 750,000 gallons of water crashing down every single second.",
+      "levels": {
+        "starter": "Niagara Falls is so big! Lots of water falls each second.",
+        "early": "Niagara Falls is between the United States and Canada. Each second, about 750,000 gallons of water crash down!",
+        "growing": "Niagara Falls sits on the border between the United States and Canada. About 750,000 gallons of water crash down every single second!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "At Chichen Itza in Mexico, the Maya people built a stone pyramid about 1,000 years ago. It has 365 steps, one for every day of the year.",
+      "levels": {
+        "starter": "A year has lots of days. This pyramid has a step for each!",
+        "early": "The Maya built a stone pyramid in Mexico. It has 365 steps. That is one for each day of the year!",
+        "growing": "At Chichen Itza in Mexico, the Maya built a stone pyramid about 1,000 years ago. It has 365 steps, one for every day of the year!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The American bison is the biggest land animal in North America. A grown-up male can weigh 2,000 pounds, and millions of them once roamed the grassy plains.",
+      "levels": {
+        "starter": "The bison is a very big animal. Lots of them once roamed the plains!",
+        "early": "The bison is North America's biggest land animal. A big male can weigh 2,000 pounds!",
+        "growing": "The American bison is the biggest land animal in North America. A grown-up male can weigh 2,000 pounds. Millions once roamed the grassy plains!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Every fall, millions of monarch butterflies fly up to 3,000 miles from Canada and the United States to spend the winter in the mountain forests of Mexico.",
+      "levels": {
+        "starter": "Monarch butterflies fly very far. They go to Mexico for the winter!",
+        "early": "Every fall, millions of monarch butterflies fly to Mexico. Some fly up to 3,000 miles!",
+        "growing": "Every fall, millions of monarch butterflies fly up to 3,000 miles. They leave Canada and the United States to spend winter in Mexico's mountain forests."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Alligators live in the swamps and rivers of the southeastern United States. The Everglades in Florida is the only place on Earth where alligators and crocodiles live side by side.",
+      "levels": {
+        "starter": "Alligators and crocodiles live in the Everglades. No other place has both!",
+        "early": "The Everglades in Florida has alligators and crocodiles. No other place on Earth has both!",
+        "growing": "Alligators live in the swamps and rivers of the southeastern United States. In Florida's Everglades, alligators and crocodiles live side by side. No other place on Earth has that!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 600 million people live in North America. Most of them live in just three countries: the United States, Mexico and Canada.",
+      "levels": {
+        "starter": "Lots of people live in North America! Most live in just three countries.",
+        "early": "About 600 million people live in North America. Most live in the United States, Mexico, and Canada.",
+        "growing": "About 600 million people live in North America. Most of them live in just three countries: the United States, Mexico, and Canada."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Mexico City is one of the biggest cities in the world, with more than 20 million people in and around it. It sits high in the mountains, more than 7,000 feet above the sea.",
+      "levels": {
+        "starter": "Mexico City is very big. It is high up in the mountains!",
+        "early": "Over 20 million people live in and near Mexico City! It sits high up in the mountains.",
+        "growing": "Mexico City is one of the biggest cities in the world. More than 20 million people live in and around it. It sits more than 7,000 feet above the sea!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English, Spanish and French are the most common languages in North America. More people speak Spanish in Mexico than in any other country in the world.",
+      "levels": {
+        "starter": "In Mexico, lots of people speak Spanish. No other country has more!",
+        "early": "English, Spanish, and French are common in North America. More people speak Spanish in Mexico than anywhere else!",
+        "growing": "English, Spanish, and French are the most common languages in North America. More people speak Spanish in Mexico than in any other country in the world!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Canada has two official languages, English and French. Hundreds of Indigenous languages, like Navajo, Cree and Nahuatl, are spoken across the continent too.",
+      "levels": {
+        "starter": "Canada has two main languages. They are English and French!",
+        "early": "Canada has two official languages, English and French. People also speak hundreds of Native languages, like Cree!",
+        "growing": "Canada has two official languages, English and French. Across the continent, people also speak hundreds of Indigenous languages, like Navajo, Cree, and Nahuatl."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Native peoples have lived in North America for thousands of years. There are hundreds of different nations, each with its own stories, dances and traditions, and some carve tall wooden totem poles.",
+      "levels": {
+        "starter": "Native people have been here so long! Some carve tall totem poles.",
+        "early": "Native peoples have lived here for thousands of years. Some carve tall wooden totem poles!",
+        "growing": "Native peoples have lived in North America for thousands of years. There are hundreds of nations, each with its own stories, dances, and traditions. Some carve tall wooden totem poles!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Mexico, birthday parties often have a piñata, a colorful paper animal filled with candy that children take turns trying to break open. Mariachi bands with trumpets and violins play at many celebrations.",
+      "levels": {
+        "starter": "In Mexico, parties may have a piñata. It is full of candy!",
+        "early": "In Mexico, birthday parties often have a candy piñata. Kids take turns trying to break it open!",
+        "growing": "In Mexico, birthday parties often have a piñata, a colorful paper animal filled with candy. Kids take turns trying to break it open. Mariachi bands play at many parties!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Corn was first grown in Mexico thousands of years ago. It is made into tortillas, tacos, tamales and popcorn, and it is eaten all over the continent.",
+      "levels": {
+        "starter": "Corn was first grown in Mexico. It makes tacos and popcorn!",
+        "early": "Corn was first grown in Mexico long, long ago. It is made into tacos, tamales, and popcorn!",
+        "growing": "Corn was first grown in Mexico thousands of years ago. It becomes tortillas, tacos, tamales, and popcorn, and people eat it all over the continent."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Canada makes most of the maple syrup in the world. In early spring, people collect sweet sap from maple trees and boil it down into syrup for pancakes.",
+      "levels": {
+        "starter": "Most maple syrup comes from Canada. It starts as sap in trees!",
+        "early": "Canada makes most of the world's maple syrup. People boil sweet tree sap into syrup for pancakes!",
+        "growing": "Canada makes most of the maple syrup in the world. In early spring, people collect sweet sap from maple trees. They boil it down into syrup for pancakes!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Christianity is the most common religion in North America, but people of many faiths live here, including Jewish, Muslim, Hindu and Buddhist families, and many Native peoples keep their own sacred traditions.",
+      "levels": {
+        "starter": "Many people in North America are Christian. Families of many faiths live here too.",
+        "early": "Christianity is the most common religion in North America. Jewish, Muslim, Hindu, and Buddhist families live here too.",
+        "growing": "Christianity is the most common religion in North America. Jewish, Muslim, Hindu, and Buddhist families live here too. Many Native peoples keep their own sacred traditions."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long before Europeans arrived, the Maya and Aztec peoples built great cities in Mexico and Central America, with tall pyramids, busy markets and their own kinds of writing.",
+      "levels": {
+        "starter": "Long ago, the Maya built big cities. They had tall pyramids!",
+        "early": "Long ago, the Maya and Aztec peoples built great cities. They had tall pyramids and busy markets!",
+        "growing": "Long ago, the Maya and Aztec peoples built great cities in Mexico and Central America. Their cities had tall pyramids, busy markets, and their own writing!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Jazz, blues, rock and roll, country and hip hop music all began in the United States. Jazz was born in New Orleans more than 100 years ago.",
+      "levels": {
+        "starter": "Jazz began in New Orleans long ago. Rock and roll began in America too!",
+        "early": "Jazz, blues, and hip hop began in the United States. Jazz was born in New Orleans over 100 years ago!",
+        "growing": "Jazz, blues, rock and roll, country, and hip hop all began in the United States. Jazz was born in New Orleans more than 100 years ago!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Basketball was invented in Massachusetts by a Canadian teacher who hung up two peach baskets in a gym. Ice hockey is Canada's favorite sport, and baseball is loved across the continent.",
+      "levels": {
+        "starter": "Basketball began with two peach baskets. A teacher hung them in a gym!",
+        "early": "Basketball was invented in Massachusetts by a Canadian teacher. The teacher hung two peach baskets in a gym!",
+        "growing": "A Canadian teacher invented basketball in Massachusetts by hanging two peach baskets in a gym. Ice hockey is Canada's favorite sport. Baseball is loved all across the continent!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Yellowstone was the first national park in the world. It sits on top of a giant volcano, and its most famous geyser, Old Faithful, shoots hot water high into the air about every 90 minutes.",
+      "levels": {
+        "starter": "Yellowstone sits on a giant volcano! Old Faithful shoots hot water up high.",
+        "early": "Yellowstone was the first national park in the world. Old Faithful shoots hot water about every 90 minutes!",
+        "growing": "Yellowstone was the world's first national park. It sits on top of a giant volcano! Old Faithful, its famous geyser, shoots hot water up about every 90 minutes."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "In Mexico, families celebrate the Day of the Dead at the start of November. They remember loved ones with bright orange marigolds, candles, sweet bread and sugar skulls.",
+      "levels": {
+        "starter": "Families in Mexico remember loved ones. They use orange flowers and candles!",
+        "early": "In Mexico, families celebrate the Day of the Dead. They remember loved ones with orange flowers and candles!",
+        "growing": "In Mexico, families celebrate the Day of the Dead in early November. They remember loved ones with bright orange marigolds, candles, sweet bread, and sugar skulls."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The Panama Canal is a water shortcut across Central America. Ships float into giant tubs called locks that lift them up and over the land, saving a trip of thousands of miles around South America.",
+      "levels": {
+        "starter": "The Panama Canal is a ship shortcut. Giant tubs lift the ships up!",
+        "early": "The Panama Canal is a water shortcut across Central America. Giant tubs called locks lift ships over the land!",
+        "growing": "The Panama Canal is a water shortcut across Central America. Ships float into giant tubs called locks that lift them over the land. This saves a trip of thousands of miles!"
+      }
+    }
   ]
 }

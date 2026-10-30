@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-africa",
   "facts": [
-    { "topic": "geography", "text": "Burkina Faso is a landlocked country in West Africa, which means it has no ocean coast at all. It is mostly flat, with grassy savanna in the south and dry, sandy land in the north near the Sahara." },
-    { "topic": "language", "text": "French is the official language of Burkina Faso, but most people also speak a local language. The most common one is Moore, the language of the Mossi people." },
-    { "topic": "history", "text": "The name Burkina Faso means Land of Honest People. The words come from two different local languages, and the people of the country are called Burkinabe." },
-    { "topic": "history", "text": "This country used to be called Upper Volta, after three rivers that flow through it: the Black Volta, the White Volta, and the Red Volta." },
-    { "topic": "population", "text": "More than 20 million people live in Burkina Faso. Most of them live in villages in the countryside, where families farm the land and raise animals." },
-    { "topic": "religion", "text": "Most people in Burkina Faso are Muslim, many others are Christian, and some follow traditional African beliefs. Neighbors of different faiths often celebrate each other's holidays together." },
-    { "topic": "landmarks", "text": "The Grand Mosque of Bobo-Dioulasso is built from mud bricks with wooden poles poking out of its walls. Workers climb the poles like a ladder to smooth on fresh mud each year." },
-    { "topic": "landmarks", "text": "The Ruins of Loropeni are the remains of tall stone walls built at least 1,000 years ago. Nobody knows exactly who built them, and they are a World Heritage Site." },
-    { "topic": "landmarks", "text": "The Sindou Peaks are tall, pointy rock towers that look like a stone castle made by giants. Wind and rain carved them over millions of years." },
-    { "topic": "culture", "text": "Every two years, Ouagadougou hosts FESPACO, the biggest film festival in all of Africa. Movie makers from across the continent come to show their films." },
-    { "topic": "culture", "text": "The Bwa and Bobo peoples of Burkina Faso make tall wooden masks painted with bold red, white, and black patterns. Dancers wear them at festivals to honor the spirits of the forest." },
-    { "topic": "culture", "text": "Faso Dan Fani is a handwoven cotton cloth with colorful stripes. It is the national cloth of Burkina Faso, and people wear it proudly on special occasions." },
-    { "topic": "food", "text": "The everyday food of Burkina Faso is a thick porridge called to, made from millet or sorghum grain. People scoop it up with their fingers and dip it in a vegetable sauce." },
-    { "topic": "food", "text": "A favorite drink in Burkina Faso is bissap, a sweet, bright red juice made from hibiscus flowers. It is served ice cold on hot days." },
-    { "topic": "animals", "text": "Near Bobo-Dioulasso there is a lake called the Hippo Pond, where hippos splash and float. Villagers paddle visitors out in canoes to see them from a safe distance." },
-    { "topic": "animals", "text": "In the village of Bazoule, crocodiles are considered sacred. They live peacefully beside the people, and villagers even sit close to them and feed them chicken." },
-    { "topic": "animals", "text": "Elephants roam the Nazinga Game Ranch in southern Burkina Faso. Visitors can watch big herds come to drink at the water holes in the dry season." },
-    { "topic": "music", "text": "The balafon is a traditional wooden xylophone from this part of Africa. Hollow gourds hang under its wooden keys to make each note ring out loud and warm." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Burkina Faso, and the national team is called the Stallions. The country also hosts a big bicycle race called the Tour du Faso." },
-    { "topic": "geography", "text": "During the winter months, a dry, dusty wind called the Harmattan blows down from the Sahara Desert. It can fill the sky with a hazy orange glow." },
-    { "topic": "government", "text": "The capital of Burkina Faso is Ouagadougou, and its name is fun to say: wah-gah-DOO-goo. Many people just call it Ouaga for short." },
-    { "topic": "history", "text": "The Mossi people have had kings for hundreds of years. Their leader, the Mogho Naaba, still lives in Ouagadougou, and every Friday morning a ceremony is held outside his palace." },
-    { "topic": "people", "text": "Many women in Burkina Faso gather nuts from the shea tree and turn them into shea butter, a rich cream that is used around the world to soften skin and hair." },
-    { "topic": "fun", "text": "Ouagadougou is full of bicycles and small motorbikes. At busy crossings, hundreds of two-wheelers stream past, and some people call it the city of two wheels." },
-    { "topic": "holidays", "text": "At the end of the festival of Tabaski, families across Burkina Faso dress in their finest clothes, share a big meal, and visit friends and neighbors." }
+    {
+      "topic": "geography",
+      "text": "Burkina Faso is a landlocked country in West Africa, which means it has no ocean coast at all. It is mostly flat, with grassy savanna in the south and dry, sandy land in the north near the Sahara.",
+      "levels": {
+        "starter": "Burkina Faso has no ocean. The north is dry and sandy.",
+        "early": "Burkina Faso is in West Africa. It has no ocean coast at all!",
+        "growing": "Burkina Faso is a landlocked country in West Africa, with no ocean coast. It has grassy savanna in the south and sandy land in the north."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "French is the official language of Burkina Faso, but most people also speak a local language. The most common one is Moore, the language of the Mossi people.",
+      "levels": {
+        "starter": "People in Burkina Faso speak French. Many speak Moore too!",
+        "early": "French is the official language of Burkina Faso. Most people speak a local language too!",
+        "growing": "French is the official language of Burkina Faso. Most people also speak a local language, and the most common is Moore."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The name Burkina Faso means Land of Honest People. The words come from two different local languages, and the people of the country are called Burkinabe.",
+      "levels": {
+        "starter": "Burkina Faso means Land of Honest People!",
+        "early": "Burkina Faso means Land of Honest People. The people are called Burkinabe!",
+        "growing": "The name Burkina Faso means Land of Honest People. It comes from two local languages, and the people are called Burkinabe."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "This country used to be called Upper Volta, after three rivers that flow through it: the Black Volta, the White Volta, and the Red Volta.",
+      "levels": {
+        "starter": "It used to be called Upper Volta! Three rivers gave it that name.",
+        "early": "This country used to be called Upper Volta. That name came from three rivers!",
+        "growing": "Burkina Faso used to be called Upper Volta. The name came from three rivers: the Black, White, and Red Volta!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 20 million people live in Burkina Faso. Most of them live in villages in the countryside, where families farm the land and raise animals.",
+      "levels": {
+        "starter": "Lots of people live here. Most live in villages. They farm the land.",
+        "early": "More than 20 million people live in Burkina Faso. Most live in villages and farm.",
+        "growing": "More than 20 million people live in Burkina Faso. Most live in country villages, where families farm and raise animals."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Burkina Faso are Muslim, many others are Christian, and some follow traditional African beliefs. Neighbors of different faiths often celebrate each other's holidays together.",
+      "levels": {
+        "starter": "People here have many faiths. They share holidays!",
+        "early": "People in Burkina Faso have different faiths. Neighbors often celebrate holidays together!",
+        "growing": "Most people in Burkina Faso are Muslim, and many others are Christian. Neighbors of different faiths often celebrate each other's holidays together!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Grand Mosque of Bobo-Dioulasso is built from mud bricks with wooden poles poking out of its walls. Workers climb the poles like a ladder to smooth on fresh mud each year.",
+      "levels": {
+        "starter": "This mosque is made of mud! Workers climb up its poles.",
+        "early": "The Grand Mosque of Bobo-Dioulasso is made of mud bricks. Workers climb its poles to add fresh mud!",
+        "growing": "The Grand Mosque of Bobo-Dioulasso is built from mud bricks. Each year, workers climb its wooden poles like a ladder to smooth on fresh mud!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Ruins of Loropeni are the remains of tall stone walls built at least 1,000 years ago. Nobody knows exactly who built them, and they are a World Heritage Site.",
+      "levels": {
+        "starter": "These stone walls are very old. No one is sure who made them!",
+        "early": "The Ruins of Loropeni are old stone walls. Nobody knows exactly who built them!",
+        "growing": "The Ruins of Loropeni are tall stone walls built at least 1,000 years ago. Nobody knows exactly who built them."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Sindou Peaks are tall, pointy rock towers that look like a stone castle made by giants. Wind and rain carved them over millions of years.",
+      "levels": {
+        "starter": "The Sindou Peaks are tall rocks. They look like a castle!",
+        "early": "The Sindou Peaks are tall, pointy rocks. Wind and rain carved them!",
+        "growing": "The Sindou Peaks are tall, pointy rock towers that look like a giant's stone castle. Wind and rain carved them over millions of years."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every two years, Ouagadougou hosts FESPACO, the biggest film festival in all of Africa. Movie makers from across the continent come to show their films.",
+      "levels": {
+        "starter": "Ouagadougou has a big film festival! It is the biggest in Africa.",
+        "early": "Ouagadougou hosts FESPACO every two years. It is the biggest film festival in Africa!",
+        "growing": "Every two years, Ouagadougou hosts FESPACO, the biggest film festival in all of Africa. Movie makers from across Africa come to show films."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Bwa and Bobo peoples of Burkina Faso make tall wooden masks painted with bold red, white, and black patterns. Dancers wear them at festivals to honor the spirits of the forest.",
+      "levels": {
+        "starter": "Dancers wear tall masks. They have bold red and black paint!",
+        "early": "The Bwa and Bobo peoples make tall wooden masks. Dancers wear them at festivals!",
+        "growing": "The Bwa and Bobo peoples make tall wooden masks. They are painted with bold red, white, and black patterns. Dancers wear them to honor forest spirits."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Faso Dan Fani is a handwoven cotton cloth with colorful stripes. It is the national cloth of Burkina Faso, and people wear it proudly on special occasions.",
+      "levels": {
+        "starter": "This cloth has bright stripes. People wear it with pride!",
+        "early": "Faso Dan Fani is a cotton cloth with colorful stripes. People wear it proudly!",
+        "growing": "Faso Dan Fani is a handwoven cotton cloth with colorful stripes. It is the national cloth, worn proudly on special days."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The everyday food of Burkina Faso is a thick porridge called to, made from millet or sorghum grain. People scoop it up with their fingers and dip it in a vegetable sauce.",
+      "levels": {
+        "starter": "People eat a thick porridge called to. They scoop it up with fingers!",
+        "early": "People in Burkina Faso eat a thick porridge called to. They dip it in sauce!",
+        "growing": "The everyday food of Burkina Faso is a thick porridge called to, made from grain. People scoop it with their fingers and dip it in sauce."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite drink in Burkina Faso is bissap, a sweet, bright red juice made from hibiscus flowers. It is served ice cold on hot days.",
+      "levels": {
+        "starter": "Bissap is a red drink. It is made from flowers!",
+        "early": "A favorite drink in Burkina Faso is bissap. It is a sweet, red juice made from flowers!",
+        "growing": "A favorite drink in Burkina Faso is bissap, a sweet red juice from hibiscus flowers. It is served ice cold on hot days."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Near Bobo-Dioulasso there is a lake called the Hippo Pond, where hippos splash and float. Villagers paddle visitors out in canoes to see them from a safe distance.",
+      "levels": {
+        "starter": "Hippos splash in a pond. You can see them from a canoe!",
+        "early": "Near Bobo-Dioulasso is the Hippo Pond. Hippos splash and float there!",
+        "growing": "Near Bobo-Dioulasso is a lake called the Hippo Pond, where hippos splash and float. Villagers paddle visitors out in canoes to see them from a safe distance."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In the village of Bazoule, crocodiles are considered sacred. They live peacefully beside the people, and villagers even sit close to them and feed them chicken.",
+      "levels": {
+        "starter": "In Bazoule, people sit next to crocodiles!",
+        "early": "In the village of Bazoule, crocodiles are sacred. People even feed them chicken!",
+        "growing": "In the village of Bazoule, crocodiles are considered sacred. They live peacefully beside the people, who even sit close and feed them chicken."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Elephants roam the Nazinga Game Ranch in southern Burkina Faso. Visitors can watch big herds come to drink at the water holes in the dry season.",
+      "levels": {
+        "starter": "Elephants live in Burkina Faso. They come to drink!",
+        "early": "Elephants roam the Nazinga Game Ranch. Big herds come to drink at water holes!",
+        "growing": "Elephants roam the Nazinga Game Ranch in southern Burkina Faso. In the dry season, big herds come to drink at the water holes."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The balafon is a traditional wooden xylophone from this part of Africa. Hollow gourds hang under its wooden keys to make each note ring out loud and warm.",
+      "levels": {
+        "starter": "The balafon is a wooden xylophone. Its notes ring out loud!",
+        "early": "The balafon is a wooden xylophone. Gourds hang under its keys to make notes ring!",
+        "growing": "The balafon is a traditional wooden xylophone from this part of Africa. Hollow gourds under its keys make each note ring out loud and warm."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Burkina Faso, and the national team is called the Stallions. The country also hosts a big bicycle race called the Tour du Faso.",
+      "levels": {
+        "starter": "People here love soccer. The team is the Stallions!",
+        "early": "Soccer is the favorite sport in Burkina Faso. The team is called the Stallions!",
+        "growing": "Soccer is the favorite sport in Burkina Faso, and the national team is the Stallions. The country also hosts a big bike race, the Tour du Faso."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "During the winter months, a dry, dusty wind called the Harmattan blows down from the Sahara Desert. It can fill the sky with a hazy orange glow.",
+      "levels": {
+        "starter": "A dusty wind blows in winter. The sky can look orange!",
+        "early": "In winter, a dry, dusty wind blows from the Sahara. It can make the sky orange!",
+        "growing": "In the winter months, a dusty wind called the Harmattan blows from the Sahara Desert. It can fill the sky with a hazy orange glow."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The capital of Burkina Faso is Ouagadougou, and its name is fun to say: wah-gah-DOO-goo. Many people just call it Ouaga for short.",
+      "levels": {
+        "starter": "The capital is Ouagadougou. Say wah-gah-DOO-goo!",
+        "early": "The capital of Burkina Faso is Ouagadougou. It is fun to say: wah-gah-DOO-goo!",
+        "growing": "The capital of Burkina Faso is Ouagadougou, said wah-gah-DOO-goo. Many people just call it Ouaga for short!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The Mossi people have had kings for hundreds of years. Their leader, the Mogho Naaba, still lives in Ouagadougou, and every Friday morning a ceremony is held outside his palace.",
+      "levels": {
+        "starter": "The Mossi people have a king. He lives in Ouagadougou!",
+        "early": "The Mossi people have had kings for hundreds of years. Their leader lives in Ouagadougou.",
+        "growing": "The Mossi people have had kings for hundreds of years. Their leader, the Mogho Naaba, lives in Ouagadougou. A ceremony is held at his palace every Friday morning."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Many women in Burkina Faso gather nuts from the shea tree and turn them into shea butter, a rich cream that is used around the world to soften skin and hair.",
+      "levels": {
+        "starter": "Women here pick nuts from shea trees. They make a soft cream!",
+        "early": "Many women in Burkina Faso gather shea nuts. They turn them into shea butter!",
+        "growing": "Many women in Burkina Faso gather nuts from the shea tree. They make shea butter, a rich cream used around the world for skin and hair."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Ouagadougou is full of bicycles and small motorbikes. At busy crossings, hundreds of two-wheelers stream past, and some people call it the city of two wheels.",
+      "levels": {
+        "starter": "This city has lots of bikes! Lots go by at once.",
+        "early": "Ouagadougou is full of bikes and motorbikes. Some call it the city of two wheels!",
+        "growing": "Ouagadougou is full of bicycles and small motorbikes. At busy crossings, hundreds of them stream past. Some call it the city of two wheels!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "At the end of the festival of Tabaski, families across Burkina Faso dress in their finest clothes, share a big meal, and visit friends and neighbors.",
+      "levels": {
+        "starter": "At Tabaski, families dress up. They share a big meal!",
+        "early": "At the end of Tabaski, families dress in fine clothes. They share a big meal!",
+        "growing": "At the end of the festival of Tabaski, families dress in their finest clothes. They share a big meal and visit friends and neighbors."
+      }
+    }
   ]
 }

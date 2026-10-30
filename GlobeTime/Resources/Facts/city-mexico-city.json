@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-mex",
   "facts": [
-    { "topic": "geography", "text": "Mexico City sits in a wide valley high in the mountains, about 7,350 feet (2,240 meters) above sea level. That is higher than the tallest mountain in many states." },
-    { "topic": "geography", "text": "The city was built on top of an old lake, so the ground underneath is soft and muddy. Some of its heavy old buildings slowly sink and tilt a little bit every year." },
-    { "topic": "history", "text": "Long ago, the Aztec people built a city called Tenochtitlan on an island in a lake right here. A story says they chose the spot when they saw an eagle sitting on a cactus holding a snake." },
-    { "topic": "history", "text": "The picture of the eagle on the cactus from the old Aztec story is right in the middle of Mexico's flag. The whole country's flag comes from the founding of this one city!" },
-    { "topic": "landmarks", "text": "The Zocalo is the giant main square in the heart of Mexico City, one of the largest city squares in the world. An enormous Mexican flag flies from a pole in its center." },
-    { "topic": "landmarks", "text": "Right next to the city's big cathedral, builders digging in the ground found the ruins of the Templo Mayor, the great temple of the Aztecs. You can walk around the ancient stones." },
-    { "topic": "landmarks", "text": "Chapultepec Park is one of the biggest city parks in the world, with lakes, a zoo, and museums. A real castle sits on the hill in the middle, where rulers once lived." },
-    { "topic": "landmarks", "text": "The Palace of Fine Arts has a stage curtain made entirely of glittering glass. It shows the two snow-topped volcanoes that stand watch over the valley of Mexico City." },
-    { "topic": "landmarks", "text": "A golden angel stands on top of a tall column on the city's grandest avenue. When Mexico's soccer team wins a big game, happy fans rush to the Angel to celebrate together." },
-    { "topic": "population", "text": "About 9 million people live inside Mexico City, and more than 21 million live in the city and its suburbs. It is one of the biggest cities on the entire planet." },
-    { "topic": "food", "text": "Mexico City is a paradise for street food. People line up at little stands for tacos, tamales wrapped in corn husks, and crunchy churros dipped in thick hot chocolate." },
-    { "topic": "food", "text": "Tacos al pastor are a Mexico City favorite. The meat cooks on a tall spinning spit, then gets sliced thin into warm tortillas with a bit of pineapple on top." },
-    { "topic": "language", "text": "Most people in Mexico City speak Spanish, but some still speak Nahuatl, the old language of the Aztecs. English words like chocolate, tomato, and coyote come from Nahuatl!" },
-    { "topic": "religion", "text": "The Basilica of Our Lady of Guadalupe in Mexico City is one of the most visited Catholic churches in the world. Millions of people travel there every December to pray and sing." },
-    { "topic": "holidays", "text": "For the Day of the Dead, families in Mexico City remember loved ones with bright orange marigolds, candles, sugar skulls, and a big parade of giant puppets and painted faces." },
-    { "topic": "holidays", "text": "Every September, on the night before Independence Day, a huge crowd fills the Zocalo. The president rings a historic bell and shouts Viva Mexico, and everyone shouts it back!" },
-    { "topic": "culture", "text": "The painter Frida Kahlo grew up in a bright blue house in Mexico City. Her home is now a museum where you can see her paints, her dresses, and her garden." },
-    { "topic": "culture", "text": "Inside the National Palace, the artist Diego Rivera painted enormous murals that cover whole walls, telling the story of Mexico from the Aztecs to modern times." },
-    { "topic": "animals", "text": "The axolotl is a smiling salamander that lives wild only in the canals of Mexico City. If it loses a leg, it can grow a brand new one, and scientists study how it does that." },
-    { "topic": "geography", "text": "In the Xochimilco part of the city, people ride colorful flat boats along old canals built by the Aztecs. Floating gardens there still grow flowers and vegetables." },
-    { "topic": "science", "text": "On clear days, people in Mexico City can see Popocatepetl, a volcano more than 17,000 feet tall that sometimes puffs out steam and ash. Its name means Smoking Mountain." },
-    { "topic": "sports", "text": "Azteca Stadium in Mexico City is one of the largest soccer stadiums on Earth, with room for more than 80,000 fans. The final game of the World Cup has been played there twice." },
-    { "topic": "sports", "text": "Lucha libre wrestlers in Mexico City wear bright masks and capes and fly off the ropes in dramatic matches. Fans cheer for the good guys and boo the villains." },
-    { "topic": "music", "text": "At Plaza Garibaldi, mariachi bands in big sombreros and fancy suits play trumpets, violins, and guitars. You can walk up and ask them to play your favorite song." },
-    { "topic": "government", "text": "Mexico City is the capital of Mexico. The president works in the National Palace, a long red building on the main square that has stood there for hundreds of years." }
+    {
+      "topic": "geography",
+      "text": "Mexico City sits in a wide valley high in the mountains, about 7,350 feet (2,240 meters) above sea level. That is higher than the tallest mountain in many states.",
+      "levels": {
+        "starter": "Mexico City is high up! It is in the mountains.",
+        "early": "Mexico City is high in the mountains. It is over 7,000 feet up! That is higher than many states' tallest mountains.",
+        "growing": "Mexico City sits in a wide valley high in the mountains. It is about 7,350 feet above sea level. That is higher than the tallest mountain in many states!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The city was built on top of an old lake, so the ground underneath is soft and muddy. Some of its heavy old buildings slowly sink and tilt a little bit every year.",
+      "levels": {
+        "starter": "Mexico City was built on a lake! Some old buildings sink.",
+        "early": "The city was built on an old lake. The ground is soft and muddy! Some heavy old buildings slowly sink.",
+        "growing": "Mexico City was built on top of an old lake. The ground underneath is soft and muddy. Some heavy old buildings slowly sink and tilt a bit every year!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, the Aztec people built a city called Tenochtitlan on an island in a lake right here. A story says they chose the spot when they saw an eagle sitting on a cactus holding a snake.",
+      "levels": {
+        "starter": "The Aztecs built a city here! An eagle story tells why.",
+        "early": "The Aztecs built a city here. A story says an eagle showed them where. It sat on a cactus holding a snake!",
+        "growing": "Long ago, the Aztecs built Tenochtitlan on a lake island right here. A story says they chose the spot when they saw an eagle. It sat on a cactus, holding a snake!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The picture of the eagle on the cactus from the old Aztec story is right in the middle of Mexico's flag. The whole country's flag comes from the founding of this one city!",
+      "levels": {
+        "starter": "Mexico's flag shows an eagle! It comes from an old story.",
+        "early": "Mexico's flag shows the eagle on the cactus! It comes from the old Aztec story.",
+        "growing": "The eagle on the cactus from the Aztec story is on Mexico's flag. It sits right in the middle! The whole country's flag comes from the founding of this one city!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Zocalo is the giant main square in the heart of Mexico City, one of the largest city squares in the world. An enormous Mexican flag flies from a pole in its center.",
+      "levels": {
+        "starter": "The Zocalo is a giant square. A huge flag flies there!",
+        "early": "The Zocalo is the giant main square in Mexico City. It is one of the biggest in the world!",
+        "growing": "The Zocalo is Mexico City's giant main square. It is one of the largest city squares in the world. An enormous Mexican flag flies from a pole in its center!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Right next to the city's big cathedral, builders digging in the ground found the ruins of the Templo Mayor, the great temple of the Aztecs. You can walk around the ancient stones.",
+      "levels": {
+        "starter": "Builders found an old Aztec temple! You can walk by its stones.",
+        "early": "Builders found the ruins of a great Aztec temple! It is right next to the city's big cathedral.",
+        "growing": "Builders digging next to the city's big cathedral found the ruins of the Templo Mayor. It was the great temple of the Aztecs. You can walk around the ancient stones!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Chapultepec Park is one of the biggest city parks in the world, with lakes, a zoo, and museums. A real castle sits on the hill in the middle, where rulers once lived.",
+      "levels": {
+        "starter": "Chapultepec Park is very big. It has a real castle!",
+        "early": "Chapultepec Park is one of the world's biggest city parks! It has lakes, a zoo, and a real castle!",
+        "growing": "Chapultepec Park is one of the biggest city parks in the world. It has lakes, a zoo, and museums. A real castle where rulers once lived sits on its central hill!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Palace of Fine Arts has a stage curtain made entirely of glittering glass. It shows the two snow-topped volcanoes that stand watch over the valley of Mexico City.",
+      "levels": {
+        "starter": "A theater curtain is made of glass! It shows two volcanoes.",
+        "early": "The Palace of Fine Arts has a glass curtain! It shows two snowy volcanoes.",
+        "growing": "The Palace of Fine Arts has a stage curtain made of glittering glass. It shows the two snow-topped volcanoes that watch over the valley of Mexico City."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A golden angel stands on top of a tall column on the city's grandest avenue. When Mexico's soccer team wins a big game, happy fans rush to the Angel to celebrate together.",
+      "levels": {
+        "starter": "A gold angel stands up high! Soccer fans go there to cheer.",
+        "early": "A golden angel stands on a tall column. When Mexico's soccer team wins, fans rush there!",
+        "growing": "A golden angel stands on top of a tall column on the city's grandest avenue. When Mexico's soccer team wins a big game, happy fans rush there to celebrate!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 9 million people live inside Mexico City, and more than 21 million live in the city and its suburbs. It is one of the biggest cities on the entire planet.",
+      "levels": {
+        "starter": "So many people live in Mexico City! It is a giant city.",
+        "early": "About 9 million people live in Mexico City. More than 21 million live in and around it!",
+        "growing": "About 9 million people live inside Mexico City. More than 21 million live in the city and its suburbs. It is one of the biggest cities on the entire planet!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Mexico City is a paradise for street food. People line up at little stands for tacos, tamales wrapped in corn husks, and crunchy churros dipped in thick hot chocolate.",
+      "levels": {
+        "starter": "Mexico City has yummy street food! People line up for tacos.",
+        "early": "Mexico City is great for street food! People line up for tacos and tamales. They dip churros in hot chocolate!",
+        "growing": "Mexico City is a paradise for street food. People line up at little stands for tacos and tamales wrapped in corn husks. They also dip crunchy churros in thick hot chocolate!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Tacos al pastor are a Mexico City favorite. The meat cooks on a tall spinning spit, then gets sliced thin into warm tortillas with a bit of pineapple on top.",
+      "levels": {
+        "starter": "Mexico City loves tacos al pastor! They have pineapple on top.",
+        "early": "Tacos al pastor are a Mexico City favorite. The meat cooks on a tall spinning stick! Pineapple goes on top.",
+        "growing": "Tacos al pastor are a Mexico City favorite. The meat cooks on a tall spinning spit. Then it is sliced thin into warm tortillas with a bit of pineapple on top!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most people in Mexico City speak Spanish, but some still speak Nahuatl, the old language of the Aztecs. English words like chocolate, tomato, and coyote come from Nahuatl!",
+      "levels": {
+        "starter": "Chocolate comes from an Aztec word! So does tomato.",
+        "early": "Most people in Mexico City speak Spanish. Some still speak Nahuatl, the old Aztec language! Chocolate comes from Nahuatl.",
+        "growing": "Most people in Mexico City speak Spanish, but some still speak Nahuatl. It is the old language of the Aztecs. English words like chocolate, tomato, and coyote come from Nahuatl!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "The Basilica of Our Lady of Guadalupe in Mexico City is one of the most visited Catholic churches in the world. Millions of people travel there every December to pray and sing.",
+      "levels": {
+        "starter": "Mexico City has a big church. Lots of people come to pray!",
+        "early": "Millions of people visit a church in Mexico City! They come every December to pray and sing.",
+        "growing": "The Basilica of Our Lady of Guadalupe is in Mexico City. It is one of the most visited Catholic churches in the world. Millions travel there every December to pray and sing!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "For the Day of the Dead, families in Mexico City remember loved ones with bright orange marigolds, candles, sugar skulls, and a big parade of giant puppets and painted faces.",
+      "levels": {
+        "starter": "Families in Mexico City remember loved ones. They use bright orange flowers!",
+        "early": "On the Day of the Dead, families remember loved ones. They use orange flowers and candles. There is a giant puppet parade!",
+        "growing": "For the Day of the Dead, families in Mexico City remember loved ones. They use bright orange marigolds, candles, and sugar skulls. There is a parade of giant puppets and painted faces!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every September, on the night before Independence Day, a huge crowd fills the Zocalo. The president rings a historic bell and shouts Viva Mexico, and everyone shouts it back!",
+      "levels": {
+        "starter": "A big crowd fills the Zocalo! Everyone shouts Viva Mexico!",
+        "early": "Every September, a huge crowd fills the Zocalo. The president rings a bell and shouts Viva Mexico! Everyone shouts it back!",
+        "growing": "Every September, on the night before Independence Day, a huge crowd fills the Zocalo. The president rings a historic bell and shouts Viva Mexico. Everyone shouts it back!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The painter Frida Kahlo grew up in a bright blue house in Mexico City. Her home is now a museum where you can see her paints, her dresses, and her garden.",
+      "levels": {
+        "starter": "Frida Kahlo lived in a blue house! Now it is a museum.",
+        "early": "The painter Frida Kahlo grew up in a blue house. It is now a museum in Mexico City!",
+        "growing": "The painter Frida Kahlo grew up in a bright blue house in Mexico City. Her home is now a museum. You can see her paints, her dresses, and her garden!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Inside the National Palace, the artist Diego Rivera painted enormous murals that cover whole walls, telling the story of Mexico from the Aztecs to modern times.",
+      "levels": {
+        "starter": "Diego Rivera painted huge wall pictures! They tell Mexico's story.",
+        "early": "Diego Rivera painted huge murals in the National Palace. They cover whole walls! They tell the story of Mexico.",
+        "growing": "Inside the National Palace, the artist Diego Rivera painted enormous murals. They cover whole walls! They tell the story of Mexico from the Aztecs to modern times."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The axolotl is a smiling salamander that lives wild only in the canals of Mexico City. If it loses a leg, it can grow a brand new one, and scientists study how it does that.",
+      "levels": {
+        "starter": "The axolotl has a smile! It can grow a new leg.",
+        "early": "The axolotl is a smiling salamander. It lives wild only in Mexico City's canals! It can grow back a lost leg.",
+        "growing": "The axolotl is a smiling salamander. It lives wild only in Mexico City's canals. If it loses a leg, it can grow a new one, and scientists study how!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "In the Xochimilco part of the city, people ride colorful flat boats along old canals built by the Aztecs. Floating gardens there still grow flowers and vegetables.",
+      "levels": {
+        "starter": "People ride bright boats on old canals! Gardens float there.",
+        "early": "In Xochimilco, people ride colorful boats on old canals. The Aztecs built these canals! Floating gardens grow flowers there.",
+        "growing": "In the Xochimilco part of the city, people ride colorful flat boats. They float along old canals built by the Aztecs. Floating gardens there still grow flowers and vegetables!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "On clear days, people in Mexico City can see Popocatepetl, a volcano more than 17,000 feet tall that sometimes puffs out steam and ash. Its name means Smoking Mountain.",
+      "levels": {
+        "starter": "On clear days, you see a volcano! Its name means Smoking Mountain.",
+        "early": "On clear days, people in Mexico City can see Popocatepetl! This volcano's name means Smoking Mountain.",
+        "growing": "On clear days, people in Mexico City can see Popocatepetl. It is a volcano over 17,000 feet tall that sometimes puffs out steam and ash. Its name means Smoking Mountain!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Azteca Stadium in Mexico City is one of the largest soccer stadiums on Earth, with room for more than 80,000 fans. The final game of the World Cup has been played there twice.",
+      "levels": {
+        "starter": "Mexico City has a giant soccer stadium! Lots of fans fit inside.",
+        "early": "Azteca Stadium in Mexico City is huge! More than 80,000 fans can fit inside. Two World Cup finals were played there!",
+        "growing": "Azteca Stadium in Mexico City is one of the largest soccer stadiums on Earth. It has room for more than 80,000 fans. The World Cup final has been played there twice!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Lucha libre wrestlers in Mexico City wear bright masks and capes and fly off the ropes in dramatic matches. Fans cheer for the good guys and boo the villains.",
+      "levels": {
+        "starter": "Wrestlers in Mexico City wear bright masks! They fly off the ropes.",
+        "early": "In Mexico City, lucha libre wrestlers wear bright masks! Fans cheer for the good guys. They boo the villains!",
+        "growing": "Lucha libre wrestlers in Mexico City wear bright masks and capes. They fly off the ropes in dramatic matches! Fans cheer for the good guys and boo the villains."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "At Plaza Garibaldi, mariachi bands in big sombreros and fancy suits play trumpets, violins, and guitars. You can walk up and ask them to play your favorite song.",
+      "levels": {
+        "starter": "Mariachi bands play in Mexico City! You can ask for a song.",
+        "early": "At Plaza Garibaldi, mariachi bands wear big hats! They play trumpets, violins, and guitars. Ask them to play your favorite song!",
+        "growing": "At Plaza Garibaldi, mariachi bands in big sombreros and fancy suits play music. They play trumpets, violins, and guitars. You can walk up and ask for your favorite song!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Mexico City is the capital of Mexico. The president works in the National Palace, a long red building on the main square that has stood there for hundreds of years.",
+      "levels": {
+        "starter": "Mexico City is the capital of Mexico! The president works there.",
+        "early": "Mexico City is the capital of Mexico. The president works in a long red palace!",
+        "growing": "Mexico City is the capital of Mexico. The president works in the National Palace on the main square. This long red building has stood there for hundreds of years!"
+      }
+    }
   ]
 }

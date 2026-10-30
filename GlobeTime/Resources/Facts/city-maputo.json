@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-moz",
   "facts": [
-    { "topic": "geography", "text": "Maputo is the capital of Mozambique, and it sits at the far southern tip of the country on a wide bay that opens onto the Indian Ocean." },
-    { "topic": "geography", "text": "Maputo is so far south in Mozambique that the countries of South Africa and Eswatini are both less than two hours' drive from the city." },
-    { "topic": "population", "text": "More than 1 million people live in Maputo, and with its next-door neighbor city of Matola, the area is home to well over 2 million." },
-    { "topic": "language", "text": "People in Maputo speak Portuguese, because Portugal ruled Mozambique for hundreds of years, and many also speak local languages like Changana and Ronga." },
-    { "topic": "language", "text": "The city used to be called Lourenco Marques, after a Portuguese explorer, but when Mozambique became independent it was renamed Maputo, the name of a river that flows into the bay." },
-    { "topic": "history", "text": "A Portuguese trader named Lourenco Marques sailed into Maputo's bay in 1544, and later a fort and a town grew up there that carried his name for a long time." },
-    { "topic": "history", "text": "Maputo became the capital of Mozambique in 1898, when the government moved south from a tiny island city far up the coast called Ilha de Mocambique." },
-    { "topic": "landmarks", "text": "Maputo's railway station is painted mint green and white, with a big dome and iron balconies, and it is often called one of the most beautiful train stations in the world." },
-    { "topic": "landmarks", "text": "The Iron House in Maputo is a building made completely of iron, shipped from Europe more than 100 years ago. It turned out to be far too hot to live in under the African sun!" },
-    { "topic": "landmarks", "text": "The old Fortress of Maputo, built by the Portuguese near the harbor, has thick red stone walls and is now a museum where kids can see old cannons." },
-    { "topic": "food", "text": "Maputo is famous for its prawns, huge shrimp from the bay that are grilled with garlic and a spicy red pepper sauce called piri-piri." },
-    { "topic": "food", "text": "Matapa is a favorite dish in Maputo, made from cassava leaves cooked slowly with ground peanuts and coconut milk, often served with rice or xima, a corn porridge." },
-    { "topic": "food", "text": "Mozambique grows lots of cashew nuts, and in Maputo you can buy warm roasted cashews from street sellers in little paper cones." },
-    { "topic": "culture", "text": "Women in Maputo wear capulanas, big rectangles of brightly printed cloth that can be a skirt, a dress, a head wrap, or a sling to carry a baby." },
-    { "topic": "culture", "text": "Maputo is sometimes called the City of Acacias because of the many acacia trees that shade its wide avenues, along with jacaranda trees that bloom purple every spring." },
-    { "topic": "religion", "text": "Most people in Maputo are Christian, and there are also many Muslim families, so you can hear church bells and the call to prayer from mosques in the same neighborhoods." },
-    { "topic": "animals", "text": "About two hours south of Maputo is a nature reserve where herds of elephants wander between forests, lakes, and the beach, sometimes even walking on the sand by the ocean." },
-    { "topic": "animals", "text": "Pink flamingos wade in the shallow waters of Maputo's bay, and dolphins are often spotted swimming near Inhaca Island, a short boat ride from the city." },
-    { "topic": "sports", "text": "One of the greatest soccer players of all time, Eusebio, was born in Maputo and learned to play barefoot in its neighborhoods before becoming a star in Portugal." },
-    { "topic": "sports", "text": "Maria Mutola, a runner from Maputo nicknamed the Maputo Express, won an Olympic gold medal in the 800 meter race." },
-    { "topic": "music", "text": "Marrabenta, a happy, swinging dance music played on guitars, was born in Maputo's neighborhoods and is the sound of the city." },
-    { "topic": "science", "text": "A giant suspension bridge stretches across Maputo Bay to the town of Katembe, one of the longest suspension bridges in Africa, so what once was a ferry ride is now a quick drive." },
-    { "topic": "holidays", "text": "Every June 25th, Maputo celebrates Mozambique's Independence Day with parades, speeches, music, and dancing in Independence Square." },
-    { "topic": "government", "text": "Maputo is where Mozambique's president and government work, and the president's office is in a historic palace on a hill called Ponta Vermelha, which means Red Point." },
-    { "topic": "people", "text": "Malangatana, one of Africa's most famous painters, lived in Maputo, and his huge colorful paintings full of people and animals can be seen around the city." }
+    {
+      "topic": "geography",
+      "text": "Maputo is the capital of Mozambique, and it sits at the far southern tip of the country on a wide bay that opens onto the Indian Ocean.",
+      "levels": {
+        "starter": "Maputo is the capital of Mozambique. It sits by a wide bay!",
+        "early": "Maputo is the capital of Mozambique. It sits on a wide bay by the Indian Ocean.",
+        "growing": "Maputo is the capital of Mozambique. It sits at the far southern tip of the country. Its wide bay opens onto the Indian Ocean."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Maputo is so far south in Mozambique that the countries of South Africa and Eswatini are both less than two hours' drive from the city.",
+      "levels": {
+        "starter": "Maputo is very far south. Two other countries are close by!",
+        "early": "Maputo is so far south that two countries are close. South Africa and Eswatini are under two hours by car!",
+        "growing": "Maputo is so far south in Mozambique that two other countries are very close. South Africa and Eswatini are both less than two hours' drive from the city."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 1 million people live in Maputo, and with its next-door neighbor city of Matola, the area is home to well over 2 million.",
+      "levels": {
+        "starter": "Lots of people live in Maputo. Even more live next door!",
+        "early": "More than 1 million people live in Maputo. With its neighbor city Matola, there are over 2 million!",
+        "growing": "More than 1 million people live in Maputo. Its next-door neighbor is the city of Matola. Together, the area is home to well over 2 million people."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Maputo speak Portuguese, because Portugal ruled Mozambique for hundreds of years, and many also speak local languages like Changana and Ronga.",
+      "levels": {
+        "starter": "People in Maputo speak Portuguese. Many speak other languages too!",
+        "early": "People in Maputo speak Portuguese. Portugal ruled Mozambique for hundreds of years. Many also speak Changana or Ronga.",
+        "growing": "People in Maputo speak Portuguese, because Portugal ruled Mozambique for hundreds of years. Many also speak local languages like Changana and Ronga."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The city used to be called Lourenco Marques, after a Portuguese explorer, but when Mozambique became independent it was renamed Maputo, the name of a river that flows into the bay.",
+      "levels": {
+        "starter": "Maputo once had a different name. Now it is named for a river!",
+        "early": "Maputo was once called Lourenco Marques. After Mozambique became independent, it was named after a river!",
+        "growing": "The city used to be called Lourenco Marques, after a Portuguese explorer. When Mozambique became independent, it was renamed Maputo. That is the name of a river that flows into the bay."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "A Portuguese trader named Lourenco Marques sailed into Maputo's bay in 1544, and later a fort and a town grew up there that carried his name for a long time.",
+      "levels": {
+        "starter": "A trader sailed to Maputo long ago. Later, a town grew there!",
+        "early": "Lourenco Marques sailed into Maputo's bay in 1544. Later, a town grew there with his name!",
+        "growing": "A Portuguese trader named Lourenco Marques sailed into Maputo's bay in 1544. Later, a fort and a town grew up there. They carried his name for a long time."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Maputo became the capital of Mozambique in 1898, when the government moved south from a tiny island city far up the coast called Ilha de Mocambique.",
+      "levels": {
+        "starter": "Maputo became the capital long ago. It took over from an island city!",
+        "early": "Maputo became the capital in 1898. The old capital was a tiny island city!",
+        "growing": "Maputo became the capital of Mozambique in 1898. The government moved south from Ilha de Mocambique, a tiny island city up the coast."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Maputo's railway station is painted mint green and white, with a big dome and iron balconies, and it is often called one of the most beautiful train stations in the world.",
+      "levels": {
+        "starter": "Maputo has a green train station. Many say it is very pretty!",
+        "early": "Maputo's train station is mint green with a big dome. Many call it one of the world's prettiest stations!",
+        "growing": "Maputo's railway station is mint green and white, with a big dome and iron balconies. It is often called one of the most beautiful train stations in the world."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Iron House in Maputo is a building made completely of iron, shipped from Europe more than 100 years ago. It turned out to be far too hot to live in under the African sun!",
+      "levels": {
+        "starter": "Maputo has a house made of iron! It was too hot to live in.",
+        "early": "The Iron House in Maputo is made all of iron. It was far too hot to live in!",
+        "growing": "The Iron House in Maputo is made completely of iron. It was shipped from Europe more than 100 years ago. Under the African sun, it was far too hot to live in!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The old Fortress of Maputo, built by the Portuguese near the harbor, has thick red stone walls and is now a museum where kids can see old cannons.",
+      "levels": {
+        "starter": "Maputo has an old fort. Kids can see old cannons there!",
+        "early": "The old fort in Maputo has thick red stone walls. Now it is a museum with old cannons!",
+        "growing": "The old Fortress of Maputo was built by the Portuguese near the harbor. It has thick red stone walls. Now it is a museum where kids can see old cannons."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Maputo is famous for its prawns, huge shrimp from the bay that are grilled with garlic and a spicy red pepper sauce called piri-piri.",
+      "levels": {
+        "starter": "Maputo is famous for big shrimp! They are grilled with garlic.",
+        "early": "Maputo is famous for its prawns, which are huge shrimp. They are grilled with garlic and spicy sauce!",
+        "growing": "Maputo is famous for its prawns, huge shrimp from the bay. They are grilled with garlic and a spicy red pepper sauce called piri-piri."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Matapa is a favorite dish in Maputo, made from cassava leaves cooked slowly with ground peanuts and coconut milk, often served with rice or xima, a corn porridge.",
+      "levels": {
+        "starter": "Matapa is made of leaves. It has peanuts and coconut milk!",
+        "early": "Matapa is a favorite dish in Maputo. It is cassava leaves cooked with peanuts and coconut milk!",
+        "growing": "Matapa is a favorite dish in Maputo. Cassava leaves are cooked slowly with ground peanuts and coconut milk. It is often served with rice or xima, a corn porridge."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Mozambique grows lots of cashew nuts, and in Maputo you can buy warm roasted cashews from street sellers in little paper cones.",
+      "levels": {
+        "starter": "Mozambique grows lots of cashews. You can buy warm ones in Maputo!",
+        "early": "Mozambique grows lots of cashew nuts. In Maputo, you can buy warm cashews in paper cones!",
+        "growing": "Mozambique grows lots of cashew nuts. In Maputo, street sellers offer warm roasted cashews in little paper cones."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Women in Maputo wear capulanas, big rectangles of brightly printed cloth that can be a skirt, a dress, a head wrap, or a sling to carry a baby.",
+      "levels": {
+        "starter": "Women in Maputo wear bright cloth. It can even carry a baby!",
+        "early": "Women in Maputo wear capulanas, big pieces of bright cloth. One can be a skirt, dress, or baby sling!",
+        "growing": "Women in Maputo wear capulanas, big rectangles of brightly printed cloth. A capulana can be a skirt, a dress, a head wrap, or a baby sling."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Maputo is sometimes called the City of Acacias because of the many acacia trees that shade its wide avenues, along with jacaranda trees that bloom purple every spring.",
+      "levels": {
+        "starter": "Maputo has lots of shady trees. Some bloom purple in spring!",
+        "early": "Maputo is sometimes called the City of Acacias. Acacia trees shade its streets, and jacarandas bloom purple!",
+        "growing": "Maputo is sometimes called the City of Acacias. Many acacia trees shade its wide avenues. Jacaranda trees there bloom purple every spring."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Maputo are Christian, and there are also many Muslim families, so you can hear church bells and the call to prayer from mosques in the same neighborhoods.",
+      "levels": {
+        "starter": "Most people in Maputo are Christian. Many families are Muslim too!",
+        "early": "Most people in Maputo are Christian, and many are Muslim. You can hear church bells and the call to prayer!",
+        "growing": "Most people in Maputo are Christian, and there are also many Muslim families. In the same neighborhoods, you can hear church bells and the call to prayer."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "About two hours south of Maputo is a nature reserve where herds of elephants wander between forests, lakes, and the beach, sometimes even walking on the sand by the ocean.",
+      "levels": {
+        "starter": "Elephants live south of Maputo. Some walk on the beach!",
+        "early": "A nature park is about two hours south of Maputo. Elephants there sometimes walk on the beach!",
+        "growing": "About two hours south of Maputo is a nature reserve. Herds of elephants wander between forests, lakes, and the beach there. Sometimes they even walk on the sand by the ocean!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Pink flamingos wade in the shallow waters of Maputo's bay, and dolphins are often spotted swimming near Inhaca Island, a short boat ride from the city.",
+      "levels": {
+        "starter": "Pink flamingos wade in Maputo's bay. Dolphins swim nearby!",
+        "early": "Pink flamingos wade in Maputo's bay. Dolphins swim near Inhaca Island, a short boat ride away!",
+        "growing": "Pink flamingos wade in the shallow waters of Maputo's bay. Dolphins are often seen near Inhaca Island, a short boat ride from the city."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "One of the greatest soccer players of all time, Eusebio, was born in Maputo and learned to play barefoot in its neighborhoods before becoming a star in Portugal.",
+      "levels": {
+        "starter": "Eusebio was a soccer star from Maputo. He learned to play barefoot!",
+        "early": "Eusebio was born in Maputo. He became one of the greatest soccer players ever! He learned to play barefoot.",
+        "growing": "Eusebio, one of the greatest soccer players of all time, was born in Maputo. He learned to play barefoot in its neighborhoods before becoming a star in Portugal."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Maria Mutola, a runner from Maputo nicknamed the Maputo Express, won an Olympic gold medal in the 800 meter race.",
+      "levels": {
+        "starter": "Maria Mutola is from Maputo. She won Olympic gold!",
+        "early": "Maria Mutola is a runner from Maputo. Her nickname is the Maputo Express! She won Olympic gold.",
+        "growing": "Maria Mutola, a runner from Maputo, was nicknamed the Maputo Express. She won an Olympic gold medal in the 800 meter race."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Marrabenta, a happy, swinging dance music played on guitars, was born in Maputo's neighborhoods and is the sound of the city.",
+      "levels": {
+        "starter": "Marrabenta is happy music from Maputo. People play it on guitars!",
+        "early": "Marrabenta is happy dance music played on guitars. It was born in Maputo!",
+        "growing": "Marrabenta is a happy, swinging dance music played on guitars. It was born in Maputo's neighborhoods and is the sound of the city."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A giant suspension bridge stretches across Maputo Bay to the town of Katembe, one of the longest suspension bridges in Africa, so what once was a ferry ride is now a quick drive.",
+      "levels": {
+        "starter": "A giant bridge crosses Maputo Bay. Now people can drive across!",
+        "early": "A giant bridge crosses Maputo Bay to Katembe. It is one of Africa's longest suspension bridges!",
+        "growing": "A giant suspension bridge stretches across Maputo Bay to Katembe. It is one of the longest suspension bridges in Africa. What was once a ferry ride is now a quick drive!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every June 25th, Maputo celebrates Mozambique's Independence Day with parades, speeches, music, and dancing in Independence Square.",
+      "levels": {
+        "starter": "Maputo has a big party every June. It is Independence Day!",
+        "early": "Every June 25, Maputo celebrates Independence Day. There are parades, music, and dancing!",
+        "growing": "Every June 25th, Maputo celebrates Mozambique's Independence Day. Independence Square fills with parades, speeches, music, and dancing."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Maputo is where Mozambique's president and government work, and the president's office is in a historic palace on a hill called Ponta Vermelha, which means Red Point.",
+      "levels": {
+        "starter": "Mozambique's leaders work in Maputo. The president's office sits on a hill!",
+        "early": "Mozambique's president works in Maputo. The office is in an old palace on a hill!",
+        "growing": "Mozambique's president and government work in Maputo. The president's office is in a historic palace on a hill called Ponta Vermelha. That name means Red Point."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Malangatana, one of Africa's most famous painters, lived in Maputo, and his huge colorful paintings full of people and animals can be seen around the city.",
+      "levels": {
+        "starter": "A famous painter lived in Maputo. His paintings are big and bright!",
+        "early": "Malangatana was a famous painter who lived in Maputo. His huge paintings are full of people and animals!",
+        "growing": "Malangatana, one of Africa's most famous painters, lived in Maputo. His huge, colorful paintings are full of people and animals. You can see them around the city."
+      }
+    }
   ]
 }

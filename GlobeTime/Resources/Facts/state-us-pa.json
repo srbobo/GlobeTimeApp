@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "Pennsylvania is in the northeastern United States, with the Appalachian Mountains running across it and Lake Erie touching its northwest corner." },
-    { "topic": "geography", "text": "Three rivers meet in Pittsburgh, Pennsylvania, where the Allegheny and Monongahela rivers join to form the Ohio River." },
-    { "topic": "geography", "text": "Pennsylvania is one of the most forested states in the East, with trees covering more than half of the whole state." },
-    { "topic": "landmarks", "text": "The Liberty Bell in Philadelphia, Pennsylvania, is a famous cracked bell that rang long ago to celebrate America's freedom." },
-    { "topic": "landmarks", "text": "Independence Hall in Philadelphia, Pennsylvania, is the building where the Declaration of Independence and the Constitution were signed." },
-    { "topic": "landmarks", "text": "Hersheypark in Hershey, Pennsylvania, is an amusement park built by the chocolate company, and the town's streetlights are shaped like chocolate kisses." },
-    { "topic": "animals", "text": "Pennsylvania's state animal is the white-tailed deer, and black bears, wild turkeys, and bald eagles live in its forests too." },
-    { "topic": "animals", "text": "Every year on Groundhog Day, a groundhog named Punxsutawney Phil in Pennsylvania is said to predict whether winter will last six more weeks." },
-    { "topic": "population", "text": "About 13 million people live in Pennsylvania, and Philadelphia is its biggest city, with Pittsburgh second." },
-    { "topic": "culture", "text": "Pennsylvania has a large Amish community in Lancaster County, where families farm with horses, travel by buggy, and live a simple life without cars or television." },
-    { "topic": "culture", "text": "Pennsylvania is nicknamed the Keystone State because it sat in the middle of the original 13 colonies, like the center stone that holds up an arch." },
-    { "topic": "food", "text": "The Philadelphia cheesesteak is a famous sandwich from Pennsylvania made with thin sliced beef and melted cheese on a long roll." },
-    { "topic": "food", "text": "Hershey, Pennsylvania, is called the Sweetest Place on Earth because it is home to one of the biggest chocolate factories in the world." },
-    { "topic": "food", "text": "Pennsylvania makes more pretzels than any other state, and soft pretzels are a favorite snack in Philadelphia." },
-    { "topic": "religion", "text": "Pennsylvania was founded by William Penn as a place where people of all religions could worship freely, and it is still home to many faiths." },
-    { "topic": "language", "text": "English is the main language in Pennsylvania, and Amish families speak Pennsylvania Dutch, a German dialect, at home." },
-    { "topic": "history", "text": "Philadelphia, Pennsylvania, was the first capital of the United States, and the Declaration of Independence was signed there." },
-    { "topic": "history", "text": "Benjamin Franklin lived in Philadelphia, Pennsylvania, where he printed newspapers, started a library, and did famous experiments with electricity." },
-    { "topic": "science", "text": "The first computer that could be programmed for different jobs, called ENIAC, was built in Philadelphia, Pennsylvania, and it filled a whole room." },
-    { "topic": "science", "text": "The first commercial oil well in America was drilled in Titusville, Pennsylvania, a long time ago, starting the oil industry." },
-    { "topic": "government", "text": "Harrisburg is the capital of Pennsylvania, and its capitol building has a huge green dome modeled after Saint Peter's Basilica in Rome." },
-    { "topic": "sports", "text": "The Little League World Series is played every summer in Williamsport, Pennsylvania, where Little League baseball was born." },
-    { "topic": "people", "text": "Fred Rogers, the kind host of the children's television show Mister Rogers' Neighborhood, grew up in Latrobe, Pennsylvania, and filmed his show in Pittsburgh." },
-    { "topic": "music", "text": "Pennsylvania has famous orchestras in Philadelphia and Pittsburgh, and polka music is still popular in its coal mining towns." },
-    { "topic": "fun", "text": "Did you know the first hospital, the first zoo, and the first daily newspaper in America were all in Philadelphia, Pennsylvania?" }
+    {
+      "topic": "geography",
+      "text": "Pennsylvania is in the northeastern United States, with the Appalachian Mountains running across it and Lake Erie touching its northwest corner.",
+      "levels": {
+        "starter": "Mountains run across Pennsylvania. A big lake touches one corner!",
+        "early": "Pennsylvania is in the northeast of the United States. The Appalachian Mountains run across it. Lake Erie touches one corner!",
+        "growing": "Pennsylvania is in the northeastern United States. The Appalachian Mountains run across it, and Lake Erie touches its northwest corner."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Three rivers meet in Pittsburgh, Pennsylvania, where the Allegheny and Monongahela rivers join to form the Ohio River.",
+      "levels": {
+        "starter": "Three rivers meet in Pittsburgh! Two join to make the Ohio River.",
+        "early": "Three rivers meet in Pittsburgh. The Allegheny and Monongahela rivers join. Together they make the Ohio River!",
+        "growing": "Three rivers meet in Pittsburgh, Pennsylvania. There, the Allegheny River and the Monongahela River join to form the Ohio River."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Pennsylvania is one of the most forested states in the East, with trees covering more than half of the whole state.",
+      "levels": {
+        "starter": "Trees cover more than half of Pennsylvania! That is a lot of trees.",
+        "early": "Trees cover more than half of Pennsylvania! It is one of the East's most wooded states.",
+        "growing": "Pennsylvania is one of the most forested states in the East. Trees cover more than half of the whole state!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Liberty Bell in Philadelphia, Pennsylvania, is a famous cracked bell that rang long ago to celebrate America's freedom.",
+      "levels": {
+        "starter": "The Liberty Bell has a crack! It rang for freedom long ago.",
+        "early": "The Liberty Bell is in Philadelphia. It is a famous cracked bell. It rang long ago for America's freedom!",
+        "growing": "The famous Liberty Bell in Philadelphia, Pennsylvania, has a crack. Long ago, it rang to celebrate America's freedom."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Independence Hall in Philadelphia, Pennsylvania, is the building where the Declaration of Independence and the Constitution were signed.",
+      "levels": {
+        "starter": "Independence Hall is in Philadelphia. Important papers were signed there!",
+        "early": "Independence Hall is in Philadelphia. The Declaration of Independence was signed there. So was the Constitution!",
+        "growing": "Independence Hall is a building in Philadelphia, Pennsylvania. The Declaration of Independence and the Constitution were both signed there!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Hersheypark in Hershey, Pennsylvania, is an amusement park built by the chocolate company, and the town's streetlights are shaped like chocolate kisses.",
+      "levels": {
+        "starter": "Hershey has a fun park. Its street lights look like chocolate kisses!",
+        "early": "Hersheypark is a fun park built by a chocolate company. In Hershey, even the street lights look like chocolate kisses!",
+        "growing": "Hersheypark in Hershey, Pennsylvania, is an amusement park built by the chocolate company. The town's streetlights are shaped like chocolate kisses!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Pennsylvania's state animal is the white-tailed deer, and black bears, wild turkeys, and bald eagles live in its forests too.",
+      "levels": {
+        "starter": "The deer is Pennsylvania's state animal. Bears live in the woods too!",
+        "early": "The white-tailed deer is Pennsylvania's state animal. Black bears, wild turkeys, and bald eagles live there too!",
+        "growing": "Pennsylvania's state animal is the white-tailed deer. Black bears, wild turkeys, and bald eagles live in its forests too."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Every year on Groundhog Day, a groundhog named Punxsutawney Phil in Pennsylvania is said to predict whether winter will last six more weeks.",
+      "levels": {
+        "starter": "Phil is a groundhog in Pennsylvania. People say he can tell about winter!",
+        "early": "Punxsutawney Phil is a groundhog in Pennsylvania. Will winter last six more weeks? On Groundhog Day, he is said to know!",
+        "growing": "Every year on Groundhog Day, a Pennsylvania groundhog named Punxsutawney Phil makes a prediction. He is said to know whether winter will last six more weeks!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 13 million people live in Pennsylvania, and Philadelphia is its biggest city, with Pittsburgh second.",
+      "levels": {
+        "starter": "Lots of people live in Pennsylvania. Philadelphia is the biggest city!",
+        "early": "About 13 million people live in Pennsylvania. Philadelphia is the biggest city. Pittsburgh is next!",
+        "growing": "About 13 million people live in Pennsylvania. Philadelphia is its biggest city, and Pittsburgh is the second biggest."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Pennsylvania has a large Amish community in Lancaster County, where families farm with horses, travel by buggy, and live a simple life without cars or television.",
+      "levels": {
+        "starter": "Amish families farm with horses. They ride in buggies, not cars!",
+        "early": "Many Amish families live in Lancaster County. They farm with horses and ride in buggies. They do not use cars or TV.",
+        "growing": "Pennsylvania has a large Amish community in Lancaster County. Families there farm with horses and travel by buggy. They live a simple life without cars or television."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Pennsylvania is nicknamed the Keystone State because it sat in the middle of the original 13 colonies, like the center stone that holds up an arch.",
+      "levels": {
+        "starter": "Pennsylvania is the Keystone State. A keystone holds up an arch!",
+        "early": "Pennsylvania is the Keystone State. It sat in the middle of the 13 colonies. A keystone holds up an arch!",
+        "growing": "Pennsylvania is nicknamed the Keystone State. It sat in the middle of the original 13 colonies. That is like the center stone that holds up an arch."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The Philadelphia cheesesteak is a famous sandwich from Pennsylvania made with thin sliced beef and melted cheese on a long roll.",
+      "levels": {
+        "starter": "The Philadelphia cheesesteak has beef and cheese. It comes on a long roll!",
+        "early": "The Philadelphia cheesesteak is a famous sandwich. It has thin beef and melted cheese. It comes on a long roll!",
+        "growing": "The Philadelphia cheesesteak is a famous Pennsylvania sandwich. It is made with thin sliced beef and melted cheese on a long roll."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Hershey, Pennsylvania, is called the Sweetest Place on Earth because it is home to one of the biggest chocolate factories in the world.",
+      "levels": {
+        "starter": "Hershey is the Sweetest Place on Earth! It makes lots of chocolate.",
+        "early": "Hershey, Pennsylvania, is called the Sweetest Place on Earth. It has a giant chocolate factory!",
+        "growing": "Hershey, Pennsylvania, is called the Sweetest Place on Earth. It is home to one of the biggest chocolate factories in the world!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Pennsylvania makes more pretzels than any other state, and soft pretzels are a favorite snack in Philadelphia.",
+      "levels": {
+        "starter": "Pennsylvania makes the most pretzels! Philadelphia loves the soft ones.",
+        "early": "Pennsylvania makes more pretzels than any other state. In Philadelphia, soft pretzels are a favorite snack!",
+        "growing": "No other state makes as many pretzels as Pennsylvania. In Philadelphia, soft pretzels are a favorite snack!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Pennsylvania was founded by William Penn as a place where people of all religions could worship freely, and it is still home to many faiths.",
+      "levels": {
+        "starter": "William Penn started Pennsylvania. All faiths were welcome there!",
+        "early": "William Penn started Pennsylvania. He wanted all people to worship freely. It is still home to many faiths!",
+        "growing": "William Penn founded Pennsylvania as a place where people of all religions could worship freely. It is still home to many faiths."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is the main language in Pennsylvania, and Amish families speak Pennsylvania Dutch, a German dialect, at home.",
+      "levels": {
+        "starter": "Amish families speak Pennsylvania Dutch at home. It is a kind of German!",
+        "early": "Most people in Pennsylvania speak English. At home, Amish families speak Pennsylvania Dutch. It is a kind of German!",
+        "growing": "English is the main language in Pennsylvania. At home, Amish families speak Pennsylvania Dutch, which is a German dialect."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Philadelphia, Pennsylvania, was the first capital of the United States, and the Declaration of Independence was signed there.",
+      "levels": {
+        "starter": "Philadelphia was America's first capital! The Declaration was signed there.",
+        "early": "Philadelphia was the first capital of the United States. The Declaration of Independence was signed there!",
+        "growing": "Philadelphia, Pennsylvania, was the very first capital of the United States. The Declaration of Independence was also signed there!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Benjamin Franklin lived in Philadelphia, Pennsylvania, where he printed newspapers, started a library, and did famous experiments with electricity.",
+      "levels": {
+        "starter": "Benjamin Franklin lived in Philadelphia. He did famous tests with electricity!",
+        "early": "Benjamin Franklin lived in Philadelphia. He printed papers and started a library. He did famous tests with electricity!",
+        "growing": "Benjamin Franklin lived in Philadelphia, Pennsylvania. He printed newspapers and started a library. He also did famous experiments with electricity!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The first computer that could be programmed for different jobs, called ENIAC, was built in Philadelphia, Pennsylvania, and it filled a whole room.",
+      "levels": {
+        "starter": "ENIAC was a giant computer. It filled a whole room!",
+        "early": "ENIAC was a computer built in Philadelphia. It was the first that could do many jobs. It filled a whole room!",
+        "growing": "ENIAC was the first computer that could be programmed for different jobs. It was built in Philadelphia, Pennsylvania, and it filled a whole room!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The first commercial oil well in America was drilled in Titusville, Pennsylvania, a long time ago, starting the oil industry.",
+      "levels": {
+        "starter": "America's oil business started in Titusville! It began with one well.",
+        "early": "Long ago, a well was drilled in Titusville, Pennsylvania. It was America's first well for selling oil. It started the oil business!",
+        "growing": "The first commercial oil well in America was drilled in Titusville, Pennsylvania, long ago. It started the oil industry."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Harrisburg is the capital of Pennsylvania, and its capitol building has a huge green dome modeled after Saint Peter's Basilica in Rome.",
+      "levels": {
+        "starter": "Harrisburg is Pennsylvania's capital. A big green dome is there!",
+        "early": "Harrisburg is the capital of Pennsylvania. Its capitol building has a huge green dome. It looks like a famous church in Rome!",
+        "growing": "Harrisburg is the capital of Pennsylvania. Its capitol building has a huge green dome modeled after Saint Peter's Basilica in Rome."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The Little League World Series is played every summer in Williamsport, Pennsylvania, where Little League baseball was born.",
+      "levels": {
+        "starter": "Little League baseball began in Williamsport! Kids play a World Series there.",
+        "early": "Little League baseball was born in Williamsport, Pennsylvania. Every summer, the Little League World Series is played there!",
+        "growing": "Every summer, the Little League World Series is played in Williamsport, Pennsylvania. That is the town where Little League baseball was born!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Fred Rogers, the kind host of the children's television show Mister Rogers' Neighborhood, grew up in Latrobe, Pennsylvania, and filmed his show in Pittsburgh.",
+      "levels": {
+        "starter": "Mister Rogers grew up in Pennsylvania. He was a kind TV host!",
+        "early": "Fred Rogers was the kind host of Mister Rogers' Neighborhood. He grew up in Latrobe. He filmed his show in Pittsburgh!",
+        "growing": "Fred Rogers was the kind host of the TV show Mister Rogers' Neighborhood. He grew up in Latrobe, Pennsylvania, and filmed his show in Pittsburgh."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Pennsylvania has famous orchestras in Philadelphia and Pittsburgh, and polka music is still popular in its coal mining towns.",
+      "levels": {
+        "starter": "Pennsylvania has famous orchestras. Some towns love polka music!",
+        "early": "Philadelphia and Pittsburgh have famous orchestras. In coal mining towns, people still love polka music!",
+        "growing": "Pennsylvania has famous orchestras in Philadelphia and Pittsburgh. Polka music is still popular in its coal mining towns."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Did you know the first hospital, the first zoo, and the first daily newspaper in America were all in Philadelphia, Pennsylvania?",
+      "levels": {
+        "starter": "America's first zoo was in Philadelphia! So was the first hospital.",
+        "early": "America's first hospital was in Philadelphia. So were its first zoo and first daily newspaper!",
+        "growing": "Did you know America's first hospital was in Philadelphia, Pennsylvania? Its first zoo and first daily newspaper were there too!"
+      }
+    }
   ]
 }

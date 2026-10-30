@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "Tennessee is long and skinny, and it touches eight other states. Only one other state, Missouri, has that many neighbors." },
-    { "topic": "geography", "text": "The Great Smoky Mountains get their name from the soft blue mist that hangs over the peaks. It is the most visited national park in the country." },
-    { "topic": "geography", "text": "The mighty Mississippi River forms the western edge of Tennessee, and the city of Memphis sits high on its bluffs." },
-    { "topic": "science", "text": "Reelfoot Lake was created by huge earthquakes long ago. The ground sank, water rushed in, and now bald cypress trees grow right out of the lake." },
-    { "topic": "population", "text": "About seven million people live in Tennessee. Nashville is both the capital and the biggest city." },
-    { "topic": "language", "text": "The name Tennessee comes from Tanasi, a Cherokee town that once stood beside the Little Tennessee River." },
-    { "topic": "culture", "text": "Nashville is called Music City, and Memphis is famous for the blues. In both cities, you can hear live music drifting out of doorways all day long." },
-    { "topic": "culture", "text": "The Grand Ole Opry in Nashville is a country music show that has been on the radio since 1925, longer than any other radio show in America." },
-    { "topic": "food", "text": "Memphis is famous for barbecue. Pork ribs are cooked slowly over smoke for hours, and every May the city holds a giant barbecue contest." },
-    { "topic": "food", "text": "Nashville hot chicken is fried chicken coated in a fiery red pepper paste. It is served on white bread with pickles on top." },
-    { "topic": "food", "text": "MoonPies have been made in Chattanooga for more than a hundred years. They are marshmallow sandwiches covered in chocolate." },
-    { "topic": "religion", "text": "Many Tennesseans are Christian, especially Baptist. Nashville is home to companies that print more Bibles than almost anywhere else in the world." },
-    { "topic": "history", "text": "Tennessee became the sixteenth state in 1796. Its nickname is the Volunteer State because so many of its people volunteered to help the country long ago." },
-    { "topic": "people", "text": "Davy Crockett, the famous frontiersman in the coonskin cap, was born in Tennessee and loved to tell tall tales about his adventures." },
-    { "topic": "landmarks", "text": "Graceland in Memphis was the home of Elvis Presley, the King of Rock and Roll. Hundreds of thousands of fans visit his mansion every year." },
-    { "topic": "landmarks", "text": "In Nashville there is a full-size copy of the Parthenon, the ancient temple in Greece. Inside stands a golden statue of the goddess Athena that is 42 feet tall." },
-    { "topic": "landmarks", "text": "Ruby Falls is a waterfall hidden deep inside a mountain in Chattanooga. It is 145 feet tall and glows with colored lights." },
-    { "topic": "landmarks", "text": "The Incline Railway in Chattanooga carries riders up Lookout Mountain on one of the steepest passenger railways in the world." },
-    { "topic": "animals", "text": "About 1,500 black bears live in the Great Smoky Mountains, and the park is known as the salamander capital of the world with about 30 different kinds." },
-    { "topic": "animals", "text": "For a couple of weeks each summer, thousands of fireflies in the Smokies blink on and off at exactly the same time, lighting up the forest together." },
-    { "topic": "sports", "text": "Tennesseans love football and basketball. The University of Tennessee teams are called the Volunteers, and their fans wear bright orange." },
-    { "topic": "music", "text": "At a tiny studio in Memphis called Sun Studio, a young Elvis Presley recorded his very first songs." },
-    { "topic": "science", "text": "Oak Ridge is home to one of the biggest science labs in the world, where some of the fastest computers ever built help scientists solve hard problems." },
-    { "topic": "holidays", "text": "During the winter holidays, Graceland is decorated with the same blue lights and lawn decorations that Elvis Presley put up when he lived there." },
-    { "topic": "fun", "text": "In the city of Bristol, the state line runs right down the middle of the main street. One side is in Tennessee and the other side is in Virginia!" }
+    {
+      "topic": "geography",
+      "text": "Tennessee is long and skinny, and it touches eight other states. Only one other state, Missouri, has that many neighbors.",
+      "levels": {
+        "starter": "Tennessee is long and thin. It touches eight states!",
+        "early": "Tennessee is long and skinny. It touches eight other states! Only Missouri has that many neighbors too.",
+        "growing": "Tennessee is long and skinny, and it touches eight other states. Only one other state, Missouri, has that many neighbors!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Great Smoky Mountains get their name from the soft blue mist that hangs over the peaks. It is the most visited national park in the country.",
+      "levels": {
+        "starter": "Blue mist hangs over the Smoky Mountains. That is how they got their name!",
+        "early": "Blue mist hangs over the Great Smoky Mountains. That is how they got their name! It is the most visited national park.",
+        "growing": "Soft blue mist hangs over the peaks of the Great Smoky Mountains. That mist gives the mountains their name! Their national park is the most visited in the country."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The mighty Mississippi River forms the western edge of Tennessee, and the city of Memphis sits high on its bluffs.",
+      "levels": {
+        "starter": "The Mississippi River runs along Tennessee. Memphis sits high above it!",
+        "early": "The mighty Mississippi River forms Tennessee's western edge. The city of Memphis sits high on its bluffs!",
+        "growing": "The mighty Mississippi River forms the western edge of Tennessee. The city of Memphis sits high on the river's bluffs."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Reelfoot Lake was created by huge earthquakes long ago. The ground sank, water rushed in, and now bald cypress trees grow right out of the lake.",
+      "levels": {
+        "starter": "Reelfoot Lake was made by big earthquakes! Trees grow right out of it.",
+        "early": "Long ago, huge earthquakes made Reelfoot Lake. The ground sank and water rushed in. Now trees grow right out of the lake!",
+        "growing": "Reelfoot Lake was created by huge earthquakes long ago. The ground sank and water rushed in. Now bald cypress trees grow right out of the lake!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About seven million people live in Tennessee. Nashville is both the capital and the biggest city.",
+      "levels": {
+        "starter": "Lots of people live in Tennessee. Nashville is the biggest city!",
+        "early": "About seven million people live in Tennessee. Nashville is the capital. It is also the biggest city!",
+        "growing": "Nashville is the capital of Tennessee, and it is also the biggest city. About seven million people live in the state."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Tennessee comes from Tanasi, a Cherokee town that once stood beside the Little Tennessee River.",
+      "levels": {
+        "starter": "The name Tennessee comes from Tanasi. It was a Cherokee town!",
+        "early": "The name Tennessee comes from Tanasi. It was a Cherokee town by the Little Tennessee River.",
+        "growing": "The name Tennessee comes from Tanasi, a Cherokee town. Tanasi once stood beside the Little Tennessee River."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Nashville is called Music City, and Memphis is famous for the blues. In both cities, you can hear live music drifting out of doorways all day long.",
+      "levels": {
+        "starter": "Nashville is called Music City! You can hear music all day.",
+        "early": "Nashville is called Music City. Memphis is famous for the blues. In both cities, live music plays all day!",
+        "growing": "Nashville is known as Music City. Memphis is famous for the blues! In both cities, live music drifts out of doorways all day long."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Grand Ole Opry in Nashville is a country music show that has been on the radio since 1925, longer than any other radio show in America.",
+      "levels": {
+        "starter": "The Grand Ole Opry plays country music. It has been on radio so long!",
+        "early": "The Grand Ole Opry is a country music show. It began on radio in 1925! No American radio show has run longer.",
+        "growing": "The Grand Ole Opry in Nashville is a country music show. It has been on the radio since 1925. That is longer than any other radio show in America!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Memphis is famous for barbecue. Pork ribs are cooked slowly over smoke for hours, and every May the city holds a giant barbecue contest.",
+      "levels": {
+        "starter": "Memphis is famous for barbecue. Ribs cook over smoke for hours!",
+        "early": "Memphis is famous for barbecue. Pork ribs cook slowly over smoke for hours! Every May, there is a giant barbecue contest.",
+        "growing": "Memphis is famous for barbecue. Pork ribs are cooked slowly over smoke for hours. Every May, the city holds a giant barbecue contest!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Nashville hot chicken is fried chicken coated in a fiery red pepper paste. It is served on white bread with pickles on top.",
+      "levels": {
+        "starter": "Nashville hot chicken is very spicy! It comes on bread with pickles.",
+        "early": "Nashville hot chicken is fried chicken. It is coated in fiery red pepper paste! It comes on white bread with pickles.",
+        "growing": "Nashville hot chicken is fried chicken covered in a fiery red pepper paste. It is served on white bread, topped with pickles!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "MoonPies have been made in Chattanooga for more than a hundred years. They are marshmallow sandwiches covered in chocolate.",
+      "levels": {
+        "starter": "MoonPies are made in Chattanooga. They are covered in chocolate!",
+        "early": "MoonPies have been made in Chattanooga for over 100 years! They are marshmallow snacks covered in chocolate.",
+        "growing": "For more than a hundred years, MoonPies have been made in Chattanooga, Tennessee. These treats are marshmallow sandwiches covered in chocolate!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many Tennesseans are Christian, especially Baptist. Nashville is home to companies that print more Bibles than almost anywhere else in the world.",
+      "levels": {
+        "starter": "Many people in Tennessee are Christian. Lots of Bibles are printed in Nashville!",
+        "early": "Many people in Tennessee are Christian. Many of them are Baptist. Companies in Nashville print more Bibles than almost anywhere!",
+        "growing": "Many Tennesseans are Christian, especially Baptist. Companies in Nashville print more Bibles than almost anywhere else in the world."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Tennessee became the sixteenth state in 1796. Its nickname is the Volunteer State because so many of its people volunteered to help the country long ago.",
+      "levels": {
+        "starter": "Tennessee is the Volunteer State! Many people there chose to help.",
+        "early": "Tennessee became a state in 1796. It is called the Volunteer State. Long ago, many of its people volunteered to help!",
+        "growing": "Tennessee became the sixteenth state in 1796. Its nickname is the Volunteer State. Long ago, so many of its people volunteered to help the country!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Davy Crockett, the famous frontiersman in the coonskin cap, was born in Tennessee and loved to tell tall tales about his adventures.",
+      "levels": {
+        "starter": "Davy Crockett was born in Tennessee. He loved to tell tall tales!",
+        "early": "Davy Crockett was a famous frontiersman. He was born in Tennessee and wore a coonskin cap. He loved telling tall tales!",
+        "growing": "Davy Crockett, the famous frontiersman in the coonskin cap, was born in Tennessee. He loved to tell tall tales about his adventures!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Graceland in Memphis was the home of Elvis Presley, the King of Rock and Roll. Hundreds of thousands of fans visit his mansion every year.",
+      "levels": {
+        "starter": "Elvis Presley lived at Graceland! Lots of fans visit it.",
+        "early": "Graceland in Memphis was the home of Elvis Presley. He was called the King of Rock and Roll! Lots of fans visit.",
+        "growing": "Elvis Presley, the King of Rock and Roll, lived at Graceland in Memphis. Every year, hundreds of thousands of fans visit his mansion!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In Nashville there is a full-size copy of the Parthenon, the ancient temple in Greece. Inside stands a golden statue of the goddess Athena that is 42 feet tall.",
+      "levels": {
+        "starter": "Nashville has a copy of the Parthenon! Inside is a tall gold statue.",
+        "early": "Nashville has a full-size copy of the Parthenon from Greece! Inside is a golden statue of Athena. It is 42 feet tall!",
+        "growing": "In Nashville, there is a full-size copy of the Parthenon, an ancient temple in Greece. Inside stands a golden statue of the goddess Athena. It is 42 feet tall!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Ruby Falls is a waterfall hidden deep inside a mountain in Chattanooga. It is 145 feet tall and glows with colored lights.",
+      "levels": {
+        "starter": "Ruby Falls is hidden in a mountain! It glows with colored lights.",
+        "early": "Ruby Falls is a waterfall hidden inside a mountain! It is more than 100 feet tall. It glows with colored lights!",
+        "growing": "Ruby Falls is a waterfall hidden deep inside a mountain in Chattanooga. It is 145 feet tall and glows with colored lights!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Incline Railway in Chattanooga carries riders up Lookout Mountain on one of the steepest passenger railways in the world.",
+      "levels": {
+        "starter": "A train goes up Lookout Mountain. It is very, very steep!",
+        "early": "The Incline Railway in Chattanooga carries riders up Lookout Mountain. It is one of the steepest in the world!",
+        "growing": "The Incline Railway in Chattanooga carries riders up Lookout Mountain. It is one of the steepest passenger railways in the whole world!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "About 1,500 black bears live in the Great Smoky Mountains, and the park is known as the salamander capital of the world with about 30 different kinds.",
+      "levels": {
+        "starter": "Black bears live in the Smoky Mountains! So do many kinds of salamanders.",
+        "early": "About 1,500 black bears live in the Great Smoky Mountains. The park also has about 30 kinds of salamanders!",
+        "growing": "About 1,500 black bears live in the Great Smoky Mountains. The park is called the salamander capital of the world, with about 30 different kinds!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "For a couple of weeks each summer, thousands of fireflies in the Smokies blink on and off at exactly the same time, lighting up the forest together.",
+      "levels": {
+        "starter": "Lots of fireflies blink all at once! They light up the Smokies.",
+        "early": "In the Smokies, thousands of fireflies blink together! They do it for a couple of weeks each summer. The forest lights up!",
+        "growing": "Thousands of fireflies in the Smokies blink on and off at exactly the same time. This happens for a couple of weeks each summer, and the forest lights up!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Tennesseans love football and basketball. The University of Tennessee teams are called the Volunteers, and their fans wear bright orange.",
+      "levels": {
+        "starter": "People in Tennessee love football! Fans wear bright orange.",
+        "early": "Tennesseans love football and basketball. The University of Tennessee teams are the Volunteers. Their fans wear bright orange!",
+        "growing": "In Tennessee, people love football and basketball. The University of Tennessee teams are called the Volunteers. Their fans wear bright orange!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "At a tiny studio in Memphis called Sun Studio, a young Elvis Presley recorded his very first songs.",
+      "levels": {
+        "starter": "Elvis made his first songs in Memphis! It was a tiny studio.",
+        "early": "Young Elvis Presley recorded his first songs in Memphis. He made them at a tiny place called Sun Studio!",
+        "growing": "Sun Studio is a tiny studio in Memphis. That is where a young Elvis Presley recorded his very first songs!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Oak Ridge is home to one of the biggest science labs in the world, where some of the fastest computers ever built help scientists solve hard problems.",
+      "levels": {
+        "starter": "Oak Ridge has a giant science lab. Its computers are super fast!",
+        "early": "Oak Ridge has one of the world's biggest science labs. Its super fast computers help solve hard problems!",
+        "growing": "Oak Ridge is home to one of the biggest science labs in the world. Some of the fastest computers ever built help scientists there solve hard problems."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "During the winter holidays, Graceland is decorated with the same blue lights and lawn decorations that Elvis Presley put up when he lived there.",
+      "levels": {
+        "starter": "Graceland gets blue lights for the holidays. Just like when Elvis lived there!",
+        "early": "During the winter holidays, Graceland is covered in blue lights. They are just like the ones Elvis put up!",
+        "growing": "During the winter holidays, Graceland is decorated with blue lights and lawn decorations. They are the same ones Elvis Presley put up when he lived there!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "In the city of Bristol, the state line runs right down the middle of the main street. One side is in Tennessee and the other side is in Virginia!",
+      "levels": {
+        "starter": "A state line runs down Bristol's street! One side is Tennessee. One is Virginia!",
+        "early": "In Bristol, the state line runs down the main street. One side is Tennessee. The other side is Virginia!",
+        "growing": "In Bristol, the state line runs right down the middle of the main street. One side is in Tennessee, and the other side is in Virginia!"
+      }
+    }
   ]
 }

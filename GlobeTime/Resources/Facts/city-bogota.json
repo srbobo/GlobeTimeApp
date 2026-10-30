@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-col",
   "facts": [
-    { "topic": "geography", "text": "Bogota sits high in the Andes Mountains at about 8,600 feet above sea level, making it one of the highest capital cities in the whole world." },
-    { "topic": "geography", "text": "The city spreads across a wide, flat plateau called the Bogota savanna, with green mountains rising like a wall along its eastern edge." },
-    { "topic": "geography", "text": "Even though Bogota is close to the equator, it is so high up that the weather feels like a cool spring day all year round, and it often rains in the afternoon." },
-    { "topic": "landmarks", "text": "Monserrate is a mountain on the edge of Bogota with a white church on top, and you can ride a cable car or a little train up to more than 10,000 feet." },
-    { "topic": "landmarks", "text": "Bogota's Gold Museum holds more than 30,000 shining gold objects made by the peoples who lived in Colombia long before the Spanish arrived." },
-    { "topic": "landmarks", "text": "Plaza de Bolivar is the big main square in the heart of Bogota, surrounded by the cathedral and government buildings and full of fluttering pigeons." },
-    { "topic": "culture", "text": "La Candelaria is Bogota's oldest neighborhood, with narrow cobblestone streets and houses painted in bright colors with wooden balconies." },
-    { "topic": "population", "text": "More than 7 million people live in Bogota, which makes it one of the biggest cities in all of South America." },
-    { "topic": "language", "text": "People in Bogota speak Spanish, and they are known across Colombia for speaking it clearly and politely." },
-    { "topic": "government", "text": "Bogota is the capital of Colombia, and the president lives and works in a building called the Casa de Narino right in the city center." },
-    { "topic": "food", "text": "Bogota's special dish is ajiaco, a thick chicken soup with three kinds of potatoes and corn on the cob, topped with cream and capers." },
-    { "topic": "food", "text": "A favorite Bogota breakfast is hot chocolate with a chunk of cheese dropped in to melt, eaten with a warm cheesy bread roll called an almojabana." },
-    { "topic": "food", "text": "Changua is a breakfast soup from Bogota made of warm milk, eggs and green onions, perfect for a chilly mountain morning." },
-    { "topic": "religion", "text": "Most people in Bogota are Catholic, and many make the long walk up Monserrate mountain to pray at the church on top." },
-    { "topic": "culture", "text": "Every Sunday, Bogota closes about 75 miles of its streets to cars so that families can bike, skate and jog in an event called the Ciclovia." },
-    { "topic": "history", "text": "Bogota was founded in 1538 by Spanish explorers, but long before that the Muisca people farmed the high plain and made beautiful things from gold." },
-    { "topic": "history", "text": "The legend of El Dorado, a golden king, comes from near Bogota, where a Muisca chief covered in gold dust is said to have floated onto a lake to make offerings." },
-    { "topic": "animals", "text": "Even high in the mountains, hummingbirds zip around Bogota's gardens and parks, including a sparkling green one called the violetear." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Bogota, and the city's two big teams, Millonarios and Santa Fe, play in a stadium called El Campin." },
-    { "topic": "sports", "text": "A popular game around Bogota is tejo, where players toss heavy metal discs at a clay target that has little paper packets that pop with a bang when hit." },
-    { "topic": "music", "text": "Bogota hosts Rock al Parque, one of the biggest free outdoor rock music festivals in the world, with crowds dancing in a city park." },
-    { "topic": "science", "text": "Bogota's botanical garden grows plants from Colombia's high, misty mountains, including frailejones, fuzzy plants that look like big silver pineapples." },
-    { "topic": "fun", "text": "Bogota is famous for its street art, and huge colorful murals of animals, people and patterns cover walls all over the city." },
-    { "topic": "landmarks", "text": "The Botero Museum in Bogota shows paintings by Fernando Botero, who painted everything, even cats and horses, as round and chubby, and it is free to visit." },
-    { "topic": "holidays", "text": "On the night of December 7, families in Bogota light rows of little candles and paper lanterns on their doorsteps and balconies for the Day of the Little Candles." }
+    {
+      "topic": "geography",
+      "text": "Bogota sits high in the Andes Mountains at about 8,600 feet above sea level, making it one of the highest capital cities in the whole world.",
+      "levels": {
+        "starter": "Bogota is way up in the mountains. It is a very high city!",
+        "early": "Bogota sits high in the Andes Mountains. It is one of the world's highest capitals!",
+        "growing": "Bogota sits high in the Andes Mountains, about 8,600 feet above sea level. That makes it one of the highest capital cities in the world!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The city spreads across a wide, flat plateau called the Bogota savanna, with green mountains rising like a wall along its eastern edge.",
+      "levels": {
+        "starter": "Bogota is on a big flat land. Green mountains rise like a wall!",
+        "early": "Bogota spreads across a wide, flat plateau. Green mountains rise like a wall on one side!",
+        "growing": "Bogota spreads across a wide, flat plateau called the Bogota savanna. Green mountains rise like a wall along its eastern edge."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Even though Bogota is close to the equator, it is so high up that the weather feels like a cool spring day all year round, and it often rains in the afternoon.",
+      "levels": {
+        "starter": "Bogota feels like a cool spring day. It is like that all year!",
+        "early": "Bogota is close to the equator. But up high, it feels like cool spring all year!",
+        "growing": "Bogota is close to the equator, but it is very high up. So it feels like a cool spring day all year. It often rains in the afternoon."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Monserrate is a mountain on the edge of Bogota with a white church on top, and you can ride a cable car or a little train up to more than 10,000 feet.",
+      "levels": {
+        "starter": "Monserrate has a white church on top. Ride a cable car up!",
+        "early": "Monserrate is a mountain at the edge of Bogota. A white church sits on top! You can ride a cable car up.",
+        "growing": "Monserrate is a mountain on the edge of Bogota, with a white church on top. A cable car or a little train takes you up to more than 10,000 feet!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Bogota's Gold Museum holds more than 30,000 shining gold objects made by the peoples who lived in Colombia long before the Spanish arrived.",
+      "levels": {
+        "starter": "Bogota has a gold museum. It has lots and lots of gold!",
+        "early": "Bogota's Gold Museum has more than 30,000 gold objects. People in Colombia made them long ago!",
+        "growing": "Bogota's Gold Museum holds more than 30,000 shining gold objects. They were made by peoples who lived in Colombia long before the Spanish came."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Plaza de Bolivar is the big main square in the heart of Bogota, surrounded by the cathedral and government buildings and full of fluttering pigeons.",
+      "levels": {
+        "starter": "Bogota has a big main square. It is full of pigeons!",
+        "early": "Plaza de Bolivar is the big main square in Bogota. Lots of pigeons flutter there!",
+        "growing": "Plaza de Bolivar is the big main square in the heart of Bogota. A cathedral and government buildings surround it, and pigeons flutter everywhere!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "La Candelaria is Bogota's oldest neighborhood, with narrow cobblestone streets and houses painted in bright colors with wooden balconies.",
+      "levels": {
+        "starter": "La Candelaria is very old. Its houses have bright colors!",
+        "early": "La Candelaria is the oldest part of Bogota. Its houses are painted bright colors!",
+        "growing": "La Candelaria is Bogota's oldest neighborhood. It has narrow cobblestone streets and brightly painted houses with wooden balconies."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 7 million people live in Bogota, which makes it one of the biggest cities in all of South America.",
+      "levels": {
+        "starter": "So many people live in Bogota! It is a very big city.",
+        "early": "More than 7 million people live in Bogota. It is one of the biggest cities in South America!",
+        "growing": "More than 7 million people live in Bogota. That makes it one of the biggest cities in all of South America!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Bogota speak Spanish, and they are known across Colombia for speaking it clearly and politely.",
+      "levels": {
+        "starter": "People in Bogota speak Spanish. They are known for polite talk!",
+        "early": "People in Bogota speak Spanish. They are known for speaking it clearly and politely!",
+        "growing": "People in Bogota speak Spanish. All across Colombia, they are known for speaking it clearly and politely."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Bogota is the capital of Colombia, and the president lives and works in a building called the Casa de Narino right in the city center.",
+      "levels": {
+        "starter": "Bogota is the capital of Colombia. The president lives there!",
+        "early": "Bogota is the capital of Colombia. The president lives and works in the city center!",
+        "growing": "Bogota is the capital of Colombia. The president lives and works there, in a building called the Casa de Narino. It is right in the city center."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Bogota's special dish is ajiaco, a thick chicken soup with three kinds of potatoes and corn on the cob, topped with cream and capers.",
+      "levels": {
+        "starter": "Ajiaco is a soup from Bogota. It has chicken and potatoes!",
+        "early": "Bogota's special dish is ajiaco. This chicken soup has three kinds of potatoes!",
+        "growing": "Bogota's special dish is ajiaco, a thick chicken soup with three kinds of potatoes. It has corn on the cob too, and it is topped with cream and capers."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite Bogota breakfast is hot chocolate with a chunk of cheese dropped in to melt, eaten with a warm cheesy bread roll called an almojabana.",
+      "levels": {
+        "starter": "In Bogota, cheese goes in hot chocolate. It melts!",
+        "early": "In Bogota, people drop cheese into hot chocolate. The cheese melts! It is a favorite breakfast.",
+        "growing": "A favorite Bogota breakfast is hot chocolate with a chunk of cheese melting in it. It comes with a warm, cheesy bread roll called an almojabana."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Changua is a breakfast soup from Bogota made of warm milk, eggs and green onions, perfect for a chilly mountain morning.",
+      "levels": {
+        "starter": "Bogota has a breakfast soup. It has milk and eggs!",
+        "early": "Changua is a breakfast soup from Bogota. It has warm milk, eggs, and green onions!",
+        "growing": "Changua is a breakfast soup from Bogota made of warm milk, eggs, and green onions. It is perfect for a chilly mountain morning!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Bogota are Catholic, and many make the long walk up Monserrate mountain to pray at the church on top.",
+      "levels": {
+        "starter": "Most people in Bogota are Catholic. Many walk up a mountain to pray!",
+        "early": "Most people in Bogota are Catholic. Many walk up Monserrate to pray at its church.",
+        "growing": "Most people in Bogota are Catholic. Many make the long walk up Monserrate mountain to pray at the church on top."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every Sunday, Bogota closes about 75 miles of its streets to cars so that families can bike, skate and jog in an event called the Ciclovia.",
+      "levels": {
+        "starter": "On Sundays, Bogota shuts streets to cars. Families bike and skate!",
+        "early": "Every Sunday, Bogota shuts about 75 miles of roads. Cars stay out. Families bike, skate, and jog!",
+        "growing": "Every Sunday, Bogota closes about 75 miles of its streets to cars. Families bike, skate, and jog in an event called the Ciclovia!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Bogota was founded in 1538 by Spanish explorers, but long before that the Muisca people farmed the high plain and made beautiful things from gold.",
+      "levels": {
+        "starter": "Before Bogota, the Muisca people farmed there. They made gold things!",
+        "early": "Spanish explorers founded Bogota in 1538. But long before that, the Muisca people farmed there!",
+        "growing": "Bogota was founded in 1538 by Spanish explorers. Long before that, the Muisca people farmed the high plain. They made beautiful things from gold."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The legend of El Dorado, a golden king, comes from near Bogota, where a Muisca chief covered in gold dust is said to have floated onto a lake to make offerings.",
+      "levels": {
+        "starter": "El Dorado is an old story. In it, a chief wears gold dust!",
+        "early": "The legend of El Dorado comes from near Bogota. It tells of a chief covered in gold dust!",
+        "growing": "The legend of El Dorado, a golden king, comes from near Bogota. It says a Muisca chief covered in gold dust floated onto a lake. He went there to make offerings."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Even high in the mountains, hummingbirds zip around Bogota's gardens and parks, including a sparkling green one called the violetear.",
+      "levels": {
+        "starter": "Hummingbirds zip around Bogota. One is a shiny green!",
+        "early": "Even way up high, hummingbirds zip around Bogota! One is a sparkling green bird.",
+        "growing": "Even high in the mountains, hummingbirds zip around Bogota's gardens and parks. One is a sparkling green hummingbird called the violetear."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Bogota, and the city's two big teams, Millonarios and Santa Fe, play in a stadium called El Campin.",
+      "levels": {
+        "starter": "People in Bogota love soccer! Two big teams play there.",
+        "early": "Soccer is the favorite sport in Bogota. The city has two big teams!",
+        "growing": "Soccer is the favorite sport in Bogota. Its two big teams, Millonarios and Santa Fe, play at El Campin stadium."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "A popular game around Bogota is tejo, where players toss heavy metal discs at a clay target that has little paper packets that pop with a bang when hit.",
+      "levels": {
+        "starter": "People near Bogota play tejo. A hit makes a loud bang!",
+        "early": "Around Bogota, people play tejo. Players toss heavy metal discs at a clay target. Hits go bang!",
+        "growing": "A popular game around Bogota is tejo. Players toss heavy metal discs at a clay target. It has little paper packets that pop with a bang when hit!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Bogota hosts Rock al Parque, one of the biggest free outdoor rock music festivals in the world, with crowds dancing in a city park.",
+      "levels": {
+        "starter": "Bogota has a big rock music festival. It is free!",
+        "early": "Bogota hosts Rock al Parque. It is among the world's biggest free outdoor rock festivals!",
+        "growing": "Rock al Parque in Bogota is one of the world's biggest free outdoor rock festivals. Crowds dance to the music in a city park!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Bogota's botanical garden grows plants from Colombia's high, misty mountains, including frailejones, fuzzy plants that look like big silver pineapples.",
+      "levels": {
+        "starter": "A garden in Bogota has fuzzy plants. They look like silver pineapples!",
+        "early": "A garden in Bogota grows fuzzy plants called frailejones. They look like big silver pineapples!",
+        "growing": "Bogota's botanical garden grows plants from Colombia's high, misty mountains. These include frailejones, fuzzy plants that look like big silver pineapples."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Bogota is famous for its street art, and huge colorful murals of animals, people and patterns cover walls all over the city.",
+      "levels": {
+        "starter": "Bogota has lots of street art. Big murals cover walls!",
+        "early": "Bogota is famous for street art. Huge, colorful murals cover walls all over the city!",
+        "growing": "Bogota is famous for its street art. Huge, colorful murals of animals, people, and patterns cover walls all over the city!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Botero Museum in Bogota shows paintings by Fernando Botero, who painted everything, even cats and horses, as round and chubby, and it is free to visit.",
+      "levels": {
+        "starter": "Botero painted chubby cats and horses. See them free in Bogota!",
+        "early": "The Botero Museum in Bogota is free to visit. Fernando Botero painted everything round and chubby, even cats!",
+        "growing": "The Botero Museum in Bogota shows paintings by Fernando Botero. He painted everything round and chubby, even cats and horses! The museum is free to visit."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On the night of December 7, families in Bogota light rows of little candles and paper lanterns on their doorsteps and balconies for the Day of the Little Candles.",
+      "levels": {
+        "starter": "Families in Bogota light little candles. They glow at night!",
+        "early": "On December 7, Bogota families light rows of little candles. It is the Day of the Little Candles!",
+        "growing": "On the night of December 7, Bogota celebrates the Day of the Little Candles. Families light rows of little candles and paper lanterns on their doorsteps and balconies."
+      }
+    }
   ]
 }

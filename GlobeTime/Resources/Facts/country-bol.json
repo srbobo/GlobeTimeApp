@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-south-america",
   "facts": [
-    { "topic": "geography", "text": "Bolivia is a landlocked country in the heart of South America. The snowy Andes Mountains tower over the west, while steamy Amazon rainforest covers much of the north and east." },
-    { "topic": "geography", "text": "Lake Titicaca, shared by Bolivia and Peru, is the highest big lake in the world where ships can sail. It sits about 12,500 feet up in the Andes, higher than most mountains in the United States." },
-    { "topic": "geography", "text": "The Salar de Uyuni in Bolivia is the largest salt flat on Earth, about 4,000 square miles of blinding white salt. After it rains, a thin layer of water turns it into a giant mirror that reflects the sky." },
-    { "topic": "landmarks", "text": "Out on the Salar de Uyuni there are hotels built almost entirely of salt. The walls, tables, chairs, and even the beds are made from blocks of salt cut from the ground." },
-    { "topic": "landmarks", "text": "La Paz has the longest and highest network of cable cars in the world. People ride the colorful gondolas over rooftops to get to work and school, with mountain views out every window." },
-    { "topic": "landmarks", "text": "Tiwanaku is an ancient city of stone near Lake Titicaca, built more than 1,000 years ago. Its famous Gate of the Sun is carved from a single giant block of rock." },
-    { "topic": "landmarks", "text": "The city of Potosi sits beside a mountain so full of silver that it was called the Rich Hill. Hundreds of years ago, it was one of the biggest and wealthiest cities in the world." },
-    { "topic": "population", "text": "About 12 million people live in Bolivia. Many of them are Aymara or Quechua, descendants of the peoples who have farmed the high Andes for thousands of years." },
-    { "topic": "language", "text": "Spanish is spoken across Bolivia, but the country also has 36 official native languages, including Quechua and Aymara. Many children grow up speaking two languages." },
-    { "topic": "religion", "text": "Most Bolivians are Roman Catholic, and many also keep old Andean traditions, such as giving thanks to Pachamama, which means Mother Earth, before planting or building." },
-    { "topic": "government", "text": "Bolivia has two capital cities. The government works in La Paz, the highest capital in the world at nearly 12,000 feet, while the official capital is the white-walled city of Sucre." },
-    { "topic": "culture", "text": "Many Aymara women in Bolivia, called cholitas, wear bowler hats, layered swirling skirts, and bright shawls. Some cholitas are even famous wrestlers who flip and tumble in the ring." },
-    { "topic": "holidays", "text": "The Carnival of Oruro is one of the biggest festivals in South America. Thousands of dancers in glittering costumes and horned masks perform the famous Devil Dance through the streets." },
-    { "topic": "holidays", "text": "At the Alasitas fair in La Paz every January, people buy tiny toy-sized versions of things they wish for, like little houses, cars, or suitcases, hoping the wish comes true during the year." },
-    { "topic": "food", "text": "Saltenas are Bolivia's favorite snack. These golden baked pastries are filled with a juicy, slightly sweet stew of meat, potatoes, and peas, and people eat them in the middle of the morning." },
-    { "topic": "food", "text": "Quinoa, the healthy grain now eaten around the world, has been grown on Bolivia's high plains for thousands of years. Its plants have fluffy seed heads in red, purple, and gold." },
-    { "topic": "food", "text": "Farmers in Bolivia grow hundreds of kinds of potatoes in every color and shape. They make chuno by leaving potatoes out in the freezing night air and then drying them in the sun." },
-    { "topic": "animals", "text": "Llamas and alpacas graze on the high plains of Bolivia. Llamas carry heavy loads for farmers, and alpacas grow soft, warm wool that is spun into sweaters and blankets." },
-    { "topic": "animals", "text": "The Andean condor, one of the largest flying birds in the world, soars over Bolivia's mountains. Its wings stretch about 10 feet from tip to tip, wider than a car." },
-    { "topic": "animals", "text": "Pink flamingos wade in Laguna Colorada, a lake high in the Bolivian Andes whose water is colored red by tiny plants. Three different kinds of flamingos nest there." },
-    { "topic": "animals", "text": "Madidi National Park in Bolivia is one of the most wildlife-rich places on Earth, home to jaguars, spectacled bears, giant otters, and more than 1,000 kinds of birds." },
-    { "topic": "history", "text": "Bolivia is named after Simon Bolivar, a leader who helped many South American countries win their freedom. The country became independent in 1825." },
-    { "topic": "music", "text": "Bolivian musicians play the charango, a tiny guitar with ten strings, along with wooden pan flutes called zamponas. Their music sounds like wind blowing through the mountains." },
-    { "topic": "sports", "text": "Soccer is Bolivia's favorite sport. The national stadium in La Paz is so high in the mountains that visiting teams often get out of breath running up and down the field." },
-    { "topic": "fun", "text": "In La Paz, people dressed in zebra costumes help children cross busy streets safely. The friendly zebras wave, dance, and remind drivers to stop at the crosswalks." }
+    {
+      "topic": "geography",
+      "text": "Bolivia is a landlocked country in the heart of South America. The snowy Andes Mountains tower over the west, while steamy Amazon rainforest covers much of the north and east.",
+      "levels": {
+        "starter": "Bolivia has tall snowy peaks. It has a steamy rainforest too!",
+        "early": "Bolivia is in the middle of South America. It has snowy mountains and a steamy rainforest!",
+        "growing": "Bolivia is a landlocked country in the heart of South America. The snowy Andes Mountains rise in the west. Steamy Amazon rainforest covers much of the north and east."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Lake Titicaca, shared by Bolivia and Peru, is the highest big lake in the world where ships can sail. It sits about 12,500 feet up in the Andes, higher than most mountains in the United States.",
+      "levels": {
+        "starter": "Lake Titicaca is way up high. Ships can sail on it!",
+        "early": "Lake Titicaca is shared by Bolivia and Peru. It is the highest big lake where ships can sail!",
+        "growing": "Lake Titicaca is shared by Bolivia and Peru. It is the highest big lake in the world where ships can sail. It sits about 12,500 feet up in the Andes!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Salar de Uyuni in Bolivia is the largest salt flat on Earth, about 4,000 square miles of blinding white salt. After it rains, a thin layer of water turns it into a giant mirror that reflects the sky.",
+      "levels": {
+        "starter": "Bolivia has a huge salt flat. After rain, it is a big mirror!",
+        "early": "The Salar de Uyuni is Earth's biggest salt flat. After it rains, it turns into a giant mirror!",
+        "growing": "The Salar de Uyuni in Bolivia is the largest salt flat on Earth. After rain, a thin layer of water makes it a giant mirror!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Out on the Salar de Uyuni there are hotels built almost entirely of salt. The walls, tables, chairs, and even the beds are made from blocks of salt cut from the ground.",
+      "levels": {
+        "starter": "Some hotels are almost all salt! Even the beds are made of salt.",
+        "early": "Some hotels on the salt flat are almost all salt! The walls, chairs, and beds are salt blocks!",
+        "growing": "Out on the Salar de Uyuni, some hotels are built almost entirely of salt. The walls, tables, chairs, and even beds are blocks of salt from the ground!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "La Paz has the longest and highest network of cable cars in the world. People ride the colorful gondolas over rooftops to get to work and school, with mountain views out every window.",
+      "levels": {
+        "starter": "La Paz has very long cable cars. People ride them to school!",
+        "early": "La Paz has the world's longest, highest cable car network. People ride over rooftops to work and school!",
+        "growing": "No city has a longer or higher cable car network than La Paz! People ride the colorful gondolas over rooftops to work and school, with mountain views."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Tiwanaku is an ancient city of stone near Lake Titicaca, built more than 1,000 years ago. Its famous Gate of the Sun is carved from a single giant block of rock.",
+      "levels": {
+        "starter": "Tiwanaku is a very old stone city. Its famous gate is one big rock!",
+        "early": "Tiwanaku is an old stone city near Lake Titicaca. Its Gate of the Sun is one giant rock!",
+        "growing": "Tiwanaku is an ancient stone city near Lake Titicaca. It was built more than 1,000 years ago. Its famous Gate of the Sun is carved from one giant block of rock!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The city of Potosi sits beside a mountain so full of silver that it was called the Rich Hill. Hundreds of years ago, it was one of the biggest and wealthiest cities in the world.",
+      "levels": {
+        "starter": "Potosi has a hill full of silver! Long ago, the city was very rich.",
+        "early": "Potosi sits by a mountain full of silver. People called it the Rich Hill! Long ago, Potosi was very rich.",
+        "growing": "Potosi sits beside a mountain packed with silver. People called it the Rich Hill! Hundreds of years ago, Potosi was one of the biggest, richest cities in the world."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 12 million people live in Bolivia. Many of them are Aymara or Quechua, descendants of the peoples who have farmed the high Andes for thousands of years.",
+      "levels": {
+        "starter": "Lots of people live in Bolivia. Many are Aymara or Quechua.",
+        "early": "About 12 million people live in Bolivia. Many are Aymara or Quechua. Their families have farmed the Andes for thousands of years.",
+        "growing": "About 12 million people live in Bolivia. Many of them are Aymara or Quechua. Their peoples have farmed the high Andes for thousands of years!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Spanish is spoken across Bolivia, but the country also has 36 official native languages, including Quechua and Aymara. Many children grow up speaking two languages.",
+      "levels": {
+        "starter": "Bolivia has lots of languages. Many kids speak two!",
+        "early": "People in Bolivia speak Spanish. The country also has 36 official native languages! Many kids speak two.",
+        "growing": "Spanish is spoken all over Bolivia. The country also has 36 official native languages, like Quechua and Aymara. Many children grow up speaking two languages!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most Bolivians are Roman Catholic, and many also keep old Andean traditions, such as giving thanks to Pachamama, which means Mother Earth, before planting or building.",
+      "levels": {
+        "starter": "Many people in Bolivia thank Mother Earth. They call her Pachamama.",
+        "early": "Most people in Bolivia are Roman Catholic. Many also thank Pachamama, or Mother Earth, before planting.",
+        "growing": "Most Bolivians are Roman Catholic. Many also keep old Andean traditions. One is thanking Pachamama, which means Mother Earth, before planting or building."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Bolivia has two capital cities. The government works in La Paz, the highest capital in the world at nearly 12,000 feet, while the official capital is the white-walled city of Sucre.",
+      "levels": {
+        "starter": "Bolivia has two capital cities! One is La Paz.",
+        "early": "Bolivia has two capital cities. The government works in La Paz. The official capital is Sucre.",
+        "growing": "Bolivia has two capitals. The government works in La Paz, the world's highest capital at nearly 12,000 feet! The official capital is the white-walled city of Sucre."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Many Aymara women in Bolivia, called cholitas, wear bowler hats, layered swirling skirts, and bright shawls. Some cholitas are even famous wrestlers who flip and tumble in the ring.",
+      "levels": {
+        "starter": "Cholitas wear hats and big skirts. Some are wrestlers!",
+        "early": "Many Aymara women, called cholitas, wear bowler hats. Some cholitas are famous wrestlers who flip in the ring!",
+        "growing": "Many Aymara women in Bolivia, called cholitas, wear bowler hats, swirling skirts, and bright shawls. Some cholitas are famous wrestlers who flip and tumble in the ring!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "The Carnival of Oruro is one of the biggest festivals in South America. Thousands of dancers in glittering costumes and horned masks perform the famous Devil Dance through the streets.",
+      "levels": {
+        "starter": "Oruro has a huge party! Dancers wear masks with horns.",
+        "early": "The Carnival of Oruro is a huge festival. Thousands of dancers do the Devil Dance in horned masks!",
+        "growing": "The Carnival of Oruro is one of the biggest festivals in South America. Thousands of dancers in glittering costumes and horned masks do the famous Devil Dance!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "At the Alasitas fair in La Paz every January, people buy tiny toy-sized versions of things they wish for, like little houses, cars, or suitcases, hoping the wish comes true during the year.",
+      "levels": {
+        "starter": "La Paz has a wish fair! People buy tiny toy cars and houses.",
+        "early": "Each January, La Paz has the Alasitas fair. People buy tiny toy houses, cars, and suitcases. They hope their wishes come true!",
+        "growing": "Every January, La Paz holds the Alasitas fair. People buy tiny toy houses, cars, or suitcases, all things they wish for. They hope each wish comes true during the year!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Saltenas are Bolivia's favorite snack. These golden baked pastries are filled with a juicy, slightly sweet stew of meat, potatoes, and peas, and people eat them in the middle of the morning.",
+      "levels": {
+        "starter": "Saltenas are Bolivia's favorite snack. They have stew inside!",
+        "early": "Saltenas are Bolivia's favorite snack. These baked pastries are filled with juicy meat stew! People eat them mid-morning.",
+        "growing": "Saltenas are Bolivia's favorite snack. These golden pastries hold a juicy, slightly sweet stew of meat, potatoes, and peas. People eat them in the middle of the morning."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Quinoa, the healthy grain now eaten around the world, has been grown on Bolivia's high plains for thousands of years. Its plants have fluffy seed heads in red, purple, and gold.",
+      "levels": {
+        "starter": "Quinoa is a grain. Bolivia has grown it a long time!",
+        "early": "Quinoa has been grown in Bolivia for thousands of years! Its fluffy seed heads are red, purple, or gold.",
+        "growing": "People around the world eat quinoa, a healthy grain. It has been grown on Bolivia's high plains for thousands of years. Its plants have fluffy seed heads in red, purple, and gold!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Farmers in Bolivia grow hundreds of kinds of potatoes in every color and shape. They make chuno by leaving potatoes out in the freezing night air and then drying them in the sun.",
+      "levels": {
+        "starter": "Bolivia has lots of kinds of potatoes! They come in many colors.",
+        "early": "Farmers in Bolivia grow hundreds of kinds of potatoes. They make chuno by freezing and drying them!",
+        "growing": "Farmers in Bolivia grow hundreds of kinds of potatoes in every color and shape. To make chuno, they freeze potatoes in the cold night air. Then they dry them in the sun."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Llamas and alpacas graze on the high plains of Bolivia. Llamas carry heavy loads for farmers, and alpacas grow soft, warm wool that is spun into sweaters and blankets.",
+      "levels": {
+        "starter": "In Bolivia, llamas carry heavy loads. Alpacas have soft wool!",
+        "early": "Llamas and alpacas graze on Bolivia's high plains. Llamas carry loads, and alpacas grow soft wool!",
+        "growing": "Llamas and alpacas graze on the high plains of Bolivia. Llamas carry heavy loads for farmers. Alpacas grow soft, warm wool that is spun into sweaters and blankets."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Andean condor, one of the largest flying birds in the world, soars over Bolivia's mountains. Its wings stretch about 10 feet from tip to tip, wider than a car.",
+      "levels": {
+        "starter": "The condor is a huge bird. Its wings are wider than a car!",
+        "early": "The Andean condor flies over Bolivia's mountains. It is one of the biggest flying birds! Its wings are wider than a car.",
+        "growing": "The Andean condor soars over Bolivia's mountains. It is one of the largest flying birds in the world. Its wings stretch about 10 feet from tip to tip, wider than a car!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Pink flamingos wade in Laguna Colorada, a lake high in the Bolivian Andes whose water is colored red by tiny plants. Three different kinds of flamingos nest there.",
+      "levels": {
+        "starter": "Pink flamingos wade in a red lake! It is up high.",
+        "early": "Pink flamingos wade in Laguna Colorada, a red lake. Tiny plants make the water red! Three kinds of flamingos nest there.",
+        "growing": "Pink flamingos wade in Laguna Colorada, a lake high in the Bolivian Andes. Tiny plants color its water red! Three different kinds of flamingos nest there."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Madidi National Park in Bolivia is one of the most wildlife-rich places on Earth, home to jaguars, spectacled bears, giant otters, and more than 1,000 kinds of birds.",
+      "levels": {
+        "starter": "Madidi Park has lots of animals. Jaguars and bears live there!",
+        "early": "Madidi National Park is full of wildlife. Jaguars, bears, and giant otters live there. It has over 1,000 kinds of birds!",
+        "growing": "Madidi National Park in Bolivia is one of the most wildlife-rich places on Earth. Jaguars, spectacled bears, giant otters, and more than 1,000 kinds of birds live there!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Bolivia is named after Simon Bolivar, a leader who helped many South American countries win their freedom. The country became independent in 1825.",
+      "levels": {
+        "starter": "Bolivia is named for Simon Bolivar. He helped countries be free.",
+        "early": "Bolivia is named after Simon Bolivar. He helped many countries in South America win their freedom.",
+        "growing": "Bolivia got its name from Simon Bolivar. He was a leader who helped many South American countries win their freedom. The country became independent in 1825."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Bolivian musicians play the charango, a tiny guitar with ten strings, along with wooden pan flutes called zamponas. Their music sounds like wind blowing through the mountains.",
+      "levels": {
+        "starter": "The charango is a tiny guitar. Its music sounds like wind!",
+        "early": "The charango is a tiny guitar with ten strings. Bolivian musicians play it with pan flutes. The music sounds like mountain wind!",
+        "growing": "Bolivian musicians play the charango, a tiny guitar with ten strings. They also play wooden pan flutes called zamponas. Their music sounds like wind blowing through the mountains!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is Bolivia's favorite sport. The national stadium in La Paz is so high in the mountains that visiting teams often get out of breath running up and down the field.",
+      "levels": {
+        "starter": "Bolivia loves soccer! Its field is so high. Other teams often huff and puff!",
+        "early": "Soccer is Bolivia's favorite sport. The national stadium in La Paz is very high up. Visiting teams often get out of breath!",
+        "growing": "Soccer is Bolivia's favorite sport. The national stadium in La Paz is very high in the mountains. Visiting teams often get out of breath running up and down the field!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "In La Paz, people dressed in zebra costumes help children cross busy streets safely. The friendly zebras wave, dance, and remind drivers to stop at the crosswalks.",
+      "levels": {
+        "starter": "People dress as zebras in La Paz! They help kids cross the street.",
+        "early": "In La Paz, people dress up as zebras. They help children cross busy streets! They wave and dance.",
+        "growing": "In La Paz, people dressed in zebra costumes help children cross busy streets safely. The friendly zebras wave and dance. They remind drivers to stop at crosswalks!"
+      }
+    }
   ]
 }

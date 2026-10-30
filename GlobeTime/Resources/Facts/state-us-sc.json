@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "South Carolina is shaped a little like a triangle. The Atlantic Ocean washes one side, and the Blue Ridge Mountains rise in its far corner." },
-    { "topic": "geography", "text": "The beaches around Myrtle Beach stretch for about 60 miles along a part of the coast called the Grand Strand." },
-    { "topic": "geography", "text": "Hilton Head Island is shaped like a giant foot, and it is covered with sandy beaches, bike paths, and golf courses." },
-    { "topic": "geography", "text": "Congaree National Park protects a swampy forest with some of the tallest trees in the eastern United States. You can paddle a canoe between the trunks." },
-    { "topic": "population", "text": "About five million people live in South Carolina. Columbia is the capital, and Charleston, on the coast, is the biggest city." },
-    { "topic": "language", "text": "Most people in South Carolina speak English. Along the coast, some families also speak Gullah, a language that blends English with words from West Africa." },
-    { "topic": "culture", "text": "In Charleston, artists weave beautiful baskets from sweetgrass. This craft has been passed down from parents to children for hundreds of years." },
-    { "topic": "culture", "text": "The state dance of South Carolina is the shag, a smooth swing dance that was born at beach pavilions along the coast." },
-    { "topic": "food", "text": "Shrimp and grits is a favorite dish in South Carolina. Creamy corn grits are topped with fresh shrimp from the coast." },
-    { "topic": "food", "text": "Boiled peanuts are the official state snack of South Carolina. They are soft and salty and sold warm at roadside stands." },
-    { "topic": "food", "text": "South Carolina grows more peaches than almost any other state. In summer, farm stands overflow with sweet, juicy peaches." },
-    { "topic": "religion", "text": "Many people in South Carolina are Christian. Charleston is nicknamed the Holy City because so many church steeples rise above its rooftops." },
-    { "topic": "religion", "text": "One of the oldest Jewish congregations in the United States began in Charleston, and its grand old synagogue still welcomes worshippers." },
-    { "topic": "history", "text": "South Carolina was one of the original thirteen colonies, and it became the eighth state to join the United States." },
-    { "topic": "history", "text": "Long ago, farmers in South Carolina grew a special rice called Carolina Gold in the marshes near the coast. It was famous all over the world." },
-    { "topic": "landmarks", "text": "Rainbow Row in Charleston is a line of old houses painted pink, yellow, blue, and green. It is one of the most photographed streets in the South." },
-    { "topic": "landmarks", "text": "The Angel Oak near Charleston is a giant live oak tree thought to be hundreds of years old. Its twisting branches shade an area bigger than a basketball court." },
-    { "topic": "fun", "text": "In the town of Gaffney, a water tower is painted to look like a gigantic peach. It is called the Peachoid, and it is about 135 feet tall!" },
-    { "topic": "animals", "text": "On warm summer nights, loggerhead sea turtles crawl onto South Carolina's beaches to lay their eggs in the sand." },
-    { "topic": "animals", "text": "Alligators live in the swamps and rivers of South Carolina, and the little Carolina wren, the state bird, sings loudly from the bushes." },
-    { "topic": "sports", "text": "Darlington Raceway is one of the oldest racetracks for stock cars in the country. Drivers call it the track that is Too Tough to Tame." },
-    { "topic": "music", "text": "The Charleston, a lively dance with kicking feet and swinging arms, was named after the city of Charleston and was wildly popular about a hundred years ago." },
-    { "topic": "people", "text": "Dizzy Gillespie, a famous jazz trumpet player, was born in the town of Cheraw. He played a trumpet with a bent horn and puffed his cheeks out like balloons." },
-    { "topic": "science", "text": "Charles Townes, who was born in Greenville, helped invent the laser. Lasers are now used in everything from eye surgery to grocery store scanners." },
-    { "topic": "government", "text": "The flag of South Carolina shows a white palmetto tree and a crescent moon on a dark blue background." }
+    {
+      "topic": "geography",
+      "text": "South Carolina is shaped a little like a triangle. The Atlantic Ocean washes one side, and the Blue Ridge Mountains rise in its far corner.",
+      "levels": {
+        "starter": "South Carolina is almost a triangle! The ocean is on one side.",
+        "early": "South Carolina is shaped a little like a triangle. The Atlantic Ocean is on one side. Mountains rise in its far corner!",
+        "growing": "South Carolina is shaped a little like a triangle. The Atlantic Ocean washes one side. The Blue Ridge Mountains rise in its far corner."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The beaches around Myrtle Beach stretch for about 60 miles along a part of the coast called the Grand Strand.",
+      "levels": {
+        "starter": "Myrtle Beach has so much sand! The beaches go on and on.",
+        "early": "The beaches around Myrtle Beach stretch for about 60 miles! This part of the coast is the Grand Strand.",
+        "growing": "The beaches around Myrtle Beach stretch for about 60 miles. This part of the coast is called the Grand Strand."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Hilton Head Island is shaped like a giant foot, and it is covered with sandy beaches, bike paths, and golf courses.",
+      "levels": {
+        "starter": "Hilton Head looks like a big foot! It has sandy beaches.",
+        "early": "Hilton Head Island is shaped like a giant foot! It has sandy beaches, bike paths, and golf courses.",
+        "growing": "Hilton Head Island is shaped like a giant foot. It is covered with sandy beaches, bike paths, and golf courses!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Congaree National Park protects a swampy forest with some of the tallest trees in the eastern United States. You can paddle a canoe between the trunks.",
+      "levels": {
+        "starter": "Congaree has very tall trees. You can paddle a canoe between them!",
+        "early": "Congaree National Park is a swampy forest. It has some of the East's tallest trees! You can paddle a canoe between them.",
+        "growing": "Congaree National Park protects a swampy forest. It has some of the tallest trees in the eastern United States. You can paddle a canoe between the trunks!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About five million people live in South Carolina. Columbia is the capital, and Charleston, on the coast, is the biggest city.",
+      "levels": {
+        "starter": "Lots of people live in South Carolina. Charleston is the biggest city!",
+        "early": "About five million people live in South Carolina. Columbia is the capital. Charleston is the biggest city!",
+        "growing": "About five million people live in South Carolina. Its capital is Columbia. Charleston, on the coast, is the biggest city."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most people in South Carolina speak English. Along the coast, some families also speak Gullah, a language that blends English with words from West Africa.",
+      "levels": {
+        "starter": "Some families by the sea speak Gullah. It mixes English with West African words.",
+        "early": "Most people in South Carolina speak English. Along the coast, some families also speak Gullah! It mixes English with West African words.",
+        "growing": "Most people in South Carolina speak English. Along the coast, some families also speak Gullah. It blends English with words from West Africa."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Charleston, artists weave beautiful baskets from sweetgrass. This craft has been passed down from parents to children for hundreds of years.",
+      "levels": {
+        "starter": "Artists in Charleston weave baskets from grass. Parents teach it to their kids.",
+        "early": "In Charleston, artists weave baskets from sweetgrass. Parents have taught it to children for hundreds of years!",
+        "growing": "In Charleston, artists weave beautiful baskets from sweetgrass. This craft has been passed from parents to children for hundreds of years."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The state dance of South Carolina is the shag, a smooth swing dance that was born at beach pavilions along the coast.",
+      "levels": {
+        "starter": "The shag is the state dance! It began at the beach.",
+        "early": "The state dance of South Carolina is the shag. It is a smooth swing dance. It started at beach pavilions!",
+        "growing": "The state dance of South Carolina is the shag. It is a smooth swing dance that was born at beach pavilions along the coast."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Shrimp and grits is a favorite dish in South Carolina. Creamy corn grits are topped with fresh shrimp from the coast.",
+      "levels": {
+        "starter": "South Carolina loves shrimp and grits! Grits are made from corn.",
+        "early": "Shrimp and grits is a favorite dish in South Carolina. Creamy corn grits are topped with fresh shrimp!",
+        "growing": "Shrimp and grits is a favorite dish in South Carolina. Creamy corn grits get topped with fresh shrimp from the coast."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Boiled peanuts are the official state snack of South Carolina. They are soft and salty and sold warm at roadside stands.",
+      "levels": {
+        "starter": "Boiled peanuts are the state snack! They are soft and salty.",
+        "early": "Boiled peanuts are South Carolina's state snack. They are soft and salty and sold warm!",
+        "growing": "Boiled peanuts are the official state snack of South Carolina. They are soft and salty, and people sell them warm at roadside stands."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "South Carolina grows more peaches than almost any other state. In summer, farm stands overflow with sweet, juicy peaches.",
+      "levels": {
+        "starter": "Mmm, peaches! South Carolina grows lots of them.",
+        "early": "South Carolina grows more peaches than almost any other state. In summer, farm stands are full of peaches!",
+        "growing": "South Carolina grows more peaches than almost any other state. In summer, farm stands overflow with sweet and juicy peaches!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in South Carolina are Christian. Charleston is nicknamed the Holy City because so many church steeples rise above its rooftops.",
+      "levels": {
+        "starter": "So many churches are in Charleston! It is called the Holy City.",
+        "early": "Many people in South Carolina are Christian. Charleston has so many church steeples! It is called the Holy City.",
+        "growing": "Many people in South Carolina are Christian. So many church steeples rise above Charleston that it is called the Holy City."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "One of the oldest Jewish congregations in the United States began in Charleston, and its grand old synagogue still welcomes worshippers.",
+      "levels": {
+        "starter": "Charleston has a very old Jewish group. Its synagogue is still open!",
+        "early": "One of America's oldest Jewish congregations began in Charleston. Its grand old synagogue is still used!",
+        "growing": "One of the oldest Jewish congregations in the United States began in Charleston. Its grand old synagogue still welcomes worshippers."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "South Carolina was one of the original thirteen colonies, and it became the eighth state to join the United States.",
+      "levels": {
+        "starter": "Way back, South Carolina was a colony. Then it became the eighth state!",
+        "early": "South Carolina was one of the first 13 colonies. It became the eighth state!",
+        "growing": "South Carolina was one of the original thirteen colonies. It became the eighth state to join the United States."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, farmers in South Carolina grew a special rice called Carolina Gold in the marshes near the coast. It was famous all over the world.",
+      "levels": {
+        "starter": "Long ago, farmers grew a special rice. It was called Carolina Gold!",
+        "early": "Long ago, farmers grew Carolina Gold rice. It grew in marshes near the coast. It was famous around the world!",
+        "growing": "Long ago, farmers in South Carolina grew a special rice called Carolina Gold. It grew in marshes near the coast and was famous all over the world."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Rainbow Row in Charleston is a line of old houses painted pink, yellow, blue, and green. It is one of the most photographed streets in the South.",
+      "levels": {
+        "starter": "Rainbow Row has houses of many colors! Lots of people take pictures of it.",
+        "early": "Rainbow Row in Charleston is a line of old houses. They are painted pink, yellow, blue, and green!",
+        "growing": "Rainbow Row in Charleston is a line of old houses. They are painted pink, yellow, blue, and green. It is one of the most photographed streets in the South."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Angel Oak near Charleston is a giant live oak tree thought to be hundreds of years old. Its twisting branches shade an area bigger than a basketball court.",
+      "levels": {
+        "starter": "The Angel Oak is a giant tree. People think it is very old!",
+        "early": "The Angel Oak near Charleston is a giant oak tree. Its shade is bigger than a basketball court!",
+        "growing": "The Angel Oak near Charleston is a giant live oak tree. It is thought to be hundreds of years old. Its twisting branches shade an area bigger than a basketball court!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "In the town of Gaffney, a water tower is painted to look like a gigantic peach. It is called the Peachoid, and it is about 135 feet tall!",
+      "levels": {
+        "starter": "This water tower looks like a peach! It is called the Peachoid.",
+        "early": "In Gaffney, a water tower looks like a giant peach! It is called the Peachoid.",
+        "growing": "In Gaffney, a water tower is painted to look like a gigantic peach. It is called the Peachoid. It is about 135 feet tall!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "On warm summer nights, loggerhead sea turtles crawl onto South Carolina's beaches to lay their eggs in the sand.",
+      "levels": {
+        "starter": "Sea turtles crawl up on the beach. They lay eggs in the sand!",
+        "early": "On summer nights, sea turtles crawl onto South Carolina's beaches. They lay their eggs in the sand!",
+        "growing": "On warm summer nights, loggerhead sea turtles crawl onto South Carolina's beaches. They lay their eggs in the sand."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Alligators live in the swamps and rivers of South Carolina, and the little Carolina wren, the state bird, sings loudly from the bushes.",
+      "levels": {
+        "starter": "Alligators live in South Carolina swamps. The state bird sings loudly!",
+        "early": "Alligators live in the swamps and rivers of South Carolina. The Carolina wren is the state bird. It sings loudly!",
+        "growing": "Alligators live in the swamps and rivers of South Carolina. The little Carolina wren, the state bird, sings loudly from the bushes."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Darlington Raceway is one of the oldest racetracks for stock cars in the country. Drivers call it the track that is Too Tough to Tame.",
+      "levels": {
+        "starter": "Darlington is an old race track. Drivers call it Too Tough to Tame!",
+        "early": "Darlington Raceway is one of the oldest stock car tracks! Drivers call it Too Tough to Tame.",
+        "growing": "Darlington Raceway is one of the oldest stock car racetracks in the country. Drivers call it the track that is Too Tough to Tame!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The Charleston, a lively dance with kicking feet and swinging arms, was named after the city of Charleston and was wildly popular about a hundred years ago.",
+      "levels": {
+        "starter": "The Charleston is a lively dance. It has kicking feet!",
+        "early": "The Charleston is a lively dance. You kick your feet and swing your arms! It was named for the city of Charleston.",
+        "growing": "The Charleston is a lively dance with kicking feet and swinging arms. It was named after the city of Charleston. It was wildly popular about a hundred years ago!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Dizzy Gillespie, a famous jazz trumpet player, was born in the town of Cheraw. He played a trumpet with a bent horn and puffed his cheeks out like balloons.",
+      "levels": {
+        "starter": "Dizzy Gillespie played jazz trumpet! His trumpet had a bent horn.",
+        "early": "Dizzy Gillespie was a famous jazz trumpet player from Cheraw. He puffed his cheeks out like balloons!",
+        "growing": "Dizzy Gillespie, a famous jazz trumpet player, was born in the town of Cheraw. His trumpet had a bent horn, and he puffed his cheeks out like balloons!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Charles Townes, who was born in Greenville, helped invent the laser. Lasers are now used in everything from eye surgery to grocery store scanners.",
+      "levels": {
+        "starter": "Charles Townes helped invent the laser! Store scanners use lasers.",
+        "early": "Charles Townes was born in Greenville. He helped invent the laser! Lasers are used for eye surgery and store scanners.",
+        "growing": "Charles Townes was born in Greenville, and he helped invent the laser. Now lasers are used in eye surgery and in grocery store scanners."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The flag of South Carolina shows a white palmetto tree and a crescent moon on a dark blue background.",
+      "levels": {
+        "starter": "The flag has a white palm tree. It has a moon too!",
+        "early": "The flag of South Carolina is dark blue. It shows a white palmetto tree and a crescent moon!",
+        "growing": "South Carolina's flag has a dark blue background. On it are a white palmetto tree and a crescent moon."
+      }
+    }
   ]
 }

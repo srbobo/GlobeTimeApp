@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-ken",
   "facts": [
-    { "topic": "geography", "text": "Nairobi is the capital of Kenya. It sits high on a plateau about 5,500 feet (1,700 meters) above sea level, so even though it is close to the equator, the weather stays mild and cool." },
-    { "topic": "geography", "text": "The equator passes only about 90 miles north of Nairobi, yet the city's mornings can be chilly enough for a sweater." },
-    { "topic": "culture", "text": "The name Nairobi comes from Maasai words that mean the place of cool waters, after a stream where Maasai herders brought their cattle to drink." },
-    { "topic": "population", "text": "More than 4 million people live in Nairobi, making it one of the largest cities in all of East Africa." },
-    { "topic": "language", "text": "People in Nairobi speak Swahili and English, Kenya's two official languages. Young people in the city also use a fun slang called Sheng that mixes the two together." },
-    { "topic": "religion", "text": "Most people in Nairobi are Christian, and the city also has mosques, Hindu temples, and other places of worship. The Jamia Mosque downtown is one of its most beautiful buildings." },
-    { "topic": "landmarks", "text": "Nairobi National Park sits right at the edge of the city. It is the only national park in the world inside a capital city, so you can see giraffes and zebras with skyscrapers in the background!" },
-    { "topic": "animals", "text": "Lions, rhinos, giraffes, zebras, and buffalo all live in Nairobi National Park, just a short drive from the busy downtown streets." },
-    { "topic": "animals", "text": "At the Giraffe Centre in Nairobi, visitors stand on a raised platform and feed tall giraffes by hand. A giraffe's long gray tongue can be nearly as long as your arm!" },
-    { "topic": "animals", "text": "An elephant orphanage in Nairobi takes care of baby elephants that have lost their mothers, feeding them giant bottles of milk until they are big enough to return to the wild." },
-    { "topic": "landmarks", "text": "The Kenyatta International Convention Centre is a tall round tower in the middle of Nairobi. From the top, you can see the whole city and the hills far beyond." },
-    { "topic": "history", "text": "Nairobi began a little more than a hundred years ago as a camp for workers building a railroad from the Indian Ocean coast to Lake Victoria. The camp grew and grew into a huge city." },
-    { "topic": "food", "text": "A favorite meal in Nairobi is nyama choma, meat roasted over hot coals, eaten with ugali, a thick corn porridge that you shape with your fingers." },
-    { "topic": "food", "text": "Nairobi families love sweet, milky chai tea with breakfast, often alongside mandazi, puffy fried dough that is a little like a doughnut." },
-    { "topic": "fun", "text": "Nairobi's minibuses, called matatus, are famous for their bright paintings, flashing lights, and loud music. Riding one feels like being inside a party on wheels!" },
-    { "topic": "landmarks", "text": "Karura Forest is a huge forest right inside Nairobi, with hiking trails, caves, and a waterfall. It is one of the biggest city forests anywhere in the world." },
-    { "topic": "people", "text": "Wangari Maathai of Nairobi won the Nobel Peace Prize for helping women plant millions of trees across Kenya. She also worked hard to protect the city's parks and forests." },
-    { "topic": "government", "text": "Nairobi is home to Kenya's parliament and president. It is also one of only four cities in the world with a major headquarters of the United Nations." },
-    { "topic": "science", "text": "A company in Nairobi created a way to send money with a simple text message on a basic cell phone, and now people all over Kenya pay for groceries and bus rides that way." },
-    { "topic": "science", "text": "Nairobi has two rainy seasons every year. The long rains come in spring and the short rains come near the end of the year, keeping the city green." },
-    { "topic": "sports", "text": "Kenya is famous for its amazing long-distance runners, and Nairobi hosts a big marathon every year where thousands of people run through the city's streets." },
-    { "topic": "music", "text": "Nairobi is the heart of Kenya's music scene. Guitar-driven benga music and modern pop both pour out of radios, matatus, and dance halls across the city." },
-    { "topic": "holidays", "text": "On Jamhuri Day, December 12, Kenyans celebrate their independence, and Nairobi holds big parades with marching bands, dancers, and soldiers in colorful uniforms." },
-    { "topic": "culture", "text": "At the Maasai Market in Nairobi, sellers lay out beaded necklaces, carved wooden animals, woven baskets, and bright cloths, and shoppers bargain for the best price." },
-    { "topic": "fun", "text": "Every October, jacaranda trees all over Nairobi burst into purple flowers, and the streets look like they are covered in a lavender carpet." }
+    {
+      "topic": "geography",
+      "text": "Nairobi is the capital of Kenya. It sits high on a plateau about 5,500 feet (1,700 meters) above sea level, so even though it is close to the equator, the weather stays mild and cool.",
+      "levels": {
+        "starter": "Nairobi is the capital of Kenya. It is high up and stays cool!",
+        "early": "Nairobi is the capital of Kenya. It sits about 5,500 feet above sea level. So it stays cool near the equator!",
+        "growing": "Nairobi is the capital of Kenya. It sits high on a plateau, about 5,500 feet above sea level. So even near the equator, the weather stays mild and cool."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The equator passes only about 90 miles north of Nairobi, yet the city's mornings can be chilly enough for a sweater.",
+      "levels": {
+        "starter": "Nairobi is near the equator. But mornings can be chilly!",
+        "early": "The equator is only about 90 miles from Nairobi. Yet mornings can be cold enough for a sweater!",
+        "growing": "The equator passes only about 90 miles north of Nairobi. Even so, mornings in the city can be chilly enough for a sweater!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The name Nairobi comes from Maasai words that mean the place of cool waters, after a stream where Maasai herders brought their cattle to drink.",
+      "levels": {
+        "starter": "Nairobi means place of cool waters! Cows drank at a stream there.",
+        "early": "The name Nairobi comes from Maasai words. It means the place of cool waters! Herders brought cattle to drink at a stream.",
+        "growing": "The name Nairobi comes from Maasai words meaning the place of cool waters. It was named after a stream where Maasai herders brought their cattle to drink."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 4 million people live in Nairobi, making it one of the largest cities in all of East Africa.",
+      "levels": {
+        "starter": "Lots of people live in Nairobi! It is one of East Africa's biggest.",
+        "early": "More than 4 million people live in Nairobi. It is one of East Africa's largest cities!",
+        "growing": "Nairobi is home to more than 4 million people. That makes it one of the largest cities in all of East Africa."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Nairobi speak Swahili and English, Kenya's two official languages. Young people in the city also use a fun slang called Sheng that mixes the two together.",
+      "levels": {
+        "starter": "People in Nairobi speak Swahili and English! Young people mix them into Sheng.",
+        "early": "People in Nairobi speak Swahili and English. Young people also speak Sheng, a fun mix of both!",
+        "growing": "People in Nairobi speak Swahili and English, the two official languages of Kenya. Young people also use Sheng, a fun slang that mixes the two together."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Nairobi are Christian, and the city also has mosques, Hindu temples, and other places of worship. The Jamia Mosque downtown is one of its most beautiful buildings.",
+      "levels": {
+        "starter": "Nairobi has churches, mosques, and temples. One mosque is very pretty!",
+        "early": "Nairobi has churches, mosques, and Hindu temples. The Jamia Mosque is one of its prettiest buildings!",
+        "growing": "Most people in Nairobi are Christian, but the city also has mosques and Hindu temples. The Jamia Mosque downtown is one of its most beautiful buildings."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Nairobi National Park sits right at the edge of the city. It is the only national park in the world inside a capital city, so you can see giraffes and zebras with skyscrapers in the background!",
+      "levels": {
+        "starter": "Giraffes live in a park by Nairobi! You can see tall buildings behind them.",
+        "early": "Nairobi has a national park! No other capital in the world has one inside. You see giraffes with skyscrapers behind.",
+        "growing": "Nairobi National Park sits at the city's edge. It is the only national park in the world inside a capital city. You can see giraffes and zebras with skyscrapers behind them!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Lions, rhinos, giraffes, zebras, and buffalo all live in Nairobi National Park, just a short drive from the busy downtown streets.",
+      "levels": {
+        "starter": "Lions and rhinos live in Nairobi's park! It is a short drive from downtown.",
+        "early": "Lions, rhinos, giraffes, and zebras live in Nairobi National Park. It is a short drive from downtown!",
+        "growing": "Lions, rhinos, giraffes, zebras, and buffalo all live in Nairobi National Park. It is just a short drive from the busy downtown streets!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "At the Giraffe Centre in Nairobi, visitors stand on a raised platform and feed tall giraffes by hand. A giraffe's long gray tongue can be nearly as long as your arm!",
+      "levels": {
+        "starter": "You can feed giraffes in Nairobi! Their gray tongues are so long.",
+        "early": "At Nairobi's Giraffe Centre, you feed giraffes by hand! Their tongues can be nearly as long as your arm.",
+        "growing": "At the Giraffe Centre in Nairobi, visitors feed giraffes by hand from a raised platform. A giraffe's long gray tongue can be nearly as long as your arm!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "An elephant orphanage in Nairobi takes care of baby elephants that have lost their mothers, feeding them giant bottles of milk until they are big enough to return to the wild.",
+      "levels": {
+        "starter": "Nairobi has a home for baby elephants. They drink milk from giant bottles!",
+        "early": "A home in Nairobi cares for baby elephants without mothers. They drink milk from giant bottles!",
+        "growing": "An elephant orphanage in Nairobi cares for baby elephants that have lost their mothers. The babies drink giant bottles of milk. When they are big enough, they return to the wild."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Kenyatta International Convention Centre is a tall round tower in the middle of Nairobi. From the top, you can see the whole city and the hills far beyond.",
+      "levels": {
+        "starter": "Nairobi has a tall round tower. From the top, you see far!",
+        "early": "A tall round tower stands in the middle of Nairobi. From the top, you see the city and hills!",
+        "growing": "In the middle of Nairobi stands a tall round tower, the Kenyatta International Convention Centre. Its top gives a view of the whole city and the hills far beyond!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Nairobi began a little more than a hundred years ago as a camp for workers building a railroad from the Indian Ocean coast to Lake Victoria. The camp grew and grew into a huge city.",
+      "levels": {
+        "starter": "Nairobi began as a camp for workers! It grew into a huge city.",
+        "early": "Nairobi began as a camp for railroad workers. That was over 100 years ago. The camp grew into a huge city!",
+        "growing": "Nairobi began over 100 years ago as a camp for railroad workers. They were building a line from the Indian Ocean to Lake Victoria. The camp grew into a huge city!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite meal in Nairobi is nyama choma, meat roasted over hot coals, eaten with ugali, a thick corn porridge that you shape with your fingers.",
+      "levels": {
+        "starter": "Nairobi loves meat roasted on coals! It comes with thick corn mush.",
+        "early": "Nyama choma is meat roasted over hot coals. It comes with ugali, a thick corn porridge! You shape ugali with your fingers.",
+        "growing": "A favorite meal in Nairobi is nyama choma, meat roasted over hot coals. It is eaten with ugali, a thick corn porridge that you shape with your fingers."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Nairobi families love sweet, milky chai tea with breakfast, often alongside mandazi, puffy fried dough that is a little like a doughnut.",
+      "levels": {
+        "starter": "Families in Nairobi love sweet tea! They eat puffy dough like a doughnut.",
+        "early": "Nairobi families love sweet, milky chai tea with breakfast. They often eat mandazi, which is like a doughnut!",
+        "growing": "Nairobi families love sweet, milky chai tea with breakfast. They often have it with mandazi, a puffy fried dough a little like a doughnut."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Nairobi's minibuses, called matatus, are famous for their bright paintings, flashing lights, and loud music. Riding one feels like being inside a party on wheels!",
+      "levels": {
+        "starter": "Nairobi's little buses play loud music! Riding one is like a party.",
+        "early": "Nairobi's minibuses are called matatus. They have bright paintings, flashing lights, and loud music. It is like a party on wheels!",
+        "growing": "Nairobi's minibuses, called matatus, are famous for bright paintings, flashing lights, and loud music. Riding one feels like a party on wheels!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Karura Forest is a huge forest right inside Nairobi, with hiking trails, caves, and a waterfall. It is one of the biggest city forests anywhere in the world.",
+      "levels": {
+        "starter": "A huge forest is inside Nairobi! It has caves and a waterfall.",
+        "early": "Karura Forest is a huge forest right inside Nairobi. It has trails, caves, and a waterfall!",
+        "growing": "Right inside Nairobi is Karura Forest, with hiking trails, caves, and a waterfall. It is one of the biggest city forests anywhere in the world!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Wangari Maathai of Nairobi won the Nobel Peace Prize for helping women plant millions of trees across Kenya. She also worked hard to protect the city's parks and forests.",
+      "levels": {
+        "starter": "Wangari Maathai was from Nairobi. She helped women plant lots of trees!",
+        "early": "Wangari Maathai of Nairobi helped women plant millions of trees. She won the Nobel Peace Prize!",
+        "growing": "Wangari Maathai of Nairobi helped women plant millions of trees across Kenya. She won the Nobel Peace Prize for it. She also worked to protect the city's parks and forests."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Nairobi is home to Kenya's parliament and president. It is also one of only four cities in the world with a major headquarters of the United Nations.",
+      "levels": {
+        "starter": "Nairobi has a big United Nations office! Only four cities have one.",
+        "early": "Kenya's president works in Nairobi. It has a major United Nations headquarters. Only four cities in the world have one!",
+        "growing": "Nairobi is home to Kenya's parliament and president. It also has a major United Nations headquarters. Only four cities in the world have one!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A company in Nairobi created a way to send money with a simple text message on a basic cell phone, and now people all over Kenya pay for groceries and bus rides that way.",
+      "levels": {
+        "starter": "People in Kenya pay with phone texts! It began in Nairobi.",
+        "early": "A Nairobi company let people send money by text. Now people all over Kenya pay that way!",
+        "growing": "A Nairobi company created a way to send money by text message. It works on a basic cell phone. People all over Kenya now pay for groceries and bus rides that way!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Nairobi has two rainy seasons every year. The long rains come in spring and the short rains come near the end of the year, keeping the city green.",
+      "levels": {
+        "starter": "Nairobi has two rainy times each year! The rain keeps it green.",
+        "early": "Nairobi has two rainy seasons every year. The long rains come in spring. The short rains come late in the year!",
+        "growing": "Every year, Nairobi has two rainy seasons that keep the city green. The long rains come in spring. The short rains arrive near the end of the year."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Kenya is famous for its amazing long-distance runners, and Nairobi hosts a big marathon every year where thousands of people run through the city's streets.",
+      "levels": {
+        "starter": "Kenya has amazing runners! Nairobi has a big race each year.",
+        "early": "Kenya is famous for its long-distance runners. Every year, thousands run a big marathon in Nairobi!",
+        "growing": "Kenya is famous for its amazing long-distance runners. Every year, thousands of people run through Nairobi's streets in a big marathon."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Nairobi is the heart of Kenya's music scene. Guitar-driven benga music and modern pop both pour out of radios, matatus, and dance halls across the city.",
+      "levels": {
+        "starter": "Nairobi is full of music! Songs play from radios and buses.",
+        "early": "Nairobi is the heart of Kenya's music. Benga and pop songs play from radios and buses!",
+        "growing": "Nairobi is the heart of Kenya's music scene. Guitar-driven benga and modern pop pour out of radios, matatus, and dance halls."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Jamhuri Day, December 12, Kenyans celebrate their independence, and Nairobi holds big parades with marching bands, dancers, and soldiers in colorful uniforms.",
+      "levels": {
+        "starter": "On Jamhuri Day, Nairobi has big parades! Kenya celebrates being free.",
+        "early": "On December 12, Kenyans celebrate Jamhuri Day. It marks their independence. Nairobi holds big parades with bands and dancers!",
+        "growing": "On Jamhuri Day, December 12, Kenyans celebrate their independence. Nairobi holds big parades with marching bands, dancers, and soldiers in colorful uniforms."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "At the Maasai Market in Nairobi, sellers lay out beaded necklaces, carved wooden animals, woven baskets, and bright cloths, and shoppers bargain for the best price.",
+      "levels": {
+        "starter": "Nairobi's Maasai Market sells beads and baskets! Shoppers bargain for good prices.",
+        "early": "Nairobi's Maasai Market sells necklaces, wooden animals, and baskets. Shoppers bargain for the best price!",
+        "growing": "Sellers at Nairobi's Maasai Market lay out beaded necklaces, carved wooden animals, and woven baskets. They sell bright cloths too, and shoppers bargain for the best price!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Every October, jacaranda trees all over Nairobi burst into purple flowers, and the streets look like they are covered in a lavender carpet.",
+      "levels": {
+        "starter": "In October, Nairobi's trees bloom purple! The streets look like a purple rug.",
+        "early": "Every October, jacaranda trees in Nairobi burst into purple flowers. The streets look like a purple carpet!",
+        "growing": "Every October, jacaranda trees all over Nairobi burst into purple flowers. The streets look like they are covered in a lavender carpet!"
+      }
+    }
   ]
 }

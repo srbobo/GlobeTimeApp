@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-md",
   "facts": [
-    { "topic": "geography", "text": "Baltimore sits where the Patapsco River flows into the Chesapeake Bay, the biggest bay in the United States. Big ships sail up the bay to the city's busy port." },
-    { "topic": "geography", "text": "The heart of Baltimore is the Inner Harbor, a waterfront where old ships, museums, and paddle boats shaped like dragons share the water." },
-    { "topic": "population", "text": "More than half a million people live in Baltimore, making it the biggest city in Maryland, though it is not the capital. That job belongs to Annapolis." },
-    { "topic": "landmarks", "text": "Fort McHenry is a star-shaped fort by Baltimore's harbor. In 1814, a giant American flag flew over it through a long night, and a poem about that flag became the national anthem, The Star-Spangled Banner." },
-    { "topic": "landmarks", "text": "The National Aquarium in Baltimore has a glass pyramid on top that holds a steamy rain forest, with sharks, rays, and dolphins swimming in the floors below." },
-    { "topic": "landmarks", "text": "Baltimore finished the first big monument to George Washington in 1829, a tall white column with 227 steps inside. It was done long before the one in Washington." },
-    { "topic": "landmarks", "text": "The Bromo Seltzer Tower is a clock tower in Baltimore with a surprise. Instead of numbers, its clock faces spell out the letters B R O M O S E L T Z E R, the name of an old medicine." },
-    { "topic": "language", "text": "Baltimore has its own accent, so locals say the city's name like Bawlmer. Friendly people call everyone hon, which is short for honey." },
-    { "topic": "food", "text": "Baltimore is famous for blue crabs from the Chesapeake Bay, steamed with a spicy seasoning and eaten with wooden mallets at tables covered in newspaper." },
-    { "topic": "food", "text": "Old Bay, the spicy seasoning sprinkled on crabs and french fries all over Maryland, was invented in Baltimore." },
-    { "topic": "food", "text": "A Baltimore summer treat is the snowball, shaved ice with flavored syrup, often topped with a big squirt of marshmallow cream." },
-    { "topic": "culture", "text": "Baltimore is full of brick row houses, and some families still paint pictures on their window screens, a folk art started in Baltimore more than a hundred years ago." },
-    { "topic": "culture", "text": "Every spring, Baltimore holds a Kinetic Sculpture Race, where people pedal giant homemade sculptures, like a huge pink poodle or a dinosaur, through the streets and even into the harbor." },
-    { "topic": "religion", "text": "The Baltimore Basilica was the first Catholic cathedral built in the United States, and the Lloyd Street Synagogue is one of the oldest synagogues in the country." },
-    { "topic": "history", "text": "The first passenger railroad in America started in Baltimore in 1830. Legend says its little steam engine, the Tom Thumb, once raced a horse, and the horse won!" },
-    { "topic": "history", "text": "In 1844, Samuel Morse tapped out the first long-distance telegraph message in America, and it traveled by wire from Washington to a train station in Baltimore." },
-    { "topic": "history", "text": "The enormous flag that flew over Fort McHenry was sewn in Baltimore by a woman named Mary Pickersgill and her helpers. It was 30 feet tall and 42 feet long!" },
-    { "topic": "animals", "text": "The Baltimore oriole is a bright orange and black bird named after the city's founding family, whose colors were orange and black. It is Maryland's state bird." },
-    { "topic": "sports", "text": "Baltimore's football team, the Ravens, is named after a famous poem, The Raven, by Edgar Allan Poe, who lived in the city. Its baseball team is the Orioles." },
-    { "topic": "sports", "text": "Baseball legend Babe Ruth was born in Baltimore, and swimmer Michael Phelps, who won more Olympic medals than anyone in history, grew up there too." },
-    { "topic": "music", "text": "Jazz singer Billie Holiday grew up in Baltimore, and a statue of her stands in the neighborhood where she sang as a girl." },
-    { "topic": "holidays", "text": "Every December, one block of a Baltimore neighborhood called Hampden covers its houses in so many Christmas lights that people call it the Miracle on 34th Street." },
-    { "topic": "government", "text": "Baltimore is not part of any county. It is an independent city that runs itself, one of only a few in the whole country." },
-    { "topic": "science", "text": "Scientists in Baltimore run the Hubble Space Telescope from an institute at Johns Hopkins University, deciding where in the universe it points next." },
-    { "topic": "people", "text": "Thurgood Marshall, the first Black justice on the Supreme Court, was born in Baltimore, and the city's airport is named in his honor." }
+    {
+      "topic": "geography",
+      "text": "Baltimore sits where the Patapsco River flows into the Chesapeake Bay, the biggest bay in the United States. Big ships sail up the bay to the city's busy port.",
+      "levels": {
+        "starter": "Baltimore is by a big bay. Big ships come to its port!",
+        "early": "Baltimore sits on the Chesapeake Bay. It is the biggest bay in the United States! Big ships sail to its port.",
+        "growing": "Baltimore sits where the Patapsco River flows into the Chesapeake Bay. It is the biggest bay in the country. Big ships sail up the bay to the city's busy port."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The heart of Baltimore is the Inner Harbor, a waterfront where old ships, museums, and paddle boats shaped like dragons share the water.",
+      "levels": {
+        "starter": "Baltimore has the Inner Harbor. It has dragon boats! Old ships are there too.",
+        "early": "The heart of Baltimore is the Inner Harbor. It has old ships, museums, and dragon paddle boats!",
+        "growing": "The Inner Harbor is the heart of Baltimore. On its waterfront, old ships, museums, and paddle boats shaped like dragons share the water."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than half a million people live in Baltimore, making it the biggest city in Maryland, though it is not the capital. That job belongs to Annapolis.",
+      "levels": {
+        "starter": "Lots of people live in Baltimore. It is the biggest city in Maryland!",
+        "early": "More than half a million people live in Baltimore. It is the biggest city in Maryland! But Annapolis is the capital.",
+        "growing": "More than half a million people live in Baltimore, the biggest city in Maryland. But it is not the capital. That job belongs to Annapolis!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Fort McHenry is a star-shaped fort by Baltimore's harbor. In 1814, a giant American flag flew over it through a long night, and a poem about that flag became the national anthem, The Star-Spangled Banner.",
+      "levels": {
+        "starter": "Fort McHenry is a star-shaped fort. A famous song is about its flag!",
+        "early": "Fort McHenry is a star-shaped fort. A giant flag flew over it all night. A poem about it became The Star-Spangled Banner!",
+        "growing": "Fort McHenry is a star-shaped fort by Baltimore's harbor. In 1814, a giant American flag flew over it through a long night. A poem about that flag became the national anthem!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The National Aquarium in Baltimore has a glass pyramid on top that holds a steamy rain forest, with sharks, rays, and dolphins swimming in the floors below.",
+      "levels": {
+        "starter": "The National Aquarium has a glass top. A rain forest is inside!",
+        "early": "The National Aquarium has a glass pyramid on top. It holds a steamy rain forest! Sharks, rays, and dolphins swim below.",
+        "growing": "The National Aquarium in Baltimore has a glass pyramid on top. Inside it is a steamy rain forest. Sharks, rays, and dolphins swim in the floors below!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Baltimore finished the first big monument to George Washington in 1829, a tall white column with 227 steps inside. It was done long before the one in Washington.",
+      "levels": {
+        "starter": "Baltimore has a tall white column. It is for George Washington!",
+        "early": "Baltimore finished the first big monument to George Washington. It is a tall white column with 227 steps inside!",
+        "growing": "In 1829, Baltimore finished the first big monument to George Washington. It is a tall white column with 227 steps inside. It was done long before the one in Washington!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Bromo Seltzer Tower is a clock tower in Baltimore with a surprise. Instead of numbers, its clock faces spell out the letters B R O M O S E L T Z E R, the name of an old medicine.",
+      "levels": {
+        "starter": "A clock tower in Baltimore has letters. It has no numbers!",
+        "early": "The Bromo Seltzer Tower has a surprise. Its clocks have letters instead of numbers! They spell the name of an old medicine.",
+        "growing": "The Bromo Seltzer Tower in Baltimore is a clock tower with a surprise. Instead of numbers, its clock faces spell Bromo Seltzer, the name of an old medicine."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Baltimore has its own accent, so locals say the city's name like Bawlmer. Friendly people call everyone hon, which is short for honey.",
+      "levels": {
+        "starter": "People in Baltimore say Bawlmer! They call everyone hon. Hon is short for honey.",
+        "early": "Baltimore has its own accent. People there say the city's name like Bawlmer! They call everyone hon, short for honey.",
+        "growing": "In Baltimore's own accent, locals say the city's name like Bawlmer. Friendly folks there call everyone hon, short for honey!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Baltimore is famous for blue crabs from the Chesapeake Bay, steamed with a spicy seasoning and eaten with wooden mallets at tables covered in newspaper.",
+      "levels": {
+        "starter": "Baltimore is famous for blue crabs! People eat them with wood hammers.",
+        "early": "Baltimore is famous for blue crabs. They are steamed with spicy seasoning. People eat them with wooden mallets!",
+        "growing": "Baltimore is famous for blue crabs from the Chesapeake Bay, steamed with a spicy seasoning. People eat them with wooden mallets at tables covered in newspaper!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Old Bay, the spicy seasoning sprinkled on crabs and french fries all over Maryland, was invented in Baltimore.",
+      "levels": {
+        "starter": "Old Bay is a spicy mix. It was made in Baltimore!",
+        "early": "Old Bay is a spicy seasoning from Baltimore. People sprinkle it on crabs and french fries!",
+        "growing": "Old Bay is a spicy seasoning sprinkled on crabs and french fries all over Maryland. It was invented in Baltimore!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A Baltimore summer treat is the snowball, shaved ice with flavored syrup, often topped with a big squirt of marshmallow cream.",
+      "levels": {
+        "starter": "Baltimore has snowballs in summer. They are ice and syrup!",
+        "early": "A Baltimore summer treat is the snowball. It is shaved ice with flavored syrup. Some get marshmallow cream on top!",
+        "growing": "A Baltimore summer treat is the snowball, which is shaved ice with flavored syrup. It is often topped with a big squirt of marshmallow cream!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Baltimore is full of brick row houses, and some families still paint pictures on their window screens, a folk art started in Baltimore more than a hundred years ago.",
+      "levels": {
+        "starter": "Baltimore has lots of brick houses. Some have painted window screens!",
+        "early": "Baltimore is full of brick row houses. Some families paint pictures on their window screens! This art is over 100 years old.",
+        "growing": "Baltimore is full of brick row houses. Some families still paint pictures on their window screens. This folk art started in Baltimore more than a hundred years ago!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every spring, Baltimore holds a Kinetic Sculpture Race, where people pedal giant homemade sculptures, like a huge pink poodle or a dinosaur, through the streets and even into the harbor.",
+      "levels": {
+        "starter": "Baltimore has a spring race. People pedal giant art! One is a pink poodle.",
+        "early": "Every spring, Baltimore holds a Kinetic Sculpture Race. People pedal giant homemade art through the streets! Some even go into the harbor.",
+        "growing": "Every spring, Baltimore holds a Kinetic Sculpture Race. People pedal giant homemade sculptures, like a huge pink poodle or a dinosaur. They ride through the streets and even into the harbor!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "The Baltimore Basilica was the first Catholic cathedral built in the United States, and the Lloyd Street Synagogue is one of the oldest synagogues in the country.",
+      "levels": {
+        "starter": "Baltimore has a very old church. It has an old synagogue too!",
+        "early": "The Baltimore Basilica was America's first Catholic cathedral. The Lloyd Street Synagogue is also very old!",
+        "growing": "The Baltimore Basilica was the first Catholic cathedral built in the United States. The Lloyd Street Synagogue is one of the oldest synagogues in the country."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The first passenger railroad in America started in Baltimore in 1830. Legend says its little steam engine, the Tom Thumb, once raced a horse, and the horse won!",
+      "levels": {
+        "starter": "Some say a train raced a horse. The horse won! It was in Baltimore.",
+        "early": "America's first passenger railroad started in Baltimore. Legend says its little engine raced a horse. The horse won!",
+        "growing": "The first passenger railroad in America started in Baltimore in 1830. Legend says its little steam engine, the Tom Thumb, once raced a horse. The horse won!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1844, Samuel Morse tapped out the first long-distance telegraph message in America, and it traveled by wire from Washington to a train station in Baltimore.",
+      "levels": {
+        "starter": "Samuel Morse sent a message by wire. It went to Baltimore!",
+        "early": "Samuel Morse sent the first long telegraph message in America. It went by wire from Washington to Baltimore!",
+        "growing": "In 1844, Samuel Morse tapped out America's first long-distance telegraph message. It traveled by wire from Washington to a train station in Baltimore!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The enormous flag that flew over Fort McHenry was sewn in Baltimore by a woman named Mary Pickersgill and her helpers. It was 30 feet tall and 42 feet long!",
+      "levels": {
+        "starter": "Mary Pickersgill sewed a huge flag. It flew over a fort!",
+        "early": "Mary Pickersgill and helpers sewed the giant Fort McHenry flag. It was 30 feet tall and 42 feet long!",
+        "growing": "Mary Pickersgill and her helpers sewed the enormous Fort McHenry flag in Baltimore. It was 30 feet tall and 42 feet long!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Baltimore oriole is a bright orange and black bird named after the city's founding family, whose colors were orange and black. It is Maryland's state bird.",
+      "levels": {
+        "starter": "The Baltimore oriole is a bird. It is orange and black!",
+        "early": "The Baltimore oriole is a bright orange and black bird. It is Maryland's state bird!",
+        "growing": "The Baltimore oriole is a bright orange and black bird. It is named after the city's founding family, whose colors were orange and black. It is Maryland's state bird."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Baltimore's football team, the Ravens, is named after a famous poem, The Raven, by Edgar Allan Poe, who lived in the city. Its baseball team is the Orioles.",
+      "levels": {
+        "starter": "Baltimore's football team is the Ravens. Its name comes from a poem!",
+        "early": "Baltimore's football team, the Ravens, is named after a poem. Edgar Allan Poe wrote it. He lived in the city!",
+        "growing": "Baltimore's football team is the Ravens, named after a famous poem by Edgar Allan Poe. Poe lived in Baltimore. The city's baseball team is the Orioles."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Baseball legend Babe Ruth was born in Baltimore, and swimmer Michael Phelps, who won more Olympic medals than anyone in history, grew up there too.",
+      "levels": {
+        "starter": "Babe Ruth was born in Baltimore! Michael Phelps grew up there too.",
+        "early": "Baseball star Babe Ruth was born in Baltimore. Swimmer Michael Phelps grew up there too! He won the most Olympic medals ever.",
+        "growing": "Baseball legend Babe Ruth was born in Baltimore. Swimmer Michael Phelps also grew up there. He won more Olympic medals than anyone in history!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Jazz singer Billie Holiday grew up in Baltimore, and a statue of her stands in the neighborhood where she sang as a girl.",
+      "levels": {
+        "starter": "Billie Holiday was a jazz singer. She grew up in Baltimore!",
+        "early": "Jazz singer Billie Holiday grew up in Baltimore. Her statue stands where she sang as a girl!",
+        "growing": "Jazz singer Billie Holiday grew up in Baltimore. A statue of her stands in the neighborhood where she sang as a girl."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every December, one block of a Baltimore neighborhood called Hampden covers its houses in so many Christmas lights that people call it the Miracle on 34th Street.",
+      "levels": {
+        "starter": "One Baltimore block has so many lights! They are for Christmas.",
+        "early": "Each December, one Baltimore block glows with Christmas lights. People call it the Miracle on 34th Street!",
+        "growing": "Every December, one block of Hampden, a Baltimore neighborhood, covers its houses in Christmas lights. There are so many that people call it the Miracle on 34th Street!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Baltimore is not part of any county. It is an independent city that runs itself, one of only a few in the whole country.",
+      "levels": {
+        "starter": "Baltimore is not in a county. It runs itself!",
+        "early": "Baltimore is not part of any county. It is a city that runs itself! Only a few cities are like that.",
+        "growing": "Baltimore is not part of any county. It is an independent city that runs itself. Only a few cities in the whole country are like that!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Scientists in Baltimore run the Hubble Space Telescope from an institute at Johns Hopkins University, deciding where in the universe it points next.",
+      "levels": {
+        "starter": "People in Baltimore run a space telescope! They pick where it looks.",
+        "early": "Scientists in Baltimore run the Hubble Space Telescope. They decide where in space it points next!",
+        "growing": "Scientists at Johns Hopkins University in Baltimore run the Hubble Space Telescope. They decide where in the universe it points next!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Thurgood Marshall, the first Black justice on the Supreme Court, was born in Baltimore, and the city's airport is named in his honor.",
+      "levels": {
+        "starter": "Thurgood Marshall was born in Baltimore. He was a top judge!",
+        "early": "Thurgood Marshall was born in Baltimore. He was the first Black Supreme Court justice! The airport is named for him.",
+        "growing": "Thurgood Marshall, the first Black justice on the Supreme Court, was born in Baltimore. The city's airport is named in his honor."
+      }
+    }
   ]
 }

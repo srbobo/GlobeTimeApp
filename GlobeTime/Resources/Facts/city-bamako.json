@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-mli",
   "facts": [
-    { "topic": "geography", "text": "Bamako stretches along both banks of the Niger River in southwestern Mali, and three big bridges connect the two halves of the city." },
-    { "topic": "geography", "text": "Bamako is one of the hottest big cities in the world. In the hottest months, temperatures climb past 100 degrees nearly every day, and the summer rainy season brings relief." },
-    { "topic": "geography", "text": "Hills rise behind Bamako, and from the top of one called Koulouba you can see the whole city spread out along the brown river below." },
-    { "topic": "population", "text": "More than two million people live in Bamako, and it has been one of the fastest-growing cities in Africa, with new neighborhoods spreading out every year." },
-    { "topic": "landmarks", "text": "The Grand Mosque of Bamako has two tall minarets that rise above the busy downtown and can be seen from far across the river." },
-    { "topic": "landmarks", "text": "The tallest building in Mali stands in Bamako, a bank tower about 20 stories tall. It is decorated to look like a traditional mud mosque, with pointy tops and beams sticking out of the walls." },
-    { "topic": "landmarks", "text": "The National Museum of Mali in Bamako shows masks, cloth, and ancient objects from across the country, and it sits beside a big park with gardens and a zoo." },
-    { "topic": "landmarks", "text": "Bamako's Grand Market is a huge, busy place where you can buy cloth, spices, baskets, and jewelry. The pink market building is built in a style like the old mud mosques." },
-    { "topic": "language", "text": "Most people in Bamako speak Bambara, and French is used in schools and offices. In Bambara, the Niger River is called Djoliba, and a friendly greeting is I ni ce." },
-    { "topic": "language", "text": "Bamako's name comes from Bambara words that mean crocodile river, and the city's emblem shows three crocodiles." },
-    { "topic": "food", "text": "A favorite dinner in Bamako is rice with a thick, spicy peanut sauce. Grilled meat on skewers, sold on street corners, is another favorite." },
-    { "topic": "food", "text": "In Bamako, cold juices are sold in little plastic bags you bite open. Bissap, made from red hibiscus flowers, and spicy ginger juice are the most popular." },
-    { "topic": "food", "text": "Fishermen bring capitaine, a big fish from the Niger River, to Bamako's markets, where it is grilled and served with onions and rice." },
-    { "topic": "culture", "text": "Bamako is one of the music capitals of Africa. On weekend nights, bands play in clubs and courtyards across the city, and weddings fill the streets with drumming and dancing." },
-    { "topic": "culture", "text": "Bamako hosts a famous photography festival where photographers from all over Africa show their pictures. Two Bamako photographers, Seydou Keita and Malick Sidibe, became famous worldwide for their portraits." },
-    { "topic": "religion", "text": "Most people in Bamako are Muslim, and the Grand Mosque is the city's biggest. Bamako also has a Catholic cathedral downtown, and people of both faiths live and work side by side." },
-    { "topic": "history", "text": "Bamako was a small village of a few hundred people until about 120 years ago, when a railway from the Atlantic coast reached the river and the town quickly grew into a city." },
-    { "topic": "history", "text": "People have lived around Bamako for thousands of years. Ancient paintings on cave walls can still be seen in the hills above the city." },
-    { "topic": "animals", "text": "Hippos still live in parts of the Niger River in Mali, and the crocodiles that gave Bamako its name once filled the river by the city." },
-    { "topic": "sports", "text": "Soccer is Bamako's favorite sport. The city's biggest stadium holds about 50,000 fans, and kids play on every dusty field and street. Basketball is popular too, and Mali's young teams are among the best in Africa." },
-    { "topic": "music", "text": "Amadou and Mariam, a singing couple who are both blind, met at a school for blind students in Bamako and went on to perform for crowds all around the world." },
-    { "topic": "holidays", "text": "In Bamako, the holiday of Tabaski is a time for new clothes, visits to family, and big meals. Independence Day on September 22 brings parades and flags." },
-    { "topic": "government", "text": "Bamako is the capital of Mali. The president's palace sits on top of Koulouba hill, looking down over the city and the river." },
-    { "topic": "fun", "text": "Green minibuses called sotramas carry people all over Bamako. They are packed full, painted with pictures and slogans, and a helper hangs out the door calling out where they are going." },
-    { "topic": "people", "text": "Bamako's craftspeople are famous for their skill. At the artisans' market, you can watch jewelers shape gold and silver, leatherworkers stitch bags, and weavers make bright cloth." }
+    {
+      "topic": "geography",
+      "text": "Bamako stretches along both banks of the Niger River in southwestern Mali, and three big bridges connect the two halves of the city.",
+      "levels": {
+        "starter": "A river runs through Bamako. Three big bridges cross it!",
+        "early": "Bamako sits on both banks of the Niger River. Three big bridges join its two halves!",
+        "growing": "Bamako stretches along both banks of the Niger River in southwestern Mali. Three big bridges link the two halves of the city."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Bamako is one of the hottest big cities in the world. In the hottest months, temperatures climb past 100 degrees nearly every day, and the summer rainy season brings relief.",
+      "levels": {
+        "starter": "It gets very hot in Bamako! Summer rain helps.",
+        "early": "Bamako is among the world's hottest big cities! In hot months, it is over 100 degrees. Summer rains bring relief.",
+        "growing": "Bamako is one of the hottest big cities in the world. In the hottest months, it climbs past 100 degrees nearly every day. The summer rainy season brings relief."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Hills rise behind Bamako, and from the top of one called Koulouba you can see the whole city spread out along the brown river below.",
+      "levels": {
+        "starter": "Climb a hill called Koulouba. You can see all of Bamako!",
+        "early": "Hills rise behind Bamako. From Koulouba hill, you can see the whole city!",
+        "growing": "Hills rise behind Bamako. From the top of one called Koulouba, you can see the whole city. It spreads out along the brown river below."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than two million people live in Bamako, and it has been one of the fastest-growing cities in Africa, with new neighborhoods spreading out every year.",
+      "levels": {
+        "starter": "Lots of people live in Bamako. It grows and grows!",
+        "early": "More than two million people live in Bamako. It is one of Africa's fastest-growing cities!",
+        "growing": "More than two million people live in Bamako. It has been one of the fastest-growing cities in Africa. New neighborhoods spread out every year."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Grand Mosque of Bamako has two tall minarets that rise above the busy downtown and can be seen from far across the river.",
+      "levels": {
+        "starter": "Bamako's Grand Mosque has two tall towers. You can see them from far away!",
+        "early": "The Grand Mosque of Bamako has two tall minarets. You can see them from across the river!",
+        "growing": "The Grand Mosque of Bamako has two tall minarets. They rise above the busy downtown and can be seen from far across the river."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The tallest building in Mali stands in Bamako, a bank tower about 20 stories tall. It is decorated to look like a traditional mud mosque, with pointy tops and beams sticking out of the walls.",
+      "levels": {
+        "starter": "Mali's tallest building is in Bamako. It looks like a mud mosque!",
+        "early": "The tallest building in Mali is a bank in Bamako. It is made to look like a mud mosque!",
+        "growing": "Mali's tallest building is a bank tower in Bamako, about 20 stories tall. It looks like a traditional mud mosque. It has pointy tops and beams sticking out!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The National Museum of Mali in Bamako shows masks, cloth, and ancient objects from across the country, and it sits beside a big park with gardens and a zoo.",
+      "levels": {
+        "starter": "See masks at Bamako's museum! A big park is next door.",
+        "early": "The National Museum of Mali is in Bamako. It shows masks, cloth, and very old objects!",
+        "growing": "The National Museum of Mali is in Bamako. It shows masks, cloth, and ancient objects from across the country. Next door is a big park with gardens and a zoo."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Bamako's Grand Market is a huge, busy place where you can buy cloth, spices, baskets, and jewelry. The pink market building is built in a style like the old mud mosques.",
+      "levels": {
+        "starter": "Shop at a huge market in Bamako. Its building is pink!",
+        "early": "Bamako's Grand Market is huge and busy. You can buy cloth, spices, and baskets. The building is pink!",
+        "growing": "Bamako's Grand Market is a huge, busy place to buy cloth, spices, baskets, and jewelry. Its pink building is built in a style like the old mud mosques."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most people in Bamako speak Bambara, and French is used in schools and offices. In Bambara, the Niger River is called Djoliba, and a friendly greeting is I ni ce.",
+      "levels": {
+        "starter": "Most people in Bamako speak Bambara. A friendly hi is I ni ce!",
+        "early": "Most people in Bamako speak Bambara. French is used in schools. In Bambara, the Niger River is Djoliba!",
+        "growing": "Most people in Bamako speak Bambara, and French is used in schools and offices. In Bambara, the Niger River is called Djoliba. A friendly greeting is I ni ce."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Bamako's name comes from Bambara words that mean crocodile river, and the city's emblem shows three crocodiles.",
+      "levels": {
+        "starter": "Bamako's name means crocodile river! Its sign shows three of them.",
+        "early": "Bamako's name means crocodile river in Bambara. The city's emblem shows three crocodiles!",
+        "growing": "The name Bamako comes from Bambara words that mean crocodile river. The city's emblem shows three crocodiles."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite dinner in Bamako is rice with a thick, spicy peanut sauce. Grilled meat on skewers, sold on street corners, is another favorite.",
+      "levels": {
+        "starter": "In Bamako, rice gets peanut sauce. It is spicy!",
+        "early": "Rice with spicy peanut sauce is a favorite Bamako dinner. Grilled meat on sticks is loved too!",
+        "growing": "Rice with a thick, spicy peanut sauce is a favorite dinner in Bamako. People also love grilled meat on skewers from street corners."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "In Bamako, cold juices are sold in little plastic bags you bite open. Bissap, made from red hibiscus flowers, and spicy ginger juice are the most popular.",
+      "levels": {
+        "starter": "In Bamako, juice comes in bags. You bite them open!",
+        "early": "Cold juice in Bamako comes in little bags. You bite them open! Bissap is made from red hibiscus flowers.",
+        "growing": "In Bamako, cold juices are sold in little plastic bags that you bite open. The most popular are bissap, made from red hibiscus flowers, and spicy ginger juice."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fishermen bring capitaine, a big fish from the Niger River, to Bamako's markets, where it is grilled and served with onions and rice.",
+      "levels": {
+        "starter": "Capitaine is a big river fish. People grill it in Bamako!",
+        "early": "Fishermen bring capitaine, a big river fish, to Bamako's markets. It is grilled and served with onions and rice!",
+        "growing": "Fishermen bring capitaine, a big fish from the Niger River, to Bamako's markets. There it is grilled and served with onions and rice."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Bamako is one of the music capitals of Africa. On weekend nights, bands play in clubs and courtyards across the city, and weddings fill the streets with drumming and dancing.",
+      "levels": {
+        "starter": "Music fills Bamako! Bands play on weekend nights.",
+        "early": "Bamako is one of Africa's music capitals. Bands play on weekend nights. Weddings bring drums and dancing!",
+        "growing": "Bamako is one of the music capitals of Africa. On weekend nights, bands play in clubs and courtyards across the city. Weddings fill the streets with drumming and dancing!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Bamako hosts a famous photography festival where photographers from all over Africa show their pictures. Two Bamako photographers, Seydou Keita and Malick Sidibe, became famous worldwide for their portraits.",
+      "levels": {
+        "starter": "A big photo show comes to Bamako. Two photographers from Bamako got famous!",
+        "early": "Bamako has a famous photo festival. Two photographers from Bamako became famous around the world!",
+        "growing": "Bamako hosts a famous photography festival for photographers from all over Africa. Two Bamako photographers, Seydou Keita and Malick Sidibe, became famous worldwide for their portraits."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Bamako are Muslim, and the Grand Mosque is the city's biggest. Bamako also has a Catholic cathedral downtown, and people of both faiths live and work side by side.",
+      "levels": {
+        "starter": "Most people in Bamako are Muslim. It has a big church too!",
+        "early": "Most people in Bamako are Muslim. The city also has a Catholic cathedral. People of both faiths live side by side!",
+        "growing": "Most people in Bamako are Muslim, and the Grand Mosque is the city's biggest. A Catholic cathedral stands downtown too. People of both faiths live and work side by side."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Bamako was a small village of a few hundred people until about 120 years ago, when a railway from the Atlantic coast reached the river and the town quickly grew into a city.",
+      "levels": {
+        "starter": "Long ago, Bamako was a small village. Then a railway came. It grew fast!",
+        "early": "About 120 years ago, Bamako was a small village. Then a railway came, and it quickly grew!",
+        "growing": "About 120 years ago, Bamako was a small village of a few hundred people. Then a railway from the Atlantic coast reached the river. The town quickly grew into a city!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "People have lived around Bamako for thousands of years. Ancient paintings on cave walls can still be seen in the hills above the city.",
+      "levels": {
+        "starter": "People lived by Bamako long, long ago. Old paintings are on cave walls!",
+        "early": "People have lived around Bamako for thousands of years. You can still see very old cave paintings!",
+        "growing": "People have lived around Bamako for thousands of years. In the hills above the city, you can still see ancient paintings on cave walls."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Hippos still live in parts of the Niger River in Mali, and the crocodiles that gave Bamako its name once filled the river by the city.",
+      "levels": {
+        "starter": "Hippos still live in the Niger River. Long ago, crocodiles filled it by Bamako!",
+        "early": "Hippos still live in the Niger River in Mali. Crocodiles once filled the river by Bamako!",
+        "growing": "Hippos still live in parts of the Niger River in Mali. Long ago, crocodiles filled the river by Bamako, and they gave the city its name!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is Bamako's favorite sport. The city's biggest stadium holds about 50,000 fans, and kids play on every dusty field and street. Basketball is popular too, and Mali's young teams are among the best in Africa.",
+      "levels": {
+        "starter": "Kids in Bamako play soccer everywhere! Basketball is big too.",
+        "early": "Soccer is the top sport in Bamako. Its biggest stadium holds about 50,000 fans! Basketball is popular too.",
+        "growing": "Soccer is Bamako's favorite sport, and kids play on every dusty field and street. Basketball is popular too. Mali's young teams are among the best in Africa!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Amadou and Mariam, a singing couple who are both blind, met at a school for blind students in Bamako and went on to perform for crowds all around the world.",
+      "levels": {
+        "starter": "Amadou and Mariam are blind singers. They met in Bamako. Crowds love them!",
+        "early": "Amadou and Mariam are blind singers. They met at a school in Bamako. They sang around the world!",
+        "growing": "Amadou and Mariam are a singing couple, and they are both blind. They met at a school for blind students in Bamako. Then they sang for crowds around the world!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "In Bamako, the holiday of Tabaski is a time for new clothes, visits to family, and big meals. Independence Day on September 22 brings parades and flags.",
+      "levels": {
+        "starter": "Tabaski is a holiday in Bamako. People get new clothes!",
+        "early": "Tabaski in Bamako means new clothes and big meals. Independence Day brings parades and flags!",
+        "growing": "In Bamako, the holiday of Tabaski means new clothes, family visits, and big meals. Independence Day, on September 22, brings parades and flags."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Bamako is the capital of Mali. The president's palace sits on top of Koulouba hill, looking down over the city and the river.",
+      "levels": {
+        "starter": "Mali's capital is Bamako. The president's palace sits on a hill!",
+        "early": "Bamako is the capital of Mali. The president's palace sits on top of Koulouba hill. It looks down over the city.",
+        "growing": "Bamako is the capital of Mali. The president's palace sits on top of Koulouba hill. From there, it looks down over the city and the river."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Green minibuses called sotramas carry people all over Bamako. They are packed full, painted with pictures and slogans, and a helper hangs out the door calling out where they are going.",
+      "levels": {
+        "starter": "Sotramas are green buses in Bamako. They are packed full!",
+        "early": "Green minibuses called sotramas carry people all over Bamako. They are packed full and painted with pictures!",
+        "growing": "Green minibuses called sotramas carry people all over Bamako. They are packed full and painted with pictures and slogans. A helper hangs out the door, calling out where the bus is going."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Bamako's craftspeople are famous for their skill. At the artisans' market, you can watch jewelers shape gold and silver, leatherworkers stitch bags, and weavers make bright cloth.",
+      "levels": {
+        "starter": "Bamako's crafters are famous. Watch them make bright cloth!",
+        "early": "Bamako's craftspeople are famous for their skill. At their market, you can watch them work! Weavers make bright cloth.",
+        "growing": "Bamako's craftspeople are famous for their skill. At the artisans' market, jewelers shape gold and silver, and leatherworkers stitch bags. Weavers make bright cloth there too."
+      }
+    }
   ]
 }

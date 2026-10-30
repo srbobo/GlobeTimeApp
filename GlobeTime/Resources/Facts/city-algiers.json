@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-dza",
   "facts": [
-    { "topic": "geography", "text": "Algiers rises on steep hills along a curved bay of the Mediterranean Sea, on the northern coast of Africa, with the Atlas Mountains behind it." },
-    { "topic": "geography", "text": "The old part of Algiers is so steep that many of its streets are really staircases, winding up the hill between whitewashed houses." },
-    { "topic": "population", "text": "About 3 million people live in and around Algiers, which makes it the largest city in Algeria." },
-    { "topic": "government", "text": "Algiers is the capital of Algeria, the biggest country in Africa, and the president and lawmakers of the country work there." },
-    { "topic": "landmarks", "text": "The Casbah is the ancient heart of Algiers, a maze of narrow alleys, hidden courtyards, and tiled fountains so special it is protected as a World Heritage Site." },
-    { "topic": "landmarks", "text": "The Martyrs' Memorial in Algiers looks like three enormous concrete palm leaves leaning together, about 300 feet tall, and you can see it from all over the city." },
-    { "topic": "landmarks", "text": "The Great Mosque of Algiers has the tallest minaret in the world, a slim tower about 870 feet high with elevators inside." },
-    { "topic": "landmarks", "text": "The Hamma botanical garden in Algiers is more than 150 years old, and scenes from one of the very first Tarzan movies were filmed among its giant trees." },
-    { "topic": "language", "text": "People in Algiers speak Arabic and Berber, the two official languages, and most also understand French, which is seen on signs and heard in schools." },
-    { "topic": "language", "text": "The name Algiers comes from Arabic words meaning the islands, after a few small rocky islands near the shore that were long ago joined to the city." },
-    { "topic": "food", "text": "Couscous, tiny steamed grains of wheat piled with vegetables and meat, is the Friday family meal in many homes in Algiers." },
-    { "topic": "food", "text": "Street stalls in Algiers sell karantika, a warm, soft chickpea pie sprinkled with cumin and tucked into a piece of bread." },
-    { "topic": "food", "text": "During Ramadan, families in Algiers break their fast each evening with dates and a thick soup called chorba, followed by sweet pastries dripping with honey." },
-    { "topic": "religion", "text": "Most people in Algiers are Muslim, and the call to prayer echoes over the rooftops of the Casbah five times every day." },
-    { "topic": "religion", "text": "On a cliff above Algiers stands the Basilica of Our Lady of Africa, a Catholic church with a message inside asking for prayers for both Christians and Muslims." },
-    { "topic": "culture", "text": "Algiers is nicknamed Algiers the White because its hillside buildings are painted white and shine brightly in the sun above the blue sea." },
-    { "topic": "culture", "text": "Families in Algiers love to stroll along the seaside promenade in the evening, eating ice cream and watching ships come into the harbor." },
-    { "topic": "history", "text": "Algiers was founded more than a thousand years ago on the ruins of an even older Roman town called Icosium." },
-    { "topic": "history", "text": "Hundreds of years ago, Algiers was a famous pirate port, and ships from its harbor sailed out across the Mediterranean looking for treasure." },
-    { "topic": "history", "text": "Algeria was ruled by France for more than 130 years, and the streets of Algiers filled with celebration when the country became independent in 1962." },
-    { "topic": "animals", "text": "In the mountains a short drive south of Algiers, playful Barbary macaque monkeys scramble among the rocks of the Chiffa Gorge." },
-    { "topic": "animals", "text": "Fishermen bring sardines and sea bream to the fish market in Algiers every morning, and seagulls swoop over the boats hoping for scraps." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Algiers, and fans pack the huge stadium named after July 5, the day Algeria won its independence." },
-    { "topic": "music", "text": "Chaabi, a soulful music played on stringed instruments and drums, was born in the cafes of the Casbah in Algiers." },
-    { "topic": "holidays", "text": "In Algiers, Yennayer, the Berber New Year in January, is celebrated with a special couscous dinner and sweets for the children." }
+    {
+      "topic": "geography",
+      "text": "Algiers rises on steep hills along a curved bay of the Mediterranean Sea, on the northern coast of Africa, with the Atlas Mountains behind it.",
+      "levels": {
+        "starter": "Algiers is on big hills. The sea is by it!",
+        "early": "Algiers sits on steep hills by the sea. Big mountains are behind it!",
+        "growing": "Algiers rises on steep hills along a curved bay of the Mediterranean Sea. The Atlas Mountains stand behind it."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The old part of Algiers is so steep that many of its streets are really staircases, winding up the hill between whitewashed houses.",
+      "levels": {
+        "starter": "Old Algiers is so steep! Lots of streets are steps.",
+        "early": "The old part of Algiers is very steep. Many of its streets are really stairs!",
+        "growing": "The old part of Algiers is so steep that many streets are really staircases. They wind up the hill between white houses."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 3 million people live in and around Algiers, which makes it the largest city in Algeria.",
+      "levels": {
+        "starter": "Lots of people live in Algiers. It is the biggest city in Algeria!",
+        "early": "About 3 million people live in and around Algiers. It is the biggest city in Algeria!",
+        "growing": "About 3 million people live in and around Algiers. That makes it the largest city in Algeria!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Algiers is the capital of Algeria, the biggest country in Africa, and the president and lawmakers of the country work there.",
+      "levels": {
+        "starter": "Algiers is the capital of Algeria. Algeria is so big!",
+        "early": "Algiers is the capital of Algeria. Algeria is the biggest country in Africa!",
+        "growing": "Algiers is the capital of Algeria, the biggest country in Africa. The president and lawmakers work there."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Casbah is the ancient heart of Algiers, a maze of narrow alleys, hidden courtyards, and tiled fountains so special it is protected as a World Heritage Site.",
+      "levels": {
+        "starter": "The Casbah is very old. It has lots of little lanes!",
+        "early": "The Casbah is the old heart of Algiers. It is a maze of narrow lanes!",
+        "growing": "The Casbah is the ancient heart of Algiers. Its maze of narrow alleys, hidden courtyards, and tiled fountains is a World Heritage Site."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Martyrs' Memorial in Algiers looks like three enormous concrete palm leaves leaning together, about 300 feet tall, and you can see it from all over the city.",
+      "levels": {
+        "starter": "This big monument is in Algiers. It looks like palm leaves!",
+        "early": "The Martyrs' Memorial looks like three giant palm leaves. You can see it all over Algiers!",
+        "growing": "The Martyrs' Memorial in Algiers looks like three huge concrete palm leaves leaning together. It is about 300 feet tall!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Great Mosque of Algiers has the tallest minaret in the world, a slim tower about 870 feet high with elevators inside.",
+      "levels": {
+        "starter": "Algiers has the tallest minaret on Earth!",
+        "early": "A mosque in Algiers has the world's tallest minaret. It has elevators inside!",
+        "growing": "The Great Mosque of Algiers has the tallest minaret in the world. This slim tower is about 870 feet high, with elevators inside!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Hamma botanical garden in Algiers is more than 150 years old, and scenes from one of the very first Tarzan movies were filmed among its giant trees.",
+      "levels": {
+        "starter": "Algiers has an old garden. Tarzan scenes were filmed there!",
+        "early": "A garden in Algiers is more than 150 years old. Part of an early Tarzan movie was filmed there!",
+        "growing": "The Hamma garden in Algiers is more than 150 years old. Scenes from one of the first Tarzan movies were filmed among its giant trees!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Algiers speak Arabic and Berber, the two official languages, and most also understand French, which is seen on signs and heard in schools.",
+      "levels": {
+        "starter": "People in Algiers speak Arabic. They speak Berber too!",
+        "early": "People in Algiers speak Arabic and Berber. Most also know French!",
+        "growing": "People in Algiers speak Arabic and Berber, the two official languages. Most also understand French, which is on signs and heard in schools."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Algiers comes from Arabic words meaning the islands, after a few small rocky islands near the shore that were long ago joined to the city.",
+      "levels": {
+        "starter": "The name Algiers means the islands!",
+        "early": "The name Algiers comes from Arabic words for the islands. Small rocky islands were near the shore.",
+        "growing": "The name Algiers comes from Arabic words meaning the islands. A few small rocky islands near the shore were joined to the city long ago."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Couscous, tiny steamed grains of wheat piled with vegetables and meat, is the Friday family meal in many homes in Algiers.",
+      "levels": {
+        "starter": "Couscous is tiny bits of wheat. Many eat it on Friday!",
+        "early": "Couscous is tiny grains of wheat with vegetables and meat. It is the Friday meal in many homes in Algiers!",
+        "growing": "Couscous is tiny steamed grains of wheat piled with vegetables and meat. In many homes in Algiers, it is the Friday family meal."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Street stalls in Algiers sell karantika, a warm, soft chickpea pie sprinkled with cumin and tucked into a piece of bread.",
+      "levels": {
+        "starter": "Algiers has a warm pie. It goes in bread!",
+        "early": "Street stalls in Algiers sell karantika. It is a warm, soft chickpea pie in bread!",
+        "growing": "Street stalls in Algiers sell karantika, a warm, soft chickpea pie. It is sprinkled with cumin and tucked into a piece of bread."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "During Ramadan, families in Algiers break their fast each evening with dates and a thick soup called chorba, followed by sweet pastries dripping with honey.",
+      "levels": {
+        "starter": "In Ramadan, families eat in the evening. They have dates and soup!",
+        "early": "In Ramadan, Algiers families eat dates and soup at dusk. Then come sweet honey treats!",
+        "growing": "During Ramadan, families in Algiers break their fast each evening. They eat dates and a thick soup called chorba, then sweet honey pastries."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Algiers are Muslim, and the call to prayer echoes over the rooftops of the Casbah five times every day.",
+      "levels": {
+        "starter": "Most people in Algiers are Muslim. They hear a call to pray!",
+        "early": "Most people in Algiers are Muslim. The call to prayer rings out five times a day!",
+        "growing": "Most people in Algiers are Muslim. The call to prayer echoes over the rooftops of the Casbah five times every day."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "On a cliff above Algiers stands the Basilica of Our Lady of Africa, a Catholic church with a message inside asking for prayers for both Christians and Muslims.",
+      "levels": {
+        "starter": "A church sits above Algiers. Its message: pray for Christians and Muslims!",
+        "early": "A Catholic church stands on a cliff above Algiers. It asks for prayers for Christians and Muslims!",
+        "growing": "The Basilica of Our Lady of Africa stands on a cliff above Algiers. A message inside asks for prayers for both Christians and Muslims."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Algiers is nicknamed Algiers the White because its hillside buildings are painted white and shine brightly in the sun above the blue sea.",
+      "levels": {
+        "starter": "Algiers has lots of white houses. They shine in the sun!",
+        "early": "Algiers is called Algiers the White. Its buildings are painted white and shine in the sun!",
+        "growing": "Algiers is nicknamed Algiers the White. Its hillside buildings are painted white. They shine brightly in the sun above the blue sea."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Families in Algiers love to stroll along the seaside promenade in the evening, eating ice cream and watching ships come into the harbor.",
+      "levels": {
+        "starter": "Families walk by the sea at night. They eat ice cream!",
+        "early": "Families in Algiers walk by the sea in the evening. They eat ice cream and watch ships!",
+        "growing": "Families in Algiers love to stroll along the seaside in the evening. They eat ice cream and watch ships come into the harbor."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Algiers was founded more than a thousand years ago on the ruins of an even older Roman town called Icosium.",
+      "levels": {
+        "starter": "Algiers is very, very old. It was built on an older town!",
+        "early": "Algiers is more than a thousand years old. It was built on an even older Roman town!",
+        "growing": "Algiers was founded more than a thousand years ago. It was built on the ruins of an even older Roman town called Icosium."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Hundreds of years ago, Algiers was a famous pirate port, and ships from its harbor sailed out across the Mediterranean looking for treasure.",
+      "levels": {
+        "starter": "Long ago, Algiers had pirates! Ships went to look for treasure.",
+        "early": "Long ago, Algiers was a famous pirate port. Its ships sailed out looking for treasure!",
+        "growing": "Hundreds of years ago, Algiers was a famous pirate port. Ships from its harbor sailed across the Mediterranean looking for treasure."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Algeria was ruled by France for more than 130 years, and the streets of Algiers filled with celebration when the country became independent in 1962.",
+      "levels": {
+        "starter": "Algeria became free. People in Algiers were so happy!",
+        "early": "France ruled Algeria for more than 130 years. Then Algeria became free, and Algiers had a big party!",
+        "growing": "Algeria was ruled by France for more than 130 years. In 1962 it became independent, and the streets of Algiers filled with celebration."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In the mountains a short drive south of Algiers, playful Barbary macaque monkeys scramble among the rocks of the Chiffa Gorge.",
+      "levels": {
+        "starter": "Monkeys play on rocks near Algiers!",
+        "early": "Playful Barbary macaque monkeys live in the mountains near Algiers. They climb on the rocks!",
+        "growing": "Playful Barbary macaque monkeys live in the mountains a short drive south of Algiers. They scramble among the rocks of the Chiffa Gorge."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Fishermen bring sardines and sea bream to the fish market in Algiers every morning, and seagulls swoop over the boats hoping for scraps.",
+      "levels": {
+        "starter": "Fish come in to Algiers each day. Gulls want some!",
+        "early": "Fishermen bring fish to the market in Algiers every morning. Seagulls swoop over the boats!",
+        "growing": "Every morning, fishermen bring sardines and sea bream to the fish market in Algiers. Seagulls swoop over the boats hoping for scraps."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Algiers, and fans pack the huge stadium named after July 5, the day Algeria won its independence.",
+      "levels": {
+        "starter": "People in Algiers love soccer! Fans fill a big stadium.",
+        "early": "Soccer is the favorite sport in Algiers. Fans pack a huge stadium named after a special day!",
+        "growing": "Soccer is the favorite sport in Algiers. Fans pack the huge stadium named after July 5, the day Algeria won its independence."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Chaabi, a soulful music played on stringed instruments and drums, was born in the cafes of the Casbah in Algiers.",
+      "levels": {
+        "starter": "Chaabi is a kind of music. It began in Algiers!",
+        "early": "Chaabi is music with strings and drums. It was born in the cafes of Algiers!",
+        "growing": "Chaabi is a soulful music played on stringed instruments and drums. It was born in the cafes of the Casbah in Algiers."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "In Algiers, Yennayer, the Berber New Year in January, is celebrated with a special couscous dinner and sweets for the children.",
+      "levels": {
+        "starter": "Yennayer is a new year in January. Kids in Algiers get sweets!",
+        "early": "Yennayer is the Berber New Year in January. In Algiers, kids get sweets and families eat couscous!",
+        "growing": "In Algiers, people celebrate Yennayer, the Berber New Year, in January. There is a special couscous dinner and sweets for the children."
+      }
+    }
   ]
 }

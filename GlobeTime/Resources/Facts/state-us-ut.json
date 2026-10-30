@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "The Great Salt Lake is much saltier than the ocean. The water is so salty that swimmers float on top of it like corks!" },
-    { "topic": "geography", "text": "Utah has five national parks, called the Mighty Five: Zion, Bryce Canyon, Arches, Canyonlands, and Capitol Reef." },
-    { "topic": "geography", "text": "Four Corners is the only place in the country where four states meet. You can stand in Utah, Colorado, Arizona, and New Mexico all at once." },
-    { "topic": "geography", "text": "The Bonneville Salt Flats are a huge, perfectly flat plain of white salt. Race cars have set world speed records there." },
-    { "topic": "population", "text": "About three million people live in Utah, and most of them live in the valleys near Salt Lake City, the capital." },
-    { "topic": "language", "text": "The name Utah comes from the Ute people, and may mean people of the mountains. Many Utahns also speak a second language like Spanish or Portuguese." },
-    { "topic": "culture", "text": "Utah's nickname is the Beehive State. The beehive is a symbol of hard work and people helping each other, and it appears on the state flag." },
-    { "topic": "culture", "text": "Every winter, movie stars and filmmakers gather in the ski town of Park City for the Sundance Film Festival." },
-    { "topic": "food", "text": "A favorite Utah dish is funeral potatoes, a warm, cheesy potato casserole with a crunchy topping, often served at family gatherings." },
-    { "topic": "food", "text": "In Utah, people dip their french fries in fry sauce, a pink mix of ketchup and mayonnaise. It was invented at a burger place in Salt Lake City." },
-    { "topic": "food", "text": "Utahns eat more green Jell-O than almost anyone else. Jell-O is even the official state snack!" },
-    { "topic": "religion", "text": "Many people in Utah belong to the Church of Jesus Christ of Latter-day Saints. Temple Square in Salt Lake City is the center of their faith." },
-    { "topic": "landmarks", "text": "The Salt Lake Temple took 40 years to build. Its gray granite walls were cut from a canyon and hauled to the city by ox and wagon." },
-    { "topic": "landmarks", "text": "Delicate Arch in Arches National Park is a curve of red rock about 52 feet tall. It appears on Utah license plates." },
-    { "topic": "landmarks", "text": "Bryce Canyon is filled with thousands of tall, thin rock spires called hoodoos that glow orange and pink at sunrise." },
-    { "topic": "history", "text": "In 1847, pioneers pulling handcarts and driving wagons arrived in the Salt Lake Valley after a long journey across the plains, and they built a city there." },
-    { "topic": "history", "text": "In 1869, the first railroad across the whole country was finished at Promontory Summit in Utah. A golden spike was hammered in to celebrate." },
-    { "topic": "animals", "text": "A herd of wild bison roams Antelope Island in the Great Salt Lake, and tiny brine shrimp live by the billions in the salty water." },
-    { "topic": "science", "text": "Utah is one of the best places on Earth to find dinosaur bones. A fierce dinosaur called Utahraptor was named after the state." },
-    { "topic": "science", "text": "Near Fish Lake grows a forest of about 47,000 aspen trees that are all one living thing, connected by roots. It is called Pando, and it is enormous." },
-    { "topic": "sports", "text": "Utah's mountains get light, fluffy snow that skiers love. Salt Lake City once hosted the Winter Olympics." },
-    { "topic": "music", "text": "The Tabernacle Choir at Temple Square has about 360 singers and has performed on the radio every week since 1929." },
-    { "topic": "people", "text": "Philo Farnsworth, who was born in Utah, invented the electronic television when he was still a young man." },
-    { "topic": "holidays", "text": "On July 24, Utah celebrates Pioneer Day with parades, rodeos, and fireworks to remember the pioneers who first arrived in the Salt Lake Valley." },
-    { "topic": "fun", "text": "Goblin Valley is full of strange mushroom-shaped rocks that look like a crowd of goblins. Kids love to run and hide among them." }
+    {
+      "topic": "geography",
+      "text": "The Great Salt Lake is much saltier than the ocean. The water is so salty that swimmers float on top of it like corks!",
+      "levels": {
+        "starter": "The Great Salt Lake is very salty. You can float on top!",
+        "early": "The Great Salt Lake is much saltier than the ocean. Swimmers float on top like corks!",
+        "growing": "The Great Salt Lake is much saltier than the ocean. Its water is so salty that swimmers float on top like corks!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Utah has five national parks, called the Mighty Five: Zion, Bryce Canyon, Arches, Canyonlands, and Capitol Reef.",
+      "levels": {
+        "starter": "Utah has five big parks. They are the Mighty Five!",
+        "early": "Utah has five national parks. They are called the Mighty Five! Two are Zion and Arches.",
+        "growing": "Utah has five national parks called the Mighty Five. They are Zion, Bryce Canyon, Arches, Canyonlands, and Capitol Reef."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Four Corners is the only place in the country where four states meet. You can stand in Utah, Colorado, Arizona, and New Mexico all at once.",
+      "levels": {
+        "starter": "Four states meet at Four Corners. You can stand in all four!",
+        "early": "Only at Four Corners do four states meet. You can stand in all four at once!",
+        "growing": "Four Corners is the only place in the country where four states meet. You can stand in Utah, Colorado, Arizona, and New Mexico at once!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Bonneville Salt Flats are a huge, perfectly flat plain of white salt. Race cars have set world speed records there.",
+      "levels": {
+        "starter": "The Bonneville Salt Flats are white salt. Race cars go super fast there!",
+        "early": "The Bonneville Salt Flats are huge and flat. They are made of white salt. Race cars set speed records there!",
+        "growing": "The Bonneville Salt Flats are a huge plain of white salt. It is perfectly flat, and race cars have set world speed records there!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About three million people live in Utah, and most of them live in the valleys near Salt Lake City, the capital.",
+      "levels": {
+        "starter": "Lots of people live in Utah. Most live near Salt Lake City!",
+        "early": "About three million people live in Utah. Most live near Salt Lake City, the capital!",
+        "growing": "About three million people live in Utah. Most of them live in the valleys near Salt Lake City, the capital."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Utah comes from the Ute people, and may mean people of the mountains. Many Utahns also speak a second language like Spanish or Portuguese.",
+      "levels": {
+        "starter": "Utah is named for the Ute people. It may mean mountain people!",
+        "early": "The name Utah comes from the Ute people. It may mean people of the mountains! Some Utahns speak a second language too.",
+        "growing": "Utah gets its name from the Ute people. It may mean people of the mountains. Many Utahns also speak a second language, like Spanish or Portuguese."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Utah's nickname is the Beehive State. The beehive is a symbol of hard work and people helping each other, and it appears on the state flag.",
+      "levels": {
+        "starter": "Utah is the Beehive State. A beehive is on its flag!",
+        "early": "Utah is called the Beehive State. The beehive stands for hard work and helping each other! It is on the state flag.",
+        "growing": "Utah's nickname is the Beehive State. The beehive is a symbol of hard work and people helping each other. It appears on the state flag!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every winter, movie stars and filmmakers gather in the ski town of Park City for the Sundance Film Festival.",
+      "levels": {
+        "starter": "Movie stars visit Park City each winter. It is a ski town!",
+        "early": "Every winter, movie stars gather in Park City, Utah. They come for the Sundance Film Festival!",
+        "growing": "Every winter, movie stars and filmmakers gather in the ski town of Park City. They come for the Sundance Film Festival!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite Utah dish is funeral potatoes, a warm, cheesy potato casserole with a crunchy topping, often served at family gatherings.",
+      "levels": {
+        "starter": "Utah families love a cheesy potato dish. It is warm and crunchy!",
+        "early": "A favorite Utah dish is a warm, cheesy potato casserole. It has a crunchy topping! People call it funeral potatoes.",
+        "growing": "A favorite Utah dish is funeral potatoes. This warm, cheesy potato casserole has a crunchy topping. It is often served at family gatherings."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "In Utah, people dip their french fries in fry sauce, a pink mix of ketchup and mayonnaise. It was invented at a burger place in Salt Lake City.",
+      "levels": {
+        "starter": "In Utah, fries get pink sauce! It is ketchup and mayonnaise.",
+        "early": "In Utah, people dip fries in fry sauce. It is a pink mix of ketchup and mayonnaise!",
+        "growing": "In Utah, people dip their french fries in fry sauce. It is a pink mix of ketchup and mayonnaise. It was invented at a burger place in Salt Lake City."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Utahns eat more green Jell-O than almost anyone else. Jell-O is even the official state snack!",
+      "levels": {
+        "starter": "People in Utah love green Jell-O. It is the state snack!",
+        "early": "Utahns eat more green Jell-O than almost anyone else. Jell-O is the official state snack!",
+        "growing": "People in Utah eat more green Jell-O than almost anyone else. Jell-O is even the official state snack!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Utah belong to the Church of Jesus Christ of Latter-day Saints. Temple Square in Salt Lake City is the center of their faith.",
+      "levels": {
+        "starter": "Many people in Utah are Latter-day Saints. Their center is Temple Square!",
+        "early": "Many people in Utah are Latter-day Saints. Temple Square is the center of their faith. It is in Salt Lake City.",
+        "growing": "Many people in Utah belong to the Church of Jesus Christ of Latter-day Saints. The center of their faith is Temple Square in Salt Lake City."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Salt Lake Temple took 40 years to build. Its gray granite walls were cut from a canyon and hauled to the city by ox and wagon.",
+      "levels": {
+        "starter": "The Salt Lake Temple is gray stone. It took so long to build!",
+        "early": "The Salt Lake Temple took 40 years to build! Its gray stone walls came from a canyon. Oxen hauled them.",
+        "growing": "The Salt Lake Temple took 40 years to build. Its gray granite walls were cut from a canyon. Oxen and wagons hauled the stone to the city!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Delicate Arch in Arches National Park is a curve of red rock about 52 feet tall. It appears on Utah license plates.",
+      "levels": {
+        "starter": "Delicate Arch is a red rock arch. It is on Utah license plates!",
+        "early": "Delicate Arch is a curve of red rock. It is about 52 feet tall! You can see it on Utah license plates.",
+        "growing": "Delicate Arch is in Arches National Park. This curve of red rock is about 52 feet tall. It appears on Utah license plates!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Bryce Canyon is filled with thousands of tall, thin rock spires called hoodoos that glow orange and pink at sunrise.",
+      "levels": {
+        "starter": "Bryce Canyon has tall, thin rocks. They are called hoodoos!",
+        "early": "Bryce Canyon is full of tall, thin rocks called hoodoos. They glow orange and pink at sunrise!",
+        "growing": "Bryce Canyon is filled with thousands of tall, thin rock spires called hoodoos. They glow orange and pink at sunrise!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1847, pioneers pulling handcarts and driving wagons arrived in the Salt Lake Valley after a long journey across the plains, and they built a city there.",
+      "levels": {
+        "starter": "Long ago, pioneers came to Utah. They built a city!",
+        "early": "Pioneers pulled handcarts and drove wagons across the plains. They built a city in the Salt Lake Valley!",
+        "growing": "In 1847, pioneers pulling handcarts and driving wagons arrived in the Salt Lake Valley. They had made a long journey across the plains, and they built a city there."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1869, the first railroad across the whole country was finished at Promontory Summit in Utah. A golden spike was hammered in to celebrate.",
+      "levels": {
+        "starter": "A train track went all across America. It was finished in Utah!",
+        "early": "The first railroad across the country was finished in Utah. A golden spike was hammered in!",
+        "growing": "In 1869, the first railroad across the whole country was finished in Utah. It happened at Promontory Summit, where a golden spike was hammered in to celebrate!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "A herd of wild bison roams Antelope Island in the Great Salt Lake, and tiny brine shrimp live by the billions in the salty water.",
+      "levels": {
+        "starter": "Wild bison live on Antelope Island! Tiny shrimp live in the salty lake.",
+        "early": "Wild bison roam Antelope Island in the Great Salt Lake. Billions of tiny brine shrimp live in the water!",
+        "growing": "A herd of wild bison roams Antelope Island in the Great Salt Lake. Billions of tiny brine shrimp live in its salty water!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Utah is one of the best places on Earth to find dinosaur bones. A fierce dinosaur called Utahraptor was named after the state.",
+      "levels": {
+        "starter": "Utah has lots of dinosaur bones! Utahraptor was named for Utah.",
+        "early": "Utah is a great place to find dinosaur bones. A dinosaur called Utahraptor was named after the state!",
+        "growing": "Utah is one of the best places on Earth to find dinosaur bones. A fierce dinosaur called Utahraptor was even named after the state!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Near Fish Lake grows a forest of about 47,000 aspen trees that are all one living thing, connected by roots. It is called Pando, and it is enormous.",
+      "levels": {
+        "starter": "Pando is a big forest. All its trees are one living thing!",
+        "early": "Near Fish Lake is a forest called Pando. Its aspen trees are all one living thing! Roots connect them.",
+        "growing": "Near Fish Lake grows a forest of about 47,000 aspen trees. They are all one living thing, connected by roots. It is called Pando, and it is enormous!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Utah's mountains get light, fluffy snow that skiers love. Salt Lake City once hosted the Winter Olympics.",
+      "levels": {
+        "starter": "Utah has light, fluffy snow. Skiers love it!",
+        "early": "Skiers love the light, fluffy snow in Utah's mountains. The Winter Olympics were once held in Salt Lake City!",
+        "growing": "The mountains of Utah get light, fluffy snow, and skiers love it. Salt Lake City even hosted the Winter Olympics once!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The Tabernacle Choir at Temple Square has about 360 singers and has performed on the radio every week since 1929.",
+      "levels": {
+        "starter": "A big choir sings at Temple Square. You can hear it on the radio!",
+        "early": "The Tabernacle Choir has about 360 singers. It has been on the radio every week since 1929!",
+        "growing": "The Tabernacle Choir at Temple Square has about 360 singers. It has performed on the radio every single week since 1929!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Philo Farnsworth, who was born in Utah, invented the electronic television when he was still a young man.",
+      "levels": {
+        "starter": "Philo was born in Utah. He made the electronic TV. He was young!",
+        "early": "Philo Farnsworth was born in Utah. He invented the electronic television as a young man!",
+        "growing": "Philo Farnsworth was born in Utah. He invented the electronic television when he was still a young man!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On July 24, Utah celebrates Pioneer Day with parades, rodeos, and fireworks to remember the pioneers who first arrived in the Salt Lake Valley.",
+      "levels": {
+        "starter": "Utah has Pioneer Day in July. There are parades and fireworks!",
+        "early": "On July 24, Utah celebrates Pioneer Day. There are parades, rodeos, and fireworks! It honors the first pioneers.",
+        "growing": "On July 24, Utah celebrates Pioneer Day with parades, rodeos, and fireworks. It remembers the pioneers who first arrived in the Salt Lake Valley."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Goblin Valley is full of strange mushroom-shaped rocks that look like a crowd of goblins. Kids love to run and hide among them.",
+      "levels": {
+        "starter": "Goblin Valley has funny rocks. They look like goblins! Kids love to hide there.",
+        "early": "Goblin Valley is full of rocks shaped like mushrooms. They look like a crowd of goblins! Kids love to hide among them.",
+        "growing": "In Goblin Valley, strange mushroom-shaped rocks look like a crowd of goblins. Kids love to run and hide among them!"
+      }
+    }
   ]
 }

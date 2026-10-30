@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-lva",
   "facts": [
-    { "topic": "geography", "text": "Riga sits on the wide Daugava River in Latvia, close to where the river empties into the Gulf of Riga, a part of the Baltic Sea." },
-    { "topic": "geography", "text": "Riga is the biggest city in the three Baltic countries of Estonia, Latvia, and Lithuania." },
-    { "topic": "geography", "text": "A short train ride from Riga takes you to Jurmala, a seaside town with miles of soft white sand and pine trees along the beach." },
-    { "topic": "population", "text": "About 600,000 people live in Riga, which means roughly one out of every three people in Latvia lives in the capital." },
-    { "topic": "landmarks", "text": "Riga has about 800 buildings decorated in a fancy style called Art Nouveau, with carved faces, flowers, and mythical creatures on their walls, more than any other city." },
-    { "topic": "landmarks", "text": "Saint Peter's Church in Riga has a spire about 400 feet tall topped with a golden rooster, and an elevator takes you up for a view over the old town." },
-    { "topic": "landmarks", "text": "The Freedom Monument in Riga is a tall column with a woman on top holding three golden stars, one for each region of Latvia." },
-    { "topic": "landmarks", "text": "Riga's Central Market is held inside five enormous old hangars that were built to hold zeppelin airships, and it is one of the biggest markets in Europe." },
-    { "topic": "landmarks", "text": "The Three Brothers are three old houses standing side by side in Riga, and the oldest one was built more than 500 years ago." },
-    { "topic": "landmarks", "text": "The Riga Radio and Television Tower is about 1,200 feet tall, which makes it the tallest tower in the Baltic countries." },
-    { "topic": "culture", "text": "Every five years, Riga holds a Song and Dance Festival where tens of thousands of singers in folk costumes join in one gigantic choir." },
-    { "topic": "culture", "text": "Latvians are known as the singing nation, and markets in Riga sell knitted mittens covered in colorful patterns that each have a special meaning." },
-    { "topic": "food", "text": "Dark rye bread is a Riga favorite, a little sweet and a little sour, and it is eaten with butter at nearly every meal." },
-    { "topic": "food", "text": "Riga is famous for sprats, tiny smoked fish packed in flat tins, which people eat on bread with a slice of egg." },
-    { "topic": "food", "text": "A traditional dish in Riga is grey peas cooked with bits of bacon and onion, a hearty meal that families especially enjoy at Christmastime." },
-    { "topic": "language", "text": "People in Riga speak Latvian, one of only two Baltic languages left in the world, and the word for hello is sveiki." },
-    { "topic": "religion", "text": "Riga has Lutheran, Roman Catholic, and Orthodox Christian churches, and the golden domes of its Orthodox cathedral shine above a city park." },
-    { "topic": "history", "text": "Riga was founded more than 800 years ago by a German bishop, and it grew rich as a trading port where ships brought goods from all over the Baltic Sea." },
-    { "topic": "history", "text": "Riga says it had one of the very first decorated Christmas trees in the world, more than 500 years ago, and a marker in its main square shows the spot." },
-    { "topic": "animals", "text": "Riga Zoo, in a forest park at the edge of the city, is more than a hundred years old and is one of the oldest zoos in northern Europe." },
-    { "topic": "sports", "text": "Ice hockey is the most loved sport in Riga, and the whole city cheers when the Latvian team plays in a big arena by the river." },
-    { "topic": "music", "text": "Riga Cathedral has one of the largest pipe organs in the world, with more than 6,000 pipes, and when it was built it was the biggest organ anywhere." },
-    { "topic": "people", "text": "Mikhail Baryshnikov, one of the most famous ballet dancers who ever lived, was born in Riga." },
-    { "topic": "government", "text": "Riga is the capital of Latvia, and the country's president works in Riga Castle, an old fortress standing right on the riverbank." },
-    { "topic": "fun", "text": "The Cat House in Riga has black cat statues perched on its roof with their backs arched, and legend says a grumpy owner once pointed them at his rivals." }
+    {
+      "topic": "geography",
+      "text": "Riga sits on the wide Daugava River in Latvia, close to where the river empties into the Gulf of Riga, a part of the Baltic Sea.",
+      "levels": {
+        "starter": "Riga is in Latvia. It sits by a wide river!",
+        "early": "Riga sits on the wide Daugava River in Latvia. The river empties into the Gulf of Riga close by.",
+        "growing": "Riga sits on the wide Daugava River in Latvia. Nearby, the river empties into the Gulf of Riga, part of the Baltic Sea."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Riga is the biggest city in the three Baltic countries of Estonia, Latvia, and Lithuania.",
+      "levels": {
+        "starter": "Riga is in Latvia. No Baltic country has a bigger city!",
+        "early": "Riga is the biggest city in the three Baltic countries. They are Estonia, Latvia, and Lithuania!",
+        "growing": "There are three Baltic countries: Estonia, Latvia, and Lithuania. Riga, in Latvia, is the biggest city in all three!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "A short train ride from Riga takes you to Jurmala, a seaside town with miles of soft white sand and pine trees along the beach.",
+      "levels": {
+        "starter": "Trains from Riga go to the beach! The sand is soft and white.",
+        "early": "A short train ride from Riga takes you to Jurmala. It has miles of soft white sand! Pine trees line the beach.",
+        "growing": "A short train ride from Riga takes you to Jurmala, a seaside town. Its beach has miles of soft white sand and pine trees!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 600,000 people live in Riga, which means roughly one out of every three people in Latvia lives in the capital.",
+      "levels": {
+        "starter": "Lots of people live in Riga! About one in three Latvians live there.",
+        "early": "About 600,000 people live in Riga. That is about one in three people in Latvia!",
+        "growing": "About 600,000 people live in Riga. That means roughly one out of every three people in Latvia lives in the capital!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Riga has about 800 buildings decorated in a fancy style called Art Nouveau, with carved faces, flowers, and mythical creatures on their walls, more than any other city.",
+      "levels": {
+        "starter": "Riga has lots of fancy buildings! They have carved faces.",
+        "early": "Riga has about 800 fancy Art Nouveau buildings! No other city has more. Their walls have carved faces and flowers.",
+        "growing": "Riga has about 800 buildings in a fancy style called Art Nouveau. That is more than any other city! Their walls show carved faces, flowers, and mythical creatures."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Saint Peter's Church in Riga has a spire about 400 feet tall topped with a golden rooster, and an elevator takes you up for a view over the old town.",
+      "levels": {
+        "starter": "Saint Peter's Church is very tall. A gold rooster sits on top!",
+        "early": "Saint Peter's Church has a very tall spire. A golden rooster sits on top! An elevator takes you up to see Riga.",
+        "growing": "Saint Peter's Church in Riga has a spire about 400 feet tall. A golden rooster stands on top! An elevator takes you up for a view over the old town."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Freedom Monument in Riga is a tall column with a woman on top holding three golden stars, one for each region of Latvia.",
+      "levels": {
+        "starter": "The Freedom Monument is very tall. A woman on top holds three stars!",
+        "early": "Riga's Freedom Monument is a tall column. A woman on top holds three golden stars. Each is for a region of Latvia!",
+        "growing": "The Freedom Monument in Riga is a tall column with a woman on top. She holds three golden stars, one for each region of Latvia!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Riga's Central Market is held inside five enormous old hangars that were built to hold zeppelin airships, and it is one of the biggest markets in Europe.",
+      "levels": {
+        "starter": "Riga's market fills old airship hangars! It is a very big market.",
+        "early": "Riga's Central Market is inside five huge old hangars. They were built for zeppelin airships! It is one of Europe's biggest markets.",
+        "growing": "Riga's Central Market fills five enormous old hangars built for zeppelin airships. It is one of the biggest markets in Europe!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Three Brothers are three old houses standing side by side in Riga, and the oldest one was built more than 500 years ago.",
+      "levels": {
+        "starter": "The Three Brothers are three old houses! One is so very old.",
+        "early": "The Three Brothers are three old houses in Riga. They stand side by side! The oldest is over 500 years old.",
+        "growing": "The Three Brothers are three old houses standing side by side in Riga. The oldest one was built more than 500 years ago!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Riga Radio and Television Tower is about 1,200 feet tall, which makes it the tallest tower in the Baltic countries.",
+      "levels": {
+        "starter": "Riga has a very tall TV tower! No Baltic country has a taller tower.",
+        "early": "Riga's TV tower is about 1,200 feet tall! It is the tallest tower in the Baltic countries.",
+        "growing": "The Riga Radio and Television Tower is about 1,200 feet tall. That makes it the tallest tower in the Baltic countries!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every five years, Riga holds a Song and Dance Festival where tens of thousands of singers in folk costumes join in one gigantic choir.",
+      "levels": {
+        "starter": "Riga has a huge song festival! Lots of singers sing as one.",
+        "early": "Every five years, Riga holds a Song and Dance Festival. Tens of thousands of singers make one giant choir!",
+        "growing": "Every five years, Riga holds a Song and Dance Festival. Tens of thousands of singers in folk costumes join together in one gigantic choir!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Latvians are known as the singing nation, and markets in Riga sell knitted mittens covered in colorful patterns that each have a special meaning.",
+      "levels": {
+        "starter": "Latvians love to sing! Markets in Riga sell bright mittens.",
+        "early": "Latvians are known as the singing nation. Markets in Riga sell knitted mittens. Each colorful pattern has a special meaning!",
+        "growing": "Latvians are known as the singing nation. Markets in Riga sell knitted mittens with colorful patterns. Each pattern has a special meaning!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Dark rye bread is a Riga favorite, a little sweet and a little sour, and it is eaten with butter at nearly every meal.",
+      "levels": {
+        "starter": "People in Riga love dark bread! It is a bit sweet and sour.",
+        "early": "Dark rye bread is a Riga favorite. It tastes sweet and sour! People eat it with butter at nearly every meal.",
+        "growing": "Dark rye bread is a Riga favorite. It tastes a little sweet and a little sour. People eat it with butter at nearly every meal!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Riga is famous for sprats, tiny smoked fish packed in flat tins, which people eat on bread with a slice of egg.",
+      "levels": {
+        "starter": "Riga is famous for tiny fish! People eat them on bread.",
+        "early": "Riga is famous for sprats. They are tiny smoked fish in flat tins. People eat them on bread with egg!",
+        "growing": "Riga is famous for sprats, tiny smoked fish packed in flat tins. People eat them on bread with a slice of egg!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A traditional dish in Riga is grey peas cooked with bits of bacon and onion, a hearty meal that families especially enjoy at Christmastime.",
+      "levels": {
+        "starter": "People in Riga eat grey peas! Families love them at Christmas.",
+        "early": "A Riga dish is grey peas with bacon and onion. Families love it most at Christmas!",
+        "growing": "A traditional dish in Riga is grey peas cooked with bits of bacon and onion. Families especially enjoy this hearty meal at Christmastime."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Riga speak Latvian, one of only two Baltic languages left in the world, and the word for hello is sveiki.",
+      "levels": {
+        "starter": "People in Riga speak Latvian. Say sveiki to say hello!",
+        "early": "People in Riga speak Latvian. It is one of only two Baltic languages left! Hello is sveiki.",
+        "growing": "People in Riga speak Latvian, one of only two Baltic languages left in the world. To say hello, you say sveiki!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Riga has Lutheran, Roman Catholic, and Orthodox Christian churches, and the golden domes of its Orthodox cathedral shine above a city park.",
+      "levels": {
+        "starter": "Riga has three kinds of churches. One has gold domes!",
+        "early": "Riga has Lutheran, Catholic, and Orthodox churches. The Orthodox cathedral has golden domes. They shine above a park!",
+        "growing": "Riga has Lutheran, Roman Catholic, and Orthodox Christian churches. The golden domes of its Orthodox cathedral shine above a city park!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Riga was founded more than 800 years ago by a German bishop, and it grew rich as a trading port where ships brought goods from all over the Baltic Sea.",
+      "levels": {
+        "starter": "Riga is a very old city! Ships came to trade there.",
+        "early": "Riga was founded more than 800 years ago. A German bishop started it. It grew rich from ships and trade!",
+        "growing": "A German bishop founded Riga more than 800 years ago. It grew rich as a trading port. Ships brought goods there from all over the Baltic Sea!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Riga says it had one of the very first decorated Christmas trees in the world, more than 500 years ago, and a marker in its main square shows the spot.",
+      "levels": {
+        "starter": "Riga claims an early Christmas tree! A marker shows the spot.",
+        "early": "Riga says it had one of the first Christmas trees! That was over 500 years ago. A marker shows the spot.",
+        "growing": "Riga says it had one of the very first decorated Christmas trees in the world. That was more than 500 years ago. A marker in its main square shows the spot!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Riga Zoo, in a forest park at the edge of the city, is more than a hundred years old and is one of the oldest zoos in northern Europe.",
+      "levels": {
+        "starter": "Riga Zoo is in a forest park. It is very old!",
+        "early": "Riga Zoo is in a forest park. It is at the city's edge. It is over 100 years old!",
+        "growing": "Riga Zoo sits in a forest park at the edge of the city. It is over 100 years old. That makes it one of the oldest zoos in northern Europe!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Ice hockey is the most loved sport in Riga, and the whole city cheers when the Latvian team plays in a big arena by the river.",
+      "levels": {
+        "starter": "People in Riga love ice hockey! The whole city cheers.",
+        "early": "Ice hockey is the most loved sport in Riga. The whole city cheers for Latvia's team!",
+        "growing": "Ice hockey is the most loved sport in Riga. The whole city cheers when Latvia plays in a big arena by the river!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Riga Cathedral has one of the largest pipe organs in the world, with more than 6,000 pipes, and when it was built it was the biggest organ anywhere.",
+      "levels": {
+        "starter": "Riga Cathedral has a huge organ! It has lots and lots of pipes.",
+        "early": "Riga Cathedral has one of the world's biggest pipe organs. It has more than 6,000 pipes! When built, it was the biggest.",
+        "growing": "Riga Cathedral has one of the largest pipe organs in the world. It has more than 6,000 pipes. When it was built, it was the biggest organ anywhere!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Mikhail Baryshnikov, one of the most famous ballet dancers who ever lived, was born in Riga.",
+      "levels": {
+        "starter": "Mikhail Baryshnikov was born in Riga. He is a famous ballet dancer!",
+        "early": "Mikhail Baryshnikov was born in Riga. He is one of the most famous ballet dancers ever!",
+        "growing": "Mikhail Baryshnikov was born in Riga. He became one of the most famous ballet dancers who ever lived!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Riga is the capital of Latvia, and the country's president works in Riga Castle, an old fortress standing right on the riverbank.",
+      "levels": {
+        "starter": "Riga is the capital of Latvia. The president works in a castle!",
+        "early": "Riga is the capital of Latvia. The president works in Riga Castle. It is an old fort by the river!",
+        "growing": "Riga is the capital of Latvia. The country's president works in Riga Castle, an old fortress standing right on the riverbank."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The Cat House in Riga has black cat statues perched on its roof with their backs arched, and legend says a grumpy owner once pointed them at his rivals.",
+      "levels": {
+        "starter": "The Cat House has cat statues. They are black with arched backs!",
+        "early": "Black cat statues sit on the Cat House roof. Their backs are arched! Legend says a grumpy owner aimed them at rivals.",
+        "growing": "Black cat statues with arched backs are perched on the roof of Riga's Cat House. Legend says a grumpy owner once pointed them at his rivals!"
+      }
+    }
   ]
 }

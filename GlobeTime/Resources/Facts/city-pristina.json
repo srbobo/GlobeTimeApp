@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-kos",
   "facts": [
-    { "topic": "government", "text": "Pristina is the capital and biggest city of Kosovo, a small country in southeastern Europe. Kosovo's parliament and president's office are here." },
-    { "topic": "population", "text": "About 200,000 people live in Pristina. Kosovo has one of the youngest populations in Europe, so the city is full of children, students, and young families." },
-    { "topic": "geography", "text": "Pristina sits on a wide plain surrounded by hills, about 2,000 feet above sea level. Kosovo has no coastline, so the city is a long drive from any beach." },
-    { "topic": "geography", "text": "Winters in Pristina are cold and snowy, and summers are hot and dry. On the city's eastern edge rise the green hills of Germia Park, a favorite spot for hiking and picnics." },
-    { "topic": "language", "text": "Most people in Pristina speak Albanian. To say good day, you say miredita, and thank you is faleminderit, which is fun to say fast." },
-    { "topic": "language", "text": "Albanian and Serbian are both official languages in Kosovo, and many young people in Pristina also speak English, which they learn in school and from movies." },
-    { "topic": "landmarks", "text": "In the middle of Pristina, giant letters spell out the word NEWBORN. Every year, the letters are repainted with a brand-new design, and people write messages all over them." },
-    { "topic": "landmarks", "text": "The National Library of Kosovo in Pristina is one of the strangest-looking buildings in the world. It has 99 domes and is wrapped in a metal net like a giant fishing net." },
-    { "topic": "landmarks", "text": "An old stone clock tower rises above Pristina's old bazaar. It has told the time for the city's shoppers for more than 150 years." },
-    { "topic": "landmarks", "text": "Pristina's Mother Teresa Boulevard is a long street for walkers only. Families stroll it every evening, stopping for ice cream, coffee, and chats with friends." },
-    { "topic": "religion", "text": "Most people in Pristina are Muslims, and the city also has Catholic and Orthodox Christians. The Imperial Mosque downtown was built more than 550 years ago." },
-    { "topic": "religion", "text": "Near Pristina stands Gracanica, an Orthodox monastery built about 700 years ago. Its walls are covered with colorful paintings of saints and angels." },
-    { "topic": "history", "text": "The Ottoman Empire ruled Pristina for about 500 years, leaving behind mosques, stone bathhouses, and the old bazaar where people still shop." },
-    { "topic": "history", "text": "Just outside Pristina are the ruins of Ulpiana, a city built by the ancient Romans. You can walk among its old stone walls and mosaic floors." },
-    { "topic": "food", "text": "The most famous dish in Pristina is flija, a pancake stacked in dozens of thin layers. It is cooked outdoors under a metal lid covered in hot coals, and it takes hours to make." },
-    { "topic": "food", "text": "Pristina loves burek, a flaky pastry filled with cheese, meat, or spinach. Many families buy a warm slice for breakfast on the way to school or work." },
-    { "topic": "food", "text": "Grown-ups in Pristina say the city makes the best macchiato coffee in the world. Kids enjoy ajvar, a sweet red pepper spread, on fresh bread." },
-    { "topic": "culture", "text": "Albanians are known for warm hospitality. In Pristina, a guest is always offered something to eat or drink, and saying no is very hard!" },
-    { "topic": "culture", "text": "Pristina is one of the most America-loving cities in the world. There is a statue of President Bill Clinton on a boulevard named after him, and American flags fly in many places." },
-    { "topic": "people", "text": "Pop singer Rita Ora was born in Pristina, and the family of singer Dua Lipa comes from here, too. Both stars have come back to perform concerts for cheering crowds." },
-    { "topic": "animals", "text": "Near Pristina is a bear sanctuary where rescued brown bears live in big forest enclosures, splashing in pools and snoozing in the shade." },
-    { "topic": "sports", "text": "Soccer and basketball are the favorite sports in Pristina. Kosovo's athletes have also become famous for judo, and many kids take judo classes in the city." },
-    { "topic": "fun", "text": "Kosovo uses the euro as its money, the same coins and bills used in France, Germany, and Italy, even though Kosovo is not part of the European Union." },
-    { "topic": "holidays", "text": "On Independence Day in February, people in Pristina gather around the NEWBORN letters with flags, music, and fireworks to celebrate their young country." },
-    { "topic": "music", "text": "Summer in Pristina means music festivals in the parks, where thousands of young people gather to dance to pop, rock, and traditional Albanian songs." }
+    {
+      "topic": "government",
+      "text": "Pristina is the capital and biggest city of Kosovo, a small country in southeastern Europe. Kosovo's parliament and president's office are here.",
+      "levels": {
+        "starter": "Pristina is the capital of Kosovo! It is the biggest city there.",
+        "early": "Pristina is the capital and biggest city of Kosovo. Kosovo's president and parliament work there.",
+        "growing": "Pristina is the capital and biggest city of Kosovo, a small country in southeastern Europe. Kosovo's parliament and the president's office are both in Pristina."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 200,000 people live in Pristina. Kosovo has one of the youngest populations in Europe, so the city is full of children, students, and young families.",
+      "levels": {
+        "starter": "Lots of kids live in Pristina! It is full of young people.",
+        "early": "About 200,000 people live in Pristina. Kosovo has one of Europe's youngest populations! The city is full of kids.",
+        "growing": "About 200,000 people live in Pristina. Kosovo has one of the youngest populations in Europe. So the city is full of children, students, and young families!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Pristina sits on a wide plain surrounded by hills, about 2,000 feet above sea level. Kosovo has no coastline, so the city is a long drive from any beach.",
+      "levels": {
+        "starter": "Pristina is far from any beach! Kosovo has no coast.",
+        "early": "Pristina sits on a wide plain with hills around it. Kosovo has no coast, so beaches are far away!",
+        "growing": "Pristina sits on a wide plain surrounded by hills, about 2,000 feet above sea level. Kosovo has no coastline, so any beach is a long drive away!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Winters in Pristina are cold and snowy, and summers are hot and dry. On the city's eastern edge rise the green hills of Germia Park, a favorite spot for hiking and picnics.",
+      "levels": {
+        "starter": "Pristina has snowy winters and hot summers! Germia Park is great for picnics.",
+        "early": "Winters in Pristina are cold and snowy. Summers are hot and dry! Germia Park has green hills for hiking.",
+        "growing": "Pristina has cold, snowy winters and hot, dry summers. On the city's eastern edge rise the green hills of Germia Park. It is a favorite spot for hiking and picnics!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most people in Pristina speak Albanian. To say good day, you say miredita, and thank you is faleminderit, which is fun to say fast.",
+      "levels": {
+        "starter": "Most people in Pristina speak Albanian. To say good day, say miredita!",
+        "early": "Most people in Pristina speak Albanian. Good day is miredita, and thank you is faleminderit!",
+        "growing": "Most people in Pristina speak Albanian. To say good day, you say miredita. Thank you is faleminderit, which is fun to say fast!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Albanian and Serbian are both official languages in Kosovo, and many young people in Pristina also speak English, which they learn in school and from movies.",
+      "levels": {
+        "starter": "Many young people in Pristina speak English! They learn it at school.",
+        "early": "Albanian and Serbian are both official languages in Kosovo. Many young people in Pristina speak English too!",
+        "growing": "Albanian and Serbian are both official languages in Kosovo. Many young people in Pristina also speak English. They learn it in school and from movies!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the middle of Pristina, giant letters spell out the word NEWBORN. Every year, the letters are repainted with a brand-new design, and people write messages all over them.",
+      "levels": {
+        "starter": "Big letters in Pristina spell NEWBORN! They get new paint each year.",
+        "early": "Giant letters in Pristina spell NEWBORN. Each year, they are repainted with a new design!",
+        "growing": "In the middle of Pristina, giant letters spell out the word NEWBORN. Every year, they get a brand-new design, and people write messages all over them!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The National Library of Kosovo in Pristina is one of the strangest-looking buildings in the world. It has 99 domes and is wrapped in a metal net like a giant fishing net.",
+      "levels": {
+        "starter": "Pristina's library has lots of domes! A metal net wraps it.",
+        "early": "Kosovo's National Library in Pristina has 99 domes! It is one of the world's strangest-looking buildings.",
+        "growing": "Kosovo's National Library, in Pristina, is one of the world's strangest-looking buildings. It has 99 domes. A metal net wraps around it like a giant fishing net!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "An old stone clock tower rises above Pristina's old bazaar. It has told the time for the city's shoppers for more than 150 years.",
+      "levels": {
+        "starter": "Pristina has an old stone clock tower! It stands over the bazaar.",
+        "early": "An old stone clock tower rises above Pristina's bazaar. It has told the time for over 150 years!",
+        "growing": "An old stone clock tower rises above Pristina's old bazaar. For more than 150 years, it has told the time for the city's shoppers!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Pristina's Mother Teresa Boulevard is a long street for walkers only. Families stroll it every evening, stopping for ice cream, coffee, and chats with friends.",
+      "levels": {
+        "starter": "Pristina has a street just for walkers! Families get ice cream there.",
+        "early": "Mother Teresa Boulevard in Pristina is just for walkers. Families stroll there every evening for ice cream!",
+        "growing": "Pristina's Mother Teresa Boulevard is a long street for walkers only. Every evening, families stroll it, stopping for ice cream, coffee, and chats with friends!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Pristina are Muslims, and the city also has Catholic and Orthodox Christians. The Imperial Mosque downtown was built more than 550 years ago.",
+      "levels": {
+        "starter": "Most people in Pristina are Muslims. A mosque there is very old!",
+        "early": "Most people in Pristina are Muslims. There are Catholic and Orthodox Christians too. The Imperial Mosque is over 550 years old!",
+        "growing": "Most people in Pristina are Muslims. The city is also home to Catholic and Orthodox Christians. Its Imperial Mosque, downtown, is more than 550 years old."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Near Pristina stands Gracanica, an Orthodox monastery built about 700 years ago. Its walls are covered with colorful paintings of saints and angels.",
+      "levels": {
+        "starter": "Gracanica is an old monastery near Pristina. Its walls show angels!",
+        "early": "Gracanica is a monastery near Pristina. It was built about 700 years ago. Its walls have paintings of angels!",
+        "growing": "Near Pristina stands Gracanica, an Orthodox monastery about 700 years old. Its walls are covered with colorful paintings of saints and angels!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The Ottoman Empire ruled Pristina for about 500 years, leaving behind mosques, stone bathhouses, and the old bazaar where people still shop.",
+      "levels": {
+        "starter": "Long ago, Pristina had Ottoman rulers. They left mosques and a bazaar!",
+        "early": "The Ottoman Empire ruled Pristina for about 500 years. It left behind mosques and the old bazaar!",
+        "growing": "For about 500 years, the Ottoman Empire ruled Pristina. It left behind mosques, stone bathhouses, and the old bazaar, where people still shop!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Just outside Pristina are the ruins of Ulpiana, a city built by the ancient Romans. You can walk among its old stone walls and mosaic floors.",
+      "levels": {
+        "starter": "A Roman city's ruins are near Pristina! You can walk by its old walls.",
+        "early": "Just outside Pristina are the ruins of Ulpiana. The ancient Romans built this city! You can walk among its walls.",
+        "growing": "Just outside Pristina are the ruins of Ulpiana, a city built by the ancient Romans. Visitors can wander past its old stone walls and mosaic floors!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The most famous dish in Pristina is flija, a pancake stacked in dozens of thin layers. It is cooked outdoors under a metal lid covered in hot coals, and it takes hours to make.",
+      "levels": {
+        "starter": "Pristina's flija has lots of thin layers! It takes hours to make.",
+        "early": "Flija is the most famous dish in Pristina. It is a pancake with dozens of thin layers! It takes hours to make.",
+        "growing": "Pristina's most famous dish is flija, a pancake stacked in dozens of thin layers. It cooks outdoors under a metal lid covered in hot coals. It takes hours to make!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Pristina loves burek, a flaky pastry filled with cheese, meat, or spinach. Many families buy a warm slice for breakfast on the way to school or work.",
+      "levels": {
+        "starter": "Pristina loves burek! It is a flaky pastry with cheese.",
+        "early": "Burek is a flaky pastry filled with cheese or meat. Pristina loves it! Many families buy it for breakfast.",
+        "growing": "Pristina loves burek, a flaky pastry filled with cheese, meat, or spinach. Many families buy a warm slice for breakfast on the way to school or work!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Grown-ups in Pristina say the city makes the best macchiato coffee in the world. Kids enjoy ajvar, a sweet red pepper spread, on fresh bread.",
+      "levels": {
+        "starter": "Grown-ups say Pristina's coffee is the best! Kids like red pepper spread on bread.",
+        "early": "Grown-ups say Pristina's macchiato is the world's best! Kids enjoy ajvar, a sweet red pepper spread.",
+        "growing": "Grown-ups in Pristina say their city makes the best macchiato coffee in the world. Kids enjoy ajvar, a sweet red pepper spread, on fresh bread!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Albanians are known for warm hospitality. In Pristina, a guest is always offered something to eat or drink, and saying no is very hard!",
+      "levels": {
+        "starter": "Pristina guests always get food or drink! Saying no is hard.",
+        "early": "Albanians are known for warm welcomes. In Pristina, a guest is always offered food or drink! Saying no is very hard!",
+        "growing": "Albanians are known for their warm hospitality. In Pristina, a guest is always offered something to eat or drink. Saying no is very hard!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Pristina is one of the most America-loving cities in the world. There is a statue of President Bill Clinton on a boulevard named after him, and American flags fly in many places.",
+      "levels": {
+        "starter": "Pristina loves America! It has a statue of Bill Clinton.",
+        "early": "Pristina is one of the world's most America-loving cities! It has a statue of President Bill Clinton.",
+        "growing": "Pristina is one of the most America-loving cities in the world. A statue of President Bill Clinton stands on a boulevard named after him. American flags fly in many places!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Pop singer Rita Ora was born in Pristina, and the family of singer Dua Lipa comes from here, too. Both stars have come back to perform concerts for cheering crowds.",
+      "levels": {
+        "starter": "Rita Ora was born in Pristina! She is a pop singer.",
+        "early": "Pop singer Rita Ora was born in Pristina. Dua Lipa's family comes from there too!",
+        "growing": "Pop star Rita Ora was born in Pristina. The family of singer Dua Lipa comes from there too. Both have come back to give concerts for cheering crowds!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Near Pristina is a bear sanctuary where rescued brown bears live in big forest enclosures, splashing in pools and snoozing in the shade.",
+      "levels": {
+        "starter": "Near Pristina, bears have a safe home! They splash and nap.",
+        "early": "Near Pristina is a home for rescued brown bears. They splash in pools and nap in the shade!",
+        "growing": "Near Pristina is a bear sanctuary for rescued brown bears. They live in big forest enclosures, splashing in pools and snoozing in the shade!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer and basketball are the favorite sports in Pristina. Kosovo's athletes have also become famous for judo, and many kids take judo classes in the city.",
+      "levels": {
+        "starter": "Kids in Pristina love soccer! Many take judo classes too.",
+        "early": "Soccer and basketball are the top sports in Pristina. Many kids take judo classes too!",
+        "growing": "Soccer and basketball are the favorite sports in Pristina. Kosovo's athletes are also famous for judo, and many kids take judo classes!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Kosovo uses the euro as its money, the same coins and bills used in France, Germany, and Italy, even though Kosovo is not part of the European Union.",
+      "levels": {
+        "starter": "Kosovo uses the euro! France uses it too.",
+        "early": "Kosovo uses the euro as its money. That is the same money used in France and Italy!",
+        "growing": "Kosovo uses the euro, the same coins and bills used in France, Germany, and Italy. But Kosovo is not part of the European Union!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Independence Day in February, people in Pristina gather around the NEWBORN letters with flags, music, and fireworks to celebrate their young country.",
+      "levels": {
+        "starter": "Pristina has a big party in February! People wave flags by NEWBORN.",
+        "early": "In February, Pristina celebrates Independence Day! People gather at the NEWBORN letters with flags. There are fireworks too!",
+        "growing": "On Independence Day in February, people in Pristina gather around the NEWBORN letters. They celebrate their young country with flags, music, and fireworks!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Summer in Pristina means music festivals in the parks, where thousands of young people gather to dance to pop, rock, and traditional Albanian songs.",
+      "levels": {
+        "starter": "Summer in Pristina means music in parks! Young people dance and dance.",
+        "early": "Summer in Pristina means music festivals in the parks. Thousands of young people dance to pop and rock!",
+        "growing": "In summer, Pristina holds music festivals in its parks. Thousands of young people gather to dance to pop, rock, and traditional Albanian songs!"
+      }
+    }
   ]
 }

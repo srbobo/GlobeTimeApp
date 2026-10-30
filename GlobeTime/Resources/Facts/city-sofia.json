@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-bgr",
   "facts": [
-    { "topic": "geography", "text": "Sofia sits in a wide valley at the foot of Vitosha Mountain, and from almost any street you can look up and see the mountain's peaks, often white with snow in winter." },
-    { "topic": "geography", "text": "The city is about 1,800 feet (550 meters) above sea level, which makes Sofia one of the highest capital cities in all of Europe." },
-    { "topic": "landmarks", "text": "The Alexander Nevsky Cathedral is one of the biggest Eastern Orthodox churches in the world, and its golden domes shine so brightly you can spot them from far away." },
-    { "topic": "landmarks", "text": "The little red-brick Saint George Rotunda is the oldest building in Sofia, built by the Romans about 1,700 years ago, and it still stands tucked between modern buildings." },
-    { "topic": "landmarks", "text": "Lions' Bridge in Sofia is guarded by four big bronze lions, because the lion is the proud symbol of Bulgaria." },
-    { "topic": "population", "text": "More than 1 million people live in Sofia, far more than in any other city in Bulgaria." },
-    { "topic": "language", "text": "People in Sofia speak Bulgarian, which is written in the Cyrillic alphabet, so the street signs look quite different from English letters." },
-    { "topic": "language", "text": "The Cyrillic alphabet was spread by followers of two brothers, Saints Cyril and Methodius, and Sofia's big national library is named after them, with their statue standing out front." },
-    { "topic": "culture", "text": "Sofia's name comes from the old Church of Saint Sofia in the city center, and the word Sofia means wisdom in Greek." },
-    { "topic": "culture", "text": "The streets in the very heart of Sofia are paved with yellow bricks, so walking downtown feels a little like following the yellow brick road." },
-    { "topic": "food", "text": "A favorite food in Sofia is banitsa, a flaky pastry filled with eggs and soft white cheese, often eaten warm for breakfast." },
-    { "topic": "food", "text": "Shopska salad was named after the Shopi people who live around Sofia, and its red tomatoes, green cucumbers and white cheese match the colors of Bulgaria's flag." },
-    { "topic": "food", "text": "On hot summer days, people in Sofia cool off with tarator, a chilled soup made from yogurt, cucumber, garlic and dill." },
-    { "topic": "religion", "text": "Most people in Sofia are Orthodox Christians, and the city is full of churches with rounded domes and glowing icons painted with gold." },
-    { "topic": "religion", "text": "In one small area of downtown Sofia, an Orthodox church, a mosque, a synagogue and a Catholic cathedral stand just a short walk from each other, so people call it the Square of Tolerance." },
-    { "topic": "history", "text": "Sofia is one of the oldest cities in Europe, and thousands of years ago it was a town called Serdica, which the Roman emperor Constantine loved to visit." },
-    { "topic": "history", "text": "When workers dug a subway under Sofia, they uncovered ancient Roman streets and houses, and now you can walk through the old ruins right beneath the modern city." },
-    { "topic": "science", "text": "Warm mineral water bubbles up from deep underground in Sofia, and people line up at public fountains to fill bottles with the free, naturally hot water." },
-    { "topic": "animals", "text": "On Vitosha Mountain, just above Sofia's streets, deer and wild boar roam the forests, and on a quiet hike you might hear woodpeckers tapping on the trees." },
-    { "topic": "sports", "text": "Soccer fans in Sofia cheer for two famous rival teams, Levski and CSKA, and the whole city buzzes with excitement when they play each other." },
-    { "topic": "music", "text": "Bulgarian folk singers are famous around the world for their rich, ringing voices, and in Sofia you can hear choirs and the gaida, a bagpipe made from goat skin." },
-    { "topic": "holidays", "text": "On March 1, people in Sofia give each other red and white yarn bracelets called martenitsi for good luck, and wear them until they see the first stork or budding tree of spring." },
-    { "topic": "government", "text": "Sofia is the capital of Bulgaria, and at the president's building, guards in fancy uniforms with tall feathers on their hats change places in a ceremony that visitors love to watch." },
-    { "topic": "fun", "text": "In Sofia, people often shake their heads from side to side to mean yes and nod up and down to mean no, which is the opposite of what most of the world does!" },
-    { "topic": "people", "text": "Sofia's grandest theater, painted in red, white and gold, is named after Ivan Vazov, a beloved writer whose poems and stories many Bulgarian children learn by heart." }
+    {
+      "topic": "geography",
+      "text": "Sofia sits in a wide valley at the foot of Vitosha Mountain, and from almost any street you can look up and see the mountain's peaks, often white with snow in winter.",
+      "levels": {
+        "starter": "Look up from a street in Sofia! You can see Vitosha Mountain.",
+        "early": "Sofia sits at the foot of Vitosha Mountain. You can see it from almost any street! In winter, it is often snowy.",
+        "growing": "Sofia sits in a wide valley at the foot of Vitosha Mountain. From almost any street, you can look up and see its peaks. In winter, they are often white with snow."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The city is about 1,800 feet (550 meters) above sea level, which makes Sofia one of the highest capital cities in all of Europe.",
+      "levels": {
+        "starter": "Sofia sits up high. Few capitals in Europe are higher!",
+        "early": "Sofia is about 1,800 feet above the sea. It is one of Europe's highest capitals!",
+        "growing": "Sofia is about 1,800 feet, or 550 meters, above sea level. That makes it one of the highest capital cities in all of Europe!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Alexander Nevsky Cathedral is one of the biggest Eastern Orthodox churches in the world, and its golden domes shine so brightly you can spot them from far away.",
+      "levels": {
+        "starter": "A huge church has gold domes! They shine from far away.",
+        "early": "Alexander Nevsky Cathedral is a huge church in Sofia. Its gold domes shine from far away!",
+        "growing": "The Alexander Nevsky Cathedral is one of the biggest Eastern Orthodox churches in the world. Its shining golden domes can be spotted from far away!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The little red-brick Saint George Rotunda is the oldest building in Sofia, built by the Romans about 1,700 years ago, and it still stands tucked between modern buildings.",
+      "levels": {
+        "starter": "Sofia's oldest building is small and red. Romans built it!",
+        "early": "The Saint George Rotunda is the oldest building in Sofia. Romans built it about 1,700 years ago!",
+        "growing": "The little red-brick Saint George Rotunda is the oldest building in Sofia. The Romans built it about 1,700 years ago, and it still stands between modern buildings."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Lions' Bridge in Sofia is guarded by four big bronze lions, because the lion is the proud symbol of Bulgaria.",
+      "levels": {
+        "starter": "Lions' Bridge has four big lions! The lion stands for Bulgaria.",
+        "early": "Lions' Bridge in Sofia has four big bronze lions. The lion is the symbol of Bulgaria!",
+        "growing": "Four big bronze lions guard Lions' Bridge in Sofia. They are there because the lion is the proud symbol of Bulgaria."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 1 million people live in Sofia, far more than in any other city in Bulgaria.",
+      "levels": {
+        "starter": "Lots of people live in Sofia. No city in Bulgaria has more!",
+        "early": "More than 1 million people live in Sofia. That is far more than any other Bulgarian city!",
+        "growing": "More than 1 million people live in Sofia. Far more people live there than in any other city in Bulgaria."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Sofia speak Bulgarian, which is written in the Cyrillic alphabet, so the street signs look quite different from English letters.",
+      "levels": {
+        "starter": "People in Sofia speak Bulgarian. The signs look very different!",
+        "early": "People in Sofia speak Bulgarian. It uses the Cyrillic alphabet, so signs look different!",
+        "growing": "People in Sofia speak Bulgarian, which is written in the Cyrillic alphabet. That is why the street signs look quite different from English letters."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The Cyrillic alphabet was spread by followers of two brothers, Saints Cyril and Methodius, and Sofia's big national library is named after them, with their statue standing out front.",
+      "levels": {
+        "starter": "Sofia's library is named for two brothers! Their statue stands out front.",
+        "early": "Followers of Saints Cyril and Methodius spread the Cyrillic alphabet. Sofia's national library is named after them!",
+        "growing": "Two brothers, Saints Cyril and Methodius, had followers who spread the Cyrillic alphabet. Sofia's big national library is named after the brothers. Their statue stands out front!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Sofia's name comes from the old Church of Saint Sofia in the city center, and the word Sofia means wisdom in Greek.",
+      "levels": {
+        "starter": "The name Sofia means wisdom! It came from a church.",
+        "early": "Sofia is named after an old church, Saint Sofia. In Greek, Sofia means wisdom!",
+        "growing": "Sofia gets its name from the old Church of Saint Sofia in the city center. In Greek, the word Sofia means wisdom."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The streets in the very heart of Sofia are paved with yellow bricks, so walking downtown feels a little like following the yellow brick road.",
+      "levels": {
+        "starter": "Yellow bricks cover streets in Sofia! It is like the yellow brick road.",
+        "early": "Downtown Sofia has streets of yellow bricks. Walking there feels a bit like the yellow brick road!",
+        "growing": "Yellow bricks pave the streets in the very heart of Sofia. Walking downtown feels a little like following the yellow brick road!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite food in Sofia is banitsa, a flaky pastry filled with eggs and soft white cheese, often eaten warm for breakfast.",
+      "levels": {
+        "starter": "Banitsa is loved in Sofia! It has eggs and cheese inside.",
+        "early": "A favorite food in Sofia is banitsa, a flaky pastry. It is often eaten warm for breakfast!",
+        "growing": "Banitsa is a favorite food in Sofia. This flaky pastry is filled with eggs and soft white cheese. People often eat it warm for breakfast!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Shopska salad was named after the Shopi people who live around Sofia, and its red tomatoes, green cucumbers and white cheese match the colors of Bulgaria's flag.",
+      "levels": {
+        "starter": "Shopska salad has red, green, and white. So does Bulgaria's flag!",
+        "early": "Shopska salad has red tomatoes, green cucumbers, and white cheese. They match Bulgaria's flag!",
+        "growing": "Shopska salad is named after the Shopi people who live around Sofia. Its red tomatoes, green cucumbers, and white cheese match the colors of Bulgaria's flag!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "On hot summer days, people in Sofia cool off with tarator, a chilled soup made from yogurt, cucumber, garlic and dill.",
+      "levels": {
+        "starter": "On hot days, Sofia eats cold soup! It is made with yogurt.",
+        "early": "On hot days, people in Sofia eat tarator. It is a cold soup made from yogurt and cucumber!",
+        "growing": "On hot summer days, people in Sofia cool off with tarator. This chilled soup is made from yogurt, cucumber, garlic, and dill."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Sofia are Orthodox Christians, and the city is full of churches with rounded domes and glowing icons painted with gold.",
+      "levels": {
+        "starter": "Churches with round domes fill Sofia! Most people there are Christian.",
+        "early": "Most people in Sofia are Orthodox Christians. The city is full of churches with round domes!",
+        "growing": "Most people in Sofia are Orthodox Christians. Its many churches have rounded domes and glowing icons painted with gold."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "In one small area of downtown Sofia, an Orthodox church, a mosque, a synagogue and a Catholic cathedral stand just a short walk from each other, so people call it the Square of Tolerance.",
+      "levels": {
+        "starter": "A church, mosque, and synagogue stand close! People call it the Square of Tolerance.",
+        "early": "In Sofia, a church, mosque, synagogue, and cathedral stand close. People call it the Square of Tolerance.",
+        "growing": "Downtown Sofia has an Orthodox church, a mosque, a synagogue, and a Catholic cathedral. They stand just a short walk from each other. People call this area the Square of Tolerance."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Sofia is one of the oldest cities in Europe, and thousands of years ago it was a town called Serdica, which the Roman emperor Constantine loved to visit.",
+      "levels": {
+        "starter": "Sofia is very, very old! Its old name was Serdica.",
+        "early": "Sofia is one of Europe's oldest cities. Long ago, it was a town called Serdica!",
+        "growing": "Sofia is one of the oldest cities in Europe. Thousands of years ago, it was a town called Serdica. The Roman emperor Constantine loved to visit it!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "When workers dug a subway under Sofia, they uncovered ancient Roman streets and houses, and now you can walk through the old ruins right beneath the modern city.",
+      "levels": {
+        "starter": "Workers dug under Sofia. They found old Roman streets!",
+        "early": "Workers digging a subway under Sofia found old Roman streets. Now you can walk through them!",
+        "growing": "Workers digging a subway under Sofia uncovered ancient Roman streets and houses. You can now walk through these old ruins, right beneath the modern city!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Warm mineral water bubbles up from deep underground in Sofia, and people line up at public fountains to fill bottles with the free, naturally hot water.",
+      "levels": {
+        "starter": "Hot water bubbles up in Sofia! People fill bottles for free.",
+        "early": "Warm water bubbles up from deep underground in Sofia. People fill bottles at fountains for free!",
+        "growing": "In Sofia, warm mineral water bubbles up from deep underground. People line up at public fountains to fill bottles with this free, naturally hot water."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "On Vitosha Mountain, just above Sofia's streets, deer and wild boar roam the forests, and on a quiet hike you might hear woodpeckers tapping on the trees.",
+      "levels": {
+        "starter": "Deer live on the mountain by Sofia. Woodpeckers tap on trees!",
+        "early": "Deer and wild boar roam the forests above Sofia. You might hear woodpeckers tapping!",
+        "growing": "Deer and wild boar roam the forests of Vitosha Mountain, just above Sofia's streets. Take a quiet hike, and you might hear woodpeckers tapping on the trees!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer fans in Sofia cheer for two famous rival teams, Levski and CSKA, and the whole city buzzes with excitement when they play each other.",
+      "levels": {
+        "starter": "Soccer fans in Sofia love two teams! The city buzzes when they play.",
+        "early": "Soccer fans in Sofia cheer for Levski and CSKA. When they play each other, the whole city buzzes!",
+        "growing": "Sofia has two famous rival soccer teams, Levski and CSKA. The whole city buzzes with excitement when they play each other!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Bulgarian folk singers are famous around the world for their rich, ringing voices, and in Sofia you can hear choirs and the gaida, a bagpipe made from goat skin.",
+      "levels": {
+        "starter": "Bulgarian singers are famous! One bagpipe is made from goat skin.",
+        "early": "Bulgarian folk singers are famous around the world. In Sofia, you can hear a goat skin bagpipe!",
+        "growing": "Around the world, Bulgarian folk singers are famous for their rich, ringing voices. In Sofia, you can hear choirs and the gaida, a bagpipe made from goat skin."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On March 1, people in Sofia give each other red and white yarn bracelets called martenitsi for good luck, and wear them until they see the first stork or budding tree of spring.",
+      "levels": {
+        "starter": "Red and white bracelets bring good luck! Wear them until you see a stork.",
+        "early": "On March 1, people in Sofia trade lucky yarn bracelets. They wear them until they see a stork!",
+        "growing": "On March 1, people in Sofia share lucky red and white yarn bracelets called martenitsi. People wear them until they see the first stork or budding tree of spring."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Sofia is the capital of Bulgaria, and at the president's building, guards in fancy uniforms with tall feathers on their hats change places in a ceremony that visitors love to watch.",
+      "levels": {
+        "starter": "Guards in Sofia wear tall feathers! Sofia is Bulgaria's capital.",
+        "early": "Sofia is the capital of Bulgaria. Guards with tall feathers on their hats change places!",
+        "growing": "Sofia is the capital of Bulgaria. Guards in fancy uniforms and hats with tall feathers change places at the president's building. Visitors love to watch this ceremony!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "In Sofia, people often shake their heads from side to side to mean yes and nod up and down to mean no, which is the opposite of what most of the world does!",
+      "levels": {
+        "starter": "Shaking your head can mean yes! In Sofia, a nod can mean no.",
+        "early": "In Sofia, people often shake their heads to mean yes. They nod to mean no! That is the opposite of most places.",
+        "growing": "In Sofia, people often shake their heads from side to side to mean yes. They nod up and down to mean no. That is the opposite of most of the world!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Sofia's grandest theater, painted in red, white and gold, is named after Ivan Vazov, a beloved writer whose poems and stories many Bulgarian children learn by heart.",
+      "levels": {
+        "starter": "Sofia's grandest theater is red and gold. It is named for a writer!",
+        "early": "Sofia's grandest theater is named after Ivan Vazov. Many Bulgarian kids learn his poems by heart!",
+        "growing": "Sofia's grandest theater is painted red, white, and gold. It is named after Ivan Vazov, a beloved writer. Many Bulgarian children learn his poems and stories by heart!"
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-nzl",
   "facts": [
-    { "topic": "geography", "text": "Auckland is built on a narrow strip of land between two harbors. At its skinniest point, the city is only about a mile wide from one sea to the other." },
-    { "topic": "geography", "text": "Auckland sits on top of a field of about 50 volcanoes! Most are small grassy cones scattered through the city, and many are parks where kids run up to the crater on top." },
-    { "topic": "geography", "text": "On Auckland's west coast, beaches have black sand from old volcanoes and big crashing waves. On the east coast, the beaches have golden sand and calm water. You can visit both in one day." },
-    { "topic": "population", "text": "About 1.7 million people live in Auckland, which is about one of every three people in all of New Zealand. It is the country's biggest city by far." },
-    { "topic": "landmarks", "text": "The Sky Tower in Auckland is about 1,076 feet tall, the tallest tower in the Southern Hemisphere. Brave visitors can walk around a ledge outside the top or leap off attached to a cable." },
-    { "topic": "landmarks", "text": "Rangitoto Island is a volcano that rose from the sea only about 600 years ago, making it Auckland's youngest. It is a short ferry ride away, and you can hike through black lava fields to the top." },
-    { "topic": "landmarks", "text": "Mount Eden, called Maungawhau in Maori, is the highest volcanic cone in the city. A deep grassy crater sits at the top, and the view stretches across both harbors." },
-    { "topic": "landmarks", "text": "The Auckland War Memorial Museum keeps a giant Maori war canoe called Te Toki a Tapiri. It is about 82 feet long and was carved from a single tree to carry a hundred warriors." },
-    { "topic": "language", "text": "People in Auckland speak English, and many also speak Maori and Pacific languages like Samoan and Tongan. The Maori name for Auckland is Tamaki Makaurau, which means Tamaki desired by many." },
-    { "topic": "food", "text": "A favorite treat in Auckland is hokey pokey ice cream, creamy vanilla filled with crunchy bits of honeycomb toffee." },
-    { "topic": "food", "text": "Fish and chips wrapped in paper and eaten on the beach is a classic Auckland dinner. Many families watch the boats sail by while the seagulls hope for a chip." },
-    { "topic": "food", "text": "At Auckland's Pacific Island markets, you can taste taro, coconut cream, and raw fish marinated in lime and coconut, foods brought from islands like Samoa and Tonga." },
-    { "topic": "culture", "text": "Auckland has more Pacific Islanders than any other city in the world. Every year, a huge Pasifika Festival fills a park with island music, dancing, and food." },
-    { "topic": "culture", "text": "Auckland is nicknamed the City of Sails because so many people own boats. On a sunny weekend, the harbor is dotted with hundreds of white sails." },
-    { "topic": "religion", "text": "Many people in Auckland are Christian, and on Sundays the city's Pacific Island churches are filled with powerful choir singing in Samoan and Tongan. Auckland also has temples for Hindus, Buddhists, and Sikhs." },
-    { "topic": "history", "text": "Long before the city was built, Maori people lived on Auckland's volcanic cones in fortified villages called pa. You can still see the terraces they carved into the hillsides." },
-    { "topic": "history", "text": "Auckland was once the capital of New Zealand, from 1841 until 1865, when the capital moved south to Wellington." },
-    { "topic": "animals", "text": "On an island near Auckland called Tiritiri Matangi, rare birds like the takahe, a chubby blue bird that cannot fly, roam free among visitors." },
-    { "topic": "animals", "text": "Dolphins, whales, and little blue penguins swim in the Hauraki Gulf right outside Auckland, and boats take people out to spot them." },
-    { "topic": "sports", "text": "Eden Park in Auckland is New Zealand's biggest stadium, where the All Blacks rugby team plays. Sailing is huge too, and Auckland has hosted the famous America's Cup yacht races." },
-    { "topic": "music", "text": "The singer Lorde grew up in Auckland and wrote her first hit songs there while she was still a teenager." },
-    { "topic": "holidays", "text": "Christmas in Auckland comes in the middle of summer. Families have picnics on the beach, and the pohutukawa tree bursts into red flowers, so people call it the New Zealand Christmas tree." },
-    { "topic": "holidays", "text": "On Auckland Anniversary Day at the end of January, the harbor fills with one of the biggest one-day sailing races in the world." },
-    { "topic": "science", "text": "Auckland's volcanoes are unusual. Each one erupted just once and then went quiet forever, and the next eruption pops up in a brand-new spot. Scientists watch the ground carefully for signs of the next one." },
-    { "topic": "people", "text": "Sir Edmund Hillary, one of the first two people to reach the top of Mount Everest, was born in Auckland and lived in the city for most of his life." }
+    {
+      "topic": "geography",
+      "text": "Auckland is built on a narrow strip of land between two harbors. At its skinniest point, the city is only about a mile wide from one sea to the other.",
+      "levels": {
+        "starter": "Auckland sits on thin land. There is sea on both sides!",
+        "early": "Auckland is between two harbors. At its thinnest, it is only about a mile wide!",
+        "growing": "Auckland is built on a narrow strip of land between two harbors. At its skinniest point, it is only about a mile from sea to sea!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Auckland sits on top of a field of about 50 volcanoes! Most are small grassy cones scattered through the city, and many are parks where kids run up to the crater on top.",
+      "levels": {
+        "starter": "Auckland has lots of volcanoes! Kids run up to the top.",
+        "early": "Auckland sits on about 50 volcanoes! Many are grassy parks. Kids run up to the top.",
+        "growing": "Auckland sits on a field of about 50 volcanoes! Most are small grassy cones around the city. Many are parks where kids run up to the crater on top."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "On Auckland's west coast, beaches have black sand from old volcanoes and big crashing waves. On the east coast, the beaches have golden sand and calm water. You can visit both in one day.",
+      "levels": {
+        "starter": "Auckland has black sand beaches. It has gold ones too!",
+        "early": "Auckland's west beaches have black sand and big waves. East beaches have golden sand and calm water.",
+        "growing": "On Auckland's west coast, beaches have black volcanic sand and crashing waves. East coast beaches have golden sand and calm water. You can visit both in one day!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 1.7 million people live in Auckland, which is about one of every three people in all of New Zealand. It is the country's biggest city by far.",
+      "levels": {
+        "starter": "Lots of people live in Auckland. It is New Zealand's biggest city!",
+        "early": "About 1.7 million people live in Auckland. It is New Zealand's biggest city by far!",
+        "growing": "About 1.7 million people live in Auckland. That is about one of every three people in New Zealand! It is the country's biggest city by far."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Sky Tower in Auckland is about 1,076 feet tall, the tallest tower in the Southern Hemisphere. Brave visitors can walk around a ledge outside the top or leap off attached to a cable.",
+      "levels": {
+        "starter": "Auckland has the tall Sky Tower. Brave people jump off on a cable!",
+        "early": "Auckland's Sky Tower is more than 1,000 feet tall! Brave people walk on a ledge outside the top.",
+        "growing": "Auckland's Sky Tower is about 1,076 feet tall. It is the tallest tower in the Southern Hemisphere! Brave visitors can walk a ledge outside or leap off on a cable."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Rangitoto Island is a volcano that rose from the sea only about 600 years ago, making it Auckland's youngest. It is a short ferry ride away, and you can hike through black lava fields to the top.",
+      "levels": {
+        "starter": "Rangitoto is a young volcano. It rose up from the sea!",
+        "early": "Rangitoto Island is a volcano. It rose from the sea about 600 years ago. It is Auckland's youngest!",
+        "growing": "Rangitoto Island is a volcano that rose from the sea only about 600 years ago. It is Auckland's youngest! You can take a ferry and hike over black lava to the top."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Mount Eden, called Maungawhau in Maori, is the highest volcanic cone in the city. A deep grassy crater sits at the top, and the view stretches across both harbors.",
+      "levels": {
+        "starter": "Mount Eden has a deep grassy crater. You can see so far from it!",
+        "early": "Mount Eden is the highest volcano cone in Auckland. From the top, you can see both harbors!",
+        "growing": "Mount Eden, called Maungawhau in Maori, is the highest volcanic cone in Auckland. A deep grassy crater sits on top, and you can see both harbors!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Auckland War Memorial Museum keeps a giant Maori war canoe called Te Toki a Tapiri. It is about 82 feet long and was carved from a single tree to carry a hundred warriors.",
+      "levels": {
+        "starter": "An Auckland museum has a giant canoe. It was made from one tree!",
+        "early": "The Auckland War Memorial Museum has a giant Maori canoe. It is about 82 feet long! It was carved from one tree.",
+        "growing": "An Auckland museum keeps a giant Maori war canoe called Te Toki a Tapiri. It is about 82 feet long, carved from one tree. It was built to carry 100 warriors!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Auckland speak English, and many also speak Maori and Pacific languages like Samoan and Tongan. The Maori name for Auckland is Tamaki Makaurau, which means Tamaki desired by many.",
+      "levels": {
+        "starter": "People in Auckland speak English. Many speak Maori too!",
+        "early": "People in Auckland speak English. Many also speak Maori, Samoan, or Tongan. The Maori name for Auckland is Tamaki Makaurau.",
+        "growing": "People in Auckland speak English, and many speak Maori, Samoan, or Tongan too. The Maori name for Auckland is Tamaki Makaurau. It means Tamaki desired by many."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite treat in Auckland is hokey pokey ice cream, creamy vanilla filled with crunchy bits of honeycomb toffee.",
+      "levels": {
+        "starter": "Auckland loves hokey pokey ice cream. It has crunchy bits!",
+        "early": "Hokey pokey ice cream is a favorite in Auckland. It is vanilla with crunchy toffee bits!",
+        "growing": "A favorite treat in Auckland is hokey pokey ice cream. It is creamy vanilla filled with crunchy bits of honeycomb toffee!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fish and chips wrapped in paper and eaten on the beach is a classic Auckland dinner. Many families watch the boats sail by while the seagulls hope for a chip.",
+      "levels": {
+        "starter": "Auckland has fish and chips. People eat them on the beach!",
+        "early": "A classic Auckland dinner is fish and chips. People eat it on the beach. Seagulls hope for a chip!",
+        "growing": "A classic Auckland dinner is fish and chips eaten on the beach. They come wrapped in paper. Many families watch boats sail by while seagulls hope for a chip!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "At Auckland's Pacific Island markets, you can taste taro, coconut cream, and raw fish marinated in lime and coconut, foods brought from islands like Samoa and Tonga.",
+      "levels": {
+        "starter": "Auckland has Pacific Island markets. You can taste taro and coconut!",
+        "early": "Auckland has Pacific Island markets. You can taste taro and coconut cream. These foods came from islands like Samoa!",
+        "growing": "At Auckland's Pacific Island markets, you can taste taro and coconut cream. There is also raw fish soaked in lime and coconut. These foods came from islands like Samoa and Tonga."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Auckland has more Pacific Islanders than any other city in the world. Every year, a huge Pasifika Festival fills a park with island music, dancing, and food.",
+      "levels": {
+        "starter": "Auckland has the most Pacific Islanders. No other city has more!",
+        "early": "Auckland is home to many Pacific Islanders. No other city in the world has more!",
+        "growing": "Auckland has more Pacific Islanders than any other city in the world. Each year, the huge Pasifika Festival fills a park with island music, dancing, and food!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Auckland is nicknamed the City of Sails because so many people own boats. On a sunny weekend, the harbor is dotted with hundreds of white sails.",
+      "levels": {
+        "starter": "Auckland is the City of Sails. Lots of people have boats!",
+        "early": "Auckland is called the City of Sails. So many people own boats! On sunny weekends, hundreds of sails fill the harbor!",
+        "growing": "Auckland is nicknamed the City of Sails because so many people own boats. On a sunny weekend, hundreds of white sails dot the harbor!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Auckland are Christian, and on Sundays the city's Pacific Island churches are filled with powerful choir singing in Samoan and Tongan. Auckland also has temples for Hindus, Buddhists, and Sikhs.",
+      "levels": {
+        "starter": "Many people in Auckland are Christian. On Sundays, church choirs sing!",
+        "early": "Many people in Auckland are Christian. On Sundays, island church choirs sing in Samoan and Tongan. The city has temples too.",
+        "growing": "Many people in Auckland are Christian. On Sundays, Pacific Island churches fill with powerful choir singing in Samoan and Tongan. Auckland also has Hindu, Buddhist, and Sikh temples."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long before the city was built, Maori people lived on Auckland's volcanic cones in fortified villages called pa. You can still see the terraces they carved into the hillsides.",
+      "levels": {
+        "starter": "Long ago, Maori lived on Auckland's volcanoes. They cut big steps into the hills!",
+        "early": "Long ago, Maori lived on Auckland's volcano hills. Their villages were called pa. You can still see the steps they cut!",
+        "growing": "Long before the city was built, Maori people lived on Auckland's volcanic cones. Their fortified villages were called pa. You can still see the terraces they carved into the hills."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Auckland was once the capital of New Zealand, from 1841 until 1865, when the capital moved south to Wellington.",
+      "levels": {
+        "starter": "Auckland was once New Zealand's capital! Then the capital moved to Wellington.",
+        "early": "Auckland used to be the capital of New Zealand. In 1865, the capital moved to Wellington.",
+        "growing": "Auckland was New Zealand's capital from 1841 until 1865. Then the capital moved south to Wellington."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "On an island near Auckland called Tiritiri Matangi, rare birds like the takahe, a chubby blue bird that cannot fly, roam free among visitors.",
+      "levels": {
+        "starter": "A chubby blue bird lives near Auckland. It cannot fly!",
+        "early": "Tiritiri Matangi is an island near Auckland. Rare birds walk free there. The chubby blue takahe cannot fly!",
+        "growing": "On Tiritiri Matangi, an island near Auckland, rare birds roam free among visitors. One is the takahe, a chubby blue bird that cannot fly!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Dolphins, whales, and little blue penguins swim in the Hauraki Gulf right outside Auckland, and boats take people out to spot them.",
+      "levels": {
+        "starter": "Dolphins and whales swim near Auckland. So do little blue penguins!",
+        "early": "Dolphins, whales, and little blue penguins swim near Auckland. Boats take people out to see them!",
+        "growing": "Dolphins, whales, and little blue penguins swim in the Hauraki Gulf, just outside Auckland. Boats take people out to spot them!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Eden Park in Auckland is New Zealand's biggest stadium, where the All Blacks rugby team plays. Sailing is huge too, and Auckland has hosted the famous America's Cup yacht races.",
+      "levels": {
+        "starter": "Auckland's Eden Park is a huge stadium. The All Blacks play there!",
+        "early": "The All Blacks play rugby at Eden Park. It is New Zealand's biggest stadium! It is in Auckland.",
+        "growing": "Eden Park in Auckland is New Zealand's biggest stadium. The All Blacks rugby team plays there. Auckland has also hosted the famous America's Cup yacht races!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The singer Lorde grew up in Auckland and wrote her first hit songs there while she was still a teenager.",
+      "levels": {
+        "starter": "The singer Lorde grew up in Auckland! She wrote hit songs as a teen.",
+        "early": "The singer Lorde grew up in Auckland. She wrote her first hit songs there as a teen!",
+        "growing": "The singer Lorde grew up in Auckland. She wrote her first hit songs there while she was still a teenager!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Christmas in Auckland comes in the middle of summer. Families have picnics on the beach, and the pohutukawa tree bursts into red flowers, so people call it the New Zealand Christmas tree.",
+      "levels": {
+        "starter": "Christmas in Auckland is in summer! Families eat on the beach.",
+        "early": "In Auckland, Christmas comes in summer! Families have beach picnics. A tree blooms with red flowers.",
+        "growing": "Christmas in Auckland comes in the middle of summer. Families have beach picnics, and the pohutukawa tree bursts into red flowers. People call it the New Zealand Christmas tree!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Auckland Anniversary Day at the end of January, the harbor fills with one of the biggest one-day sailing races in the world.",
+      "levels": {
+        "starter": "Auckland has a big boat race. Lots of boats fill the harbor!",
+        "early": "On Auckland Anniversary Day in January, boats fill the harbor. It is one of the world's biggest one-day sailing races!",
+        "growing": "Auckland Anniversary Day comes at the end of January. The harbor fills with one of the biggest one-day sailing races in the world!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Auckland's volcanoes are unusual. Each one erupted just once and then went quiet forever, and the next eruption pops up in a brand-new spot. Scientists watch the ground carefully for signs of the next one.",
+      "levels": {
+        "starter": "Each Auckland volcano blew just once. New ones pop up in new spots!",
+        "early": "Each Auckland volcano erupted just once, then went quiet forever. The next one pops up in a brand-new spot!",
+        "growing": "Each of Auckland's volcanoes erupted just once and then went quiet forever. The next eruption pops up in a brand-new spot! Scientists watch the ground for signs of the next one."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Sir Edmund Hillary, one of the first two people to reach the top of Mount Everest, was born in Auckland and lived in the city for most of his life.",
+      "levels": {
+        "starter": "Sir Edmund Hillary was born in Auckland. He went to the top of Everest!",
+        "early": "Sir Edmund Hillary was born in Auckland. He was one of the first two people up Everest!",
+        "growing": "Sir Edmund Hillary was born in Auckland and lived there for most of his life. He was one of the first two people to reach the top of Mount Everest!"
+      }
+    }
   ]
 }

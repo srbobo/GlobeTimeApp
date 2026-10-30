@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "Kentucky is in the eastern part of the United States. The wide Ohio River runs along its whole northern edge, and the Appalachian Mountains rise in the east." },
-    { "topic": "population", "text": "About 4 and a half million people live in Kentucky. The biggest city is Louisville, which sits right on the Ohio River." },
-    { "topic": "culture", "text": "Kentucky is called the Bluegrass State. In spring, the grass in its rolling pastures grows tiny blue flowers that give the fields a soft bluish glow." },
-    { "topic": "culture", "text": "Kentucky is famous for raising racehorses. The city of Lexington calls itself the Horse Capital of the World, and white fences surround its green horse farms." },
-    { "topic": "sports", "text": "The Kentucky Derby is a famous horse race held in Louisville every May. It has been run every year since 1875 and lasts only about two minutes!" },
-    { "topic": "landmarks", "text": "Mammoth Cave in Kentucky is the longest cave in the world. Explorers have mapped more than 400 miles of its tunnels, and they are still finding more." },
-    { "topic": "landmarks", "text": "Cumberland Falls in Kentucky is one of the only places on Earth where you can see a moonbow, a pale rainbow that appears in the mist on nights with a full moon." },
-    { "topic": "landmarks", "text": "In Louisville, a baseball bat 120 feet tall leans against the Louisville Slugger museum, where real wooden bats for baseball players are made." },
-    { "topic": "food", "text": "Kentucky Fried Chicken began at a small roadside restaurant in Corbin, Kentucky, where a man called Colonel Sanders cooked chicken with his secret blend of spices." },
-    { "topic": "food", "text": "The Hot Brown is a famous Kentucky sandwich invented at a hotel in Louisville. It is an open-faced turkey sandwich smothered in cheese sauce and topped with bacon." },
-    { "topic": "language", "text": "Most people in Kentucky speak English. The name Kentucky comes from a Native American word, and some say it means meadow land or land of tomorrow." },
-    { "topic": "religion", "text": "At the Abbey of Gethsemani in Kentucky, Catholic monks live quietly, pray together many times each day, and make cheese and fudge to sell to visitors." },
-    { "topic": "religion", "text": "Most people in Kentucky who follow a religion are Christian, and Baptist churches are the most common. Many families enjoy church suppers and gospel singing." },
-    { "topic": "history", "text": "Long ago, the explorer Daniel Boone led settlers through a gap in the mountains into Kentucky, blazing a path that became known as the Wilderness Road." },
-    { "topic": "history", "text": "Abraham Lincoln was born in a small log cabin in Kentucky in 1809. A grand stone building now stands there to protect a cabin like the one he was born in." },
-    { "topic": "government", "text": "Much of the gold that belongs to the United States is locked inside a super strong vault at Fort Knox, Kentucky. Almost nobody is ever allowed inside." },
-    { "topic": "animals", "text": "Deep inside Mammoth Cave live pale fish and shrimp that have no eyes at all. They do not need them, because it is always completely dark down there." },
-    { "topic": "animals", "text": "Kentucky has the biggest herd of elk east of the Mississippi River. These huge deer were brought back to Kentucky's mountains after being gone for more than 100 years." },
-    { "topic": "science", "text": "Much of Kentucky sits on limestone, a soft rock that rainwater slowly dissolves. Over millions of years, this has carved out thousands of caves, sinkholes, and springs." },
-    { "topic": "music", "text": "Bluegrass music, with its fast banjos and fiddles, got its name from a band led by Bill Monroe, a musician who was born in Kentucky." },
-    { "topic": "music", "text": "The Happy Birthday song was written by two sisters from Louisville, Kentucky, who were teachers. They first wrote it as a good morning song for their students." },
-    { "topic": "people", "text": "Muhammad Ali, one of the greatest boxers of all time, grew up in Louisville, Kentucky. His hometown has a museum that tells the story of his life." },
-    { "topic": "government", "text": "Frankfort is Kentucky's capital city. It is one of the smallest state capitals in the country, with only about 28,000 people." },
-    { "topic": "holidays", "text": "Every spring, Louisville throws a two-week party before the Kentucky Derby. It starts with Thunder Over Louisville, one of the biggest fireworks shows in America." },
-    { "topic": "fun", "text": "A tiny piece of Kentucky called the Kentucky Bend is cut off from the rest of the state by the Mississippi River. To drive there, you have to go through Tennessee!" }
+    {
+      "topic": "geography",
+      "text": "Kentucky is in the eastern part of the United States. The wide Ohio River runs along its whole northern edge, and the Appalachian Mountains rise in the east.",
+      "levels": {
+        "starter": "The Ohio River runs by Kentucky. It has mountains too!",
+        "early": "The wide Ohio River runs along Kentucky's north side. The Appalachian Mountains rise in the east.",
+        "growing": "Kentucky is in the eastern United States. The wide Ohio River runs along its whole northern edge. The Appalachian Mountains rise in the east."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 4 and a half million people live in Kentucky. The biggest city is Louisville, which sits right on the Ohio River.",
+      "levels": {
+        "starter": "Lots of people live in Kentucky. Louisville is the biggest city!",
+        "early": "About 4 and a half million people live in Kentucky. The biggest city is Louisville.",
+        "growing": "About 4 and a half million people live in Kentucky. Its biggest city, Louisville, sits right on the Ohio River."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Kentucky is called the Bluegrass State. In spring, the grass in its rolling pastures grows tiny blue flowers that give the fields a soft bluish glow.",
+      "levels": {
+        "starter": "Kentucky is the Bluegrass State. The grass has tiny blue flowers!",
+        "early": "Kentucky is called the Bluegrass State. In spring, its grass grows tiny blue flowers! The fields glow a soft blue.",
+        "growing": "Kentucky is called the Bluegrass State. In spring, the grass in its rolling pastures grows tiny blue flowers. They give the fields a soft bluish glow."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Kentucky is famous for raising racehorses. The city of Lexington calls itself the Horse Capital of the World, and white fences surround its green horse farms.",
+      "levels": {
+        "starter": "Kentucky has lots of racehorses. The farms have white fences!",
+        "early": "Kentucky is famous for racehorses. Lexington is called the Horse Capital of the World! White fences go around green horse farms.",
+        "growing": "Kentucky is famous for raising racehorses. Lexington calls itself the Horse Capital of the World. White fences surround its green horse farms."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The Kentucky Derby is a famous horse race held in Louisville every May. It has been run every year since 1875 and lasts only about two minutes!",
+      "levels": {
+        "starter": "The Kentucky Derby is a horse race. It is over so fast!",
+        "early": "The Kentucky Derby is a famous horse race in Louisville. It lasts only about two minutes!",
+        "growing": "The Kentucky Derby is a famous horse race held in Louisville every May. It has been run every year since 1875. Each race lasts only about two minutes!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Mammoth Cave in Kentucky is the longest cave in the world. Explorers have mapped more than 400 miles of its tunnels, and they are still finding more.",
+      "levels": {
+        "starter": "Mammoth Cave is so long. No cave is longer!",
+        "early": "Mammoth Cave is the longest cave in the world. Explorers have mapped over 400 miles of it!",
+        "growing": "Mammoth Cave in Kentucky is the longest cave in the world. Explorers have mapped more than 400 miles of tunnels, and they keep finding more!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Cumberland Falls in Kentucky is one of the only places on Earth where you can see a moonbow, a pale rainbow that appears in the mist on nights with a full moon.",
+      "levels": {
+        "starter": "Cumberland Falls can have a moonbow. It is a rainbow at night!",
+        "early": "At Cumberland Falls, you can see a moonbow. It is a pale rainbow on full moon nights!",
+        "growing": "Cumberland Falls is one of the only places on Earth with a moonbow. It is a pale rainbow in the mist on full moon nights."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In Louisville, a baseball bat 120 feet tall leans against the Louisville Slugger museum, where real wooden bats for baseball players are made.",
+      "levels": {
+        "starter": "Louisville has a huge baseball bat. It is so tall!",
+        "early": "In Louisville, a giant baseball bat leans on a museum. It is 120 feet tall!",
+        "growing": "A baseball bat 120 feet tall leans against the Louisville Slugger museum. There, real wooden bats are made for baseball players."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Kentucky Fried Chicken began at a small roadside restaurant in Corbin, Kentucky, where a man called Colonel Sanders cooked chicken with his secret blend of spices.",
+      "levels": {
+        "starter": "Kentucky Fried Chicken began in Kentucky. It had secret spices!",
+        "early": "Kentucky Fried Chicken began at a small restaurant in Corbin. Colonel Sanders used a secret blend of spices!",
+        "growing": "Kentucky Fried Chicken began at a small roadside restaurant in Corbin, Kentucky. A man called Colonel Sanders cooked chicken there with his secret spices."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The Hot Brown is a famous Kentucky sandwich invented at a hotel in Louisville. It is an open-faced turkey sandwich smothered in cheese sauce and topped with bacon.",
+      "levels": {
+        "starter": "The Hot Brown is a Kentucky sandwich. It has turkey, cheese, and bacon!",
+        "early": "The Hot Brown is a famous sandwich from Louisville. It has turkey, cheese sauce, and bacon on top!",
+        "growing": "The Hot Brown is a famous Kentucky sandwich invented at a Louisville hotel. It is an open turkey sandwich smothered in cheese sauce and topped with bacon."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most people in Kentucky speak English. The name Kentucky comes from a Native American word, and some say it means meadow land or land of tomorrow.",
+      "levels": {
+        "starter": "The name Kentucky may mean meadow land. Most people there speak English.",
+        "early": "Most people in Kentucky speak English. The name Kentucky comes from a Native American word. Some say it means land of tomorrow!",
+        "growing": "Most people in Kentucky speak English. The state's name comes from a Native American word. Some say it means meadow land, or land of tomorrow."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "At the Abbey of Gethsemani in Kentucky, Catholic monks live quietly, pray together many times each day, and make cheese and fudge to sell to visitors.",
+      "levels": {
+        "starter": "Monks live at an abbey in Kentucky. They make cheese and fudge!",
+        "early": "Catholic monks live at the Abbey of Gethsemani in Kentucky. They pray together many times a day. They make cheese and fudge!",
+        "growing": "Catholic monks live quietly at the Abbey of Gethsemani in Kentucky. They pray together many times each day. They also make cheese and fudge to sell!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Kentucky who follow a religion are Christian, and Baptist churches are the most common. Many families enjoy church suppers and gospel singing.",
+      "levels": {
+        "starter": "Many people in Kentucky are Christian. Lots of families like church suppers!",
+        "early": "Many people in Kentucky are Christian. Baptist churches are the most common. Many families enjoy church suppers and gospel singing.",
+        "growing": "Most people in Kentucky who follow a religion are Christian. Baptist churches are the most common. Many families enjoy church suppers and gospel singing."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, the explorer Daniel Boone led settlers through a gap in the mountains into Kentucky, blazing a path that became known as the Wilderness Road.",
+      "levels": {
+        "starter": "Daniel Boone was an explorer. He led people to Kentucky!",
+        "early": "Long ago, Daniel Boone led settlers into Kentucky. They went through a gap in the mountains!",
+        "growing": "Long ago, explorer Daniel Boone led settlers through a mountain gap into Kentucky. The path he blazed became known as the Wilderness Road."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Abraham Lincoln was born in a small log cabin in Kentucky in 1809. A grand stone building now stands there to protect a cabin like the one he was born in.",
+      "levels": {
+        "starter": "Abraham Lincoln was born in Kentucky. He was born in a log cabin!",
+        "early": "Abraham Lincoln was born in a log cabin in Kentucky. A grand stone building stands there now.",
+        "growing": "Abraham Lincoln was born in a small log cabin in Kentucky in 1809. A grand stone building now stands there. It protects a cabin like the one he was born in."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Much of the gold that belongs to the United States is locked inside a super strong vault at Fort Knox, Kentucky. Almost nobody is ever allowed inside.",
+      "levels": {
+        "starter": "Fort Knox has lots of gold! Almost no one can go in.",
+        "early": "Much of America's gold is at Fort Knox, Kentucky. It is locked in a super strong vault! Almost nobody can go inside.",
+        "growing": "Much of America's gold is locked inside a super strong vault at Fort Knox, Kentucky. Almost nobody is ever allowed inside!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Deep inside Mammoth Cave live pale fish and shrimp that have no eyes at all. They do not need them, because it is always completely dark down there.",
+      "levels": {
+        "starter": "Fish in Mammoth Cave have no eyes! It is always dark there.",
+        "early": "Pale fish and shrimp live deep in Mammoth Cave. They have no eyes at all! It is always dark there.",
+        "growing": "Deep inside Mammoth Cave live pale fish and shrimp with no eyes at all. They do not need eyes, because it is always completely dark down there."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Kentucky has the biggest herd of elk east of the Mississippi River. These huge deer were brought back to Kentucky's mountains after being gone for more than 100 years.",
+      "levels": {
+        "starter": "Kentucky has lots of elk. Elk are huge deer!",
+        "early": "Kentucky has a very big herd of elk. Elk were gone for over 100 years. Then they were brought back!",
+        "growing": "Kentucky has the biggest herd of elk east of the Mississippi River. These huge deer were brought back to Kentucky's mountains after more than 100 years away."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Much of Kentucky sits on limestone, a soft rock that rainwater slowly dissolves. Over millions of years, this has carved out thousands of caves, sinkholes, and springs.",
+      "levels": {
+        "starter": "Kentucky has lots of caves! Rain made them very slowly.",
+        "early": "Much of Kentucky sits on soft rock called limestone. Rain slowly eats it away. This made thousands of caves and springs!",
+        "growing": "Much of Kentucky sits on limestone, a soft rock that rainwater slowly dissolves. Over millions of years, this carved out thousands of caves, sinkholes, and springs."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Bluegrass music, with its fast banjos and fiddles, got its name from a band led by Bill Monroe, a musician who was born in Kentucky.",
+      "levels": {
+        "starter": "Bill Monroe was from Kentucky. Bluegrass got its name from his band!",
+        "early": "Bluegrass music has fast banjos and fiddles. It got its name from Bill Monroe's band. He was born in Kentucky!",
+        "growing": "Bluegrass music, with its fast banjos and fiddles, got its name from a band. That band was led by Bill Monroe, who was born in Kentucky."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The Happy Birthday song was written by two sisters from Louisville, Kentucky, who were teachers. They first wrote it as a good morning song for their students.",
+      "levels": {
+        "starter": "Two sisters wrote the Happy Birthday song! They were from Louisville.",
+        "early": "Two sisters from Louisville wrote the Happy Birthday song. They were teachers! It started as a good morning song.",
+        "growing": "The Happy Birthday song was written by two teacher sisters from Louisville, Kentucky. They first wrote it as a good morning song for their students!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Muhammad Ali, one of the greatest boxers of all time, grew up in Louisville, Kentucky. His hometown has a museum that tells the story of his life.",
+      "levels": {
+        "starter": "Muhammad Ali was a great boxer. He grew up in Louisville!",
+        "early": "Muhammad Ali was one of the greatest boxers ever. He grew up in Louisville. A museum there tells his story.",
+        "growing": "Muhammad Ali, one of the greatest boxers of all time, grew up in Louisville, Kentucky. A museum in his hometown tells the story of his life."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Frankfort is Kentucky's capital city. It is one of the smallest state capitals in the country, with only about 28,000 people.",
+      "levels": {
+        "starter": "Frankfort is the capital of Kentucky. It is a small city!",
+        "early": "Frankfort is the capital of Kentucky. Only about 28,000 people live there! It is a very small capital.",
+        "growing": "Frankfort is Kentucky's capital city. With only about 28,000 people, it is one of America's smallest state capitals."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every spring, Louisville throws a two-week party before the Kentucky Derby. It starts with Thunder Over Louisville, one of the biggest fireworks shows in America.",
+      "levels": {
+        "starter": "Louisville has a big party every spring. It has fireworks!",
+        "early": "Louisville has a two-week party before the Kentucky Derby. It starts with a huge fireworks show!",
+        "growing": "Every spring, Louisville throws a two-week party before the Kentucky Derby. It starts with Thunder Over Louisville, one of the biggest fireworks shows in America!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "A tiny piece of Kentucky called the Kentucky Bend is cut off from the rest of the state by the Mississippi River. To drive there, you have to go through Tennessee!",
+      "levels": {
+        "starter": "A river cuts off part of Kentucky! You drive through Tennessee to get there.",
+        "early": "The Kentucky Bend is cut off by the Mississippi River. To drive there, you must go through Tennessee!",
+        "growing": "The Kentucky Bend is a tiny piece of Kentucky cut off by the Mississippi River. To drive there, you have to go through Tennessee!"
+      }
+    }
   ]
 }

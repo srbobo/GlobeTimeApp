@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-europe",
   "facts": [
-    { "topic": "geography", "text": "About a quarter of the Netherlands is below sea level. Long walls called dikes and big sand dunes keep the ocean from flooding the land." },
-    { "topic": "geography", "text": "The Netherlands is very flat. Its highest hill, the Vaalserberg, is only about 1,050 feet tall, lower than many city skyscrapers." },
-    { "topic": "geography", "text": "The great Rhine River flows into the sea through the Netherlands. The city of Rotterdam has the biggest seaport in all of Europe." },
-    { "topic": "landmarks", "text": "At Kinderdijk, 19 old windmills stand in a row. For hundreds of years they pumped water off the land to keep it dry." },
-    { "topic": "landmarks", "text": "Amsterdam has more than 60 miles of canals and more than 1,000 bridges. People live in houseboats and ride bikes along the water." },
-    { "topic": "population", "text": "About 17 million people live in the Netherlands. It is one of the most crowded countries in Europe, but it is also very neat and tidy." },
-    { "topic": "language", "text": "People in the Netherlands speak Dutch. To say thank you, you say dank je wel. Most Dutch people also speak English very well." },
-    { "topic": "religion", "text": "Many people in the Netherlands are Christian, Catholic or Protestant, and many others do not follow a religion. Nearly every town has a tall old church in the center." },
-    { "topic": "food", "text": "The Netherlands is famous for cheese. Gouda and Edam are named after Dutch towns, and at cheese markets, carriers in white suits haul big wheels on wooden sleds." },
-    { "topic": "food", "text": "A stroopwafel is two thin waffles stuck together with gooey caramel syrup. Dutch people rest one on top of a hot drink to warm it up." },
-    { "topic": "food", "text": "For breakfast, Dutch kids sprinkle chocolate sprinkles called hagelslag onto buttered bread. It is a normal, everyday breakfast!" },
-    { "topic": "culture", "text": "There are more bicycles than people in the Netherlands! Kids, grandparents, and even the king ride bikes on special bike paths." },
-    { "topic": "culture", "text": "Tulips are the flower of the Netherlands. Every spring, fields bloom in stripes of red, yellow, pink, and purple, and millions of bulbs are sold around the world." },
-    { "topic": "culture", "text": "Orange is the national color of the Netherlands, because the royal family is called the House of Orange. On big days, whole crowds dress in orange." },
-    { "topic": "history", "text": "Long ago, Dutch settlers built a town called New Amsterdam on an island in North America. It later became New York City." },
-    { "topic": "history", "text": "The Dutch have built land out of the sea for centuries. A whole province, Flevoland, was once underwater until people pumped the water away." },
-    { "topic": "government", "text": "The Netherlands is a kingdom. Amsterdam is the capital, but the king and the government work in another city called The Hague." },
-    { "topic": "science", "text": "A Dutch scientist named Antonie van Leeuwenhoek made powerful microscopes and was one of the first people ever to see tiny living things in a drop of water." },
-    { "topic": "people", "text": "The painter Vincent van Gogh came from the Netherlands. He painted swirling starry skies and bright yellow sunflowers that are famous around the world." },
-    { "topic": "sports", "text": "Speed skating is a national passion. When canals freeze, people skate for miles, and the Dutch have won more Olympic speed skating medals than any other country." },
-    { "topic": "holidays", "text": "In the weeks before December 5, Dutch children set a shoe by the fireplace at night. Sinterklaas leaves little gifts and spicy cookies called pepernoten." },
-    { "topic": "holidays", "text": "On King's Day in April, the whole country turns orange. People wear orange clothes, and kids sell their old toys at giant flea markets in the streets." },
-    { "topic": "animals", "text": "The famous black and white dairy cows called Holsteins first came from the Netherlands. Dutch cows graze in green fields crisscrossed by ditches." },
-    { "topic": "music", "text": "Street organs called draaiorgels are big, decorated music boxes on wheels. They play cheerful tunes in Dutch town squares." },
-    { "topic": "fun", "text": "Many people call the whole country Holland, but Holland is really just two of its twelve provinces, North Holland and South Holland." }
+    {
+      "topic": "geography",
+      "text": "About a quarter of the Netherlands is below sea level. Long walls called dikes and big sand dunes keep the ocean from flooding the land.",
+      "levels": {
+        "starter": "Some Dutch land is below the sea! Big walls keep the water out.",
+        "early": "About a quarter of the Netherlands is below sea level! Walls called dikes keep the ocean out.",
+        "growing": "About one quarter of the Netherlands lies below sea level. Long walls called dikes and big sand dunes stop the ocean from flooding the land."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Netherlands is very flat. Its highest hill, the Vaalserberg, is only about 1,050 feet tall, lower than many city skyscrapers.",
+      "levels": {
+        "starter": "The Netherlands is very flat! Its top hill is not very tall.",
+        "early": "The Netherlands is very flat. Its highest hill is lower than many skyscrapers!",
+        "growing": "The Netherlands is very flat. Its highest hill, the Vaalserberg, is only about 1,050 feet tall. Many city skyscrapers are taller!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The great Rhine River flows into the sea through the Netherlands. The city of Rotterdam has the biggest seaport in all of Europe.",
+      "levels": {
+        "starter": "Rotterdam has the biggest port in Europe! The Rhine River meets the sea here.",
+        "early": "The Rhine River flows into the sea through the Netherlands. Rotterdam has Europe's biggest seaport!",
+        "growing": "The great Rhine River reaches the sea by flowing through the Netherlands. Rotterdam, a Dutch city, has the biggest seaport in all of Europe."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "At Kinderdijk, 19 old windmills stand in a row. For hundreds of years they pumped water off the land to keep it dry.",
+      "levels": {
+        "starter": "Kinderdijk has a row of old windmills! They kept the land dry.",
+        "early": "At Kinderdijk, 19 old windmills stand in a row. They pumped water off the land!",
+        "growing": "At Kinderdijk, a row of 19 old windmills stands together. For hundreds of years, they pumped water off the land to keep it dry."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Amsterdam has more than 60 miles of canals and more than 1,000 bridges. People live in houseboats and ride bikes along the water.",
+      "levels": {
+        "starter": "Amsterdam has lots of canals and bridges! Some people live on boats.",
+        "early": "Amsterdam has more than 1,000 bridges! Some people there live on houseboats.",
+        "growing": "Amsterdam has over 60 miles of canals. It also has more than 1,000 bridges! Some people live on houseboats, and many ride bikes along the water."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 17 million people live in the Netherlands. It is one of the most crowded countries in Europe, but it is also very neat and tidy.",
+      "levels": {
+        "starter": "The Netherlands is very crowded. It is also very neat!",
+        "early": "About 17 million people live in the Netherlands. It is crowded, but very neat and tidy!",
+        "growing": "About 17 million people live in the Netherlands. It is one of the most crowded countries in Europe. Still, it is very neat and tidy!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in the Netherlands speak Dutch. To say thank you, you say dank je wel. Most Dutch people also speak English very well.",
+      "levels": {
+        "starter": "People here speak Dutch. Thank you is dank je wel!",
+        "early": "People in the Netherlands speak Dutch. Most of them speak English very well too!",
+        "growing": "People in the Netherlands speak Dutch, and thank you is dank je wel. Most Dutch people also speak English very well."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in the Netherlands are Christian, Catholic or Protestant, and many others do not follow a religion. Nearly every town has a tall old church in the center.",
+      "levels": {
+        "starter": "Many people are Christian. Most towns have a tall old church.",
+        "early": "Many people in the Netherlands are Christian. Many others do not follow a religion. Nearly every town has a tall old church!",
+        "growing": "Many people in the Netherlands are Christian, either Catholic or Protestant. Many others do not follow a religion. In the center of nearly every town stands a tall old church."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The Netherlands is famous for cheese. Gouda and Edam are named after Dutch towns, and at cheese markets, carriers in white suits haul big wheels on wooden sleds.",
+      "levels": {
+        "starter": "The Netherlands is famous for cheese! People in white carry big cheeses.",
+        "early": "The Netherlands is famous for cheese. Gouda and Edam are named after Dutch towns!",
+        "growing": "The Netherlands is famous for cheese. Gouda and Edam cheeses are named after Dutch towns. At cheese markets, carriers in white suits pull big cheese wheels on wooden sleds!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A stroopwafel is two thin waffles stuck together with gooey caramel syrup. Dutch people rest one on top of a hot drink to warm it up.",
+      "levels": {
+        "starter": "A stroopwafel has caramel inside! People set it on a hot drink.",
+        "early": "A stroopwafel is two thin waffles with gooey caramel inside. Dutch people warm it on a hot drink!",
+        "growing": "Two thin waffles stuck together with gooey caramel syrup make a stroopwafel. To warm one up, Dutch people rest it on top of a hot drink!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "For breakfast, Dutch kids sprinkle chocolate sprinkles called hagelslag onto buttered bread. It is a normal, everyday breakfast!",
+      "levels": {
+        "starter": "Dutch kids eat bread with sprinkles! They eat it in the morning.",
+        "early": "Dutch kids put chocolate sprinkles on bread. They eat it in the morning!",
+        "growing": "Dutch kids often eat buttered bread covered in chocolate sprinkles called hagelslag. It is a normal, everyday breakfast!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "There are more bicycles than people in the Netherlands! Kids, grandparents, and even the king ride bikes on special bike paths.",
+      "levels": {
+        "starter": "There are more bikes than people here! Even the king rides.",
+        "early": "The Netherlands has more bikes than people! Even the king rides a bike.",
+        "growing": "There are more bicycles than people in the Netherlands! Kids, grandparents, and even the king pedal along special bike paths."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Tulips are the flower of the Netherlands. Every spring, fields bloom in stripes of red, yellow, pink, and purple, and millions of bulbs are sold around the world.",
+      "levels": {
+        "starter": "Tulips are the flower of the Netherlands! Fields bloom in stripes.",
+        "early": "Tulips are the flower of the Netherlands. Every spring, fields bloom in colorful stripes!",
+        "growing": "Tulips are the flower of the Netherlands. Every spring, the fields bloom in stripes of red, yellow, pink, and purple. Millions of bulbs are sold around the world!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Orange is the national color of the Netherlands, because the royal family is called the House of Orange. On big days, whole crowds dress in orange.",
+      "levels": {
+        "starter": "Orange is the color of the Netherlands! Crowds dress in orange.",
+        "early": "Orange is the national color of the Netherlands. The royal family is called the House of Orange!",
+        "growing": "The royal family of the Netherlands is called the House of Orange. That is why orange is the national color! On big days, whole crowds dress in orange."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, Dutch settlers built a town called New Amsterdam on an island in North America. It later became New York City.",
+      "levels": {
+        "starter": "Dutch people built New Amsterdam! It became New York City.",
+        "early": "Long ago, Dutch settlers built a town called New Amsterdam. Later, it became New York City!",
+        "growing": "Long ago, Dutch settlers built a town on an island in North America. They called it New Amsterdam, and it later became New York City!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The Dutch have built land out of the sea for centuries. A whole province, Flevoland, was once underwater until people pumped the water away.",
+      "levels": {
+        "starter": "The Dutch make land from the sea! Flevoland was once underwater.",
+        "early": "For centuries, the Dutch have made land from the sea. A whole province, Flevoland, was once underwater!",
+        "growing": "The Dutch have been building land out of the sea for centuries. A whole province, Flevoland, was underwater until people pumped the water away!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The Netherlands is a kingdom. Amsterdam is the capital, but the king and the government work in another city called The Hague.",
+      "levels": {
+        "starter": "The Netherlands has a king! Amsterdam is the capital.",
+        "early": "Amsterdam is the capital of the Netherlands. But the king works in The Hague!",
+        "growing": "The Netherlands is a kingdom with Amsterdam as its capital. But the king and the government work in another city, The Hague."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A Dutch scientist named Antonie van Leeuwenhoek made powerful microscopes and was one of the first people ever to see tiny living things in a drop of water.",
+      "levels": {
+        "starter": "Antonie van Leeuwenhoek made strong microscopes. He saw tiny life in water!",
+        "early": "Antonie van Leeuwenhoek made powerful microscopes. He was among the first to see tiny living things!",
+        "growing": "A Dutch scientist, Antonie van Leeuwenhoek, made powerful microscopes. In a drop of water, he saw tiny living things. He was one of the first people ever to do so!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "The painter Vincent van Gogh came from the Netherlands. He painted swirling starry skies and bright yellow sunflowers that are famous around the world.",
+      "levels": {
+        "starter": "Vincent van Gogh was Dutch. He painted bright yellow sunflowers!",
+        "early": "The painter Vincent van Gogh came from the Netherlands. He painted starry skies and sunflowers!",
+        "growing": "Vincent van Gogh was a painter from the Netherlands. His swirling starry skies and bright yellow sunflowers are famous around the world."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Speed skating is a national passion. When canals freeze, people skate for miles, and the Dutch have won more Olympic speed skating medals than any other country.",
+      "levels": {
+        "starter": "The Dutch love speed skating! They skate on frozen canals.",
+        "early": "When canals freeze, Dutch people skate for miles! They have won the most Olympic speed skating medals.",
+        "growing": "Speed skating is a national passion in the Netherlands. When the canals freeze, people skate for miles. The Dutch have won more Olympic speed skating medals than any other country!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "In the weeks before December 5, Dutch children set a shoe by the fireplace at night. Sinterklaas leaves little gifts and spicy cookies called pepernoten.",
+      "levels": {
+        "starter": "Dutch kids set out a shoe. Sinterklaas leaves little gifts!",
+        "early": "Dutch kids set a shoe by the fireplace at night. Sinterklaas leaves gifts and spicy cookies!",
+        "growing": "Before December 5, Dutch children set a shoe by the fireplace at night. Sinterklaas leaves little gifts and spicy cookies called pepernoten!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On King's Day in April, the whole country turns orange. People wear orange clothes, and kids sell their old toys at giant flea markets in the streets.",
+      "levels": {
+        "starter": "On King's Day, everyone wears orange! Kids sell old toys.",
+        "early": "On King's Day in April, people wear orange. Kids sell their old toys in the streets!",
+        "growing": "On King's Day in April, the whole country turns orange. People wear orange clothes, and kids sell old toys at giant street flea markets!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The famous black and white dairy cows called Holsteins first came from the Netherlands. Dutch cows graze in green fields crisscrossed by ditches.",
+      "levels": {
+        "starter": "Holstein cows first came from here! They are black and white.",
+        "early": "Black and white Holstein cows first came from the Netherlands. They graze in green fields!",
+        "growing": "Famous black and white dairy cows called Holsteins first came from the Netherlands. Dutch cows graze in green fields with ditches running across them."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Street organs called draaiorgels are big, decorated music boxes on wheels. They play cheerful tunes in Dutch town squares.",
+      "levels": {
+        "starter": "Street organs are music boxes on wheels! They play happy songs.",
+        "early": "Street organs are big, decorated music boxes on wheels. They play cheerful tunes in town squares!",
+        "growing": "Big, decorated music boxes on wheels are called street organs, or draaiorgels. In Dutch town squares, they play cheerful tunes!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Many people call the whole country Holland, but Holland is really just two of its twelve provinces, North Holland and South Holland.",
+      "levels": {
+        "starter": "Many call the country Holland. But Holland is only part of it!",
+        "early": "Many people call the whole country Holland. But Holland is really just two of its twelve provinces!",
+        "growing": "People often call the whole country Holland. Really, Holland is just two of its twelve provinces: North Holland and South Holland."
+      }
+    }
   ]
 }

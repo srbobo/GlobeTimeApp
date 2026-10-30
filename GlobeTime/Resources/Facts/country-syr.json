@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-asia",
   "facts": [
-    { "topic": "geography", "text": "Syria is a country in the Middle East with a coast on the Mediterranean Sea. Behind the coast rise green mountains, and beyond them lies a wide, dry desert." },
-    { "topic": "geography", "text": "The Euphrates River, one of the great rivers of the ancient world, flows across eastern Syria. Farmers have grown wheat and cotton along its banks for thousands of years." },
-    { "topic": "population", "text": "About 20 million people call Syria home. The two biggest cities are Damascus, the capital, and Aleppo in the north, both of which are thousands of years old." },
-    { "topic": "language", "text": "People in Syria speak Arabic. Some also speak Kurdish or Armenian, and Syrians are known for greeting visitors with ahlan wa sahlan, which means welcome." },
-    { "topic": "language", "text": "In the mountain village of Maaloula, some people still speak Aramaic, a very old language that was spoken across the Middle East about 2,000 years ago." },
-    { "topic": "food", "text": "Hummus, a creamy dip made from mashed chickpeas, garlic, and lemon, is a favorite in Syria. People scoop it up with warm, puffy flatbread." },
-    { "topic": "food", "text": "Kibbeh is a beloved Syrian food, little football-shaped balls of spiced ground meat and cracked wheat, crispy on the outside and soft inside." },
-    { "topic": "food", "text": "In the old market of Damascus, a famous ice cream shop pounds its ice cream with giant wooden mallets until it is stretchy, then rolls it in crushed pistachios." },
-    { "topic": "religion", "text": "Most people in Syria are Muslim, and there are also Christian communities that go back almost to the time of Jesus. Mosques and churches often stand in the same neighborhood." },
-    { "topic": "landmarks", "text": "The Umayyad Mosque in Damascus is one of the oldest and largest mosques in the world, built more than 1,300 years ago. Its courtyard shimmers with golden mosaics." },
-    { "topic": "landmarks", "text": "Krak des Chevaliers is a huge stone castle on a hill in Syria. Built about 900 years ago, it has thick double walls and is one of the best-kept castles from the Middle Ages." },
-    { "topic": "landmarks", "text": "In the city of Hama, giant wooden waterwheels called norias turn slowly in the river. Some are as tall as a six-story building and groan loudly as they lift water into channels." },
-    { "topic": "landmarks", "text": "The ancient city of Palmyra rises out of the Syrian desert at an oasis of palm trees. Long ago, camel caravans carrying silk and spices stopped there to rest." },
-    { "topic": "history", "text": "Damascus is one of the oldest cities on Earth where people have lived without ever leaving. Families have called it home for thousands and thousands of years." },
-    { "topic": "history", "text": "In the ancient Syrian city of Ugarit, people wrote one of the world's first alphabets more than 3,000 years ago, pressing wedge-shaped marks into clay tablets." },
-    { "topic": "people", "text": "Queen Zenobia ruled the desert city of Palmyra about 1,700 years ago. She was a brave and clever queen who spoke many languages and led her kingdom herself." },
-    { "topic": "animals", "text": "Pet hamsters all over the world are descended from golden hamsters found near the Syrian city of Aleppo. That is why they are called Syrian hamsters!" },
-    { "topic": "animals", "text": "The Damascus goat has huge floppy ears that can hang down longer than a ruler. In Syria, these gentle goats are prized for their rich milk." },
-    { "topic": "culture", "text": "Aleppo is famous for its green soap made from olive oil and laurel oil. Soap makers have been cutting it into blocks and stacking it to dry for more than 1,000 years." },
-    { "topic": "culture", "text": "Damascus craftsmen make wooden boxes and tables inlaid with tiny pieces of mother-of-pearl and different woods, fitted together into sparkling star patterns." },
-    { "topic": "music", "text": "Syrians love to dance the dabke at weddings and parties. Everyone holds hands in a line and stomps and kicks in rhythm while a drum and a flute play." },
-    { "topic": "sports", "text": "Soccer is the most popular sport in Syria. A Syrian athlete named Ghada Shouaa won an Olympic gold medal in the heptathlon, a contest of seven track and field events." },
-    { "topic": "science", "text": "A doctor from Damascus named Ibn al-Nafis figured out about 750 years ago that blood travels from the heart through the lungs and back, long before doctors in Europe knew." },
-    { "topic": "holidays", "text": "During the holy month of Ramadan, the streets of Damascus glow with lanterns at night, and families gather after sunset for big meals with dates, soups, and sweets." },
-    { "topic": "fun", "text": "Damascus is nicknamed the City of Jasmine because sweet-smelling jasmine vines climb over the walls and doorways of its old houses." }
+    {
+      "topic": "geography",
+      "text": "Syria is a country in the Middle East with a coast on the Mediterranean Sea. Behind the coast rise green mountains, and beyond them lies a wide, dry desert.",
+      "levels": {
+        "starter": "Syria has a coast and green mountains. It has a dry desert too!",
+        "early": "Syria is a country in the Middle East. It has a coast, green mountains, and a dry desert!",
+        "growing": "Syria is a Middle East country with a coast on the Mediterranean Sea. Green mountains rise behind the coast, and beyond them lies a wide, dry desert."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Euphrates River, one of the great rivers of the ancient world, flows across eastern Syria. Farmers have grown wheat and cotton along its banks for thousands of years.",
+      "levels": {
+        "starter": "The Euphrates is a great river. Farmers grow wheat by it!",
+        "early": "The Euphrates River flows across Syria. Farmers have grown wheat by it for thousands of years!",
+        "growing": "The Euphrates, one of the great rivers of the ancient world, flows across eastern Syria. For thousands of years, farmers have grown wheat and cotton along its banks."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 20 million people call Syria home. The two biggest cities are Damascus, the capital, and Aleppo in the north, both of which are thousands of years old.",
+      "levels": {
+        "starter": "Damascus and Aleppo are big cities. They are very old!",
+        "early": "About 20 million people call Syria home. Damascus and Aleppo are thousands of years old!",
+        "growing": "About 20 million people call Syria home. The two biggest cities are Damascus, the capital, and Aleppo in the north. Both are thousands of years old!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Syria speak Arabic. Some also speak Kurdish or Armenian, and Syrians are known for greeting visitors with ahlan wa sahlan, which means welcome.",
+      "levels": {
+        "starter": "Syrians say ahlan wa sahlan. It means welcome!",
+        "early": "People in Syria speak Arabic. Syrians greet visitors with ahlan wa sahlan. It means welcome!",
+        "growing": "People in Syria speak Arabic, and some also speak Kurdish or Armenian. Syrians are known for greeting visitors with ahlan wa sahlan, which means welcome."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "In the mountain village of Maaloula, some people still speak Aramaic, a very old language that was spoken across the Middle East about 2,000 years ago.",
+      "levels": {
+        "starter": "Some people in Maaloula speak Aramaic. It is very old!",
+        "early": "In the village of Maaloula, some people still speak Aramaic. It is a very old language!",
+        "growing": "In the mountain village of Maaloula, some people still speak Aramaic. This very old language was spoken across the Middle East about 2,000 years ago."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Hummus, a creamy dip made from mashed chickpeas, garlic, and lemon, is a favorite in Syria. People scoop it up with warm, puffy flatbread.",
+      "levels": {
+        "starter": "Hummus is a creamy dip. People in Syria love it!",
+        "early": "Hummus is a favorite dip in Syria. It is made from mashed chickpeas! People scoop it with bread.",
+        "growing": "Hummus is a creamy dip made from mashed chickpeas, garlic, and lemon. It is a favorite in Syria, scooped up with warm, puffy flatbread."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Kibbeh is a beloved Syrian food, little football-shaped balls of spiced ground meat and cracked wheat, crispy on the outside and soft inside.",
+      "levels": {
+        "starter": "Kibbeh are little balls of meat. They are crispy outside!",
+        "early": "Kibbeh is a beloved Syrian food. The little meat balls are crispy outside and soft inside!",
+        "growing": "Kibbeh is a beloved Syrian food. It is little football-shaped balls of spiced ground meat and cracked wheat. They are crispy outside and soft inside!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "In the old market of Damascus, a famous ice cream shop pounds its ice cream with giant wooden mallets until it is stretchy, then rolls it in crushed pistachios.",
+      "levels": {
+        "starter": "A shop in Damascus pounds ice cream! It gets stretchy.",
+        "early": "A Damascus shop pounds ice cream with wooden mallets. It gets stretchy!",
+        "growing": "A famous ice cream shop in the old market of Damascus uses giant wooden mallets. It pounds the ice cream until stretchy, then rolls it in crushed pistachios!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Syria are Muslim, and there are also Christian communities that go back almost to the time of Jesus. Mosques and churches often stand in the same neighborhood.",
+      "levels": {
+        "starter": "Most Syrians are Muslim. Some are Christian. Mosques and churches stand close!",
+        "early": "Most people in Syria are Muslim. There are also very old Christian groups. Mosques and churches often stand close by!",
+        "growing": "Most people in Syria are Muslim. Some Christian communities there go back almost to the time of Jesus. Mosques and churches often share the same neighborhood."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Umayyad Mosque in Damascus is one of the oldest and largest mosques in the world, built more than 1,300 years ago. Its courtyard shimmers with golden mosaics.",
+      "levels": {
+        "starter": "The Umayyad Mosque is very old! It shines with gold.",
+        "early": "The Umayyad Mosque is in Damascus. It is one of the world's oldest mosques! Its courtyard shines with gold.",
+        "growing": "The Umayyad Mosque in Damascus is one of the world's oldest and largest mosques. It was built more than 1,300 years ago. Its courtyard shimmers with golden mosaics."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Krak des Chevaliers is a huge stone castle on a hill in Syria. Built about 900 years ago, it has thick double walls and is one of the best-kept castles from the Middle Ages.",
+      "levels": {
+        "starter": "Krak des Chevaliers is a huge castle! It sits on a hill.",
+        "early": "Krak des Chevaliers is a huge stone castle in Syria. It has thick double walls!",
+        "growing": "Krak des Chevaliers is a huge stone castle in Syria, built about 900 years ago. It has thick double walls. It is one of the best-kept castles from the Middle Ages!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the city of Hama, giant wooden waterwheels called norias turn slowly in the river. Some are as tall as a six-story building and groan loudly as they lift water into channels.",
+      "levels": {
+        "starter": "Hama has giant wooden wheels. They lift water!",
+        "early": "In Hama, giant wooden waterwheels turn in the river. Some are as tall as a six-story building!",
+        "growing": "In Hama, giant wooden waterwheels called norias turn slowly in the river. Some are as tall as a six-story building! They groan loudly as they lift water into channels."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The ancient city of Palmyra rises out of the Syrian desert at an oasis of palm trees. Long ago, camel caravans carrying silk and spices stopped there to rest.",
+      "levels": {
+        "starter": "Palmyra is a very old desert city. Camels rested there!",
+        "early": "Palmyra is an ancient city in the Syrian desert. Long ago, camels carrying silk stopped there to rest!",
+        "growing": "The ancient city of Palmyra sits at a palm tree oasis in the Syrian desert. Long ago, camel caravans carrying silk and spices stopped there to rest."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Damascus is one of the oldest cities on Earth where people have lived without ever leaving. Families have called it home for thousands and thousands of years.",
+      "levels": {
+        "starter": "Damascus is so old! Families never left it.",
+        "early": "Damascus is a very old city. People have never stopped living there! That has gone on for thousands of years.",
+        "growing": "Damascus is one of the oldest cities on Earth where people have always lived. Families have called it home for thousands and thousands of years."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In the ancient Syrian city of Ugarit, people wrote one of the world's first alphabets more than 3,000 years ago, pressing wedge-shaped marks into clay tablets.",
+      "levels": {
+        "starter": "Ugarit had one of the first alphabets! It was in Syria.",
+        "early": "In Ugarit, people wrote one of the world's first alphabets. They pressed marks into clay!",
+        "growing": "In the ancient Syrian city of Ugarit, people wrote one of the world's first alphabets. That was more than 3,000 years ago! They pressed wedge-shaped marks into clay tablets."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Queen Zenobia ruled the desert city of Palmyra about 1,700 years ago. She was a brave and clever queen who spoke many languages and led her kingdom herself.",
+      "levels": {
+        "starter": "Queen Zenobia ruled Palmyra. She was brave and clever!",
+        "early": "Queen Zenobia ruled Palmyra about 1,700 years ago. She was brave and clever and spoke many languages!",
+        "growing": "Queen Zenobia ruled the desert city of Palmyra about 1,700 years ago. She was a brave, clever queen who spoke many languages and led her kingdom herself."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Pet hamsters all over the world are descended from golden hamsters found near the Syrian city of Aleppo. That is why they are called Syrian hamsters!",
+      "levels": {
+        "starter": "Pet hamsters came from Syria! People call them Syrian.",
+        "early": "Pet hamsters came from golden hamsters found near Aleppo. That is why they are called Syrian hamsters!",
+        "growing": "Pet hamsters around the world come from golden hamsters found near Aleppo, Syria. That is why people call them Syrian hamsters!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Damascus goat has huge floppy ears that can hang down longer than a ruler. In Syria, these gentle goats are prized for their rich milk.",
+      "levels": {
+        "starter": "The Damascus goat has big floppy ears!",
+        "early": "The Damascus goat has huge floppy ears. They can hang down longer than a ruler!",
+        "growing": "The Damascus goat has huge floppy ears that can hang longer than a ruler. In Syria, these gentle goats are prized for their rich milk."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Aleppo is famous for its green soap made from olive oil and laurel oil. Soap makers have been cutting it into blocks and stacking it to dry for more than 1,000 years.",
+      "levels": {
+        "starter": "Aleppo makes green soap. It is made from oil!",
+        "early": "Aleppo is famous for green soap. It is made from olive oil! Soap makers have made it for over 1,000 years.",
+        "growing": "Aleppo is famous for green soap made from olive oil and laurel oil. For over 1,000 years, makers have cut it into blocks and stacked them to dry."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Damascus craftsmen make wooden boxes and tables inlaid with tiny pieces of mother-of-pearl and different woods, fitted together into sparkling star patterns.",
+      "levels": {
+        "starter": "Damascus boxes have star patterns. They sparkle!",
+        "early": "Craftsmen in Damascus make wooden boxes with tiny shiny pieces. They form sparkling stars!",
+        "growing": "Craftsmen in Damascus decorate wooden boxes and tables with tiny pieces of mother-of-pearl. The pieces and different woods fit together into sparkling star patterns."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Syrians love to dance the dabke at weddings and parties. Everyone holds hands in a line and stomps and kicks in rhythm while a drum and a flute play.",
+      "levels": {
+        "starter": "Syrians dance the dabke! They hold hands and stomp.",
+        "early": "Syrians love to dance the dabke at weddings. Everyone holds hands in a line and stomps!",
+        "growing": "Syrians love to dance the dabke at weddings and parties. Everyone holds hands in a line and stomps and kicks in rhythm. A drum and a flute play along!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the most popular sport in Syria. A Syrian athlete named Ghada Shouaa won an Olympic gold medal in the heptathlon, a contest of seven track and field events.",
+      "levels": {
+        "starter": "Syria loves soccer! A Syrian woman won Olympic gold.",
+        "early": "Soccer is the top sport in Syria. Ghada Shouaa from Syria won an Olympic gold medal!",
+        "growing": "Soccer is the most popular sport in Syria. Syrian athlete Ghada Shouaa won Olympic gold in the heptathlon. It is a contest of seven track and field events!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A doctor from Damascus named Ibn al-Nafis figured out about 750 years ago that blood travels from the heart through the lungs and back, long before doctors in Europe knew.",
+      "levels": {
+        "starter": "A Damascus doctor learned how blood moves! It was long ago.",
+        "early": "Ibn al-Nafis was a doctor from Damascus. He found out how blood goes through the lungs!",
+        "growing": "About 750 years ago, Ibn al-Nafis of Damascus figured out how blood travels. It goes from the heart through the lungs and back. Doctors in Europe learned it much later!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "During the holy month of Ramadan, the streets of Damascus glow with lanterns at night, and families gather after sunset for big meals with dates, soups, and sweets.",
+      "levels": {
+        "starter": "In Ramadan, Damascus glows with lanterns! Families eat after sunset.",
+        "early": "During Ramadan, the streets of Damascus glow with lanterns. Families share big meals after sunset!",
+        "growing": "During the holy month of Ramadan, lanterns make the streets of Damascus glow at night. Families gather after sunset for big meals with dates, soups, and sweets."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Damascus is nicknamed the City of Jasmine because sweet-smelling jasmine vines climb over the walls and doorways of its old houses.",
+      "levels": {
+        "starter": "Damascus is the City of Jasmine! The flowers smell sweet.",
+        "early": "Damascus is called the City of Jasmine. Sweet jasmine vines climb over its old houses!",
+        "growing": "Damascus is nicknamed the City of Jasmine. Sweet-smelling jasmine vines climb over the walls and doorways of its old houses."
+      }
+    }
   ]
 }

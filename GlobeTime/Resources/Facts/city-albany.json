@@ -6,103 +6,228 @@
   "facts": [
     {
       "topic": "geography",
-      "text": "Albany sits on the west bank of the Hudson River, about 150 miles north of New York City, with the Adirondack Mountains rising to the north."
+      "text": "Albany sits on the west bank of the Hudson River, about 150 miles north of New York City, with the Adirondack Mountains rising to the north.",
+      "levels": {
+        "starter": "Albany is by the Hudson River. Mountains are to the north!",
+        "early": "Albany sits on the Hudson River. It is about 150 miles north of New York City! Mountains rise to the north.",
+        "growing": "Albany sits on the west bank of the Hudson River. It is about 150 miles north of New York City. The Adirondack Mountains rise to the north."
+      }
     },
     {
       "topic": "geography",
-      "text": "Big ships can sail all the way up the Hudson River from the ocean to Albany, so the city has a working port even though it is far from the sea."
+      "text": "Big ships can sail all the way up the Hudson River from the ocean to Albany, so the city has a working port even though it is far from the sea.",
+      "levels": {
+        "starter": "Big ships can sail to Albany! It is far from the sea.",
+        "early": "Big ships can sail up the Hudson River to Albany. So the city has a port, far from the sea!",
+        "growing": "Big ships can sail up the Hudson River from the ocean to Albany. So the city has a working port, even though it is far from the sea!"
+      }
     },
     {
       "topic": "population",
-      "text": "About 100,000 people live in Albany, which makes it much smaller than New York City even though Albany is the state capital."
+      "text": "About 100,000 people live in Albany, which makes it much smaller than New York City even though Albany is the state capital.",
+      "levels": {
+        "starter": "Albany is the state capital. But New York City is much bigger!",
+        "early": "About 100,000 people live in Albany. Albany is the state capital. But New York City is much bigger!",
+        "growing": "About 100,000 people live in Albany. It is much smaller than New York City, even though Albany is the capital."
+      }
     },
     {
       "topic": "government",
-      "text": "Albany is the capital of New York State. The governor and the state lawmakers work in the Capitol building, and the governor lives in a mansion nearby."
+      "text": "Albany is the capital of New York State. The governor and the state lawmakers work in the Capitol building, and the governor lives in a mansion nearby.",
+      "levels": {
+        "starter": "Albany is the capital of New York. The governor works there!",
+        "early": "Albany is the capital of New York. The governor and lawmakers work in the Capitol. The governor lives in a mansion nearby!",
+        "growing": "Albany is the capital of New York State. The governor and state lawmakers work in the Capitol building. The governor lives in a mansion nearby!"
+      }
     },
     {
       "topic": "landmarks",
-      "text": "The New York State Capitol in Albany took more than 30 years to build and has no dome, which is unusual for a capitol building."
+      "text": "The New York State Capitol in Albany took more than 30 years to build and has no dome, which is unusual for a capitol building.",
+      "levels": {
+        "starter": "The Capitol in Albany has no dome! It took a long time to build.",
+        "early": "The New York State Capitol in Albany has no dome! It took more than 30 years to build.",
+        "growing": "The New York State Capitol in Albany took more than 30 years to build. It has no dome, which is unusual for a capitol building!"
+      }
     },
     {
       "topic": "landmarks",
-      "text": "Inside the Capitol in Albany is the Million Dollar Staircase, where stone carvers chiseled hundreds of faces, including famous people and their own friends and family."
+      "text": "Inside the Capitol in Albany is the Million Dollar Staircase, where stone carvers chiseled hundreds of faces, including famous people and their own friends and family.",
+      "levels": {
+        "starter": "The Capitol has a stone staircase. It has lots of carved faces!",
+        "early": "The Capitol in Albany has the Million Dollar Staircase. Carvers made hundreds of faces, even of friends and family!",
+        "growing": "Inside the Capitol in Albany is the Million Dollar Staircase. Stone carvers chiseled hundreds of faces into it. Some are famous people, and some are the carvers' own friends and family!"
+      }
     },
     {
       "topic": "landmarks",
-      "text": "The Egg is a theater in downtown Albany shaped exactly like a giant egg lying on its side, and concerts and plays happen inside it."
+      "text": "The Egg is a theater in downtown Albany shaped exactly like a giant egg lying on its side, and concerts and plays happen inside it.",
+      "levels": {
+        "starter": "The Egg is a theater in Albany. It looks like a giant egg!",
+        "early": "The Egg is a theater in Albany. It is shaped like a giant egg on its side! Concerts and plays happen inside.",
+        "growing": "The Egg is a theater in downtown Albany. It is shaped exactly like a giant egg lying on its side. Concerts and plays happen inside it!"
+      }
     },
     {
       "topic": "landmarks",
-      "text": "A statue of Nipper, the dog from old record player ads, sits on a rooftop in Albany. He is 28 feet tall and weighs about 4 tons."
+      "text": "A statue of Nipper, the dog from old record player ads, sits on a rooftop in Albany. He is 28 feet tall and weighs about 4 tons.",
+      "levels": {
+        "starter": "Nipper the dog sits on a roof! He is a giant statue in Albany.",
+        "early": "Nipper the dog sits on a rooftop in Albany. This statue is 28 feet tall! He weighs about 4 tons.",
+        "growing": "Nipper was the dog in old record player ads. A statue of him sits on a rooftop in Albany. He is 28 feet tall and weighs about 4 tons!"
+      }
     },
     {
       "topic": "language",
-      "text": "Albany was settled by Dutch speakers, and Dutch words like stoop, for front steps, and cookie became part of American English."
+      "text": "Albany was settled by Dutch speakers, and Dutch words like stoop, for front steps, and cookie became part of American English.",
+      "levels": {
+        "starter": "Long ago, Dutch people lived in Albany. The word cookie comes from Dutch!",
+        "early": "Albany was settled by Dutch speakers. The words cookie and stoop came from Dutch! A stoop is front steps.",
+        "growing": "Albany was settled by people who spoke Dutch. Dutch words like cookie and stoop, which means front steps, became part of American English!"
+      }
     },
     {
       "topic": "language",
-      "text": "The name Albany comes from a Scottish title, the Duke of Albany, which belonged to the brother of the king of England when the English took over in the 1660s."
+      "text": "The name Albany comes from a Scottish title, the Duke of Albany, which belonged to the brother of the king of England when the English took over in the 1660s.",
+      "levels": {
+        "starter": "Albany got its name from a duke. He was the king's brother!",
+        "early": "Albany is named after the Duke of Albany. The Duke of Albany was the English king's brother.",
+        "growing": "The name Albany comes from a Scottish title, the Duke of Albany. It belonged to the English king's brother when the English took over in the 1660s."
+      }
     },
     {
       "topic": "food",
-      "text": "Albany lies in apple country, and every fall families pick apples, drink fresh cider, and eat warm apple cider doughnuts from nearby orchards."
+      "text": "Albany lies in apple country, and every fall families pick apples, drink fresh cider, and eat warm apple cider doughnuts from nearby orchards.",
+      "levels": {
+        "starter": "Albany has lots of apples! Families pick them in the fall.",
+        "early": "Albany is in apple country. Every fall, families pick apples and drink fresh cider! They eat cider doughnuts too.",
+        "growing": "Albany lies in apple country. Every fall, families pick apples and drink fresh cider. They also eat warm apple cider doughnuts from nearby orchards!"
+      }
     },
     {
       "topic": "food",
-      "text": "Freihofer's bakery has been baking in the Albany area for more than a hundred years, and its chocolate chip cookies are a beloved treat all around the region."
+      "text": "Freihofer's bakery has been baking in the Albany area for more than a hundred years, and its chocolate chip cookies are a beloved treat all around the region.",
+      "levels": {
+        "starter": "Freihofer's bakes chocolate chip cookies. People near Albany love them!",
+        "early": "Freihofer's bakery near Albany is over a hundred years old. People love its chocolate chip cookies!",
+        "growing": "Freihofer's bakery has been baking in the Albany area for more than a hundred years. Its chocolate chip cookies are a beloved treat all around the region!"
+      }
     },
     {
       "topic": "religion",
-      "text": "The First Church in Albany was started by Dutch settlers in 1642, and it still has a carved wooden pulpit from 1656, the oldest in the United States."
+      "text": "The First Church in Albany was started by Dutch settlers in 1642, and it still has a carved wooden pulpit from 1656, the oldest in the United States.",
+      "levels": {
+        "starter": "Dutch settlers started a church in Albany. It is very old!",
+        "early": "Dutch settlers started the First Church in Albany long ago. Its carved wooden pulpit is the oldest in America!",
+        "growing": "The First Church in Albany was started by Dutch settlers in 1642. It still has a carved wooden pulpit from 1656, the oldest in the United States."
+      }
     },
     {
       "topic": "religion",
-      "text": "Albany's Cathedral of the Immaculate Conception, finished in the 1850s, is one of the oldest Catholic cathedrals in the United States."
+      "text": "Albany's Cathedral of the Immaculate Conception, finished in the 1850s, is one of the oldest Catholic cathedrals in the United States.",
+      "levels": {
+        "starter": "Albany has a very old church! It is a Catholic cathedral.",
+        "early": "Albany has a Catholic cathedral from the 1850s. It is one of the oldest in the country!",
+        "growing": "Albany's Cathedral of the Immaculate Conception was finished in the 1850s. It is one of the oldest Catholic cathedrals in the United States."
+      }
     },
     {
       "topic": "culture",
-      "text": "Every May, Albany holds a Tulip Festival in Washington Park, where more than 100,000 tulips bloom to celebrate the city's Dutch beginnings."
+      "text": "Every May, Albany holds a Tulip Festival in Washington Park, where more than 100,000 tulips bloom to celebrate the city's Dutch beginnings.",
+      "levels": {
+        "starter": "Albany has a Tulip Festival in May. Lots and lots of tulips bloom!",
+        "early": "Every May, Albany holds a Tulip Festival. More than 100,000 tulips bloom in Washington Park! It celebrates the city's Dutch beginnings.",
+        "growing": "Every May, Albany holds a Tulip Festival in Washington Park. More than 100,000 tulips bloom to celebrate the city's Dutch beginnings!"
+      }
     },
     {
       "topic": "culture",
-      "text": "Before the Tulip Festival, people in Albany dress in Dutch costumes and scrub State Street with brooms and buckets, a tradition borrowed from the Netherlands."
+      "text": "Before the Tulip Festival, people in Albany dress in Dutch costumes and scrub State Street with brooms and buckets, a tradition borrowed from the Netherlands.",
+      "levels": {
+        "starter": "People scrub State Street with brooms! They wear Dutch costumes in Albany.",
+        "early": "People in Albany dress in Dutch costumes. They scrub State Street with brooms and buckets! It happens before the Tulip Festival.",
+        "growing": "Before the Tulip Festival, people in Albany dress in Dutch costumes. They scrub State Street with brooms and buckets, a tradition borrowed from the Netherlands."
+      }
     },
     {
       "topic": "history",
-      "text": "Albany is one of the oldest cities in the United States. Dutch traders built Fort Orange there in 1624 to trade beaver furs with the Native peoples."
+      "text": "Albany is one of the oldest cities in the United States. Dutch traders built Fort Orange there in 1624 to trade beaver furs with the Native peoples.",
+      "levels": {
+        "starter": "Albany is a very old city! Dutch traders built a fort there.",
+        "early": "Albany is one of the oldest American cities. Dutch traders built Fort Orange there in 1624. They traded furs with Native peoples.",
+        "growing": "Albany is one of the oldest cities in the United States. Dutch traders built Fort Orange there in 1624. They traded beaver furs with the Native peoples."
+      }
     },
     {
       "topic": "history",
-      "text": "In 1825 the Erie Canal opened, linking Albany on the Hudson River to the Great Lakes, and boats full of grain and goods made the city rich."
+      "text": "In 1825 the Erie Canal opened, linking Albany on the Hudson River to the Great Lakes, and boats full of grain and goods made the city rich.",
+      "levels": {
+        "starter": "A canal linked Albany to big lakes. Boats made the city rich!",
+        "early": "The Erie Canal opened in 1825. It linked Albany to the Great Lakes! Boats full of goods made the city rich.",
+        "growing": "In 1825, the Erie Canal opened. It linked Albany on the Hudson River to the Great Lakes. Boats full of grain and goods made the city rich!"
+      }
     },
     {
       "topic": "history",
-      "text": "Alexander Hamilton married Elizabeth Schuyler in 1780 at her family's mansion in Albany, and you can still visit the house."
+      "text": "Alexander Hamilton married Elizabeth Schuyler in 1780 at her family's mansion in Albany, and you can still visit the house.",
+      "levels": {
+        "starter": "Alexander Hamilton got married in Albany! You can visit the house.",
+        "early": "Alexander Hamilton married Elizabeth Schuyler in Albany. It was at her family's mansion. You can still visit it!",
+        "growing": "Alexander Hamilton married Elizabeth Schuyler in 1780. The wedding was at her family's mansion in Albany. You can still visit the house!"
+      }
     },
     {
       "topic": "animals",
-      "text": "The Albany Pine Bush is a rare sandy pine forest on the edge of the city, and it is home to the tiny, endangered Karner blue butterfly."
+      "text": "The Albany Pine Bush is a rare sandy pine forest on the edge of the city, and it is home to the tiny, endangered Karner blue butterfly.",
+      "levels": {
+        "starter": "A sandy pine forest is by Albany. A tiny blue butterfly lives there!",
+        "early": "The Albany Pine Bush is a rare sandy pine forest. It is home to the tiny Karner blue butterfly!",
+        "growing": "The Albany Pine Bush is a rare sandy pine forest at the city's edge. It is home to the tiny, endangered Karner blue butterfly."
+      }
     },
     {
       "topic": "animals",
-      "text": "Bald eagles have returned to the Hudson River near Albany, and in winter you can spot them perched in tall trees watching for fish."
+      "text": "Bald eagles have returned to the Hudson River near Albany, and in winter you can spot them perched in tall trees watching for fish.",
+      "levels": {
+        "starter": "Bald eagles are back near Albany! They watch for fish.",
+        "early": "Bald eagles are back on the Hudson River near Albany! In winter, they watch for fish from tall trees.",
+        "growing": "Bald eagles have returned to the Hudson River near Albany. In winter, you can spot them perched in tall trees, watching for fish!"
+      }
     },
     {
       "topic": "science",
-      "text": "The New York State Museum in Albany is the oldest state museum in the country, and inside you can see the bones of a mastodon dug up near the city."
+      "text": "The New York State Museum in Albany is the oldest state museum in the country, and inside you can see the bones of a mastodon dug up near the city.",
+      "levels": {
+        "starter": "The museum in Albany is very old! It has mastodon bones.",
+        "early": "Albany has the oldest state museum in the country. Inside, you can see the bones of a mastodon!",
+        "growing": "The New York State Museum in Albany is the oldest state museum in the country. Inside, you can see the bones of a mastodon dug up near the city!"
+      }
     },
     {
       "topic": "science",
-      "text": "The sandy hills of the Albany Pine Bush were left behind by a giant lake that covered the area when the last ice age glaciers melted."
+      "text": "The sandy hills of the Albany Pine Bush were left behind by a giant lake that covered the area when the last ice age glaciers melted.",
+      "levels": {
+        "starter": "The Pine Bush has sandy hills. A giant lake left them long ago!",
+        "early": "The Albany Pine Bush has sandy hills. A giant lake left them behind! That was when ice age glaciers melted.",
+        "growing": "The sandy hills of the Albany Pine Bush were left by a giant lake. That lake covered the area when the last ice age glaciers melted."
+      }
     },
     {
       "topic": "sports",
-      "text": "In winter, an outdoor ice skating rink opens at the Empire State Plaza in Albany, right beneath the tall Corning Tower."
+      "text": "In winter, an outdoor ice skating rink opens at the Empire State Plaza in Albany, right beneath the tall Corning Tower.",
+      "levels": {
+        "starter": "In winter, you can skate in Albany! The rink is outside.",
+        "early": "In winter, an outdoor ice skating rink opens in Albany. It is right below the tall Corning Tower!",
+        "growing": "In winter, an outdoor ice skating rink opens at the Empire State Plaza in Albany. It sits right beneath the tall Corning Tower!"
+      }
     },
     {
       "topic": "fun",
-      "text": "The Corning Tower in Albany is 44 stories high, and it is the tallest building in all of New York State outside of New York City."
+      "text": "The Corning Tower in Albany is 44 stories high, and it is the tallest building in all of New York State outside of New York City.",
+      "levels": {
+        "starter": "The Corning Tower is so tall! It is in Albany.",
+        "early": "The Corning Tower in Albany is 44 stories high! Only New York City has taller buildings in the state.",
+        "growing": "The Corning Tower in Albany is 44 stories high. Outside of New York City, it is the tallest building in New York State!"
+      }
     }
   ]
 }

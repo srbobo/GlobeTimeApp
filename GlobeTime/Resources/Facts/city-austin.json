@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-tx",
   "facts": [
-    { "topic": "geography", "text": "Austin sits in central Texas where the flat farmland to the east meets the rolling, rocky Texas Hill Country to the west. The Colorado River of Texas flows right through downtown." },
-    { "topic": "geography", "text": "In the middle of Austin, the river is dammed to form Lady Bird Lake. People kayak, paddleboard, and jog around it, but no motorboats are allowed on it." },
-    { "topic": "geography", "text": "Barton Springs is a natural swimming hole in Austin fed by underground springs. Its water stays about 68 degrees all year, cool in summer and steamy in winter." },
-    { "topic": "population", "text": "Nearly one million people live in Austin, making it one of the largest cities in the United States, and it has been one of the fastest-growing big cities in the country." },
-    { "topic": "landmarks", "text": "The Texas State Capitol in Austin is built of pink granite and stands about 14 feet taller than the United States Capitol in Washington. A statue called the Goddess of Liberty stands on top." },
-    { "topic": "landmarks", "text": "The tall clock tower at the University of Texas glows bright orange at night whenever the Longhorns win a big game." },
-    { "topic": "landmarks", "text": "Austin still has old moonlight towers from the 1890s, 165-foot iron towers that light up neighborhoods from way up high. It is the only city in the world that still has them." },
-    { "topic": "landmarks", "text": "Outside the Bullock Texas State History Museum in Austin stands a giant bronze star about 35 feet tall, a nod to Texas, the Lone Star State." },
-    { "topic": "language", "text": "Most people in Austin speak English, and many speak Spanish too. Spanish names are all around the city, like the Colorado River, whose name means colored red." },
-    { "topic": "culture", "text": "Austin's unofficial motto is Keep Austin Weird, and you will see it on bumper stickers and T-shirts all over town, celebrating the city's quirky, creative spirit." },
-    { "topic": "food", "text": "Austinites love breakfast tacos, warm tortillas filled with eggs, cheese, potatoes, or bacon. Some people call Austin the breakfast taco capital of the world." },
-    { "topic": "food", "text": "Texas barbecue is a big deal in Austin. Pitmasters smoke beef brisket slowly over oak wood for 12 hours or more until it is tender, and people wait in long lines for a taste." },
-    { "topic": "culture", "text": "Austin calls itself the Live Music Capital of the World because it has more live music venues for its size than any other city in the United States." },
-    { "topic": "religion", "text": "Austin has churches of many kinds, including Saint Mary Cathedral downtown, and the city also has Jewish synagogues, Hindu temples, Buddhist centers, and mosques." },
-    { "topic": "history", "text": "Austin was first called Waterloo. It was renamed in 1839 for Stephen Austin, who is known as the Father of Texas." },
-    { "topic": "history", "text": "Before Texas joined the United States, it was its own country for about ten years, and Austin was its capital. That is why Texans still fly their flag so proudly." },
-    { "topic": "animals", "text": "Under the Congress Avenue Bridge in Austin lives the largest city bat colony in North America. Around 1.5 million bats pour out at sunset every summer evening, and crowds gather to watch." },
-    { "topic": "animals", "text": "A tiny creature called the Barton Springs salamander lives only in the springs of Austin and nowhere else on Earth. Lifeguards and scientists work together to protect it." },
-    { "topic": "sports", "text": "The University of Texas Longhorns are Austin's favorite team. Fans wear burnt orange and hold up a hand sign shaped like horns while yelling Hook 'em Horns." },
-    { "topic": "music", "text": "Austin City Limits is the longest-running music show on American television. It began in 1974, and a statue of singer Willie Nelson stands outside the theater where it is filmed." },
-    { "topic": "holidays", "text": "Every December, Austin lights the Zilker Holiday Tree, a cone of thousands of lights hanging from a 155-foot tower. Kids stand underneath and spin around until the lights blur." },
-    { "topic": "government", "text": "Austin is the capital of Texas. The Governor's Mansion, built in 1856, is the oldest governor's home west of the Mississippi River that is still in use." },
-    { "topic": "science", "text": "Barton Springs stays the same temperature all year because its water comes from the Edwards Aquifer, an underground layer of limestone that holds rainwater like a giant sponge." },
-    { "topic": "fun", "text": "Austin has more bats than people! The summer bat colony under the Congress Avenue Bridge is bigger than the number of humans living in the city." },
-    { "topic": "people", "text": "Lady Bird Johnson, who was First Lady of the United States, loved wildflowers. Austin named its downtown lake after her, and a wildflower center near the city grows Texas bluebonnets in her honor." }
+    {
+      "topic": "geography",
+      "text": "Austin sits in central Texas where the flat farmland to the east meets the rolling, rocky Texas Hill Country to the west. The Colorado River of Texas flows right through downtown.",
+      "levels": {
+        "starter": "Austin is where flat land meets hills. A river runs through it!",
+        "early": "Austin is in central Texas. Flat farmland lies to the east. Rocky hills rise to the west!",
+        "growing": "Austin sits in central Texas, where flat farmland meets the rocky Texas Hill Country. The Colorado River of Texas flows right through downtown."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "In the middle of Austin, the river is dammed to form Lady Bird Lake. People kayak, paddleboard, and jog around it, but no motorboats are allowed on it.",
+      "levels": {
+        "starter": "Lady Bird Lake is in Austin. People paddle on it. No motorboats!",
+        "early": "Austin has Lady Bird Lake. A dam on the river made it! People kayak and jog there, but no motorboats.",
+        "growing": "In the middle of Austin, the river is dammed to form Lady Bird Lake. People kayak, paddleboard, and jog around it, but no motorboats are allowed!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Barton Springs is a natural swimming hole in Austin fed by underground springs. Its water stays about 68 degrees all year, cool in summer and steamy in winter.",
+      "levels": {
+        "starter": "Barton Springs is a swimming hole. The water stays the same all year!",
+        "early": "Barton Springs is a natural swimming hole in Austin. Its water stays about 68 degrees all year!",
+        "growing": "Barton Springs is a natural swimming hole in Austin, fed by underground springs. Its water stays about 68 degrees all year, cool in summer and steamy in winter."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Nearly one million people live in Austin, making it one of the largest cities in the United States, and it has been one of the fastest-growing big cities in the country.",
+      "levels": {
+        "starter": "Lots of people live in Austin. It keeps growing fast!",
+        "early": "Nearly one million people live in Austin! It is one of the biggest cities in America. It has grown very fast!",
+        "growing": "Nearly one million people live in Austin. It is one of the largest cities in the United States. It has also been one of the fastest-growing big cities!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Texas State Capitol in Austin is built of pink granite and stands about 14 feet taller than the United States Capitol in Washington. A statue called the Goddess of Liberty stands on top.",
+      "levels": {
+        "starter": "Austin has a pink capitol. It is taller than Washington's!",
+        "early": "The Texas State Capitol is built of pink granite. It is taller than the Capitol in Washington!",
+        "growing": "The Texas State Capitol in Austin is built of pink granite. It is about 14 feet taller than the United States Capitol. A statue called the Goddess of Liberty stands on top."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The tall clock tower at the University of Texas glows bright orange at night whenever the Longhorns win a big game.",
+      "levels": {
+        "starter": "A tall tower in Austin glows orange! That means the team won.",
+        "early": "The University of Texas tower glows orange at night! It means the Longhorns won a big game.",
+        "growing": "The tall clock tower at the University of Texas glows bright orange at night. That happens whenever the Longhorns win a big game!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Austin still has old moonlight towers from the 1890s, 165-foot iron towers that light up neighborhoods from way up high. It is the only city in the world that still has them.",
+      "levels": {
+        "starter": "Austin has very tall old light towers. Only Austin still has them!",
+        "early": "Austin has old moonlight towers that are 165 feet tall! They shine from way up high. No other city still has them.",
+        "growing": "Austin still has old moonlight towers from the 1890s. These 165-foot iron towers light up neighborhoods from way up high. No other city in the world still has them!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Outside the Bullock Texas State History Museum in Austin stands a giant bronze star about 35 feet tall, a nod to Texas, the Lone Star State.",
+      "levels": {
+        "starter": "A giant star stands in Austin. Texas is the Lone Star State!",
+        "early": "A bronze star about 35 feet tall stands in Austin! It is for Texas, the Lone Star State.",
+        "growing": "Outside the Bullock Texas State History Museum in Austin stands a giant bronze star. It is about 35 feet tall, a nod to Texas, the Lone Star State!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most people in Austin speak English, and many speak Spanish too. Spanish names are all around the city, like the Colorado River, whose name means colored red.",
+      "levels": {
+        "starter": "People in Austin speak English and Spanish. Many names there are Spanish!",
+        "early": "Most people in Austin speak English, and many speak Spanish. The Colorado River has a Spanish name meaning colored red!",
+        "growing": "Most people in Austin speak English, and many speak Spanish too. Spanish names are all around the city. Colorado, as in the Colorado River, means colored red!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Austin's unofficial motto is Keep Austin Weird, and you will see it on bumper stickers and T-shirts all over town, celebrating the city's quirky, creative spirit.",
+      "levels": {
+        "starter": "Austin has a motto. It is Keep Austin Weird!",
+        "early": "Austin's unofficial motto is Keep Austin Weird! You see it on T-shirts all over town. It celebrates the city's creative spirit.",
+        "growing": "Austin's unofficial motto is Keep Austin Weird. You will see it on bumper stickers and T-shirts all over town! It celebrates the city's quirky, creative spirit."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Austinites love breakfast tacos, warm tortillas filled with eggs, cheese, potatoes, or bacon. Some people call Austin the breakfast taco capital of the world.",
+      "levels": {
+        "starter": "People in Austin love breakfast tacos! They have eggs and cheese.",
+        "early": "Austinites love breakfast tacos! Warm tortillas are filled with eggs, cheese, potatoes, or bacon.",
+        "growing": "Austinites love breakfast tacos, made of warm tortillas filled with eggs, cheese, potatoes, or bacon. Some call Austin the breakfast taco capital of the world!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Texas barbecue is a big deal in Austin. Pitmasters smoke beef brisket slowly over oak wood for 12 hours or more until it is tender, and people wait in long lines for a taste.",
+      "levels": {
+        "starter": "Austin loves barbecue! People wait in long lines for it.",
+        "early": "Barbecue is a big deal in Austin. Cooks smoke beef brisket for 12 hours or more! People wait in long lines.",
+        "growing": "Texas barbecue is a big deal in Austin. Pitmasters slowly smoke beef brisket over oak wood for 12 hours or more. People wait in long lines for a taste!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Austin calls itself the Live Music Capital of the World because it has more live music venues for its size than any other city in the United States.",
+      "levels": {
+        "starter": "Austin has so much live music! It calls itself the Live Music Capital.",
+        "early": "Austin calls itself the Live Music Capital of the World! No American city its size has more music spots.",
+        "growing": "Austin calls itself the Live Music Capital of the World. For its size, it has more live music venues than any other American city!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Austin has churches of many kinds, including Saint Mary Cathedral downtown, and the city also has Jewish synagogues, Hindu temples, Buddhist centers, and mosques.",
+      "levels": {
+        "starter": "Austin has lots of churches. It has temples and mosques too!",
+        "early": "Austin has many kinds of churches, like Saint Mary Cathedral. It also has synagogues, temples, Buddhist centers, and mosques!",
+        "growing": "Austin has churches of many kinds, including Saint Mary Cathedral downtown. The city also has Jewish synagogues, Hindu temples, Buddhist centers, and mosques."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Austin was first called Waterloo. It was renamed in 1839 for Stephen Austin, who is known as the Father of Texas.",
+      "levels": {
+        "starter": "Austin was once called Waterloo! Now it is named for Stephen Austin.",
+        "early": "Austin was first called Waterloo. It was renamed for Stephen Austin, the Father of Texas!",
+        "growing": "Austin was first called Waterloo. In 1839, it was renamed for Stephen Austin, known as the Father of Texas."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Before Texas joined the United States, it was its own country for about ten years, and Austin was its capital. That is why Texans still fly their flag so proudly.",
+      "levels": {
+        "starter": "Texas was once its own country! Austin was its capital.",
+        "early": "Texas was once its own country for about ten years! Austin was its capital. Texans still fly their flag proudly.",
+        "growing": "Before Texas joined the United States, it was its own country for about ten years. Austin was its capital! That is why Texans still fly their flag so proudly."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Under the Congress Avenue Bridge in Austin lives the largest city bat colony in North America. Around 1.5 million bats pour out at sunset every summer evening, and crowds gather to watch.",
+      "levels": {
+        "starter": "Bats live under a bridge in Austin. They fly out at sunset!",
+        "early": "Around 1.5 million bats live under a bridge in Austin! They pour out at sunset every summer evening.",
+        "growing": "The Congress Avenue Bridge in Austin has the largest city bat colony in North America. On summer evenings, around 1.5 million bats pour out at sunset as crowds watch!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "A tiny creature called the Barton Springs salamander lives only in the springs of Austin and nowhere else on Earth. Lifeguards and scientists work together to protect it.",
+      "levels": {
+        "starter": "A tiny salamander lives in Austin. It lives nowhere else!",
+        "early": "The Barton Springs salamander lives only in Austin's springs. It lives nowhere else on Earth! Lifeguards and scientists protect it.",
+        "growing": "The Barton Springs salamander is a tiny creature found only in Austin. It lives nowhere else on Earth! Lifeguards and scientists work together to protect it."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The University of Texas Longhorns are Austin's favorite team. Fans wear burnt orange and hold up a hand sign shaped like horns while yelling Hook 'em Horns.",
+      "levels": {
+        "starter": "Austin loves the Longhorns! Fans make horns with their hands.",
+        "early": "The Longhorns are Austin's favorite team. Fans wear burnt orange. They make horns with their hands!",
+        "growing": "The University of Texas Longhorns are Austin's favorite team. Fans wear burnt orange and hold up a hand sign shaped like horns. They yell Hook 'em Horns!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Austin City Limits is the longest-running music show on American television. It began in 1974, and a statue of singer Willie Nelson stands outside the theater where it is filmed.",
+      "levels": {
+        "starter": "Austin City Limits is on TV. No TV music show has run longer!",
+        "early": "Austin City Limits is a music show on TV. It has run longer than any other in America! It began in 1974.",
+        "growing": "Austin City Limits is the longest-running music show on American television. It began in 1974. A statue of singer Willie Nelson stands outside the theater where it is filmed."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every December, Austin lights the Zilker Holiday Tree, a cone of thousands of lights hanging from a 155-foot tower. Kids stand underneath and spin around until the lights blur.",
+      "levels": {
+        "starter": "Austin has a giant tree of lights! Kids spin under it.",
+        "early": "Every December, Austin lights the Zilker Holiday Tree. It has thousands of lights! Kids spin under it until the lights blur.",
+        "growing": "Every December, Austin lights the Zilker Holiday Tree. Thousands of lights hang from a 155-foot tower in the shape of a cone. Kids stand underneath and spin until the lights blur!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Austin is the capital of Texas. The Governor's Mansion, built in 1856, is the oldest governor's home west of the Mississippi River that is still in use.",
+      "levels": {
+        "starter": "Austin is the capital of Texas. The governor's house is very old!",
+        "early": "Austin is the capital of Texas. The Governor's Mansion there was built in 1856! It is still used.",
+        "growing": "Austin is the capital of Texas. Its Governor's Mansion was built in 1856. It is the oldest governor's home west of the Mississippi that is still in use."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Barton Springs stays the same temperature all year because its water comes from the Edwards Aquifer, an underground layer of limestone that holds rainwater like a giant sponge.",
+      "levels": {
+        "starter": "Barton Springs water comes from underground. The rock holds rain like a sponge!",
+        "early": "Barton Springs water stays the same all year. It comes from rock underground. The rock holds rain like a giant sponge!",
+        "growing": "Barton Springs stays the same temperature all year. Its water comes from the Edwards Aquifer, an underground layer of limestone. It holds rainwater like a giant sponge!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Austin has more bats than people! The summer bat colony under the Congress Avenue Bridge is bigger than the number of humans living in the city.",
+      "levels": {
+        "starter": "Austin has more bats than people! Wow!",
+        "early": "Austin has more bats than people! In summer, the bats live under the Congress Avenue Bridge.",
+        "growing": "Austin has more bats than people! In summer, a huge bat colony lives under the Congress Avenue Bridge. It has more bats than the city has people."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Lady Bird Johnson, who was First Lady of the United States, loved wildflowers. Austin named its downtown lake after her, and a wildflower center near the city grows Texas bluebonnets in her honor.",
+      "levels": {
+        "starter": "Lady Bird Johnson loved wildflowers. Austin named a lake for her!",
+        "early": "Lady Bird Johnson was First Lady, and she loved wildflowers. Austin named its downtown lake after her!",
+        "growing": "Lady Bird Johnson, a First Lady of the United States, loved wildflowers. Austin named its downtown lake after her. A wildflower center near the city grows Texas bluebonnets in her honor."
+      }
+    }
   ]
 }

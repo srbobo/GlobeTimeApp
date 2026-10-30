@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-ner",
   "facts": [
-    { "topic": "geography", "text": "Niamey is the capital of Niger, a country in West Africa. The city stretches along both banks of the Niger River, the third longest river in Africa." },
-    { "topic": "geography", "text": "Niamey sits in the Sahel, a dry grassy land at the edge of the great Sahara Desert, so the city is hot and dusty for much of the year, with green fields appearing only after the summer rains." },
-    { "topic": "population", "text": "More than a million people live in Niamey, making it by far the largest city in Niger." },
-    { "topic": "people", "text": "Niger has the youngest population of any country in the world. In Niamey, about half of the people you pass on the street are children!" },
-    { "topic": "language", "text": "French is the official language in Niamey, but most people also speak Zarma or Hausa, two languages that have been spoken along the Niger River for hundreds of years." },
-    { "topic": "religion", "text": "Almost everyone in Niamey is Muslim. The city's Grand Mosque has a tall, slender minaret, and five times a day the call to prayer floats out across the neighborhoods." },
-    { "topic": "landmarks", "text": "The National Museum of Niger in Niamey is like several museums in one. It has dinosaur skeletons, a zoo, and model homes showing how each of Niger's peoples traditionally lived." },
-    { "topic": "science", "text": "Scientists digging in Niger's desert found a giant ancient crocodile nicknamed SuperCroc, about 40 feet long, as long as a school bus. Dinosaur skeletons found in Niger stand in Niamey's national museum." },
-    { "topic": "fun", "text": "In the museum in Niamey rest the remains of the Tree of Tenere, once the loneliest tree on Earth. It grew all by itself in the Sahara, more than 100 miles from any other tree, and travelers used it as a landmark." },
-    { "topic": "landmarks", "text": "The Kennedy Bridge stretches across the Niger River in Niamey, linking the two halves of the city. Below it, fishermen paddle long wooden canoes called pirogues." },
-    { "topic": "animals", "text": "Hippos live in the Niger River near Niamey. If you take a boat ride at sunset, you might spot their ears and eyes poking above the water." },
-    { "topic": "animals", "text": "The last wild giraffes in all of West Africa live about an hour's drive from Niamey. They wander freely among the villages and fields, nibbling on acacia trees." },
-    { "topic": "food", "text": "Millet is the most important food in Niamey. People pound the tiny grains into flour and cook them into a thick porridge, served with a tasty sauce made from leaves, peanuts, or vegetables." },
-    { "topic": "food", "text": "Street cooks in Niamey grill brochettes, skewers of spiced meat, over glowing coals. Another favorite is kilishi, thin strips of dried meat rubbed with peanuts and pepper." },
-    { "topic": "history", "text": "For a long time Niamey was just a small village of farmers and fishermen by the river. It became the capital about a hundred years ago, and then it grew into a big city." },
-    { "topic": "culture", "text": "Niamey's Grand Market is a maze of stalls selling cloth in every color, leather sandals, spices, mangoes, and silver jewelry made by Tuareg craftspeople." },
-    { "topic": "culture", "text": "In Niamey, many men wear long flowing robes called boubous, and women wrap themselves in bright printed cloth. Tuareg men from the desert wrap long scarves around their heads and faces to keep out sand and sun." },
-    { "topic": "sports", "text": "Traditional wrestling is the national sport of Niger. In Niamey's big wrestling arena, strong wrestlers try to topple each other onto the sand while drummers play and crowds cheer." },
-    { "topic": "music", "text": "In Niamey, storytellers and musicians called griots sing the history of families and kings, playing instruments like the molo, a small lute with a body made from a gourd." },
-    { "topic": "holidays", "text": "Niger celebrates its Independence Day on August 3, and it is also the national Tree Day. People across Niamey plant trees that day to help hold back the desert." },
-    { "topic": "holidays", "text": "On Tabaski, the Muslim holiday also called Eid al-Adha, families in Niamey dress in their finest clothes, share a big feast, and give food to neighbors in need." },
-    { "topic": "government", "text": "Niamey is where Niger's president and National Assembly work. The city is its own special district, not part of any of the country's regions." },
-    { "topic": "science", "text": "Niamey is one of the hottest capital cities on Earth. In April and May, before the rains come, the afternoon temperature often climbs above 105 degrees Fahrenheit (40 degrees Celsius)." },
-    { "topic": "geography", "text": "During the rainy season, from June to September, storms roll in and the Niger River rises. Along its banks, gardeners grow lettuce, onions, and tomatoes in neat little plots." },
-    { "topic": "fun", "text": "At the end of the day, people in Niamey gather on the riverbank to watch the sun set over the Niger River, turning the water gold and orange." }
+    {
+      "topic": "geography",
+      "text": "Niamey is the capital of Niger, a country in West Africa. The city stretches along both banks of the Niger River, the third longest river in Africa.",
+      "levels": {
+        "starter": "Niamey is the capital of Niger. A big river runs through it!",
+        "early": "Niamey is the capital of Niger, in West Africa. It sits on both sides of the Niger River!",
+        "growing": "Niamey is the capital of Niger, a country in West Africa. The city lines both banks of the Niger River, the third longest river in Africa."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Niamey sits in the Sahel, a dry grassy land at the edge of the great Sahara Desert, so the city is hot and dusty for much of the year, with green fields appearing only after the summer rains.",
+      "levels": {
+        "starter": "Niamey is hot and dusty. Fields turn green after summer rain!",
+        "early": "Niamey sits at the edge of the Sahara Desert. It is hot and dusty much of the year!",
+        "growing": "Niamey sits in the Sahel, a dry grassy land on the Sahara's edge. It is hot and dusty much of the year. Green fields appear only after the summer rains."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than a million people live in Niamey, making it by far the largest city in Niger.",
+      "levels": {
+        "starter": "Lots of people live in Niamey. It is Niger's biggest city!",
+        "early": "More than a million people live in Niamey. It is the biggest city in Niger by far!",
+        "growing": "More than a million people live in Niamey. That makes it by far the largest city in all of Niger."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Niger has the youngest population of any country in the world. In Niamey, about half of the people you pass on the street are children!",
+      "levels": {
+        "starter": "Niamey has so many kids! About half the people are kids.",
+        "early": "Niger has the world's youngest population! In Niamey, about half the people are children.",
+        "growing": "Niger has the youngest population of any country in the world. About half the people you pass on Niamey's streets are children!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "French is the official language in Niamey, but most people also speak Zarma or Hausa, two languages that have been spoken along the Niger River for hundreds of years.",
+      "levels": {
+        "starter": "French is official in Niamey. Most people also speak Zarma or Hausa!",
+        "early": "French is the official language in Niamey. But most people also speak Zarma or Hausa!",
+        "growing": "French is the official language in Niamey, but most people also speak Zarma or Hausa. These languages have been spoken along the Niger River for hundreds of years."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Almost everyone in Niamey is Muslim. The city's Grand Mosque has a tall, slender minaret, and five times a day the call to prayer floats out across the neighborhoods.",
+      "levels": {
+        "starter": "Almost everyone in Niamey is Muslim. The big mosque has a tall tower!",
+        "early": "Almost everyone in Niamey is Muslim. The call to prayer sounds five times a day!",
+        "growing": "Almost everyone in Niamey is Muslim. The city's Grand Mosque has a tall, slender minaret. Five times a day, the call to prayer floats across the neighborhoods."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The National Museum of Niger in Niamey is like several museums in one. It has dinosaur skeletons, a zoo, and model homes showing how each of Niger's peoples traditionally lived.",
+      "levels": {
+        "starter": "Niamey's museum has a zoo! It has dinosaur bones too.",
+        "early": "Niamey's National Museum is like several museums in one! It has dinosaur skeletons and even a zoo.",
+        "growing": "The National Museum of Niger in Niamey is like several museums in one. It has dinosaur skeletons, a zoo, and model homes showing how Niger's peoples lived."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Scientists digging in Niger's desert found a giant ancient crocodile nicknamed SuperCroc, about 40 feet long, as long as a school bus. Dinosaur skeletons found in Niger stand in Niamey's national museum.",
+      "levels": {
+        "starter": "SuperCroc was a giant old crocodile! It was as long as a bus.",
+        "early": "Scientists found a giant old crocodile in Niger's desert. SuperCroc was as long as a school bus!",
+        "growing": "Scientists in Niger's desert found a giant ancient crocodile nicknamed SuperCroc. It was about 40 feet long, as long as a school bus! Dinosaur skeletons found in Niger stand in Niamey's museum."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "In the museum in Niamey rest the remains of the Tree of Tenere, once the loneliest tree on Earth. It grew all by itself in the Sahara, more than 100 miles from any other tree, and travelers used it as a landmark.",
+      "levels": {
+        "starter": "The Tree of Tenere grew all alone! Its remains are in Niamey.",
+        "early": "The Tree of Tenere was the loneliest tree on Earth! It grew all alone in the Sahara. Its remains rest in Niamey.",
+        "growing": "Niamey's museum holds the remains of the Tree of Tenere. It was once Earth's loneliest tree, over 100 miles from any other. Travelers in the Sahara used it as a landmark!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Kennedy Bridge stretches across the Niger River in Niamey, linking the two halves of the city. Below it, fishermen paddle long wooden canoes called pirogues.",
+      "levels": {
+        "starter": "A bridge links both sides of Niamey. Fishermen paddle canoes below!",
+        "early": "The Kennedy Bridge crosses the Niger River in Niamey. Below it, fishermen paddle long canoes!",
+        "growing": "The Kennedy Bridge stretches across the Niger River, linking the two halves of Niamey. Below it, fishermen paddle long wooden canoes called pirogues."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Hippos live in the Niger River near Niamey. If you take a boat ride at sunset, you might spot their ears and eyes poking above the water.",
+      "levels": {
+        "starter": "Hippos live in the river by Niamey! You might see their ears.",
+        "early": "Hippos live in the Niger River near Niamey. From a boat, you might spot their eyes and ears!",
+        "growing": "Hippos live in the Niger River near Niamey. At sunset, from a boat, you might spot their ears and eyes above the water!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The last wild giraffes in all of West Africa live about an hour's drive from Niamey. They wander freely among the villages and fields, nibbling on acacia trees.",
+      "levels": {
+        "starter": "Wild giraffes live near Niamey! They are West Africa's last ones.",
+        "early": "The last wild giraffes in West Africa live near Niamey. They wander among villages and fields!",
+        "growing": "About an hour's drive from Niamey live the last wild giraffes in West Africa. They wander freely among villages and fields, nibbling on acacia trees."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Millet is the most important food in Niamey. People pound the tiny grains into flour and cook them into a thick porridge, served with a tasty sauce made from leaves, peanuts, or vegetables.",
+      "levels": {
+        "starter": "Millet is the main food in Niamey. People make it into porridge!",
+        "early": "Millet is the most important food in Niamey. People pound the tiny grains into flour! Then they cook a thick porridge.",
+        "growing": "Millet is the most important food in Niamey. People pound the tiny grains into flour and cook a thick porridge. It comes with a sauce made from leaves, peanuts, or vegetables."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Street cooks in Niamey grill brochettes, skewers of spiced meat, over glowing coals. Another favorite is kilishi, thin strips of dried meat rubbed with peanuts and pepper.",
+      "levels": {
+        "starter": "Niamey cooks grill meat on sticks! Kilishi is dried meat.",
+        "early": "Street cooks in Niamey grill spiced meat on skewers. Kilishi is dried meat with peanuts and pepper!",
+        "growing": "Street cooks in Niamey grill brochettes, which are skewers of spiced meat, over glowing coals. Another favorite is kilishi, thin strips of dried meat rubbed with peanuts and pepper."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "For a long time Niamey was just a small village of farmers and fishermen by the river. It became the capital about a hundred years ago, and then it grew into a big city.",
+      "levels": {
+        "starter": "Niamey was once a small village. Now it is a big city!",
+        "early": "For a long time, Niamey was a small river village. It became the capital about 100 years ago! Then it grew big.",
+        "growing": "For a long time, Niamey was a small village by the river. Farmers and fishermen lived there. It became the capital about 100 years ago, then grew into a big city."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Niamey's Grand Market is a maze of stalls selling cloth in every color, leather sandals, spices, mangoes, and silver jewelry made by Tuareg craftspeople.",
+      "levels": {
+        "starter": "Niamey's big market is like a maze! It sells cloth and mangoes.",
+        "early": "Niamey's Grand Market is a maze of stalls. They sell bright cloth, sandals, spices, and mangoes!",
+        "growing": "Niamey's Grand Market is a maze of stalls. You can find cloth in every color, leather sandals, spices, and mangoes. Tuareg craftspeople make the silver jewelry sold there."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Niamey, many men wear long flowing robes called boubous, and women wrap themselves in bright printed cloth. Tuareg men from the desert wrap long scarves around their heads and faces to keep out sand and sun.",
+      "levels": {
+        "starter": "In Niamey, men wear long robes. Women wear bright cloth!",
+        "early": "In Niamey, many men wear long robes called boubous. Women wrap themselves in bright printed cloth!",
+        "growing": "In Niamey, many men wear long flowing robes called boubous. Women wrap themselves in bright printed cloth. Tuareg men wrap long scarves around their heads and faces against sand and sun."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Traditional wrestling is the national sport of Niger. In Niamey's big wrestling arena, strong wrestlers try to topple each other onto the sand while drummers play and crowds cheer.",
+      "levels": {
+        "starter": "Wrestling is Niger's national sport! In Niamey, drums play and crowds cheer.",
+        "early": "Wrestling is the national sport of Niger. In Niamey, wrestlers try to topple each other! Drums play and crowds cheer.",
+        "growing": "Traditional wrestling is the national sport of Niger. In Niamey's big arena, strong wrestlers try to topple each other onto the sand. Drummers play and crowds cheer!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "In Niamey, storytellers and musicians called griots sing the history of families and kings, playing instruments like the molo, a small lute with a body made from a gourd.",
+      "levels": {
+        "starter": "Griots in Niamey sing history! They sing of families and kings.",
+        "early": "In Niamey, griots sing the history of families and kings. They play instruments like the molo!",
+        "growing": "In Niamey, storytellers and musicians called griots sing the history of families and kings. They play instruments like the molo, a small lute with a gourd body."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Niger celebrates its Independence Day on August 3, and it is also the national Tree Day. People across Niamey plant trees that day to help hold back the desert.",
+      "levels": {
+        "starter": "Niger has a Tree Day! People in Niamey plant trees.",
+        "early": "August 3 is Independence Day in Niger. It is also Tree Day! People in Niamey plant trees.",
+        "growing": "Niger celebrates Independence Day on August 3, and it is also the national Tree Day. People across Niamey plant trees that day to help hold back the desert."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Tabaski, the Muslim holiday also called Eid al-Adha, families in Niamey dress in their finest clothes, share a big feast, and give food to neighbors in need.",
+      "levels": {
+        "starter": "On Tabaski, Niamey has a big feast! People share food with neighbors.",
+        "early": "Tabaski is a Muslim holiday. Families in Niamey dress up and share a big feast! They give food to neighbors in need.",
+        "growing": "Tabaski is the Muslim holiday also called Eid al-Adha. Families in Niamey wear their finest clothes. They share a big feast and give food to neighbors in need."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Niamey is where Niger's president and National Assembly work. The city is its own special district, not part of any of the country's regions.",
+      "levels": {
+        "starter": "Niger's leaders work in Niamey. The city is its own district!",
+        "early": "Niger's president works in Niamey. The city is its own special district! It is not part of any region.",
+        "growing": "Niamey is where Niger's president and National Assembly work. It is a special district of its own, not part of any region."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Niamey is one of the hottest capital cities on Earth. In April and May, before the rains come, the afternoon temperature often climbs above 105 degrees Fahrenheit (40 degrees Celsius).",
+      "levels": {
+        "starter": "Niamey is one of the hottest capitals! April and May are so hot.",
+        "early": "Niamey is one of the hottest capital cities on Earth! In April and May, afternoons often top 105 degrees.",
+        "growing": "Niamey is one of the hottest capital cities on Earth. In April and May, before the rains, afternoons often climb above 105 degrees Fahrenheit!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "During the rainy season, from June to September, storms roll in and the Niger River rises. Along its banks, gardeners grow lettuce, onions, and tomatoes in neat little plots.",
+      "levels": {
+        "starter": "In the rainy season, the river rises! People grow food by it.",
+        "early": "In Niamey's rainy season, the Niger River rises. Gardeners grow lettuce, onions, and tomatoes on its banks!",
+        "growing": "Niamey's rainy season lasts from June to September. Storms roll in, and the Niger River rises. Along its banks, gardeners grow lettuce, onions, and tomatoes in neat little plots."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "At the end of the day, people in Niamey gather on the riverbank to watch the sun set over the Niger River, turning the water gold and orange.",
+      "levels": {
+        "starter": "People in Niamey watch the sunset. The river turns gold and orange!",
+        "early": "In the evening, people in Niamey gather by the river. The sunset turns the water gold and orange!",
+        "growing": "When the day ends, people in Niamey gather on the riverbank to watch the sunset. The sun turns the Niger River gold and orange!"
+      }
+    }
   ]
 }

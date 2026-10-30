@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-ind",
   "facts": [
-    { "topic": "geography", "text": "New Delhi is the capital of India. It is the central part of the giant city of Delhi, which spreads out across the flat plains of northern India along the Yamuna River." },
-    { "topic": "population", "text": "New Delhi is the heart of Delhi, one of the most crowded cities on Earth. More than 16 million people live in Delhi, more than in New York City and Los Angeles put together." },
-    { "topic": "history", "text": "New Delhi was planned and built about 100 years ago, with wide tree-lined avenues and grand buildings. Before that, India's capital was far away in the city of Calcutta." },
-    { "topic": "history", "text": "Delhi has been a capital city for more than 1,000 years. Kings and emperors built at least seven different cities here, and ruins of old forts and tombs are scattered all around New Delhi." },
-    { "topic": "landmarks", "text": "India Gate is a huge stone arch in the middle of New Delhi, about 138 feet tall. In the evenings, families spread blankets on the lawns around it and buy ice cream from carts." },
-    { "topic": "landmarks", "text": "Rashtrapati Bhavan, the home of India's president, is one of the biggest homes of any leader in the world. It has about 340 rooms and gardens with thousands of roses." },
-    { "topic": "landmarks", "text": "The Qutub Minar in Delhi is a tower of red sandstone that rises about 240 feet, as tall as a 20-story building. It was built more than 800 years ago and is the tallest brick tower in the world." },
-    { "topic": "science", "text": "Next to the Qutub Minar stands an iron pillar that is about 1,600 years old. Even after all that time out in the rain, it has barely rusted, and scientists still study how ancient metalworkers made it so strong." },
-    { "topic": "science", "text": "Jantar Mantar in New Delhi is an outdoor observatory built about 300 years ago. Its giant stone and brick shapes work like enormous sundials to tell time and track the sun and stars." },
-    { "topic": "language", "text": "People in New Delhi speak Hindi and English, and many also speak Punjabi or Urdu. Hindi is written in a script called Devanagari, where the letters hang from a line drawn across the top." },
-    { "topic": "religion", "text": "Most people in New Delhi are Hindu, and the city is also home to many Muslims, Sikhs, Christians, Jains, and Buddhists, with temples, mosques, churches, and gurdwaras in almost every neighborhood." },
-    { "topic": "religion", "text": "Gurudwara Bangla Sahib, a Sikh temple in New Delhi with a shining golden dome, serves free hot meals to thousands of visitors every day, no matter who they are." },
-    { "topic": "landmarks", "text": "The Lotus Temple in Delhi is shaped like a giant white lotus flower with 27 marble petals. People of every religion are welcome to sit quietly inside." },
-    { "topic": "food", "text": "New Delhi loves street snacks called chaat. One favorite is golgappa, a crispy hollow puff that you fill with spicy, tangy water and pop into your mouth all at once!" },
-    { "topic": "food", "text": "Butter chicken, a creamy tomato curry eaten with soft naan bread, was invented at a restaurant in Delhi and is now loved all over the world." },
-    { "topic": "animals", "text": "Cheeky rhesus monkeys live all over New Delhi. They climb government buildings, swing from power lines, and sometimes grab snacks right out of people's hands." },
-    { "topic": "animals", "text": "Peacocks, India's national bird, strut through New Delhi's parks and gardens, and you can sometimes hear their loud calls over the traffic." },
-    { "topic": "government", "text": "India's parliament meets in New Delhi, and the city is where the country's president, prime minister, and supreme court all do their work, making laws for more than a billion people." },
-    { "topic": "culture", "text": "In New Delhi, people often greet each other by pressing their palms together and saying namaste, a friendly word that means I bow to you." },
-    { "topic": "culture", "text": "Dilli Haat is an open-air market in New Delhi where craftspeople from every state of India sell their handmade goods, and food stalls serve dishes from all over the country." },
-    { "topic": "holidays", "text": "Every January 26, Republic Day, New Delhi hosts a grand parade with marching bands, dancers, soldiers riding camels, and fighter jets roaring overhead." },
-    { "topic": "holidays", "text": "During Diwali, the festival of lights, New Delhi glows with rows of little oil lamps, strings of lights, and fireworks, and families share sweets with their neighbors." },
-    { "topic": "sports", "text": "Cricket is the most loved sport in New Delhi. Kids play it in parks, lanes, and empty lots with whatever bats and balls they can find." },
-    { "topic": "fun", "text": "On Independence Day in August, the sky over Delhi fills with hundreds of paper kites as families climb to their rooftops to fly them and try to cut each other's strings." },
-    { "topic": "people", "text": "Raj Ghat in Delhi is a peaceful memorial to Mahatma Gandhi, who led India to freedom without fighting. A flame burns there day and night, and visitors leave flowers." }
+    {
+      "topic": "geography",
+      "text": "New Delhi is the capital of India. It is the central part of the giant city of Delhi, which spreads out across the flat plains of northern India along the Yamuna River.",
+      "levels": {
+        "starter": "New Delhi is the capital of India. It is part of a giant city!",
+        "early": "New Delhi is the capital of India. It is the center of the giant city of Delhi!",
+        "growing": "New Delhi is the capital of India. It is the central part of the giant city of Delhi. Delhi spreads across flat plains in northern India, along the Yamuna River."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "New Delhi is the heart of Delhi, one of the most crowded cities on Earth. More than 16 million people live in Delhi, more than in New York City and Los Angeles put together.",
+      "levels": {
+        "starter": "So many people live in Delhi! It is one of Earth's most crowded.",
+        "early": "More than 16 million people live in Delhi. That beats New York and Los Angeles put together!",
+        "growing": "New Delhi is the heart of Delhi, one of the most crowded cities on Earth. Delhi has over 16 million people, more than New York City and Los Angeles combined!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "New Delhi was planned and built about 100 years ago, with wide tree-lined avenues and grand buildings. Before that, India's capital was far away in the city of Calcutta.",
+      "levels": {
+        "starter": "New Delhi was planned long ago. It has wide streets with trees!",
+        "early": "New Delhi was built about 100 years ago. Before that, India's capital was Calcutta, far away!",
+        "growing": "New Delhi was planned and built about 100 years ago. It has wide, tree-lined avenues and grand buildings. Before that, India's capital was far away in Calcutta."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Delhi has been a capital city for more than 1,000 years. Kings and emperors built at least seven different cities here, and ruins of old forts and tombs are scattered all around New Delhi.",
+      "levels": {
+        "starter": "Delhi is a very old capital. Old forts are all around!",
+        "early": "Delhi has been a capital for more than 1,000 years! Kings built at least seven cities here.",
+        "growing": "Delhi has been a capital city for more than 1,000 years. Kings and emperors built at least seven different cities here. Ruins of old forts and tombs are all around New Delhi."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "India Gate is a huge stone arch in the middle of New Delhi, about 138 feet tall. In the evenings, families spread blankets on the lawns around it and buy ice cream from carts.",
+      "levels": {
+        "starter": "India Gate is a huge stone arch. Families eat ice cream there!",
+        "early": "India Gate is a huge stone arch in New Delhi. In the evening, families buy ice cream there!",
+        "growing": "India Gate is a stone arch in New Delhi, about 138 feet tall. In the evenings, families spread blankets on the lawns around it. They buy ice cream from carts!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Rashtrapati Bhavan, the home of India's president, is one of the biggest homes of any leader in the world. It has about 340 rooms and gardens with thousands of roses.",
+      "levels": {
+        "starter": "India's president lives in a huge home. It has lots of roses!",
+        "early": "India's president lives in a home with about 340 rooms! Its gardens have thousands of roses.",
+        "growing": "Rashtrapati Bhavan is the home of India's president. It is one of the biggest homes of any world leader. It has about 340 rooms and gardens with thousands of roses!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Qutub Minar in Delhi is a tower of red sandstone that rises about 240 feet, as tall as a 20-story building. It was built more than 800 years ago.",
+      "levels": {
+        "starter": "The Qutub Minar is a tall tower. It is very old!",
+        "early": "The Qutub Minar is a red stone tower in Delhi. It is as tall as a 20-story building!",
+        "growing": "The Qutub Minar in Delhi is a red sandstone tower about 240 feet tall. That is as tall as a 20-story building! It was built more than 800 years ago."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Next to the Qutub Minar stands an iron pillar that is about 1,600 years old. Even after all that time out in the rain, it has barely rusted, and scientists still study how ancient metalworkers made it so strong.",
+      "levels": {
+        "starter": "An old iron pole stands in Delhi. It has barely rusted!",
+        "early": "This iron pillar in Delhi is about 1,600 years old. Even after all that rain, it has barely rusted!",
+        "growing": "Next to the Qutub Minar stands an iron pillar about 1,600 years old. After centuries in the rain, it has barely rusted! Scientists still study how it was made so strong."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Jantar Mantar in New Delhi is an outdoor observatory built about 300 years ago. Its giant stone and brick shapes work like enormous sundials to tell time and track the sun and stars.",
+      "levels": {
+        "starter": "Jantar Mantar has giant stone shapes. They tell the time!",
+        "early": "Jantar Mantar in New Delhi is about 300 years old. Its giant shapes work like sundials to tell time!",
+        "growing": "Jantar Mantar in New Delhi is an outdoor observatory built about 300 years ago. Its giant stone and brick shapes work like sundials. They tell time and track the sun and stars."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in New Delhi speak Hindi and English, and many also speak Punjabi or Urdu. Hindi is written in a script called Devanagari, where the letters hang from a line drawn across the top.",
+      "levels": {
+        "starter": "New Delhi speaks Hindi and English. Hindi letters hang from a line!",
+        "early": "People in New Delhi speak Hindi and English. Hindi letters hang from a line across the top!",
+        "growing": "People in New Delhi speak Hindi and English, and many speak Punjabi or Urdu. Hindi is written in a script called Devanagari. Its letters hang from a line drawn across the top!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in New Delhi are Hindu, and the city is also home to many Muslims, Sikhs, Christians, Jains, and Buddhists, with temples, mosques, churches, and gurdwaras in almost every neighborhood.",
+      "levels": {
+        "starter": "Most people in New Delhi are Hindu. People of many faiths live there!",
+        "early": "Most people in New Delhi are Hindu. Many Muslims, Sikhs, Christians, Jains, and Buddhists live there too!",
+        "growing": "Most people in New Delhi are Hindu. Many Muslims, Sikhs, Christians, Jains, and Buddhists live there too. Temples, mosques, churches, and gurdwaras are found in almost every neighborhood."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Gurudwara Bangla Sahib, a Sikh temple in New Delhi with a shining golden dome, serves free hot meals to thousands of visitors every day, no matter who they are.",
+      "levels": {
+        "starter": "This Sikh temple has a gold dome. It gives free meals to all!",
+        "early": "Gurudwara Bangla Sahib is a Sikh temple in New Delhi. It serves free hot meals to everyone!",
+        "growing": "Gurudwara Bangla Sahib is a Sikh temple in New Delhi. Every day, it serves free hot meals to thousands of visitors. Anyone is welcome, no matter who they are!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Lotus Temple in Delhi is shaped like a giant white lotus flower with 27 marble petals. People of every religion are welcome to sit quietly inside.",
+      "levels": {
+        "starter": "The Lotus Temple looks like a flower! Everyone is welcome inside.",
+        "early": "The Lotus Temple in Delhi looks like a white flower. People of every religion are welcome inside!",
+        "growing": "The Lotus Temple in Delhi looks like a giant white lotus with 27 marble petals. People of every religion are welcome to sit quietly inside."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "New Delhi loves street snacks called chaat. One favorite is golgappa, a crispy hollow puff that you fill with spicy, tangy water and pop into your mouth all at once!",
+      "levels": {
+        "starter": "Golgappa is a crispy puff. You eat it all in one bite!",
+        "early": "New Delhi loves snacks called chaat. Golgappa is a crispy puff filled with spicy water!",
+        "growing": "New Delhi loves street snacks called chaat. One favorite is golgappa, a crispy hollow puff filled with spicy, tangy water. You pop it in your mouth all at once!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Butter chicken, a creamy tomato curry eaten with soft naan bread, was invented at a restaurant in Delhi and is now loved all over the world.",
+      "levels": {
+        "starter": "Butter chicken was first made in Delhi. People everywhere love it!",
+        "early": "Butter chicken is a creamy tomato curry. It was invented at a restaurant in Delhi!",
+        "growing": "Butter chicken is a creamy tomato curry eaten with soft naan bread. It was invented at a restaurant in Delhi and is loved all over the world."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Cheeky rhesus monkeys live all over New Delhi. They climb government buildings, swing from power lines, and sometimes grab snacks right out of people's hands.",
+      "levels": {
+        "starter": "Monkeys live all over New Delhi. They grab snacks from people!",
+        "early": "Cheeky monkeys live all over New Delhi. They swing from power lines and grab snacks!",
+        "growing": "Cheeky rhesus monkeys live all over New Delhi. They climb government buildings and swing from power lines. Sometimes they grab snacks right out of people's hands!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Peacocks, India's national bird, strut through New Delhi's parks and gardens, and you can sometimes hear their loud calls over the traffic.",
+      "levels": {
+        "starter": "Peacocks walk in New Delhi's parks. Their calls are very loud!",
+        "early": "Peacocks are India's national bird. They strut through the parks of New Delhi!",
+        "growing": "Peacocks, India's national bird, strut through New Delhi's parks and gardens. Sometimes you can hear their loud calls over the traffic!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "India's parliament meets in New Delhi, and the city is where the country's president, prime minister, and supreme court all do their work, making laws for more than a billion people.",
+      "levels": {
+        "starter": "India's leaders work in New Delhi. They make laws for so many people!",
+        "early": "India's parliament meets in New Delhi. It makes laws for more than a billion people!",
+        "growing": "India's parliament meets in New Delhi. The president, prime minister, and supreme court all work there too. Together they make laws for more than a billion people."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In New Delhi, people often greet each other by pressing their palms together and saying namaste, a friendly word that means I bow to you.",
+      "levels": {
+        "starter": "People say namaste in New Delhi. It means I bow to you!",
+        "early": "In New Delhi, people press their palms together to greet. They say namaste, which means I bow to you!",
+        "growing": "In New Delhi, people often greet each other by pressing their palms together. They say namaste, a friendly word that means I bow to you."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Dilli Haat is an open-air market in New Delhi where craftspeople from every state of India sell their handmade goods, and food stalls serve dishes from all over the country.",
+      "levels": {
+        "starter": "Dilli Haat is an outdoor market. People sell things they made!",
+        "early": "Dilli Haat is an open-air market in New Delhi. Makers from all over India sell handmade goods!",
+        "growing": "Dilli Haat is an open-air market in New Delhi. Craftspeople from every state of India sell their handmade goods there. Food stalls serve dishes from all over the country."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every January 26, Republic Day, New Delhi hosts a grand parade with marching bands, dancers, soldiers riding camels, and fighter jets roaring overhead.",
+      "levels": {
+        "starter": "Each January, New Delhi has a parade! Soldiers ride camels in it.",
+        "early": "On Republic Day, New Delhi has a grand parade. Soldiers ride camels, and jets roar overhead!",
+        "growing": "Every January 26, New Delhi celebrates Republic Day with a grand parade. There are marching bands, dancers, soldiers riding camels, and fighter jets roaring overhead!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "During Diwali, the festival of lights, New Delhi glows with rows of little oil lamps, strings of lights, and fireworks, and families share sweets with their neighbors.",
+      "levels": {
+        "starter": "Diwali is the festival of lights. New Delhi glows bright!",
+        "early": "Diwali is the festival of lights. New Delhi glows with little lamps and fireworks! Families share sweets with neighbors.",
+        "growing": "Diwali is the festival of lights. New Delhi glows with rows of little oil lamps, strings of lights, and fireworks. Families share sweets with their neighbors."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Cricket is the most loved sport in New Delhi. Kids play it in parks, lanes, and empty lots with whatever bats and balls they can find.",
+      "levels": {
+        "starter": "Kids in New Delhi love cricket. They play it in parks!",
+        "early": "Cricket is the most loved sport in New Delhi. Kids play it in parks and lanes!",
+        "growing": "Cricket is the favorite sport in New Delhi. Kids play it in parks, lanes, and empty lots. They use whatever bats and balls they can find!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "On Independence Day in August, the sky over Delhi fills with hundreds of paper kites as families climb to their rooftops to fly them and try to cut each other's strings.",
+      "levels": {
+        "starter": "Kites fill the sky over Delhi! Families fly them from roofs.",
+        "early": "On Independence Day, kites fill the sky over Delhi! Families fly them from rooftops.",
+        "growing": "On Independence Day in August, hundreds of paper kites fill the sky over Delhi. Families climb to their rooftops to fly them and try to cut each other's strings!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Raj Ghat in Delhi is a peaceful memorial to Mahatma Gandhi, who led India to freedom without fighting. A flame burns there day and night, and visitors leave flowers.",
+      "levels": {
+        "starter": "Raj Ghat honors Gandhi. A flame burns there day and night!",
+        "early": "Raj Ghat in Delhi honors Mahatma Gandhi. He led India to freedom without fighting!",
+        "growing": "Raj Ghat in Delhi is a peaceful memorial to Mahatma Gandhi. He led India to freedom without fighting. A flame burns there day and night, and visitors leave flowers."
+      }
+    }
   ]
 }

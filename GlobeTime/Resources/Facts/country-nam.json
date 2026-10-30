@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-africa",
   "facts": [
-    { "topic": "geography", "text": "Namibia is in southwestern Africa, where the Namib Desert meets the Atlantic Ocean. The Namib is one of the oldest deserts in the world." },
-    { "topic": "geography", "text": "The Skeleton Coast is a foggy, windy shore where sand dunes run straight into the cold ocean. Old shipwrecks lie half buried in the sand." },
-    { "topic": "landmarks", "text": "The sand dunes at Sossusvlei are some of the tallest in the world, more than 1,000 feet high. They glow red and orange in the morning sun." },
-    { "topic": "landmarks", "text": "Fish River Canyon is one of the biggest canyons on Earth. It is about 100 miles long and more than 1,800 feet deep." },
-    { "topic": "population", "text": "Only about 3 million people live in Namibia, even though it is almost twice the size of California. It is one of the least crowded countries in the world." },
-    { "topic": "language", "text": "English is the official language of Namibia, but people also speak Oshiwambo, Afrikaans, German, and the Nama language, which uses click sounds." },
-    { "topic": "religion", "text": "Most people in Namibia are Christian. Many belong to Lutheran churches that were started by missionaries from Germany and Finland long ago." },
-    { "topic": "food", "text": "Kapana is a favorite street food in Namibia. Thin strips of beef are grilled over hot coals and served with a spicy tomato and onion mix." },
-    { "topic": "food", "text": "Because Germany once ruled Namibia, bakeries sell pretzels, apple strudel, and black forest cake, right in the middle of Africa." },
-    { "topic": "food", "text": "Mahangu, a kind of millet, is pounded into flour and cooked into a soft porridge that many families eat every day." },
-    { "topic": "animals", "text": "Etosha National Park has a giant white salt pan so big you can see it from space. Lions, elephants, rhinos, and zebras gather at its waterholes." },
-    { "topic": "animals", "text": "Namibia has more wild cheetahs than any other country in the world. These spotted speedsters can run more than 60 miles per hour." },
-    { "topic": "animals", "text": "Thousands of Cape fur seals crowd the beach at Cape Cross. You can hear them barking and smell them long before you see them!" },
-    { "topic": "science", "text": "The welwitschia plant grows only two leaves in its whole life, and some are more than 1,000 years old. The leaves get shredded by wind into long ribbons." },
-    { "topic": "science", "text": "The Hoba meteorite in Namibia is the largest meteorite ever found on Earth. It weighs about 60 tons and has never been moved from where it landed." },
-    { "topic": "culture", "text": "Himba women in northern Namibia cover their skin and braided hair with a paste of butter and red clay, giving them a beautiful reddish glow." },
-    { "topic": "culture", "text": "Herero women wear long, puffy dresses and hats shaped like cow horns. The hats honor the cattle that are so important to their families." },
-    { "topic": "history", "text": "At Twyfelfontein, ancient people carved thousands of pictures of giraffes, rhinos, and footprints into red rocks, some more than 2,000 years ago." },
-    { "topic": "history", "text": "Namibia became an independent country in 1990, making it one of the youngest countries in Africa." },
-    { "topic": "government", "text": "Windhoek, the capital of Namibia, sits in the middle of the country more than a mile above sea level, surrounded by hills." },
-    { "topic": "sports", "text": "Soccer and rugby are popular in Namibia. Sprinter Frankie Fredericks won four Olympic silver medals and is a national hero." },
-    { "topic": "music", "text": "Namibia's national anthem is called Namibia, Land of the Brave. Choirs sing it proudly at schools and celebrations." },
-    { "topic": "fun", "text": "Mysterious bare circles called fairy circles dot the grasslands of the Namib Desert. Scientists still debate what makes them." },
-    { "topic": "fun", "text": "The night skies over the Namib Desert are some of the darkest on Earth. On a clear night you can see the Milky Way glowing like a river of light." },
-    { "topic": "holidays", "text": "Namibia celebrates Independence Day on March 21 with music, dancing, and speeches." }
+    {
+      "topic": "geography",
+      "text": "Namibia is in southwestern Africa, where the Namib Desert meets the Atlantic Ocean. The Namib is one of the oldest deserts in the world.",
+      "levels": {
+        "starter": "Namibia has a very old desert! It meets the ocean.",
+        "early": "In Namibia, the Namib Desert meets the Atlantic Ocean. It is one of the oldest deserts in the world!",
+        "growing": "Namibia is in southwestern Africa, where the Namib Desert meets the Atlantic Ocean. The Namib is one of the world's oldest deserts."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Skeleton Coast is a foggy, windy shore where sand dunes run straight into the cold ocean. Old shipwrecks lie half buried in the sand.",
+      "levels": {
+        "starter": "The Skeleton Coast is foggy and windy! Old ships lie in the sand.",
+        "early": "The Skeleton Coast is foggy and windy. Sand dunes run right into the cold ocean! Old shipwrecks lie in the sand.",
+        "growing": "The Skeleton Coast is a foggy, windy shore. Its sand dunes run straight into the cold ocean! Old shipwrecks lie half buried in the sand."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The sand dunes at Sossusvlei are some of the tallest in the world, more than 1,000 feet high. They glow red and orange in the morning sun.",
+      "levels": {
+        "starter": "The dunes at Sossusvlei are very tall! They glow red in the morning.",
+        "early": "Sossusvlei has some of the world's tallest sand dunes! They glow red and orange in the morning.",
+        "growing": "The sand dunes at Sossusvlei are more than 1,000 feet high! They are some of the tallest in the world. In the morning sun, they glow red and orange."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Fish River Canyon is one of the biggest canyons on Earth. It is about 100 miles long and more than 1,800 feet deep.",
+      "levels": {
+        "starter": "Fish River Canyon is huge! It is very deep.",
+        "early": "Fish River Canyon is one of Earth's biggest canyons. It is about 100 miles long!",
+        "growing": "Fish River Canyon in Namibia is one of the biggest canyons on Earth. It stretches about 100 miles and drops more than 1,800 feet deep!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Only about 3 million people live in Namibia, even though it is almost twice the size of California. It is one of the least crowded countries in the world.",
+      "levels": {
+        "starter": "Namibia is big. But not many people live there!",
+        "early": "Namibia is almost twice the size of California. But only about 3 million people live there!",
+        "growing": "Namibia is almost twice the size of California. Yet only about 3 million people live there! It is one of the least crowded countries in the world."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is the official language of Namibia, but people also speak Oshiwambo, Afrikaans, German, and the Nama language, which uses click sounds.",
+      "levels": {
+        "starter": "People in Namibia speak lots of languages! One uses click sounds.",
+        "early": "English is Namibia's official language. People also speak Nama, which uses click sounds!",
+        "growing": "English is the official language of Namibia. People also speak Oshiwambo, Afrikaans, German, and Nama. The Nama language uses click sounds!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Namibia are Christian. Many belong to Lutheran churches that were started by missionaries from Germany and Finland long ago.",
+      "levels": {
+        "starter": "Most people in Namibia are Christian. Many go to Lutheran churches.",
+        "early": "Most people in Namibia are Christian. Many belong to Lutheran churches started long ago.",
+        "growing": "Most people in Namibia are Christian. Many belong to Lutheran churches that missionaries from Germany and Finland started long ago."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Kapana is a favorite street food in Namibia. Thin strips of beef are grilled over hot coals and served with a spicy tomato and onion mix.",
+      "levels": {
+        "starter": "Kapana is beef cooked on hot coals! People in Namibia love it.",
+        "early": "Kapana is a favorite street food in Namibia. Thin strips of beef are grilled over hot coals!",
+        "growing": "Kapana is a favorite street food in Namibia. Thin strips of beef are grilled over hot coals. They come with a spicy tomato and onion mix!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Because Germany once ruled Namibia, bakeries sell pretzels, apple strudel, and black forest cake, right in the middle of Africa.",
+      "levels": {
+        "starter": "Namibia has German cakes and pretzels! Germany once ruled it.",
+        "early": "Germany once ruled Namibia. So its bakeries sell pretzels and apple strudel!",
+        "growing": "Germany once ruled Namibia. That is why its bakeries sell pretzels, apple strudel, and black forest cake. You can find them right in the middle of Africa!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Mahangu, a kind of millet, is pounded into flour and cooked into a soft porridge that many families eat every day.",
+      "levels": {
+        "starter": "Mahangu is made into soft mush! Many families eat it every day.",
+        "early": "Mahangu is a kind of millet. It is cooked into a soft porridge. Many families eat it every day!",
+        "growing": "Mahangu is a kind of millet. It is pounded into flour and cooked into a soft porridge. Many families eat it every day!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Etosha National Park has a giant white salt pan so big you can see it from space. Lions, elephants, rhinos, and zebras gather at its waterholes.",
+      "levels": {
+        "starter": "Etosha has a huge salt pan! You can see it from space.",
+        "early": "Etosha has a giant white salt pan. You can see it from space! Lions and elephants gather at its waterholes.",
+        "growing": "Etosha National Park has a giant white salt pan. It is so big you can see it from space! Lions, elephants, rhinos, and zebras gather at its waterholes."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Namibia has more wild cheetahs than any other country in the world. These spotted speedsters can run more than 60 miles per hour.",
+      "levels": {
+        "starter": "Namibia has the most wild cheetahs! They run very fast.",
+        "early": "Namibia has more wild cheetahs than any other country! They can run over 60 miles per hour.",
+        "growing": "No other country in the world has as many wild cheetahs as Namibia. These spotted speedsters can run more than 60 miles per hour!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Thousands of Cape fur seals crowd the beach at Cape Cross. You can hear them barking and smell them long before you see them!",
+      "levels": {
+        "starter": "Lots of seals crowd Cape Cross! You can smell them first.",
+        "early": "Thousands of fur seals crowd the beach at Cape Cross. You can hear and smell them before you see them!",
+        "growing": "At Cape Cross, thousands of Cape fur seals crowd the beach. You can hear them barking and smell them long before you see them!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The welwitschia plant grows only two leaves in its whole life, and some are more than 1,000 years old. The leaves get shredded by wind into long ribbons.",
+      "levels": {
+        "starter": "The welwitschia only ever grows two leaves! Some plants are very, very old.",
+        "early": "The welwitschia grows just two leaves in its life! Some of these plants are over 1,000 years old!",
+        "growing": "The welwitschia plant grows only two leaves in its whole life. Some of these plants are more than 1,000 years old! Wind shreds the leaves into long ribbons."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Hoba meteorite in Namibia is the largest meteorite ever found on Earth. It weighs about 60 tons and has never been moved from where it landed.",
+      "levels": {
+        "starter": "Hoba is the biggest meteorite ever found! It has never been moved.",
+        "early": "The Hoba meteorite in Namibia is the largest ever found. It weighs about 60 tons!",
+        "growing": "The Hoba meteorite in Namibia is the largest meteorite ever found on Earth. It weighs about 60 tons and still sits right where it landed!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Himba women in northern Namibia cover their skin and braided hair with a paste of butter and red clay, giving them a beautiful reddish glow.",
+      "levels": {
+        "starter": "Himba women wear a red clay paste. Their skin and hair glow red!",
+        "early": "Himba women wear butter and red clay on their skin. It gives them a reddish glow!",
+        "growing": "Himba women in northern Namibia use a paste of butter and red clay. They cover their skin and braided hair with it. It gives them a beautiful reddish glow!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Herero women wear long, puffy dresses and hats shaped like cow horns. The hats honor the cattle that are so important to their families.",
+      "levels": {
+        "starter": "Herero women wear long, puffy dresses! Their hats look like cow horns.",
+        "early": "Herero women wear long, puffy dresses. Their hats are shaped like cow horns! They honor the cattle.",
+        "growing": "Herero women wear long, puffy dresses and hats shaped like cow horns. The hats honor cattle, which are very important to their families."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "At Twyfelfontein, ancient people carved thousands of pictures of giraffes, rhinos, and footprints into red rocks, some more than 2,000 years ago.",
+      "levels": {
+        "starter": "Long ago, people carved animals into rocks! There are giraffes and rhinos.",
+        "early": "At Twyfelfontein, people carved thousands of pictures into red rocks. Some are over 2,000 years old!",
+        "growing": "At Twyfelfontein, ancient people carved thousands of pictures into red rocks. They show giraffes, rhinos, and footprints, and some are more than 2,000 years old!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Namibia became an independent country in 1990, making it one of the youngest countries in Africa.",
+      "levels": {
+        "starter": "Namibia is a young country in Africa!",
+        "early": "Namibia became its own country in 1990. That makes it one of the youngest in Africa!",
+        "growing": "Namibia became an independent country in 1990. That makes it one of the youngest countries in Africa!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Windhoek, the capital of Namibia, sits in the middle of the country more than a mile above sea level, surrounded by hills.",
+      "levels": {
+        "starter": "Windhoek is Namibia's capital! It sits way up high. Hills are all around it.",
+        "early": "Windhoek is the capital of Namibia. It is more than a mile above sea level! Hills surround it.",
+        "growing": "Windhoek, the capital of Namibia, sits right in the middle of the country. It is more than a mile above sea level and surrounded by hills!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer and rugby are popular in Namibia. Sprinter Frankie Fredericks won four Olympic silver medals and is a national hero.",
+      "levels": {
+        "starter": "Soccer and rugby are big in Namibia! Frankie Fredericks is a hero.",
+        "early": "Soccer and rugby are popular in Namibia. Runner Frankie Fredericks won four Olympic silver medals! He is a national hero.",
+        "growing": "Soccer and rugby are popular in Namibia. Sprinter Frankie Fredericks is a national hero. He won four silver medals at the Olympics!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Namibia's national anthem is called Namibia, Land of the Brave. Choirs sing it proudly at schools and celebrations.",
+      "levels": {
+        "starter": "Namibia's song is Land of the Brave! Choirs sing it proudly.",
+        "early": "Namibia's national anthem is called Namibia, Land of the Brave. Choirs sing it proudly at schools!",
+        "growing": "Namibia's national anthem is called Namibia, Land of the Brave. Choirs proudly sing it at schools and celebrations!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Mysterious bare circles called fairy circles dot the grasslands of the Namib Desert. Scientists still debate what makes them.",
+      "levels": {
+        "starter": "The Namib has bare fairy circles! Scientists still wonder why.",
+        "early": "Bare circles called fairy circles dot the Namib Desert. Scientists still argue about what makes them!",
+        "growing": "Mysterious bare patches called fairy circles dot the grasslands of the Namib Desert. Scientists still debate what makes these circles."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The night skies over the Namib Desert are some of the darkest on Earth. On a clear night you can see the Milky Way glowing like a river of light.",
+      "levels": {
+        "starter": "The Namib has very dark night skies! On clear nights, the Milky Way glows.",
+        "early": "The Namib Desert has some of Earth's darkest night skies. On clear nights, the Milky Way glows like a river!",
+        "growing": "The Namib Desert has some of the darkest night skies on Earth. On clear nights, the Milky Way glows like a river of light!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Namibia celebrates Independence Day on March 21 with music, dancing, and speeches.",
+      "levels": {
+        "starter": "Namibia has a big day in March! There is music and dancing.",
+        "early": "Namibia celebrates Independence Day on March 21. People enjoy music, dancing, and speeches!",
+        "growing": "Every March 21, Namibia celebrates its Independence Day. People mark the day with music, dancing, and speeches!"
+      }
+    }
   ]
 }

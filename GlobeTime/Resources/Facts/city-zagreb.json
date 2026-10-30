@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-hrv",
   "facts": [
-    { "topic": "government", "text": "Zagreb is the capital of Croatia, and the country's parliament and government buildings face each other across Saint Mark's Square in the Upper Town." },
-    { "topic": "geography", "text": "Zagreb lies in northwest Croatia on the Sava River, at the foot of Medvednica mountain, about 100 miles from the Adriatic Sea." },
-    { "topic": "geography", "text": "Medvednica, the mountain above Zagreb, has a peak about 3,400 feet high with a ski slope, so people in the city can ski in winter and hike in summer." },
-    { "topic": "landmarks", "text": "Saint Mark's Church in Zagreb has a roof covered in red, white, and blue tiles that form two giant coats of arms, one for Croatia and one for the city." },
-    { "topic": "landmarks", "text": "Every day at exactly noon, a cannon is fired from Lotrscak Tower in Zagreb, a tradition that has gone on since 1877, and the boom makes newcomers jump." },
-    { "topic": "landmarks", "text": "Zagreb's funicular is one of the shortest public railways in the world, carrying people up a hill of about 216 feet in a ride that takes just 64 seconds." },
-    { "topic": "landmarks", "text": "Zagreb Cathedral, with its two tall pointed towers, is one of the tallest buildings in Croatia and has been repaired many times after earthquakes long ago." },
-    { "topic": "landmarks", "text": "Dolac Market in the heart of Zagreb is a sea of red umbrellas, where farmers sell cheese, honey, fruit, and flowers every morning." },
-    { "topic": "culture", "text": "Every evening, lamplighters in Zagreb's Upper Town walk the streets and light more than 200 old gas lamps by hand, just as they did more than 100 years ago." },
-    { "topic": "culture", "text": "Licitar hearts, bright red gingerbread hearts decorated with white icing and tiny mirrors, are the sweet symbol of Zagreb and are given as gifts of love." },
-    { "topic": "culture", "text": "The necktie comes from Croatia, where soldiers wore knotted scarves hundreds of years ago, and Zagreb celebrates Cravat Day every October." },
-    { "topic": "food", "text": "Strukli is Zagreb's favorite comfort food, soft dough stuffed with creamy cottage cheese and baked until golden or boiled and served in soup." },
-    { "topic": "food", "text": "Zagreb steak is a veal cutlet wrapped around ham and cheese, coated in crumbs, and fried crispy, so the cheese oozes out when you cut it." },
-    { "topic": "food", "text": "Kremsnita, a thick slice of custard cream and whipped cream between flaky pastry, comes from the town of Samobor, just a short drive from Zagreb." },
-    { "topic": "language", "text": "People in Zagreb speak Croatian, and the local way to say hi is bok, a friendly greeting you hear all over the city." },
-    { "topic": "population", "text": "About 800,000 people live in Zagreb, roughly one out of every five people in Croatia." },
-    { "topic": "religion", "text": "Most people in Zagreb are Catholic. In the old Stone Gate, people light candles before a painting of Mary that survived a great fire in 1731." },
-    { "topic": "history", "text": "Zagreb grew from two rival towns on neighboring hills, Gradec and Kaptol, which quarreled for centuries before finally joining into one city in 1850." },
-    { "topic": "history", "text": "Legend says Zagreb got its name when a thirsty leader asked a girl named Manda to scoop water from a spring, and the Croatian word for scoop is zagrabiti." },
-    { "topic": "science", "text": "The mechanical pencil was invented in Zagreb in 1906 by Slavoljub Penkala, and his name lives on in the Croatian word for pen, penkala." },
-    { "topic": "science", "text": "Nikola Tesla, the inventor who helped bring electricity to the world, was born in Croatia, and the Technical Museum in Zagreb named after him has a planetarium." },
-    { "topic": "animals", "text": "The name Medvednica means Bear Mountain, and on its slopes stands an old castle called Medvedgrad, or Bear Town, even though bears no longer roam there." },
-    { "topic": "sports", "text": "Skiing champions Janica and Ivica Kostelic grew up in Zagreb, and every winter the world's best skiers race in the Snow Queen Trophy on the mountain above the city." },
-    { "topic": "people", "text": "Ivana Brlic-Mazuranic, called the Croatian Hans Christian Andersen, lived in Zagreb and wrote magical fairy tales about forest spirits and brave children." },
-    { "topic": "holidays", "text": "In December, Zagreb's Advent festival fills the squares with twinkling lights, an ice rink, and stalls selling hot sausages and sweets, and it was voted the best in Europe." }
+    {
+      "topic": "government",
+      "text": "Zagreb is the capital of Croatia, and the country's parliament and government buildings face each other across Saint Mark's Square in the Upper Town.",
+      "levels": {
+        "starter": "Zagreb is the capital of Croatia! Its leaders work on Saint Mark's Square.",
+        "early": "Zagreb is the capital of Croatia. Its parliament and government face each other across a square!",
+        "growing": "Zagreb is the capital of Croatia. The parliament and government buildings face each other across Saint Mark's Square. It is in the Upper Town."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Zagreb lies in northwest Croatia on the Sava River, at the foot of Medvednica mountain, about 100 miles from the Adriatic Sea.",
+      "levels": {
+        "starter": "Zagreb is on a river. A mountain is right by it!",
+        "early": "Zagreb sits on the Sava River. It is at the foot of a mountain!",
+        "growing": "Zagreb lies on the Sava River in northwest Croatia, at the foot of Medvednica mountain. It is about 100 miles from the Adriatic Sea."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Medvednica, the mountain above Zagreb, has a peak about 3,400 feet high with a ski slope, so people in the city can ski in winter and hike in summer.",
+      "levels": {
+        "starter": "People ski on the mountain in winter! They hike there in summer.",
+        "early": "The mountain above Zagreb has a ski slope. People ski in winter and hike in summer!",
+        "growing": "Medvednica, the mountain above Zagreb, has a peak about 3,400 feet high. Its ski slope lets city people ski in winter. In summer, they hike there!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Saint Mark's Church in Zagreb has a roof covered in red, white, and blue tiles that form two giant coats of arms, one for Croatia and one for the city.",
+      "levels": {
+        "starter": "Saint Mark's Church has a tile roof. The tiles make two big pictures!",
+        "early": "Saint Mark's Church in Zagreb has a colorful tiled roof. The tiles form two giant coats of arms!",
+        "growing": "Saint Mark's Church in Zagreb has a roof of red, white, and blue tiles. They form two giant coats of arms, one for Croatia and one for the city!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Every day at exactly noon, a cannon is fired from Lotrscak Tower in Zagreb, a tradition that has gone on since 1877, and the boom makes newcomers jump.",
+      "levels": {
+        "starter": "At noon, a cannon goes boom! It makes visitors jump.",
+        "early": "Every day at noon, a cannon is fired in Zagreb. The boom makes newcomers jump!",
+        "growing": "Every day at exactly noon, a cannon is fired from Lotrscak Tower in Zagreb. This tradition began in 1877, and the boom still makes newcomers jump!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Zagreb's funicular is one of the shortest public railways in the world. Its track is only about 216 feet long, and the ride up the hill takes just 64 seconds.",
+      "levels": {
+        "starter": "Zagreb has a tiny hill train! The ride is very short.",
+        "early": "Zagreb's funicular is one of the world's shortest public railways! The ride takes just 64 seconds.",
+        "growing": "Zagreb's funicular is one of the shortest public railways in the world. Its track is only about 216 feet long, and the ride up takes 64 seconds!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Zagreb Cathedral, with its two tall pointed towers, is one of the tallest buildings in Croatia and has been repaired many times after earthquakes long ago.",
+      "levels": {
+        "starter": "Zagreb Cathedral has two pointy towers! It is very tall.",
+        "early": "Zagreb Cathedral has two tall, pointed towers. It is one of the tallest buildings in Croatia!",
+        "growing": "With two tall pointed towers, Zagreb Cathedral is one of the tallest buildings in Croatia. It has been repaired many times after earthquakes long ago."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Dolac Market in the heart of Zagreb is a sea of red umbrellas, where farmers sell cheese, honey, fruit, and flowers every morning.",
+      "levels": {
+        "starter": "Dolac Market has lots of red umbrellas! Farmers sell honey and fruit.",
+        "early": "Dolac Market in Zagreb is a sea of red umbrellas. Every morning, farmers sell cheese, honey, and fruit!",
+        "growing": "In the heart of Zagreb, Dolac Market is a sea of red umbrellas. Every morning, farmers sell cheese, honey, fruit, and flowers there!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every evening, lamplighters in Zagreb's Upper Town walk the streets and light more than 200 old gas lamps by hand, just as they did more than 100 years ago.",
+      "levels": {
+        "starter": "Old gas lamps are lit by hand! It happens every evening.",
+        "early": "Every evening, lamplighters light old gas lamps by hand! They have done it for over 100 years.",
+        "growing": "Every evening, lamplighters walk the streets of Zagreb's Upper Town. They light more than 200 old gas lamps by hand. It is just how it was done over 100 years ago!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Licitar hearts, bright red gingerbread hearts decorated with white icing and tiny mirrors, are the sweet symbol of Zagreb and are given as gifts of love.",
+      "levels": {
+        "starter": "Licitar hearts are red cookie hearts! People give them with love.",
+        "early": "Licitar hearts are bright red gingerbread hearts. They are the sweet symbol of Zagreb!",
+        "growing": "Licitar hearts are bright red gingerbread hearts with white icing and tiny mirrors. They are the sweet symbol of Zagreb and are given as gifts of love!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The necktie comes from Croatia, where soldiers wore knotted scarves hundreds of years ago, and Zagreb celebrates Cravat Day every October.",
+      "levels": {
+        "starter": "The necktie comes from Croatia! Zagreb has a tie day.",
+        "early": "The necktie comes from Croatia! Long ago, soldiers wore knotted scarves. Zagreb has Cravat Day every October.",
+        "growing": "The necktie comes from Croatia, where soldiers wore knotted scarves hundreds of years ago. Every October, Zagreb celebrates Cravat Day!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Strukli is Zagreb's favorite comfort food, soft dough stuffed with creamy cottage cheese and baked until golden or boiled and served in soup.",
+      "levels": {
+        "starter": "Strukli is soft dough with cheese inside! People in Zagreb love it.",
+        "early": "Strukli is Zagreb's favorite comfort food. It is soft dough stuffed with creamy cheese!",
+        "growing": "Strukli is Zagreb's favorite comfort food. It is soft dough stuffed with creamy cottage cheese. It can be baked until golden, or boiled and served in soup!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Zagreb steak is a veal cutlet wrapped around ham and cheese, coated in crumbs, and fried crispy, so the cheese oozes out when you cut it.",
+      "levels": {
+        "starter": "Zagreb steak has ham and cheese inside! The cheese oozes out.",
+        "early": "Zagreb steak is veal wrapped around ham and cheese. When you cut it, the cheese oozes out!",
+        "growing": "Zagreb steak is a veal cutlet wrapped around ham and cheese. It is coated in crumbs and fried crispy. When you cut it, the cheese oozes out!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Kremsnita, a thick slice of custard cream and whipped cream between flaky pastry, comes from the town of Samobor, just a short drive from Zagreb.",
+      "levels": {
+        "starter": "Kremsnita is a creamy treat! It comes from a town near Zagreb.",
+        "early": "Kremsnita is custard and whipped cream between flaky pastry. It comes from a town near Zagreb!",
+        "growing": "Kremsnita is a thick slice of custard cream and whipped cream between flaky pastry. It comes from Samobor, a town just a short drive from Zagreb!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Zagreb speak Croatian, and the local way to say hi is bok, a friendly greeting you hear all over the city.",
+      "levels": {
+        "starter": "In Zagreb, people say bok. It means hi!",
+        "early": "People in Zagreb speak Croatian. To say hi, they say bok!",
+        "growing": "People in Zagreb speak Croatian. The local way to say hi is bok. You hear this friendly greeting all over the city!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 800,000 people live in Zagreb, roughly one out of every five people in Croatia.",
+      "levels": {
+        "starter": "Pick five people in Croatia. About one lives in Zagreb!",
+        "early": "About 800,000 people live in Zagreb. That is about 1 in 5 people in Croatia!",
+        "growing": "Zagreb is home to about 800,000 people. That is roughly one out of every five people in Croatia!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Zagreb are Catholic. In the old Stone Gate, people light candles before a painting of Mary that survived a great fire in 1731.",
+      "levels": {
+        "starter": "People light candles at the Stone Gate! A painting there lived through a fire.",
+        "early": "Most people in Zagreb are Catholic. At the Stone Gate, a Mary painting survived a fire! People light candles before it.",
+        "growing": "Most people in Zagreb are Catholic. In the old Stone Gate, people light candles before a painting of Mary. It survived a great fire in 1731!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Zagreb grew from two rival towns on neighboring hills, Gradec and Kaptol, which quarreled for centuries before finally joining into one city in 1850.",
+      "levels": {
+        "starter": "Zagreb was once two towns! They did not get along. Then they joined.",
+        "early": "Zagreb grew from two towns on two hills. They quarreled for a long time. Then they joined into one city!",
+        "growing": "Zagreb grew from two rival towns on neighboring hills, Gradec and Kaptol. The towns argued for centuries. In 1850, they finally joined into one city!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Legend says Zagreb got its name when a thirsty leader asked a girl named Manda to scoop water from a spring, and the Croatian word for scoop is zagrabiti.",
+      "levels": {
+        "starter": "A girl scooped water for a leader. Legend says that named Zagreb!",
+        "early": "Legend says a thirsty leader asked Manda to scoop water. The Croatian word for scoop is zagrabiti! That gave Zagreb its name.",
+        "growing": "Legend says Zagreb got its name from a thirsty leader. The leader asked a girl named Manda to scoop water from a spring. The Croatian word for scoop is zagrabiti!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The mechanical pencil was invented in Zagreb in 1906 by Slavoljub Penkala, and his name lives on in the Croatian word for pen, penkala.",
+      "levels": {
+        "starter": "The mechanical pencil comes from Zagreb! A pen in Croatian is a penkala.",
+        "early": "The mechanical pencil was invented in Zagreb in 1906. Its inventor was Slavoljub Penkala!",
+        "growing": "Slavoljub Penkala invented the mechanical pencil in Zagreb in 1906. His name lives on in the Croatian word for pen, which is penkala!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Nikola Tesla, the inventor who helped bring electricity to the world, was born in Croatia, and the Technical Museum in Zagreb named after him has a planetarium.",
+      "levels": {
+        "starter": "Nikola Tesla was born in Croatia. A museum in Zagreb has his name!",
+        "early": "Nikola Tesla helped bring electricity to the world. He was born in Croatia! A museum in Zagreb is named for him.",
+        "growing": "Nikola Tesla was born in Croatia. This inventor helped bring electricity to the world! Zagreb's Technical Museum is named after him, and it has a planetarium."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The name Medvednica means Bear Mountain, and on its slopes stands an old castle called Medvedgrad, or Bear Town, even though bears no longer roam there.",
+      "levels": {
+        "starter": "Medvednica means Bear Mountain! No bears roam there now.",
+        "early": "Medvednica means Bear Mountain. An old castle on it is called Bear Town! Bears do not roam there now.",
+        "growing": "The name Medvednica means Bear Mountain. On its slopes stands an old castle called Medvedgrad, or Bear Town. But bears no longer roam there!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Skiing champions Janica and Ivica Kostelic grew up in Zagreb, and every winter the world's best skiers race in the Snow Queen Trophy on the mountain above the city.",
+      "levels": {
+        "starter": "Two ski champs grew up in Zagreb! Top skiers race there each winter.",
+        "early": "Ski champions Janica and Ivica Kostelic grew up in Zagreb. Each winter, top skiers race on its mountain!",
+        "growing": "Skiing champions Janica and Ivica Kostelic grew up in Zagreb. Every winter, the world's best skiers race on the mountain above the city. The race is called the Snow Queen Trophy!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Ivana Brlic-Mazuranic, called the Croatian Hans Christian Andersen, lived in Zagreb and wrote magical fairy tales about forest spirits and brave children.",
+      "levels": {
+        "starter": "A writer in Zagreb wrote fairy tales! They have forest spirits.",
+        "early": "Ivana Brlic-Mazuranic lived in Zagreb. She wrote fairy tales about forest spirits and brave kids!",
+        "growing": "Ivana Brlic-Mazuranic lived in Zagreb and wrote fairy tales about forest spirits and brave children. People call her the Croatian Hans Christian Andersen!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "In December, Zagreb's Advent festival fills the squares with twinkling lights, an ice rink, and stalls selling hot sausages and sweets, and it was voted the best in Europe.",
+      "levels": {
+        "starter": "In December, Zagreb twinkles with lights! There is an ice rink too.",
+        "early": "In December, Zagreb's Advent festival fills the squares with lights. It was voted the best in Europe!",
+        "growing": "In December, Zagreb's Advent festival fills the squares with twinkling lights and an ice rink. Stalls sell hot sausages and sweets. It was voted the best in Europe!"
+      }
+    }
   ]
 }

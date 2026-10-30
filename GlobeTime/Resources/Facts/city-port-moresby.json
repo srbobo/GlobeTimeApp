@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-png",
   "facts": [
-    { "topic": "government", "text": "Port Moresby is the capital of Papua New Guinea. It sits on the coast of New Guinea, the second-biggest island in the whole world." },
-    { "topic": "geography", "text": "Port Moresby wraps around a deep natural harbor on the Coral Sea, with tall mountains called the Owen Stanley Range rising behind the city." },
-    { "topic": "geography", "text": "Most of Papua New Guinea is wet jungle, but Port Moresby is one of the driest spots in the country, with golden grassy hills and a long dry season." },
-    { "topic": "population", "text": "About 400,000 people live in Port Moresby. It is by far the largest city in Papua New Guinea and one of the biggest in all the Pacific islands." },
-    { "topic": "history", "text": "The city is named after a British sea captain, John Moresby, who sailed into the harbor about 150 years ago and named it for his father." },
-    { "topic": "history", "text": "Long before any ships arrived, the Motu people lived here. They built villages of houses on stilts right over the water, and some still stand in the harbor." },
-    { "topic": "culture", "text": "Every year, the Motu people sailed huge boats called lakatoi, with sails shaped like crab claws, to trade clay pots for food along the coast. These trips were called the Hiri." },
-    { "topic": "language", "text": "Papua New Guinea has more than 800 languages, more than any other country! In Port Moresby, most people speak Tok Pisin and English." },
-    { "topic": "language", "text": "In Tok Pisin, you greet a friend with gude and say thank you with tenkyu. A child is called a pikinini." },
-    { "topic": "landmarks", "text": "Port Moresby's Parliament House is shaped like a traditional spirit house, with a tall sloping front covered in colorful carvings and designs." },
-    { "topic": "landmarks", "text": "Ela Beach is a long sandy beach right in the middle of the city, where families swim and play while big ships pass in the harbor." },
-    { "topic": "landmarks", "text": "The Port Moresby Nature Park is a garden zoo where you can see birds of paradise, tree kangaroos, and giant crocodiles up close." },
-    { "topic": "animals", "text": "The Raggiana bird of paradise lives in the forests near Port Moresby. Males have fluffy orange feathers and dance on branches to show off." },
-    { "topic": "animals", "text": "Tree kangaroos live in the forests of Papua New Guinea. They look like little bears with long tails, and they climb trees instead of hopping across fields." },
-    { "topic": "animals", "text": "Cassowaries are huge birds with blue necks and a helmet-like crest on their heads. They cannot fly, but they can run fast and jump high." },
-    { "topic": "food", "text": "A favorite feast in Port Moresby is a mumu. Pork, sweet potatoes, and bananas are wrapped in leaves and cooked underground on hot stones for hours." },
-    { "topic": "food", "text": "Sweet potato, called kaukau, is a food many families here eat every day, along with taro, bananas, and fish fresh from the harbor." },
-    { "topic": "religion", "text": "Most people in Port Moresby are Christians, and on Sunday mornings the city fills with singing from churches of many different kinds." },
-    { "topic": "culture", "text": "Women in Port Moresby carry colorful string bags called bilums. They are woven by hand and are strong enough to carry groceries, firewood, or even a baby." },
-    { "topic": "culture", "text": "At festivals called sing-sings, people wear feathers, shells, and painted faces, then dance and sing in groups while drums beat." },
-    { "topic": "music", "text": "Traditional drums in Port Moresby are called kundu. They are shaped like an hourglass, covered with lizard skin, and carried while dancing." },
-    { "topic": "holidays", "text": "In September, Port Moresby celebrates Independence Day with the Hiri Moale Festival. Crab-claw sailing boats race across the harbor and a Hiri queen is crowned." },
-    { "topic": "sports", "text": "Rugby league is the favorite sport in Port Moresby. Papua New Guinea is the only country in the world where rugby league is the national sport." },
-    { "topic": "fun", "text": "Did you know no road connects Port Moresby to most of the country's other big towns? To get there, people hop on a plane or a boat." },
-    { "topic": "fun", "text": "Papua New Guinea's money is called the kina, named after a shiny shell that people once used as money. Coins are called toea, another word for shell." }
+    {
+      "topic": "government",
+      "text": "Port Moresby is the capital of Papua New Guinea. It sits on the coast of New Guinea, the second-biggest island in the whole world.",
+      "levels": {
+        "starter": "Port Moresby is a capital city. It sits on a giant island!",
+        "early": "Port Moresby is the capital of Papua New Guinea. It is on New Guinea, the world's second-biggest island!",
+        "growing": "Port Moresby is the capital of Papua New Guinea. It sits on the coast of New Guinea, the world's second-biggest island."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Port Moresby wraps around a deep natural harbor on the Coral Sea, with tall mountains called the Owen Stanley Range rising behind the city.",
+      "levels": {
+        "starter": "Port Moresby is by a deep harbor. Tall mountains rise behind it!",
+        "early": "Port Moresby wraps around a deep, natural harbor. Tall mountains rise behind the city!",
+        "growing": "Port Moresby wraps around a deep natural harbor on the Coral Sea. Behind the city rise tall mountains called the Owen Stanley Range."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Most of Papua New Guinea is wet jungle, but Port Moresby is one of the driest spots in the country, with golden grassy hills and a long dry season.",
+      "levels": {
+        "starter": "Most of the country is wet jungle. But Port Moresby is dry!",
+        "early": "Most of Papua New Guinea is wet jungle. But Port Moresby is one of its driest spots!",
+        "growing": "Most of Papua New Guinea is wet jungle. But Port Moresby is one of the driest spots in the country. It has golden grassy hills and a long dry season."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 400,000 people live in Port Moresby. It is by far the largest city in Papua New Guinea and one of the biggest in all the Pacific islands.",
+      "levels": {
+        "starter": "Lots of people live in Port Moresby. It is Papua New Guinea's biggest city!",
+        "early": "About 400,000 people live in Port Moresby. It is the biggest city in Papua New Guinea!",
+        "growing": "About 400,000 people live in Port Moresby. It is by far the largest city in Papua New Guinea. It is also one of the biggest in all the Pacific islands."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The city got its name from a British sea captain, John Moresby, who sailed into the harbor about 150 years ago and named it for his father, an admiral.",
+      "levels": {
+        "starter": "A captain gave Port Moresby its name! He sailed in long ago.",
+        "early": "John Moresby was a British sea captain. He sailed into the harbor about 150 years ago. He named it for his father!",
+        "growing": "A British sea captain, John Moresby, sailed into the harbor about 150 years ago. He named it for his father, an admiral."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long before any ships arrived, the Motu people lived here. They built villages of houses on stilts right over the water, and some still stand in the harbor.",
+      "levels": {
+        "starter": "The Motu people lived here long ago. Their houses stood on stilts!",
+        "early": "Long before ships came, the Motu people lived here. They built houses on stilts over the water!",
+        "growing": "Long before any ships arrived, the Motu people lived here. They built villages of houses on stilts over the water. Some still stand in the harbor!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every year, the Motu people sailed huge boats called lakatoi, with sails shaped like crab claws, to trade clay pots for food along the coast. These trips were called the Hiri.",
+      "levels": {
+        "starter": "The Motu sailed big boats. The sails looked like crab claws!",
+        "early": "The Motu people sailed huge boats called lakatoi. Their sails were shaped like crab claws! They traded clay pots for food.",
+        "growing": "Every year, the Motu people sailed huge boats called lakatoi. Their sails were shaped like crab claws. They traded clay pots for food on trips called the Hiri."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Papua New Guinea has more than 800 languages, more than any other country! In Port Moresby, most people speak Tok Pisin and English.",
+      "levels": {
+        "starter": "Papua New Guinea has so many languages! It has more than any other country.",
+        "early": "Papua New Guinea has more than 800 languages! In Port Moresby, most people speak Tok Pisin and English.",
+        "growing": "Papua New Guinea has more than 800 languages, more than any other country! Most people in Port Moresby speak Tok Pisin and English."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "In Tok Pisin, you greet a friend with gude and say thank you with tenkyu. A child is called a pikinini.",
+      "levels": {
+        "starter": "Gude means hello in Tok Pisin. Tenkyu means thank you!",
+        "early": "In Tok Pisin, you greet a friend with gude. You say thank you with tenkyu. A child is a pikinini!",
+        "growing": "In Tok Pisin, you greet a friend with gude. To say thank you, you say tenkyu. A child is called a pikinini!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Port Moresby's Parliament House is shaped like a traditional spirit house, with a tall sloping front covered in colorful carvings and designs.",
+      "levels": {
+        "starter": "Parliament House looks like a spirit house. It has bright carvings!",
+        "early": "Port Moresby's Parliament House is shaped like a spirit house. Its tall front has colorful carvings!",
+        "growing": "Port Moresby's Parliament House is shaped like a traditional spirit house. Its tall sloping front is covered in colorful carvings and designs."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Ela Beach is a long sandy beach right in the middle of the city, where families swim and play while big ships pass in the harbor.",
+      "levels": {
+        "starter": "Ela Beach is right in the city! Families swim and play there.",
+        "early": "Ela Beach is a long sandy beach in Port Moresby. Families swim there while big ships pass by!",
+        "growing": "Ela Beach is a long sandy beach right in the middle of Port Moresby. Families swim and play there while big ships pass in the harbor."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Port Moresby Nature Park is a garden zoo where you can see birds of paradise, tree kangaroos, and giant crocodiles up close.",
+      "levels": {
+        "starter": "Port Moresby has a garden zoo. You can see big crocodiles!",
+        "early": "The Port Moresby Nature Park is a garden zoo. You can see tree kangaroos and giant crocodiles!",
+        "growing": "The Port Moresby Nature Park is a garden zoo. There you can see birds of paradise, tree kangaroos, and giant crocodiles up close!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Raggiana bird of paradise lives in the forests near Port Moresby. Males have fluffy orange feathers and dance on branches to show off.",
+      "levels": {
+        "starter": "Birds of paradise live near Port Moresby. The males dance to show off!",
+        "early": "The Raggiana bird of paradise lives near Port Moresby. Males have fluffy orange feathers. They dance on branches to show off!",
+        "growing": "The Raggiana bird of paradise lives in the forests near Port Moresby. The males have fluffy orange feathers, and they dance on branches to show off."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Tree kangaroos live in the forests of Papua New Guinea. They look like little bears with long tails, and they climb trees instead of hopping across fields.",
+      "levels": {
+        "starter": "Tree kangaroos look like little bears! They climb trees.",
+        "early": "Tree kangaroos live in Papua New Guinea's forests. They look like little bears with long tails! They climb trees instead of hopping.",
+        "growing": "Tree kangaroos live in the forests of Papua New Guinea. They look like little bears with long tails. They climb trees instead of hopping across fields!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Cassowaries are huge birds with blue necks and a helmet-like crest on their heads. They cannot fly, but they can run fast and jump high.",
+      "levels": {
+        "starter": "Cassowaries are huge birds. They cannot fly. But they run fast!",
+        "early": "Cassowaries are huge birds with blue necks. They cannot fly! But they can run fast and jump high.",
+        "growing": "Cassowaries are huge birds with blue necks. They have a helmet-like crest on their heads. They cannot fly, but they can run fast and jump high!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite feast in Port Moresby is a mumu. Pork, sweet potatoes, and bananas are wrapped in leaves and cooked underground on hot stones for hours.",
+      "levels": {
+        "starter": "A mumu is a big feast. Food cooks under the ground!",
+        "early": "A favorite feast in Port Moresby is a mumu. Pork and sweet potatoes are wrapped in leaves. They cook underground for hours!",
+        "growing": "A favorite feast in Port Moresby is a mumu. Pork, sweet potatoes, and bananas are wrapped in leaves. They cook underground on hot stones for hours!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Sweet potato, called kaukau, is a food many families here eat every day, along with taro, bananas, and fish fresh from the harbor.",
+      "levels": {
+        "starter": "Sweet potato is called kaukau. Many families eat it every day!",
+        "early": "Sweet potato is called kaukau here. Many families eat it every day! They also eat taro, bananas, and fish.",
+        "growing": "Many families here eat sweet potato, called kaukau, every day. They eat it along with taro, bananas, and fish fresh from the harbor."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Port Moresby are Christians, and on Sunday mornings the city fills with singing from churches of many different kinds.",
+      "levels": {
+        "starter": "Most people in Port Moresby are Christians. Sunday is full of songs!",
+        "early": "Most people in Port Moresby are Christians. On Sunday mornings, singing fills the city from many churches!",
+        "growing": "Most people in Port Moresby are Christians. On Sunday mornings, the city fills with singing from many different kinds of churches."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Women in Port Moresby carry colorful string bags called bilums. They are woven by hand and are strong enough to carry groceries, firewood, or even a baby.",
+      "levels": {
+        "starter": "Bilums are string bags. They can even carry a baby!",
+        "early": "Women in Port Moresby carry bright string bags called bilums. They are strong enough to carry a baby!",
+        "growing": "Women in Port Moresby carry colorful string bags called bilums. These hand-woven bags are strong enough to hold groceries, firewood, or even a baby!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "At festivals called sing-sings, people wear feathers, shells, and painted faces, then dance and sing in groups while drums beat.",
+      "levels": {
+        "starter": "People wear feathers and shells. They dance and sing to drums!",
+        "early": "At sing-sings, people wear feathers, shells, and face paint. They dance and sing as drums beat!",
+        "growing": "At festivals called sing-sings, people wear feathers, shells, and painted faces. Then they dance and sing in groups while drums beat."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Traditional drums in Port Moresby are called kundu. They are shaped like an hourglass, covered with lizard skin, and carried while dancing.",
+      "levels": {
+        "starter": "Kundu drums look like an hourglass. People dance with them!",
+        "early": "Traditional drums in Port Moresby are called kundu. They are shaped like an hourglass! They are covered with lizard skin.",
+        "growing": "In Port Moresby, traditional drums are called kundu. Shaped like an hourglass and covered with lizard skin, they are carried while dancing."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "In September, Port Moresby celebrates Independence Day with the Hiri Moale Festival. Crab-claw sailing boats race across the harbor and a Hiri queen is crowned.",
+      "levels": {
+        "starter": "Boats race in the harbor in September! A Hiri queen is crowned.",
+        "early": "Port Moresby celebrates Independence Day in September. Crab-claw sailing boats race across the harbor! A Hiri queen is crowned.",
+        "growing": "In September, Port Moresby celebrates Independence Day with the Hiri Moale Festival. Sailing boats with crab-claw sails race across the harbor, and a Hiri queen is crowned."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Rugby league is the favorite sport in Port Moresby. Papua New Guinea is the only country in the world where rugby league is the national sport.",
+      "levels": {
+        "starter": "People in Port Moresby love rugby league! It is the national sport.",
+        "early": "Port Moresby loves rugby league most! It is Papua New Guinea's national sport. That is true in no other country!",
+        "growing": "Rugby league is the favorite sport in Port Moresby. Papua New Guinea is the only country where rugby league is the national sport."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Did you know no road connects Port Moresby to most of the country's other big towns? To get there, people hop on a plane or a boat.",
+      "levels": {
+        "starter": "No road goes to most big towns. People fly or take a boat!",
+        "early": "No road links Port Moresby to most other big towns! People get there by plane or by boat.",
+        "growing": "No road connects Port Moresby to most of the other big towns in the country. People travel there by plane or by boat instead!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Papua New Guinea's money is called the kina, named after a shiny shell that people once used as money. Coins are called toea, another word for shell.",
+      "levels": {
+        "starter": "The money is called the kina. It is named for a shell!",
+        "early": "Papua New Guinea's money is the kina. It is named after a shiny shell! Coins are called toea.",
+        "growing": "Papua New Guinea's money is called the kina. It is named after a shiny shell that people once used as money. Coins are called toea, another word for shell."
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-zaf",
   "facts": [
-    { "topic": "geography", "text": "Cape Town sits near the southwestern tip of Africa, where the land runs out and the cold Atlantic Ocean begins. Big mountains rise right behind the beaches." },
-    { "topic": "geography", "text": "Table Mountain towers over Cape Town with a top as flat as a table. It is about 3,500 feet tall, and the whole city curls around its feet." },
-    { "topic": "geography", "text": "When clouds roll over Table Mountain and spill down its sides, locals say the mountain has put on its tablecloth." },
-    { "topic": "geography", "text": "South of the city, a rocky finger of land called Cape Point sticks out into the sea. Huge waves crash against its cliffs, and ships have sailed around it for hundreds of years." },
-    { "topic": "landmarks", "text": "A cable car carries visitors to the top of Table Mountain. The floor of the car slowly spins all the way around during the ride, so everyone gets a turn at the best view." },
-    { "topic": "landmarks", "text": "The Castle of Good Hope is a star-shaped stone fort in Cape Town that is more than 340 years old, making it the oldest building of its kind still standing in South Africa." },
-    { "topic": "landmarks", "text": "At the Victoria and Alfred Waterfront, fishing boats and seals share the harbor with shops, a big Ferris wheel, and an aquarium full of sharks and glowing jellyfish." },
-    { "topic": "landmarks", "text": "Kirstenbosch is a huge garden on the slopes of Table Mountain. A curvy walkway nicknamed the Boomslang, after a tree snake, lets you stroll high up among the treetops." },
-    { "topic": "history", "text": "Cape Town is nicknamed the Mother City because it is the oldest city in South Africa. It began more than 350 years ago as a stop where sailing ships picked up fresh food and water." },
-    { "topic": "history", "text": "On Robben Island, just off Cape Town, Nelson Mandela was held in prison for 18 years. Now the island is a museum, and some of the guides are people who were once prisoners there." },
-    { "topic": "people", "text": "When Nelson Mandela was finally set free, he gave his first speech from the balcony of Cape Town City Hall while a giant crowd cheered below." },
-    { "topic": "culture", "text": "In the Bo-Kaap neighborhood, the houses are painted bright pink, lime green, yellow, and purple. The cobblestone streets look like a box of crayons spilled down the hill." },
-    { "topic": "culture", "text": "Cape Town is a great city for a braai, which is what South Africans call a barbecue. Families gather around the fire on weekends, cooking and chatting for hours." },
-    { "topic": "food", "text": "Cape Malay cooks in Cape Town make bobotie, a spiced minced meat dish with a golden egg topping, often served with yellow rice and raisins." },
-    { "topic": "food", "text": "A Gatsby is a giant Cape Town sandwich stuffed with fries and meat or fish. It is so long that friends usually cut one into pieces and share it." },
-    { "topic": "food", "text": "Koeksisters are a favorite sweet in Cape Town. The twisted or braided dough is fried and then dunked in sweet syrup until it is sticky and shiny." },
-    { "topic": "language", "text": "People in Cape Town speak many languages, especially Afrikaans, English, and isiXhosa. IsiXhosa has clicking sounds made with the tongue that are part of the words." },
-    { "topic": "religion", "text": "Many people in Cape Town are Christian, and the city also has a long Muslim history. The oldest mosque in South Africa stands in the Bo-Kaap neighborhood." },
-    { "topic": "population", "text": "More than 4 million people live in Cape Town, making it one of the two biggest cities in South Africa, along with Johannesburg." },
-    { "topic": "government", "text": "South Africa has three capital cities, and Cape Town is one of them. It is where the country's Parliament meets to make laws." },
-    { "topic": "animals", "text": "A colony of African penguins lives on Boulders Beach in Cape Town. The little black and white birds waddle between the rocks and swim right past the people." },
-    { "topic": "animals", "text": "Furry animals called dassies sun themselves on the rocks of Table Mountain. They look like big guinea pigs, but their closest living relative is the elephant!" },
-    { "topic": "science", "text": "The land around Cape Town is home to about 9,000 kinds of plants, and many of them grow nowhere else on Earth. South Africa's national flower, the king protea, is one of them." },
-    { "topic": "sports", "text": "Every year, tens of thousands of cyclists ride around the mountains and beaches of Cape Town in one of the biggest bicycle races in the world." },
-    { "topic": "holidays", "text": "On the second day of January, Cape Town holds a minstrel carnival. Thousands of people in shiny satin suits and painted faces parade through the streets playing banjos and drums." }
+    {
+      "topic": "geography",
+      "text": "Cape Town sits near the southwestern tip of Africa, where the land runs out and the cold Atlantic Ocean begins. Big mountains rise right behind the beaches.",
+      "levels": {
+        "starter": "Cape Town is near Africa's tip. Big mountains rise behind the beaches!",
+        "early": "Cape Town is near the southwestern tip of Africa. Big mountains rise right behind its beaches!",
+        "growing": "Cape Town sits near the southwestern tip of Africa, where the cold Atlantic Ocean begins. Big mountains rise right behind the beaches."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Table Mountain towers over Cape Town with a top as flat as a table. It is about 3,500 feet tall, and the whole city curls around its feet.",
+      "levels": {
+        "starter": "Table Mountain towers over Cape Town. The top is flat like a table!",
+        "early": "Table Mountain towers over Cape Town. Its top is as flat as a table! It is about 3,500 feet tall.",
+        "growing": "Table Mountain towers over Cape Town, and its top is as flat as a table. It is about 3,500 feet tall, and the city curls around its feet."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "When clouds roll over Table Mountain and spill down its sides, locals say the mountain has put on its tablecloth.",
+      "levels": {
+        "starter": "Clouds spill over Table Mountain. People say it has a tablecloth!",
+        "early": "Sometimes clouds spill down Table Mountain. Then locals say it has put on its tablecloth!",
+        "growing": "Clouds sometimes roll over Table Mountain and spill down its sides. Locals say the mountain has put on its tablecloth!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "South of the city, a rocky finger of land called Cape Point sticks out into the sea. Huge waves crash against its cliffs, and ships have sailed around it for hundreds of years.",
+      "levels": {
+        "starter": "Cape Point pokes out into the sea. Big waves crash on it!",
+        "early": "Cape Point sticks out into the sea near Cape Town. Huge waves crash against its cliffs!",
+        "growing": "Cape Point is a rocky finger of land south of the city. Huge waves crash against its cliffs. Ships have sailed around it for hundreds of years!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A cable car carries visitors to the top of Table Mountain. The floor of the car slowly spins all the way around during the ride, so everyone gets a turn at the best view.",
+      "levels": {
+        "starter": "A cable car goes up Table Mountain. Its floor spins around!",
+        "early": "A cable car takes visitors up Table Mountain. The floor slowly spins all the way around!",
+        "growing": "A cable car carries visitors to the top of Table Mountain. During the ride, its floor slowly spins all the way around. Everyone gets a turn at the best view!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Castle of Good Hope is a star-shaped stone fort in Cape Town that is more than 340 years old, making it the oldest building of its kind still standing in South Africa.",
+      "levels": {
+        "starter": "Cape Town has a star-shaped fort. It is very old!",
+        "early": "Cape Town's Castle of Good Hope is a star-shaped fort. It is more than 340 years old!",
+        "growing": "Cape Town's Castle of Good Hope is a star-shaped stone fort, over 340 years old. It is the oldest building of its kind still standing in South Africa."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "At the Victoria and Alfred Waterfront, fishing boats and seals share the harbor with shops, a big Ferris wheel, and an aquarium full of sharks and glowing jellyfish.",
+      "levels": {
+        "starter": "At the Waterfront, seals swim by boats. There is a big wheel too!",
+        "early": "In Cape Town, seals and fishing boats share the harbor. There is a big Ferris wheel too!",
+        "growing": "At the Victoria and Alfred Waterfront, fishing boats and seals share the harbor. There are shops, a big Ferris wheel, and an aquarium with sharks and glowing jellyfish!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Kirstenbosch is a huge garden on the slopes of Table Mountain. A curvy walkway nicknamed the Boomslang, after a tree snake, lets you stroll high up among the treetops.",
+      "levels": {
+        "starter": "Kirstenbosch is a big garden. A path goes up in the trees!",
+        "early": "Kirstenbosch is a huge garden on Table Mountain. A curvy walkway takes you up among the treetops!",
+        "growing": "Kirstenbosch is a huge garden on the slopes of Table Mountain. A curvy walkway called the Boomslang lets you stroll among the treetops! It is named after a tree snake."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Cape Town is nicknamed the Mother City because it is the oldest city in South Africa. It began more than 350 years ago as a stop where sailing ships picked up fresh food and water.",
+      "levels": {
+        "starter": "Cape Town is called the Mother City. It is South Africa's oldest city!",
+        "early": "Cape Town is nicknamed the Mother City. It is the oldest city in South Africa! Ships stopped there for food.",
+        "growing": "Cape Town is called the Mother City, since it is South Africa's oldest city. It began over 350 years ago, when ships stopped there for fresh food and water."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "On Robben Island, just off Cape Town, Nelson Mandela was held in prison for 18 years. Now the island is a museum, and some of the guides are people who were once prisoners there.",
+      "levels": {
+        "starter": "Nelson Mandela was kept on Robben Island. Now it is a museum!",
+        "early": "Nelson Mandela was kept on Robben Island for 18 years. It is near Cape Town. Now the island is a museum!",
+        "growing": "Nelson Mandela spent 18 years in prison on Robben Island, just off Cape Town. Now it is a museum. Some guides were once prisoners there too!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "When Nelson Mandela was finally set free, he gave his first speech from the balcony of Cape Town City Hall while a giant crowd cheered below.",
+      "levels": {
+        "starter": "Nelson Mandela was set free! He spoke in Cape Town. A big crowd cheered!",
+        "early": "Nelson Mandela was finally set free! He gave his first speech in Cape Town. A giant crowd cheered!",
+        "growing": "When Nelson Mandela was finally set free, he gave his first speech in Cape Town. He spoke from the City Hall balcony while a giant crowd cheered below!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In the Bo-Kaap neighborhood, the houses are painted bright pink, lime green, yellow, and purple. The cobblestone streets look like a box of crayons spilled down the hill.",
+      "levels": {
+        "starter": "In Bo-Kaap, the houses are bright colors. It looks like spilled crayons!",
+        "early": "Houses in Bo-Kaap are bright pink, green, yellow, and purple. The streets look like a box of spilled crayons!",
+        "growing": "Houses in the Bo-Kaap neighborhood are bright pink, lime green, yellow, and purple. Its hilly cobblestone streets look like someone spilled a box of crayons!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Cape Town is a great city for a braai, which is what South Africans call a barbecue. Families gather around the fire on weekends, cooking and chatting for hours.",
+      "levels": {
+        "starter": "Cape Town loves a braai. That is a barbecue! Families chat for hours.",
+        "early": "In Cape Town, a barbecue is called a braai. Families gather by the fire on weekends!",
+        "growing": "Cape Town is a great city for a braai. That is what South Africans call a barbecue. On weekends, families gather around the fire to cook and chat for hours."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Cape Malay cooks in Cape Town make bobotie, a spiced minced meat dish with a golden egg topping, often served with yellow rice and raisins.",
+      "levels": {
+        "starter": "Cape Town cooks make bobotie. It is meat with egg on top!",
+        "early": "Cape Malay cooks in Cape Town make bobotie. It is spiced meat with a golden egg topping!",
+        "growing": "Cape Malay cooks in Cape Town make a dish called bobotie. It is spiced minced meat with a golden egg topping. It often comes with yellow rice and raisins!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A Gatsby is a giant Cape Town sandwich stuffed with fries and meat or fish. It is so long that friends usually cut one into pieces and share it.",
+      "levels": {
+        "starter": "Cape Town has a giant sandwich! Friends cut it up to share.",
+        "early": "A Gatsby is a giant sandwich from Cape Town. It has fries inside! Friends cut it up and share.",
+        "growing": "A Gatsby is a giant Cape Town sandwich stuffed with fries and meat or fish. It is so long that friends usually split it up and share it!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Koeksisters are a favorite sweet in Cape Town. The twisted or braided dough is fried and then dunked in sweet syrup until it is sticky and shiny.",
+      "levels": {
+        "starter": "Cape Town loves koeksisters. They are sticky, sweet, and shiny!",
+        "early": "Koeksisters are a favorite sweet in Cape Town. The twisted dough is fried and dunked in syrup!",
+        "growing": "Koeksisters are a favorite sweet in Cape Town. The twisted or braided dough is fried, then dunked in sweet syrup. It comes out sticky and shiny!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Cape Town speak many languages, especially Afrikaans, English, and isiXhosa. IsiXhosa has clicking sounds made with the tongue that are part of the words.",
+      "levels": {
+        "starter": "Cape Town has many languages. One has click sounds!",
+        "early": "People in Cape Town speak many languages. IsiXhosa has clicking sounds made with the tongue!",
+        "growing": "People in Cape Town speak many languages, especially Afrikaans, English, and isiXhosa. In isiXhosa, clicks made with the tongue are part of the words!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Cape Town are Christian, and the city also has a long Muslim history. The oldest mosque in South Africa stands in the Bo-Kaap neighborhood.",
+      "levels": {
+        "starter": "Many people in Cape Town are Christian. South Africa's oldest mosque is there!",
+        "early": "Many people in Cape Town are Christian. The oldest mosque in South Africa is there too!",
+        "growing": "Many people in Cape Town are Christian. The city also has a long Muslim history. South Africa's oldest mosque stands in the Bo-Kaap neighborhood."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 4 million people live in Cape Town, making it one of the two biggest cities in South Africa, along with Johannesburg.",
+      "levels": {
+        "starter": "Lots of people live in Cape Town. It is one of South Africa's biggest!",
+        "early": "More than 4 million people live in Cape Town. It is one of South Africa's two biggest cities!",
+        "growing": "More than 4 million people live in Cape Town. Along with Johannesburg, it is one of the two biggest cities in South Africa."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "South Africa has three capital cities, and Cape Town is one of them. It is where the country's Parliament meets to make laws.",
+      "levels": {
+        "starter": "South Africa has three capitals! Cape Town is one.",
+        "early": "South Africa has three capital cities! Cape Town is one of them. Parliament meets there to make laws.",
+        "growing": "South Africa has three capital cities, and Cape Town is one of them. The country's Parliament meets there to make laws."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "A colony of African penguins lives on Boulders Beach in Cape Town. The little black and white birds waddle between the rocks and swim right past the people.",
+      "levels": {
+        "starter": "Cape Town has penguins on a beach! They swim right past people.",
+        "early": "African penguins live on Boulders Beach in Cape Town. They waddle and swim right past people!",
+        "growing": "A colony of African penguins lives on Boulders Beach in Cape Town. These little black and white birds waddle between rocks and swim right past people!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Furry animals called dassies sun themselves on the rocks of Table Mountain. They look like big guinea pigs, but their closest living relative is the elephant!",
+      "levels": {
+        "starter": "Dassies look like big guinea pigs. But their cousin is the elephant!",
+        "early": "Dassies sun on Table Mountain's rocks. They look like big guinea pigs. Their closest living relative is the elephant!",
+        "growing": "Furry animals called dassies sun themselves on Table Mountain's rocks. They look like big guinea pigs, but their closest living relative is the elephant!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The land around Cape Town is home to about 9,000 kinds of plants, and many of them grow nowhere else on Earth. South Africa's national flower, the king protea, is one of them.",
+      "levels": {
+        "starter": "Lots of plants grow near Cape Town. Many grow nowhere else!",
+        "early": "About 9,000 kinds of plants grow around Cape Town. Many of them grow nowhere else on Earth!",
+        "growing": "The land around Cape Town is home to about 9,000 kinds of plants. Many grow nowhere else on Earth, including the king protea, South Africa's national flower."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Every year, tens of thousands of cyclists ride around the mountains and beaches of Cape Town in one of the biggest bicycle races in the world.",
+      "levels": {
+        "starter": "Cape Town has a huge bike race! Lots and lots of people ride.",
+        "early": "Every year, thousands of cyclists race around Cape Town. It is one of the world's biggest bike races!",
+        "growing": "Every year, tens of thousands of cyclists ride past Cape Town's mountains and beaches. It is one of the biggest bicycle races in the world!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On the second day of January, Cape Town holds a minstrel carnival. Thousands of people in shiny satin suits and painted faces parade through the streets playing banjos and drums.",
+      "levels": {
+        "starter": "In January, Cape Town has a carnival. People in shiny suits play drums!",
+        "early": "On January 2, Cape Town holds a minstrel carnival. Thousands parade in shiny suits, playing banjos and drums!",
+        "growing": "On the second day of January, Cape Town holds a minstrel carnival. Thousands of people in shiny satin suits and painted faces parade, playing banjos and drums!"
+      }
+    }
   ]
 }

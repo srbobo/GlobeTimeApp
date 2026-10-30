@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-asia",
   "facts": [
-    { "topic": "geography", "text": "Northern Cyprus is the northern part of the island of Cyprus, in the eastern Mediterranean Sea. Its long, thin Karpaz Peninsula points out to sea like a finger." },
-    { "topic": "geography", "text": "The Kyrenia Mountains run along the north coast like a rocky wall. They are also called the Five Finger Mountains because of a peak with five bumps on top." },
-    { "topic": "geography", "text": "Between the mountains and the sea lies the wide, flat Mesaoria plain, where farmers grow wheat, barley, and olives under a hot, sunny sky." },
-    { "topic": "language", "text": "Most people in Northern Cyprus speak Turkish. Many also speak English, and a lot of road signs show place names in more than one language." },
-    { "topic": "population", "text": "About 400,000 people live in Northern Cyprus. The largest city is the northern part of Nicosia, which Turkish speakers call Lefkosha." },
-    { "topic": "landmarks", "text": "Kyrenia has a pretty horseshoe-shaped harbor with a huge stone castle beside it. Inside the castle is an ancient shipwreck more than 2,300 years old." },
-    { "topic": "landmarks", "text": "Saint Hilarion Castle sits high on a mountain peak with towers and walls that look like a fairy tale. Some people say it inspired the castle in the movie Snow White." },
-    { "topic": "landmarks", "text": "Bellapais Abbey is an old stone monastery on a hillside, with graceful arches and a view that stretches all the way down to the sea." },
-    { "topic": "landmarks", "text": "Famagusta has old city walls so thick and tall that you can walk along the top. A tower there is named after Othello, a character in a Shakespeare play set in Cyprus." },
-    { "topic": "history", "text": "Salamis, near Famagusta, was a great ancient city with stone columns, a theater, and Roman baths that visitors can still walk through." },
-    { "topic": "history", "text": "Over thousands of years, the island of Cyprus was home to ancient Greeks, Romans, Crusader knights, Venetians, and Ottoman Turks, and each left castles and buildings behind." },
-    { "topic": "culture", "text": "Families in Northern Cyprus love to gather for long meals, sip small cups of strong Turkish coffee, and play a board game called tavla, which is backgammon." },
-    { "topic": "culture", "text": "Hospitality is a treasured tradition here. Visitors to a home are offered sweets, cool water, or lemonade, and it would be rude to leave without accepting something." },
-    { "topic": "food", "text": "A favorite food is hellim, a salty white cheese made from sheep and goat milk that can be grilled without melting. In other places it is called halloumi." },
-    { "topic": "food", "text": "People enjoy grilled kebabs, stuffed grape leaves, and a flaky pastry called borek that is filled with cheese or spinach." },
-    { "topic": "food", "text": "Carob trees grow all over the island, and their sweet brown pods are cooked into a thick syrup that tastes a little like chocolate." },
-    { "topic": "religion", "text": "Islam is the religion of most people here. Mosques with tall, slender towers called minarets stand in every town, and the call to prayer sounds several times a day." },
-    { "topic": "religion", "text": "Some old churches on the island were turned into mosques long ago, so a building like the Selimiye Mosque in Nicosia has pointed Gothic arches and a minaret too." },
-    { "topic": "animals", "text": "Sea turtles crawl onto the sandy beaches of Northern Cyprus at night to lay their eggs. Volunteers place cages over the nests to keep the eggs safe." },
-    { "topic": "animals", "text": "Wild donkeys roam free on the Karpaz Peninsula. Hundreds of them wander the hills, and some walk right up to cars hoping for a snack." },
-    { "topic": "animals", "text": "Each spring and fall, flocks of flamingos and other birds stop on the island to rest during their long journey between Europe and Africa." },
-    { "topic": "science", "text": "The island of Cyprus is famous for its copper. Thousands of years ago people dug the shiny metal from its hills, and the word copper comes from the island's name." },
-    { "topic": "holidays", "text": "During the Muslim holiday of Bayram, children in Northern Cyprus visit relatives, kiss their grandparents' hands, and are given sweets and small coins." },
-    { "topic": "sports", "text": "Soccer is the most popular sport, and kids play on dusty fields after school. Many families also love to swim and snorkel in the warm, clear sea." },
-    { "topic": "fun", "text": "Kyrenia harbor has an old chain tower. Long ago, a heavy chain was stretched across the harbor mouth at night to stop enemy ships from sailing in." }
+    {
+      "topic": "geography",
+      "text": "Northern Cyprus is the northern part of the island of Cyprus, in the eastern Mediterranean Sea. Its long, thin Karpaz Peninsula points out to sea like a finger.",
+      "levels": {
+        "starter": "Northern Cyprus is on an island. One part looks like a finger!",
+        "early": "Northern Cyprus is the north part of Cyprus. Its Karpaz Peninsula points out like a finger!",
+        "growing": "Northern Cyprus is the northern part of Cyprus, an island in the eastern Mediterranean Sea. The long, thin Karpaz Peninsula sticks out into the sea like a finger!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Kyrenia Mountains run along the north coast like a rocky wall. They are also called the Five Finger Mountains because of a peak with five bumps on top.",
+      "levels": {
+        "starter": "These mountains are like a rocky wall. One peak has five bumps on top!",
+        "early": "The Kyrenia Mountains run along the north coast. One peak has five bumps! They are called the Five Finger Mountains.",
+        "growing": "The Kyrenia Mountains run along the north coast like a rocky wall. One peak has five bumps on top. So they are also called the Five Finger Mountains!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Between the mountains and the sea lies the wide, flat Mesaoria plain, where farmers grow wheat, barley, and olives under a hot, sunny sky.",
+      "levels": {
+        "starter": "The Mesaoria is wide and flat. Farmers grow olives there!",
+        "early": "The Mesaoria plain is wide and flat. Farmers grow wheat, barley, and olives in the hot sun!",
+        "growing": "The wide, flat Mesaoria plain lies between the mountains and the sea. Farmers there grow wheat, barley, and olives under a hot, sunny sky."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most people in Northern Cyprus speak Turkish. Many also speak English, and a lot of road signs show place names in more than one language.",
+      "levels": {
+        "starter": "Most people here speak Turkish. Many speak English too!",
+        "early": "Most people in Northern Cyprus speak Turkish. Many speak English too. Lots of road signs use more than one language!",
+        "growing": "Most people in Northern Cyprus speak Turkish, and many also speak English. Lots of road signs show place names in more than one language."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 400,000 people live in Northern Cyprus. The largest city is the northern part of Nicosia, which Turkish speakers call Lefkosha.",
+      "levels": {
+        "starter": "Lots of people live here. North Nicosia is the biggest city.",
+        "early": "About 400,000 people live in Northern Cyprus. The biggest city is the north part of Nicosia.",
+        "growing": "About 400,000 people live in Northern Cyprus. Its largest city is the northern part of Nicosia. Turkish speakers call that city Lefkosha."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Kyrenia has a pretty horseshoe-shaped harbor with a huge stone castle beside it. Inside the castle is an ancient shipwreck more than 2,300 years old.",
+      "levels": {
+        "starter": "Kyrenia has a big stone castle. A very old ship is inside!",
+        "early": "Kyrenia has a harbor shaped like a horseshoe. Its huge stone castle holds a very old shipwreck!",
+        "growing": "Kyrenia has a pretty horseshoe-shaped harbor and a huge stone castle. Inside the castle is a shipwreck more than 2,300 years old!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Saint Hilarion Castle sits high on a mountain peak with towers and walls that look like a fairy tale. Some people say it inspired the castle in the movie Snow White.",
+      "levels": {
+        "starter": "Saint Hilarion Castle is up high. It looks like a fairy tale!",
+        "early": "Saint Hilarion Castle sits high on a mountain peak. Some people say it inspired Snow White's castle!",
+        "growing": "Saint Hilarion Castle sits high on a mountain peak. Its towers and walls look like a fairy tale. Some people say it inspired the castle in Snow White!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Bellapais Abbey is an old stone monastery on a hillside, with graceful arches and a view that stretches all the way down to the sea.",
+      "levels": {
+        "starter": "Bellapais Abbey is an old stone building. From it, you can see the sea!",
+        "early": "Bellapais Abbey is an old stone monastery on a hill. It has pretty arches and a view of the sea!",
+        "growing": "Bellapais Abbey is an old stone monastery on a hillside. It has graceful arches and a view all the way down to the sea."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Famagusta has old city walls so thick and tall that you can walk along the top. A tower there is named after Othello, a character in a Shakespeare play set in Cyprus.",
+      "levels": {
+        "starter": "Famagusta has very thick walls. You can walk on top!",
+        "early": "Famagusta has thick, tall walls. You can walk along the top! A tower is named for Othello, from a play.",
+        "growing": "Famagusta's old city walls are so thick and tall that you can walk on top! One tower is named after Othello, a character in a Shakespeare play set in Cyprus."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Salamis, near Famagusta, was a great ancient city with stone columns, a theater, and Roman baths that visitors can still walk through.",
+      "levels": {
+        "starter": "Salamis was a city long ago. You can still walk through it!",
+        "early": "Salamis, near Famagusta, was a great city long ago. Visitors can still walk through its Roman baths!",
+        "growing": "Long ago, Salamis was a great city near Famagusta. It had stone columns, a theater, and Roman baths. Visitors can still walk through them!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Over thousands of years, the island of Cyprus was home to ancient Greeks, Romans, Crusader knights, Venetians, and Ottoman Turks, and each left castles and buildings behind.",
+      "levels": {
+        "starter": "Many groups have lived on Cyprus. They left castles behind!",
+        "early": "Greeks, Romans, knights, and Turks all lived on Cyprus. Each group left castles and buildings behind!",
+        "growing": "Over thousands of years, Cyprus was home to many people. Ancient Greeks, Romans, Crusader knights, Venetians, and Ottoman Turks all lived there. Each left castles and buildings behind!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Families in Northern Cyprus love to gather for long meals, sip small cups of strong Turkish coffee, and play a board game called tavla, which is backgammon.",
+      "levels": {
+        "starter": "Families like long meals. They play a game called tavla!",
+        "early": "Families in Northern Cyprus love long meals together. They sip strong coffee and play a game called tavla!",
+        "growing": "Families in Northern Cyprus love to gather for long meals. They sip small cups of strong Turkish coffee. They also play tavla, which is backgammon!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Hospitality is a treasured tradition here. Visitors to a home are offered sweets, cool water, or lemonade, and it would be rude to leave without accepting something.",
+      "levels": {
+        "starter": "Guests are given sweets or a drink. Taking nothing is rude!",
+        "early": "Visitors to a home get sweets, water, or lemonade. It is rude to leave without taking something!",
+        "growing": "Being kind to guests is a treasured tradition here. Visitors to a home are offered sweets, cool water, or lemonade. It would be rude to leave without accepting something!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite food is hellim, a salty white cheese made from sheep and goat milk that can be grilled without melting. In other places it is called halloumi.",
+      "levels": {
+        "starter": "Hellim is salty white cheese. It does not melt on a grill!",
+        "early": "Hellim is a salty white cheese. It can be grilled without melting! Some places call it halloumi.",
+        "growing": "Hellim is a salty white cheese made from sheep and goat milk. You can grill it without it melting! In other places, it is called halloumi."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "People enjoy grilled kebabs, stuffed grape leaves, and a flaky pastry called borek that is filled with cheese or spinach.",
+      "levels": {
+        "starter": "People here eat kebabs. Borek can have cheese inside!",
+        "early": "People enjoy kebabs and stuffed grape leaves. Borek is a flaky pastry filled with cheese or spinach!",
+        "growing": "People in Northern Cyprus enjoy grilled kebabs and stuffed grape leaves. They also eat borek, a flaky pastry filled with cheese or spinach."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Carob trees grow all over the island, and their sweet brown pods are cooked into a thick syrup that tastes a little like chocolate.",
+      "levels": {
+        "starter": "Carob pods make a sweet syrup. It tastes a bit like chocolate!",
+        "early": "Carob trees grow all over the island. Carob pods are cooked into a thick syrup. It tastes a little like chocolate!",
+        "growing": "Carob trees grow all over the island. Their sweet brown pods are cooked into a thick syrup. It tastes a little like chocolate!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Islam is the religion of most people here. Mosques with tall, slender towers called minarets stand in every town, and the call to prayer sounds several times a day.",
+      "levels": {
+        "starter": "Most people here are Muslim. Mosques have tall towers!",
+        "early": "Most people here are Muslim. Every town has a mosque with tall, thin towers. They are called minarets!",
+        "growing": "Islam is the religion of most people here. Every town has mosques with tall, slender towers called minarets. The call to prayer sounds several times a day."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Some old churches on the island were turned into mosques long ago, so a building like the Selimiye Mosque in Nicosia has pointed Gothic arches and a minaret too.",
+      "levels": {
+        "starter": "Long ago, some churches became mosques.",
+        "early": "Long ago, some old churches were turned into mosques. So the Selimiye Mosque has Gothic arches and a minaret!",
+        "growing": "Long ago, some old churches on the island were turned into mosques. That is why the Selimiye Mosque in Nicosia has pointed Gothic arches and a minaret!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Sea turtles crawl onto the sandy beaches of Northern Cyprus at night to lay their eggs. Volunteers place cages over the nests to keep the eggs safe.",
+      "levels": {
+        "starter": "At night, sea turtles lay eggs here! Helpers keep the eggs safe.",
+        "early": "At night, sea turtles lay eggs on the beaches. Volunteers put cages over the nests to keep eggs safe.",
+        "growing": "Sea turtles crawl onto the sandy beaches at night to lay their eggs. To keep the eggs safe, volunteers put cages over the nests!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Wild donkeys roam free on the Karpaz Peninsula. Hundreds of them wander the hills, and some walk right up to cars hoping for a snack.",
+      "levels": {
+        "starter": "Wild donkeys roam on the Karpaz Peninsula. Some walk to cars for snacks!",
+        "early": "Hundreds of wild donkeys roam the Karpaz Peninsula. Some walk right up to cars, hoping for a snack!",
+        "growing": "Wild donkeys roam free on the Karpaz Peninsula. Hundreds of them wander the hills. Some walk right up to cars, hoping someone will give them a snack!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Each spring and fall, flocks of flamingos and other birds stop on the island to rest during their long journey between Europe and Africa.",
+      "levels": {
+        "starter": "Flamingos stop here to rest. They fly a long way!",
+        "early": "Each spring and fall, flamingos stop here to rest. They fly between Europe and Africa!",
+        "growing": "Every spring and fall, flamingos and other birds stop on the island to rest. They are on a long journey between Europe and Africa!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The island of Cyprus is famous for its copper. Thousands of years ago people dug the shiny metal from its hills, and the word copper comes from the island's name.",
+      "levels": {
+        "starter": "The word copper comes from Cyprus! People dug copper here long ago.",
+        "early": "Cyprus is famous for copper. Long ago, people dug the shiny metal from its hills. The word copper comes from Cyprus!",
+        "growing": "The island of Cyprus is famous for its copper. Thousands of years ago, people dug the shiny metal from its hills. The word copper even comes from the island's name!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "During the Muslim holiday of Bayram, children in Northern Cyprus visit relatives, kiss their grandparents' hands, and are given sweets and small coins.",
+      "levels": {
+        "starter": "On Bayram, kids visit family. They get sweets and coins!",
+        "early": "During the Muslim holiday of Bayram, kids visit family. They kiss their grandparents' hands and get sweets!",
+        "growing": "During the Muslim holiday of Bayram, children visit their relatives. They kiss their grandparents' hands. They also get sweets and small coins!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the most popular sport, and kids play on dusty fields after school. Many families also love to swim and snorkel in the warm, clear sea.",
+      "levels": {
+        "starter": "Soccer is the top sport here! Kids play it after school.",
+        "early": "Soccer is the most popular sport in Northern Cyprus. Kids play on dusty fields after school!",
+        "growing": "Soccer is the most popular sport here. After school, kids play it on dusty fields. Many families also love swimming and snorkeling in the warm, clear sea!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Kyrenia harbor has an old chain tower. Long ago, a heavy chain was stretched across the harbor mouth at night to stop enemy ships from sailing in.",
+      "levels": {
+        "starter": "Long ago, a chain blocked the harbor. It kept out enemy ships!",
+        "early": "Kyrenia harbor has an old chain tower. Long ago, a heavy chain blocked the harbor at night!",
+        "growing": "Kyrenia harbor has an old chain tower. Long ago, a heavy chain was stretched across the harbor mouth at night. It stopped enemy ships from sailing in!"
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-bgd",
   "facts": [
-    { "topic": "geography", "text": "Dhaka is the capital of Bangladesh. It sits on flat, low land in the middle of a huge river delta, with rivers flowing around it on every side." },
-    { "topic": "geography", "text": "The Buriganga River runs along the edge of Dhaka. Its name means Old Ganges, because long ago the mighty Ganges River flowed this way." },
-    { "topic": "geography", "text": "From June to September, monsoon rains pour down on Dhaka almost every day, filling the streets with puddles and turning everything bright green." },
-    { "topic": "population", "text": "More than 20 million people live in and around Dhaka. It is one of the most crowded cities on the whole planet." },
-    { "topic": "language", "text": "People in Dhaka speak Bengali, also called Bangla. Long ago, students in Dhaka stood up for the right to speak their language, and now the whole world celebrates Mother Language Day on the 21st of February." },
-    { "topic": "religion", "text": "Most people in Dhaka are Muslim, and the city is nicknamed the City of Mosques. Hindus, Christians, and Buddhists live there too and have their own temples and churches." },
-    { "topic": "religion", "text": "The Star Mosque in Dhaka is covered inside and out with hundreds of tiny stars, made from pieces of broken china plates pressed into the walls." },
-    { "topic": "landmarks", "text": "Ahsan Manzil in Dhaka is a palace painted bright pink. Rich rulers once lived there, and now it is a museum beside the river." },
-    { "topic": "landmarks", "text": "Lalbagh Fort in Dhaka was started by a Mughal prince more than 300 years ago but was never finished. Its gardens and old walls are still a lovely place to walk." },
-    { "topic": "landmarks", "text": "Sadarghat is Dhaka's river port, one of the busiest in the world. Huge passenger boats called launches crowd the dock, honking as they come and go." },
-    { "topic": "government", "text": "The parliament building in Dhaka is a giant concrete fortress with huge circles and triangles cut into its walls, surrounded by a calm lake." },
-    { "topic": "culture", "text": "Dhaka is called the rickshaw capital of the world. Hundreds of thousands of bicycle rickshaws fill the streets, each painted with flowers, birds, and movie stars." },
-    { "topic": "culture", "text": "Hundreds of years ago, weavers in Dhaka made a cloth called muslin that was so fine and light people said it was woven from air." },
-    { "topic": "culture", "text": "Women in Dhaka wear long, flowing saris in every color of the rainbow, and on special days many men wear a loose shirt called a kurta." },
-    { "topic": "food", "text": "Dhaka is famous for kacchi biryani, a feast of rice, tender meat, and potatoes cooked together in a sealed pot so the flavors soak in." },
-    { "topic": "food", "text": "Street carts in Dhaka sell fuchka, crispy hollow puffs filled with spicy chickpeas and tangy water that you pop into your mouth all at once." },
-    { "topic": "food", "text": "A favorite snack in Dhaka is jhalmuri, puffed rice tossed with onions, chili, peanuts, and spices and served in a paper cone." },
-    { "topic": "food", "text": "The hilsa is the national fish of Bangladesh, and families in Dhaka love it fried or cooked in mustard sauce with plenty of rice." },
-    { "topic": "holidays", "text": "On Bengali New Year in April, people in Dhaka dress in red and white and parade through the streets carrying giant colorful masks and animal floats." },
-    { "topic": "holidays", "text": "During the Shakrain festival in January, families in Old Dhaka climb onto their rooftops and fill the sky with thousands of kites." },
-    { "topic": "sports", "text": "Cricket is the most loved sport in Dhaka. Kids play it in alleys and on rooftops, and huge crowds pack the city's cricket stadium for big matches." },
-    { "topic": "music", "text": "The national anthem of Bangladesh, sung in Dhaka at every big event, was written by the poet Rabindranath Tagore and praises the golden land of Bengal." },
-    { "topic": "animals", "text": "The national bird of Bangladesh is a little black and white songbird called the doyel, and Dhaka has a statue of two doyels at a busy crossroads." },
-    { "topic": "science", "text": "About 100 years ago, a teacher at Dhaka University named Satyendra Nath Bose wrote about tiny particles. Those particles, called bosons, are now named after him." },
-    { "topic": "fun", "text": "A big lake in Dhaka is called Hatirjheel, which means elephant lake, because elephants once came there to bathe!" }
+    {
+      "topic": "geography",
+      "text": "Dhaka is the capital of Bangladesh. It sits on flat, low land in the middle of a huge river delta, with rivers flowing around it on every side.",
+      "levels": {
+        "starter": "Dhaka is the capital of Bangladesh. Rivers flow all around it!",
+        "early": "Dhaka is the capital of Bangladesh. It sits on flat, low land. Rivers flow around it on every side!",
+        "growing": "Dhaka is the capital of Bangladesh. It sits on flat, low land in the middle of a huge river delta. Rivers flow around it on every side."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Buriganga River runs along the edge of Dhaka. Its name means Old Ganges, because long ago the mighty Ganges River flowed this way.",
+      "levels": {
+        "starter": "A river runs by Dhaka. Its name means Old Ganges!",
+        "early": "The Buriganga River runs along Dhaka. Its name means Old Ganges! Long ago, the Ganges flowed this way.",
+        "growing": "The Buriganga River runs along the edge of Dhaka. Its name means Old Ganges. Long ago, the mighty Ganges River flowed this way!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "From June to September, monsoon rains pour down on Dhaka almost every day, filling the streets with puddles and turning everything bright green.",
+      "levels": {
+        "starter": "Dhaka gets lots of rain in summer. It all turns green!",
+        "early": "Monsoon rains pour on Dhaka from June to September. Streets fill with puddles. Everything turns bright green!",
+        "growing": "From June to September, monsoon rains pour down on Dhaka almost every day. They fill the streets with puddles and turn everything bright green."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 20 million people live in and around Dhaka. It is one of the most crowded cities on the whole planet.",
+      "levels": {
+        "starter": "So many people live in Dhaka! It is very crowded.",
+        "early": "More than 20 million people live in and around Dhaka. It is one of the most crowded cities!",
+        "growing": "Dhaka and the area around it are home to more than 20 million people. That makes it one of the most crowded cities on the planet!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Dhaka speak Bengali, also called Bangla. Long ago, students in Dhaka stood up for the right to speak their language, and now the whole world celebrates Mother Language Day on the 21st of February.",
+      "levels": {
+        "starter": "People in Dhaka speak Bangla. Now the world has Mother Language Day!",
+        "early": "People in Dhaka speak Bangla. Long ago, students there stood up for their language. Now the world has Mother Language Day!",
+        "growing": "People in Dhaka speak Bengali, also called Bangla. Long ago, students there stood up for the right to speak it. Now the whole world celebrates Mother Language Day on February 21."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Dhaka are Muslim, and the city is nicknamed the City of Mosques. Hindus, Christians, and Buddhists live there too and have their own temples and churches.",
+      "levels": {
+        "starter": "Most people in Dhaka are Muslim. Hindus and Christians live there too!",
+        "early": "Dhaka is called the City of Mosques. Most people are Muslim. Hindus, Christians, and Buddhists live there too!",
+        "growing": "Most people in Dhaka are Muslim, and it is nicknamed the City of Mosques. Hindus, Christians, and Buddhists live there too, with their own temples and churches."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "The Star Mosque in Dhaka is covered inside and out with hundreds of tiny stars, made from pieces of broken china plates pressed into the walls.",
+      "levels": {
+        "starter": "The Star Mosque is in Dhaka. It is covered in tiny stars!",
+        "early": "The Star Mosque in Dhaka is covered with tiny stars. They are made from broken china plates!",
+        "growing": "The Star Mosque in Dhaka is covered inside and out with hundreds of tiny stars. They are made from pieces of broken china plates pressed into the walls."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Ahsan Manzil in Dhaka is a palace painted bright pink. Rich rulers once lived there, and now it is a museum beside the river.",
+      "levels": {
+        "starter": "Dhaka has a bright pink palace! Now it is a museum.",
+        "early": "Ahsan Manzil in Dhaka is a bright pink palace. Rich rulers once lived there. Now it is a museum!",
+        "growing": "Ahsan Manzil is a bright pink palace in Dhaka. Rich rulers once lived there. Now it is a museum beside the river."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Lalbagh Fort in Dhaka was started by a Mughal prince more than 300 years ago but was never finished. Its gardens and old walls are still a lovely place to walk.",
+      "levels": {
+        "starter": "Lalbagh Fort is in Dhaka. It was never finished!",
+        "early": "Lalbagh Fort in Dhaka is over 300 years old. But it was never finished! Its gardens are lovely to walk in.",
+        "growing": "A Mughal prince started Lalbagh Fort in Dhaka more than 300 years ago. It was never finished! Its gardens and old walls are still a lovely place to walk."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Sadarghat is Dhaka's river port, one of the busiest in the world. Huge passenger boats called launches crowd the dock, honking as they come and go.",
+      "levels": {
+        "starter": "Dhaka has a very busy river port. Big boats honk!",
+        "early": "Sadarghat is Dhaka's river port. It is one of the busiest in the world! Big boats honk as they come and go.",
+        "growing": "Sadarghat is Dhaka's river port, one of the busiest in the world. Huge passenger boats called launches crowd the dock and honk as they come and go."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The parliament building in Dhaka is a giant concrete fortress with huge circles and triangles cut into its walls, surrounded by a calm lake.",
+      "levels": {
+        "starter": "The parliament in Dhaka is giant. Big circles are cut in its walls!",
+        "early": "The parliament building in Dhaka is like a giant fortress. Huge circles and triangles are cut into its walls!",
+        "growing": "The parliament building in Dhaka is a giant concrete fortress. Huge circles and triangles are cut into its walls, and a calm lake surrounds it."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Dhaka is called the rickshaw capital of the world. Hundreds of thousands of bicycle rickshaws fill the streets, each painted with flowers, birds, and movie stars.",
+      "levels": {
+        "starter": "Dhaka has lots of bike rickshaws. They are painted with flowers!",
+        "early": "Dhaka is called the rickshaw capital of the world! Its rickshaws are painted with flowers, birds, and movie stars.",
+        "growing": "Dhaka is called the rickshaw capital of the world. Hundreds of thousands of bicycle rickshaws fill its streets. Each one is painted with flowers, birds, and movie stars!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Hundreds of years ago, weavers in Dhaka made a cloth called muslin that was so fine and light people said it was woven from air.",
+      "levels": {
+        "starter": "Dhaka once made a very light cloth. People said it was made of air!",
+        "early": "Long ago, weavers in Dhaka made a cloth called muslin. It was so fine! People said it was woven from air.",
+        "growing": "Hundreds of years ago, weavers in Dhaka made a cloth called muslin. It was so fine and light that people said it was woven from air!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Women in Dhaka wear long, flowing saris in every color of the rainbow, and on special days many men wear a loose shirt called a kurta.",
+      "levels": {
+        "starter": "Women in Dhaka wear long saris. They come in every color!",
+        "early": "Women in Dhaka wear long, flowing saris in every color. On special days, many men wear a kurta.",
+        "growing": "Women in Dhaka wear long, flowing saris in every color of the rainbow. On special days, many men wear a loose shirt called a kurta."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Dhaka is famous for kacchi biryani, a feast of rice, tender meat, and potatoes cooked together in a sealed pot so the flavors soak in.",
+      "levels": {
+        "starter": "Dhaka is famous for kacchi biryani. It is rice and meat!",
+        "early": "Dhaka is famous for kacchi biryani. Rice, meat, and potatoes cook together in a sealed pot!",
+        "growing": "Dhaka is famous for kacchi biryani, a feast of rice, tender meat, and potatoes. They cook together in a sealed pot so the flavors soak in."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Street carts in Dhaka sell fuchka, crispy hollow puffs filled with spicy chickpeas and tangy water that you pop into your mouth all at once.",
+      "levels": {
+        "starter": "Fuchka are crispy puffs from Dhaka. You eat each one in one bite!",
+        "early": "Street carts in Dhaka sell fuchka. They are crispy puffs with spicy chickpeas inside! You pop one in all at once.",
+        "growing": "Street carts in Dhaka sell fuchka. These crispy hollow puffs are filled with spicy chickpeas and tangy water. You pop each one into your mouth all at once!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite snack in Dhaka is jhalmuri, puffed rice tossed with onions, chili, peanuts, and spices and served in a paper cone.",
+      "levels": {
+        "starter": "Jhalmuri is a snack in Dhaka. It comes in a paper cone!",
+        "early": "Jhalmuri is a favorite snack in Dhaka. It is puffed rice with onions, chili, and peanuts. It comes in a paper cone!",
+        "growing": "A favorite snack in Dhaka is jhalmuri. It is puffed rice tossed with onions, chili, peanuts, and spices. It is served in a paper cone!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The hilsa is the national fish of Bangladesh, and families in Dhaka love it fried or cooked in mustard sauce with plenty of rice.",
+      "levels": {
+        "starter": "The hilsa is a fish. Families in Dhaka love it!",
+        "early": "The hilsa is the national fish of Bangladesh. Families in Dhaka love it fried or in mustard sauce!",
+        "growing": "The hilsa is the national fish of Bangladesh. Families in Dhaka love it fried or cooked in mustard sauce with plenty of rice."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Bengali New Year in April, people in Dhaka dress in red and white and parade through the streets carrying giant colorful masks and animal floats.",
+      "levels": {
+        "starter": "Dhaka has a New Year parade. People carry giant masks!",
+        "early": "On Bengali New Year, people wear red and white. They parade in Dhaka with giant masks and animal floats!",
+        "growing": "On Bengali New Year in April, people in Dhaka dress in red and white. They parade through the streets with giant colorful masks and animal floats!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "During the Shakrain festival in January, families in Old Dhaka climb onto their rooftops and fill the sky with thousands of kites.",
+      "levels": {
+        "starter": "In Old Dhaka, kites fill the sky! Families fly them from roofs.",
+        "early": "At the Shakrain festival, Old Dhaka families climb onto rooftops. They fill the sky with kites!",
+        "growing": "During the Shakrain festival in January, families in Old Dhaka climb onto their rooftops. They fill the sky with thousands of kites!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Cricket is the most loved sport in Dhaka. Kids play it in alleys and on rooftops, and huge crowds pack the city's cricket stadium for big matches.",
+      "levels": {
+        "starter": "Kids in Dhaka play cricket on roofs! Big crowds watch games too.",
+        "early": "Cricket is the most loved sport in Dhaka. Kids play it in alleys and on rooftops!",
+        "growing": "Cricket is the most loved sport in Dhaka. Kids play it in alleys and on rooftops. Huge crowds pack the city's cricket stadium for big matches!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The national anthem of Bangladesh, sung in Dhaka at every big event, was written by the poet Rabindranath Tagore and praises the golden land of Bengal.",
+      "levels": {
+        "starter": "A poet wrote the song of Bangladesh. It is about a golden land!",
+        "early": "In Dhaka, the national anthem is sung at big events. The poet Rabindranath Tagore wrote it! It praises the golden land.",
+        "growing": "The national anthem of Bangladesh is sung in Dhaka at every big event. The poet Rabindranath Tagore wrote it to praise the golden land of Bengal."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The national bird of Bangladesh is a little black and white songbird called the doyel, and Dhaka has a statue of two doyels at a busy crossroads.",
+      "levels": {
+        "starter": "The doyel is a little songbird. Dhaka has a statue of two!",
+        "early": "The doyel is the national bird of Bangladesh. Dhaka has a statue of two at a busy crossroads!",
+        "growing": "The national bird of Bangladesh is a little black and white songbird called the doyel. Dhaka has a statue of two doyels at a busy crossroads."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "About 100 years ago, a teacher at Dhaka University named Satyendra Nath Bose wrote about tiny particles. Those particles, called bosons, are now named after him.",
+      "levels": {
+        "starter": "A Dhaka teacher wrote about tiny bits! They are named after him.",
+        "early": "Satyendra Nath Bose taught in Dhaka. He wrote about tiny particles. They are called bosons, after him!",
+        "growing": "About 100 years ago, Satyendra Nath Bose taught at Dhaka University. He wrote about tiny particles. Those particles, called bosons, are now named after him!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "A big lake in Dhaka is called Hatirjheel, which means elephant lake, because elephants once came there to bathe!",
+      "levels": {
+        "starter": "Dhaka has a lake called elephant lake. Elephants once took baths there!",
+        "early": "A big lake in Dhaka is called Hatirjheel. That means elephant lake! Elephants once came there to bathe.",
+        "growing": "A big lake in Dhaka is called Hatirjheel, which means elephant lake. It got that name because elephants once came there to bathe!"
+      }
+    }
   ]
 }

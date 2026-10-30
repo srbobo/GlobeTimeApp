@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-africa",
   "facts": [
-    { "topic": "geography", "text": "Somalia sits on the Horn of Africa and has the longest coastline of any country on mainland Africa, about 2,000 miles of beaches along the Indian Ocean and the Gulf of Aden." },
-    { "topic": "geography", "text": "Somalia is shaped a bit like the number seven. Its northern coast faces the Gulf of Aden, and its long eastern coast faces the Indian Ocean." },
-    { "topic": "geography", "text": "Two main rivers flow through southern Somalia, the Jubba and the Shabelle. Farmers along their banks grow bananas, corn, and sesame in the rich soil." },
-    { "topic": "geography", "text": "Most of Somalia is hot, dry land where rain is rare and precious. Many families move with their camels and goats to find fresh grass after the rains." },
-    { "topic": "population", "text": "About 17 million people live in Somalia. The capital, Mogadishu, sits right on the Indian Ocean and is the biggest city in the country." },
-    { "topic": "language", "text": "People in Somalia speak Somali, and many also speak Arabic. The Somali language is famous for its poetry, and good poets are treated like celebrities." },
-    { "topic": "religion", "text": "Nearly everyone in Somalia is Muslim. Mosques stand in every town, and during the holy month of Ramadan, families gather after sunset to break their fast together." },
-    { "topic": "landmarks", "text": "Mogadishu has been nicknamed the White Pearl of the Indian Ocean because of its white buildings glowing in the sun beside the bright blue sea." },
-    { "topic": "landmarks", "text": "One of the oldest mosques in Mogadishu, the Arba Rukun Mosque, was built more than 700 years ago and still stands in the heart of the old city." },
-    { "topic": "landmarks", "text": "Lido Beach in Mogadishu is a favorite spot where families swim, play soccer on the sand, and eat grilled fish as the sun goes down." },
-    { "topic": "history", "text": "About 700 years ago, Mogadishu was a rich trading city. A famous traveler named Ibn Battuta visited and wrote about its busy markets and huge feasts." },
-    { "topic": "history", "text": "Chinese explorer Zheng He sailed giant ships to Somalia's coast more than 600 years ago, trading for spices, animals, and other treasures to bring home to China." },
-    { "topic": "food", "text": "In Somalia, people often eat a banana alongside their lunch of rice or spaghetti. Yes, a banana with spaghetti! It is a tasty custom that surprises many visitors." },
-    { "topic": "food", "text": "A spongy pancake called canjeero is a favorite breakfast in Somalia. People eat it with sugar and butter, or soak it in a stew." },
-    { "topic": "animals", "text": "Somalia has more camels than any other country in the world, more than 7 million of them! Camels give milk and meat and carry heavy loads across the desert." },
-    { "topic": "animals", "text": "The Somali ostrich has a blue-gray neck instead of a pink one like other ostriches. These giant birds can run faster than a car driving through town." },
-    { "topic": "animals", "text": "Rare animals live in Somalia's dry lands, such as the beira, a small antelope with huge ears that help it stay cool." },
-    { "topic": "culture", "text": "Many Somali homes smell wonderful because people burn incense called uunsi in a clay pot. The sweet smoke scents clothes, hair, and rooms before guests arrive." },
-    { "topic": "culture", "text": "Somali women often wear a long, flowing dress called a dirac in bright colors, and they decorate their hands with pretty henna patterns for celebrations." },
-    { "topic": "science", "text": "A powerful ocean current called the Somali Current rushes along Somalia's coast. It is one of the fastest currents in the world, and it even switches direction when the seasons change." },
-    { "topic": "sports", "text": "A Somali runner named Abdi Bile won the world championship in the 1500 meter race. Running is a popular sport, and kids race each other barefoot in the streets." },
-    { "topic": "music", "text": "Somali songs are often played on the kaban, a pear-shaped stringed instrument, with hand drums keeping the beat while people clap along." },
-    { "topic": "government", "text": "Mogadishu is the capital of Somalia. The flag of Somalia is sky blue with a single white star in the middle." },
-    { "topic": "holidays", "text": "Eid is the biggest holiday in Somalia. Children get new clothes, families cook special meals, and everyone visits neighbors to share sweets." },
-    { "topic": "fun", "text": "Some people say the name Somalia comes from the words soo maal, which mean go and milk the camel, an old welcome to guests who were offered fresh milk." }
+    {
+      "topic": "geography",
+      "text": "Somalia sits on the Horn of Africa and has the longest coastline of any country on mainland Africa, about 2,000 miles of beaches along the Indian Ocean and the Gulf of Aden.",
+      "levels": {
+        "starter": "Somalia has a very long coast! It is the longest on Africa's mainland.",
+        "early": "Somalia has the longest coast on mainland Africa. It has about 2,000 miles of beaches!",
+        "growing": "Somalia sits on the Horn of Africa. Its coastline is the longest of any country on mainland Africa. There are about 2,000 miles of beaches!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Somalia is shaped a bit like the number seven. Its northern coast faces the Gulf of Aden, and its long eastern coast faces the Indian Ocean.",
+      "levels": {
+        "starter": "Somalia looks a bit like a seven!",
+        "early": "Somalia is shaped a bit like the number seven. One coast faces north, and one faces east!",
+        "growing": "Somalia is shaped a bit like the number seven. Its northern coast faces the Gulf of Aden. Its long eastern coast faces the Indian Ocean."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Two main rivers flow through southern Somalia, the Jubba and the Shabelle. Farmers along their banks grow bananas, corn, and sesame in the rich soil.",
+      "levels": {
+        "starter": "Two rivers flow through Somalia. Farmers grow bananas by them!",
+        "early": "Two main rivers flow through southern Somalia. Farmers by the rivers grow bananas, corn, and sesame!",
+        "growing": "The Jubba and the Shabelle are the two main rivers in southern Somalia. Farmers along their banks grow bananas, corn, and sesame in the rich soil."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Most of Somalia is hot, dry land where rain is rare and precious. Many families move with their camels and goats to find fresh grass after the rains.",
+      "levels": {
+        "starter": "Most of Somalia is hot and dry. Families move with their camels!",
+        "early": "Most of Somalia is hot and dry. Rain is rare! Many families move with their camels to find grass.",
+        "growing": "Most of Somalia is hot, dry land where rain is rare and precious. After the rains, many families move with their camels and goats to find fresh grass."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 17 million people live in Somalia. The capital, Mogadishu, sits right on the Indian Ocean and is the biggest city in the country.",
+      "levels": {
+        "starter": "Lots of people live in Somalia. Mogadishu is the biggest city!",
+        "early": "About 17 million people live in Somalia. The capital, Mogadishu, is the biggest city!",
+        "growing": "About 17 million people live in Somalia. The capital, Mogadishu, is its biggest city. It sits right on the Indian Ocean!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Somalia speak Somali, and many also speak Arabic. The Somali language is famous for its poetry, and good poets are treated like celebrities.",
+      "levels": {
+        "starter": "People in Somalia speak Somali. Good poets are like stars there!",
+        "early": "People in Somalia speak Somali, and many speak Arabic. Somali is famous for poems! Good poets are treated like stars.",
+        "growing": "Somali is the language of Somalia, and many people also speak Arabic. Somali is famous for its poetry. Good poets there are treated like celebrities!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Nearly everyone in Somalia is Muslim. Mosques stand in every town, and during the holy month of Ramadan, families gather after sunset to break their fast together.",
+      "levels": {
+        "starter": "Almost everyone in Somalia is Muslim. Every town has a mosque!",
+        "early": "Nearly everyone in Somalia is Muslim. There are mosques in every town. In Ramadan, families eat together after sunset.",
+        "growing": "Nearly everyone in Somalia is Muslim, and mosques stand in every town. During the holy month of Ramadan, families gather after sunset to break their fast together."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Mogadishu has been nicknamed the White Pearl of the Indian Ocean because of its white buildings glowing in the sun beside the bright blue sea.",
+      "levels": {
+        "starter": "Mogadishu is called the White Pearl! Its white buildings shine by the sea.",
+        "early": "Mogadishu is nicknamed the White Pearl of the Indian Ocean. Its white buildings glow by the blue sea!",
+        "growing": "Mogadishu has been nicknamed the White Pearl of the Indian Ocean. Its white buildings glow in the sun beside the bright blue sea!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "One of the oldest mosques in Mogadishu, the Arba Rukun Mosque, was built more than 700 years ago and still stands in the heart of the old city.",
+      "levels": {
+        "starter": "Mogadishu has a very old mosque. It still stands!",
+        "early": "The Arba Rukun Mosque is in Mogadishu. It was built more than 700 years ago! It still stands.",
+        "growing": "The Arba Rukun Mosque is one of the oldest mosques in Mogadishu. It was built more than 700 years ago. It still stands in the heart of the old city."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Lido Beach in Mogadishu is a favorite spot where families swim, play soccer on the sand, and eat grilled fish as the sun goes down.",
+      "levels": {
+        "starter": "Families love Lido Beach in Mogadishu! They swim and play soccer.",
+        "early": "Lido Beach in Mogadishu is a favorite spot. Families swim, play soccer, and eat grilled fish!",
+        "growing": "Lido Beach is a favorite spot in Mogadishu. Families swim and play soccer on the sand. They eat grilled fish as the sun goes down!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "About 700 years ago, Mogadishu was a rich trading city. A famous traveler named Ibn Battuta visited and wrote about its busy markets and huge feasts.",
+      "levels": {
+        "starter": "Mogadishu was rich long ago! A traveler wrote about its feasts.",
+        "early": "About 700 years ago, Mogadishu was a rich trading city. A famous traveler wrote about its huge feasts!",
+        "growing": "Mogadishu was a rich trading city about 700 years ago. A famous traveler, Ibn Battuta, wrote about its busy markets and huge feasts!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Chinese explorer Zheng He sailed giant ships to Somalia's coast more than 600 years ago, trading for spices, animals, and other treasures to bring home to China.",
+      "levels": {
+        "starter": "Zheng He sailed giant ships to Somalia! He came from China.",
+        "early": "Zheng He was an explorer from China. He sailed giant ships to Somalia over 600 years ago!",
+        "growing": "More than 600 years ago, Chinese explorer Zheng He sailed giant ships to Somalia's coast. He traded for spices, animals, and other treasures to bring home!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "In Somalia, people often eat a banana alongside their lunch of rice or spaghetti. Yes, a banana with spaghetti! It is a tasty custom that surprises many visitors.",
+      "levels": {
+        "starter": "Many Somalis eat a banana with spaghetti! Yes, really!",
+        "early": "In Somalia, people often eat a banana with lunch. They eat it with rice or spaghetti! It surprises many visitors.",
+        "growing": "In Somalia, people often eat a banana alongside their lunch of rice or spaghetti. Yes, a banana with spaghetti! This tasty custom surprises many visitors."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A spongy pancake called canjeero is a favorite breakfast in Somalia. People eat it with sugar and butter, or soak it in a stew.",
+      "levels": {
+        "starter": "Canjeero is a soft pancake. People eat it for breakfast!",
+        "early": "Canjeero is a spongy pancake for breakfast in Somalia. People eat it with sugar and butter!",
+        "growing": "Canjeero, a spongy pancake, is a favorite breakfast in Somalia. Some people eat it with sugar and butter. Others soak it in a stew!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Somalia has more camels than any other country in the world, more than 7 million of them! Camels give milk and meat and carry heavy loads across the desert.",
+      "levels": {
+        "starter": "No country has more camels than Somalia! Camels give milk and carry loads.",
+        "early": "Somalia has more camels than any other country! It has over 7 million. Camels give milk and carry heavy loads.",
+        "growing": "No country in the world has more camels than Somalia, with over 7 million! They give milk and meat and carry heavy loads across the desert."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Somali ostrich has a blue-gray neck instead of a pink one like other ostriches. These giant birds can run faster than a car driving through town.",
+      "levels": {
+        "starter": "The Somali ostrich has a blue-gray neck! It can outrun a car in town.",
+        "early": "The Somali ostrich has a blue-gray neck. Other ostriches have pink ones! It can outrun a car in town.",
+        "growing": "Most ostriches have pink necks, but the Somali ostrich has a blue-gray one. These giant birds can run faster than a car driving through town!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Rare animals live in Somalia's dry lands, such as the beira, a small antelope with huge ears that help it stay cool.",
+      "levels": {
+        "starter": "The beira is a small antelope. Its huge ears keep it cool!",
+        "early": "Rare animals live in Somalia's dry lands. The beira is a small antelope. Its huge ears help it stay cool!",
+        "growing": "Rare animals live in Somalia's dry lands. One is the beira, a small antelope with huge ears that help it stay cool!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Many Somali homes smell wonderful because people burn incense called uunsi in a clay pot. The sweet smoke scents clothes, hair, and rooms before guests arrive.",
+      "levels": {
+        "starter": "Many Somali homes smell nice! People burn sweet incense.",
+        "early": "Many Somali homes smell wonderful. People burn incense called uunsi in a clay pot. The sweet smoke scents the rooms!",
+        "growing": "Many Somali homes smell wonderful because people burn incense called uunsi in a clay pot. Before guests arrive, the sweet smoke scents clothes, hair, and rooms."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Somali women often wear a long, flowing dress called a dirac in bright colors, and they decorate their hands with pretty henna patterns for celebrations.",
+      "levels": {
+        "starter": "Many Somali women wear long, bright dresses. They draw henna on their hands!",
+        "early": "Many Somali women wear a bright dress called a dirac. For parties, they put henna patterns on their hands!",
+        "growing": "Somali women often wear a long, flowing dress called a dirac in bright colors. For celebrations, they decorate their hands with pretty henna patterns!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A powerful ocean current called the Somali Current rushes along Somalia's coast. It is one of the fastest currents in the world, and it even switches direction when the seasons change.",
+      "levels": {
+        "starter": "A fast ocean current runs by Somalia. It even flips with the seasons!",
+        "early": "The Somali Current rushes by Somalia. It is one of the fastest currents in the world! It even flips with the seasons.",
+        "growing": "A powerful ocean current called the Somali Current rushes along Somalia's coast. It is one of the fastest currents in the world. It even switches direction when the seasons change!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "A Somali runner named Abdi Bile won the world championship in the 1500 meter race. Running is a popular sport, and kids race each other barefoot in the streets.",
+      "levels": {
+        "starter": "Abdi Bile became a world champion! Somali kids race with bare feet.",
+        "early": "A Somali runner named Abdi Bile became a world champion. Kids race each other barefoot in the streets!",
+        "growing": "A Somali runner named Abdi Bile won the world championship in the 1500 meter race. Running is popular, and kids race each other barefoot in the streets."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Somali songs are often played on the kaban, a pear-shaped stringed instrument, with hand drums keeping the beat while people clap along.",
+      "levels": {
+        "starter": "Somali songs are played on the kaban. People clap along!",
+        "early": "Somali songs are often played on the kaban. It is a stringed instrument shaped like a pear! People clap along.",
+        "growing": "Somali songs are often played on the kaban, a pear-shaped stringed instrument. Hand drums keep the beat while people clap along!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Mogadishu is the capital of Somalia. The flag of Somalia is sky blue with a single white star in the middle.",
+      "levels": {
+        "starter": "Somalia's flag is sky blue. It has one white star!",
+        "early": "Mogadishu is the capital of Somalia. The flag is sky blue with one white star!",
+        "growing": "Mogadishu is the capital of Somalia. The Somali flag is sky blue, with a single white star right in the middle."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Eid is the biggest holiday in Somalia. Children get new clothes, families cook special meals, and everyone visits neighbors to share sweets.",
+      "levels": {
+        "starter": "Eid is the biggest holiday in Somalia! Kids get new clothes.",
+        "early": "Eid is the biggest holiday in Somalia. Kids get new clothes and families cook special meals. Everyone shares sweets!",
+        "growing": "Eid is the biggest holiday in Somalia. Children get new clothes and families cook special meals. Everyone visits neighbors to share sweets!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Some people say the name Somalia comes from the words soo maal, which mean go and milk the camel, an old welcome to guests who were offered fresh milk.",
+      "levels": {
+        "starter": "Some say Somalia means milk the camel! It was a friendly hello to guests.",
+        "early": "Some say Somalia comes from soo maal. That means go and milk the camel! It was an old welcome for guests.",
+        "growing": "Some people say the name Somalia comes from the words soo maal. They mean go and milk the camel! This was an old welcome to guests, who were offered fresh milk."
+      }
+    }
   ]
 }

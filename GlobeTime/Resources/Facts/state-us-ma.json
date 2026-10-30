@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "Massachusetts is a small state in the northeastern corner of the country, on the Atlantic Ocean. Cape Cod sticks out into the sea like a bent arm making a muscle." },
-    { "topic": "population", "text": "About 7 million people live in Massachusetts. The biggest city is Boston, which is also the state capital and one of the oldest cities in America." },
-    { "topic": "sports", "text": "Fenway Park in Boston opened in 1912 and is the oldest major league baseball park in America. Its tall green left field wall is nicknamed the Green Monster." },
-    { "topic": "landmarks", "text": "Plymouth Rock sits on the shore of Plymouth, Massachusetts. By tradition, it marks the spot where the Pilgrims first stepped off the Mayflower in 1620." },
-    { "topic": "landmarks", "text": "The USS Constitution, a wooden sailing ship launched in 1797, floats in Boston Harbor. It is nicknamed Old Ironsides and is the oldest warship in the world still afloat." },
-    { "topic": "landmarks", "text": "A red brick line runs for two and a half miles through the streets of Boston. It is called the Freedom Trail, and it leads walkers to 16 historic places." },
-    { "topic": "holidays", "text": "In 1621, the Pilgrims and the Wampanoag people shared a harvest feast in Plymouth, Massachusetts. Many people think of it as the very first Thanksgiving." },
-    { "topic": "history", "text": "In 1773, colonists in Boston were so upset about a tax on tea that they dumped hundreds of chests of tea into the harbor. It is remembered as the Boston Tea Party." },
-    { "topic": "history", "text": "Massachusetts was one of the first 13 colonies, and it became the sixth state in 1788. Many important events of the American Revolution happened here." },
-    { "topic": "culture", "text": "The Boston Marathon is the oldest yearly marathon in the world. Since 1897, runners have raced 26 miles through the towns around Boston every April." },
-    { "topic": "food", "text": "The official state dessert of Massachusetts is Boston cream pie. It is actually a cake, with creamy custard in the middle and chocolate on top." },
-    { "topic": "food", "text": "The chocolate chip cookie was invented in Massachusetts in the 1930s by a woman named Ruth Wakefield, who ran an inn called the Toll House." },
-    { "topic": "food", "text": "Massachusetts grows lots of cranberries in sandy, wet fields called bogs. In the fall, farmers flood the bogs and the bright red berries float to the top." },
-    { "topic": "language", "text": "People in Boston are known for a special accent. They often leave out the R sound, so park the car sounds a bit like pahk the cah." },
-    { "topic": "religion", "text": "Many people in Massachusetts are Catholic, and the state also has many Protestant churches, synagogues, and other places of worship. Long ago, the Pilgrims came here so they could worship in their own way." },
-    { "topic": "landmarks", "text": "The Old North Church in Boston was built in 1723. In 1775, two lanterns hung in its tall steeple as a secret signal at the start of the American Revolution." },
-    { "topic": "animals", "text": "Humpback whales swim in the ocean off Cape Cod every summer. Families ride out on boats to watch them leap out of the water and splash back down." },
-    { "topic": "animals", "text": "The state bird of Massachusetts is the black-capped chickadee, a tiny bird that seems to sing its own name, chick-a-dee-dee-dee." },
-    { "topic": "science", "text": "Harvard, in Cambridge, Massachusetts, is the oldest college in America. It opened in 1636, more than 100 years before the United States became a country." },
-    { "topic": "science", "text": "Alexander Graham Bell made the very first telephone call in Boston in 1876. He called his helper in the next room and asked him to come over." },
-    { "topic": "people", "text": "Doctor Seuss, who wrote The Cat in the Hat, was born in Springfield, Massachusetts. A garden there is filled with statues of his silly characters." },
-    { "topic": "sports", "text": "Basketball was invented in Springfield, Massachusetts in 1891 by a gym teacher who nailed peach baskets to a balcony. The Basketball Hall of Fame is there now." },
-    { "topic": "music", "text": "Every Fourth of July, the Boston Pops orchestra plays a free concert on the banks of the Charles River, ending with cannons, bells, and fireworks." },
-    { "topic": "government", "text": "The Massachusetts State House in Boston sits at the top of Beacon Hill. Its big dome is covered in real gold, so it shines in the sunlight." },
-    { "topic": "fun", "text": "In Boston's Public Garden stand bronze statues of a mother duck and her eight ducklings from the picture book Make Way for Ducklings. Kids love to sit on them." }
+    {
+      "topic": "geography",
+      "text": "Massachusetts is a small state in the northeastern corner of the country, on the Atlantic Ocean. Cape Cod sticks out into the sea like a bent arm making a muscle.",
+      "levels": {
+        "starter": "Massachusetts is by the sea. Cape Cod looks like a bent arm!",
+        "early": "Massachusetts is a small state on the Atlantic Ocean. Cape Cod sticks out like an arm making a muscle!",
+        "growing": "Massachusetts is a small northeastern state on the Atlantic Ocean. Cape Cod sticks out into the sea like a bent arm making a muscle!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 7 million people live in Massachusetts. The biggest city is Boston, which is also the state capital and one of the oldest cities in America.",
+      "levels": {
+        "starter": "Lots of people live in Massachusetts. Boston is its biggest city!",
+        "early": "About 7 million people live in Massachusetts. Boston is the biggest city and the capital!",
+        "growing": "About 7 million people live in Massachusetts. Boston is its biggest city and its capital. It is also one of the oldest cities in America!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Fenway Park in Boston opened in 1912 and is the oldest major league baseball park in America. Its tall green left field wall is nicknamed the Green Monster.",
+      "levels": {
+        "starter": "Fenway Park is very old. Its tall wall is the Green Monster!",
+        "early": "Fenway Park in Boston is the oldest big league ballpark. Its tall green wall is called the Green Monster!",
+        "growing": "Fenway Park in Boston opened in 1912. It is the oldest major league baseball park in America. Its tall green left field wall is called the Green Monster!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Plymouth Rock sits on the shore of Plymouth, Massachusetts. By tradition, it marks the spot where the Pilgrims first stepped off the Mayflower in 1620.",
+      "levels": {
+        "starter": "Plymouth Rock is by the sea. People say the Pilgrims landed there!",
+        "early": "Plymouth Rock sits on the shore in Massachusetts. People say the Pilgrims stepped off the Mayflower there!",
+        "growing": "Plymouth Rock sits on the shore of Plymouth, Massachusetts. By tradition, it marks where the Pilgrims first stepped off the Mayflower in 1620."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The USS Constitution, a wooden sailing ship launched in 1797, floats in Boston Harbor. It is nicknamed Old Ironsides and is the oldest warship in the world still afloat.",
+      "levels": {
+        "starter": "Old Ironsides is a very old ship. It still floats in Boston!",
+        "early": "The USS Constitution is a wooden ship in Boston Harbor. It is the oldest warship still afloat in the world!",
+        "growing": "The USS Constitution is a wooden sailing ship from 1797 that floats in Boston Harbor. Nicknamed Old Ironsides, it is the oldest warship in the world still afloat!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A red brick line runs for two and a half miles through the streets of Boston. It is called the Freedom Trail, and it leads walkers to 16 historic places.",
+      "levels": {
+        "starter": "A red brick line runs through Boston. Walk it to see old places!",
+        "early": "A red brick line runs through the streets of Boston. It is called the Freedom Trail! It leads to 16 old places.",
+        "growing": "A red brick line runs for two and a half miles through Boston. It is called the Freedom Trail, and it leads walkers to 16 historic places."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "In 1621, the Pilgrims and the Wampanoag people shared a harvest feast in Plymouth, Massachusetts. Many people think of it as the very first Thanksgiving.",
+      "levels": {
+        "starter": "The Pilgrims and Wampanoag ate together. Many call it the first Thanksgiving!",
+        "early": "The Pilgrims and the Wampanoag people shared a harvest feast. Many think of it as the first Thanksgiving!",
+        "growing": "In 1621, the Pilgrims and the Wampanoag people shared a harvest feast in Plymouth, Massachusetts. Many people call it the very first Thanksgiving!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1773, colonists in Boston were so upset about a tax on tea that they dumped hundreds of chests of tea into the harbor. It is remembered as the Boston Tea Party.",
+      "levels": {
+        "starter": "A tax on tea made Boston mad. They dumped tea into the harbor!",
+        "early": "Boston colonists were upset about a tea tax. They dumped tea into the harbor! It was the Boston Tea Party.",
+        "growing": "In 1773, colonists in Boston were upset about a tax on tea. They dumped hundreds of chests of tea into the harbor! It is remembered as the Boston Tea Party."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Massachusetts was one of the first 13 colonies, and it became the sixth state in 1788. Many important events of the American Revolution happened here.",
+      "levels": {
+        "starter": "Massachusetts is a very old state. Big things in history happened here!",
+        "early": "Massachusetts was one of the first 13 colonies. Many big events of the American Revolution happened here!",
+        "growing": "Massachusetts was one of the first 13 colonies. It became the sixth state in 1788. Many important events of the American Revolution happened here!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Boston Marathon is the oldest yearly marathon in the world. Since 1897, runners have raced 26 miles through the towns around Boston every April.",
+      "levels": {
+        "starter": "The Boston Marathon is a long race. It is very old too!",
+        "early": "The Boston Marathon is the world's oldest yearly marathon! Runners race 26 miles every April.",
+        "growing": "The Boston Marathon is the oldest yearly marathon in the world. Since 1897, runners have raced 26 miles through towns around Boston every April!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The official state dessert of Massachusetts is Boston cream pie. It is actually a cake, with creamy custard in the middle and chocolate on top.",
+      "levels": {
+        "starter": "Boston cream pie is not a pie. It is a cake!",
+        "early": "Boston cream pie is the state dessert. It is really a cake, with custard in the middle!",
+        "growing": "The official state dessert of Massachusetts is Boston cream pie. But it is really a cake, with creamy custard inside and chocolate on top!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The chocolate chip cookie was invented in Massachusetts in the 1930s by a woman named Ruth Wakefield, who ran an inn called the Toll House.",
+      "levels": {
+        "starter": "The chocolate chip cookie began in Massachusetts! Ruth Wakefield made it.",
+        "early": "Ruth Wakefield invented the chocolate chip cookie in Massachusetts. She ran an inn called the Toll House!",
+        "growing": "The chocolate chip cookie was invented in Massachusetts in the 1930s. It was made by Ruth Wakefield, who ran an inn called the Toll House."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Massachusetts grows lots of cranberries in sandy, wet fields called bogs. In the fall, farmers flood the bogs and the bright red berries float to the top.",
+      "levels": {
+        "starter": "Cranberries grow in wet fields. The red berries float to the top!",
+        "early": "Massachusetts grows lots of cranberries in wet fields called bogs. In fall, farmers flood the bogs! The red berries float up.",
+        "growing": "Massachusetts grows lots of cranberries in sandy, wet fields called bogs. In the fall, farmers flood the bogs. Then the bright red berries float to the top!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Boston are known for a special accent. They often leave out the R sound, so park the car sounds a bit like pahk the cah.",
+      "levels": {
+        "starter": "Boston has a special accent. Car can sound like cah!",
+        "early": "People in Boston often leave out the R sound. So car can sound like cah!",
+        "growing": "People in Boston are known for a special accent. They often skip the R sound. Park the car sounds a bit like pahk the cah!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Massachusetts are Catholic, and the state also has many Protestant churches, synagogues, and other places of worship. Long ago, the Pilgrims came here so they could worship in their own way.",
+      "levels": {
+        "starter": "The Pilgrims came here long ago. They wanted to pray their own way!",
+        "early": "Many people in Massachusetts are Catholic. There are churches, synagogues, and more. Long ago, Pilgrims came to worship their own way.",
+        "growing": "Many people in Massachusetts are Catholic. The state also has Protestant churches, synagogues, and other places of worship. Long ago, the Pilgrims came here to worship in their own way."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Old North Church in Boston was built in 1723. In 1775, two lanterns hung in its tall steeple as a secret signal at the start of the American Revolution.",
+      "levels": {
+        "starter": "Two lamps hung in Old North Church. It was a secret signal!",
+        "early": "The Old North Church is in Boston. Two lanterns in its tall steeple sent a secret signal!",
+        "growing": "The Old North Church in Boston was built in 1723. In 1775, two lanterns hung in its tall steeple as a secret signal. It happened at the start of the American Revolution."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Humpback whales swim in the ocean off Cape Cod every summer. Families ride out on boats to watch them leap out of the water and splash back down.",
+      "levels": {
+        "starter": "Big whales swim by Cape Cod. They leap out of the water!",
+        "early": "Humpback whales swim near Cape Cod every summer. Families ride boats to watch them leap and splash!",
+        "growing": "Humpback whales swim in the ocean off Cape Cod every summer. Families take boats out to watch them leap and splash back down!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The state bird of Massachusetts is the black-capped chickadee, a tiny bird that seems to sing its own name, chick-a-dee-dee-dee.",
+      "levels": {
+        "starter": "The state bird is a tiny chickadee. It sings its own name!",
+        "early": "The state bird is the black-capped chickadee. This tiny bird seems to sing its own name!",
+        "growing": "The state bird of Massachusetts is the black-capped chickadee. This tiny bird seems to sing its own name: chick-a-dee-dee-dee!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Harvard, in Cambridge, Massachusetts, is the oldest college in America. It opened in 1636, more than 100 years before the United States became a country.",
+      "levels": {
+        "starter": "Harvard is a very old school. It is older than the United States!",
+        "early": "Harvard is the oldest college in America. It opened before the United States was even a country!",
+        "growing": "Harvard, in Cambridge, Massachusetts, is the oldest college in America. It opened in 1636. That was more than 100 years before the United States was a country!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Alexander Graham Bell made the very first telephone call in Boston in 1876. He called his helper in the next room and asked him to come over.",
+      "levels": {
+        "starter": "The first phone call was in Boston! It went to the next room.",
+        "early": "Alexander Graham Bell made the first phone call in Boston! He called his helper in the next room.",
+        "growing": "In 1876, Alexander Graham Bell made the very first telephone call in Boston. He called his helper in the next room and asked him to come over."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Doctor Seuss, who wrote The Cat in the Hat, was born in Springfield, Massachusetts. A garden there is filled with statues of his silly characters.",
+      "levels": {
+        "starter": "Doctor Seuss was born in Massachusetts. A garden there has his silly characters!",
+        "early": "Doctor Seuss wrote The Cat in the Hat. He was born in Springfield, Massachusetts! A garden there has statues of his characters.",
+        "growing": "Doctor Seuss, who wrote The Cat in the Hat, was born in Springfield, Massachusetts. A garden there is full of statues of his silly characters!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Basketball was invented in Springfield, Massachusetts in 1891 by a gym teacher who nailed peach baskets to a balcony. The Basketball Hall of Fame is there now.",
+      "levels": {
+        "starter": "Basketball began in Springfield! A gym teacher used peach baskets.",
+        "early": "Basketball was invented in Springfield, Massachusetts. A gym teacher nailed peach baskets to a balcony!",
+        "growing": "Basketball was invented in Springfield, Massachusetts in 1891. A gym teacher nailed peach baskets to a balcony. The Basketball Hall of Fame is there now!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Every Fourth of July, the Boston Pops orchestra plays a free concert on the banks of the Charles River, ending with cannons, bells, and fireworks.",
+      "levels": {
+        "starter": "Boston has a big July 4 concert. It ends with fireworks!",
+        "early": "Each Fourth of July, the Boston Pops plays for free! The show ends with cannons, bells, and fireworks.",
+        "growing": "Every Fourth of July, the Boston Pops orchestra plays a free concert. The music is by the Charles River, and it ends with cannons, bells, and fireworks!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The Massachusetts State House in Boston sits at the top of Beacon Hill. Its big dome is covered in real gold, so it shines in the sunlight.",
+      "levels": {
+        "starter": "The State House has a gold dome. It shines in the sun!",
+        "early": "The State House in Boston sits on Beacon Hill. Its big dome is covered in real gold!",
+        "growing": "The Massachusetts State House sits at the top of Beacon Hill in Boston. Its big dome is covered in real gold, so it shines in the sunlight!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "In Boston's Public Garden stand bronze statues of a mother duck and her eight ducklings from the picture book Make Way for Ducklings. Kids love to sit on them.",
+      "levels": {
+        "starter": "Boston has statues of ducks! Kids love to sit on them.",
+        "early": "Boston has statues of a mother duck and eight ducklings! They come from the book Make Way for Ducklings.",
+        "growing": "Boston's Public Garden has bronze statues of a mother duck and her eight ducklings. They come from the book Make Way for Ducklings. Kids love to sit on them!"
+      }
+    }
   ]
 }

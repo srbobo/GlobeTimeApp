@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-arm",
   "facts": [
-    { "topic": "government", "text": "Yerevan is the capital of Armenia, and its government building on Republic Square has a tall clock tower whose chimes ring out across the city." },
-    { "topic": "geography", "text": "Yerevan sits on the Hrazdan River in a wide valley about 3,300 feet above sea level, with snowy mountains on the horizon in nearly every direction." },
-    { "topic": "geography", "text": "On clear days, Mount Ararat towers over Yerevan, a snow-capped giant about 16,900 feet tall. Many believe it is where Noah's Ark came to rest." },
-    { "topic": "geography", "text": "About an hour's drive from Yerevan is Lake Sevan, a huge blue lake so high in the mountains that families go there to swim in summer and ski nearby in winter." },
-    { "topic": "landmarks", "text": "Yerevan is nicknamed the Pink City, because many of its buildings are made of a volcanic stone called tuff that glows pink and orange in the sunlight." },
-    { "topic": "landmarks", "text": "The Cascade is a giant stairway of 572 steps climbing a hillside in Yerevan, decorated with fountains, gardens, and funny statues like a very fat cat." },
-    { "topic": "landmarks", "text": "On summer evenings, the fountains in Yerevan's Republic Square dance to music and glow with colored lights while crowds gather to watch." },
-    { "topic": "landmarks", "text": "The Matenadaran in Yerevan is a library like a fortress that protects about 17,000 ancient handwritten books, some painted with gold more than 1,000 years ago." },
-    { "topic": "landmarks", "text": "A huge statue of a woman called Mother Armenia stands guard on a hill above Yerevan, in a park where kids ride a Ferris wheel and bumper cars." },
-    { "topic": "culture", "text": "Every weekend, Yerevan's Vernissage market fills with carpets, carved wooden chess sets, paintings, and jewelry made by local artists." },
-    { "topic": "culture", "text": "Armenians carve tall stone slabs called khachkars with crosses and swirling patterns so detailed they look like lace, and you can see them all over Yerevan." },
-    { "topic": "food", "text": "Lavash is a paper-thin bread baked by slapping dough onto the hot walls of a clay oven, and families in Yerevan wrap cheese and herbs inside it." },
-    { "topic": "food", "text": "Armenia is famous for sweet apricots, and the scientific name of the apricot tree even includes the word Armenia. In summer, Yerevan markets overflow with them." },
-    { "topic": "food", "text": "Gata is a sweet Armenian pastry with a buttery filling, and some families in Yerevan hide a coin inside, so whoever finds it gets good luck." },
-    { "topic": "language", "text": "People in Yerevan speak Armenian, which has its very own alphabet of 39 letters, invented by a monk named Mesrop Mashtots about 1,600 years ago." },
-    { "topic": "population", "text": "About 1.1 million people live in Yerevan, more than one out of every three people in the whole country of Armenia." },
-    { "topic": "religion", "text": "Armenia was the first country in the world to make Christianity its official religion, in the year 301, and Yerevan's biggest church is the Cathedral of Saint Gregory." },
-    { "topic": "religion", "text": "Yerevan also has the Blue Mosque, with a turquoise tiled dome and a peaceful garden courtyard, built in the 1700s." },
-    { "topic": "history", "text": "Yerevan is one of the oldest cities in the world. It began as a fortress called Erebuni in the year 782 BC, which makes it 29 years older than Rome." },
-    { "topic": "history", "text": "In the 1920s, an architect named Alexander Tamanian drew up a plan for modern Yerevan with wide circular streets, and his statue stands at the foot of the Cascade." },
-    { "topic": "animals", "text": "In the Khosrov Forest near Yerevan, one of the oldest protected forests in the world, bezoar goats with huge curved horns leap across the rocky cliffs." },
-    { "topic": "sports", "text": "Chess is a school subject in Armenia, and kids in Yerevan learn it in class, which helps explain why the little country produces so many chess champions." },
-    { "topic": "music", "text": "The duduk is an Armenian flute carved from apricot wood, and its soft, sad sound is so special that it was named a treasure of world culture." },
-    { "topic": "people", "text": "Aram Khachaturian, the composer who wrote the wild and fast Sabre Dance, lived in Yerevan, and his home there is now a museum full of his pianos and awards." },
-    { "topic": "holidays", "text": "On Vardavar, a summer holiday in Yerevan, everyone splashes everyone else with buckets of water, and even strangers end up laughing and dripping wet." }
+    {
+      "topic": "government",
+      "text": "Yerevan is the capital of Armenia, and its government building on Republic Square has a tall clock tower whose chimes ring out across the city.",
+      "levels": {
+        "starter": "Yerevan is the capital of Armenia. Its clock tower rings out!",
+        "early": "Yerevan is the capital of Armenia. The government building has a tall clock tower! Its chimes ring across the city.",
+        "growing": "Yerevan is the capital of Armenia. Its government building on Republic Square has a tall clock tower. The tower's chimes ring out across the city!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Yerevan sits on the Hrazdan River in a wide valley about 3,300 feet above sea level, with snowy mountains on the horizon in nearly every direction.",
+      "levels": {
+        "starter": "A river runs by Yerevan. You can see snowy peaks almost everywhere!",
+        "early": "Yerevan sits on the Hrazdan River, about 3,300 feet high. Snowy mountains rise almost all around!",
+        "growing": "Yerevan sits on the Hrazdan River in a wide valley. It is about 3,300 feet above sea level. Snowy mountains rise on the horizon in nearly every direction."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "On clear days, Mount Ararat towers over Yerevan, a snow-capped giant about 16,900 feet tall. Many believe it is where Noah's Ark came to rest.",
+      "levels": {
+        "starter": "Mount Ararat is a giant snowy mountain. Many say Noah's Ark landed there!",
+        "early": "On clear days, Mount Ararat towers over Yerevan. Many believe Noah's Ark came to rest there!",
+        "growing": "On clear days, Mount Ararat towers over Yerevan. This snow-capped giant is about 16,900 feet tall. Many believe it is where Noah's Ark came to rest."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "About an hour's drive from Yerevan is Lake Sevan, a huge blue lake so high in the mountains that families go there to swim in summer and ski nearby in winter.",
+      "levels": {
+        "starter": "Lake Sevan is a big blue lake. Families swim there in summer!",
+        "early": "Lake Sevan is about an hour from Yerevan. Families swim there in summer and ski nearby in winter!",
+        "growing": "Lake Sevan is a huge blue lake high in the mountains. It is about an hour's drive from Yerevan. Families swim there in summer and ski nearby in winter!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Yerevan is nicknamed the Pink City, because many of its buildings are made of a volcanic stone called tuff that glows pink and orange in the sunlight.",
+      "levels": {
+        "starter": "Yerevan is called the Pink City! Its stone glows pink.",
+        "early": "Yerevan is nicknamed the Pink City. Many buildings are made of a stone that glows pink!",
+        "growing": "Yerevan is nicknamed the Pink City. Many of its buildings are made of tuff, a volcanic stone. It glows pink and orange in the sunlight!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Cascade is a giant stairway of 572 steps climbing a hillside in Yerevan, decorated with fountains, gardens, and funny statues like a very fat cat.",
+      "levels": {
+        "starter": "The Cascade has lots of steps! A fat cat statue sits there.",
+        "early": "The Cascade is a giant stairway with 572 steps. It has fountains and a very fat cat statue!",
+        "growing": "In Yerevan, the Cascade is a giant stairway of 572 steps up a hillside. It is decorated with fountains, gardens, and funny statues, like a very fat cat!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "On summer evenings, the fountains in Yerevan's Republic Square dance to music and glow with colored lights while crowds gather to watch.",
+      "levels": {
+        "starter": "In Yerevan, fountains dance to music! They glow with lights.",
+        "early": "On summer evenings, Yerevan's fountains dance to music. They glow with colored lights! Crowds gather to watch.",
+        "growing": "On summer evenings, the fountains in Yerevan's Republic Square dance to music. Colored lights make them glow, and crowds gather to watch!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Matenadaran in Yerevan is a library like a fortress that protects about 17,000 ancient handwritten books, some painted with gold more than 1,000 years ago.",
+      "levels": {
+        "starter": "The Matenadaran is like a fort. It keeps very old books safe!",
+        "early": "The Matenadaran in Yerevan is a library like a fortress. It keeps about 17,000 very old books!",
+        "growing": "The Matenadaran in Yerevan is a library built like a fortress. It protects about 17,000 ancient handwritten books. Some were painted with gold more than 1,000 years ago!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A huge statue of a woman called Mother Armenia stands guard on a hill above Yerevan, in a park where kids ride a Ferris wheel and bumper cars.",
+      "levels": {
+        "starter": "Mother Armenia is a huge statue. Kids ride a Ferris wheel near her!",
+        "early": "Mother Armenia is a huge statue above Yerevan. In her park, kids ride bumper cars!",
+        "growing": "A huge statue called Mother Armenia stands guard on a hill above Yerevan. In the park around her, kids ride a Ferris wheel and bumper cars!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every weekend, Yerevan's Vernissage market fills with carpets, carved wooden chess sets, paintings, and jewelry made by local artists.",
+      "levels": {
+        "starter": "Artists sell chess sets in Yerevan! The market is open on weekends.",
+        "early": "Every weekend, Yerevan's Vernissage market fills up. Artists sell carpets, chess sets, and paintings!",
+        "growing": "Every weekend, Yerevan's Vernissage market fills with goods made by local artists. You can find carpets, carved wooden chess sets, paintings, and jewelry!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Armenians carve tall stone slabs called khachkars with crosses and swirling patterns so detailed they look like lace, and you can see them all over Yerevan.",
+      "levels": {
+        "starter": "Khachkars are tall carved stones. They look like lace!",
+        "early": "Armenians carve tall stones called khachkars. Their patterns are so detailed they look like lace!",
+        "growing": "Armenians carve tall stone slabs called khachkars, with crosses and swirling patterns. The carvings are so detailed that they look like lace. You can see them all over Yerevan!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Lavash is a paper-thin bread baked by slapping dough onto the hot walls of a clay oven, and families in Yerevan wrap cheese and herbs inside it.",
+      "levels": {
+        "starter": "Lavash is a very thin bread. Bakers slap it on a hot oven!",
+        "early": "Lavash is a paper-thin bread. Dough is slapped onto a hot clay oven wall! Families in Yerevan wrap cheese in it.",
+        "growing": "Lavash is a paper-thin bread. It is baked by slapping dough onto the hot walls of a clay oven. Families in Yerevan wrap cheese and herbs inside it."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Armenia is famous for sweet apricots, and the scientific name of the apricot tree even includes the word Armenia. In summer, Yerevan markets overflow with them.",
+      "levels": {
+        "starter": "Armenia is famous for apricots! Markets fill up with them.",
+        "early": "Armenia is famous for sweet apricots. The apricot's scientific name even includes Armenia! In summer, Yerevan markets overflow with them.",
+        "growing": "Armenia is famous for sweet apricots. Even the apricot tree's scientific name includes the word Armenia! In summer, Yerevan's markets overflow with them."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Gata is a sweet Armenian pastry with a buttery filling, and some families in Yerevan hide a coin inside, so whoever finds it gets good luck.",
+      "levels": {
+        "starter": "Gata is a sweet pastry. Some have a coin inside!",
+        "early": "Gata is a sweet Armenian pastry. Some families hide a coin inside for good luck!",
+        "growing": "Gata is a sweet Armenian pastry with a buttery filling. Some families in Yerevan hide a coin inside it. Whoever finds the coin gets good luck!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Yerevan speak Armenian, which has its very own alphabet of 39 letters, invented by a monk named Mesrop Mashtots about 1,600 years ago.",
+      "levels": {
+        "starter": "Armenian has its very own letters! A monk made them long ago.",
+        "early": "People in Yerevan speak Armenian. It has its own alphabet of 39 letters! A monk invented it long ago.",
+        "growing": "In Yerevan, people speak Armenian. This language has its very own alphabet of 39 letters. A monk named Mesrop Mashtots invented it about 1,600 years ago."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 1.1 million people live in Yerevan, more than one out of every three people in the whole country of Armenia.",
+      "levels": {
+        "starter": "Lots of people live in Yerevan. Many of Armenia's people live there!",
+        "early": "More than a million people live in Yerevan. That is over 1 in 3 people in Armenia!",
+        "growing": "About 1.1 million people live in Yerevan. That is more than one out of every three people in all of Armenia!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Armenia was the first country in the world to make Christianity its official religion, in the year 301, and Yerevan's biggest church is the Cathedral of Saint Gregory.",
+      "levels": {
+        "starter": "Armenia made Christianity its official faith. No country did it sooner!",
+        "early": "In 301, Armenia made Christianity its official religion. No country did it earlier! Yerevan's biggest church is Saint Gregory's Cathedral.",
+        "growing": "Armenia was the first country in the world to make Christianity its official religion. It did so in the year 301. Yerevan's biggest church is the Cathedral of Saint Gregory."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Yerevan also has the Blue Mosque, with a turquoise tiled dome and a peaceful garden courtyard, built in the 1700s.",
+      "levels": {
+        "starter": "Yerevan's Blue Mosque has a blue dome. It has a quiet garden.",
+        "early": "Yerevan also has the Blue Mosque. Its dome is covered in turquoise tiles!",
+        "growing": "Yerevan also has the Blue Mosque, built in the 1700s. It has a turquoise tiled dome and a peaceful garden courtyard."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Yerevan is one of the oldest cities in the world. It began as a fortress called Erebuni in the year 782 BC, which makes it 29 years older than Rome.",
+      "levels": {
+        "starter": "Rome is old, but Yerevan is older! It is very, very old.",
+        "early": "Yerevan is one of the oldest cities in the world. It is even older than Rome!",
+        "growing": "Yerevan ranks among the oldest cities in the world. It began as a fortress called Erebuni in the year 782 BC. That makes it 29 years older than Rome!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In the 1920s, an architect named Alexander Tamanian drew up a plan for modern Yerevan with wide circular streets, and his statue stands at the foot of the Cascade.",
+      "levels": {
+        "starter": "A man drew a plan for Yerevan. It has round streets!",
+        "early": "Alexander Tamanian drew a plan for modern Yerevan. It had wide, round streets! His statue stands by the Cascade.",
+        "growing": "In the 1920s, an architect named Alexander Tamanian drew up a plan for modern Yerevan. It had wide circular streets. His statue stands at the foot of the Cascade."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In the Khosrov Forest near Yerevan, one of the oldest protected forests in the world, bezoar goats with huge curved horns leap across the rocky cliffs.",
+      "levels": {
+        "starter": "Wild goats leap on cliffs near Yerevan! They have huge horns.",
+        "early": "Khosrov Forest is one of the world's oldest protected forests. Goats with huge curved horns leap across its cliffs!",
+        "growing": "The Khosrov Forest near Yerevan is one of the oldest protected forests in the world. Bezoar goats with huge curved horns leap across its rocky cliffs!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Chess is a school subject in Armenia, and kids in Yerevan learn it in class, which helps explain why the little country produces so many chess champions.",
+      "levels": {
+        "starter": "Kids in Yerevan learn chess at school! Armenia has lots of chess champs.",
+        "early": "In Armenia, chess is a school subject! Kids in Yerevan learn it in class. The country has many chess champions.",
+        "growing": "Chess is a school subject in Armenia, so kids in Yerevan learn it in class. That helps explain why the little country has so many chess champions!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The duduk is an Armenian flute carved from apricot wood, and its soft, sad sound is so special that it was named a treasure of world culture.",
+      "levels": {
+        "starter": "The duduk is a wooden flute. Its sound is soft and sad.",
+        "early": "The duduk is an Armenian flute made from apricot wood. Its soft, sad sound is a world treasure!",
+        "growing": "The duduk is an Armenian flute carved from apricot wood. Its soft, sad sound was named a treasure of world culture!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Aram Khachaturian, the composer who wrote the wild and fast Sabre Dance, lived in Yerevan, and his home there is now a museum full of his pianos and awards.",
+      "levels": {
+        "starter": "Aram Khachaturian wrote wild, fast music. He lived in Yerevan!",
+        "early": "Aram Khachaturian wrote the wild, fast Sabre Dance. His home in Yerevan is now a museum!",
+        "growing": "The composer Aram Khachaturian wrote the wild and fast Sabre Dance. He lived in Yerevan. His home there is now a museum full of his pianos and awards!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Vardavar, a summer holiday in Yerevan, everyone splashes everyone else with buckets of water, and even strangers end up laughing and dripping wet.",
+      "levels": {
+        "starter": "On Vardavar, people splash water. Everyone gets wet and laughs!",
+        "early": "Vardavar is a summer holiday in Yerevan. Everyone splashes everyone with buckets of water!",
+        "growing": "Vardavar is a summer holiday in Yerevan. Everyone splashes everyone else with buckets of water. Even strangers end up laughing and dripping wet!"
+      }
+    }
   ]
 }

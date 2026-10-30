@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "Montana is the fourth biggest state in the United States, but it has very few people, so there are wide open spaces almost everywhere you look." },
-    { "topic": "geography", "text": "The Rocky Mountains run through western Montana, while the eastern part of the state is rolling prairie and farmland that stretches to the horizon." },
-    { "topic": "landmarks", "text": "Glacier National Park in Montana has more than 700 miles of hiking trails and a famous road called Going to the Sun Road that climbs high into the mountains." },
-    { "topic": "landmarks", "text": "Part of Yellowstone, the very first national park in the world, is in Montana, and three of the park's five entrances are on the Montana side." },
-    { "topic": "animals", "text": "Montana is one of the few places where grizzly bears still roam wild, and wolves, bison, elk, and mountain goats live there too." },
-    { "topic": "animals", "text": "A special wildlife refuge in Montana called the Bison Range protects a herd of hundreds of bison, which are the biggest land animals in North America." },
-    { "topic": "population", "text": "Only about one million people live in Montana, which means there are more cows than people in the whole state!" },
-    { "topic": "culture", "text": "Rodeos are a big part of life in Montana, where cowboys and cowgirls show off riding and roping skills at fairs all summer long." },
-    { "topic": "culture", "text": "Montana is nicknamed Big Sky Country because the sky looks enormous over the wide prairies and tall mountains." },
-    { "topic": "food", "text": "Huckleberries are small purple berries that grow wild in Montana's mountains, and people make them into pies, jam, ice cream, and even milkshakes." },
-    { "topic": "food", "text": "Montana ranchers raise lots of beef cattle, so steak and hamburgers are favorite meals, and bison burgers are popular too." },
-    { "topic": "religion", "text": "Many people in Montana are Christian, and small country churches with pointed steeples can be seen in little towns across the prairie." },
-    { "topic": "language", "text": "English is the main language in Montana, and Native American languages like Crow and Blackfeet are still spoken on the state's reservations." },
-    { "topic": "history", "text": "The explorers Lewis and Clark traveled through Montana a long time ago, following the Missouri River on their journey to the Pacific Ocean." },
-    { "topic": "history", "text": "Gold was discovered in Montana more than 150 years ago, and towns like Helena, the state capital, grew up almost overnight around the mines." },
-    { "topic": "science", "text": "Montana is a treasure chest for dinosaur hunters, and some of the best Tyrannosaurus rex skeletons ever found were dug up there." },
-    { "topic": "science", "text": "The Museum of the Rockies in Bozeman, Montana, has one of the biggest collections of dinosaur fossils in the world, including dinosaur eggs." },
-    { "topic": "geography", "text": "The town of Loma, Montana, once had a temperature swing of 103 degrees in a single day, going from 54 below zero to 49 above!" },
-    { "topic": "government", "text": "Montana's state capital is Helena, a small city that started as a gold mining camp called Last Chance Gulch." },
-    { "topic": "sports", "text": "Skiing and snowboarding are favorite winter sports in Montana, with big mountain resorts like Big Sky that get deep, fluffy snow." },
-    { "topic": "sports", "text": "Fly fishing is a beloved sport in Montana, where people stand in cold clear rivers and gently cast tiny flies to catch trout." },
-    { "topic": "people", "text": "Jeannette Rankin from Montana was the first woman ever elected to the United States Congress, more than 100 years ago." },
-    { "topic": "music", "text": "Country and cowboy music are popular in Montana, and many small towns hold summer concerts and fiddle contests." },
-    { "topic": "fun", "text": "Montana has a Triple Divide Peak where a drop of rain can flow to the Pacific Ocean, the Atlantic Ocean, or Hudson Bay depending on which side it lands." },
-    { "topic": "fun", "text": "Did you know Montana's state animal is the grizzly bear and its state bird is the western meadowlark, a yellow bird with a beautiful song?" }
+    {
+      "topic": "geography",
+      "text": "Montana is the fourth biggest state in the United States, but it has very few people, so there are wide open spaces almost everywhere you look.",
+      "levels": {
+        "starter": "Montana is a very big state. Not many people live there!",
+        "early": "Montana is the fourth biggest state. But very few people live there! It has lots of open space.",
+        "growing": "Montana is the fourth biggest state in the United States. But it has very few people, so there are wide open spaces almost everywhere!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Rocky Mountains run through western Montana, while the eastern part of the state is rolling prairie and farmland that stretches to the horizon.",
+      "levels": {
+        "starter": "The west of Montana has big mountains. The east has farms!",
+        "early": "The Rocky Mountains run through western Montana. The east is rolling prairie and farmland!",
+        "growing": "The Rocky Mountains run through western Montana. In the east, rolling prairie and farmland stretch all the way to the horizon."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Glacier National Park in Montana has more than 700 miles of hiking trails and a famous road called Going to the Sun Road that climbs high into the mountains.",
+      "levels": {
+        "starter": "Glacier National Park has lots of trails. One road climbs very high!",
+        "early": "Glacier National Park has more than 700 miles of trails! A road called Going to the Sun Road climbs high.",
+        "growing": "Glacier National Park in Montana has more than 700 miles of hiking trails. A famous road called Going to the Sun Road climbs high into the mountains."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Part of Yellowstone, the very first national park in the world, is in Montana, and three of the park's five entrances are on the Montana side.",
+      "levels": {
+        "starter": "Part of Yellowstone is in Montana. It was the first national park ever!",
+        "early": "Part of Yellowstone is in Montana! It was the world's first national park. Three of its five entrances are there.",
+        "growing": "Part of Yellowstone, the very first national park in the world, is in Montana. Three of the park's five entrances are on the Montana side!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Montana is one of the few places where grizzly bears still roam wild, and wolves, bison, elk, and mountain goats live there too.",
+      "levels": {
+        "starter": "Grizzly bears live in Montana. So do wolves and elk!",
+        "early": "Wild grizzly bears still roam in Montana! Few places still have them. Wolves, bison, elk, and mountain goats live there too.",
+        "growing": "Montana is one of the few places where grizzly bears still roam wild. Wolves, bison, elk, and mountain goats live there too!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "A special wildlife refuge in Montana called the Bison Range protects a herd of hundreds of bison, which are the biggest land animals in North America.",
+      "levels": {
+        "starter": "Bison live at the Bison Range. They are very big animals!",
+        "early": "The Bison Range in Montana keeps hundreds of bison safe. Bison are the biggest land animals in North America!",
+        "growing": "Montana's Bison Range is a wildlife refuge. It protects a herd of hundreds of bison, the biggest land animals in North America!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Only about one million people live in Montana, which means there are more cows than people in the whole state!",
+      "levels": {
+        "starter": "Montana has more cows than people! Moo!",
+        "early": "Only about one million people live in Montana. There are more cows than people!",
+        "growing": "Only about one million people live in Montana. That means there are more cows than people in the whole state!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Rodeos are a big part of life in Montana, where cowboys and cowgirls show off riding and roping skills at fairs all summer long.",
+      "levels": {
+        "starter": "Montana loves rodeos! Cowboys and cowgirls ride and rope.",
+        "early": "Rodeos are a big part of life in Montana. Cowboys and cowgirls show off their riding and roping!",
+        "growing": "Rodeos are a big part of life in Montana. All summer long, cowboys and cowgirls show off riding and roping skills at fairs."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Montana is nicknamed Big Sky Country because the sky looks enormous over the wide prairies and tall mountains.",
+      "levels": {
+        "starter": "Montana is called Big Sky Country. The sky looks so big!",
+        "early": "Montana is nicknamed Big Sky Country. The sky looks huge over the prairies and mountains!",
+        "growing": "Montana is nicknamed Big Sky Country. That is because the sky looks enormous over its wide prairies and tall mountains."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Huckleberries are small purple berries that grow wild in Montana's mountains, and people make them into pies, jam, ice cream, and even milkshakes.",
+      "levels": {
+        "starter": "Huckleberries grow wild in Montana. They are small and purple!",
+        "early": "Huckleberries are small purple berries in Montana's mountains. People make pies, jam, and even milkshakes!",
+        "growing": "Huckleberries are small purple berries that grow wild in Montana's mountains. People make them into pies, jam, ice cream, and even milkshakes!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Montana ranchers raise lots of beef cattle, so steak and hamburgers are favorite meals, and bison burgers are popular too.",
+      "levels": {
+        "starter": "Montana has lots of cows. People like steak and burgers!",
+        "early": "Montana ranchers raise lots of beef cattle. Steak and hamburgers are favorite meals! Bison burgers are popular too.",
+        "growing": "Montana ranchers raise lots of beef cattle, so steak and hamburgers are favorite meals. Bison burgers are popular there too!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Montana are Christian, and small country churches with pointed steeples can be seen in little towns across the prairie.",
+      "levels": {
+        "starter": "Many people in Montana are Christian. Small towns have little churches!",
+        "early": "Many people in Montana are Christian. Small country churches stand in little prairie towns.",
+        "growing": "Many people in Montana are Christian. Small country churches with pointed steeples can be seen in little towns across the prairie."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is the main language in Montana, and Native American languages like Crow and Blackfeet are still spoken on the state's reservations.",
+      "levels": {
+        "starter": "People in Montana speak English. Some speak Crow or Blackfeet!",
+        "early": "English is the main language in Montana. Crow and Blackfeet are Native American languages spoken there too!",
+        "growing": "English is the main language in Montana. Native American languages like Crow and Blackfeet are still spoken on the state's reservations."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The explorers Lewis and Clark traveled through Montana a long time ago, following the Missouri River on their journey to the Pacific Ocean.",
+      "levels": {
+        "starter": "Lewis and Clark explored Montana long ago. They went along a big river!",
+        "early": "Long ago, Lewis and Clark traveled through Montana. They followed the Missouri River to the Pacific Ocean!",
+        "growing": "Long ago, the explorers Lewis and Clark traveled through Montana. They followed the Missouri River on their journey to the Pacific Ocean."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Gold was discovered in Montana more than 150 years ago, and towns like Helena, the state capital, grew up almost overnight around the mines.",
+      "levels": {
+        "starter": "Gold was found in Montana! Towns grew up very fast.",
+        "early": "Gold was found in Montana more than 150 years ago. Towns like Helena grew up almost overnight!",
+        "growing": "Gold was discovered in Montana more than 150 years ago. Towns like Helena, the state capital, grew up almost overnight around the mines!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Montana is a treasure chest for dinosaur hunters, and some of the best Tyrannosaurus rex skeletons ever found were dug up there.",
+      "levels": {
+        "starter": "Dinosaur bones are found in Montana. Some are Tyrannosaurus rex!",
+        "early": "Montana is a treasure chest for dinosaur hunters! Some of the best Tyrannosaurus rex skeletons were found there.",
+        "growing": "Montana is a treasure chest for dinosaur hunters. Some of the best Tyrannosaurus rex skeletons ever found were dug up there!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Museum of the Rockies in Bozeman, Montana, has one of the biggest collections of dinosaur fossils in the world, including dinosaur eggs.",
+      "levels": {
+        "starter": "Bozeman has a big dinosaur museum. It even has their eggs!",
+        "early": "The Museum of the Rockies is in Bozeman, Montana. It has one of the biggest dinosaur collections! It even has dinosaur eggs.",
+        "growing": "The Museum of the Rockies is in Bozeman, Montana. It has one of the world's biggest collections of dinosaur fossils, including eggs!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The town of Loma, Montana, once had a temperature swing of 103 degrees in a single day, going from 54 below zero to 49 above!",
+      "levels": {
+        "starter": "One day, Loma was very cold. Then it got much warmer!",
+        "early": "One day, Loma was 54 below zero. Then, the same day, it hit 49 above!",
+        "growing": "Loma, Montana, once had a temperature swing of 103 degrees in one day. It went from 54 below zero to 49 above!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Montana's state capital is Helena, a small city that started as a gold mining camp called Last Chance Gulch.",
+      "levels": {
+        "starter": "Helena is the capital of Montana. It began as a gold camp!",
+        "early": "Helena is the capital of Montana. It began as a gold camp named Last Chance Gulch!",
+        "growing": "Montana's state capital is Helena, a small city. It started as a gold mining camp called Last Chance Gulch!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Skiing and snowboarding are favorite winter sports in Montana, with big mountain resorts like Big Sky that get deep, fluffy snow.",
+      "levels": {
+        "starter": "People ski in Montana! The snow is deep and fluffy.",
+        "early": "Skiing and snowboarding are favorite winter sports in Montana. Big Sky gets deep, fluffy snow!",
+        "growing": "Skiing and snowboarding are favorite winter sports in Montana. Big mountain resorts like Big Sky get deep, fluffy snow!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Fly fishing is a beloved sport in Montana, where people stand in cold clear rivers and gently cast tiny flies to catch trout.",
+      "levels": {
+        "starter": "People fish in cold rivers in Montana. They catch trout!",
+        "early": "Fly fishing is loved in Montana. People stand in cold, clear rivers. They cast tiny flies to catch trout!",
+        "growing": "Fly fishing is a beloved sport in Montana. People stand in cold, clear rivers and gently cast tiny flies to catch trout."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Jeannette Rankin from Montana was the first woman ever elected to the United States Congress, more than 100 years ago.",
+      "levels": {
+        "starter": "Jeannette Rankin was from Montana. She was the first woman in Congress!",
+        "early": "Jeannette Rankin of Montana was the first woman in Congress! That was more than 100 years ago.",
+        "growing": "Jeannette Rankin from Montana was the first woman ever elected to the United States Congress. This happened more than 100 years ago!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Country and cowboy music are popular in Montana, and many small towns hold summer concerts and fiddle contests.",
+      "levels": {
+        "starter": "People in Montana like cowboy music. Towns have fiddle contests!",
+        "early": "Lots of people in Montana like country and cowboy music. Small towns hold fiddle contests!",
+        "growing": "Country and cowboy music are popular in Montana. Many small towns hold summer concerts and fiddle contests!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Montana has a Triple Divide Peak where a drop of rain can flow to the Pacific Ocean, the Atlantic Ocean, or Hudson Bay depending on which side it lands.",
+      "levels": {
+        "starter": "Rain falls on a Montana peak. It can flow three different ways!",
+        "early": "Montana has a Triple Divide Peak. Rain there can reach the Pacific, Atlantic, or Hudson Bay!",
+        "growing": "Montana has a Triple Divide Peak. A raindrop there can reach the Pacific Ocean, the Atlantic Ocean, or Hudson Bay. It depends on which side it lands!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Did you know Montana's state animal is the grizzly bear and its state bird is the western meadowlark, a yellow bird with a beautiful song?",
+      "levels": {
+        "starter": "Montana's state animal is the grizzly bear. Its state bird is yellow!",
+        "early": "Montana's state animal is the grizzly bear. The state bird is the western meadowlark. It is yellow and sings a beautiful song!",
+        "growing": "Did you know Montana's state animal is the grizzly bear? Its state bird is the western meadowlark, a yellow bird with a beautiful song!"
+      }
+    }
   ]
 }

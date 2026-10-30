@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "Michigan is made of two big pieces of land called the Upper Peninsula and the Lower Peninsula. The Lower Peninsula is shaped just like a mitten!" },
-    { "topic": "geography", "text": "Michigan is the only state that touches four of the five Great Lakes. It has more than 3,000 miles of freshwater shoreline, more than any other state." },
-    { "topic": "population", "text": "About 10 million people live in Michigan. The biggest city is Detroit, and the capital is Lansing." },
-    { "topic": "history", "text": "In 1913, Henry Ford's factory near Detroit started building cars on a moving assembly line. Cars became so cheap to make that ordinary families could finally buy one." },
-    { "topic": "fun", "text": "When people from Michigan want to show you where they live, they just hold up their hand like a mitten and point to the spot!" },
-    { "topic": "food", "text": "Michigan grows more tart cherries than any other state. Traverse City calls itself the Cherry Capital of the World." },
-    { "topic": "food", "text": "In Michigan's Upper Peninsula, people eat pasties, warm pockets of dough filled with meat and potatoes. Miners from England brought the recipe long ago." },
-    { "topic": "food", "text": "Breakfast cereal was born in Battle Creek, Michigan, where two brothers named Kellogg invented corn flakes. The town is still called the Cereal City." },
-    { "topic": "language", "text": "The name Michigan comes from an Ojibwe word that means large water or great lake. Most people in Michigan speak English." },
-    { "topic": "religion", "text": "Michigan is home to people of many faiths. Many are Christian, and the city of Dearborn has one of the largest mosques in North America." },
-    { "topic": "landmarks", "text": "The Mackinac Bridge connects Michigan's two peninsulas. It is about five miles long, and on windy days the middle of the bridge can sway a little." },
-    { "topic": "landmarks", "text": "No cars are allowed on Mackinac Island in Michigan. People get around by bicycle or horse-drawn carriage, and the island is famous for its fudge shops." },
-    { "topic": "landmarks", "text": "At Sleeping Bear Dunes, giant hills of sand rise about 450 feet above Lake Michigan. Running down them is easy, but climbing back up takes a long time!" },
-    { "topic": "landmarks", "text": "Pictured Rocks on Lake Superior are tall cliffs streaked with orange, green, and blue from minerals in the rock. Boats take visitors along them to see waterfalls and caves." },
-    { "topic": "animals", "text": "A rare little bird called the Kirtland's warbler builds its nest almost only in the young pine forests of Michigan." },
-    { "topic": "animals", "text": "Lake sturgeon swim in Michigan's Great Lakes. These giant fish can grow longer than a grown-up is tall and live for more than 100 years." },
-    { "topic": "science", "text": "Michigan has more than 11,000 inland lakes. Wherever you stand in the state, you are never more than about six miles from a lake or stream." },
-    { "topic": "sports", "text": "Michigan Stadium in Ann Arbor is nicknamed The Big House. More than 107,000 people can fit inside, making it the biggest stadium in the United States." },
-    { "topic": "music", "text": "Motown music was born in a little house in Detroit called Hitsville U.S.A. Stars like Stevie Wonder and the Supremes recorded their hit songs there." },
-    { "topic": "people", "text": "Thomas Edison, the famous inventor of the light bulb, grew up in Port Huron, Michigan, where he sold newspapers and candy on trains as a boy." },
-    { "topic": "government", "text": "Lansing became Michigan's capital in 1847, when it was just a tiny settlement in the woods. Lawmakers picked it because it was near the middle of the state." },
-    { "topic": "holidays", "text": "Every July, Traverse City holds the National Cherry Festival, with parades, cherry pie eating contests, and cherry pit spitting contests." },
-    { "topic": "holidays", "text": "Each May, the town of Holland, Michigan celebrates Tulip Time, when millions of tulips bloom and people dance in wooden shoes to honor their Dutch heritage." },
-    { "topic": "science", "text": "Michigan's Upper Peninsula gets some of the deepest snow in the country. Some towns there get more than 200 inches of snow in a single winter, taller than a house!" },
-    { "topic": "culture", "text": "Detroit is called the Motor City because so many cars have been built there. Michigan still makes more cars than any other state." }
+    {
+      "topic": "geography",
+      "text": "Michigan is made of two big pieces of land called the Upper Peninsula and the Lower Peninsula. The Lower Peninsula is shaped just like a mitten!",
+      "levels": {
+        "starter": "Michigan has two big parts. One looks like a mitten!",
+        "early": "Michigan has two big pieces of land. They are the Upper and Lower Peninsulas. The Lower one looks like a mitten!",
+        "growing": "Michigan is made of two big pieces of land. They are called the Upper Peninsula and the Lower Peninsula. The Lower Peninsula is shaped just like a mitten!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Michigan is the only state that touches four of the five Great Lakes. It has more than 3,000 miles of freshwater shoreline, more than any other state.",
+      "levels": {
+        "starter": "Michigan touches four Great Lakes! No other state does.",
+        "early": "Michigan is the only state that touches four Great Lakes. It has more freshwater shore than any other state!",
+        "growing": "Michigan is the only state that touches four of the five Great Lakes. It has more than 3,000 miles of freshwater shoreline, more than any other state!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 10 million people live in Michigan. The biggest city is Detroit, and the capital is Lansing.",
+      "levels": {
+        "starter": "Lots of people live in Michigan. Detroit is the biggest city!",
+        "early": "About 10 million people live in Michigan. The biggest city is Detroit. The capital is Lansing.",
+        "growing": "About 10 million people live in Michigan. Detroit is its biggest city, and Lansing is its capital."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1913, Henry Ford's factory near Detroit started building cars on a moving assembly line. Cars became so cheap to make that ordinary families could finally buy one.",
+      "levels": {
+        "starter": "Ford's factory had a moving line. It made cars cheap! Families could buy one.",
+        "early": "Henry Ford's factory built cars on a moving line. Cars got so cheap that families could buy one!",
+        "growing": "In 1913, Henry Ford's factory near Detroit started building cars on a moving assembly line. Cars became so cheap to make that ordinary families could finally buy one!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "When people from Michigan want to show you where they live, they just hold up their hand like a mitten and point to the spot!",
+      "levels": {
+        "starter": "People in Michigan hold up a hand. They point to where they live!",
+        "early": "Want to know where someone in Michigan lives? They hold up a hand like a mitten and point!",
+        "growing": "Ask people from Michigan where they live. They might hold up their hand like a mitten and point to the spot!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Michigan grows more tart cherries than any other state. Traverse City calls itself the Cherry Capital of the World.",
+      "levels": {
+        "starter": "Michigan grows lots of cherries. No state grows more tart ones!",
+        "early": "Michigan grows more tart cherries than any other state. Traverse City calls itself the Cherry Capital!",
+        "growing": "No state grows more tart cherries than Michigan! Traverse City even calls itself the Cherry Capital of the World."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "In Michigan's Upper Peninsula, people eat pasties, warm pockets of dough filled with meat and potatoes. Miners from England brought the recipe long ago.",
+      "levels": {
+        "starter": "Pasties are warm dough pockets. They have meat and potatoes inside!",
+        "early": "In Michigan's Upper Peninsula, people eat pasties. They are dough pockets with meat and potatoes! Miners from England brought them.",
+        "growing": "People in Michigan's Upper Peninsula eat pasties. These are warm pockets of dough filled with meat and potatoes. Miners from England brought the recipe long ago."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Breakfast cereal was born in Battle Creek, Michigan, where two brothers named Kellogg invented corn flakes. The town is still called the Cereal City.",
+      "levels": {
+        "starter": "Two brothers made the first corn flakes. It was in Battle Creek, Michigan!",
+        "early": "Two brothers named Kellogg invented corn flakes. They did it in Battle Creek, Michigan. It is called the Cereal City!",
+        "growing": "Breakfast cereal was born in Battle Creek, Michigan. Two brothers named Kellogg invented corn flakes there. The town is still called the Cereal City!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Michigan comes from an Ojibwe word that means large water or great lake. Most people in Michigan speak English.",
+      "levels": {
+        "starter": "The name Michigan means large water! It is an Ojibwe word.",
+        "early": "The name Michigan comes from an Ojibwe word. It means large water or great lake! Most people there speak English.",
+        "growing": "Michigan's name comes from an Ojibwe word that means large water or great lake. Most people in Michigan speak English."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Michigan is home to people of many faiths. Many are Christian, and the city of Dearborn has one of the largest mosques in North America.",
+      "levels": {
+        "starter": "People in Michigan have many faiths. Dearborn has a very big mosque!",
+        "early": "Michigan is home to people of many faiths. Many are Christian. Dearborn has one of the biggest mosques in North America!",
+        "growing": "Michigan is home to people of many faiths, and many are Christian. The city of Dearborn has one of the largest mosques in North America."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Mackinac Bridge connects Michigan's two peninsulas. It is about five miles long, and on windy days the middle of the bridge can sway a little.",
+      "levels": {
+        "starter": "The Mackinac Bridge is very long. Wind can make it sway a bit!",
+        "early": "The Mackinac Bridge joins Michigan's two peninsulas. It is about five miles long! On windy days, the middle can sway a little.",
+        "growing": "The Mackinac Bridge connects Michigan's two peninsulas and is about five miles long. On windy days, the middle of the bridge can sway a little!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "No cars are allowed on Mackinac Island in Michigan. People get around by bicycle or horse-drawn carriage, and the island is famous for its fudge shops.",
+      "levels": {
+        "starter": "No cars can go on Mackinac Island! People ride bikes instead.",
+        "early": "No cars are allowed on Mackinac Island in Michigan! People ride bikes or horse-drawn carriages. The island is famous for fudge!",
+        "growing": "No cars are allowed on Mackinac Island in Michigan. People get around by bicycle or horse-drawn carriage. The island is famous for its fudge shops!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "At Sleeping Bear Dunes, giant hills of sand rise about 450 feet above Lake Michigan. Running down them is easy, but climbing back up takes a long time!",
+      "levels": {
+        "starter": "Sleeping Bear Dunes are giant sand hills. Going down is easy. Up is slow!",
+        "early": "Sleeping Bear Dunes are giant sand hills by Lake Michigan. Running down is easy! Climbing back up takes a long time.",
+        "growing": "At Sleeping Bear Dunes, giant hills of sand rise about 450 feet above Lake Michigan. Running down them is easy. Climbing back up takes a long time!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Pictured Rocks on Lake Superior are tall cliffs streaked with orange, green, and blue from minerals in the rock. Boats take visitors along them to see waterfalls and caves.",
+      "levels": {
+        "starter": "Pictured Rocks are tall cliffs. They have orange, green, and blue stripes!",
+        "early": "Pictured Rocks are tall cliffs on Lake Superior. They are streaked with orange, green, and blue! Boats take visitors to see them.",
+        "growing": "Pictured Rocks on Lake Superior are tall cliffs. Minerals in the rock streak them with orange, green, and blue. Boats take visitors along them to see waterfalls and caves."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "A rare little bird called the Kirtland's warbler builds its nest almost only in the young pine forests of Michigan.",
+      "levels": {
+        "starter": "The Kirtland's warbler is a rare bird. It nests almost only in Michigan!",
+        "early": "The Kirtland's warbler is a rare little bird. It nests almost only in Michigan's young pine forests!",
+        "growing": "A rare little bird called the Kirtland's warbler builds its nest almost only in Michigan. It nests in the young pine forests there."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Lake sturgeon swim in Michigan's Great Lakes. These giant fish can grow longer than a grown-up is tall and live for more than 100 years.",
+      "levels": {
+        "starter": "Giant fish called sturgeon live in Michigan. They can live a very long time!",
+        "early": "Lake sturgeon swim in Michigan's Great Lakes. They can grow longer than a grown-up is tall! They can live over 100 years!",
+        "growing": "Lake sturgeon are giant fish that swim in Michigan's Great Lakes. They can grow longer than a grown-up is tall. They can live for more than 100 years!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Michigan has more than 11,000 inland lakes. Wherever you stand in the state, you are never more than about six miles from a lake or stream.",
+      "levels": {
+        "starter": "Michigan has so many lakes! A lake or stream is always near.",
+        "early": "Michigan has more than 11,000 lakes! You are never far from a lake or stream.",
+        "growing": "Michigan has more than 11,000 inland lakes. In Michigan, you are never more than about six miles from a lake or stream!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Michigan Stadium in Ann Arbor is nicknamed The Big House. More than 107,000 people can fit inside, making it the biggest stadium in the United States.",
+      "levels": {
+        "starter": "Michigan has The Big House! No stadium in the country is bigger.",
+        "early": "Michigan Stadium in Ann Arbor is called The Big House. More than 100,000 people can fit inside!",
+        "growing": "Michigan Stadium in Ann Arbor is nicknamed The Big House. More than 107,000 people can fit inside! It is the biggest stadium in the United States."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Motown music was born in a little house in Detroit called Hitsville U.S.A. Stars like Stevie Wonder and the Supremes recorded their hit songs there.",
+      "levels": {
+        "starter": "Motown music began in a little house! It is in Detroit.",
+        "early": "Motown music was born in a little house in Detroit. Stars like Stevie Wonder recorded hit songs there!",
+        "growing": "Motown music was born in Detroit, in a little house called Hitsville U.S.A. Stars like Stevie Wonder and the Supremes made their hit songs there!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Thomas Edison, the famous inventor of the light bulb, grew up in Port Huron, Michigan, where he sold newspapers and candy on trains as a boy.",
+      "levels": {
+        "starter": "Thomas Edison grew up in Michigan. He sold candy on trains!",
+        "early": "Thomas Edison invented the light bulb. He grew up in Michigan. As a boy, he sold newspapers and candy on trains!",
+        "growing": "Thomas Edison, the famous inventor of the light bulb, grew up in Port Huron, Michigan. As a boy, he sold newspapers and candy on trains!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Lansing became Michigan's capital in 1847, when it was just a tiny settlement in the woods. Lawmakers picked it because it was near the middle of the state.",
+      "levels": {
+        "starter": "Lansing is Michigan's capital. It was once tiny. Woods were all around it!",
+        "early": "Lansing became Michigan's capital in 1847. It was a tiny town in the woods! Lawmakers liked that it was near the middle.",
+        "growing": "In 1847, Lansing was just a tiny settlement in the woods. That year, it became Michigan's capital! Lawmakers picked it because it was near the middle of the state."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every July, Traverse City holds the National Cherry Festival, with parades, cherry pie eating contests, and cherry pit spitting contests.",
+      "levels": {
+        "starter": "Traverse City has a cherry festival! People eat pie and spit pits.",
+        "early": "Every July, Traverse City holds the National Cherry Festival. There are pie eating contests and pit spitting contests!",
+        "growing": "Every July, Traverse City holds the National Cherry Festival. It has parades, cherry pie eating contests, and even cherry pit spitting contests!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Each May, the town of Holland, Michigan celebrates Tulip Time, when millions of tulips bloom and people dance in wooden shoes to honor their Dutch heritage.",
+      "levels": {
+        "starter": "Holland, Michigan has lots of tulips! People dance in wooden shoes.",
+        "early": "Each May, Holland, Michigan celebrates Tulip Time. Millions of tulips bloom! People dance in wooden shoes.",
+        "growing": "Each May, the town of Holland, Michigan celebrates Tulip Time. Millions of tulips bloom, and people dance in wooden shoes to honor their Dutch heritage."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Michigan's Upper Peninsula gets some of the deepest snow in the country. Some towns there get more than 200 inches of snow in a single winter, taller than a house!",
+      "levels": {
+        "starter": "Parts of Michigan get so much snow! It can be taller than a house.",
+        "early": "Michigan's Upper Peninsula gets deep snow. Some towns get more than 200 inches in one winter! That is taller than a house.",
+        "growing": "Michigan's Upper Peninsula gets some of the deepest snow in the country. Some towns there get more than 200 inches of snow in a single winter. That is taller than a house!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Detroit is called the Motor City because so many cars have been built there. Michigan still makes more cars than any other state.",
+      "levels": {
+        "starter": "Detroit is the Motor City. Lots of cars are made there!",
+        "early": "Detroit is called the Motor City. So many cars have been built there! Michigan still makes more cars than any other state.",
+        "growing": "So many cars have been built in Detroit that it is called the Motor City. Even now, Michigan makes more cars than any other state!"
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-civ",
   "facts": [
-    { "topic": "government", "text": "Yamoussoukro is the official capital of Ivory Coast, but most government offices are still in Abidjan, the big city on the coast, so the country has two capitals." },
-    { "topic": "geography", "text": "Yamoussoukro sits in the middle of Ivory Coast, about 150 miles inland from the ocean, where the thick rainforest of the south meets the grasslands of the north." },
-    { "topic": "geography", "text": "In December and January, a dry wind called the Harmattan blows down from the Sahara Desert and fills the skies over Yamoussoukro with a soft dusty haze." },
-    { "topic": "landmarks", "text": "The Basilica of Our Lady of Peace in Yamoussoukro is one of the biggest churches on Earth, with a dome about 500 feet tall, even taller than Saint Peter's in Rome." },
-    { "topic": "landmarks", "text": "The basilica's windows hold about 75,000 square feet of stained glass, one of the largest collections of colored glass windows anywhere in the world." },
-    { "topic": "landmarks", "text": "Yamoussoukro was built with enormous eight-lane avenues lined with thousands of street lamps, so wide and quiet that they can feel like empty runways." },
-    { "topic": "landmarks", "text": "The Hotel President is a tall tower rising over Yamoussoukro with a restaurant on its roof, and from up there you can see the city and the forest spread out below." },
-    { "topic": "animals", "text": "A lake beside the presidential palace in Yamoussoukro is home to dozens of crocodiles that people consider sacred, and keepers feed them every afternoon." },
-    { "topic": "culture", "text": "Yamoussoukro is the home of the Baoule people, who are famous for carving beautiful wooden masks and weaving cloth in colorful strips." },
-    { "topic": "culture", "text": "At Baoule festivals near Yamoussoukro, dancers wear tall painted masks in a dance called Goli, moving to the beat of drums while the crowd sings along." },
-    { "topic": "food", "text": "Kedjenou is a favorite dish from the Yamoussoukro region: chicken and vegetables slow-cooked in a sealed clay pot so all the juices stay inside." },
-    { "topic": "food", "text": "People in Yamoussoukro love attieke, a fluffy side dish made from grated cassava that looks like couscous, served with grilled fish and spicy sauce." },
-    { "topic": "food", "text": "Alloco, sweet plantains fried until golden and served with chili sauce, is a popular snack sold by street vendors in Yamoussoukro." },
-    { "topic": "language", "text": "French is the official language in Yamoussoukro, but many people also speak Baoule, the language of the people who have lived in this region for hundreds of years." },
-    { "topic": "population", "text": "A few hundred thousand people live in Yamoussoukro, which is tiny for a capital, while Abidjan on the coast has millions." },
-    { "topic": "religion", "text": "People in Yamoussoukro follow different faiths. Many are Christian or Muslim, and the city has both an enormous Catholic basilica and a grand mosque." },
-    { "topic": "history", "text": "Yamoussoukro was once a small village, but it was the home village of the country's first president, who decided to make it the capital in 1983." },
-    { "topic": "history", "text": "Leaders from across Africa met in Yamoussoukro and agreed to let airlines fly more freely between African countries, and the deal is still named after the city." },
-    { "topic": "science", "text": "Yamoussoukro is home to a large school for engineers and scientists, so thousands of students come from all over Ivory Coast to study there." },
-    { "topic": "science", "text": "The giant columns of the basilica in Yamoussoukro are hollow, and some of them hide elevators that carry visitors up toward the dome." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Yamoussoukro, and fans there cheer for the national team, nicknamed the Elephants, at a big stadium in the city." },
-    { "topic": "music", "text": "Drums are at the heart of music in Yamoussoukro, and traditional Baoule songs are often sung with dancing at weddings, festivals, and celebrations." },
-    { "topic": "holidays", "text": "On August 7, Ivory Coast's Independence Day, people in Yamoussoukro celebrate with parades, flags of orange, white, and green, and dancing late into the night." },
-    { "topic": "people", "text": "The country's first president was born in Yamoussoukro, and a foundation for peace named after him stands in the city in a huge building of marble." },
-    { "topic": "fun", "text": "Ivory Coast got its name from elephant tusks that were traded along its coast long ago, and the elephant is still the proud symbol of the country and its teams." }
+    {
+      "topic": "government",
+      "text": "Yamoussoukro is the official capital of Ivory Coast, but most government offices are still in Abidjan, the big city on the coast, so the country has two capitals.",
+      "levels": {
+        "starter": "Yamoussoukro is Ivory Coast's official capital! Most offices are in Abidjan.",
+        "early": "Yamoussoukro is the official capital of Ivory Coast. But most government offices are still in Abidjan. So the country has two capitals!",
+        "growing": "Yamoussoukro is the official capital of Ivory Coast. Still, most government offices are in Abidjan, the big city on the coast. That means the country has two capitals."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Yamoussoukro sits in the middle of Ivory Coast, about 150 miles inland from the ocean, where the thick rainforest of the south meets the grasslands of the north.",
+      "levels": {
+        "starter": "Yamoussoukro is far from the ocean. Forest meets grass there!",
+        "early": "Yamoussoukro is in the middle of Ivory Coast. It is about 150 miles from the ocean. Rainforest meets grassland there!",
+        "growing": "Yamoussoukro sits in the middle of Ivory Coast, about 150 miles inland from the ocean. Here, the thick rainforest of the south meets the grasslands of the north."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "In December and January, a dry wind called the Harmattan blows down from the Sahara Desert and fills the skies over Yamoussoukro with a soft dusty haze.",
+      "levels": {
+        "starter": "A dry wind blows to Yamoussoukro! It makes the sky dusty.",
+        "early": "The Harmattan is a dry wind from the Sahara. In December and January, it fills Yamoussoukro's sky with dust.",
+        "growing": "A dry wind called the Harmattan blows from the Sahara Desert in December and January. It covers the sky over Yamoussoukro in a soft, dusty haze."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Basilica of Our Lady of Peace in Yamoussoukro is one of the biggest churches on Earth, with a dome about 500 feet tall, even taller than Saint Peter's in Rome.",
+      "levels": {
+        "starter": "Yamoussoukro has a giant church! Its dome is very tall.",
+        "early": "The Basilica of Our Lady of Peace is in Yamoussoukro. It is one of the biggest churches on Earth!",
+        "growing": "Yamoussoukro's Basilica of Our Lady of Peace is one of the biggest churches on Earth. Its dome is about 500 feet tall, even taller than Saint Peter's in Rome!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The basilica's windows hold about 75,000 square feet of stained glass, one of the largest collections of colored glass windows anywhere in the world.",
+      "levels": {
+        "starter": "The basilica has lots of colored glass! It is in Yamoussoukro.",
+        "early": "The basilica in Yamoussoukro has huge stained glass windows. Few places on Earth have so much colored glass!",
+        "growing": "The basilica in Yamoussoukro has about 75,000 square feet of stained glass windows. It is one of the largest collections of colored glass windows in the world."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Yamoussoukro was built with enormous eight-lane avenues lined with thousands of street lamps, so wide and quiet that they can feel like empty runways.",
+      "levels": {
+        "starter": "Yamoussoukro has very wide roads! They can feel empty. Lots of lamps line them.",
+        "early": "Yamoussoukro was built with huge eight-lane roads. Thousands of street lamps line them! They can feel like empty runways.",
+        "growing": "Huge eight-lane avenues run through Yamoussoukro, lined with thousands of street lamps. They are so wide and quiet that they can feel like empty runways."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Hotel President is a tall tower rising over Yamoussoukro with a restaurant on its roof, and from up there you can see the city and the forest spread out below.",
+      "levels": {
+        "starter": "A tall hotel rises over Yamoussoukro! You can eat on its roof.",
+        "early": "The Hotel President is a tall tower in Yamoussoukro. It has a restaurant on its roof! You can see the forest.",
+        "growing": "The Hotel President is a tall tower rising over Yamoussoukro. It has a restaurant on its roof. From up there, you can see the city and the forest spread out below."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "A lake beside the presidential palace in Yamoussoukro is home to dozens of crocodiles that people consider sacred, and keepers feed them every afternoon.",
+      "levels": {
+        "starter": "Crocodiles live in a lake in Yamoussoukro! Keepers feed them.",
+        "early": "Dozens of crocodiles live in a lake in Yamoussoukro. People consider them sacred. Keepers feed them every afternoon!",
+        "growing": "Dozens of crocodiles live in a lake beside the presidential palace in Yamoussoukro. People think of them as sacred. Every afternoon, keepers feed them."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Yamoussoukro is the home of the Baoule people, who are famous for carving beautiful wooden masks and weaving cloth in colorful strips.",
+      "levels": {
+        "starter": "The Baoule people live in Yamoussoukro! They carve wooden masks.",
+        "early": "Yamoussoukro is home to the Baoule people. They carve beautiful wooden masks. They also weave colorful cloth!",
+        "growing": "Yamoussoukro is the home of the Baoule people. They are famous for carving beautiful wooden masks and weaving cloth in colorful strips."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "At Baoule festivals near Yamoussoukro, dancers wear tall painted masks in a dance called Goli, moving to the beat of drums while the crowd sings along.",
+      "levels": {
+        "starter": "Dancers wear tall masks near Yamoussoukro! Drums play a beat.",
+        "early": "At festivals near Yamoussoukro, dancers wear tall masks. The dance is called Goli! Drums play, and the crowd sings.",
+        "growing": "At Baoule festivals near Yamoussoukro, dancers wear tall painted masks in a dance called Goli. As drums beat, they dance and the crowd sings along."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Kedjenou is a favorite dish from the Yamoussoukro region: chicken and vegetables slow-cooked in a sealed clay pot so all the juices stay inside.",
+      "levels": {
+        "starter": "Kedjenou is chicken in a clay pot! The juices stay inside.",
+        "early": "Kedjenou is a favorite dish near Yamoussoukro. Chicken and vegetables cook slowly in a sealed clay pot. The juices stay inside!",
+        "growing": "Kedjenou is a favorite dish from the Yamoussoukro region. Chicken and vegetables are slow-cooked in a sealed clay pot. That way, all the juices stay inside!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "People in Yamoussoukro love attieke, a fluffy side dish made from grated cassava that looks like couscous, served with grilled fish and spicy sauce.",
+      "levels": {
+        "starter": "People in Yamoussoukro love attieke! It is fluffy like couscous.",
+        "early": "People in Yamoussoukro love attieke. It is made from grated cassava. It comes with grilled fish and spicy sauce!",
+        "growing": "People in Yamoussoukro love attieke, a fluffy side dish made from grated cassava. It looks like couscous and is served with grilled fish and spicy sauce."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Alloco, sweet plantains fried until golden and served with chili sauce, is a popular snack sold by street vendors in Yamoussoukro.",
+      "levels": {
+        "starter": "Alloco is fried plantains! Street sellers in Yamoussoukro sell it.",
+        "early": "Alloco is sweet plantains fried until golden. It comes with chili sauce! Street vendors in Yamoussoukro sell it.",
+        "growing": "Alloco is a popular snack sold by street vendors in Yamoussoukro. Sweet plantains are fried until golden and served with chili sauce."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "French is the official language in Yamoussoukro, but many people also speak Baoule, the language of the people who have lived in this region for hundreds of years.",
+      "levels": {
+        "starter": "People in Yamoussoukro speak French! Many speak Baoule too.",
+        "early": "French is the official language in Yamoussoukro. Many people also speak Baoule. The Baoule people have lived here for hundreds of years.",
+        "growing": "French is the official language in Yamoussoukro, but many people also speak Baoule. The Baoule people have lived in this region for hundreds of years."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "A few hundred thousand people live in Yamoussoukro, which is tiny for a capital, while Abidjan on the coast has millions.",
+      "levels": {
+        "starter": "Yamoussoukro is a small capital! Abidjan is much bigger.",
+        "early": "A few hundred thousand people live in Yamoussoukro. That is tiny for a capital! Abidjan has millions.",
+        "growing": "Only a few hundred thousand people live in Yamoussoukro, which is tiny for a capital. Meanwhile, Abidjan on the coast has millions of people."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "People in Yamoussoukro follow different faiths. Many are Christian or Muslim, and the city has both an enormous Catholic basilica and a grand mosque.",
+      "levels": {
+        "starter": "People in Yamoussoukro have different faiths. It has a big church and mosque!",
+        "early": "People in Yamoussoukro follow different faiths. Many are Christian or Muslim. The city has a huge basilica and a grand mosque!",
+        "growing": "People in Yamoussoukro follow different faiths, and many are Christian or Muslim. There is an enormous Catholic basilica and also a grand mosque."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Yamoussoukro was once a small village, but it was the home village of the country's first president, who decided to make it the capital in 1983.",
+      "levels": {
+        "starter": "Yamoussoukro was once a small village. Then it became the capital!",
+        "early": "Yamoussoukro was once a small village. It was the home of the country's first president. He made it the capital in 1983!",
+        "growing": "Yamoussoukro was once a small village. It was the home village of the country's first president. In 1983, he decided to make it the capital."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Leaders from across Africa met in Yamoussoukro and agreed to let airlines fly more freely between African countries, and the deal is still named after the city.",
+      "levels": {
+        "starter": "African leaders met in Yamoussoukro! They made a deal about planes.",
+        "early": "Leaders from across Africa met in Yamoussoukro. They agreed to let airlines fly more freely! The deal is named after the city.",
+        "growing": "At a meeting in Yamoussoukro, leaders from across Africa made a deal. They agreed to let airlines fly more freely between African countries. The deal is still named after the city."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Yamoussoukro is home to a large school for engineers and scientists, so thousands of students come from all over Ivory Coast to study there.",
+      "levels": {
+        "starter": "Yamoussoukro has a big science school! Students come to study there.",
+        "early": "Yamoussoukro has a large school for engineers and scientists. Thousands of students come to study there!",
+        "growing": "Yamoussoukro is home to a large school for engineers and scientists. Thousands of students from all over Ivory Coast come to study there."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The giant columns of the basilica in Yamoussoukro are hollow, and some of them hide elevators that carry visitors up toward the dome.",
+      "levels": {
+        "starter": "The church has hollow columns! Some hide elevators.",
+        "early": "The basilica in Yamoussoukro has giant columns. They are hollow! Some hide elevators that carry visitors up.",
+        "growing": "The basilica in Yamoussoukro has giant columns that are hollow inside. Some hide elevators, which carry visitors up toward the dome!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Yamoussoukro, and fans there cheer for the national team, nicknamed the Elephants, at a big stadium in the city.",
+      "levels": {
+        "starter": "Yamoussoukro loves soccer! Fans cheer for the Elephants.",
+        "early": "Soccer is the favorite sport in Yamoussoukro. Fans cheer for the national team at a big stadium. Its nickname is the Elephants!",
+        "growing": "Soccer is the favorite sport in Yamoussoukro. At a big stadium in the city, fans cheer for the national team. Its nickname is the Elephants!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Drums are at the heart of music in Yamoussoukro, and traditional Baoule songs are often sung with dancing at weddings, festivals, and celebrations.",
+      "levels": {
+        "starter": "Yamoussoukro loves drums! People sing and dance at weddings.",
+        "early": "Drums are at the heart of music in Yamoussoukro. Baoule songs are often sung with dancing at weddings!",
+        "growing": "Drums are at the heart of music in Yamoussoukro. Traditional Baoule songs are often sung with dancing at weddings, festivals, and celebrations."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On August 7, Ivory Coast's Independence Day, people in Yamoussoukro celebrate with parades, flags of orange, white, and green, and dancing late into the night.",
+      "levels": {
+        "starter": "On Independence Day, people in Yamoussoukro dance! Flags are orange and white and green.",
+        "early": "August 7 is Independence Day in Ivory Coast. People in Yamoussoukro have parades! They dance late into the night.",
+        "growing": "On August 7, Ivory Coast celebrates its Independence Day. In Yamoussoukro, there are parades and orange, white, and green flags. People dance late into the night!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "The country's first president was born in Yamoussoukro, and a foundation for peace named after him stands in the city in a huge building of marble.",
+      "levels": {
+        "starter": "The first president was born in Yamoussoukro! A peace group there has his name.",
+        "early": "The country's first president was born in Yamoussoukro. A peace foundation is named after him. It is in a huge marble building!",
+        "growing": "The country's first president was born in Yamoussoukro. A foundation for peace is named after him. It stands in the city in a huge building of marble."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Ivory Coast got its name from elephant tusks that were traded along its coast long ago, and the elephant is still the proud symbol of the country and its teams.",
+      "levels": {
+        "starter": "Ivory Coast got its name from tusks! Elephants are its proud symbol.",
+        "early": "Ivory Coast is named for elephant tusks. They were traded on its coast long ago! The elephant is still its symbol.",
+        "growing": "Long ago, elephant tusks were traded along its coast. That is how Ivory Coast got its name! The elephant is still the proud symbol of the country and its teams."
+      }
+    }
   ]
 }

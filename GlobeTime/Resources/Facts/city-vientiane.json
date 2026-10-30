@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-lao",
   "facts": [
-    { "topic": "government", "text": "Vientiane is the capital of Laos and its biggest city, where the country's government meets." },
-    { "topic": "geography", "text": "Vientiane sits on a bend of the Mekong River, and right across the water is Thailand, so close that you can see it from the riverbank." },
-    { "topic": "geography", "text": "The Mekong River that flows past Vientiane starts high on the Tibetan Plateau and travels about 2,700 miles through six countries before reaching the sea." },
-    { "topic": "geography", "text": "The Friendship Bridge near Vientiane was the first bridge ever built across the Mekong between Laos and Thailand, and it opened in 1994." },
-    { "topic": "landmarks", "text": "Pha That Luang is a golden stupa about 150 feet tall. It is the most important monument in Laos, and a picture of it appears on the country's seal." },
-    { "topic": "landmarks", "text": "Patuxai, which means Victory Gate, is a big stone arch in the middle of Vientiane that looks a bit like the Arc de Triomphe in Paris, but with Lao carvings." },
-    { "topic": "landmarks", "text": "Wat Si Saket is the oldest temple still standing in Vientiane, built in 1818, and its walls hold thousands of little niches with more than 6,000 Buddha statues." },
-    { "topic": "landmarks", "text": "The Buddha Park near Vientiane is a field filled with about 200 concrete statues, including a giant reclining Buddha and a pumpkin-shaped tower you can climb." },
-    { "topic": "religion", "text": "Most people in Vientiane are Buddhist. Every morning at dawn, monks in orange robes walk the streets with bowls, and families kneel to offer them sticky rice." },
-    { "topic": "culture", "text": "In Vientiane, people greet each other with a nop, pressing their palms together and bowing their head a little." },
-    { "topic": "culture", "text": "At special times, families in Vientiane hold a baci ceremony, tying white cotton strings around a person's wrists to wish them good luck and good health." },
-    { "topic": "food", "text": "Sticky rice is the heart of every meal in Vientiane. People roll it into little balls with their fingers and use it to scoop up other foods." },
-    { "topic": "food", "text": "A favorite dish in Vientiane is laap, a salad of chopped meat mixed with lime, mint, and toasted rice powder, eaten with sticky rice." },
-    { "topic": "food", "text": "Because Laos was once ruled by France, bakeries in Vientiane sell crusty baguettes, and people fill them with meat, pickles, and herbs for a tasty sandwich." },
-    { "topic": "language", "text": "People in Vientiane speak Lao, which has its own curly alphabet. In Lao the city is called Viang Chan, and Vientiane is how the French wrote it." },
-    { "topic": "population", "text": "About one million people live in Vientiane and the area around it, which makes it one of the quietest and calmest capital cities in all of Asia." },
-    { "topic": "history", "text": "Vientiane became the capital of the Lao kingdom of Lan Xang in 1563, when King Setthathirath moved his court there from Luang Prabang." },
-    { "topic": "history", "text": "The famous Emerald Buddha that sits in Bangkok was kept in Vientiane for more than 200 years in a temple called Haw Phra Kaew, which is now a museum." },
-    { "topic": "history", "text": "The old kingdom that Vientiane ruled was called Lan Xang, which means Land of a Million Elephants, and elephants are still a beloved symbol of Laos." },
-    { "topic": "animals", "text": "The Mekong River beside Vientiane is home to the Mekong giant catfish, one of the biggest freshwater fish on Earth, which can grow longer than a tall man." },
-    { "topic": "holidays", "text": "Every November at the full moon, Vientiane celebrates Boun That Luang, when crowds walk around the golden stupa carrying candles and flowers." },
-    { "topic": "holidays", "text": "During Lao New Year in April, called Pi Mai, people in Vientiane splash water on each other to wash away bad luck, and everyone ends up soaked and laughing." },
-    { "topic": "sports", "text": "Each fall, long wooden boats with dozens of paddlers race on the Mekong River in Vientiane during the boat racing festival, while crowds cheer from the banks." },
-    { "topic": "music", "text": "The khaen, a mouth organ made of bamboo pipes, is the national instrument of Laos, and its humming sound fills festivals in Vientiane." },
-    { "topic": "fun", "text": "Every evening, a night market with red tents pops up along the river in Vientiane, and nearby, crowds of people do exercise dances to loud music as the sun sets." }
+    {
+      "topic": "government",
+      "text": "Vientiane is the capital of Laos and its biggest city, where the country's government meets.",
+      "levels": {
+        "starter": "Vientiane is the capital of Laos! It is the biggest city there.",
+        "early": "Vientiane is the capital of Laos. It is the biggest city in the country!",
+        "growing": "Vientiane is the capital of Laos and its biggest city. The country's government meets there."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Vientiane sits on a bend of the Mekong River, and right across the water is Thailand, so close that you can see it from the riverbank.",
+      "levels": {
+        "starter": "Vientiane is on a big river. Thailand is just across it!",
+        "early": "Vientiane sits on a bend of the Mekong River. You can see Thailand across the water!",
+        "growing": "Vientiane sits on a bend of the Mekong River. Thailand is right across the water, so close you can see it from the riverbank!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Mekong River that flows past Vientiane starts high on the Tibetan Plateau and travels about 2,700 miles through six countries before reaching the sea.",
+      "levels": {
+        "starter": "The Mekong River is very long! It goes through six countries.",
+        "early": "The Mekong River flows past Vientiane. It travels about 2,700 miles through six countries!",
+        "growing": "The Mekong River that flows past Vientiane starts high on the Tibetan Plateau. It travels about 2,700 miles through six countries before reaching the sea."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Friendship Bridge near Vientiane was the first bridge ever built across the Mekong between Laos and Thailand, and it opened in 1994.",
+      "levels": {
+        "starter": "The Friendship Bridge links Laos and Thailand! It was the first one.",
+        "early": "The Friendship Bridge is near Vientiane. It was the first Mekong bridge between Laos and Thailand!",
+        "growing": "The Friendship Bridge near Vientiane opened in 1994. It was the first bridge ever built across the Mekong between Laos and Thailand!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Pha That Luang is a golden stupa about 150 feet tall. It is the most important monument in Laos, and a picture of it appears on the country's seal.",
+      "levels": {
+        "starter": "Pha That Luang is tall and gold! It is on the seal of Laos.",
+        "early": "Pha That Luang is about 150 feet tall! This golden stupa is the most important monument in Laos.",
+        "growing": "Pha That Luang is a golden stupa about 150 feet tall. It is the most important monument in Laos. A picture of it appears on the country's seal!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Patuxai, which means Victory Gate, is a big stone arch in the middle of Vientiane that looks a bit like the Arc de Triomphe in Paris, but with Lao carvings.",
+      "levels": {
+        "starter": "Patuxai is a big arch in Vientiane. It means Victory Gate!",
+        "early": "Patuxai is a big stone arch in Vientiane. It looks a bit like an arch in Paris!",
+        "growing": "Patuxai, which means Victory Gate, is a big stone arch in the middle of Vientiane. It looks a bit like the Arc de Triomphe in Paris, but with Lao carvings."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Wat Si Saket is the oldest temple still standing in Vientiane, built in 1818, and its walls hold thousands of little niches with more than 6,000 Buddha statues.",
+      "levels": {
+        "starter": "Wat Si Saket is Vientiane's oldest temple. It has lots of little Buddha statues!",
+        "early": "Wat Si Saket is Vientiane's oldest standing temple. It holds more than 6,000 Buddha statues!",
+        "growing": "Wat Si Saket, built in 1818, is the oldest temple still standing in Vientiane. Its walls hold thousands of little niches with more than 6,000 Buddha statues!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Buddha Park near Vientiane is a field filled with about 200 concrete statues, including a giant reclining Buddha and a pumpkin-shaped tower you can climb.",
+      "levels": {
+        "starter": "Buddha Park has lots of statues! You can climb a pumpkin tower.",
+        "early": "The Buddha Park near Vientiane has about 200 statues. You can climb a tower shaped like a pumpkin!",
+        "growing": "The Buddha Park near Vientiane is a field filled with about 200 concrete statues. There is a giant reclining Buddha and a pumpkin-shaped tower you can climb!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Vientiane are Buddhist. Every morning at dawn, monks in orange robes walk the streets with bowls, and families kneel to offer them sticky rice.",
+      "levels": {
+        "starter": "In Vientiane, monks walk at dawn. Families give them sticky rice!",
+        "early": "Most people in Vientiane are Buddhist. Every morning, monks in orange robes walk the streets. Families give them sticky rice!",
+        "growing": "Most people in Vientiane are Buddhist. Every morning at dawn, monks in orange robes walk the streets with bowls. Families kneel to offer them sticky rice."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Vientiane, people greet each other with a nop, pressing their palms together and bowing their head a little.",
+      "levels": {
+        "starter": "In Vientiane, people greet with a nop. They put their palms together and bow!",
+        "early": "In Vientiane, people greet each other with a nop. They press their palms together and bow a little!",
+        "growing": "People in Vientiane greet each other with a nop. They press their palms together and bow their head a little."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "At special times, families in Vientiane hold a baci ceremony, tying white cotton strings around a person's wrists to wish them good luck and good health.",
+      "levels": {
+        "starter": "Families tie white strings on wrists! It is for good luck.",
+        "early": "At a baci, families tie white strings around someone's wrists. It wishes them good luck and good health!",
+        "growing": "At special times, families in Vientiane hold a baci ceremony. They tie white cotton strings around a person's wrists for good luck and good health."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Sticky rice is the heart of every meal in Vientiane. People roll it into little balls with their fingers and use it to scoop up other foods.",
+      "levels": {
+        "starter": "People in Vientiane eat sticky rice! They roll it into balls.",
+        "early": "Sticky rice is part of every meal in Vientiane. People roll it into balls to scoop up food!",
+        "growing": "Sticky rice is the heart of every meal in Vientiane. People roll it into little balls with their fingers. They use the balls to scoop up other foods!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite dish in Vientiane is laap, a salad of chopped meat mixed with lime, mint, and toasted rice powder, eaten with sticky rice.",
+      "levels": {
+        "starter": "Vientiane loves laap. It is meat with lime and mint!",
+        "early": "Laap is a favorite dish in Vientiane. It is chopped meat with lime, mint, and rice powder!",
+        "growing": "A favorite dish in Vientiane is laap, a salad of chopped meat. It is mixed with lime, mint, and toasted rice powder. People eat it with sticky rice!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Because Laos was once ruled by France, bakeries in Vientiane sell crusty baguettes, and people fill them with meat, pickles, and herbs for a tasty sandwich.",
+      "levels": {
+        "starter": "Bakers in Vientiane make French bread! People fill it with meat.",
+        "early": "France once ruled Laos. So bakeries in Vientiane sell crusty baguettes! People fill them with meat and pickles.",
+        "growing": "Because France once ruled Laos, bakeries in Vientiane sell crusty baguettes. People fill them with meat, pickles, and herbs for a tasty sandwich."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Vientiane speak Lao, which has its own curly alphabet. In Lao the city is called Viang Chan, and Vientiane is how the French wrote it.",
+      "levels": {
+        "starter": "People in Vientiane speak Lao. Its letters are curly!",
+        "early": "People in Vientiane speak Lao, which has curly letters. In Lao, the city is called Viang Chan!",
+        "growing": "People in Vientiane speak Lao, which has its own curly alphabet. In Lao, the city is called Viang Chan. Vientiane is how the French wrote it."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About one million people live in Vientiane and the area around it, and it is known as one of the quietest and calmest capital cities in all of Asia.",
+      "levels": {
+        "starter": "Vientiane is a calm, quiet capital! Lots of people live there.",
+        "early": "About one million people live in and around Vientiane. It is one of Asia's calmest capitals!",
+        "growing": "About one million people live in Vientiane and the area around it. It is one of the quietest and calmest capital cities in all of Asia."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Vientiane became the capital of the Lao kingdom of Lan Xang in 1563, when King Setthathirath moved his court there from Luang Prabang.",
+      "levels": {
+        "starter": "Long ago, a king moved to Vientiane. It became his capital!",
+        "early": "In 1563, Vientiane became the capital of Lan Xang. King Setthathirath moved his court there!",
+        "growing": "Vientiane became the capital of the Lao kingdom of Lan Xang in 1563. That year, King Setthathirath moved his court there from Luang Prabang."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The famous Emerald Buddha that sits in Bangkok was kept in Vientiane for more than 200 years in a temple called Haw Phra Kaew, which is now a museum.",
+      "levels": {
+        "starter": "The Emerald Buddha was once in Vientiane! Now it is in Bangkok.",
+        "early": "The Emerald Buddha is now in Bangkok. For over 200 years, it was kept in Vientiane!",
+        "growing": "The famous Emerald Buddha now sits in Bangkok. It was once kept in Vientiane's Haw Phra Kaew temple for over 200 years. That temple is now a museum."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The old kingdom that Vientiane ruled was called Lan Xang, which means Land of a Million Elephants, and elephants are still a beloved symbol of Laos.",
+      "levels": {
+        "starter": "Lan Xang means a million elephants! Laos still loves them.",
+        "early": "Vientiane once ruled Lan Xang. That means Land of a Million Elephants! Elephants are still loved in Laos.",
+        "growing": "The old kingdom that Vientiane ruled was called Lan Xang. That means Land of a Million Elephants. Elephants are still a beloved symbol of Laos."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Mekong River beside Vientiane is home to the Mekong giant catfish, one of the biggest freshwater fish on Earth, which can grow longer than a tall man.",
+      "levels": {
+        "starter": "A giant catfish lives in the Mekong! It can grow longer than a man.",
+        "early": "The Mekong giant catfish lives by Vientiane. It is one of the biggest freshwater fish on Earth!",
+        "growing": "The Mekong River beside Vientiane is home to the Mekong giant catfish. It is one of the biggest freshwater fish on Earth. It can grow longer than a tall man!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every November at the full moon, Vientiane celebrates Boun That Luang, when crowds walk around the golden stupa carrying candles and flowers.",
+      "levels": {
+        "starter": "In Vientiane, crowds circle a golden stupa! They carry candles and flowers.",
+        "early": "Every November, Vientiane celebrates Boun That Luang. Crowds walk around the golden stupa with candles!",
+        "growing": "Every November at the full moon, Vientiane celebrates Boun That Luang. Crowds walk around the golden stupa carrying candles and flowers."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "During Lao New Year in April, called Pi Mai, people in Vientiane splash water on each other to wash away bad luck, and everyone ends up soaked and laughing.",
+      "levels": {
+        "starter": "In April, people in Vientiane splash water! Everyone gets wet.",
+        "early": "Lao New Year in April is called Pi Mai. People in Vientiane splash water on each other! It washes away bad luck.",
+        "growing": "Lao New Year in April is called Pi Mai. People in Vientiane splash water on each other to wash away bad luck. Everyone ends up soaked and laughing!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Each fall, long wooden boats with dozens of paddlers race on the Mekong River in Vientiane during the boat racing festival, while crowds cheer from the banks.",
+      "levels": {
+        "starter": "Long boats race in Vientiane each fall! Crowds cheer from the banks.",
+        "early": "Each fall, long boats race on the Mekong in Vientiane. Each boat has dozens of paddlers!",
+        "growing": "Each fall, Vientiane holds a boat racing festival on the Mekong River. Long wooden boats with dozens of paddlers race while crowds cheer from the banks!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The khaen, a mouth organ made of bamboo pipes, is the national instrument of Laos, and its humming sound fills festivals in Vientiane.",
+      "levels": {
+        "starter": "The khaen is made of bamboo pipes. It hums at festivals in Vientiane!",
+        "early": "The khaen is the national instrument of Laos. It is made of bamboo pipes. Its hum fills festivals in Vientiane!",
+        "growing": "The khaen, a mouth organ made of bamboo pipes, is the national instrument of Laos. Its humming sound fills festivals in Vientiane."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Every evening, a night market with red tents pops up along the river in Vientiane, and nearby, crowds of people do exercise dances to loud music as the sun sets.",
+      "levels": {
+        "starter": "A night market pops up in Vientiane! People dance to loud music.",
+        "early": "In Vientiane, a night market pops up every evening! Nearby, crowds do exercise dances to loud music.",
+        "growing": "Every evening, a night market with red tents pops up along the river in Vientiane. Nearby, crowds do exercise dances to loud music while the sun sets!"
+      }
+    }
   ]
 }

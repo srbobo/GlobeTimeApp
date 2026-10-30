@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-north-america",
   "facts": [
-    { "topic": "geography", "text": "Cuba is the largest island in the Caribbean Sea. It is long and thin, shaped a little like a crocodile, and lies only about 90 miles south of Florida." },
-    { "topic": "geography", "text": "Cuba is really one big island plus more than a thousand smaller islands and keys, with white sand beaches and coral reefs all around them." },
-    { "topic": "language", "text": "People in Cuba speak Spanish. The island was ruled by Spain for about 400 years, which is why Spanish became the language there." },
-    { "topic": "food", "text": "A favorite Cuban meal is rice and black beans with roast pork and fried plantains, which are like big cooking bananas." },
-    { "topic": "food", "text": "The Cuban sandwich is made with ham, roast pork, cheese, and pickles pressed inside crusty bread until it is hot and crispy." },
-    { "topic": "food", "text": "Sugar cane grows tall in Cuba's fields, and for hundreds of years Cuba was one of the biggest sugar growers in the whole world." },
-    { "topic": "culture", "text": "Old American cars from the 1950s still roll down Cuba's streets, painted bright pink, turquoise, and yellow, and kept running by clever mechanics." },
-    { "topic": "culture", "text": "Dancing is a huge part of life in Cuba. Dances like the rumba, the mambo, and the cha-cha-cha all began in Cuba and spread around the world." },
-    { "topic": "music", "text": "Cuban music mixes Spanish guitars with African drums. Conga drums, bongos, and claves, which are two wooden sticks tapped together, keep the beat." },
-    { "topic": "religion", "text": "Many Cubans are Roman Catholic. Others follow Santeria, a religion that blends African traditions with Catholic saints, and some families enjoy both." },
-    { "topic": "population", "text": "About 11 million people live in Cuba. More than 2 million of them live in and around the capital city, Havana." },
-    { "topic": "landmarks", "text": "Old Havana has narrow cobblestone streets, colorful buildings, and a grand Capitol building with a dome you can see from far away." },
-    { "topic": "landmarks", "text": "The Malecon is a long seawall in Havana where families stroll, fish, and watch the waves crash. It runs for about 5 miles along the ocean." },
-    { "topic": "landmarks", "text": "Vinales Valley in western Cuba has strange round-topped hills called mogotes that rise straight up from the farm fields like giant green haystacks." },
-    { "topic": "history", "text": "Christopher Columbus landed on Cuba in 1492 and wrote that it was the most beautiful land that human eyes had ever seen." },
-    { "topic": "history", "text": "Havana was founded by Spanish settlers more than 500 years ago, and its old stone forts were built to protect ships full of treasure." },
-    { "topic": "animals", "text": "The bee hummingbird, the smallest bird in the whole world, lives only in Cuba. It is about the size of a bumblebee and weighs less than a penny." },
-    { "topic": "animals", "text": "Cuba is home to the Cuban crocodile, which can leap right out of the water, and to tiny tree frogs smaller than your fingernail." },
-    { "topic": "animals", "text": "Pink flamingos gather by the thousands in Cuba's shallow lagoons, and the Cuban trogon, the national bird, has red, white, and blue feathers like the flag." },
-    { "topic": "sports", "text": "Baseball is Cuba's favorite sport. Kids play it everywhere, sometimes using a broomstick for a bat and a bottle cap for a ball." },
-    { "topic": "sports", "text": "Cuba is famous for its boxers and track and field athletes, who have won many Olympic medals for such a small country." },
-    { "topic": "science", "text": "Cuba has a huge cave system called the Great Cavern of Santo Tomas, with more than 28 miles of tunnels winding under the hills." },
-    { "topic": "holidays", "text": "Every July, a giant carnival fills the streets of Santiago de Cuba with drums, dancers in feathered costumes, and floats covered in lights." },
-    { "topic": "people", "text": "Ernest Hemingway, a famous American writer, lived in Cuba for about 20 years and wrote some of his best-known books there." },
-    { "topic": "fun", "text": "Dominoes is a favorite game in Cuba. On warm evenings, people set up tables right on the sidewalk and play for hours, slapping down the tiles with a loud clack." }
+    {
+      "topic": "geography",
+      "text": "Cuba is the largest island in the Caribbean Sea. It is long and thin, shaped a little like a crocodile, and lies only about 90 miles south of Florida.",
+      "levels": {
+        "starter": "Cuba is a long, thin island. It looks a bit like a crocodile!",
+        "early": "Cuba is the largest island in the Caribbean Sea. It is shaped a little like a crocodile!",
+        "growing": "Cuba is the largest island in the Caribbean Sea. It is long and thin, shaped a little like a crocodile. It lies only about 90 miles south of Florida!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Cuba is really one big island plus more than a thousand smaller islands and keys, with white sand beaches and coral reefs all around them.",
+      "levels": {
+        "starter": "Cuba has lots of small islands too. They have white sand!",
+        "early": "Cuba is one big island and over 1,000 small ones! There are white sand beaches and coral reefs.",
+        "growing": "Cuba is really one big island plus more than a thousand smaller islands and keys. White sand beaches and coral reefs are all around them!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Cuba speak Spanish. The island was ruled by Spain for about 400 years, which is why Spanish became the language there.",
+      "levels": {
+        "starter": "People in Cuba speak Spanish. Spain ruled Cuba long ago.",
+        "early": "People in Cuba speak Spanish. Spain ruled the island for about 400 years!",
+        "growing": "People in Cuba speak Spanish. Spain ruled the island for about 400 years. That is why Spanish became the language there."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite Cuban meal is rice and black beans with roast pork and fried plantains, which are like big cooking bananas.",
+      "levels": {
+        "starter": "A Cuban meal has rice and beans. It has pork too!",
+        "early": "A favorite Cuban meal is rice, beans, and roast pork. Fried plantains, like big bananas, come with it!",
+        "growing": "A favorite Cuban meal is rice and black beans with roast pork. It comes with fried plantains, which are like big cooking bananas."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The Cuban sandwich is made with ham, roast pork, cheese, and pickles pressed inside crusty bread until it is hot and crispy.",
+      "levels": {
+        "starter": "The Cuban sandwich has ham and cheese. It is hot and crispy!",
+        "early": "The Cuban sandwich has ham, pork, cheese, and pickles. It is pressed until hot and crispy!",
+        "growing": "The Cuban sandwich has ham, roast pork, cheese, and pickles inside crusty bread. It is pressed until it is hot and crispy!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Sugar cane grows tall in Cuba's fields, and for hundreds of years Cuba was one of the biggest sugar growers in the whole world.",
+      "levels": {
+        "starter": "Sugar cane grows tall in Cuba. Cuba grew lots of sugar!",
+        "early": "Sugar cane grows tall in Cuba's fields. For hundreds of years, Cuba grew lots of sugar!",
+        "growing": "Sugar cane grows tall in Cuba's fields. For hundreds of years, Cuba was one of the biggest sugar growers in the world."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Old American cars from the 1950s still roll down Cuba's streets, painted bright pink, turquoise, and yellow, and kept running by clever mechanics.",
+      "levels": {
+        "starter": "Old cars still drive in Cuba. Some are bright pink!",
+        "early": "Old American cars from the 1950s still drive in Cuba. They are painted bright pink and yellow!",
+        "growing": "Old American cars from the 1950s still roll down Cuba's streets. They are painted bright pink, turquoise, and yellow. Clever mechanics keep them running!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Dancing is a huge part of life in Cuba. Dances like the rumba, the mambo, and the cha-cha-cha all began in Cuba and spread around the world.",
+      "levels": {
+        "starter": "Cubans love to dance! The mambo began there.",
+        "early": "Dancing is a huge part of life in Cuba. The rumba and mambo began there!",
+        "growing": "Dancing is a huge part of life in Cuba. The rumba, the mambo, and the cha-cha-cha all began in Cuba. Then they spread around the world!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Cuban music mixes Spanish guitars with African drums. Conga drums, bongos, and claves, which are two wooden sticks tapped together, keep the beat.",
+      "levels": {
+        "starter": "Cuban music has guitars and drums. Bongos keep the beat!",
+        "early": "Cuban music mixes Spanish guitars with African drums. Conga drums and bongos keep the beat!",
+        "growing": "Cuban music mixes Spanish guitars with African drums. Conga drums, bongos, and claves keep the beat. Claves are two wooden sticks tapped together!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many Cubans are Roman Catholic. Others follow Santeria, a religion that blends African traditions with Catholic saints, and some families enjoy both.",
+      "levels": {
+        "starter": "Many people in Cuba are Catholic. Some follow Santeria.",
+        "early": "Many Cubans are Roman Catholic. Others follow Santeria. Some families enjoy both!",
+        "growing": "Many Cubans are Roman Catholic. Others follow Santeria, a religion that mixes African traditions with Catholic saints. Some families enjoy both!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 11 million people live in Cuba. More than 2 million of them live in and around the capital city, Havana.",
+      "levels": {
+        "starter": "Lots of people live in Cuba. Many live in Havana!",
+        "early": "About 11 million people live in Cuba. Many live near Havana, the capital!",
+        "growing": "About 11 million people live in Cuba. More than 2 million of them live in and around Havana, the capital city."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Old Havana has narrow cobblestone streets, colorful buildings, and a grand Capitol building with a dome you can see from far away.",
+      "levels": {
+        "starter": "Old Havana has bright buildings. The streets are made of stone!",
+        "early": "Old Havana has narrow stone streets and colorful buildings. A grand Capitol has a big dome!",
+        "growing": "Old Havana has narrow cobblestone streets and colorful buildings. Its grand Capitol building has a dome you can see from far away!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Malecon is a long seawall in Havana where families stroll, fish, and watch the waves crash. It runs for about 5 miles along the ocean.",
+      "levels": {
+        "starter": "Havana has a long sea wall. Families fish and walk there!",
+        "early": "The Malecon is a long seawall in Havana. Families walk, fish, and watch the waves!",
+        "growing": "The Malecon is a seawall in Havana. It runs for about 5 miles along the ocean. Families stroll, fish, and watch the waves crash!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Vinales Valley in western Cuba has strange round-topped hills called mogotes that rise straight up from the farm fields like giant green haystacks.",
+      "levels": {
+        "starter": "Vinales Valley has odd round hills. They look like big haystacks!",
+        "early": "Vinales Valley in Cuba has round-topped hills called mogotes. They look like giant green haystacks!",
+        "growing": "Vinales Valley in western Cuba has strange round-topped hills called mogotes. They rise straight up from the farm fields like giant green haystacks!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Christopher Columbus landed on Cuba in 1492 and wrote that it was the most beautiful land that human eyes had ever seen.",
+      "levels": {
+        "starter": "Columbus came to Cuba long ago. He said it was so pretty!",
+        "early": "Christopher Columbus landed on Cuba in 1492. He wrote that it was very beautiful!",
+        "growing": "Christopher Columbus landed on Cuba in 1492. He wrote that it was the most beautiful land human eyes had ever seen!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Havana was founded by Spanish settlers more than 500 years ago, and its old stone forts were built to protect ships full of treasure.",
+      "levels": {
+        "starter": "Havana is very old! Stone forts guarded its treasure ships.",
+        "early": "Spanish settlers founded Havana more than 500 years ago. Its stone forts protected treasure ships!",
+        "growing": "Havana was founded by Spanish settlers more than 500 years ago. Its old stone forts were built to protect ships full of treasure!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The bee hummingbird, the smallest bird in the whole world, lives only in Cuba. It is about the size of a bumblebee and weighs less than a penny.",
+      "levels": {
+        "starter": "The world's smallest bird lives in Cuba! It is as small as a bee.",
+        "early": "The bee hummingbird is the smallest bird in the world. It lives only in Cuba!",
+        "growing": "The bee hummingbird, the smallest bird in the whole world, lives only in Cuba. It is about the size of a bumblebee and weighs less than a penny!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Cuba is home to the Cuban crocodile, which can leap right out of the water, and to tiny tree frogs smaller than your fingernail.",
+      "levels": {
+        "starter": "Cuba has a crocodile that can leap! It has tiny frogs too.",
+        "early": "The Cuban crocodile can leap right out of the water! Cuba also has tiny tree frogs.",
+        "growing": "Cuba is home to the Cuban crocodile, which can leap right out of the water. It also has tiny tree frogs smaller than your fingernail!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Pink flamingos gather by the thousands in Cuba's shallow lagoons, and the Cuban trogon, the national bird, has red, white, and blue feathers like the flag.",
+      "levels": {
+        "starter": "Lots of pink flamingos gather in Cuba!",
+        "early": "Thousands of pink flamingos gather in Cuba. The national bird has red, white, and blue feathers!",
+        "growing": "Pink flamingos gather by the thousands in Cuba's shallow lagoons. The Cuban trogon, the national bird, has red, white, and blue feathers like the flag!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Baseball is Cuba's favorite sport. Kids play it everywhere, sometimes using a broomstick for a bat and a bottle cap for a ball.",
+      "levels": {
+        "starter": "Kids in Cuba love baseball! Some use a broom for a bat.",
+        "early": "Baseball is Cuba's favorite sport. Kids sometimes use a bottle cap for a ball!",
+        "growing": "Baseball is Cuba's favorite sport, and kids play it everywhere. Sometimes they use a broomstick for a bat and a bottle cap for a ball!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Cuba is famous for its boxers and track and field athletes, who have won many Olympic medals for such a small country.",
+      "levels": {
+        "starter": "Cuba is a small country. It has won lots of Olympic medals!",
+        "early": "Cuba is famous for its boxers and athletes. They have won many Olympic medals!",
+        "growing": "Cuba is famous for its boxers and its track and field athletes. They have won many Olympic medals for such a small country!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Cuba has a huge cave system called the Great Cavern of Santo Tomas, with more than 28 miles of tunnels winding under the hills.",
+      "levels": {
+        "starter": "Cuba has a huge cave! Its tunnels go on and on.",
+        "early": "Cuba has a huge cave system. It has more than 28 miles of tunnels!",
+        "growing": "Cuba has a huge cave system called the Great Cavern of Santo Tomas. More than 28 miles of tunnels wind under the hills!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every July, a giant carnival fills the streets of Santiago de Cuba with drums, dancers in feathered costumes, and floats covered in lights.",
+      "levels": {
+        "starter": "Santiago de Cuba has a big carnival! It comes every July.",
+        "early": "Every July, Santiago de Cuba has a giant carnival. Dancers wear feathers, and floats glow with lights!",
+        "growing": "Every July, a giant carnival fills the streets of Santiago de Cuba. There are drums, dancers in feathered costumes, and floats covered in lights!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Ernest Hemingway, a famous American writer, lived in Cuba for about 20 years and wrote some of his best-known books there.",
+      "levels": {
+        "starter": "A famous writer lived in Cuba. He wrote books there!",
+        "early": "Ernest Hemingway was a famous American writer. He lived in Cuba for about 20 years!",
+        "growing": "Ernest Hemingway, a famous American writer, lived in Cuba for about 20 years. He wrote some of his best-known books there."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Dominoes is a favorite game in Cuba. On warm evenings, people set up tables right on the sidewalk and play for hours, slapping down the tiles with a loud clack.",
+      "levels": {
+        "starter": "Dominoes is a big game in Cuba. People play on warm nights!",
+        "early": "Dominoes is a favorite game in Cuba. People play at tables on the sidewalk!",
+        "growing": "Dominoes is a favorite game in Cuba. On warm evenings, people play for hours at tables on the sidewalk. They slap down the tiles with a loud clack!"
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-can",
   "facts": [
-    { "topic": "geography", "text": "Vancouver sits on the Pacific coast of western Canada, squeezed between the ocean and snowy mountains, so people can ski in the morning and sail in the afternoon." },
-    { "topic": "geography", "text": "The city is on the mainland of British Columbia, across the water from Vancouver Island, and the wide Fraser River flows into the sea just south of it." },
-    { "topic": "geography", "text": "On clear days, people in Vancouver can see Mount Baker, a snow-capped volcano in the United States, floating like a white triangle on the horizon." },
-    { "topic": "landmarks", "text": "Stanley Park is a huge forest park right next to downtown Vancouver, bigger than New York's Central Park, with a seawall path that loops all the way around it." },
-    { "topic": "landmarks", "text": "The Capilano Suspension Bridge near Vancouver stretches about 450 feet across a river canyon, 230 feet above the water, and it wobbles a little as you walk." },
-    { "topic": "landmarks", "text": "Canada Place on the waterfront has a roof made of five giant white sails, so the building looks like a ship about to set off across the harbor." },
-    { "topic": "landmarks", "text": "The Lions Gate Bridge is a long green suspension bridge over the harbor, and two big stone lions sit at its entrance to guard it." },
-    { "topic": "culture", "text": "Tall totem poles carved by First Nations artists stand in Stanley Park, and they are among the most visited sights in all of British Columbia." },
-    { "topic": "culture", "text": "Vancouver is nicknamed Hollywood North because so many movies and TV shows are filmed on its streets, often pretending to be other cities." },
-    { "topic": "food", "text": "Vancouver is famous for fresh Pacific salmon, and sushi shops are everywhere. Some say the California roll, with crab and avocado, was invented by a Vancouver chef." },
-    { "topic": "food", "text": "Japadog is a Vancouver favorite: hot dogs topped with Japanese flavors like seaweed, teriyaki sauce, and crunchy noodles, sold from street carts." },
-    { "topic": "food", "text": "Granville Island Public Market is a big indoor market where you can taste fresh berries, cheese, warm bread, and seafood just steps from the water." },
-    { "topic": "language", "text": "Most people in Vancouver speak English, but you also hear lots of Cantonese, Mandarin, and Punjabi, because many families there have roots in Asia." },
-    { "topic": "population", "text": "More than 600,000 people live in the city of Vancouver itself, and about 2.5 million live in the whole area around it, Canada's third biggest city region." },
-    { "topic": "religion", "text": "People in Vancouver follow many faiths. Christian churches, Buddhist temples, Sikh gurdwaras, Hindu temples, and mosques all stand in the city." },
-    { "topic": "history", "text": "Vancouver is named after Captain George Vancouver, a British explorer who sailed into the harbor and mapped this coast in the 1790s." },
-    { "topic": "history", "text": "Long before the city, this land was home to Coast Salish peoples, including the Musqueam, Squamish, and Tsleil-Waututh nations, who still live there." },
-    { "topic": "history", "text": "The city grew around a sawmill in the 1860s and officially became Vancouver in 1886, the same year a great fire swept through and the town was rebuilt." },
-    { "topic": "animals", "text": "Harbor seals and river otters swim in the waters around Vancouver, orcas sometimes visit the bay, and bald eagles nest in the tall trees of Stanley Park." },
-    { "topic": "animals", "text": "The Vancouver Aquarium in Stanley Park is one of the biggest aquariums in Canada, home to sea otters, sea lions, and glowing jellyfish." },
-    { "topic": "sports", "text": "Vancouver hosted the Winter Olympics in 2010. Skiers raced on nearby mountains while skaters and hockey players competed in the city." },
-    { "topic": "science", "text": "Vancouver's SkyTrain has no drivers at all. The trains glide along tracks high above the streets, steered entirely by computers." },
-    { "topic": "people", "text": "Actor Ryan Reynolds, who plays funny heroes in movies, was born and raised in Vancouver, and so was comedy actor Seth Rogen." },
-    { "topic": "holidays", "text": "Every summer, Vancouver holds the Celebration of Light, a fireworks contest over English Bay where teams from different countries light up the sky." },
-    { "topic": "fun", "text": "In Vancouver's old Gastown neighborhood, a steam-powered clock whistles a tune and puffs out clouds of steam every fifteen minutes." }
+    {
+      "topic": "geography",
+      "text": "Vancouver sits on the Pacific coast of western Canada, squeezed between the ocean and snowy mountains, so people can ski in the morning and sail in the afternoon.",
+      "levels": {
+        "starter": "Vancouver is by the sea and mountains. Ski, then sail the same day!",
+        "early": "Vancouver sits between the Pacific Ocean and snowy mountains. People can ski in the morning. Then they sail in the afternoon!",
+        "growing": "Vancouver is on the Pacific coast of western Canada. It is squeezed between the ocean and snowy mountains. People can ski in the morning and sail in the afternoon!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The city is on the mainland of British Columbia, across the water from Vancouver Island, and the wide Fraser River flows into the sea just south of it.",
+      "levels": {
+        "starter": "Vancouver Island is across the water. The Fraser River meets the sea nearby!",
+        "early": "Vancouver is on the mainland of British Columbia. Vancouver Island is across the water! The Fraser River meets the sea nearby.",
+        "growing": "Vancouver is on the mainland of British Columbia. Across the water is Vancouver Island. Just south of the city, the wide Fraser River flows into the sea."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "On clear days, people in Vancouver can see Mount Baker, a snow-capped volcano in the United States, floating like a white triangle on the horizon.",
+      "levels": {
+        "starter": "Mount Baker is a snowy volcano. You can see it on clear days!",
+        "early": "On clear days, people in Vancouver can see Mount Baker. This snowy volcano is in the United States!",
+        "growing": "On clear days, people in Vancouver can see Mount Baker. This snow-capped volcano is in the United States. It looks like a white triangle floating on the horizon!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Stanley Park is a huge forest park right next to downtown Vancouver, bigger than New York's Central Park, with a seawall path that loops all the way around it.",
+      "levels": {
+        "starter": "Stanley Park is a huge forest park! It is bigger than Central Park.",
+        "early": "Stanley Park is a huge forest park by downtown Vancouver. It is bigger than New York's Central Park!",
+        "growing": "Stanley Park is a huge forest park right next to downtown Vancouver. It is bigger than New York's Central Park! A seawall path loops all the way around it."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Capilano Suspension Bridge near Vancouver stretches about 450 feet across a river canyon, 230 feet above the water, and it wobbles a little as you walk.",
+      "levels": {
+        "starter": "The Capilano Suspension Bridge is high! It wobbles as you walk.",
+        "early": "The Capilano Suspension Bridge stretches over a river canyon. It is 230 feet above the water! It wobbles a little.",
+        "growing": "The Capilano Suspension Bridge near Vancouver stretches about 450 feet across a river canyon. It hangs 230 feet above the water and wobbles a little as you walk!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Canada Place on the waterfront has a roof made of five giant white sails, so the building looks like a ship about to set off across the harbor.",
+      "levels": {
+        "starter": "Canada Place has five big white sails! It looks like a ship.",
+        "early": "Canada Place's roof is five giant white sails. The building looks like a ship about to sail!",
+        "growing": "Canada Place on the waterfront has a roof made of five giant white sails. The building looks like a ship about to set off across the harbor!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Lions Gate Bridge is a long green suspension bridge over the harbor, and two big stone lions sit at its entrance to guard it.",
+      "levels": {
+        "starter": "The Lions Gate Bridge is green. Two stone lions guard it!",
+        "early": "The Lions Gate Bridge is long and green. It goes over the harbor. Two big stone lions guard it!",
+        "growing": "The Lions Gate Bridge is a long green suspension bridge over the harbor. Two big stone lions sit at its entrance to guard it."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Tall totem poles carved by First Nations artists stand in Stanley Park, and they are among the most visited sights in all of British Columbia.",
+      "levels": {
+        "starter": "First Nations artists carved tall totem poles. They stand in Stanley Park!",
+        "early": "Tall totem poles stand in Stanley Park. First Nations artists carved them! They are among the most visited sights in British Columbia.",
+        "growing": "Tall totem poles carved by First Nations artists stand in Stanley Park. They are some of the most visited sights in all of British Columbia."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Vancouver is nicknamed Hollywood North because so many movies and TV shows are filmed on its streets, often pretending to be other cities.",
+      "levels": {
+        "starter": "Vancouver is called Hollywood North! Lots of movies are made there.",
+        "early": "Vancouver is nicknamed Hollywood North. So many movies and TV shows are filmed there! Its streets often pretend to be other cities.",
+        "growing": "Vancouver is nicknamed Hollywood North because so many movies and TV shows are filmed there. Its streets often pretend to be other cities!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Vancouver is famous for fresh Pacific salmon, and sushi shops are everywhere. Some say the California roll, with crab and avocado, was invented by a Vancouver chef.",
+      "levels": {
+        "starter": "Vancouver has fresh salmon! Sushi shops are all over.",
+        "early": "Vancouver is famous for fresh Pacific salmon. Sushi shops are everywhere! Some say a Vancouver chef invented the California roll.",
+        "growing": "Vancouver is famous for fresh Pacific salmon, and sushi shops are everywhere. Some say a Vancouver chef invented the California roll, with crab and avocado."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Japadog is a Vancouver favorite: hot dogs topped with Japanese flavors like seaweed, teriyaki sauce, and crunchy noodles, sold from street carts.",
+      "levels": {
+        "starter": "Japadog hot dogs have seaweed on top! They are sold from carts.",
+        "early": "Japadog is a Vancouver favorite. Its hot dogs have seaweed and teriyaki sauce on top! Street carts sell them.",
+        "growing": "Japadog is a Vancouver favorite. Its hot dogs come from street carts. They are topped with Japanese flavors like seaweed, teriyaki sauce, and crunchy noodles."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Granville Island Public Market is a big indoor market where you can taste fresh berries, cheese, warm bread, and seafood just steps from the water.",
+      "levels": {
+        "starter": "Granville Island has a big market. You can taste fresh berries!",
+        "early": "Granville Island Public Market is a big indoor market. You can taste berries, cheese, and warm bread!",
+        "growing": "Granville Island Public Market is a big indoor market just steps from the water. You can taste fresh berries, cheese, warm bread, and seafood there."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most people in Vancouver speak English, but you also hear lots of Cantonese, Mandarin, and Punjabi, because many families there have roots in Asia.",
+      "levels": {
+        "starter": "Most people in Vancouver speak English. You hear other languages too!",
+        "early": "Most people in Vancouver speak English. You also hear Cantonese, Mandarin, and Punjabi! Many families have roots in Asia.",
+        "growing": "Most people in Vancouver speak English. You also hear lots of Cantonese, Mandarin, and Punjabi. That is because many families there have roots in Asia."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 600,000 people live in the city of Vancouver itself, and about 2.5 million live in the whole area around it, Canada's third biggest city region.",
+      "levels": {
+        "starter": "Lots of people live in Vancouver! Even more live around it.",
+        "early": "More than 600,000 people live in Vancouver. About 2.5 million live in the whole area!",
+        "growing": "More than 600,000 people live in the city of Vancouver itself. About 2.5 million live in the whole area, which is Canada's third biggest city region."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "People in Vancouver follow many faiths. Christian churches, Buddhist temples, Sikh gurdwaras, Hindu temples, and mosques all stand in the city.",
+      "levels": {
+        "starter": "People in Vancouver follow many faiths. There are churches and temples!",
+        "early": "People in Vancouver follow many faiths. The city has churches, temples, gurdwaras, and mosques!",
+        "growing": "People in Vancouver follow many different faiths. The city has Christian churches, Buddhist and Hindu temples, Sikh gurdwaras, and mosques."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Vancouver is named after Captain George Vancouver, a British explorer who sailed into the harbor and mapped this coast in the 1790s.",
+      "levels": {
+        "starter": "Vancouver is named for a captain. He sailed here long ago!",
+        "early": "Vancouver is named after Captain George Vancouver. He was a British explorer who mapped this coast!",
+        "growing": "Vancouver is named after Captain George Vancouver, a British explorer. In the 1790s, he sailed into the harbor and mapped this coast."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long before the city, this land was home to Coast Salish peoples, including the Musqueam, Squamish, and Tsleil-Waututh nations, who still live there.",
+      "levels": {
+        "starter": "Coast Salish peoples lived here long ago. They still live here!",
+        "early": "Long ago, Coast Salish peoples lived on this land. They include the Musqueam and Squamish. They still live there!",
+        "growing": "Long before the city, this land was home to Coast Salish peoples. These include the Musqueam, Squamish, and Tsleil-Waututh nations, who still live there."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The city grew around a sawmill in the 1860s and officially became Vancouver in 1886, the same year a great fire swept through and the town was rebuilt.",
+      "levels": {
+        "starter": "Vancouver grew around a sawmill! Later it got its name.",
+        "early": "Vancouver began around a sawmill. It became Vancouver in 1886. The town was rebuilt after a big fire that year.",
+        "growing": "The city grew around a sawmill in the 1860s. It officially became Vancouver in 1886. That same year, a great fire swept through, and the town was rebuilt."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Harbor seals and river otters swim in the waters around Vancouver, orcas sometimes visit the bay, and bald eagles nest in the tall trees of Stanley Park.",
+      "levels": {
+        "starter": "Seals and otters swim near Vancouver! Eagles nest in Stanley Park.",
+        "early": "Seals and otters swim around Vancouver. Orcas sometimes visit the bay! Bald eagles nest in Stanley Park.",
+        "growing": "Harbor seals and river otters swim in the waters around Vancouver. Orcas sometimes visit the bay, and bald eagles nest in Stanley Park's tall trees."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Vancouver Aquarium in Stanley Park is one of the biggest aquariums in Canada, home to sea otters, sea lions, and glowing jellyfish.",
+      "levels": {
+        "starter": "The Vancouver Aquarium has sea otters! It has jellyfish that glow.",
+        "early": "The Vancouver Aquarium is one of the biggest in Canada. It has sea otters, sea lions, and glowing jellyfish!",
+        "growing": "The Vancouver Aquarium in Stanley Park is one of the biggest aquariums in Canada. Sea otters, sea lions, and glowing jellyfish all live there."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Vancouver hosted the Winter Olympics in 2010. Skiers raced on nearby mountains while skaters and hockey players competed in the city.",
+      "levels": {
+        "starter": "Vancouver hosted the Winter Olympics! Skiers raced on the mountains.",
+        "early": "Vancouver hosted the Winter Olympics in 2010. Skiers raced on nearby mountains! Skaters and hockey players competed in the city.",
+        "growing": "In 2010, Vancouver hosted the Winter Olympics. Skiers raced down nearby mountains, while skaters and hockey players competed in the city."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Vancouver's SkyTrain has no drivers at all. The trains glide along tracks high above the streets, steered entirely by computers.",
+      "levels": {
+        "starter": "The SkyTrain has no drivers! Computers steer it.",
+        "early": "Vancouver's SkyTrain has no drivers at all! The trains glide high above the streets. Computers steer them.",
+        "growing": "Vancouver's SkyTrain has no drivers at all! Its trains glide along tracks high above the streets. Computers do all the steering."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Actor Ryan Reynolds, who plays funny heroes in movies, was born and raised in Vancouver, and so was comedy actor Seth Rogen.",
+      "levels": {
+        "starter": "Ryan Reynolds is from Vancouver! So is Seth Rogen.",
+        "early": "Actors Ryan Reynolds and Seth Rogen grew up in Vancouver. Ryan Reynolds plays funny heroes in movies!",
+        "growing": "Actor Ryan Reynolds, who plays funny heroes in movies, was born and raised in Vancouver. Comedy actor Seth Rogen was born and raised there too!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every summer, Vancouver holds the Celebration of Light, a fireworks contest over English Bay where teams from different countries light up the sky.",
+      "levels": {
+        "starter": "Vancouver has a big fireworks contest! It lights up the sky.",
+        "early": "Every summer, Vancouver holds the Celebration of Light. Teams from other countries set off fireworks over English Bay!",
+        "growing": "Every summer, Vancouver holds the Celebration of Light, a fireworks contest over English Bay. Teams from different countries light up the sky!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "In Vancouver's old Gastown neighborhood, a steam-powered clock whistles a tune and puffs out clouds of steam every fifteen minutes.",
+      "levels": {
+        "starter": "Gastown has a steam clock! It whistles and puffs steam.",
+        "early": "In Gastown, an old steam clock whistles a tune. It puffs out steam every fifteen minutes!",
+        "growing": "In Vancouver's old Gastown neighborhood stands a steam-powered clock. Every fifteen minutes, it whistles a tune and puffs out clouds of steam!"
+      }
+    }
   ]
 }

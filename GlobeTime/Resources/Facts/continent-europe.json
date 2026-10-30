@@ -4,30 +4,230 @@
   "level": "continent",
   "parentId": null,
   "facts": [
-    { "topic": "geography", "text": "Europe is one of the smallest continents, but it is packed with more than 40 countries. You can ride a train from one country to another in just a few hours." },
-    { "topic": "geography", "text": "Europe and Asia are joined together in one giant piece of land. The Ural Mountains in Russia are usually used as the line where Europe ends and Asia begins." },
-    { "topic": "geography", "text": "The Alps are a long chain of snowy mountains that cross France, Switzerland, Italy, Austria and more. Their tallest peak, Mont Blanc, is almost 16,000 feet high." },
-    { "topic": "geography", "text": "About a quarter of the Netherlands sits lower than the sea. For hundreds of years, the Dutch have built walls called dikes and used windmills to pump water off the land." },
-    { "topic": "landmarks", "text": "The Eiffel Tower in Paris, France, is about 1,000 feet tall and made of iron. When it was finished, it was the tallest building in the whole world." },
-    { "topic": "landmarks", "text": "The Colosseum in Rome, Italy, is a giant stone stadium built almost 2,000 years ago. It could hold about 50,000 people, as many as a big football stadium." },
-    { "topic": "landmarks", "text": "The Leaning Tower of Pisa in Italy really does lean to one side. It started tilting while it was being built more than 800 years ago, because the ground beneath it was soft." },
-    { "topic": "animals", "text": "Reindeer live in the far north of Europe, in a snowy region called Lapland. The Sami people who live there have herded reindeer for thousands of years." },
-    { "topic": "animals", "text": "The European bison is the heaviest wild land animal in Europe. These shaggy giants live in old forests in Poland and nearby countries, and a big male can weigh almost as much as a small car." },
-    { "topic": "population", "text": "About 750 million people live in Europe. That is about one out of every ten people in the whole world." },
-    { "topic": "population", "text": "Russia, which stretches from Europe into Asia, is the biggest country on Earth. The smallest is Vatican City, inside the city of Rome, with fewer than 1,000 people." },
-    { "topic": "language", "text": "People in Europe speak more than 200 languages. English, German, French, Spanish, Italian and Russian are some of the most common." },
-    { "topic": "language", "text": "Switzerland has four national languages: German, French, Italian and Romansh. Many Swiss children grow up speaking two or three of them." },
-    { "topic": "culture", "text": "Many famous fairy tales come from Europe. The Brothers Grimm in Germany wrote down Cinderella and Snow White, and Hans Christian Andersen in Denmark wrote The Little Mermaid." },
-    { "topic": "culture", "text": "Europe has thousands of old castles with tall towers, thick stone walls and moats full of water. Some are more than 1,000 years old, and many you can still visit." },
-    { "topic": "food", "text": "Pizza and pasta both come from Italy. Italians make hundreds of different pasta shapes, from long spaghetti to little bow ties and tiny stars for soup." },
-    { "topic": "food", "text": "France is famous for its cheese, and it makes more than 400 different kinds. French families also love fresh bread, especially long crusty loaves called baguettes." },
-    { "topic": "religion", "text": "Christianity is the biggest religion in Europe. Many cities have grand old churches called cathedrals, some of which took hundreds of years to build." },
-    { "topic": "history", "text": "The Olympic Games were first held in Greece almost 3,000 years ago. Runners and wrestlers competed to win a crown made of olive leaves." },
-    { "topic": "history", "text": "About 1,000 years ago, Vikings from Norway, Sweden and Denmark sailed the seas in long wooden boats. They even reached North America long before Columbus." },
-    { "topic": "music", "text": "Some of the world's most famous music writers lived in Europe, including Mozart, Beethoven and Bach. Their music is still played by orchestras all over the world." },
-    { "topic": "sports", "text": "Soccer, which Europeans call football, is the most popular sport in Europe. Its modern rules were written in England more than 150 years ago." },
-    { "topic": "holidays", "text": "The tradition of decorating a Christmas tree began in Germany hundreds of years ago. Now families all over the world hang lights and ornaments on evergreen trees in December." },
-    { "topic": "fun", "text": "Venice, Italy, is a city built on water. Instead of roads, it has canals, so people travel by boat, and more than 400 bridges connect its islands." },
-    { "topic": "people", "text": "Leonardo da Vinci, who lived in Italy more than 500 years ago, painted the Mona Lisa and filled notebooks with drawings of flying machines long before airplanes existed." }
+    {
+      "topic": "geography",
+      "text": "Europe is one of the smallest continents, but it is packed with more than 40 countries. You can ride a train from one country to another in just a few hours.",
+      "levels": {
+        "starter": "Europe has lots of countries! Trains go from one to the next.",
+        "early": "Europe is one of the smallest continents. But it has more than 40 countries!",
+        "growing": "Europe is one of the smallest continents, yet it holds more than 40 countries. A train can take you between countries in just a few hours!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Europe and Asia are joined together in one giant piece of land. The Ural Mountains in Russia are usually used as the line where Europe ends and Asia begins.",
+      "levels": {
+        "starter": "Europe and Asia are joined. They make one big land!",
+        "early": "Europe and Asia are one giant piece of land. The Ural Mountains are usually the line between them.",
+        "growing": "Europe and Asia are joined in one giant piece of land. The Ural Mountains in Russia usually mark where Europe ends and Asia begins."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Alps are a long chain of snowy mountains that cross France, Switzerland, Italy, Austria and more. Their tallest peak, Mont Blanc, is almost 16,000 feet high.",
+      "levels": {
+        "starter": "The Alps are snowy mountains. The top is very high!",
+        "early": "The Alps are a long chain of snowy mountains. The tallest one, Mont Blanc, is almost 16,000 feet high!",
+        "growing": "The Alps are a long chain of snowy mountains. They cross France, Switzerland, Italy, Austria and more. Their tallest peak, Mont Blanc, is almost 16,000 feet high!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "About a quarter of the Netherlands sits lower than the sea. For hundreds of years, the Dutch have built walls called dikes and used windmills to pump water off the land.",
+      "levels": {
+        "starter": "Some Dutch land is below the sea! Windmills pump the water out.",
+        "early": "About a quarter of the Netherlands is below the sea! The Dutch built dikes. They used windmills to pump water.",
+        "growing": "About a quarter of the Netherlands sits lower than the sea. For hundreds of years, the Dutch have built walls called dikes. They used windmills to pump water off the land."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Eiffel Tower in Paris, France, is about 1,000 feet tall and made of iron. When it was finished, it was the tallest building in the whole world.",
+      "levels": {
+        "starter": "The Eiffel Tower is very tall. Once, it was the tallest of all!",
+        "early": "The Eiffel Tower in Paris is made of iron. Once, it was the tallest building in the world!",
+        "growing": "The Eiffel Tower in Paris, France, is about 1,000 feet tall and made of iron. When it was finished, no building in the world was taller!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Colosseum in Rome, Italy, is a giant stone stadium built almost 2,000 years ago. It could hold about 50,000 people, as many as a big football stadium.",
+      "levels": {
+        "starter": "Rome has a very old stone stadium. Lots of people fit inside!",
+        "early": "The Colosseum in Rome is almost 2,000 years old. It could hold about 50,000 people!",
+        "growing": "The Colosseum in Rome, Italy, is a giant stone stadium built almost 2,000 years ago. It could hold about 50,000 people, like a big football stadium!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Leaning Tower of Pisa in Italy really does lean to one side. It started tilting while it was being built more than 800 years ago, because the ground beneath it was soft.",
+      "levels": {
+        "starter": "The tower in Pisa leans! The ground under it was soft.",
+        "early": "The Leaning Tower of Pisa really does lean! It began to tip as it was built. The ground was soft.",
+        "growing": "The Leaning Tower of Pisa in Italy really does lean! It began tilting while it was being built, more than 800 years ago. The ground beneath it was soft."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Reindeer live in the far north of Europe, in a snowy region called Lapland. The Sami people who live there have herded reindeer for thousands of years.",
+      "levels": {
+        "starter": "Reindeer live in snowy Lapland. Sami people herd them!",
+        "early": "Reindeer live in a snowy place called Lapland. The Sami people have herded reindeer for thousands of years!",
+        "growing": "Reindeer live in Lapland, a snowy region in the far north of Europe. The Sami people who live there have herded reindeer for thousands of years."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The European bison is the heaviest wild land animal in Europe. These shaggy giants live in old forests in Poland and nearby countries, and a big male can weigh almost as much as a small car.",
+      "levels": {
+        "starter": "Shaggy bison live in Europe. No wild land animal there is heavier!",
+        "early": "European bison are the heaviest wild land animals in Europe! Big males can weigh almost as much as small cars!",
+        "growing": "The European bison is Europe's heaviest wild land animal. These shaggy giants live in forests in Poland and nearby countries. A big male can weigh almost as much as a small car!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 750 million people live in Europe. That is about one out of every ten people in the whole world.",
+      "levels": {
+        "starter": "Europe has lots and lots of people!",
+        "early": "About 750 million people live in Europe. That is about one in ten people on Earth!",
+        "growing": "About 750 million people live in Europe. That means about one out of every ten people in the whole world lives there!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Russia, which stretches from Europe into Asia, is the biggest country on Earth. The smallest is Vatican City, inside the city of Rome, with fewer than 1,000 people.",
+      "levels": {
+        "starter": "Russia is the biggest country of all. Vatican City is the smallest!",
+        "early": "Russia is the biggest country on Earth. The smallest is Vatican City, inside the city of Rome!",
+        "growing": "Russia stretches from Europe into Asia, and it is the biggest country on Earth. The smallest is Vatican City, inside Rome, with fewer than 1,000 people!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Europe speak more than 200 languages. English, German, French, Spanish, Italian and Russian are some of the most common.",
+      "levels": {
+        "starter": "People in Europe speak lots of languages! Some speak French.",
+        "early": "People in Europe speak more than 200 languages! English, German, and French are some of the most common.",
+        "growing": "People in Europe speak more than 200 languages. Some of the most common are English, German, French, Spanish, Italian and Russian."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Switzerland has four national languages: German, French, Italian and Romansh. Many Swiss children grow up speaking two or three of them.",
+      "levels": {
+        "starter": "Switzerland has four languages. Many kids speak two or three!",
+        "early": "Switzerland has four national languages. Many Swiss kids speak two or three of them!",
+        "growing": "There are four national languages in Switzerland. They are German, French, Italian and Romansh. Many Swiss children speak two or three of them!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Many famous fairy tales come from Europe. The Brothers Grimm in Germany wrote down Cinderella and Snow White, and Hans Christian Andersen in Denmark wrote The Little Mermaid.",
+      "levels": {
+        "starter": "Lots of fairy tales come from Europe. Snow White is one!",
+        "early": "Many fairy tales come from Europe. The Brothers Grimm wrote down Cinderella and Snow White!",
+        "growing": "Many famous fairy tales come from Europe. The Brothers Grimm in Germany wrote down Cinderella and Snow White. Hans Christian Andersen in Denmark wrote The Little Mermaid!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Europe has thousands of old castles with tall towers, thick stone walls and moats full of water. Some are more than 1,000 years old, and many you can still visit.",
+      "levels": {
+        "starter": "Europe has lots of old castles. You can visit many!",
+        "early": "Europe has thousands of old castles. Some have moats full of water! Some are more than 1,000 years old.",
+        "growing": "Europe has thousands of old castles with tall towers, thick stone walls and water-filled moats. Some are over 1,000 years old, and you can still visit many!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Pizza and pasta both come from Italy. Italians make hundreds of different pasta shapes, from long spaghetti to little bow ties and tiny stars for soup.",
+      "levels": {
+        "starter": "Pizza and pasta come from Italy. Some pasta looks like stars!",
+        "early": "Pizza and pasta both come from Italy. Italians make hundreds of pasta shapes, like tiny stars!",
+        "growing": "Pizza and pasta both come from Italy. Italians make hundreds of pasta shapes, from long spaghetti to little bow ties. There are even tiny stars for soup!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "France is famous for its cheese, and it makes more than 400 different kinds. French families also love fresh bread, especially long crusty loaves called baguettes.",
+      "levels": {
+        "starter": "France makes lots of kinds of cheese! People there love long bread too.",
+        "early": "France makes more than 400 kinds of cheese! French families also love long loaves of bread called baguettes.",
+        "growing": "France makes more than 400 different kinds of cheese! French families also love fresh bread. They especially love long, crusty loaves called baguettes."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Christianity is the biggest religion in Europe. Many cities have grand old churches called cathedrals, some of which took hundreds of years to build.",
+      "levels": {
+        "starter": "Europe has big old churches. Some took so long to build!",
+        "early": "Christianity is the biggest religion in Europe. Many cities have big old churches called cathedrals. Some took hundreds of years to build!",
+        "growing": "Christianity is the biggest religion in Europe. In many cities, you can find grand old churches called cathedrals. Some of them took hundreds of years to build!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The Olympic Games were first held in Greece almost 3,000 years ago. Runners and wrestlers competed to win a crown made of olive leaves.",
+      "levels": {
+        "starter": "The first Olympics were in Greece. The prize was a crown of leaves!",
+        "early": "The Olympic Games began in Greece almost 3,000 years ago. Winners got a crown made of olive leaves!",
+        "growing": "The very first Olympic Games were held in Greece almost 3,000 years ago. Runners and wrestlers tried to win a crown made of olive leaves!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "About 1,000 years ago, Vikings from Norway, Sweden and Denmark sailed the seas in long wooden boats. They even reached North America long before Columbus.",
+      "levels": {
+        "starter": "Vikings sailed in long wooden boats. They even got to North America!",
+        "early": "About 1,000 years ago, Vikings sailed in long wooden boats. They reached North America before Columbus did!",
+        "growing": "Vikings from Norway, Sweden and Denmark sailed the seas about 1,000 years ago. Their long wooden boats even reached North America, long before Columbus!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Some of the world's most famous music writers lived in Europe, including Mozart, Beethoven and Bach. Their music is still played by orchestras all over the world.",
+      "levels": {
+        "starter": "Mozart made music in Europe. People still play it!",
+        "early": "Famous music writers like Mozart and Bach lived in Europe. Orchestras all over the world still play their music!",
+        "growing": "Mozart, Beethoven and Bach lived in Europe. They are some of the world's most famous music writers. Orchestras all over the world still play their music!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer, which Europeans call football, is the most popular sport in Europe. Its modern rules were written in England more than 150 years ago.",
+      "levels": {
+        "starter": "Soccer is the top sport in Europe. People there call it football!",
+        "early": "Soccer is the most popular sport in Europe. People there call it football! Its modern rules were written in England.",
+        "growing": "In Europe, soccer is called football, and it is the most popular sport. Its modern rules were written in England more than 150 years ago."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "The tradition of decorating a Christmas tree began in Germany hundreds of years ago. Now families all over the world hang lights and ornaments on evergreen trees in December.",
+      "levels": {
+        "starter": "Decorating a Christmas tree began in Germany! Now people all over do it.",
+        "early": "Decorating Christmas trees began in Germany long ago. Now families all over the world do it!",
+        "growing": "Hundreds of years ago, people in Germany began decorating Christmas trees. Now families all over the world hang lights and ornaments on evergreens each December."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Venice, Italy, is a city built on water. Instead of roads, it has canals, so people travel by boat, and more than 400 bridges connect its islands.",
+      "levels": {
+        "starter": "Venice is a city on water! People get around by boat.",
+        "early": "Venice, Italy, is built on water. It has canals, not roads, so people ride in boats!",
+        "growing": "Venice, Italy, is a city built on water. It has canals instead of roads, so people get around by boat. More than 400 bridges connect its islands!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Leonardo da Vinci, who lived in Italy more than 500 years ago, painted the Mona Lisa and filled notebooks with drawings of flying machines long before airplanes existed.",
+      "levels": {
+        "starter": "Leonardo da Vinci painted the Mona Lisa. He drew flying machines too!",
+        "early": "Leonardo da Vinci painted the Mona Lisa. He also drew flying machines long before airplanes!",
+        "growing": "Leonardo da Vinci lived in Italy more than 500 years ago. He painted the Mona Lisa. He also drew flying machines in his notebooks, long before airplanes existed!"
+      }
+    }
   ]
 }

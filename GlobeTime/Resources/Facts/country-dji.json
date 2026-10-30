@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-africa",
   "facts": [
-    { "topic": "geography", "text": "Djibouti is a small country on the Horn of Africa, where the Red Sea meets the Gulf of Aden. It is about the same size as the state of New Jersey." },
-    { "topic": "geography", "text": "Lake Assal in Djibouti is the lowest point in Africa, about 500 feet below sea level. Its water is so salty that thick white crusts of salt sparkle along its shores." },
-    { "topic": "geography", "text": "Djibouti is one of the hottest countries on Earth. Much of the land is rocky desert, and in summer the temperature can climb above 110 degrees Fahrenheit." },
-    { "topic": "geography", "text": "Djibouti sits where three pieces of the Earth's crust are slowly pulling apart. The land cracks and sinks, and one day, far in the future, the sea may flood in." },
-    { "topic": "language", "text": "People in Djibouti speak Somali and Afar at home, and the official languages are French and Arabic. Many children grow up learning all of them." },
-    { "topic": "population", "text": "About 1 million people live in Djibouti, and most of them live in the capital city, which is also called Djibouti." },
-    { "topic": "landmarks", "text": "Lake Abbe, on the border with Ethiopia, has hundreds of tall limestone chimneys that puff out steam. It looks so strange that a famous movie about another planet was filmed there." },
-    { "topic": "landmarks", "text": "The Gulf of Tadjoura is a long bay that reaches deep into Djibouti, nearly splitting the country in two. Its warm, clear waters are full of coral reefs." },
-    { "topic": "culture", "text": "Many families in Djibouti are nomads who move with their camels and goats to find water and grass. They live in round huts of woven mats that can be packed up and carried." },
-    { "topic": "culture", "text": "For hundreds of years, people have cut blocks of salt from the shores of Lake Assal and carried them by camel caravan across the desert to trade." },
-    { "topic": "government", "text": "Djibouti's flag has light blue for the sky and sea, green for the earth, a white triangle for peace, and a red star in the middle of the triangle." },
-    { "topic": "food", "text": "A favorite breakfast in Djibouti is lahoh, a spongy flatbread like a big pancake, dipped in honey or eaten with stew." },
-    { "topic": "food", "text": "Skoudehkaris is a dish of rice cooked with meat, tomatoes, and spices like cumin and cardamom. It is often called the national dish of Djibouti." },
-    { "topic": "food", "text": "Because Djibouti was once ruled by France, bakeries there sell long baguettes, and people enjoy French pastries alongside spicy local stews." },
-    { "topic": "religion", "text": "Almost everyone in Djibouti is Muslim. Mosques stand in every neighborhood, and during the holy month of Ramadan, families gather after sunset to share a meal." },
-    { "topic": "history", "text": "Djibouti sits on an ancient trading route. For thousands of years, ships have carried incense, spices, and salt between Africa, Arabia, and lands far to the east." },
-    { "topic": "history", "text": "A railway was built more than 100 years ago from the port of Djibouti up into the mountains of Ethiopia. It gave Ethiopia, which has no coast, a path to the sea." },
-    { "topic": "animals", "text": "Whale sharks, the biggest fish in the world, swim into the Gulf of Tadjoura every winter. They are gentle giants as long as a school bus that eat only tiny plankton." },
-    { "topic": "animals", "text": "Djibouti's dry lands are home to gazelles, warthogs, baboons, and jackals, and camels are everywhere, carrying loads and giving milk." },
-    { "topic": "animals", "text": "High in the Goda Mountains is the Day Forest, one of the only forests in Djibouti. Juniper trees grow there, and a rare bird called the Djibouti francolin lives nowhere else." },
-    { "topic": "science", "text": "Because the Earth's crust is thin here, Djibouti has volcanoes. One called Ardoukoba erupted in 1978, and hot springs bubble up from the ground in many places." },
-    { "topic": "sports", "text": "Soccer is the most popular sport in Djibouti. The country is also known for long-distance runners, and a runner from Djibouti once won an Olympic medal in the marathon." },
-    { "topic": "holidays", "text": "Djibouti celebrates its Independence Day on June 27 with parades, flags, music, and dancing in the streets." },
-    { "topic": "music", "text": "Music in Djibouti blends Somali and Afar songs with drums and the oud, a pear-shaped stringed instrument. Poetry is treasured, and great poets are honored like stars." },
-    { "topic": "fun", "text": "In the Gulf of Tadjoura, divers can swim right over a crack in the seafloor where two pieces of the Earth's crust are slowly drifting apart." }
+    {
+      "topic": "geography",
+      "text": "Djibouti is a small country on the Horn of Africa, where the Red Sea meets the Gulf of Aden. It is about the same size as the state of New Jersey.",
+      "levels": {
+        "starter": "Djibouti is a small country in Africa. It is by the sea!",
+        "early": "Djibouti is a small country in Africa. It is about the size of New Jersey!",
+        "growing": "Djibouti is a small country on the Horn of Africa. It sits where the Red Sea meets the Gulf of Aden. It is about as big as New Jersey."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Lake Assal in Djibouti is the lowest point in Africa, about 500 feet below sea level. Its water is so salty that thick white crusts of salt sparkle along its shores.",
+      "levels": {
+        "starter": "Lake Assal is Africa's lowest spot! White salt sparkles all around it.",
+        "early": "Lake Assal is the lowest point in Africa. Its water is very salty. Thick white salt sparkles on its shores!",
+        "growing": "Lake Assal in Djibouti is the lowest point in Africa. It is about 500 feet below sea level! The water is so salty that white salt crusts sparkle on its shores."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Djibouti is one of the hottest countries on Earth. Much of the land is rocky desert, and in summer the temperature can climb above 110 degrees Fahrenheit.",
+      "levels": {
+        "starter": "Phew! Djibouti is one of the hottest countries. Much of it is rocky desert.",
+        "early": "Djibouti is one of the hottest countries on Earth! In summer, it can get above 110 degrees.",
+        "growing": "Djibouti is one of the hottest countries on Earth. Rocky desert covers much of the land. In summer, the temperature can climb above 110 degrees Fahrenheit!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Djibouti sits where three pieces of the Earth's crust are slowly pulling apart. The land cracks and sinks, and one day, far in the future, the sea may flood in.",
+      "levels": {
+        "starter": "Djibouti's land is slowly pulling apart! The land cracks and sinks.",
+        "early": "Djibouti sits where three pieces of the Earth's crust meet. They are slowly pulling apart! The land cracks and sinks.",
+        "growing": "Djibouti sits where three pieces of the Earth's crust are slowly pulling apart. The land cracks and sinks. Far in the future, the sea may flood in!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Djibouti speak Somali and Afar at home, and the official languages are French and Arabic. Many children grow up learning all of them.",
+      "levels": {
+        "starter": "Many kids in Djibouti learn four languages!",
+        "early": "At home, people in Djibouti speak Somali and Afar. French and Arabic are the official languages. Many kids learn them all!",
+        "growing": "In Djibouti, people speak Somali and Afar at home. The official languages are French and Arabic. Many children grow up learning all four!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 1 million people live in Djibouti, and most of them live in the capital city, which is also called Djibouti.",
+      "levels": {
+        "starter": "The capital is called Djibouti too! Most people live there.",
+        "early": "About 1 million people live in Djibouti. Most of them live in the capital, also called Djibouti!",
+        "growing": "About 1 million people live in Djibouti. Most of them live in the capital, which has the same name as the country!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Lake Abbe, on the border with Ethiopia, has hundreds of tall limestone chimneys that puff out steam. It looks so strange that a famous movie about another planet was filmed there.",
+      "levels": {
+        "starter": "Lake Abbe has tall rock chimneys. It looks like another planet!",
+        "early": "Lake Abbe has hundreds of tall chimneys of rock. They puff out steam! A movie about another planet was filmed there.",
+        "growing": "Lake Abbe sits on the border with Ethiopia. Hundreds of tall limestone chimneys there puff out steam. It looks so strange that a movie about another planet was filmed there!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Gulf of Tadjoura is a long bay that reaches deep into Djibouti, nearly splitting the country in two. Its warm, clear waters are full of coral reefs.",
+      "levels": {
+        "starter": "A bay almost cuts Djibouti in two! Its warm water has coral.",
+        "early": "The Gulf of Tadjoura nearly splits Djibouti in two! Its warm, clear water is full of coral reefs.",
+        "growing": "The Gulf of Tadjoura is a long bay that reaches deep into Djibouti. It nearly splits the country in two! Its warm, clear waters are full of coral reefs."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Many families in Djibouti are nomads who move with their camels and goats to find water and grass. They live in round huts of woven mats that can be packed up and carried.",
+      "levels": {
+        "starter": "Many families move with their camels. Their homes can be packed up!",
+        "early": "Many families in Djibouti move with their camels and goats. They carry their round huts with them!",
+        "growing": "Many families in Djibouti are nomads. They move with their camels and goats to find water and grass. Their round huts of woven mats can be packed up and carried!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "For hundreds of years, people have cut blocks of salt from the shores of Lake Assal and carried them by camel caravan across the desert to trade.",
+      "levels": {
+        "starter": "People cut salt from Lake Assal. Camels carry it far away!",
+        "early": "People have long cut salt from Lake Assal. Camels carry it across the desert to trade!",
+        "growing": "For hundreds of years, people have cut salt blocks from Lake Assal's shores. Camel caravans carried the salt across the desert to trade."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Djibouti's flag has light blue for the sky and sea, green for the earth, a white triangle for peace, and a red star in the middle of the triangle.",
+      "levels": {
+        "starter": "A red star is on Djibouti's flag. It sits in a white triangle.",
+        "early": "Djibouti's flag is blue, green, and white. There is a red star in the white triangle!",
+        "growing": "On Djibouti's flag, light blue stands for the sky and sea. Green stands for the earth. A white triangle means peace, with a red star in the middle!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite breakfast in Djibouti is lahoh, a spongy flatbread like a big pancake, dipped in honey or eaten with stew.",
+      "levels": {
+        "starter": "Lahoh is like a big pancake. People dip it in honey!",
+        "early": "Lahoh is a favorite breakfast in Djibouti. It is a spongy bread like a big pancake!",
+        "growing": "A favorite breakfast in Djibouti is lahoh, a spongy flatbread like a big pancake. People dip it in honey or eat it with stew."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Skoudehkaris is a dish of rice cooked with meat, tomatoes, and spices like cumin and cardamom. It is often called the national dish of Djibouti.",
+      "levels": {
+        "starter": "Skoudehkaris is rice with meat. It is often called the national dish!",
+        "early": "Skoudehkaris is rice cooked with meat, tomatoes, and spices. It is often called Djibouti's national dish!",
+        "growing": "Skoudehkaris is rice cooked with meat, tomatoes, and spices like cumin and cardamom. People often call it Djibouti's national dish!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Because Djibouti was once ruled by France, bakeries there sell long baguettes, and people enjoy French pastries alongside spicy local stews.",
+      "levels": {
+        "starter": "France once ruled Djibouti. So it has long French bread!",
+        "early": "France once ruled Djibouti. So bakeries there sell long French baguettes! People eat French pastries and spicy stews.",
+        "growing": "Djibouti was once ruled by France. That is why its bakeries sell long baguettes. People enjoy French pastries along with spicy local stews!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Almost everyone in Djibouti is Muslim. Mosques stand in every neighborhood, and during the holy month of Ramadan, families gather after sunset to share a meal.",
+      "levels": {
+        "starter": "Most people in Djibouti are Muslim. In Ramadan, families eat after sunset.",
+        "early": "Almost everyone in Djibouti is Muslim. During Ramadan, families share a meal after sunset.",
+        "growing": "Almost everyone in Djibouti is Muslim, and every neighborhood has a mosque. During the holy month of Ramadan, families gather after sunset to share a meal."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Djibouti sits on an ancient trading route. For thousands of years, ships have carried incense, spices, and salt between Africa, Arabia, and lands far to the east.",
+      "levels": {
+        "starter": "Long ago, ships sailed by Djibouti. They carried salt and spices!",
+        "early": "Djibouti sits on a very old trading route. For thousands of years, ships carried spices and salt!",
+        "growing": "Djibouti sits on an ancient trading route. For thousands of years, ships have carried incense, spices, and salt. They sailed between Africa, Arabia, and lands far to the east."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "A railway was built more than 100 years ago from the port of Djibouti up into the mountains of Ethiopia. It gave Ethiopia, which has no coast, a path to the sea.",
+      "levels": {
+        "starter": "A railway was built long ago. Now Ethiopia could reach the sea!",
+        "early": "A railway to Ethiopia was built over 100 years ago. Ethiopia has no coast. This gave it a path to the sea!",
+        "growing": "More than 100 years ago, a railway was built from Djibouti's port. It ran up into Ethiopia's mountains. Ethiopia has no coast, so this gave it a path to the sea!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Whale sharks, the biggest fish in the world, swim into the Gulf of Tadjoura every winter. They are gentle giants as long as a school bus that eat only tiny plankton.",
+      "levels": {
+        "starter": "Whale sharks come to Djibouti each winter. They are the biggest fish of all!",
+        "early": "Whale sharks are the biggest fish in the world. Every winter, they swim into the Gulf of Tadjoura!",
+        "growing": "Every winter, whale sharks swim into the Gulf of Tadjoura. They are the world's biggest fish, as long as a school bus. Yet these gentle giants eat only tiny plankton!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Djibouti's dry lands are home to gazelles, warthogs, baboons, and jackals, and camels are everywhere, carrying loads and giving milk.",
+      "levels": {
+        "starter": "Camels are all over Djibouti! They carry things and give milk.",
+        "early": "Gazelles, warthogs, and baboons live in Djibouti. Camels are everywhere, carrying loads and giving milk!",
+        "growing": "Gazelles, warthogs, baboons, and jackals live in Djibouti's dry lands. Camels are found everywhere, carrying loads and giving milk!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "High in the Goda Mountains is the Day Forest, one of the only forests in Djibouti. Juniper trees grow there, and a rare bird called the Djibouti francolin lives nowhere else.",
+      "levels": {
+        "starter": "Day Forest is high in the mountains. A rare bird lives only there!",
+        "early": "The Day Forest is one of Djibouti's only forests. A rare bird there lives nowhere else!",
+        "growing": "High in the Goda Mountains is the Day Forest, one of Djibouti's only forests. Juniper trees grow there. A rare bird called the Djibouti francolin lives nowhere else!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Because the Earth's crust is thin here, Djibouti has volcanoes. One called Ardoukoba erupted in 1978, and hot springs bubble up from the ground in many places.",
+      "levels": {
+        "starter": "Hot water bubbles up from the ground! Djibouti has volcanoes too.",
+        "early": "Djibouti has volcanoes because the Earth's crust is thin there. Hot springs bubble up in many places!",
+        "growing": "The Earth's crust is thin in Djibouti, so it has volcanoes. One called Ardoukoba erupted in 1978. Hot springs bubble up from the ground in many places!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the most popular sport in Djibouti. The country is also known for long-distance runners, and a runner from Djibouti once won an Olympic medal in the marathon.",
+      "levels": {
+        "starter": "Soccer is the top sport in Djibouti! A runner from there won a medal!",
+        "early": "Soccer is the most popular sport in Djibouti. A runner from Djibouti once won an Olympic medal!",
+        "growing": "Soccer is the most loved sport in Djibouti. The country is also known for long-distance runners. One even won an Olympic medal in the marathon!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Djibouti celebrates its Independence Day on June 27 with parades, flags, music, and dancing in the streets.",
+      "levels": {
+        "starter": "In June, Djibouti has a big party! People dance in the streets.",
+        "early": "Djibouti celebrates Independence Day on June 27. There are parades, music, and dancing in the streets!",
+        "growing": "Every June 27, Djibouti celebrates its Independence Day. People fill the streets with parades, flags, music, and dancing!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Music in Djibouti blends Somali and Afar songs with drums and the oud, a pear-shaped stringed instrument. Poetry is treasured, and great poets are honored like stars.",
+      "levels": {
+        "starter": "Music in Djibouti has drums. Great poets are like stars there!",
+        "early": "Music in Djibouti mixes songs with drums and the oud. Great poets are honored like stars!",
+        "growing": "Music in Djibouti blends Somali and Afar songs with drums and the oud. The oud is a stringed instrument shaped like a pear. Great poets are honored like stars!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "In the Gulf of Tadjoura, divers can swim right over a crack in the seafloor where two pieces of the Earth's crust are slowly drifting apart.",
+      "levels": {
+        "starter": "Divers swim over a sea floor crack! Its two sides slowly drift apart.",
+        "early": "Divers can swim over a crack in the seafloor. There, two pieces of the Earth's crust drift apart!",
+        "growing": "In the Gulf of Tadjoura, divers can swim right over a crack in the seafloor. There, two pieces of the Earth's crust are slowly drifting apart!"
+      }
+    }
   ]
 }

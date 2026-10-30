@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-africa",
   "facts": [
-    { "topic": "geography", "text": "Benin is a long, narrow country in West Africa, much taller than it is wide. It has a short coast on the Atlantic Ocean in the south and reaches up toward the dry lands of the Sahara in the north." },
-    { "topic": "geography", "text": "Porto-Novo is the official capital of Benin, but the biggest city is Cotonou, where most of the government offices are. Cotonou sits right beside the ocean and a big lagoon." },
-    { "topic": "population", "text": "More than 12 million people live in Benin. Most of them live in the warm, green southern part of the country near the coast." },
-    { "topic": "language", "text": "French is the official language of Benin, and children learn it at school. At home, many families speak Fon, Yoruba, or one of dozens of other local languages." },
-    { "topic": "religion", "text": "A traditional religion called Vodun began in this part of Africa. Its followers honor spirits of nature and their ancestors. Many people in Benin are also Christian or Muslim." },
-    { "topic": "holidays", "text": "January 10 is Vodun Day, a national holiday in Benin. In the town of Ouidah, people gather in bright costumes to drum, dance, and celebrate their traditions." },
-    { "topic": "history", "text": "Long ago, a powerful kingdom called Dahomey ruled this land from the city of Abomey. The kingdom was famous for having a special army of women warriors who guarded the king." },
-    { "topic": "history", "text": "The country used to be called Dahomey. In 1975 it took the name Benin, after the Bight of Benin, the big curve of ocean coast it sits beside." },
-    { "topic": "landmarks", "text": "The Royal Palaces of Abomey were built by the kings of Dahomey. Their red clay walls are decorated with colorful carved pictures of animals and symbols that tell stories about each king." },
-    { "topic": "landmarks", "text": "Ganvie is a village built right on top of a lake! Its houses stand on tall wooden stilts above the water, and people paddle canoes to visit neighbors, go to school, and shop at the floating market." },
-    { "topic": "fun", "text": "The people of Ganvie, the village on stilts, keep fish the way farmers keep cattle. They build fences of branches in the lake, and fish gather inside where they can be caught later." },
-    { "topic": "animals", "text": "In the Temple of Pythons in Ouidah, gentle royal pythons are treated as sacred. They are allowed to slither freely, and if one wanders into town, people kindly carry it back." },
-    { "topic": "animals", "text": "Pendjari National Park in northern Benin is home to elephants, lions, cheetahs, hippos, and antelope. It is part of one of the largest wild areas left in all of West Africa." },
-    { "topic": "food", "text": "A favorite meal in Benin is pounded yam, a soft, stretchy mash made by pounding boiled yams with a big wooden stick. It is dipped into peanut sauce or spicy tomato sauce." },
-    { "topic": "food", "text": "Cheese makers in Benin make a soft cheese called wagashi from cow milk. It is often dipped in a plant dye that turns the outside a bright red." },
-    { "topic": "food", "text": "Along the coast of Benin, families love grilled fish fresh from the ocean, served with fried plantains, which are like big cooking bananas, and plenty of hot pepper sauce." },
-    { "topic": "culture", "text": "Artists in Abomey make colorful cloth banners by cutting out shapes of lions, birds, and fish and sewing them onto a dark background. Each picture tells part of a story." },
-    { "topic": "culture", "text": "The Dantokpa Market in Cotonou is one of the largest open-air markets in West Africa. You can find cloth, spices, baskets, radios, and just about anything else under its crowded roofs." },
-    { "topic": "music", "text": "Angelique Kidjo, one of Africa's most famous singers, grew up in Benin. She sings in Fon, Yoruba, French, and English and has won many Grammy Awards." },
-    { "topic": "sports", "text": "Soccer is the most popular sport in Benin. The national team has a cute nickname: the Squirrels." },
-    { "topic": "geography", "text": "In Cotonou, many people zip around town on the back of motorcycle taxis called zemidjans. The drivers wear bright yellow shirts so riders can spot them easily." },
-    { "topic": "government", "text": "Benin is a republic, which means the people choose their leaders by voting. Its flag has a green stripe on the left and yellow and red stripes on the right." },
-    { "topic": "people", "text": "Many families in Benin are farmers. Cotton is the country's most important crop, and farmers also grow corn, yams, cassava, and peanuts." },
-    { "topic": "geography", "text": "The far north of Benin has the Atakora Mountains, with rounded hills and waterfalls, while the south is flat and wet with lagoons, palm trees, and sandy beaches." },
-    { "topic": "animals", "text": "W National Park, shared by Benin, Niger, and Burkina Faso, gets its name from the letter W, because the Niger River bends back and forth there in the shape of that letter." }
+    {
+      "topic": "geography",
+      "text": "Benin is a long, narrow country in West Africa, much taller than it is wide. It has a short coast on the Atlantic Ocean in the south and reaches up toward the dry lands of the Sahara in the north.",
+      "levels": {
+        "starter": "Benin is long and thin. It is taller than it is wide!",
+        "early": "Benin is a long, narrow country in West Africa. It is much taller than it is wide!",
+        "growing": "Benin is a long, narrow country in West Africa, much taller than it is wide. It has a short ocean coast in the south. Its north reaches toward the dry Sahara."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Porto-Novo is the official capital of Benin, but the biggest city is Cotonou, where most of the government offices are. Cotonou sits right beside the ocean and a big lagoon.",
+      "levels": {
+        "starter": "Cotonou is the biggest city in Benin. It is by the sea!",
+        "early": "Porto-Novo is the official capital of Benin. But Cotonou is the biggest city. It sits by the ocean!",
+        "growing": "Porto-Novo is the official capital of Benin. The biggest city is Cotonou, where most government offices are. Cotonou sits right beside the ocean and a big lagoon."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 12 million people live in Benin. Most of them live in the warm, green southern part of the country near the coast.",
+      "levels": {
+        "starter": "Lots of people live in Benin. Most live near the sea.",
+        "early": "More than 12 million people live in Benin. Most live in the warm, green south.",
+        "growing": "More than 12 million people live in Benin. Most of them live in the warm, green south, near the coast."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "French is the official language of Benin, and children learn it at school. At home, many families speak Fon, Yoruba, or one of dozens of other local languages.",
+      "levels": {
+        "starter": "Kids in Benin learn French at school. Many speak Fon at home!",
+        "early": "French is the official language of Benin. At home, many families speak Fon or Yoruba.",
+        "growing": "Benin's official language is French, and children learn it at school. At home, many families speak Fon, Yoruba, or another of dozens of local languages."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "A traditional religion called Vodun began in this part of Africa. Its followers honor spirits of nature and their ancestors. Many people in Benin are also Christian or Muslim.",
+      "levels": {
+        "starter": "Vodun began in this part of Africa. It honors spirits of nature.",
+        "early": "A religion called Vodun began in this part of Africa. Followers honor spirits of nature and their ancestors.",
+        "growing": "Vodun is a traditional religion that started in this part of Africa. People who follow it honor nature spirits and their ancestors. Many people in Benin are Christian or Muslim too."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "January 10 is Vodun Day, a national holiday in Benin. In the town of Ouidah, people gather in bright costumes to drum, dance, and celebrate their traditions.",
+      "levels": {
+        "starter": "Benin has a Vodun Day. People drum and dance!",
+        "early": "January 10 is Vodun Day in Benin. People in Ouidah drum and dance in bright costumes!",
+        "growing": "January 10 is Vodun Day, a national holiday in Benin. In the town of Ouidah, people wear bright costumes. They drum, dance, and celebrate their traditions."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, a powerful kingdom called Dahomey ruled this land from the city of Abomey. The kingdom was famous for having a special army of women warriors who guarded the king.",
+      "levels": {
+        "starter": "Long ago, Dahomey was a kingdom here. Women guards kept the king safe!",
+        "early": "Long ago, the kingdom of Dahomey ruled this land. It had an army of women who guarded the king!",
+        "growing": "Long ago, a powerful kingdom called Dahomey ruled this land from the city of Abomey. It was famous for a special army of women warriors. They guarded the king."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The country used to be called Dahomey. In 1975 it took the name Benin, after the Bight of Benin, the big curve of ocean coast it sits beside.",
+      "levels": {
+        "starter": "Benin had a different name. It was Dahomey!",
+        "early": "Benin used to be called Dahomey. In 1975, it took the name Benin.",
+        "growing": "The country used to be called Dahomey. In 1975 it became Benin, named after the Bight of Benin. That is the big curve of ocean coast beside it."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Royal Palaces of Abomey were built by the kings of Dahomey. Their red clay walls are decorated with colorful carved pictures of animals and symbols that tell stories about each king.",
+      "levels": {
+        "starter": "Kings built red palaces in Abomey. The walls have animal pictures!",
+        "early": "The kings of Dahomey built palaces in Abomey. The red clay walls have carved animal pictures!",
+        "growing": "The kings of Dahomey built the Royal Palaces of Abomey. The red clay walls have colorful carved pictures of animals and symbols. They tell stories about each king."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Ganvie is a village built right on top of a lake! Its houses stand on tall wooden stilts above the water, and people paddle canoes to visit neighbors, go to school, and shop at the floating market.",
+      "levels": {
+        "starter": "Ganvie is a village on a lake! Homes stand on tall stilts.",
+        "early": "Ganvie is a village built on top of a lake! Houses stand on stilts. People paddle canoes to get around.",
+        "growing": "Ganvie is a village built right on top of a lake! Houses stand on tall stilts. People paddle canoes to visit neighbors, go to school, and shop at the floating market."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The people of Ganvie, the village on stilts, keep fish the way farmers keep cattle. They build fences of branches in the lake, and fish gather inside where they can be caught later.",
+      "levels": {
+        "starter": "People in Ganvie keep fish. They use fences in the lake!",
+        "early": "The people of Ganvie keep fish like farmers keep cows. They build fences of branches in the lake.",
+        "growing": "The people of Ganvie keep fish the way farmers keep cattle. They build fences of branches in the lake. Fish gather inside, where they can be caught later."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In the Temple of Pythons in Ouidah, gentle royal pythons are treated as sacred. They are allowed to slither freely, and if one wanders into town, people kindly carry it back.",
+      "levels": {
+        "starter": "Ouidah has a temple of gentle snakes. People kindly carry them back!",
+        "early": "In Ouidah, gentle pythons live in a temple. If one wanders into town, people carry it back!",
+        "growing": "In the Temple of Pythons in Ouidah, gentle royal pythons are treated as sacred. They can slither freely. If one wanders into town, people kindly carry it back."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Pendjari National Park in northern Benin is home to elephants, lions, cheetahs, hippos, and antelope. It is part of one of the largest wild areas left in all of West Africa.",
+      "levels": {
+        "starter": "Pendjari Park has elephants and lions. Hippos live there too!",
+        "early": "Pendjari National Park has elephants, lions, cheetahs, and hippos! It is in northern Benin.",
+        "growing": "Pendjari National Park in northern Benin is home to elephants, lions, cheetahs, hippos, and antelope. It is part of one of the largest wild areas left in West Africa."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite meal in Benin is pounded yam, a soft, stretchy mash made by pounding boiled yams with a big wooden stick. It is dipped into peanut sauce or spicy tomato sauce.",
+      "levels": {
+        "starter": "Pounded yam is soft and stretchy. People dip it in sauce!",
+        "early": "Pounded yam is a favorite meal in Benin. It is soft and stretchy! People dip it in peanut sauce.",
+        "growing": "Pounded yam is a favorite meal in Benin. It is a soft, stretchy mash made by pounding boiled yams with a wooden stick. People dip it in peanut or spicy tomato sauce."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Cheese makers in Benin make a soft cheese called wagashi from cow milk. It is often dipped in a plant dye that turns the outside a bright red.",
+      "levels": {
+        "starter": "Benin has a soft cheese. Some is red on the outside!",
+        "early": "Cheese makers in Benin make a soft cheese called wagashi. A plant dye often turns it red outside!",
+        "growing": "Cheese makers in Benin make a soft cheese called wagashi from cow milk. It is often dipped in a plant dye. The dye turns the outside bright red!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Along the coast of Benin, families love grilled fish fresh from the ocean, served with fried plantains, which are like big cooking bananas, and plenty of hot pepper sauce.",
+      "levels": {
+        "starter": "Families by the sea eat grilled fish. They like hot sauce!",
+        "early": "On the coast of Benin, families love grilled fish. They eat it with fried plantains and hot sauce!",
+        "growing": "Along the coast of Benin, families love grilled fish fresh from the ocean. They eat it with fried plantains, which are like big cooking bananas. Hot pepper sauce goes on too!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Artists in Abomey make colorful cloth banners by cutting out shapes of lions, birds, and fish and sewing them onto a dark background. Each picture tells part of a story.",
+      "levels": {
+        "starter": "Artists in Abomey sew cloth pictures. They tell a story!",
+        "early": "Artists in Abomey sew animal shapes onto cloth banners. Each picture tells part of a story!",
+        "growing": "Artists in Abomey cut out shapes of lions, birds, and fish. They sew them onto dark cloth to make colorful banners. Each picture tells part of a story."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Dantokpa Market in Cotonou is one of the largest open-air markets in West Africa. You can find cloth, spices, baskets, radios, and just about anything else under its crowded roofs.",
+      "levels": {
+        "starter": "Dantokpa is a very big market. You can find lots there!",
+        "early": "The Dantokpa Market is in Cotonou. It is one of West Africa's biggest markets! You can find cloth, spices, and baskets there.",
+        "growing": "The Dantokpa Market in Cotonou is one of the largest open-air markets in West Africa. You can find cloth, spices, baskets, radios, and just about anything else there!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Angelique Kidjo, one of Africa's most famous singers, grew up in Benin. She sings in Fon, Yoruba, French, and English and has won many Grammy Awards.",
+      "levels": {
+        "starter": "Angelique Kidjo is a singer. She grew up in Benin!",
+        "early": "Angelique Kidjo grew up in Benin. She is one of Africa's most famous singers!",
+        "growing": "Angelique Kidjo, one of Africa's most famous singers, grew up in Benin. She sings in Fon, Yoruba, French, and English. She has won many Grammy Awards!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the most popular sport in Benin. The national team has a cute nickname: the Squirrels.",
+      "levels": {
+        "starter": "Soccer is big in Benin. The team is the Squirrels!",
+        "early": "Soccer is the most popular sport in Benin. The national team is called the Squirrels!",
+        "growing": "In Benin, soccer is the most popular sport. The national team goes by a cute nickname: the Squirrels!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "In Cotonou, many people zip around town on the back of motorcycle taxis called zemidjans. The drivers wear bright yellow shirts so riders can spot them easily.",
+      "levels": {
+        "starter": "People in Cotonou ride motorcycle taxis. Drivers wear yellow shirts!",
+        "early": "In Cotonou, many people ride motorcycle taxis called zemidjans. The drivers wear bright yellow shirts!",
+        "growing": "In Cotonou, many people zip around town on motorcycle taxis called zemidjans. Riders can spot the drivers easily because they wear bright yellow shirts."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Benin is a republic, which means the people choose their leaders by voting. Its flag has a green stripe on the left and yellow and red stripes on the right.",
+      "levels": {
+        "starter": "People in Benin vote for their leaders. The flag has three colors!",
+        "early": "In Benin, people choose their leaders by voting. The flag is green, yellow, and red.",
+        "growing": "Benin is a republic, so the people choose their leaders by voting. Its flag has a green stripe on the left. Yellow and red stripes are on the right."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Many families in Benin are farmers. Cotton is the country's most important crop, and farmers also grow corn, yams, cassava, and peanuts.",
+      "levels": {
+        "starter": "Many families in Benin farm. They grow cotton and corn!",
+        "early": "Many families in Benin are farmers. Cotton is Benin's most important crop. They also grow corn and yams.",
+        "growing": "Lots of families in Benin farm the land. The country's most important crop is cotton. They also grow corn, yams, cassava, and peanuts."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The far north of Benin has the Atakora Mountains, with rounded hills and waterfalls, while the south is flat and wet with lagoons, palm trees, and sandy beaches.",
+      "levels": {
+        "starter": "Benin has hills in the north. The south has sandy beaches!",
+        "early": "The far north of Benin has hills and waterfalls. The south is flat, with lagoons and beaches.",
+        "growing": "The far north of Benin has the Atakora Mountains, with rounded hills and waterfalls. The south is flat and wet, with lagoons, palm trees, and sandy beaches."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "W National Park, shared by Benin, Niger, and Burkina Faso, gets its name from the letter W, because the Niger River bends back and forth there in the shape of that letter.",
+      "levels": {
+        "starter": "W Park is named for a river. It bends like the letter W!",
+        "early": "W National Park gets its name from a river. The river bends like the letter W!",
+        "growing": "W National Park is shared by Benin, Niger, and Burkina Faso. It is named for the letter W. The Niger River bends back and forth there in that shape!"
+      }
+    }
   ]
 }

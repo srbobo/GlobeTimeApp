@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-rus",
   "facts": [
-    { "topic": "geography", "text": "Moscow is built along the winding Moskva River in the western part of Russia. The city took its name from the river, which loops back and forth through the middle of town." },
-    { "topic": "geography", "text": "Moscow is one of the greenest big cities in the world. A real forest called Elk Island lies partly inside the city limits, and wild moose actually live there." },
-    { "topic": "population", "text": "More than 12 million people live in Moscow, making it the largest city in Europe. On a busy weekday, its streets and subways are packed from morning to night." },
-    { "topic": "landmarks", "text": "Red Square is the famous heart of Moscow. On one side rise the red brick walls of the Kremlin, and at the far end stands a cathedral with domes like swirls of colorful candy." },
-    { "topic": "landmarks", "text": "Saint Basil's Cathedral has nine towers topped with onion-shaped domes painted in stripes, swirls, and zigzags of red, green, blue, and gold. No two domes look alike." },
-    { "topic": "landmarks", "text": "Inside the Kremlin sits the Tsar Bell, the biggest bell in the world. It weighs about 400,000 pounds, but it has never rung, because a huge piece broke off before it was ever hung." },
-    { "topic": "landmarks", "text": "Moscow's subway stations look like underground palaces, with marble walls, crystal chandeliers, and glittering mosaics on the ceilings. Trains arrive about every 90 seconds at rush hour." },
-    { "topic": "landmarks", "text": "The Ostankino Tower in Moscow is about 1,770 feet tall, one of the tallest towers on Earth. On a clear day, you can see for more than 30 miles from its lookout deck." },
-    { "topic": "history", "text": "Moscow is more than 870 years old. It began as a small wooden fort on a hill above the river, built by a prince called Yuri of the Long Arms." },
-    { "topic": "history", "text": "For about 200 years, Moscow was not the capital of Russia at all. The rulers moved the capital to Saint Petersburg, and later it was moved back to Moscow." },
-    { "topic": "food", "text": "Pelmeni are little dumplings stuffed with meat that families in Moscow make together, pinching dozens shut at the kitchen table. They are boiled and eaten with sour cream." },
-    { "topic": "food", "text": "Blini are thin pancakes that Muscovites roll up with sour cream, jam, or even little fish eggs called caviar. Street stands sell them hot and folded in paper." },
-    { "topic": "food", "text": "People in Moscow love ice cream so much that they eat it outdoors even in the middle of winter, when the temperature drops far below freezing!" },
-    { "topic": "culture", "text": "Matryoshka nesting dolls are a favorite souvenir from Moscow's markets. Each painted wooden doll opens to reveal a smaller one inside, sometimes ten or more dolls deep." },
-    { "topic": "culture", "text": "The Bolshoi Theatre in Moscow is one of the most famous ballet theaters in the world. Dancers there have performed Swan Lake and The Nutcracker for well over a hundred years." },
-    { "topic": "language", "text": "People in Moscow speak Russian, which is written in the Cyrillic alphabet with 33 letters. Russians say the name of their city as Moskva." },
-    { "topic": "religion", "text": "Most people in Moscow who follow a religion are Russian Orthodox Christians. The city is dotted with churches topped by golden onion domes, including the huge white Cathedral of Christ the Saviour." },
-    { "topic": "animals", "text": "Some clever stray dogs in Moscow learned to ride the subway. They hop on at one station, curl up for a nap, and get off at another stop where people share food with them." },
-    { "topic": "sports", "text": "Moscow hosted the Summer Olympics in 1980, with a smiling cartoon bear named Misha as its mascot. Ice hockey, figure skating, and chess are all hugely popular in the city." },
-    { "topic": "science", "text": "Moscow has a soaring monument shaped like a rocket's silver trail streaking into the sky. Beneath it is a space museum with real spacesuits and a copy of the first satellite, Sputnik." },
-    { "topic": "music", "text": "Pyotr Tchaikovsky, who wrote the music for The Nutcracker and Swan Lake, taught music in Moscow. The city's music school is named after him." },
-    { "topic": "people", "text": "Alexander Pushkin, Russia's most beloved poet, was born in Moscow. Russian children learn his fairy tale poems by heart, and a statue of him stands on a square named for him." },
-    { "topic": "holidays", "text": "New Year is the biggest celebration in Moscow. Grandfather Frost and his helper the Snow Maiden bring gifts, the Kremlin clock chimes midnight, and fireworks burst over Red Square." },
-    { "topic": "holidays", "text": "During Maslenitsa, a week-long festival at the end of winter, Muscovites eat piles of pancakes, play games in the snow, and burn a straw doll to say goodbye to the cold." },
-    { "topic": "government", "text": "Moscow is the capital of Russia. The president works inside the Kremlin, an ancient fortress with 20 towers and walls more than a mile long." }
+    {
+      "topic": "geography",
+      "text": "Moscow is built along the winding Moskva River in the western part of Russia. The city took its name from the river, which loops back and forth through the middle of town.",
+      "levels": {
+        "starter": "Moscow is named for its river. The river loops through town!",
+        "early": "Moscow is on the winding Moskva River. The city took its name from the river!",
+        "growing": "Moscow is built along the winding Moskva River in western Russia. The city is named after the river, which loops back and forth through town."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Moscow is one of the greenest big cities in the world. A real forest called Elk Island lies partly inside the city limits, and wild moose actually live there.",
+      "levels": {
+        "starter": "Moscow has a real forest! Wild moose live there.",
+        "early": "Moscow is one of the world's greenest big cities. Wild moose live in a forest called Elk Island!",
+        "growing": "Moscow is one of the greenest big cities in the world. A real forest called Elk Island is partly inside the city. Wild moose actually live there!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 12 million people live in Moscow, making it the largest city in Europe. On a busy weekday, its streets and subways are packed from morning to night.",
+      "levels": {
+        "starter": "Moscow is the biggest city in Europe! The subway is packed.",
+        "early": "More than 12 million people live in Moscow. It is the largest city in Europe!",
+        "growing": "Moscow is home to more than 12 million people. That makes it the largest city in Europe! On a busy weekday, its streets and subways are packed from morning to night."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Red Square is the famous heart of Moscow. On one side rise the red brick walls of the Kremlin, and at the far end stands a cathedral with domes like swirls of colorful candy.",
+      "levels": {
+        "starter": "Red Square is the heart of Moscow. A church there has domes like candy!",
+        "early": "Red Square is the famous heart of Moscow. At one end stands a cathedral with domes like candy!",
+        "growing": "Red Square is the famous heart of Moscow. The Kremlin's red brick walls rise along one side. At the far end, a cathedral has domes like swirls of colorful candy!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Saint Basil's Cathedral has nine towers topped with onion-shaped domes painted in stripes, swirls, and zigzags of red, green, blue, and gold. No two domes look alike.",
+      "levels": {
+        "starter": "Saint Basil's Cathedral has onion domes! No two look the same.",
+        "early": "Saint Basil's Cathedral has domes shaped like onions. They are painted in stripes and swirls. No two look alike!",
+        "growing": "Saint Basil's Cathedral has nine towers with onion-shaped domes. They are painted in red, green, blue, and gold stripes, swirls, and zigzags. No two domes look alike!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Inside the Kremlin sits the Tsar Bell, the biggest bell in the world. It weighs about 400,000 pounds, but it has never rung, because a huge piece broke off before it was ever hung.",
+      "levels": {
+        "starter": "No bell in the world is bigger! The Tsar Bell has never rung.",
+        "early": "The Tsar Bell is the biggest bell in the world. But it has never rung! A big piece broke off.",
+        "growing": "The Tsar Bell in the Kremlin is the world's biggest bell. It weighs about 400,000 pounds. But it has never rung, because a huge piece broke off before it was hung!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Moscow's subway stations look like underground palaces, with marble walls, crystal chandeliers, and glittering mosaics on the ceilings. Trains arrive about every 90 seconds at rush hour.",
+      "levels": {
+        "starter": "Moscow's subway stations look like palaces! Trains come very often.",
+        "early": "Moscow's subway stations look like palaces under the ground! At busy times, trains come about every 90 seconds.",
+        "growing": "Moscow's subway stations look like underground palaces. They have marble walls, crystal chandeliers, and glittering mosaics on the ceilings. At rush hour, trains arrive about every 90 seconds!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Ostankino Tower in Moscow is about 1,770 feet tall, one of the tallest towers on Earth. On a clear day, you can see for more than 30 miles from its lookout deck.",
+      "levels": {
+        "starter": "The Ostankino Tower is very, very tall! You can see far from it.",
+        "early": "Moscow's Ostankino Tower is one of Earth's tallest towers! On a clear day, you can see over 30 miles.",
+        "growing": "Moscow's Ostankino Tower is about 1,770 feet tall. It is one of the tallest towers on Earth! From its lookout deck, you can see more than 30 miles on a clear day."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Moscow is more than 870 years old. It began as a small wooden fort on a hill above the river, built by a prince called Yuri of the Long Arms.",
+      "levels": {
+        "starter": "Moscow is very old! It began as a small wooden fort.",
+        "early": "Moscow is more than 870 years old! It began as a small wooden fort on a hill.",
+        "growing": "Moscow is more than 870 years old. It began as a small wooden fort on a hill above the river. A prince called Yuri of the Long Arms built it!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "For about 200 years, Moscow was not the capital of Russia at all. The rulers moved the capital to Saint Petersburg, and later it was moved back to Moscow.",
+      "levels": {
+        "starter": "Once, the capital moved away from Moscow. Later it came back!",
+        "early": "For about 200 years, Moscow was not Russia's capital! Saint Petersburg was. Later, the capital moved back.",
+        "growing": "For about 200 years, Saint Petersburg was Russia's capital instead of Moscow. The rulers had moved it there. Later, the capital moved back to Moscow!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Pelmeni are little dumplings stuffed with meat that families in Moscow make together, pinching dozens shut at the kitchen table. They are boiled and eaten with sour cream.",
+      "levels": {
+        "starter": "Pelmeni have meat inside. Families make them together!",
+        "early": "Pelmeni are little dumplings filled with meat. Families in Moscow make them together at the table!",
+        "growing": "Pelmeni are little meat-filled dumplings. Families in Moscow make them together, pinching dozens shut at the kitchen table. They are boiled and eaten with sour cream!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Blini are thin pancakes that Muscovites roll up with sour cream, jam, or even little fish eggs called caviar. Street stands sell them hot and folded in paper.",
+      "levels": {
+        "starter": "Blini are thin pancakes. You can roll them up with jam!",
+        "early": "Blini are thin pancakes from Moscow. People roll them up with sour cream or jam!",
+        "growing": "Blini are thin pancakes. Muscovites roll them up with sour cream, jam, or even fish eggs called caviar. Street stands sell them hot and folded in paper!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "People in Moscow love ice cream so much that they eat it outdoors even in the middle of winter, when the temperature drops far below freezing!",
+      "levels": {
+        "starter": "Moscow loves ice cream! People eat it outside in icy winter.",
+        "early": "People in Moscow love ice cream. They eat it outside even in the middle of winter!",
+        "growing": "People in Moscow love ice cream so much that they eat it outside in winter. They enjoy it even when it is far below freezing!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Matryoshka nesting dolls are a favorite souvenir from Moscow's markets. Each painted wooden doll opens to reveal a smaller one inside, sometimes ten or more dolls deep.",
+      "levels": {
+        "starter": "Moscow markets sell nesting dolls! Each doll opens up. A smaller doll is inside!",
+        "early": "Matryoshka dolls are wooden dolls sold at Moscow's markets. Each one opens to show a smaller doll inside!",
+        "growing": "Matryoshka nesting dolls are a favorite souvenir from Moscow's markets. Each painted wooden doll opens up, and a smaller one is hiding inside. Sometimes there are ten or more!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Bolshoi Theatre in Moscow is one of the most famous ballet theaters in the world. Dancers there have performed Swan Lake and The Nutcracker for well over a hundred years.",
+      "levels": {
+        "starter": "The Bolshoi is a famous ballet theater! Dancers do Swan Lake there.",
+        "early": "Moscow's Bolshoi Theatre is famous for ballet. Dancers have danced Swan Lake there for over 100 years!",
+        "growing": "Moscow's Bolshoi Theatre is one of the world's most famous ballet theaters. For well over a hundred years, dancers there have performed Swan Lake and The Nutcracker!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Moscow speak Russian, which is written in the Cyrillic alphabet with 33 letters. Russians say the name of their city as Moskva.",
+      "levels": {
+        "starter": "People in Moscow speak Russian. They call the city Moskva!",
+        "early": "People in Moscow speak Russian. Its alphabet has 33 letters! Russians call their city Moskva.",
+        "growing": "People in Moscow speak Russian, which uses the Cyrillic alphabet with 33 letters. In Russian, the city's name is Moskva!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Moscow who follow a religion are Russian Orthodox Christians. The city is dotted with churches topped by golden onion domes, including the huge white Cathedral of Christ the Saviour.",
+      "levels": {
+        "starter": "Moscow has lots of churches. Many have gold domes!",
+        "early": "Many people in Moscow are Russian Orthodox Christians. Lots of churches have golden onion domes!",
+        "growing": "Most people in Moscow who follow a religion are Russian Orthodox Christians. Many churches have golden onion domes, like the huge white Cathedral of Christ the Saviour."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Some clever stray dogs in Moscow learned to ride the subway. They hop on at one station, curl up for a nap, and get off at another stop where people share food with them.",
+      "levels": {
+        "starter": "Some dogs in Moscow ride the subway! They nap on the train.",
+        "early": "Some clever stray dogs in Moscow ride the subway! They hop on, take a nap, and hop off.",
+        "growing": "Some clever stray dogs in Moscow learned to ride the subway. They hop on at one station and curl up for a nap. They get off where people share food with them!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Moscow hosted the Summer Olympics in 1980, with a smiling cartoon bear named Misha as its mascot. Ice hockey, figure skating, and chess are all hugely popular in the city.",
+      "levels": {
+        "starter": "Moscow had the Olympics! A bear named Misha was the mascot.",
+        "early": "Moscow hosted the Summer Olympics in 1980. Its mascot was a smiling bear named Misha!",
+        "growing": "In 1980, Moscow hosted the Summer Olympics. The mascot was a smiling cartoon bear named Misha. Ice hockey, figure skating, and chess are all hugely popular in the city!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Moscow has a soaring monument shaped like a rocket's silver trail streaking into the sky. Beneath it is a space museum with real spacesuits and a copy of the first satellite, Sputnik.",
+      "levels": {
+        "starter": "Moscow has a space museum. It has real spacesuits!",
+        "early": "A tall monument in Moscow looks like a rocket's trail. Under it is a space museum with real spacesuits!",
+        "growing": "A Moscow monument looks like a rocket's silver trail streaking into the sky. Beneath it is a space museum with real spacesuits. It also has a copy of Sputnik, the first satellite!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Pyotr Tchaikovsky, who wrote the music for The Nutcracker and Swan Lake, taught music in Moscow. The city's music school is named after him.",
+      "levels": {
+        "starter": "Tchaikovsky taught music in Moscow. He wrote music for The Nutcracker!",
+        "early": "Pyotr Tchaikovsky wrote the music for The Nutcracker. He taught music in Moscow!",
+        "growing": "Pyotr Tchaikovsky wrote the music for The Nutcracker and Swan Lake. He taught music in Moscow, and the city's music school is named after him!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Alexander Pushkin, Russia's most beloved poet, was born in Moscow. Russian children learn his fairy tale poems by heart, and a statue of him stands on a square named for him.",
+      "levels": {
+        "starter": "Pushkin was a poet born in Moscow. Kids learn his poems!",
+        "early": "Alexander Pushkin was born in Moscow. He is Russia's most loved poet! Kids learn his fairy tale poems.",
+        "growing": "Russia's most beloved poet, Alexander Pushkin, was born in Moscow. Russian children learn his fairy tale poems by heart. His statue stands on a square named for him!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "New Year is the biggest celebration in Moscow. Grandfather Frost and his helper the Snow Maiden bring gifts, the Kremlin clock chimes midnight, and fireworks burst over Red Square.",
+      "levels": {
+        "starter": "Moscow's biggest party is New Year! Grandfather Frost brings gifts.",
+        "early": "New Year is the biggest celebration in Moscow. Grandfather Frost and the Snow Maiden bring gifts!",
+        "growing": "New Year is Moscow's biggest celebration. Grandfather Frost and his helper the Snow Maiden bring gifts. The Kremlin clock chimes midnight, and fireworks burst over Red Square!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "During Maslenitsa, a week-long festival at the end of winter, Muscovites eat piles of pancakes, play games in the snow, and burn a straw doll to say goodbye to the cold.",
+      "levels": {
+        "starter": "Maslenitsa says goodbye to winter! People eat piles of pancakes.",
+        "early": "Maslenitsa is a week-long festival at the end of winter. People eat pancakes and play games in the snow!",
+        "growing": "Maslenitsa is a week-long festival at the end of winter. Muscovites eat piles of pancakes and play games in the snow. They burn a straw doll to say goodbye to the cold!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Moscow is the capital of Russia. The president works inside the Kremlin, an ancient fortress with 20 towers and walls more than a mile long.",
+      "levels": {
+        "starter": "Moscow is the capital of Russia. The Kremlin has lots of towers!",
+        "early": "Moscow is the capital of Russia. The president works in the Kremlin. It is an old fort with 20 towers!",
+        "growing": "Moscow is Russia's capital. The president works inside the Kremlin, an ancient fortress. It has 20 towers and walls more than a mile long!"
+      }
+    }
   ]
 }

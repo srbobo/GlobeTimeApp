@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-north-america",
   "facts": [
-    { "topic": "geography", "text": "Costa Rica is a small country in Central America, with the Caribbean Sea on one side and the Pacific Ocean on the other. You could drive from coast to coast in a single day!" },
-    { "topic": "geography", "text": "Costa Rica has many volcanoes. Arenal is shaped like a nearly perfect cone, and Poas has one of the biggest volcanic craters in the world that visitors can walk up to and see." },
-    { "topic": "language", "text": "Costa Ricans speak Spanish, and their favorite saying is pura vida, which means pure life. People say it to mean hello, goodbye, thank you, and everything is great!" },
-    { "topic": "food", "text": "A typical Costa Rican breakfast is gallo pinto, which means spotted rooster. It is rice and black beans cooked together, often served with eggs and warm tortillas." },
-    { "topic": "food", "text": "Costa Rica grows lots of coffee and bananas. Coffee bushes grow on cool mountain slopes, and the bright red coffee berries are picked one by one by hand." },
-    { "topic": "animals", "text": "Costa Rica is home to sloths that hang upside down in the trees. They move so slowly that algae grows on their fur and turns it a little bit green." },
-    { "topic": "animals", "text": "Red-eyed tree frogs, toucans with huge colorful beaks, and howler monkeys whose calls can be heard three miles away all live in Costa Rica's rainforests." },
-    { "topic": "animals", "text": "Costa Rica is one of the most nature-rich places on Earth. Even though it is tiny, about 5 percent of all the kinds of plants and animals in the world live there." },
-    { "topic": "animals", "text": "Sea turtles crawl onto Costa Rica's beaches at night to lay their eggs in the sand. At Tortuguero, so many turtles come that the town is named after them." },
-    { "topic": "population", "text": "About 5 million people live in Costa Rica. Most of them live in the Central Valley, in and around the capital city of San Jose." },
-    { "topic": "landmarks", "text": "The capital city, San Jose, has a grand National Theater built more than 100 years ago, with marble staircases, gold trim, and painted ceilings." },
-    { "topic": "landmarks", "text": "In Monteverde, you can walk across hanging bridges high up in the cloud forest, where misty clouds drift right through the treetops around you." },
-    { "topic": "culture", "text": "Costa Ricans call themselves Ticos and Ticas. They are known for being friendly and relaxed, and for loving the beautiful outdoors of their country." },
-    { "topic": "culture", "text": "Brightly painted oxcarts are a symbol of Costa Rica. Long ago, farmers used them to carry coffee to the coast, and families decorated them with colorful patterns." },
-    { "topic": "religion", "text": "Most people in Costa Rica are Roman Catholic. Every August, many walk for miles to the city of Cartago to visit the Basilica of Our Lady of the Angels." },
-    { "topic": "history", "text": "Costa Rica means rich coast in Spanish. Explorers from Spain gave the land that name hundreds of years ago, hoping to find gold there." },
-    { "topic": "government", "text": "Costa Rica has not had an army since 1948. The country decided to spend its money on schools, hospitals, and parks instead of soldiers." },
-    { "topic": "science", "text": "Costa Rica makes almost all of its electricity from clean sources, like rushing rivers, wind, sunshine, and heat from deep under its volcanoes." },
-    { "topic": "science", "text": "More than a quarter of Costa Rica's land is protected in national parks and reserves, one of the biggest shares of any country in the world." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Costa Rica. Kids play it in parks, on beaches, and in the streets, and the whole country cheers when the national team plays." },
-    { "topic": "sports", "text": "Costa Rica's Pacific coast has some of the best waves for surfing anywhere, and surfers travel from all over the world to ride them." },
-    { "topic": "holidays", "text": "Around Independence Day in September, Costa Rican children carry homemade paper lanterns through the streets at night in glowing parades." },
-    { "topic": "music", "text": "Costa Rica's traditional music is often played on the marimba, a wooden instrument like a big xylophone that is struck with soft mallets." },
-    { "topic": "people", "text": "Franklin Chang Diaz, who grew up in Costa Rica, became an astronaut and flew to space seven times, as many times as anyone in history." },
-    { "topic": "fun", "text": "Costa Rica has mysterious stone spheres, hundreds of nearly perfect round rocks carved long ago. Some are as big as a car and weigh thousands of pounds." }
+    {
+      "topic": "geography",
+      "text": "Costa Rica is a small country in Central America, with the Caribbean Sea on one side and the Pacific Ocean on the other. You could drive from coast to coast in a single day!",
+      "levels": {
+        "starter": "Costa Rica is small. You can drive across in a day!",
+        "early": "Costa Rica is a small country in Central America. You can drive from coast to coast in one day!",
+        "growing": "Little Costa Rica, in Central America, sits between the Caribbean Sea and the Pacific Ocean. You could drive from one coast to the other in a single day!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Costa Rica has many volcanoes. Arenal is shaped like a nearly perfect cone, and Poas has one of the biggest volcanic craters in the world that visitors can walk up to and see.",
+      "levels": {
+        "starter": "Costa Rica has lots of volcanoes. One is shaped like a cone!",
+        "early": "Costa Rica has many volcanoes. Arenal looks like a cone. Poas has a huge crater you can visit!",
+        "growing": "Costa Rica has many volcanoes. Arenal is shaped like a nearly perfect cone. Poas has one of the world's biggest volcanic craters that visitors can walk up to!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Costa Ricans speak Spanish, and their favorite saying is pura vida, which means pure life. People say it to mean hello, goodbye, thank you, and everything is great!",
+      "levels": {
+        "starter": "People in Costa Rica say pura vida. It means pure life!",
+        "early": "Costa Ricans speak Spanish. Their favorite saying is pura vida, which means pure life! They say it for hello and goodbye.",
+        "growing": "Costa Ricans speak Spanish, and their favorite saying is pura vida, or pure life. People say it to mean hello, goodbye, thank you, and everything is great!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A typical Costa Rican breakfast is gallo pinto, which means spotted rooster. It is rice and black beans cooked together, often served with eggs and warm tortillas.",
+      "levels": {
+        "starter": "Gallo pinto is rice and beans. People eat it for breakfast!",
+        "early": "In Costa Rica, a common breakfast is gallo pinto. It is rice and black beans cooked together! The name means spotted rooster.",
+        "growing": "Gallo pinto, which means spotted rooster, is a typical Costa Rican breakfast. It is rice and black beans cooked together, often served with eggs and warm tortillas."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Costa Rica grows lots of coffee and bananas. Coffee bushes grow on cool mountain slopes, and the bright red coffee berries are picked one by one by hand.",
+      "levels": {
+        "starter": "Costa Rica grows coffee and bananas. People pick coffee by hand!",
+        "early": "Costa Rica grows lots of coffee and bananas. Bright red coffee berries are picked one by one!",
+        "growing": "Costa Rica grows lots of coffee and bananas. Coffee bushes grow on cool mountain slopes. Their bright red berries are picked by hand, one at a time!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Costa Rica is home to sloths that hang upside down in the trees. They move so slowly that algae grows on their fur and turns it a little bit green.",
+      "levels": {
+        "starter": "Sloths are so slow! Their fur can turn a bit green.",
+        "early": "Costa Rica's sloths hang upside down. They are so slow that algae grows on their fur! It turns a little green.",
+        "growing": "Costa Rica is home to sloths that hang upside down in the trees. They move so slowly that algae grows on their fur, turning it a little green!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Red-eyed tree frogs, toucans with huge colorful beaks, and howler monkeys whose calls can be heard three miles away all live in Costa Rica's rainforests.",
+      "levels": {
+        "starter": "Costa Rica has red-eyed frogs! Its monkeys howl very loud.",
+        "early": "Red-eyed tree frogs and toucans live in Costa Rica. Howler monkeys there can be heard three miles away!",
+        "growing": "Costa Rica's rainforests are home to red-eyed tree frogs and toucans with huge, colorful beaks. Howler monkeys live there too, and their calls carry three miles!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Costa Rica is one of the most nature-rich places on Earth. Even though it is tiny, about 5 percent of all the kinds of plants and animals in the world live there.",
+      "levels": {
+        "starter": "Costa Rica is tiny. Lots of plants and animals live there!",
+        "early": "Costa Rica is tiny. It is one of the most nature-rich places on Earth!",
+        "growing": "Costa Rica is one of the most nature-rich places on Earth. It is tiny. Yet about 5 percent of all the world's kinds of plants and animals live there!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Sea turtles crawl onto Costa Rica's beaches at night to lay their eggs in the sand. At Tortuguero, so many turtles come that the town is named after them.",
+      "levels": {
+        "starter": "Sea turtles lay eggs on the beach. They come at night!",
+        "early": "At night, sea turtles lay eggs on Costa Rica's beaches. Tortuguero gets so many that it is named for them!",
+        "growing": "At night, sea turtles crawl onto Costa Rica's beaches to lay their eggs. So many turtles come to Tortuguero that the town is named after them!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 5 million people live in Costa Rica. Most of them live in the Central Valley, in and around the capital city of San Jose.",
+      "levels": {
+        "starter": "Lots of people live in Costa Rica. Most live near San Jose.",
+        "early": "About 5 million people live in Costa Rica. Most live near the capital, San Jose.",
+        "growing": "About 5 million people live in Costa Rica. Most of them live in the Central Valley, around the capital, San Jose."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The capital city, San Jose, has a grand National Theater built more than 100 years ago, with marble staircases, gold trim, and painted ceilings.",
+      "levels": {
+        "starter": "San Jose has a grand theater. It has gold trim!",
+        "early": "San Jose has a grand National Theater. It is more than 100 years old! It has gold trim.",
+        "growing": "The capital city, San Jose, has a grand National Theater. It was built more than 100 years ago. It has marble staircases, gold trim, and painted ceilings!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In Monteverde, you can walk across hanging bridges high up in the cloud forest, where misty clouds drift right through the treetops around you.",
+      "levels": {
+        "starter": "Monteverde has bridges up in the trees! Clouds drift by you.",
+        "early": "Monteverde has hanging bridges in the cloud forest. Misty clouds drift right through the treetops!",
+        "growing": "In Monteverde, you can walk across hanging bridges high up in the cloud forest. Misty clouds drift right through the treetops around you!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Costa Ricans call themselves Ticos and Ticas. They are known for being friendly and relaxed, and for loving the beautiful outdoors of their country.",
+      "levels": {
+        "starter": "Costa Ricans are called Ticos and Ticas. They are known to be friendly.",
+        "early": "Costa Ricans call themselves Ticos and Ticas. They are known for being friendly and relaxed!",
+        "growing": "Costa Ricans call themselves Ticos and Ticas. They are known for being friendly and relaxed. They are also known for loving the beautiful outdoors of their country."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Brightly painted oxcarts are a symbol of Costa Rica. Long ago, farmers used them to carry coffee to the coast, and families decorated them with colorful patterns.",
+      "levels": {
+        "starter": "Painted oxcarts stand for Costa Rica. Long ago, they carried coffee!",
+        "early": "Bright painted oxcarts are a symbol of Costa Rica. Long ago, farmers used them to carry coffee!",
+        "growing": "Brightly painted oxcarts are a symbol of Costa Rica. Long ago, farmers used them to carry coffee to the coast. Families decorated them with colorful patterns!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Costa Rica are Roman Catholic. Every August, many walk for miles to the city of Cartago to visit the Basilica of Our Lady of the Angels.",
+      "levels": {
+        "starter": "Most people in Costa Rica are Catholic. Many walk to Cartago!",
+        "early": "Most people in Costa Rica are Roman Catholic. Each August, many walk miles to a church in Cartago.",
+        "growing": "Most people in Costa Rica are Roman Catholic. Every August, many walk for miles to the city of Cartago. They visit the Basilica of Our Lady of the Angels."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Costa Rica means rich coast in Spanish. Explorers from Spain gave the land that name hundreds of years ago, hoping to find gold there.",
+      "levels": {
+        "starter": "Costa Rica means rich coast! Explorers hoped for gold.",
+        "early": "Costa Rica means rich coast in Spanish. Explorers from Spain named it, hoping to find gold!",
+        "growing": "In Spanish, Costa Rica means rich coast. Explorers from Spain named the land hundreds of years ago. They hoped to find gold there!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Costa Rica has not had an army since 1948. The country decided to spend its money on schools, hospitals, and parks instead of soldiers.",
+      "levels": {
+        "starter": "Costa Rica has no army! It pays for schools and parks.",
+        "early": "Costa Rica has had no army since 1948. It spends money on schools, hospitals, and parks instead!",
+        "growing": "Costa Rica has not had an army since 1948. The country chose to spend its money on schools, hospitals, and parks instead of soldiers."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Costa Rica makes almost all of its electricity from clean sources, like rushing rivers, wind, sunshine, and heat from deep under its volcanoes.",
+      "levels": {
+        "starter": "Costa Rica's power is almost all clean! It comes from wind, sun, and rivers.",
+        "early": "Costa Rica makes almost all its power from clean sources. It uses rivers, wind, sun, and volcano heat!",
+        "growing": "Costa Rica makes almost all of its electricity from clean sources. They include rushing rivers, wind, sunshine, and heat from deep under its volcanoes!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "More than a quarter of Costa Rica's land is protected in national parks and reserves, one of the biggest shares of any country in the world.",
+      "levels": {
+        "starter": "Costa Rica has lots of parks. It keeps lots of land safe!",
+        "early": "Over a quarter of Costa Rica's land is in parks. That is more than most countries!",
+        "growing": "More than a quarter of Costa Rica's land is protected in national parks and reserves. That is one of the biggest shares of any country in the world!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Costa Rica. Kids play it in parks, on beaches, and in the streets, and the whole country cheers when the national team plays.",
+      "levels": {
+        "starter": "Costa Rica loves soccer! Kids play it on the beach.",
+        "early": "Soccer is the favorite sport in Costa Rica. Kids play in parks, on beaches, and in streets!",
+        "growing": "Soccer is Costa Rica's favorite sport. Kids play it in parks, on beaches, and in the streets. The whole country cheers when the national team plays!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Costa Rica's Pacific coast has some of the best waves for surfing anywhere, and surfers travel from all over the world to ride them.",
+      "levels": {
+        "starter": "Costa Rica has big waves. People come from far to surf!",
+        "early": "Costa Rica has some of the best waves for surfing. Surfers come from all over the world!",
+        "growing": "Costa Rica's Pacific coast has some of the best surfing waves anywhere. Surfers travel from all over the world to ride them!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Around Independence Day in September, Costa Rican children carry homemade paper lanterns through the streets at night in glowing parades.",
+      "levels": {
+        "starter": "Kids carry paper lanterns at night! They glow in a parade.",
+        "early": "Around Independence Day, Costa Rican kids carry paper lanterns. They march in glowing parades at night!",
+        "growing": "Around Independence Day in September, Costa Rican children carry homemade paper lanterns. They walk through the streets at night in glowing parades!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Costa Rica's traditional music is often played on the marimba, a wooden instrument like a big xylophone that is struck with soft mallets.",
+      "levels": {
+        "starter": "The marimba is made of wood. You hit it with soft sticks!",
+        "early": "The marimba is made of wood. It is like a big xylophone. Costa Rica's traditional songs often use it!",
+        "growing": "Costa Rica's traditional music is often played on the marimba. This wooden instrument is like a big xylophone, and players strike it with soft mallets."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Franklin Chang Diaz, who grew up in Costa Rica, became an astronaut and flew to space seven times, as many times as anyone in history.",
+      "levels": {
+        "starter": "Franklin Chang Diaz went to space! He went seven times.",
+        "early": "Franklin Chang Diaz grew up in Costa Rica. He became an astronaut and flew to space seven times! That ties the record.",
+        "growing": "Franklin Chang Diaz grew up in Costa Rica and became an astronaut. He flew to space seven times, as many times as anyone in history!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Costa Rica has mysterious stone spheres, hundreds of nearly perfect round rocks carved long ago. Some are as big as a car and weigh thousands of pounds.",
+      "levels": {
+        "starter": "Costa Rica has round stone balls! Some are as big as a car.",
+        "early": "Costa Rica has hundreds of stone balls carved long ago. Some are as big as a car!",
+        "growing": "Costa Rica has hundreds of mysterious stone spheres, nearly perfect round rocks carved long ago. Some are as big as a car and weigh thousands of pounds!"
+      }
+    }
   ]
 }

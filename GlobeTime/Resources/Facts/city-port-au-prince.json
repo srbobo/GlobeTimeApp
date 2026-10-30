@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-hti",
   "facts": [
-    { "topic": "government", "text": "Port-au-Prince is the capital and biggest city of Haiti, a country on the island of Hispaniola in the warm Caribbean Sea." },
-    { "topic": "language", "text": "The city's name is French and means Port of the Prince. The story goes that it was named after a French ship called the Prince that once anchored in the bay." },
-    { "topic": "language", "text": "People in Port-au-Prince speak Haitian Creole, and many also speak French. To say good morning in Creole, you say bonjou." },
-    { "topic": "population", "text": "More than 2 million people live in Port-au-Prince and the neighborhoods around it, making it one of the largest cities anywhere in the Caribbean." },
-    { "topic": "geography", "text": "Port-au-Prince wraps around a big bay called the Gulf of Gonave. The city starts at the water and climbs up into green hills behind it." },
-    { "topic": "geography", "text": "Haiti's name comes from a word meaning land of high mountains, and from Port-au-Prince you can see tall peaks rising to the south." },
-    { "topic": "geography", "text": "Haiti shares its island with the Dominican Republic. Port-au-Prince faces west toward the sea, with the large island of Gonave floating offshore." },
-    { "topic": "landmarks", "text": "The Iron Market is a famous red building made of iron, with two tall towers that look like they belong on a palace. Inside, people sell fruit, spices, and art." },
-    { "topic": "landmarks", "text": "In a museum in Port-au-Prince, you can see a huge old anchor that is said to come from the Santa Maria, the ship Christopher Columbus sailed to the Americas." },
-    { "topic": "landmarks", "text": "In the city's main plaza stands a statue of a man blowing a conch shell like a trumpet. It honors the people of Haiti who won their freedom long ago." },
-    { "topic": "culture", "text": "Old wooden houses in Port-au-Prince are called gingerbread houses. They have pointy roofs, wide porches, and fancy carved trim that looks like lace." },
-    { "topic": "culture", "text": "Buses in Port-au-Prince are called tap-taps. They are painted with bright colors and pictures, and riders tap on the side when they want to get off." },
-    { "topic": "culture", "text": "Port-au-Prince is famous for its art. Painters fill their pictures with bright colors and busy scenes, and some artists hammer old oil drums into beautiful metal sculptures." },
-    { "topic": "culture", "text": "Haitians love proverbs. One favorite says little by little, the bird builds its nest, which means that small steps add up to big things." },
-    { "topic": "food", "text": "A favorite meal in Port-au-Prince is griot, crispy fried pork served with fried plantains and pikliz, a spicy pickled cabbage that wakes up your tongue." },
-    { "topic": "food", "text": "Haitians cook rice with tiny black mushrooms called djon djon that turn the rice dark gray and give it a rich, earthy taste." },
-    { "topic": "food", "text": "On hot afternoons, street vendors sell fresko, shaved ice topped with sweet fruit syrup, and crispy pastry pockets called pate." },
-    { "topic": "religion", "text": "Most people in Port-au-Prince are Christians, both Catholic and Protestant. Many families also honor Vodou, a tradition with roots in Africa." },
-    { "topic": "holidays", "text": "On New Year's Day, which is also Haiti's Independence Day, families in Port-au-Prince eat soup joumou, a golden pumpkin soup that celebrates freedom." },
-    { "topic": "holidays", "text": "Carnival in Port-au-Prince fills the streets with floats, costumes, and bands playing all night. Haitians call it Kanaval." },
-    { "topic": "music", "text": "Haiti's favorite dance music is called kompa. Rara bands also march through Port-au-Prince playing long bamboo trumpets and drums." },
-    { "topic": "history", "text": "Port-au-Prince was founded by the French more than 250 years ago and became the capital of Haiti when the country won its independence." },
-    { "topic": "history", "text": "A long time ago, enslaved people in Haiti rose up and won their freedom. Haiti became the first country in Latin America to become independent." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Port-au-Prince. Kids play in every open space, and the national team plays in a stadium right in the city." },
-    { "topic": "animals", "text": "In the gardens and hills around Port-au-Prince, hummingbirds zip between flowers, and Haiti's national bird, the Hispaniolan trogon, shows off a red belly and green back." }
+    {
+      "topic": "government",
+      "text": "Port-au-Prince is the capital and biggest city of Haiti, a country on the island of Hispaniola in the warm Caribbean Sea.",
+      "levels": {
+        "starter": "Port-au-Prince is the capital of Haiti. It is by a warm sea!",
+        "early": "Port-au-Prince is the capital and biggest city of Haiti. Haiti is on an island in the Caribbean Sea.",
+        "growing": "Port-au-Prince is the capital and biggest city of Haiti. This country is on the island of Hispaniola in the warm Caribbean Sea."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The city's name is French and means Port of the Prince. The story goes that it was named after a French ship called the Prince that once anchored in the bay.",
+      "levels": {
+        "starter": "Port-au-Prince is a French name. It means Port of the Prince!",
+        "early": "Port-au-Prince means Port of the Prince in French. It may be named for a ship called the Prince!",
+        "growing": "The city's name is French for Port of the Prince. The story goes that it was named after a French ship. That ship, called the Prince, once anchored in the bay."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Port-au-Prince speak Haitian Creole, and many also speak French. To say good morning in Creole, you say bonjou.",
+      "levels": {
+        "starter": "People in Port-au-Prince speak Creole. Good morning is bonjou!",
+        "early": "People in Port-au-Prince speak Haitian Creole. Many also speak French. Good morning is bonjou!",
+        "growing": "People in Port-au-Prince speak Haitian Creole, and many also speak French. In Creole, good morning is bonjou!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 2 million people live in Port-au-Prince and the neighborhoods around it, making it one of the largest cities anywhere in the Caribbean.",
+      "levels": {
+        "starter": "Lots of people live in Port-au-Prince. It is a very big city!",
+        "early": "Over 2 million people live in and around Port-au-Prince. It is one of the biggest cities in the Caribbean!",
+        "growing": "More than 2 million people live in Port-au-Prince and the neighborhoods around it. That makes it one of the largest cities anywhere in the Caribbean."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Port-au-Prince wraps around a big bay called the Gulf of Gonave. The city starts at the water and climbs up into green hills behind it.",
+      "levels": {
+        "starter": "Port-au-Prince wraps around a big bay. It climbs up green hills!",
+        "early": "Port-au-Prince wraps around a big bay. From the water, the city climbs into green hills!",
+        "growing": "Port-au-Prince wraps around a big bay called the Gulf of Gonave. From the water's edge, the city climbs up into the green hills behind it."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Haiti's name comes from a word meaning land of high mountains, and from Port-au-Prince you can see tall peaks rising to the south.",
+      "levels": {
+        "starter": "Haiti's name means land of high mountains. You can see tall peaks!",
+        "early": "Haiti's name comes from a word. It means land of high mountains! Tall peaks rise south of Port-au-Prince.",
+        "growing": "The name Haiti comes from a word meaning land of high mountains. Looking south from Port-au-Prince, you can see tall peaks rising up!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Haiti shares its island with the Dominican Republic. Port-au-Prince faces west toward the sea, with the large island of Gonave floating offshore.",
+      "levels": {
+        "starter": "Haiti shares its island with another country. Port-au-Prince faces the sea!",
+        "early": "Haiti shares its island with the Dominican Republic. Port-au-Prince faces west, toward the sea. A big island sits offshore!",
+        "growing": "Haiti shares its island with the Dominican Republic. Port-au-Prince faces west toward the sea, and the large island of Gonave floats offshore."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Iron Market is a famous red building made of iron, with two tall towers that look like they belong on a palace. Inside, people sell fruit, spices, and art.",
+      "levels": {
+        "starter": "The Iron Market is big and red! People sell fruit inside.",
+        "early": "The famous Iron Market is red and made of iron. It has two tall towers! Inside, people sell fruit, spices, and art!",
+        "growing": "The Iron Market is a famous red building made of iron. Its two tall towers look like they belong on a palace. Inside, people sell fruit, spices, and art."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In a museum in Port-au-Prince, you can see a huge old anchor that is said to come from the Santa Maria, the ship Christopher Columbus sailed to the Americas.",
+      "levels": {
+        "starter": "Port-au-Prince has a huge old anchor! It may be from Columbus's ship.",
+        "early": "A museum in Port-au-Prince has a huge old anchor. People say it came from Columbus's ship, the Santa Maria!",
+        "growing": "A museum in Port-au-Prince holds a huge old anchor. It is said to come from the Santa Maria, which Columbus sailed to the Americas."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the city's main plaza stands a statue of a man blowing a conch shell like a trumpet. It honors the people of Haiti who won their freedom long ago.",
+      "levels": {
+        "starter": "A statue blows a big shell horn! It honors the people of Haiti.",
+        "early": "A plaza statue shows a man blowing a conch shell! It honors Haiti's people, who won their freedom.",
+        "growing": "In the main plaza, a statue shows a man blowing a conch shell. He blows it like a trumpet! It honors the people of Haiti, who won their freedom long ago."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Old wooden houses in Port-au-Prince are called gingerbread houses. They have pointy roofs, wide porches, and fancy carved trim that looks like lace.",
+      "levels": {
+        "starter": "Some old houses are called gingerbread houses! They have pointy roofs.",
+        "early": "Old wooden houses in Port-au-Prince are called gingerbread houses. They have pointy roofs and trim like lace!",
+        "growing": "In Port-au-Prince, old wooden houses are called gingerbread houses. They have pointy roofs, wide porches, and fancy carved trim that looks like lace."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Buses in Port-au-Prince are called tap-taps. They are painted with bright colors and pictures, and riders tap on the side when they want to get off.",
+      "levels": {
+        "starter": "Buses in Port-au-Prince are tap-taps. Riders tap to get off!",
+        "early": "Buses in Port-au-Prince are called tap-taps. They are painted with bright colors. Riders tap the side to get off!",
+        "growing": "In Port-au-Prince, buses are called tap-taps. They are painted with bright colors and pictures. When riders want to get off, they tap on the side!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Port-au-Prince is famous for its art. Painters fill their pictures with bright colors and busy scenes, and some artists hammer old oil drums into beautiful metal sculptures.",
+      "levels": {
+        "starter": "Port-au-Prince is famous for art. The paintings are so bright!",
+        "early": "Port-au-Prince is famous for its art. Painters use bright colors. Some artists turn old oil drums into metal art!",
+        "growing": "Port-au-Prince is famous for its art. Painters fill their pictures with bright colors and busy scenes. Some artists hammer old oil drums into beautiful metal sculptures!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Haitians love proverbs. One favorite says little by little, the bird builds its nest, which means that small steps add up to big things.",
+      "levels": {
+        "starter": "Haitians love wise sayings. One says small steps add up!",
+        "early": "Haitians love proverbs. One says little by little, the bird builds its nest. Small steps add up!",
+        "growing": "Haitians love proverbs. A favorite one says little by little, the bird builds its nest. It means that small steps add up to big things!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite meal in Port-au-Prince is griot, crispy fried pork served with fried plantains and pikliz, a spicy pickled cabbage that wakes up your tongue.",
+      "levels": {
+        "starter": "People in Port-au-Prince love griot. It is crispy fried pork!",
+        "early": "Griot is a favorite meal in Port-au-Prince. It is crispy fried pork with plantains. Spicy pickled cabbage wakes up your tongue!",
+        "growing": "A favorite meal in Port-au-Prince is griot, crispy fried pork with fried plantains. It comes with pikliz, a spicy pickled cabbage that wakes up your tongue!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Haitians cook rice with tiny black mushrooms called djon djon that turn the rice dark gray and give it a rich, earthy taste.",
+      "levels": {
+        "starter": "Haitians cook rice with tiny black mushrooms. It turns the rice gray!",
+        "early": "Haitians cook rice with tiny black mushrooms called djon djon. They turn the rice dark gray!",
+        "growing": "Haitians cook rice with tiny black mushrooms called djon djon. The mushrooms turn the rice dark gray and give it a rich, earthy taste."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "On hot afternoons, street vendors sell fresko, shaved ice topped with sweet fruit syrup, and crispy pastry pockets called pate.",
+      "levels": {
+        "starter": "On hot afternoons, sellers offer shaved ice. It has sweet fruit syrup!",
+        "early": "On hot afternoons, street vendors sell fresko. It is shaved ice with sweet fruit syrup!",
+        "growing": "On hot afternoons, street vendors sell fresko, shaved ice topped with sweet fruit syrup. They also sell crispy pastry pockets called pate."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Port-au-Prince are Christians, both Catholic and Protestant. Many families also honor Vodou, a tradition with roots in Africa.",
+      "levels": {
+        "starter": "Most people in Port-au-Prince are Christians. Many families also honor Vodou.",
+        "early": "Most people in Port-au-Prince are Christians, both Catholic and Protestant. Many families also honor Vodou.",
+        "growing": "Most people in Port-au-Prince are Christians, either Catholic or Protestant. Many families also honor Vodou, a tradition with its roots in Africa."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On New Year's Day, which is also Haiti's Independence Day, families in Port-au-Prince eat soup joumou, a golden pumpkin soup that celebrates freedom.",
+      "levels": {
+        "starter": "New Year's Day brings pumpkin soup! It is Haiti's freedom day too.",
+        "early": "New Year's Day is also Haiti's Independence Day. Families eat soup joumou, a golden pumpkin soup! It celebrates freedom.",
+        "growing": "New Year's Day is also Haiti's Independence Day. On that day, families in Port-au-Prince eat soup joumou. This golden pumpkin soup celebrates freedom!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Carnival in Port-au-Prince fills the streets with floats, costumes, and bands playing all night. Haitians call it Kanaval.",
+      "levels": {
+        "starter": "Carnival fills Port-au-Prince with floats! Bands play all night.",
+        "early": "Carnival in Port-au-Prince has floats, costumes, and bands. The bands play all night! Haitians call it Kanaval.",
+        "growing": "Carnival fills the streets of Port-au-Prince with floats, costumes, and bands playing all night. Haitians call it Kanaval!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Haiti's favorite dance music is called kompa. Rara bands also march through Port-au-Prince playing long bamboo trumpets and drums.",
+      "levels": {
+        "starter": "Haiti loves to dance to kompa! Bands march with long horns.",
+        "early": "Haiti's favorite dance music is kompa. Rara bands march through Port-au-Prince. They play bamboo trumpets and drums!",
+        "growing": "Kompa is Haiti's favorite dance music. Rara bands also march through Port-au-Prince, playing long bamboo trumpets and drums!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Port-au-Prince was founded by the French more than 250 years ago and became the capital of Haiti when the country won its independence.",
+      "levels": {
+        "starter": "The French started Port-au-Prince long ago. Then it became Haiti's capital!",
+        "early": "The French founded Port-au-Prince over 250 years ago. It became the capital when Haiti won independence.",
+        "growing": "Port-au-Prince was founded by the French more than 250 years ago. When Haiti won its independence, the city became the country's capital."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "A long time ago, enslaved people in Haiti rose up and won their freedom. Haiti became the first country in Latin America to become independent.",
+      "levels": {
+        "starter": "Haiti's people won their freedom long ago! It was the first in Latin America.",
+        "early": "Long ago, enslaved people in Haiti rose up. They won their freedom! Haiti was the first Latin American country to be independent.",
+        "growing": "Long ago, enslaved people in Haiti rose up and won their freedom. Then Haiti became the very first country in Latin America to be independent!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Port-au-Prince. Kids play in every open space, and the national team plays in a stadium right in the city.",
+      "levels": {
+        "starter": "Soccer is the top sport in Port-au-Prince. Kids play everywhere!",
+        "early": "Soccer is the favorite sport in Port-au-Prince. Kids play in every open space!",
+        "growing": "Soccer is the favorite sport in Port-au-Prince. Kids play in every open space. The national team plays in a stadium right in the city!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In the gardens and hills around Port-au-Prince, hummingbirds zip between flowers, and Haiti's national bird, the Hispaniolan trogon, shows off a red belly and green back.",
+      "levels": {
+        "starter": "Hummingbirds zip near Port-au-Prince. Haiti's national bird has a red belly!",
+        "early": "Hummingbirds zip between flowers around Port-au-Prince. Haiti's national bird has a red belly and green back!",
+        "growing": "Hummingbirds zip between flowers in the gardens and hills around Port-au-Prince. Haiti's national bird, the Hispaniolan trogon, shows off a red belly and green back."
+      }
+    }
   ]
 }

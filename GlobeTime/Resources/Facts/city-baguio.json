@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-phl",
   "facts": [
-    { "topic": "geography", "text": "Baguio sits high in the mountains of northern Luzon, about 5,000 feet above sea level, around 150 miles north of Manila." },
-    { "topic": "geography", "text": "Because it is so high up, Baguio is much cooler than the rest of the Philippines. People from the hot lowlands come here to wear jackets and sip hot chocolate. It is called the Summer Capital of the Philippines." },
-    { "topic": "geography", "text": "Baguio is nicknamed the City of Pines, because tall pine trees grow all over its hills, which is unusual for a tropical country." },
-    { "topic": "geography", "text": "To reach Baguio, cars climb twisting mountain roads with hairpin turns. Along one of them, a huge lion's head is carved into a boulder by the roadside." },
-    { "topic": "population", "text": "About 370,000 people live in Baguio, but on holiday weekends the city swells with visitors who come up the mountain to enjoy the cool air." },
-    { "topic": "landmarks", "text": "Burnham Park sits in the heart of Baguio. Families paddle swan-shaped boats on its lake and rent bikes to pedal around the paths." },
-    { "topic": "landmarks", "text": "Baguio Cathedral is a pink church with twin spires on a hill above the city. To reach it, you climb about 100 steps from the main street." },
-    { "topic": "landmarks", "text": "The Mansion in Baguio is the summer home of the president of the Philippines. Its grand iron gates are said to look like the gates of Buckingham Palace in London." },
-    { "topic": "landmarks", "text": "At Mines View Park, visitors look out over mountain valleys where gold and copper were dug long ago, and kids can pose for photos with ponies and giant fluffy dogs." },
-    { "topic": "language", "text": "People in Baguio speak Ilocano, Filipino, English, and mountain languages like Kankanaey and Ibaloi. The city's name comes from an Ibaloi word, bagiw, which means moss." },
-    { "topic": "food", "text": "Strawberries grow in the cool fields next door to Baguio, and visitors pick their own. A favorite snack is strawberry taho, warm silky tofu with sweet strawberry syrup." },
-    { "topic": "food", "text": "Baguio is famous for ube jam, a sweet purple spread made from a purple yam, sold by nuns at a convent in the city. Peanut brittle is another favorite souvenir." },
-    { "topic": "food", "text": "The cool mountains around Baguio grow much of the country's lettuce, carrots, cabbage, and broccoli, so the area is called the salad bowl of the Philippines." },
-    { "topic": "culture", "text": "Every February, Baguio holds the Panagbenga Flower Festival, with giant floats covered in fresh flowers and street dancers in bright costumes. Panagbenga means season of blooming." },
-    { "topic": "culture", "text": "Baguio is a city of artists and woodcarvers, and it has been named a Creative City for crafts and folk art. Carvers along Asin Road shape wood into figures and furniture." },
-    { "topic": "religion", "text": "Most people in Baguio are Catholic. Pilgrims climb 252 steps to the Lourdes Grotto, especially during Holy Week, and the city also has a colorful Chinese temple called the Bell Church." },
-    { "topic": "history", "text": "Baguio was planned about 120 years ago by Daniel Burnham, the same architect who helped plan Chicago. Burnham Park is named after him." },
-    { "topic": "history", "text": "Americans built Baguio in the early 1900s as a cool mountain retreat from the heat of Manila, and government offices moved up there every summer." },
-    { "topic": "science", "text": "Baguio is one of the rainiest cities in the Philippines. Once, more than 45 inches of rain fell on the city in a single day, one of the biggest downpours ever measured anywhere." },
-    { "topic": "sports", "text": "Because the thin mountain air makes athletes stronger, Philippine boxers and other national teams train in Baguio. Famous boxer Manny Pacquiao prepared for many of his fights there." },
-    { "topic": "music", "text": "In the mountains around Baguio, people play gangsa, flat bronze gongs beaten in a line as dancers circle with arms stretched out like birds." },
-    { "topic": "holidays", "text": "Christmas in Baguio feels extra special because the weather is chilly, and the city glows with lights while families bundle up in sweaters for the Christmas season." },
-    { "topic": "government", "text": "The Philippine Military Academy in Baguio trains the country's future army, navy, and air force officers, and crowds watch cadets march in sharp formation at parades." },
-    { "topic": "fun", "text": "Baguio is full of ukay-ukay shops, where people hunt through piles of secondhand clothes for treasures at bargain prices." },
-    { "topic": "animals", "text": "At Wright Park in Baguio, kids ride ponies along a shady trail, some with manes dyed bright pink or green by their owners." }
+    {
+      "topic": "geography",
+      "text": "Baguio sits high in the mountains of northern Luzon, about 5,000 feet above sea level, around 150 miles north of Manila.",
+      "levels": {
+        "starter": "Baguio is up high. It sits in the mountains!",
+        "early": "Baguio sits high in the mountains. It is about 5,000 feet up!",
+        "growing": "Baguio sits high in the mountains of northern Luzon, about 5,000 feet above sea level. It is around 150 miles north of Manila."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Because it is so high up, Baguio is much cooler than the rest of the Philippines. People from the hot lowlands come here to wear jackets and sip hot chocolate. It is called the Summer Capital of the Philippines.",
+      "levels": {
+        "starter": "Baguio is high up. It is cool there. People wear jackets!",
+        "early": "Baguio is much cooler than the rest of the Philippines. People come to wear jackets!",
+        "growing": "Up high, Baguio is much cooler than the rest of the Philippines. People from the hot lowlands come to wear jackets and sip hot chocolate. It is called the Summer Capital!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Baguio is nicknamed the City of Pines, because tall pine trees grow all over its hills, which is unusual for a tropical country.",
+      "levels": {
+        "starter": "Baguio has lots of tall pine trees. It is the City of Pines!",
+        "early": "Baguio is called the City of Pines. Tall pine trees grow all over its hills!",
+        "growing": "Baguio is nicknamed the City of Pines. Tall pine trees grow all over its hills, which is unusual in a tropical country."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "To reach Baguio, cars climb twisting mountain roads with hairpin turns. Along one of them, a huge lion's head is carved into a boulder by the roadside.",
+      "levels": {
+        "starter": "Roads to Baguio twist and turn. A rock has a big lion head!",
+        "early": "Cars climb twisty mountain roads to reach Baguio. A huge lion's head is carved into a rock!",
+        "growing": "To reach Baguio, cars climb twisting mountain roads with hairpin turns. Along one road, a huge lion's head is carved into a boulder!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 370,000 people live in Baguio, but on holiday weekends the city swells with visitors who come up the mountain to enjoy the cool air.",
+      "levels": {
+        "starter": "Lots of people live in Baguio. More come on holidays!",
+        "early": "About 370,000 people live in Baguio. On holiday weekends, lots of visitors come too!",
+        "growing": "About 370,000 people live in Baguio. On holiday weekends, the city swells with visitors who come for the cool mountain air."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Burnham Park sits in the heart of Baguio. Families paddle swan-shaped boats on its lake and rent bikes to pedal around the paths.",
+      "levels": {
+        "starter": "Burnham Park is in Baguio. You can paddle swan boats!",
+        "early": "Burnham Park is in the heart of Baguio. Families paddle swan boats on its lake!",
+        "growing": "Burnham Park sits in the middle of Baguio. Families paddle swan-shaped boats on its lake and rent bikes to ride the paths."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Baguio Cathedral is a pink church with twin spires on a hill above the city. To reach it, you climb about 100 steps from the main street.",
+      "levels": {
+        "starter": "Baguio has a pink church. It is up lots of steps!",
+        "early": "Baguio Cathedral is a pink church on a hill. You climb about 100 steps to get there!",
+        "growing": "Baguio Cathedral is a pink church with twin spires. It sits on a hill, about 100 steps up from the main street."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Mansion in Baguio is the summer home of the president of the Philippines. Its grand iron gates are said to look like the gates of Buckingham Palace in London.",
+      "levels": {
+        "starter": "The Mansion is in Baguio. The president stays there in summer!",
+        "early": "The Mansion in Baguio is the president's summer home. People say its gates look like palace gates in London!",
+        "growing": "The Mansion in Baguio is the summer home of the president of the Philippines. Its grand iron gates are said to look like those of Buckingham Palace."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "At Mines View Park, visitors look out over mountain valleys where gold and copper were dug long ago, and kids can pose for photos with ponies and giant fluffy dogs.",
+      "levels": {
+        "starter": "Mines View Park has a big view. Kids pose with ponies and big dogs!",
+        "early": "At Mines View Park, you see deep mountain valleys. Long ago, people dug gold there!",
+        "growing": "At Mines View Park visitors see valleys where gold and copper were dug long ago. Kids can pose with ponies and giant fluffy dogs!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Baguio speak Ilocano, Filipino, English, and mountain languages like Kankanaey and Ibaloi. The city's name comes from an Ibaloi word, bagiw, which means moss.",
+      "levels": {
+        "starter": "Baguio's name comes from a word. The word means moss!",
+        "early": "People in Baguio speak many languages. The name comes from bagiw, which means moss!",
+        "growing": "People in Baguio speak Ilocano, Filipino, English, and mountain languages like Ibaloi. The city's name comes from the Ibaloi word bagiw, which means moss."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Strawberries grow in the cool fields next door to Baguio, and visitors pick their own. A favorite snack is strawberry taho, warm silky tofu with sweet strawberry syrup.",
+      "levels": {
+        "starter": "Strawberries grow near Baguio. You can pick them!",
+        "early": "Strawberries grow in cool fields near Baguio. Visitors can pick their own!",
+        "growing": "Strawberries grow in cool fields next to Baguio, and visitors pick their own. A favorite snack is strawberry taho, warm tofu with sweet strawberry syrup."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Baguio is famous for ube jam, a sweet purple spread made from a purple yam, sold by nuns at a convent in the city. Peanut brittle is another favorite souvenir.",
+      "levels": {
+        "starter": "Baguio is famous for purple jam. It is sweet!",
+        "early": "Baguio is famous for ube jam, a sweet purple spread. Nuns sell it in the city!",
+        "growing": "Baguio is famous for ube jam, a sweet purple spread made from purple yam. Nuns sell it at a convent in the city. Peanut brittle is another favorite souvenir."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The cool mountains around Baguio grow much of the country's lettuce, carrots, cabbage, and broccoli, so the area is called the salad bowl of the Philippines.",
+      "levels": {
+        "starter": "Lettuce and carrots grow near Baguio. It is called the salad bowl!",
+        "early": "Cool mountains near Baguio grow lots of lettuce and carrots. It is called the salad bowl of the Philippines!",
+        "growing": "The cool mountains around Baguio grow much of the country's lettuce, carrots, cabbage, and broccoli. So the area is called the salad bowl of the Philippines!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every February, Baguio holds the Panagbenga Flower Festival, with giant floats covered in fresh flowers and street dancers in bright costumes. Panagbenga means season of blooming.",
+      "levels": {
+        "starter": "Baguio has a big flower festival. Floats are covered in flowers!",
+        "early": "Every February, Baguio holds the Panagbenga Flower Festival. Giant floats are covered in fresh flowers!",
+        "growing": "Every February, Baguio holds the Panagbenga Flower Festival. Giant floats are covered in fresh flowers, and dancers wear bright costumes. Panagbenga means season of blooming."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Baguio is a city of artists and woodcarvers, and it has been named a Creative City for crafts and folk art. Carvers along Asin Road shape wood into figures and furniture.",
+      "levels": {
+        "starter": "Baguio has lots of artists. Carvers make things from wood!",
+        "early": "Baguio is a city of artists and woodcarvers. Carvers on Asin Road shape wood into figures!",
+        "growing": "Baguio is a city of artists and woodcarvers. It has been named a Creative City for crafts and folk art. Carvers on Asin Road make wooden figures and furniture."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Baguio are Catholic. Pilgrims climb 252 steps to the Lourdes Grotto, especially during Holy Week, and the city also has a colorful Chinese temple called the Bell Church.",
+      "levels": {
+        "starter": "Most people in Baguio are Catholic. Pilgrims climb lots of steps!",
+        "early": "Most people in Baguio are Catholic. Pilgrims climb more than 200 steps to the Lourdes Grotto!",
+        "growing": "Most people in Baguio are Catholic. Pilgrims climb 252 steps to the Lourdes Grotto, especially in Holy Week. There is also a colorful Chinese temple called the Bell Church."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Baguio was planned about 120 years ago by Daniel Burnham, the same architect who helped plan Chicago. Burnham Park is named after him.",
+      "levels": {
+        "starter": "A man named Burnham planned Baguio. A park has his name!",
+        "early": "Daniel Burnham planned Baguio about 120 years ago. He also helped plan Chicago!",
+        "growing": "Baguio was planned about 120 years ago by Daniel Burnham. He was the same architect who helped plan Chicago. Burnham Park is named after him."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Americans built Baguio in the early 1900s as a cool mountain retreat from the heat of Manila, and government offices moved up there every summer.",
+      "levels": {
+        "starter": "Americans built Baguio long ago. It was a cool place to rest!",
+        "early": "Americans built Baguio in the early 1900s. It was a cool place away from hot Manila!",
+        "growing": "Americans built Baguio in the early 1900s as a cool mountain escape from hot Manila. Government offices moved up there every summer!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Baguio is one of the rainiest cities in the Philippines. Once, more than 45 inches of rain fell on the city in a single day, one of the biggest downpours ever measured anywhere.",
+      "levels": {
+        "starter": "Baguio is very rainy. One day, so much rain fell!",
+        "early": "Baguio is one of the rainiest cities in the Philippines. Once, more than 45 inches fell in one day!",
+        "growing": "Baguio is one of the rainiest cities in the Philippines. Once, more than 45 inches of rain fell in a single day. It was one of the biggest downpours ever measured!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Many athletes believe training in thin mountain air makes them stronger, so Philippine boxers and other national teams train in Baguio. Famous boxer Manny Pacquiao prepared for many of his fights there.",
+      "levels": {
+        "starter": "Boxers train in high Baguio. They say thin air helps!",
+        "early": "Boxers and other teams train in Baguio. They believe the thin mountain air makes them stronger!",
+        "growing": "Many athletes believe thin mountain air makes them stronger. So Philippine boxers and other national teams train in Baguio. Famous boxer Manny Pacquiao got ready for many fights there."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "In the mountains around Baguio, people play gangsa, flat bronze gongs beaten in a line as dancers circle with arms stretched out like birds.",
+      "levels": {
+        "starter": "People near Baguio play flat gongs. Dancers move like birds!",
+        "early": "In the mountains near Baguio, people play gangsa. These are flat bronze gongs! Dancers spread their arms like birds.",
+        "growing": "In the mountains around Baguio, people play gangsa, flat bronze gongs beaten in a line. Dancers circle with arms stretched out like birds!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Christmas in Baguio feels extra special because the weather is chilly, and the city glows with lights while families bundle up in sweaters for the Christmas season.",
+      "levels": {
+        "starter": "Christmas in Baguio is chilly. The city glows with lights!",
+        "early": "Christmas in Baguio feels extra special. It is chilly, and the city glows with lights!",
+        "growing": "Christmas in Baguio feels extra special because the weather is chilly. The city glows with lights, and families bundle up in sweaters."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The Philippine Military Academy in Baguio trains the country's future army, navy, and air force officers, and crowds watch cadets march in sharp formation at parades.",
+      "levels": {
+        "starter": "Future army leaders learn in Baguio. Crowds watch them march!",
+        "early": "The Philippine Military Academy is in Baguio. It trains future army, navy, and air force officers! Crowds watch them march.",
+        "growing": "The Philippine Military Academy in Baguio trains future army, navy, and air force officers. Crowds watch the cadets march in sharp lines at parades."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Baguio is full of ukay-ukay shops, where people hunt through piles of secondhand clothes for treasures at bargain prices.",
+      "levels": {
+        "starter": "Baguio has ukay-ukay shops. People hunt for used clothes!",
+        "early": "Baguio is full of ukay-ukay shops. People dig through piles of used clothes for treasures!",
+        "growing": "Baguio is full of ukay-ukay shops. People hunt through piles of secondhand clothes, looking for treasures at bargain prices!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "At Wright Park in Baguio, kids ride ponies along a shady trail, some with manes dyed bright pink or green by their owners.",
+      "levels": {
+        "starter": "Kids ride ponies in Baguio. Some have pink or green manes!",
+        "early": "At Wright Park in Baguio, kids ride ponies. Some have manes dyed pink or green!",
+        "growing": "At Wright Park in Baguio, kids ride ponies along a shady trail. Some ponies have manes dyed bright pink or green by their owners!"
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-mar",
   "facts": [
-    { "topic": "geography", "text": "Laayoune is a desert city in the Sahara, about 15 miles from the Atlantic Ocean. Sandy plains stretch in every direction, and ocean breezes keep it cooler than the deep desert." },
-    { "topic": "geography", "text": "The city sits beside the Saguia el-Hamra, a riverbed that is dry for most of the year. Its name means the red canal, because of the reddish color of the earth there." },
-    { "topic": "language", "text": "The name Laayoune comes from Arabic words meaning the springs, because the first homes were built near pools of fresh water in the dry riverbed." },
-    { "topic": "language", "text": "People in Laayoune speak Arabic, including a desert dialect called Hassaniya. Many people also know French, and some older families still speak Spanish." },
-    { "topic": "religion", "text": "Nearly everyone in Laayoune is Muslim. Five times a day, the call to prayer rings out from the mosques, including the big Moulay Abdel Aziz Mosque in the center of town." },
-    { "topic": "population", "text": "About 200,000 people live in Laayoune, which makes it the biggest city for hundreds of miles in this part of the Sahara." },
-    { "topic": "culture", "text": "Many families here are Sahrawi, a desert people who once traveled with camels and lived in tents. Women often wear a long, bright, flowing wrap called a melhfa." },
-    { "topic": "culture", "text": "Guests are welcomed with mint tea poured from high above the glass to make it foamy. It is polite to drink three small glasses, one after another." },
-    { "topic": "food", "text": "Couscous, tiny steamed grains of wheat piled high with vegetables and meat, is a favorite family meal, especially on Fridays." },
-    { "topic": "food", "text": "Camel meat and camel milk are traditional foods in the desert around Laayoune. Sweet dates and warm flat bread are eaten almost every day." },
-    { "topic": "animals", "text": "Dromedary camels, the kind with one hump, are raised around Laayoune. They can go for days without drinking and can close their nostrils to keep out blowing sand." },
-    { "topic": "animals", "text": "Small desert creatures live in the sand near the city, like the fennec fox, whose enormous ears help it stay cool and hear insects moving underground." },
-    { "topic": "landmarks", "text": "The Mechouar is a huge open square in the middle of town where people gather in the cool evenings for celebrations and strolls." },
-    { "topic": "landmarks", "text": "Bird Hill is a small park in the city where families visit an aviary full of colorful birds and enjoy a bit of green in the desert." },
-    { "topic": "landmarks", "text": "Many older buildings in the center have white, rounded domes on top. Spanish settlers built them in a style that keeps the rooms cool in the heat." },
-    { "topic": "history", "text": "Laayoune is a young city. It was founded in the 1930s, less than 100 years ago, which makes it one of the newest big cities in all of Africa." },
-    { "topic": "history", "text": "For hundreds of years before the city existed, camel caravans crossed this desert carrying salt, cloth, and dates between the coast and towns far inland." },
-    { "topic": "science", "text": "Inland from Laayoune is a huge phosphate mine. Phosphate helps make fertilizer for farms, and a conveyor belt about 60 miles long, one of the longest in the world, carries the rock to the coast." },
-    { "topic": "geography", "text": "Ocean fog often rolls over the city in the morning. The Sahara here gets only a tiny bit of rain each year, so the fog gives thirsty plants a little drink." },
-    { "topic": "geography", "text": "Far out in the Atlantic, to the northwest of Laayoune, lie the Canary Islands, which belong to Spain." },
-    { "topic": "fun", "text": "Wind and sand sculpt the dunes near Laayoune into ever-changing shapes, and visitors love to ride camels or slide down the soft, sandy slopes." },
-    { "topic": "sports", "text": "Soccer is the favorite sport, and kids play it in the sandy streets. The city has a stadium that seats about 30,000 cheering fans." },
-    { "topic": "music", "text": "Sahrawi music features drums, clapping, and poems that are sung. At weddings and festivals, people dance in long, colorful robes late into the night." },
-    { "topic": "holidays", "text": "During Eid al-Fitr, at the end of the holy month of Ramadan, families in Laayoune dress in new clothes, visit relatives, and share sweets and big meals." },
-    { "topic": "people", "text": "Many grandparents in Laayoune grew up as nomads, moving their tents from place to place across the desert to find grass and water for their animals." }
+    {
+      "topic": "geography",
+      "text": "Laayoune is a desert city in the Sahara, about 15 miles from the Atlantic Ocean. Sandy plains stretch in every direction, and ocean breezes keep it cooler than the deep desert.",
+      "levels": {
+        "starter": "Laayoune is a city in the Sahara. Ocean winds make it cooler!",
+        "early": "Laayoune is a desert city near the ocean. Ocean breezes keep it cooler than the deep desert!",
+        "growing": "Laayoune is a desert city in the Sahara, about 15 miles from the Atlantic Ocean. Sandy plains stretch all around, but ocean breezes keep it cooler than the deep desert."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The city sits beside the Saguia el-Hamra, a riverbed that is dry for most of the year. Its name means the red canal, because of the reddish color of the earth there.",
+      "levels": {
+        "starter": "A dry riverbed is by Laayoune. Its name means the red canal!",
+        "early": "Laayoune sits by a riverbed that is mostly dry. Its name means the red canal, for its red earth!",
+        "growing": "Laayoune sits beside the Saguia el-Hamra. This riverbed is dry for most of the year. Its name means the red canal, because the earth there is reddish."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Laayoune comes from Arabic words meaning the springs, because the first homes were built near pools of fresh water in the dry riverbed.",
+      "levels": {
+        "starter": "Laayoune means the springs. The first homes were by fresh water!",
+        "early": "The name Laayoune means the springs in Arabic. The first homes were built near pools of fresh water!",
+        "growing": "The name Laayoune comes from Arabic words meaning the springs. The first homes were built near pools of fresh water in the dry riverbed."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Laayoune speak Arabic, including a desert dialect called Hassaniya. Many people also know French, and some older families still speak Spanish.",
+      "levels": {
+        "starter": "People in Laayoune speak Arabic. Some speak French or Spanish too!",
+        "early": "People in Laayoune speak Arabic. Many also know French. Some older families speak Spanish!",
+        "growing": "In Laayoune, people speak Arabic, including a desert dialect called Hassaniya. Many also know French. Some older families still speak Spanish."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Nearly everyone in Laayoune is Muslim. Five times a day, the call to prayer rings out from the mosques, including the big Moulay Abdel Aziz Mosque in the center of town.",
+      "levels": {
+        "starter": "Almost everyone in Laayoune is Muslim. There is a big mosque in town!",
+        "early": "Nearly everyone in Laayoune is Muslim. Five times a day, the call to prayer rings out!",
+        "growing": "Nearly everyone in Laayoune is Muslim. The call to prayer rings out five times a day. The big Moulay Abdel Aziz Mosque stands in the center of town."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 200,000 people live in Laayoune, which makes it the biggest city for hundreds of miles in this part of the Sahara.",
+      "levels": {
+        "starter": "Lots of people live in Laayoune. No city nearby is bigger!",
+        "early": "About 200,000 people live in Laayoune. It is the biggest city for hundreds of miles!",
+        "growing": "Laayoune is home to about 200,000 people. It is the largest city for hundreds of miles in this part of the Sahara."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Many families here are Sahrawi, a desert people who once traveled with camels and lived in tents. Women often wear a long, bright, flowing wrap called a melhfa.",
+      "levels": {
+        "starter": "Many families here are Sahrawi. They once lived in tents!",
+        "early": "Many families in Laayoune are Sahrawi. They are desert people who once traveled with camels!",
+        "growing": "Many families in Laayoune are Sahrawi. They are a desert people who once traveled with camels and lived in tents. Women often wear a long, bright, flowing wrap called a melhfa."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Guests are welcomed with mint tea poured from high above the glass to make it foamy. It is polite to drink three small glasses, one after another.",
+      "levels": {
+        "starter": "Guests get mint tea. It is poured from up high!",
+        "early": "In Laayoune, guests get mint tea poured from up high. It is polite to drink three glasses!",
+        "growing": "Guests in Laayoune are welcomed with mint tea. It is poured from high above the glass to make it foamy! It is polite to drink three small glasses, one after another."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Couscous, tiny steamed grains of wheat piled high with vegetables and meat, is a favorite family meal, especially on Fridays.",
+      "levels": {
+        "starter": "Couscous is tiny grains of wheat. Families eat it on Fridays!",
+        "early": "Couscous is tiny steamed grains of wheat. It is piled high with vegetables and meat. Families love it, especially on Fridays!",
+        "growing": "Couscous is made of tiny steamed grains of wheat, piled high with vegetables and meat. It is a favorite family meal, especially on Fridays."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Camel meat and camel milk are traditional foods in the desert around Laayoune. Sweet dates and warm flat bread are eaten almost every day.",
+      "levels": {
+        "starter": "People near Laayoune drink camel milk! They eat sweet dates too.",
+        "early": "Camel meat and milk are desert foods near Laayoune. Sweet dates and warm bread are eaten almost every day!",
+        "growing": "In the desert around Laayoune, people have long eaten camel meat and drunk camel milk. Sweet dates and warm flat bread are on the table almost every day."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Dromedary camels, the kind with one hump, are raised around Laayoune. They can go for days without drinking and can close their nostrils to keep out blowing sand.",
+      "levels": {
+        "starter": "Camels with one hump live near Laayoune. They can shut their noses!",
+        "early": "One-hump camels are raised around Laayoune. They can go for days without a drink!",
+        "growing": "Dromedary camels, the kind with one hump, are raised around Laayoune. They can go for days without drinking and can close their nostrils against blowing sand."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Small desert creatures live in the sand near the city, like the fennec fox, whose enormous ears help it stay cool and hear insects moving underground.",
+      "levels": {
+        "starter": "The fennec fox lives near Laayoune. It has very big ears!",
+        "early": "The fennec fox lives in the sand near Laayoune. Its huge ears help it stay cool!",
+        "growing": "Small desert animals live in the sand near the city, like the fennec fox. Its enormous ears help it stay cool and hear insects moving underground."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Mechouar is a huge open square in the middle of town where people gather in the cool evenings for celebrations and strolls.",
+      "levels": {
+        "starter": "Laayoune has a huge square. People meet there in the evening!",
+        "early": "The Mechouar is a huge square in Laayoune. People gather there on cool evenings to walk and party!",
+        "growing": "The Mechouar is a huge open square in the middle of town. In the cool evenings, people gather there for celebrations and strolls."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Bird Hill is a small park in the city where families visit an aviary full of colorful birds and enjoy a bit of green in the desert.",
+      "levels": {
+        "starter": "Bird Hill is a small park. It has lots of colorful birds!",
+        "early": "Bird Hill is a small park in Laayoune. Families visit to see colorful birds!",
+        "growing": "Bird Hill is a small park in Laayoune. Families visit its aviary, which is full of colorful birds. The park adds a bit of green to the desert."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Many older buildings in the center have white, rounded domes on top. Spanish settlers built them in a style that keeps the rooms cool in the heat.",
+      "levels": {
+        "starter": "Old buildings here have white domes. They keep rooms cool!",
+        "early": "Many old buildings in Laayoune have white, round domes. Spanish settlers built them to stay cool inside!",
+        "growing": "In the center of Laayoune, many older buildings are topped with white, rounded domes. Spanish settlers built them this way to keep the rooms cool in the heat."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Laayoune is a young city. It was founded in the 1930s, less than 100 years ago, which makes it one of the newest big cities in all of Africa.",
+      "levels": {
+        "starter": "Laayoune is a very young city. Few big cities in Africa are newer!",
+        "early": "Laayoune was founded in the 1930s. It is one of the newest big cities in Africa!",
+        "growing": "Laayoune was founded in the 1930s, less than 100 years ago. It is one of the newest big cities in all of Africa!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "For hundreds of years before the city existed, camel caravans crossed this desert carrying salt, cloth, and dates between the coast and towns far inland.",
+      "levels": {
+        "starter": "Long ago, camels crossed this desert. They carried salt and dates!",
+        "early": "Long before Laayoune was built, camel caravans crossed this desert. They carried salt, cloth, and dates!",
+        "growing": "For hundreds of years before the city existed, camel caravans crossed this desert. They carried salt, cloth, and dates between the coast and towns far inland."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Inland from Laayoune is a huge phosphate mine. Phosphate helps make fertilizer for farms, and a conveyor belt about 60 miles long, one of the longest in the world, carries the rock to the coast.",
+      "levels": {
+        "starter": "Near Laayoune, a long belt moves rock! It is one of Earth's longest.",
+        "early": "A big mine is inland from Laayoune. Its rock rides a belt about 60 miles long!",
+        "growing": "Inland from Laayoune is a huge mine of phosphate, used to make fertilizer. A conveyor belt about 60 miles long carries rock to the coast. It is one of the world's longest!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Ocean fog often rolls over the city in the morning. The Sahara here gets only a tiny bit of rain each year, so the fog gives thirsty plants a little drink.",
+      "levels": {
+        "starter": "Fog rolls in from the sea. It gives plants a drink!",
+        "early": "Ocean fog often rolls over Laayoune in the morning. It barely rains, so the fog helps thirsty plants!",
+        "growing": "Ocean fog often rolls over the city in the morning. This part of the Sahara gets only a tiny bit of rain each year. The fog gives thirsty plants a little drink!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Far out in the Atlantic, to the northwest of Laayoune, lie the Canary Islands, which belong to Spain.",
+      "levels": {
+        "starter": "The Canary Islands are out at sea. They belong to Spain!",
+        "early": "The Canary Islands are far out in the Atlantic Ocean. They belong to Spain!",
+        "growing": "The Canary Islands lie far out in the Atlantic Ocean, to the northwest of Laayoune. These islands belong to Spain."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Wind and sand sculpt the dunes near Laayoune into ever-changing shapes, and visitors love to ride camels or slide down the soft, sandy slopes.",
+      "levels": {
+        "starter": "The wind shapes sand hills near Laayoune. You can slide down them!",
+        "early": "Wind shapes the sand dunes near Laayoune. Visitors love to ride camels or slide down the dunes!",
+        "growing": "Near Laayoune, wind and sand keep changing the shapes of the dunes. Visitors love to ride camels or slide down the soft, sandy slopes."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport, and kids play it in the sandy streets. The city has a stadium that seats about 30,000 cheering fans.",
+      "levels": {
+        "starter": "Kids in Laayoune love soccer. They play in sandy streets!",
+        "early": "Soccer is the favorite sport in Laayoune. The stadium holds about 30,000 fans!",
+        "growing": "Soccer is the favorite sport, and kids play it in the sandy streets of Laayoune. The city's stadium seats about 30,000 cheering fans!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Sahrawi music features drums, clapping, and poems that are sung. At weddings and festivals, people dance in long, colorful robes late into the night.",
+      "levels": {
+        "starter": "Sahrawi music has drums and clapping. People dance late at night!",
+        "early": "Sahrawi music has drums, clapping, and sung poems. At weddings, people dance late into the night!",
+        "growing": "Sahrawi music is full of drums, clapping, and sung poems. At weddings and festivals, people in long, colorful robes dance late into the night."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "During Eid al-Fitr, at the end of the holy month of Ramadan, families in Laayoune dress in new clothes, visit relatives, and share sweets and big meals.",
+      "levels": {
+        "starter": "Eid comes at the end of Ramadan. Families share sweets!",
+        "early": "Eid al-Fitr comes at the end of Ramadan. Families in Laayoune wear new clothes and share sweets!",
+        "growing": "Eid al-Fitr comes at the end of Ramadan, the holy month. Families in Laayoune dress in new clothes, visit relatives, and share sweets and big meals."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Many grandparents in Laayoune grew up as nomads, moving their tents from place to place across the desert to find grass and water for their animals.",
+      "levels": {
+        "starter": "Many grandparents grew up in tents. They moved from place to place!",
+        "early": "Many grandparents in Laayoune grew up as nomads. They moved their tents to find grass and water!",
+        "growing": "Many grandparents in Laayoune grew up as nomads. They moved their tents across the desert to find grass and water for their animals."
+      }
+    }
   ]
 }

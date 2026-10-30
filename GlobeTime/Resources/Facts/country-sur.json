@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-south-america",
   "facts": [
-    { "topic": "geography", "text": "Suriname is the smallest country in South America. It sits on the northern coast, facing the Atlantic Ocean, tucked between Guyana and French Guiana." },
-    { "topic": "geography", "text": "More than nine tenths of Suriname is covered in thick green rainforest. It is one of the most forested countries on the whole planet." },
-    { "topic": "landmarks", "text": "The Central Suriname Nature Reserve protects about 4 million acres of untouched rainforest, with waterfalls and a giant bald rock dome called the Voltzberg." },
-    { "topic": "population", "text": "Only about 600,000 people live in Suriname, fewer than in many single cities. Most of them live near the coast, and the capital, Paramaribo, is the biggest town." },
-    { "topic": "language", "text": "Dutch is the official language of Suriname, the only country in South America where that is true. Kids learn it at school, and street signs are written in Dutch." },
-    { "topic": "language", "text": "Many people in Suriname also speak Sranan Tongo, a friendly language that mixes English, Dutch, and African words. Hello is fa waka, which means how are you walking." },
-    { "topic": "culture", "text": "Suriname is home to people whose families came from India, Indonesia, Africa, China, the Netherlands, and the native peoples of the forest. Together they make one of the most mixed cultures in the world." },
-    { "topic": "religion", "text": "In Paramaribo, a large mosque and a Jewish synagogue stand right next door to each other, and people of both faiths have been friendly neighbors for a long time." },
-    { "topic": "religion", "text": "People in Suriname follow many religions. Hindu temples, Christian churches, and mosques all stand in the same cities, and everyone gets days off for each other's holidays." },
-    { "topic": "landmarks", "text": "Paramaribo's old town is full of white wooden houses with green shutters and red roofs built by the Dutch long ago. People call it the Wooden City." },
-    { "topic": "landmarks", "text": "The Saint Peter and Paul Cathedral in Paramaribo is one of the biggest wooden buildings in the Americas. Inside, the walls and ceiling are carved from warm, unpainted cedar wood." },
-    { "topic": "food", "text": "A favorite dish in Suriname is pom, a baked casserole made of chicken and a grated root called tayer. Families make it for birthdays and holidays." },
-    { "topic": "food", "text": "Roti is popular in Suriname. It is a soft, warm flatbread wrapped around curried chicken, potatoes, and long green beans, and people eat it with their hands." },
-    { "topic": "animals", "text": "Giant leatherback sea turtles, some weighing more than 1,000 pounds, crawl onto the beaches of Galibi in Suriname to lay their eggs in the sand." },
-    { "topic": "animals", "text": "A tiny bright blue frog with black spots, the blue poison dart frog, lives in a small patch of forest in southern Suriname. Its color warns animals not to eat it." },
-    { "topic": "animals", "text": "Suriname's rainforest is home to jaguars, giant river otters, sloths, and harpy eagles, one of the most powerful eagles on Earth, with claws as big as a bear's." },
-    { "topic": "history", "text": "A long time ago, the Dutch and the English made a trade. The Dutch kept Suriname, and the English got a small town called New Amsterdam, which is now New York City!" },
-    { "topic": "history", "text": "Suriname became an independent country in 1975 after being ruled by the Netherlands for about 300 years. Its flag has green, white, and red stripes with a yellow star." },
-    { "topic": "sports", "text": "A swimmer from Suriname named Anthony Nesty won an Olympic gold medal in the butterfly race. He is a national hero, and kids in Paramaribo dream of swimming like him." },
-    { "topic": "music", "text": "Kaseko is Suriname's lively party music, with drums, horns, and singing. The name is said to come from the French words for break the body, because people dance so hard." },
-    { "topic": "holidays", "text": "On New Year's Eve in Suriname, people set off pagaras, long ribbons of red firecrackers that can stretch down an entire city block and pop for many minutes." },
-    { "topic": "holidays", "text": "Suriname celebrates Holi, the Hindu festival of colors, which they call Phagwa. People throw colored powder and water at each other until everyone is covered in rainbows." },
-    { "topic": "science", "text": "A huge lake in the middle of Suriname called the Brokopondo Reservoir was made by people. A dam holds back the river, and the rushing water makes electricity for the country." },
-    { "topic": "fun", "text": "In Suriname, cars drive on the left side of the road, like in England, even though almost every other country in South America drives on the right." },
-    { "topic": "people", "text": "Maroon people in Suriname, whose ancestors built free villages deep in the rainforest long ago, are famous for carving beautiful patterns into wooden stools, paddles, and doors." }
+    {
+      "topic": "geography",
+      "text": "Suriname is the smallest country in South America. It sits on the northern coast, facing the Atlantic Ocean, tucked between Guyana and French Guiana.",
+      "levels": {
+        "starter": "Meet Suriname! No country in South America is smaller.",
+        "early": "Suriname is the smallest country in South America. It sits on the coast by the Atlantic Ocean!",
+        "growing": "Suriname is the smallest country in South America. It sits on the northern coast facing the Atlantic Ocean, between Guyana and French Guiana."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "More than nine tenths of Suriname is covered in thick green rainforest. It is one of the most forested countries on the whole planet.",
+      "levels": {
+        "starter": "Suriname is almost all rainforest! It is so green.",
+        "early": "More than nine tenths of Suriname is thick rainforest. Few countries on Earth have more forest!",
+        "growing": "Thick green rainforest covers more than nine tenths of Suriname. It is one of the most forested countries on the whole planet!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Central Suriname Nature Reserve protects about 4 million acres of untouched rainforest, with waterfalls and a giant bald rock dome called the Voltzberg.",
+      "levels": {
+        "starter": "Lots of wild forest is kept safe! It has waterfalls and a big rock.",
+        "early": "The Central Suriname Nature Reserve protects a huge rainforest. It has waterfalls and a giant rock dome!",
+        "growing": "The Central Suriname Nature Reserve protects about 4 million acres of untouched rainforest. It has waterfalls and a giant bald rock dome called the Voltzberg!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Only about 600,000 people live in Suriname, fewer than in many single cities. Most of them live near the coast, and the capital, Paramaribo, is the biggest town.",
+      "levels": {
+        "starter": "Not many people live in Suriname. Most live by the coast!",
+        "early": "Only about 600,000 people live in Suriname. That is fewer than in many cities! Most live near the coast.",
+        "growing": "Only about 600,000 people live in Suriname, fewer than in many single cities. Most live near the coast, and Paramaribo, the capital, is the biggest town."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Dutch is the official language of Suriname, the only country in South America where that is true. Kids learn it at school, and street signs are written in Dutch.",
+      "levels": {
+        "starter": "Kids in Suriname learn Dutch at school! Street signs are in Dutch.",
+        "early": "In Suriname, the official language is Dutch. No other South American country can say that! Street signs are in Dutch.",
+        "growing": "Suriname is the only country in South America where Dutch is the official language. Kids learn it at school, and street signs are written in Dutch."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Many people in Suriname also speak Sranan Tongo, a friendly language that mixes English, Dutch, and African words. Hello is fa waka, which means how are you walking.",
+      "levels": {
+        "starter": "In Suriname, hello can be fa waka! It means how are you walking.",
+        "early": "Many people in Suriname speak Sranan Tongo. Hello is fa waka. It means how are you walking!",
+        "growing": "Many people in Suriname also speak Sranan Tongo, which mixes English, Dutch, and African words. Hello is fa waka, which means how are you walking!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Suriname is home to people whose families came from India, Indonesia, Africa, China, the Netherlands, and the native peoples of the forest. Together they make one of the most mixed cultures in the world.",
+      "levels": {
+        "starter": "What a mix of people Suriname has! Their families came from many lands.",
+        "early": "Families in Suriname came from India, Africa, China, and more. It has one of the world's most mixed cultures!",
+        "growing": "People in Suriname have families from India, Indonesia, Africa, China, and the Netherlands. Others come from native forest peoples. Together they make one of the world's most mixed cultures!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "In Paramaribo, a large mosque and a Jewish synagogue stand right next door to each other, and people of both faiths have been friendly neighbors for a long time.",
+      "levels": {
+        "starter": "A mosque and synagogue are next door! Their people are good friends.",
+        "early": "In Paramaribo, a mosque and synagogue stand side by side! Both faiths have long been friendly neighbors.",
+        "growing": "In Paramaribo, a large mosque and a Jewish synagogue stand right next door. For a long time, people of both faiths have been friendly neighbors."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "People in Suriname follow many religions. Hindu temples, Christian churches, and mosques all stand in the same cities, and everyone gets days off for each other's holidays.",
+      "levels": {
+        "starter": "People in Suriname have many faiths. Everyone gets each faith's holidays off!",
+        "early": "Suriname has temples, churches, and mosques in the same cities. Everyone gets days off for each other's holidays!",
+        "growing": "People in Suriname follow many religions. Hindu temples, Christian churches, and mosques stand in the same cities. Everyone even gets days off for each other's holidays!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Paramaribo's old town is full of white wooden houses with green shutters and red roofs built by the Dutch long ago. People call it the Wooden City.",
+      "levels": {
+        "starter": "Paramaribo has lots of white wood houses! People call it the Wooden City.",
+        "early": "Paramaribo's old town has white wooden houses with red roofs. People call it the Wooden City!",
+        "growing": "Paramaribo's old town is full of white wooden houses with green shutters and red roofs. The Dutch built them long ago, and people call it the Wooden City!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Saint Peter and Paul Cathedral in Paramaribo is one of the biggest wooden buildings in the Americas. Inside, the walls and ceiling are carved from warm, unpainted cedar wood.",
+      "levels": {
+        "starter": "Paramaribo has a giant wood church! Inside, the walls are bare wood.",
+        "early": "Saint Peter and Paul Cathedral is in Paramaribo. It is among the biggest wooden buildings in the Americas!",
+        "growing": "In Paramaribo stands Saint Peter and Paul Cathedral, one of the Americas' biggest wooden buildings. Inside, its walls and ceiling are made of warm, unpainted cedar wood."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite dish in Suriname is pom, a baked casserole made of chicken and a grated root called tayer. Families make it for birthdays and holidays.",
+      "levels": {
+        "starter": "Pom is a baked chicken dish! Families make it for birthdays.",
+        "early": "Pom is a favorite dish in Suriname. It is baked chicken with a grated root called tayer!",
+        "growing": "Pom is a favorite dish in Suriname. It is a baked casserole of chicken and a grated root called tayer. Families make it for birthdays and holidays!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Roti is popular in Suriname. It is a soft, warm flatbread wrapped around curried chicken, potatoes, and long green beans, and people eat it with their hands.",
+      "levels": {
+        "starter": "Roti is a soft, warm bread! People eat it with their hands.",
+        "early": "Roti is popular in Suriname. It is soft flatbread wrapped around chicken and potatoes. People eat it with their hands!",
+        "growing": "Roti is a popular meal in Suriname. A soft, warm flatbread is wrapped around curried chicken, potatoes, and long green beans. People eat it with their hands!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Giant leatherback sea turtles, some weighing more than 1,000 pounds, crawl onto the beaches of Galibi in Suriname to lay their eggs in the sand.",
+      "levels": {
+        "starter": "Giant sea turtles come to Galibi! They lay eggs in the sand.",
+        "early": "Giant leatherback turtles crawl onto the beaches of Galibi. They lay their eggs in the sand!",
+        "growing": "Giant leatherback sea turtles crawl onto the beaches of Galibi in Suriname. Some weigh more than 1,000 pounds! They lay their eggs in the sand."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "A tiny bright blue frog with black spots, the blue poison dart frog, lives in a small patch of forest in southern Suriname. Its color warns animals not to eat it.",
+      "levels": {
+        "starter": "A tiny blue frog lives in Suriname! Its color says do not eat me.",
+        "early": "The blue poison dart frog is tiny and bright blue. Its color warns animals not to eat it!",
+        "growing": "The blue poison dart frog is tiny and bright blue with black spots. It lives in a small patch of forest in southern Suriname. Its color warns animals not to eat it!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Suriname's rainforest is home to jaguars, giant river otters, sloths, and harpy eagles, one of the most powerful eagles on Earth, with claws as big as a bear's.",
+      "levels": {
+        "starter": "Jaguars and sloths live in Suriname! Harpy eagles have claws like a bear!",
+        "early": "Jaguars, giant otters, and sloths live in Suriname's rainforest. Harpy eagles there have claws as big as a bear's!",
+        "growing": "Jaguars, giant river otters, sloths, and harpy eagles live in Suriname's rainforest. The harpy eagle is one of the most powerful eagles on Earth. Its claws are as big as a bear's!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "A long time ago, the Dutch and the English made a trade. The Dutch kept Suriname, and the English got a small town called New Amsterdam, which is now New York City!",
+      "levels": {
+        "starter": "The Dutch traded to keep Suriname! England got a town, now New York.",
+        "early": "Long ago, the Dutch and English made a trade. The Dutch kept Suriname. The English got New Amsterdam, now New York City!",
+        "growing": "Long ago, the Dutch and the English made a trade. The Dutch kept Suriname, and the English got a small town called New Amsterdam. That town is now New York City!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Suriname became an independent country in 1975 after being ruled by the Netherlands for about 300 years. Its flag has green, white, and red stripes with a yellow star.",
+      "levels": {
+        "starter": "Suriname became its own country! Its flag has a yellow star.",
+        "early": "Suriname became its own country in 1975. Its flag has stripes and a yellow star!",
+        "growing": "Suriname became an independent country in 1975, after about 300 years of Dutch rule. Its flag has green, white, and red stripes with a yellow star."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "A swimmer from Suriname named Anthony Nesty won an Olympic gold medal in the butterfly race. He is a national hero, and kids in Paramaribo dream of swimming like him.",
+      "levels": {
+        "starter": "Anthony Nesty is a swimming hero! He won Olympic gold.",
+        "early": "Swimmer Anthony Nesty won an Olympic gold medal! He is a national hero in Suriname.",
+        "growing": "Anthony Nesty, a swimmer from Suriname, won an Olympic gold medal in the butterfly race. Kids in Paramaribo dream of swimming like this national hero!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Kaseko is Suriname's lively party music, with drums, horns, and singing. The name is said to come from the French words for break the body, because people dance so hard.",
+      "levels": {
+        "starter": "Kaseko is fun party music! People dance so hard to it.",
+        "early": "Kaseko is lively party music with drums, horns, and singing. People dance very hard to it!",
+        "growing": "Kaseko is Suriname's lively party music, with drums, horns, and singing. Its name is said to come from French words for break the body. That is because people dance so hard!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On New Year's Eve in Suriname, people set off pagaras, long ribbons of red firecrackers that can stretch down an entire city block and pop for many minutes.",
+      "levels": {
+        "starter": "On New Year's Eve, red firecrackers pop! Some stretch down a whole block.",
+        "early": "On New Year's Eve, people set off pagaras. These long ribbons of red firecrackers pop for minutes!",
+        "growing": "On New Year's Eve in Suriname, people set off pagaras. These are long ribbons of red firecrackers. Some stretch down an entire city block and pop for many minutes!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Suriname celebrates Holi, the Hindu festival of colors, which they call Phagwa. People throw colored powder and water at each other until everyone is covered in rainbows.",
+      "levels": {
+        "starter": "In Suriname, Holi is called Phagwa! People throw colors at each other.",
+        "early": "Suriname celebrates Holi, the Hindu festival of colors. They call it Phagwa! People throw colored powder and water.",
+        "growing": "Suriname celebrates Holi, the Hindu festival of colors, and calls it Phagwa. People throw colored powder and water at each other. Soon everyone is covered in rainbows!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A huge lake in the middle of Suriname called the Brokopondo Reservoir was made by people. A dam holds back the river, and the rushing water makes electricity for the country.",
+      "levels": {
+        "starter": "People made a huge lake in Suriname! Its water makes power.",
+        "early": "The Brokopondo Reservoir is a huge lake made by people. A dam holds back the river. The water makes electricity!",
+        "growing": "A huge lake in the middle of Suriname, the Brokopondo Reservoir, was made by people. A dam holds back a river, and the rushing water makes electricity for the country."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "In Suriname, cars drive on the left side of the road, like in England, even though almost every other country in South America drives on the right.",
+      "levels": {
+        "starter": "In Suriname, cars drive on the left! That is like England.",
+        "early": "Cars in Suriname drive on the left, like in England! Almost all other South American countries use the right.",
+        "growing": "In Suriname, cars drive on the left side of the road, just like in England. Yet almost every other country in South America drives on the right!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Maroon people in Suriname, whose ancestors built free villages deep in the rainforest long ago, are famous for carving beautiful patterns into wooden stools, paddles, and doors.",
+      "levels": {
+        "starter": "Maroon people carve pretty wood patterns! They carve stools, paddles, and doors.",
+        "early": "The Maroon people of Suriname are famous for carving. They carve beautiful patterns into stools, paddles, and doors!",
+        "growing": "Long ago, the ancestors of Suriname's Maroon people built free villages deep in the rainforest. The Maroons are famous for carving beautiful patterns into wooden stools, paddles, and doors."
+      }
+    }
   ]
 }

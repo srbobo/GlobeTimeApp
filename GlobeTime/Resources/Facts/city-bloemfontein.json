@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-zaf",
   "facts": [
-    { "topic": "geography", "text": "Bloemfontein sits on the wide, flat grasslands in the very middle of South Africa, about 4,600 feet above sea level, so the air is dry and the nights can get chilly." },
-    { "topic": "government", "text": "South Africa has three capital cities, and Bloemfontein is the judicial capital, which means one of the country's highest courts meets there." },
-    { "topic": "language", "text": "The name Bloemfontein comes from Dutch and Afrikaans words that mean fountain of flowers, which is a lovely name for a city on the dry plains." },
-    { "topic": "fun", "text": "Bloemfontein is nicknamed the City of Roses, and every spring it holds a rose festival where thousands of blooms fill the gardens and parks." },
-    { "topic": "people", "text": "The writer John Ronald Reuel Tolkien, who created The Hobbit and The Lord of the Rings, was born in Bloemfontein in 1892." },
-    { "topic": "history", "text": "Bloemfontein began in the 1840s as a tiny fort and trading post beside a spring on the open plains, and it slowly grew into a city." },
-    { "topic": "landmarks", "text": "Naval Hill rises right in the middle of Bloemfontein, and on top is a nature reserve where giraffes and zebras wander with the city all around them." },
-    { "topic": "landmarks", "text": "A giant bronze statue of Nelson Mandela stands on Naval Hill, more than 20 feet tall, looking out over the whole city." },
-    { "topic": "landmarks", "text": "The Fourth Raadsaal is a grand old building with a dome where lawmakers have met for more than a hundred years, and the province's leaders still gather there." },
-    { "topic": "population", "text": "About half a million people live in Bloemfontein, and the wider area around it is called Mangaung, which means place of cheetahs in the Sesotho language." },
-    { "topic": "language", "text": "Many families in Bloemfontein speak Afrikaans or Sesotho at home, and most people can also chat in English, so you hear several languages on one street." },
-    { "topic": "food", "text": "A favorite way to eat in Bloemfontein is a braai, a South African barbecue where friends grill sausages and meat over a wood fire and share stories." },
-    { "topic": "food", "text": "Pap, a soft porridge made from ground corn, is eaten in Bloemfontein with tomato and onion sauce, and it tastes a bit like thick grits." },
-    { "topic": "religion", "text": "Most people in Bloemfontein are Christian, and the city's famous Twin Towered Church, built in the 1800s, has two tall pointed steeples you can see from far away." },
-    { "topic": "sports", "text": "Bloemfontein loves rugby, and its team is called the Cheetahs, named after the fastest land animal on Earth." },
-    { "topic": "science", "text": "Just outside Bloemfontein is the Boyden Observatory, where astronomers have pointed big telescopes at the stars under clear, dark skies for about a hundred years." },
-    { "topic": "science", "text": "Bloemfontein has a planetarium on Naval Hill where kids can lie back and watch the night sky painted across a giant dome." },
-    { "topic": "history", "text": "More than a hundred years ago, Bloemfontein was the capital of its own small country called the Orange Free State." },
-    { "topic": "geography", "text": "Bloemfontein is in the Free State province, roughly in the center of South Africa and about 250 miles south of the big city of Johannesburg." },
-    { "topic": "geography", "text": "The land around Bloemfontein is called the Highveld, wide open grassland under enormous skies, where farmers grow corn and bright yellow sunflowers." },
-    { "topic": "culture", "text": "Bloemfontein is a university town, and thousands of students from the University of the Free State fill its cafes, libraries and sports fields." },
-    { "topic": "music", "text": "The Sand du Plessis Theatre in Bloemfontein is one of the biggest theaters in South Africa, where operas, ballets and musicals light up the stage." },
-    { "topic": "fun", "text": "In the middle of Bloemfontein is the Loch Logan Waterfront, a shopping area built around a small lake where families stroll and watch the ducks." },
-    { "topic": "animals", "text": "Springbok, graceful antelope that can leap high into the air, graze on the grasslands around Bloemfontein and are South Africa's national animal." },
-    { "topic": "history", "text": "The African National Congress, a group that later helped bring equal rights to all South Africans, was founded at a meeting in Bloemfontein in 1912." }
+    {
+      "topic": "geography",
+      "text": "Bloemfontein sits on the wide, flat grasslands in the very middle of South Africa, about 4,600 feet above sea level, so the air is dry and the nights can get chilly.",
+      "levels": {
+        "starter": "Bloemfontein is high up on flat land. Nights can get chilly!",
+        "early": "Bloemfontein is in the very middle of South Africa. It sits high up, so nights can get chilly!",
+        "growing": "Bloemfontein sits on wide, flat grasslands in the middle of South Africa. It is about 4,600 feet above sea level. The air is dry and nights can get chilly."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "South Africa has three capital cities, and Bloemfontein is the judicial capital, which means one of the country's highest courts meets there.",
+      "levels": {
+        "starter": "South Africa has three capitals! Bloemfontein is one.",
+        "early": "South Africa has three capital cities! Bloemfontein is one of them. A top court meets there.",
+        "growing": "South Africa has three capital cities. Bloemfontein is the judicial capital, so one of the country's highest courts meets there."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Bloemfontein comes from Dutch and Afrikaans words that mean fountain of flowers, which is a lovely name for a city on the dry plains.",
+      "levels": {
+        "starter": "Bloemfontein means fountain of flowers. What a pretty name!",
+        "early": "The name Bloemfontein means fountain of flowers. That is a lovely name for a dry place!",
+        "growing": "The name Bloemfontein comes from Dutch and Afrikaans words. They mean fountain of flowers, a lovely name for a city on the dry plains."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Bloemfontein is nicknamed the City of Roses, and every spring it holds a rose festival where thousands of blooms fill the gardens and parks.",
+      "levels": {
+        "starter": "Bloemfontein is the City of Roses! It has a rose festival each spring.",
+        "early": "Bloemfontein is called the City of Roses. Each spring, thousands of roses bloom at its rose festival!",
+        "growing": "Bloemfontein's nickname is the City of Roses. Every spring it holds a rose festival. Thousands of blooms fill the gardens and parks!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "The writer John Ronald Reuel Tolkien, who created The Hobbit and The Lord of the Rings, was born in Bloemfontein in 1892.",
+      "levels": {
+        "starter": "A famous writer was born in Bloemfontein. He wrote The Hobbit!",
+        "early": "Tolkien wrote The Hobbit and The Lord of the Rings. He was born in Bloemfontein!",
+        "growing": "Tolkien created The Hobbit and The Lord of the Rings. The writer was born in Bloemfontein in 1892!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Bloemfontein began in the 1840s as a tiny fort and trading post beside a spring on the open plains, and it slowly grew into a city.",
+      "levels": {
+        "starter": "Bloemfontein began as a tiny fort. It grew into a city!",
+        "early": "Bloemfontein began as a tiny fort and trading post. It sat by a spring. Slowly, it grew into a city!",
+        "growing": "In the 1840s, Bloemfontein began as a tiny fort and trading post. It stood beside a spring on the open plains and slowly grew into a city."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Naval Hill rises right in the middle of Bloemfontein, and on top is a nature reserve where giraffes and zebras wander with the city all around them.",
+      "levels": {
+        "starter": "Bloemfontein has a hill in the middle. Giraffes and zebras live on top!",
+        "early": "Naval Hill is in the middle of Bloemfontein. On top, giraffes and zebras wander around! The city is all around them.",
+        "growing": "Naval Hill rises right in the middle of Bloemfontein. On top is a nature reserve where giraffes and zebras wander. The city is all around them!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A giant bronze statue of Nelson Mandela stands on Naval Hill, more than 20 feet tall, looking out over the whole city.",
+      "levels": {
+        "starter": "Bloemfontein has a giant Nelson Mandela statue! It looks over the city.",
+        "early": "A giant statue of Nelson Mandela stands on Naval Hill. It is more than 20 feet tall! It looks out over Bloemfontein.",
+        "growing": "A giant bronze statue of Nelson Mandela stands on Naval Hill. It is more than 20 feet tall and looks out over all of Bloemfontein."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Fourth Raadsaal is a grand old building with a dome where lawmakers have met for more than a hundred years, and the province's leaders still gather there.",
+      "levels": {
+        "starter": "The Fourth Raadsaal has a big dome. Leaders still meet there!",
+        "early": "The Fourth Raadsaal is a grand building with a dome. Lawmakers have met there for over 100 years!",
+        "growing": "The Fourth Raadsaal in Bloemfontein is a grand old building with a dome. Lawmakers have met there for more than a hundred years. The province's leaders still gather there."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About half a million people live in Bloemfontein, and the wider area around it is called Mangaung, which means place of cheetahs in the Sesotho language.",
+      "levels": {
+        "starter": "Lots of people live in Bloemfontein. Its area name means place of cheetahs!",
+        "early": "About half a million people live in Bloemfontein. The area around it is called Mangaung. That means place of cheetahs!",
+        "growing": "About half a million people live in Bloemfontein. The wider area around it is called Mangaung. In the Sesotho language, that means place of cheetahs!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Many families in Bloemfontein speak Afrikaans or Sesotho at home, and most people can also chat in English, so you hear several languages on one street.",
+      "levels": {
+        "starter": "Many languages are spoken in Bloemfontein. Most people can talk in English too.",
+        "early": "Many families in Bloemfontein speak Afrikaans or Sesotho at home. Most people can also chat in English!",
+        "growing": "Many families in Bloemfontein speak Afrikaans or Sesotho at home. Most people can also chat in English. On one street, you can hear several languages!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite way to eat in Bloemfontein is a braai, a South African barbecue where friends grill sausages and meat over a wood fire and share stories.",
+      "levels": {
+        "starter": "People in Bloemfontein love a braai! Friends grill meat on a fire.",
+        "early": "People in Bloemfontein love a braai. It is a South African barbecue. Friends grill meat over a wood fire!",
+        "growing": "In Bloemfontein, a favorite way to eat is a braai, a South African barbecue. Friends grill sausages and meat over a wood fire and share stories."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Pap, a soft porridge made from ground corn, is eaten in Bloemfontein with tomato and onion sauce, and it tastes a bit like thick grits.",
+      "levels": {
+        "starter": "In Bloemfontein, people eat pap. It is soft corn porridge!",
+        "early": "In Bloemfontein, people eat pap. It is a soft porridge made from corn. They eat it with tomato and onion sauce!",
+        "growing": "Pap is a soft porridge made from ground corn. In Bloemfontein, people eat it with tomato and onion sauce. It tastes a bit like thick grits!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Bloemfontein are Christian, and the city's famous Twin Towered Church, built in the 1800s, has two tall pointed steeples you can see from far away.",
+      "levels": {
+        "starter": "Most people in Bloemfontein are Christian. One church has two tall towers!",
+        "early": "Most people in Bloemfontein are Christian. The Twin Towered Church has two tall, pointed steeples. You can see them from far away!",
+        "growing": "Most people in Bloemfontein are Christian. The city's famous Twin Towered Church was built in the 1800s. Its two tall, pointed steeples can be seen from far away."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Bloemfontein loves rugby, and its team is called the Cheetahs, named after the fastest land animal on Earth.",
+      "levels": {
+        "starter": "Bloemfontein loves rugby! Its team is the Cheetahs. Cheetahs are so fast!",
+        "early": "Bloemfontein loves rugby. Its team is called the Cheetahs. Cheetahs are the fastest animals on land!",
+        "growing": "Bloemfontein loves rugby, and its team is called the Cheetahs. The team is named after the fastest land animal on Earth!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Just outside Bloemfontein is the Boyden Observatory, where astronomers have pointed big telescopes at the stars under clear, dark skies for about a hundred years.",
+      "levels": {
+        "starter": "Big telescopes look at stars near Bloemfontein! The skies are dark and clear.",
+        "early": "The Boyden Observatory is just outside Bloemfontein. People there have looked at stars for about 100 years!",
+        "growing": "The Boyden Observatory is just outside Bloemfontein. For about a hundred years, astronomers there have pointed big telescopes at the stars. The skies are clear and dark."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Bloemfontein has a planetarium on Naval Hill where kids can lie back and watch the night sky painted across a giant dome.",
+      "levels": {
+        "starter": "Bloemfontein has a sky dome. Kids lie back. They see the night sky!",
+        "early": "Bloemfontein has a planetarium on Naval Hill. Kids lie back to watch the night sky. It is shown on a giant dome!",
+        "growing": "Bloemfontein has a planetarium on Naval Hill. There, kids can lie back and watch the night sky painted across a giant dome."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "More than a hundred years ago, Bloemfontein was the capital of its own small country called the Orange Free State.",
+      "levels": {
+        "starter": "Long ago, Bloemfontein was a capital. Its country was small!",
+        "early": "Over 100 years ago, Bloemfontein was a capital. Its small country was called the Orange Free State.",
+        "growing": "More than a hundred years ago, Bloemfontein was a capital city. Its country was small and was called the Orange Free State."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Bloemfontein is in the Free State province, roughly in the center of South Africa and about 250 miles south of the big city of Johannesburg.",
+      "levels": {
+        "starter": "Bloemfontein is in the Free State. It is south of Johannesburg.",
+        "early": "Bloemfontein is in the Free State. That is near the middle of South Africa. It is about 250 miles south of Johannesburg.",
+        "growing": "Bloemfontein lies in the Free State province, near the center of South Africa. The big city of Johannesburg is about 250 miles to the north."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The land around Bloemfontein is called the Highveld, wide open grassland under enormous skies, where farmers grow corn and bright yellow sunflowers.",
+      "levels": {
+        "starter": "Wide grass fields are around Bloemfontein. Farmers grow corn and sunflowers!",
+        "early": "The land around Bloemfontein is called the Highveld. It is wide, open grassland. Farmers grow corn and yellow sunflowers!",
+        "growing": "The land around Bloemfontein is called the Highveld. It is wide open grassland under enormous skies. Farmers there grow corn and bright yellow sunflowers."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Bloemfontein is a university town, and thousands of students from the University of the Free State fill its cafes, libraries and sports fields.",
+      "levels": {
+        "starter": "Bloemfontein is a college town. Lots of students fill its cafes!",
+        "early": "Bloemfontein is a university town. Thousands of students fill its cafes and libraries!",
+        "growing": "Bloemfontein is a university town. Thousands of students go to the University of the Free State. They fill the city's cafes, libraries, and sports fields."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The Sand du Plessis Theatre in Bloemfontein is one of the biggest theaters in South Africa, where operas, ballets and musicals light up the stage.",
+      "levels": {
+        "starter": "Bloemfontein has a very big theater. People dance and sing there!",
+        "early": "The Sand du Plessis Theatre is in Bloemfontein. It is one of the biggest theaters in South Africa!",
+        "growing": "The Sand du Plessis Theatre is in Bloemfontein. It is one of South Africa's biggest theaters, with operas, ballets, and musicals."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "In the middle of Bloemfontein is the Loch Logan Waterfront, a shopping area built around a small lake where families stroll and watch the ducks.",
+      "levels": {
+        "starter": "Bloemfontein has a small lake. Families walk and watch ducks!",
+        "early": "The Loch Logan Waterfront is in the middle of Bloemfontein. Families stroll by its little lake and watch the ducks!",
+        "growing": "In the middle of Bloemfontein is the Loch Logan Waterfront. This shopping area is built around a small lake. Families stroll there and watch the ducks."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Springbok, graceful antelope that can leap high into the air, graze on the grasslands around Bloemfontein and are South Africa's national animal.",
+      "levels": {
+        "starter": "Springbok can jump very high! They eat grass near Bloemfontein.",
+        "early": "Springbok are antelope that can leap high into the air. They graze near Bloemfontein. They are South Africa's national animal!",
+        "growing": "Springbok are graceful antelope that can leap high into the air. They graze on the grasslands around Bloemfontein and are South Africa's national animal."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The African National Congress, a group that later helped bring equal rights to all South Africans, was founded at a meeting in Bloemfontein in 1912.",
+      "levels": {
+        "starter": "A group began in Bloemfontein. Later, it helped make rights equal!",
+        "early": "The African National Congress began at a meeting in Bloemfontein. Later, it helped bring equal rights to all South Africans!",
+        "growing": "The African National Congress was founded at a meeting in Bloemfontein in 1912. This group later helped bring equal rights to all South Africans."
+      }
+    }
   ]
 }

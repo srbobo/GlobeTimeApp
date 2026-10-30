@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-north-america",
   "facts": [
-    { "topic": "geography", "text": "The Bahamas is a country made of about 700 islands and more than 2,000 tiny islands called cays. Only about 30 of the islands have people living on them." },
-    { "topic": "geography", "text": "The Bahamas sits in the Atlantic Ocean just southeast of Florida. The island of Bimini is only about 50 miles from Miami, so close that on a clear night you can see the glow of the city lights." },
-    { "topic": "population", "text": "About 400,000 people live in the Bahamas. Most of them live on one island, New Providence, where the capital city of Nassau is." },
-    { "topic": "language", "text": "English is the official language of the Bahamas. Many Bahamians also speak a lively local dialect with its own words and rhythm." },
-    { "topic": "religion", "text": "Most Bahamians are Christians, and churches are a big part of island life. On Sunday mornings, you can hear joyful gospel singing drifting out of church windows." },
-    { "topic": "landmarks", "text": "The Queen's Staircase in Nassau has 66 steps carved by hand out of solid limestone rock more than 200 years ago. Tall trees shade the stairs, and a waterfall trickles beside them." },
-    { "topic": "landmarks", "text": "Dean's Blue Hole on Long Island is one of the deepest underwater sinkholes in the world. It plunges down about 660 feet, deep enough to hide a 60-story building." },
-    { "topic": "landmarks", "text": "The red and white striped lighthouse at Hope Town is one of the last in the world that is still lit by a kerosene lamp. A keeper winds it by hand every two hours all night long." },
-    { "topic": "culture", "text": "Junkanoo is the biggest celebration in the Bahamas. Early on the morning after Christmas and again on New Year's Day, dancers in giant costumes made of crepe paper parade through Nassau to the beat of goatskin drums, cowbells, and whistles." },
-    { "topic": "food", "text": "The favorite food in the Bahamas is conch, a big sea snail that lives in a pink shell. It is made into conch salad, conch fritters, and cracked conch, and the word is pronounced konk." },
-    { "topic": "food", "text": "A traditional Bahamian dinner might be peas and rice with fried fish or lobster, followed by guava duff, a rolled dessert made with sweet guava fruit and warm sauce." },
-    { "topic": "animals", "text": "On one small island in the Exumas, a group of pigs lives right on the beach. The famous swimming pigs paddle out to greet boats that come to visit them." },
-    { "topic": "animals", "text": "The flamingo is the national bird of the Bahamas. On the island of Inagua, tens of thousands of bright pink flamingos gather in one of the largest flocks in the world." },
-    { "topic": "animals", "text": "The Andros Barrier Reef is one of the longest coral reefs on Earth. Sea turtles, parrotfish, and rays swim among its corals, and right next to it the sea floor drops more than 6,000 feet into a deep trench." },
-    { "topic": "history", "text": "In 1492, Christopher Columbus first reached the Americas on an island in the Bahamas. The Lucayan people who already lived there called their island Guanahani." },
-    { "topic": "history", "text": "About 300 years ago, pirates such as Blackbeard used the harbor of Nassau as a hideout. Their tall ships could slip in and out among the shallow islands." },
-    { "topic": "history", "text": "The Bahamas became an independent country on July 10, 1973. Its flag has blue stripes for the sea, a gold stripe for the sun and sand, and a black triangle for the strength of its people." },
-    { "topic": "government", "text": "The Bahamas is a free country with its own parliament, which meets in pretty pink buildings in the middle of Nassau. Every July, people celebrate Independence Day with fireworks." },
-    { "topic": "sports", "text": "Sailing is the national sport of the Bahamas. Islanders race handmade wooden sailboats called sloops. Bahamian runners have also won Olympic medals in sprinting and relays." },
-    { "topic": "music", "text": "Rake-and-scrape is the homegrown music of the Bahamas. A musician scrapes a carpenter's saw with a screwdriver to make the rhythm, joined by a goatskin drum and an accordion." },
-    { "topic": "science", "text": "The water around the Bahamas is some of the clearest in the world. In many spots you can look over the side of a boat and see fish swimming more than 100 feet below you." },
-    { "topic": "fun", "text": "Harbour Island has a beach with pink sand! The color comes from tiny bits of red shells from little sea creatures that get mixed in with the white sand." },
-    { "topic": "fun", "text": "The name Bahamas may come from Spanish words meaning shallow sea. Much of the water between the islands is so shallow that it glows a bright turquoise color from above." },
-    { "topic": "culture", "text": "At the Straw Market in Nassau, Bahamian women weave hats, bags, and baskets out of dried palm leaves, a craft passed down from mothers to daughters for generations." },
-    { "topic": "people", "text": "The famous actor Sidney Poitier grew up on Cat Island in the Bahamas, where his family farmed tomatoes, before he became a movie star." }
+    {
+      "topic": "geography",
+      "text": "The Bahamas is a country made of about 700 islands and more than 2,000 tiny islands called cays. Only about 30 of the islands have people living on them.",
+      "levels": {
+        "starter": "The Bahamas has lots of islands. Few have people!",
+        "early": "The Bahamas is made of about 700 islands. People live on only about 30 of them!",
+        "growing": "The Bahamas is made of about 700 islands. It also has more than 2,000 tiny islands called cays. Only about 30 of the islands have people living on them!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Bahamas sits in the Atlantic Ocean just southeast of Florida. The island of Bimini is only about 50 miles from Miami, so close that on a clear night you can see the glow of the city lights.",
+      "levels": {
+        "starter": "Bimini is near Miami. At night you can see its lights!",
+        "early": "The Bahamas is close to Florida. Bimini is only about 50 miles from Miami! You can see its lights at night.",
+        "growing": "The Bahamas sits in the Atlantic Ocean just southeast of Florida. Bimini is only about 50 miles from Miami. On a clear night, you can see the city's glow!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 400,000 people live in the Bahamas. Most of them live on one island, New Providence, where the capital city of Nassau is.",
+      "levels": {
+        "starter": "Most Bahamians live on one island!",
+        "early": "About 400,000 people live in the Bahamas. Most live on one island, New Providence!",
+        "growing": "About 400,000 people live in the Bahamas. Most of them live on one island, New Providence. The capital city of Nassau is there."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is the official language of the Bahamas. Many Bahamians also speak a lively local dialect with its own words and rhythm.",
+      "levels": {
+        "starter": "People in the Bahamas speak English. They have fun words too!",
+        "early": "English is the main language of the Bahamas. Many people also speak a lively local dialect!",
+        "growing": "English is the official language of the Bahamas. Many Bahamians also speak a lively local dialect. It has its own words and rhythm!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most Bahamians are Christians, and churches are a big part of island life. On Sunday mornings, you can hear joyful gospel singing drifting out of church windows.",
+      "levels": {
+        "starter": "On Sunday, you can hear happy songs. They come from church!",
+        "early": "Most people in the Bahamas are Christians. On Sundays, happy gospel songs drift out of churches!",
+        "growing": "Most Bahamians are Christians, and churches are a big part of island life. On Sunday mornings, joyful gospel singing drifts out of church windows."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Queen's Staircase in Nassau has 66 steps carved by hand out of solid limestone rock more than 200 years ago. Tall trees shade the stairs, and a waterfall trickles beside them.",
+      "levels": {
+        "starter": "Nassau has old stone steps. A waterfall is next to them!",
+        "early": "The Queen's Staircase in Nassau has 66 steps. People carved them by hand out of rock!",
+        "growing": "The Queen's Staircase in Nassau has 66 steps. They were carved by hand from solid limestone more than 200 years ago. A waterfall trickles beside them."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Dean's Blue Hole on Long Island is one of the deepest underwater sinkholes in the world. It plunges down about 660 feet, deep enough to hide a 60-story building.",
+      "levels": {
+        "starter": "Dean's Blue Hole is so deep!",
+        "early": "Dean's Blue Hole is a deep sinkhole under the sea. It is one of the deepest in the world!",
+        "growing": "Dean's Blue Hole on Long Island is one of the world's deepest underwater sinkholes. It plunges about 660 feet, deep enough to hide a 60-story building!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The red and white striped lighthouse at Hope Town is one of the last in the world that is still lit by a kerosene lamp. A keeper winds it by hand every two hours all night long.",
+      "levels": {
+        "starter": "Hope Town has a striped lighthouse. It is wound by hand!",
+        "early": "The lighthouse at Hope Town is red and white. A keeper winds it by hand all night!",
+        "growing": "The striped lighthouse at Hope Town is still lit by a kerosene lamp. It is one of the last in the world! A keeper winds it by hand all night long."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Junkanoo is the biggest celebration in the Bahamas. Early on the morning after Christmas and again on New Year's Day, dancers in giant costumes made of crepe paper parade through Nassau to the beat of goatskin drums, cowbells, and whistles.",
+      "levels": {
+        "starter": "Junkanoo is a big party. Dancers wear giant costumes!",
+        "early": "Junkanoo is the biggest party in the Bahamas. Dancers in giant costumes parade to the beat of drums!",
+        "growing": "Junkanoo is the biggest celebration in the Bahamas. Dancers in giant crepe paper costumes parade through Nassau. They move to drums, cowbells, and whistles!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The favorite food in the Bahamas is conch, a big sea snail that lives in a pink shell. It is made into conch salad, conch fritters, and cracked conch, and the word is pronounced konk.",
+      "levels": {
+        "starter": "People in the Bahamas eat conch. It is a big sea snail!",
+        "early": "The favorite food in the Bahamas is conch. It is a big sea snail with a pink shell! You say it konk.",
+        "growing": "The favorite food in the Bahamas is conch, a big sea snail. It lives in a pink shell. It is made into salad and fritters, and it sounds like konk!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A traditional Bahamian dinner might be peas and rice with fried fish or lobster, followed by guava duff, a rolled dessert made with sweet guava fruit and warm sauce.",
+      "levels": {
+        "starter": "Bahamians eat peas and rice. Then they have a sweet treat!",
+        "early": "A Bahamian dinner might be peas and rice with fish. Then comes guava duff, a sweet dessert!",
+        "growing": "A traditional Bahamian dinner might be peas and rice with fried fish or lobster. For dessert there is guava duff, made with sweet guava fruit and warm sauce."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "On one small island in the Exumas, a group of pigs lives right on the beach. The famous swimming pigs paddle out to greet boats that come to visit them.",
+      "levels": {
+        "starter": "Pigs live on a Bahamas beach. They swim!",
+        "early": "On one small Bahamas island, pigs live on the beach. They swim out to meet boats!",
+        "growing": "On one small island in the Exumas, pigs live right on the beach. These famous swimming pigs paddle out to greet visiting boats!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The flamingo is the national bird of the Bahamas. On the island of Inagua, tens of thousands of bright pink flamingos gather in one of the largest flocks in the world.",
+      "levels": {
+        "starter": "So many pink flamingos live in Inagua!",
+        "early": "The flamingo is the national bird of the Bahamas. Tens of thousands of pink flamingos gather on Inagua!",
+        "growing": "The flamingo is the national bird of the Bahamas. On Inagua, tens of thousands of pink flamingos gather. It is one of the largest flocks in the world!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Andros Barrier Reef is one of the longest coral reefs on Earth. Sea turtles, parrotfish, and rays swim among its corals, and right next to it the sea floor drops more than 6,000 feet into a deep trench.",
+      "levels": {
+        "starter": "The Bahamas has a long reef. Sea turtles swim there!",
+        "early": "The Andros Barrier Reef is a coral reef. It is one of Earth's longest! Sea turtles swim there.",
+        "growing": "The Andros Barrier Reef is one of the longest coral reefs on Earth. Sea turtles, parrotfish, and rays swim there. Next to it, the sea floor drops more than 6,000 feet!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1492, Christopher Columbus first reached the Americas on an island in the Bahamas. The Lucayan people who already lived there called their island Guanahani.",
+      "levels": {
+        "starter": "Columbus came to the Bahamas. People already lived there!",
+        "early": "In 1492, Christopher Columbus came to the Bahamas. The Lucayan people already lived there!",
+        "growing": "In 1492, Christopher Columbus first reached the Americas on an island in the Bahamas. The Lucayan people who already lived there called it Guanahani."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "About 300 years ago, pirates such as Blackbeard used the harbor of Nassau as a hideout. Their tall ships could slip in and out among the shallow islands.",
+      "levels": {
+        "starter": "Long ago, pirates hid in Nassau. Their ships were tall!",
+        "early": "About 300 years ago, pirates like Blackbeard hid in Nassau. Their tall ships slipped between the islands!",
+        "growing": "About 300 years ago, pirates like Blackbeard hid in the harbor of Nassau. Their tall ships could slip in and out among the shallow islands!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The Bahamas became an independent country on July 10, 1973. Its flag has blue stripes for the sea, a gold stripe for the sun and sand, and a black triangle for the strength of its people.",
+      "levels": {
+        "starter": "The Bahamas flag is blue and gold. It has a black part too!",
+        "early": "The Bahamas became its own country in 1973. Its flag has blue for the sea. Gold is for the sun!",
+        "growing": "The Bahamas became an independent country on July 10, 1973. Its flag has blue for the sea and gold for the sun and sand. Black stands for the strength of its people."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The Bahamas is a free country with its own parliament, which meets in pretty pink buildings in the middle of Nassau. Every July, people celebrate Independence Day with fireworks.",
+      "levels": {
+        "starter": "The leaders meet in pink houses. They are in Nassau!",
+        "early": "Leaders of the Bahamas meet in pretty pink buildings. Each July there are fireworks!",
+        "growing": "The Bahamas is a free country with its own parliament. It meets in pretty pink buildings in the middle of Nassau. Every July, people celebrate Independence Day with fireworks!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Sailing is the national sport of the Bahamas. Islanders race handmade wooden sailboats called sloops. Bahamian runners have also won Olympic medals in sprinting and relays.",
+      "levels": {
+        "starter": "In the Bahamas, people race boats. They make the boats by hand!",
+        "early": "Sailing is the national sport of the Bahamas. People race wooden sailboats made by hand!",
+        "growing": "Sailing is the national sport of the Bahamas, and islanders race handmade wooden sloops. Bahamian runners have also won Olympic medals in sprinting and relays."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Rake-and-scrape is the homegrown music of the Bahamas. A musician scrapes a carpenter's saw with a screwdriver to make the rhythm, joined by a goatskin drum and an accordion.",
+      "levels": {
+        "starter": "In the Bahamas, a saw makes music!",
+        "early": "Rake-and-scrape is music from the Bahamas. A player scrapes a saw to make the beat!",
+        "growing": "Rake-and-scrape is the homegrown music of the Bahamas. A musician scrapes a saw with a screwdriver to make the rhythm. A goatskin drum and an accordion join in!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The water around the Bahamas is some of the clearest in the world. In many spots you can look over the side of a boat and see fish swimming more than 100 feet below you.",
+      "levels": {
+        "starter": "The Bahamas has very clear water. You can see fish deep down!",
+        "early": "Bahamas water is some of the clearest in the world. You can see fish far below a boat!",
+        "growing": "The water around the Bahamas is some of the clearest in the world. In many spots, you can see fish swimming more than 100 feet below your boat!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Harbour Island has a beach with pink sand! The color comes from tiny bits of red shells from little sea creatures that get mixed in with the white sand.",
+      "levels": {
+        "starter": "Harbour Island has pink sand! Bits of red shells make it pink.",
+        "early": "Harbour Island has a beach with pink sand! Tiny bits of red shells mix with white sand.",
+        "growing": "Harbour Island has a beach with pink sand! The color comes from tiny bits of red shells from little sea creatures. They mix in with the white sand."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The name Bahamas may come from Spanish words meaning shallow sea. Much of the water between the islands is so shallow that it glows a bright turquoise color from above.",
+      "levels": {
+        "starter": "The Bahamas has a shallow sea. It glows bright blue!",
+        "early": "The name Bahamas may come from Spanish words. They mean shallow sea! The water glows bright blue.",
+        "growing": "The name Bahamas may come from Spanish words meaning shallow sea. Much of the water is so shallow it glows bright turquoise from above!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "At the Straw Market in Nassau, Bahamian women weave hats, bags, and baskets out of dried palm leaves, a craft passed down from mothers to daughters for generations.",
+      "levels": {
+        "starter": "Women in Nassau make hats. They use dried palm leaves!",
+        "early": "Women at the Straw Market in Nassau weave hats. They use dried palm leaves!",
+        "growing": "At the Straw Market in Nassau, Bahamian women weave hats, bags, and baskets. They use dried palm leaves, a craft mothers teach daughters."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "The famous actor Sidney Poitier grew up on Cat Island in the Bahamas, where his family farmed tomatoes, before he became a movie star.",
+      "levels": {
+        "starter": "Sidney Poitier grew up in the Bahamas!",
+        "early": "The actor Sidney Poitier grew up on Cat Island. His family farmed tomatoes there!",
+        "growing": "The famous actor Sidney Poitier grew up on Cat Island in the Bahamas. His family farmed tomatoes there. Later, he became a movie star!"
+      }
+    }
   ]
 }

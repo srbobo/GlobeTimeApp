@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-slb",
   "facts": [
-    { "topic": "geography", "text": "Honiara is on the north coast of Guadalcanal, the largest island in the Solomon Islands. The city faces a wide stretch of sea called Iron Bottom Sound." },
-    { "topic": "geography", "text": "The Solomon Islands are in the South Pacific Ocean, more than a thousand miles northeast of Australia. Honiara is the biggest town in the whole country." },
-    { "topic": "geography", "text": "Green hills rise steeply behind Honiara, and the Mataniko River flows down through the city and out into the sea." },
-    { "topic": "population", "text": "More than 80,000 people live in Honiara, far more than any other town in the Solomon Islands. Most Solomon Islanders live in small villages by the sea." },
-    { "topic": "landmarks", "text": "Honiara's Central Market by the water is the busiest spot in town. Families sell fish, coconuts, bananas, sweet potatoes, and shell necklaces from wooden tables." },
-    { "topic": "landmarks", "text": "The parliament building in Honiara is shaped like a cone. Inside, the dome is painted with colorful pictures of island life, fishing, and dancing." },
-    { "topic": "landmarks", "text": "On a hill above Honiara stands a memorial that remembers a big battle fought on Guadalcanal during World War Two. Visitors from many countries come to lay flowers." },
-    { "topic": "history", "text": "Honiara became the capital after World War Two, taking over from Tulagi, a tiny island nearby. Roads and an airfield built during the war helped the new town grow." },
-    { "topic": "history", "text": "Honiara's airport began as an airstrip called Henderson Field during World War Two. Planes still land on the very same spot." },
-    { "topic": "culture", "text": "In Honiara, people from the same island or language group call each other wantok, which means one talk. Wantoks look after one another like family." },
-    { "topic": "culture", "text": "Strings of tiny polished shells called shell money are still made in the Solomon Islands and sold in Honiara. Long ago they were used to buy things, and they are still given as special gifts." },
-    { "topic": "food", "text": "Kumara, taro, and cassava, which are starchy root vegetables, are everyday foods in Honiara. They are often cooked in creamy coconut milk." },
-    { "topic": "food", "text": "For feasts around Honiara, families cook fish, pork, and vegetables in a motu, an oven made of hot stones in the ground and covered with big leaves." },
-    { "topic": "food", "text": "Fishing boats bring tuna and bright reef fish to Honiara's market each morning, and fresh coconuts are sold ready to drink with a straw." },
-    { "topic": "religion", "text": "Most people in Honiara are Christian. On Sunday mornings, churches across the town fill with joyful singing in close harmony." },
-    { "topic": "language", "text": "People in Honiara speak Solomon Islands Pijin, a language that grew from English mixed with island words. The country has more than 70 local languages!" },
-    { "topic": "language", "text": "In Pijin, thank you very much is tanggio tumas. English is the official language and is used in schools and in the government." },
-    { "topic": "animals", "text": "Big fruit bats called flying foxes flap over Honiara at dusk, and in the sea just offshore live sea turtles, clownfish, and giant clams." },
-    { "topic": "animals", "text": "Near Honiara, old sunken ships from World War Two have become coral reefs. Snorkelers swim over them and see schools of colorful fish." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Honiara. The Solomon Islands national team is especially good at beach soccer, which is played barefoot on the sand." },
-    { "topic": "music", "text": "Bamboo panpipe bands play in Honiara. Musicians blow across bundles of bamboo tubes of different lengths, and some stamp big bamboo tubes on the ground for a booming beat." },
-    { "topic": "people", "text": "Some Solomon Islanders have naturally golden-blond hair. Scientists found it comes from a gene that is different from the one that makes blond hair in Europe." },
-    { "topic": "science", "text": "Honiara is warm all year round, with most afternoons around 85 degrees. Rain showers often come in the afternoon and leave everything green and shiny." },
-    { "topic": "holidays", "text": "On the seventh of July, Honiara celebrates Independence Day with parades, speeches, traditional dancing, and canoe races." },
-    { "topic": "fun", "text": "When it is morning in Honiara, it is still the afternoon of the day before in New York! Honiara is on the far side of the world from the East Coast of the United States." }
+    {
+      "topic": "geography",
+      "text": "Honiara is on the north coast of Guadalcanal, the largest island in the Solomon Islands. The city faces a wide stretch of sea called Iron Bottom Sound.",
+      "levels": {
+        "starter": "Honiara is on the island of Guadalcanal! It faces a wide sea.",
+        "early": "Honiara is on Guadalcanal. It is the biggest of the Solomon Islands! The city faces a sea called Iron Bottom Sound.",
+        "growing": "Honiara is on the north coast of Guadalcanal, the largest island in the Solomon Islands. It looks out over a wide sea called Iron Bottom Sound."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Solomon Islands are in the South Pacific Ocean, more than a thousand miles northeast of Australia. Honiara is the biggest town in the whole country.",
+      "levels": {
+        "starter": "The Solomon Islands are in the Pacific. Honiara is their biggest town!",
+        "early": "The Solomon Islands are in the South Pacific Ocean. Honiara is the biggest town in the country!",
+        "growing": "The Solomon Islands are in the South Pacific, over a thousand miles northeast of Australia. Honiara is the biggest town in the whole country!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Green hills rise steeply behind Honiara, and the Mataniko River flows down through the city and out into the sea.",
+      "levels": {
+        "starter": "Green hills rise behind Honiara. A river flows through the city!",
+        "early": "Steep green hills rise behind Honiara. The Mataniko River flows through the city to the sea!",
+        "growing": "Green hills rise steeply behind Honiara. The Mataniko River runs down through the city and out into the sea."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 80,000 people live in Honiara, far more than any other town in the Solomon Islands. Most Solomon Islanders live in small villages by the sea.",
+      "levels": {
+        "starter": "Lots of people live in Honiara. Most Solomon Islanders live in villages!",
+        "early": "More than 80,000 people live in Honiara. Most Solomon Islanders live in small villages by the sea.",
+        "growing": "Honiara has more than 80,000 people, far more than any other Solomon Islands town. Most Solomon Islanders live in small villages by the sea."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Honiara's Central Market by the water is the busiest spot in town. Families sell fish, coconuts, bananas, sweet potatoes, and shell necklaces from wooden tables.",
+      "levels": {
+        "starter": "Honiara's market is very busy! Families sell fish and shell necklaces.",
+        "early": "Honiara's Central Market is the busiest spot in town. Families sell fish, coconuts, and shell necklaces there!",
+        "growing": "The Central Market by the water is the busiest spot in Honiara. Families sell fish, coconuts, bananas, sweet potatoes, and shell necklaces from wooden tables."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The parliament building in Honiara is shaped like a cone. Inside, the dome is painted with colorful pictures of island life, fishing, and dancing.",
+      "levels": {
+        "starter": "Honiara's parliament is shaped like a cone! Inside, bright art shows island life.",
+        "early": "The parliament building in Honiara is shaped like a cone. Inside, colorful pictures show fishing and dancing!",
+        "growing": "Honiara's parliament building is shaped like a cone. Inside, its dome is painted with colorful pictures of island life, fishing, and dancing."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "On a hill above Honiara stands a memorial that remembers a big battle fought on Guadalcanal during World War Two. Visitors from many countries come to lay flowers.",
+      "levels": {
+        "starter": "A hill above Honiara has a memorial. People bring flowers there.",
+        "early": "On a hill above Honiara stands a memorial. It remembers a big battle from long ago. Visitors from many countries bring flowers.",
+        "growing": "A memorial on a hill above Honiara remembers a big World War Two battle. The battle was fought on Guadalcanal. Visitors from many countries come to lay flowers."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Honiara became the capital after World War Two, taking over from Tulagi, a tiny island nearby. Roads and an airfield built during the war helped the new town grow.",
+      "levels": {
+        "starter": "Honiara became the capital after a war. A tiny island was the capital before!",
+        "early": "Honiara became the capital after World War Two. Before that, the capital was Tulagi, a tiny island.",
+        "growing": "After World War Two, Honiara took over as capital from Tulagi, a tiny island nearby. Roads and an airfield built during the war helped the new town grow."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Honiara's airport began as an airstrip called Henderson Field during World War Two. Planes still land on the very same spot.",
+      "levels": {
+        "starter": "Honiara's airport began long ago. Planes still land on the same spot!",
+        "early": "Honiara's airport began as an airstrip called Henderson Field. Planes still land on the very same spot!",
+        "growing": "Honiara's airport began during World War Two as an airstrip called Henderson Field. Planes still land on that very same spot!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Honiara, people from the same island or language group call each other wantok, which means one talk. Wantoks look after one another like family.",
+      "levels": {
+        "starter": "Wantok means one talk! Wantoks look after each other like family.",
+        "early": "People from the same island call each other wantok. It means one talk! In Honiara, wantoks look after each other like family.",
+        "growing": "In Honiara, people from the same island or language group call each other wantok. The word means one talk, and wantoks look after one another like family."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Strings of tiny polished shells called shell money are still made in the Solomon Islands and sold in Honiara. Long ago they were used to buy things, and they are still given as special gifts.",
+      "levels": {
+        "starter": "Shell money is made of tiny shells. Long ago, people bought things with it!",
+        "early": "Shell money is made of tiny polished shells. Long ago, people used it to buy things. It is still a special gift!",
+        "growing": "Shell money is strings of tiny polished shells sold in Honiara. Long ago, people used it to buy things. It is still given as a special gift!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Kumara, taro, and cassava, which are starchy root vegetables, are everyday foods in Honiara. They are often cooked in creamy coconut milk.",
+      "levels": {
+        "starter": "People in Honiara eat roots like taro. They cook them in coconut milk!",
+        "early": "Kumara, taro, and cassava are everyday foods in Honiara. They are root vegetables, often cooked in coconut milk!",
+        "growing": "Kumara, taro, and cassava are everyday foods in Honiara. These starchy root vegetables are often cooked in creamy coconut milk."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "For feasts around Honiara, families cook fish, pork, and vegetables in a motu, an oven made of hot stones in the ground and covered with big leaves.",
+      "levels": {
+        "starter": "Feast food cooks on hot stones. Big leaves cover it!",
+        "early": "For feasts near Honiara, families cook food in a motu. It is an oven of hot stones in the ground!",
+        "growing": "For feasts around Honiara, families cook fish, pork, and vegetables in a motu. This is an oven of hot stones in the ground, covered with big leaves."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fishing boats bring tuna and bright reef fish to Honiara's market each morning, and fresh coconuts are sold ready to drink with a straw.",
+      "levels": {
+        "starter": "Boats bring fish to Honiara each morning. You sip coconuts with a straw!",
+        "early": "Fishing boats bring tuna to Honiara's market each morning. Fresh coconuts are sold ready to sip with a straw!",
+        "growing": "Each morning, fishing boats bring tuna and bright reef fish to Honiara's market. Fresh coconuts are sold there, ready to drink with a straw!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Honiara are Christian. On Sunday mornings, churches across the town fill with joyful singing in close harmony.",
+      "levels": {
+        "starter": "Most people in Honiara are Christian. On Sundays, churches fill with singing!",
+        "early": "Most people in Honiara are Christian. On Sunday mornings, churches fill with joyful singing!",
+        "growing": "Most people in Honiara are Christian. On Sunday mornings, churches all over town fill with joyful singing in close harmony."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Honiara speak Solomon Islands Pijin, a language that grew from English mixed with island words. The country has more than 70 local languages!",
+      "levels": {
+        "starter": "People in Honiara speak Pijin. The country has lots of languages!",
+        "early": "People in Honiara speak Pijin. It grew from English mixed with island words. The country has over 70 languages!",
+        "growing": "People in Honiara speak Solomon Islands Pijin, which grew from English mixed with island words. The country has more than 70 local languages!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "In Pijin, thank you very much is tanggio tumas. English is the official language and is used in schools and in the government.",
+      "levels": {
+        "starter": "Thank you very much is tanggio tumas! English is used in schools.",
+        "early": "In Pijin, thank you very much is tanggio tumas! English is the official language, used in schools.",
+        "growing": "In Pijin, you say tanggio tumas for thank you very much. English is the official language, and it is used in schools and the government."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Big fruit bats called flying foxes flap over Honiara at dusk, and in the sea just offshore live sea turtles, clownfish, and giant clams.",
+      "levels": {
+        "starter": "Big bats fly over Honiara at dusk! Turtles swim in the sea nearby.",
+        "early": "At dusk, fruit bats called flying foxes flap over Honiara. Sea turtles and clownfish swim just offshore!",
+        "growing": "At dusk, big fruit bats called flying foxes flap over Honiara. In the sea just offshore live sea turtles, clownfish, and giant clams!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Near Honiara, old sunken ships from World War Two have become coral reefs. Snorkelers swim over them and see schools of colorful fish.",
+      "levels": {
+        "starter": "Old ships sank near Honiara. Now they are reefs full of fish!",
+        "early": "Near Honiara, old sunken ships have turned into coral reefs. Swimmers see lots of colorful fish there!",
+        "growing": "Near Honiara, old ships that sank during World War Two have become coral reefs. Snorkelers swim over them and see schools of colorful fish!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Honiara. The Solomon Islands national team is especially good at beach soccer, which is played barefoot on the sand.",
+      "levels": {
+        "starter": "People in Honiara love soccer! Their team is great at beach soccer.",
+        "early": "Soccer is the favorite sport in Honiara. The national team is great at beach soccer, played barefoot!",
+        "growing": "Soccer is the favorite sport in Honiara. The Solomon Islands team is especially good at beach soccer, played barefoot on the sand!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Bamboo panpipe bands play in Honiara. Musicians blow across bundles of bamboo tubes of different lengths, and some stamp big bamboo tubes on the ground for a booming beat.",
+      "levels": {
+        "starter": "Bands in Honiara play bamboo pipes! Some stamp big tubes on the ground.",
+        "early": "Bamboo panpipe bands play in Honiara. Players blow across bamboo tubes of different lengths! Some stamp big tubes for a booming beat.",
+        "growing": "Bamboo panpipe bands play in Honiara. Musicians blow across bundles of bamboo tubes of different lengths. Some stamp big bamboo tubes on the ground for a booming beat!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Some Solomon Islanders have naturally golden-blond hair. Scientists found it comes from a gene that is different from the one that makes blond hair in Europe.",
+      "levels": {
+        "starter": "Some Solomon Islanders have golden-blond hair! Its gene is not like Europe's.",
+        "early": "Some Solomon Islanders are born with golden-blond hair. Scientists found its gene is different from Europe's blond gene!",
+        "growing": "Some Solomon Islanders have naturally golden-blond hair. Scientists found it comes from a different gene. It is not the gene that makes blond hair in Europe!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Honiara is warm all year round, with most afternoons around 85 degrees. Rain showers often come in the afternoon and leave everything green and shiny.",
+      "levels": {
+        "starter": "Honiara is warm all year! Rain makes it green and shiny.",
+        "early": "Honiara is warm all year round. Most afternoons are about 85 degrees! Rain showers often leave it green and shiny.",
+        "growing": "Honiara is warm all year round, with most afternoons around 85 degrees. Afternoon rain showers often leave everything green and shiny."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On the seventh of July, Honiara celebrates Independence Day with parades, speeches, traditional dancing, and canoe races.",
+      "levels": {
+        "starter": "In July, Honiara has Independence Day! There are canoe races.",
+        "early": "On July 7, Honiara celebrates Independence Day. There are parades, dancing, and canoe races!",
+        "growing": "On the seventh of July, Honiara celebrates Independence Day. There are parades, speeches, traditional dancing, and canoe races!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "When it is morning in Honiara, it is still the afternoon of the day before in New York! Honiara is on the far side of the world from the East Coast of the United States.",
+      "levels": {
+        "starter": "It is morning in Honiara. In New York, it is still yesterday!",
+        "early": "It is morning in Honiara. In New York, it is still yesterday afternoon! Honiara is on the far side of the world.",
+        "growing": "When Honiara wakes up, it is still yesterday afternoon in New York! Honiara is on the far side of the world from the East Coast."
+      }
+    }
   ]
 }

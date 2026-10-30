@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-nj",
   "facts": [
-    { "topic": "geography", "text": "Newark is the biggest city in New Jersey. It sits on the Passaic River and Newark Bay, only about 8 miles west of New York City, close enough to see Manhattan's skyscrapers on the horizon." },
-    { "topic": "population", "text": "More than 300,000 people live in Newark, more than in any other city in New Jersey." },
-    { "topic": "history", "text": "Newark was founded in 1666 by a group of Puritan settlers who sailed over from Connecticut. That makes it one of the oldest cities in the United States, more than 350 years old." },
-    { "topic": "culture", "text": "Newark is probably named after a town in England called Newark-on-Trent, the hometown of the minister who helped start the city." },
-    { "topic": "landmarks", "text": "Branch Brook Park in Newark has more than 5,000 cherry trees, more than anywhere else in the United States. Every April they bloom pink and white all at once." },
-    { "topic": "landmarks", "text": "The Cathedral Basilica of the Sacred Heart in Newark is one of the biggest churches in the United States. It took more than 50 years to build and has towers that rise more than 230 feet." },
-    { "topic": "religion", "text": "Newark is home to people of many faiths. Its enormous Catholic cathedral welcomes thousands of worshippers, and churches, mosques, and temples can be found across the city's neighborhoods." },
-    { "topic": "language", "text": "Most people in Newark speak English, but you will hear Spanish and Portuguese all over the city, especially in the Ironbound neighborhood, where many families came from Portugal and Brazil." },
-    { "topic": "culture", "text": "The Ironbound is a lively Newark neighborhood that got its name because railroad tracks surround it on all sides like an iron fence." },
-    { "topic": "food", "text": "In Newark's Ironbound neighborhood, bakeries sell Portuguese custard tarts called pasteis de nata, and restaurants grill whole fish and serve them with crispy potatoes." },
-    { "topic": "food", "text": "The Italian hot dog was invented in Newark. It is a fried hot dog stuffed into a round pizza bread with fried potatoes, peppers, and onions piled on top." },
-    { "topic": "sports", "text": "Newark's Prudential Center is a big arena downtown that fans call The Rock, where the New Jersey Devils play hockey and famous singers hold concerts." },
-    { "topic": "science", "text": "Thomas Edison had a workshop in Newark when he was a young inventor. There he built better telegraph machines and a stock ticker before he moved on to inventing the light bulb elsewhere." },
-    { "topic": "science", "text": "An inventor named Seth Boyden made the first patent leather in Newark more than 200 years ago. His shiny leather was soon used for fancy shoes all over the country." },
-    { "topic": "history", "text": "For a long time Newark was a city of factories, making leather goods, jewelry, hats, and more. Ships and trains carried the things made in Newark all over the world." },
-    { "topic": "people", "text": "Whitney Houston, one of the most famous singers of all time, was born in Newark and first sang in a church choir there as a little girl." },
-    { "topic": "people", "text": "Shaquille O'Neal, the giant basketball star who stands more than 7 feet tall, was born in Newark." },
-    { "topic": "music", "text": "Newark is a jazz city. The great singer Sarah Vaughan grew up here, and a famous radio station in Newark plays jazz all day and night for listeners around the world." },
-    { "topic": "landmarks", "text": "The Newark Museum of Art is the biggest museum in New Jersey. It has a planetarium, a garden, and one of the best collections of art from Tibet anywhere in the world." },
-    { "topic": "government", "text": "Newark's City Hall is topped with a gleaming golden dome. Newark is also the county seat of Essex County, where the county's leaders meet." },
-    { "topic": "fun", "text": "Newark's airport, opened in 1928, was one of the first big airports in the United States, and it is one of the busiest in the country, with planes taking off and landing every minute." },
-    { "topic": "geography", "text": "Port Newark is one of the busiest shipping ports in America. Giant cranes lift metal containers full of toys, clothes, and furniture off ships from all over the world." },
-    { "topic": "holidays", "text": "Every June, Newark's Ironbound throws a huge Portugal Day festival with parades, folk dancing, and music, one of the biggest Portuguese celebrations outside Portugal." },
-    { "topic": "animals", "text": "Herons, egrets, and ducks wade along the Passaic River in Newark, and ospreys build big stick nests near Newark Bay so they can swoop down and catch fish." },
-    { "topic": "landmarks", "text": "The Wars of America statue in Newark's Military Park has 42 human figures and 2 horses. It was carved by Gutzon Borglum, the same artist who sculpted Mount Rushmore." }
+    {
+      "topic": "geography",
+      "text": "Newark is the biggest city in New Jersey. It sits on the Passaic River and Newark Bay, only about 8 miles west of New York City, close enough to see Manhattan's skyscrapers on the horizon.",
+      "levels": {
+        "starter": "Newark is New Jersey's biggest city. It is near New York City!",
+        "early": "Newark is the biggest city in New Jersey. It is only about 8 miles from New York City!",
+        "growing": "Newark is the biggest city in New Jersey, on the Passaic River and Newark Bay. It is so close to New York City that you can see Manhattan's skyscrapers!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 300,000 people live in Newark, more than in any other city in New Jersey.",
+      "levels": {
+        "starter": "Lots of people live in Newark. No city in New Jersey has more!",
+        "early": "More than 300,000 people live in Newark. That is more than any other city in New Jersey!",
+        "growing": "More than 300,000 people live in Newark. No other city in New Jersey has as many people."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Newark was founded in 1666 by a group of Puritan settlers who sailed over from Connecticut. That makes it one of the oldest cities in the United States, more than 350 years old.",
+      "levels": {
+        "starter": "Newark is a very old city! Settlers came by boat long ago.",
+        "early": "Newark was started in 1666 by Puritan settlers from Connecticut. It is more than 350 years old!",
+        "growing": "Newark was founded in 1666 by Puritan settlers who sailed over from Connecticut. It is one of the oldest cities in the United States!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Newark is probably named after a town in England called Newark-on-Trent, the hometown of the minister who helped start the city.",
+      "levels": {
+        "starter": "Newark may be named for a town. That town is in England!",
+        "early": "Newark is probably named after a town in England. A minister who helped start Newark came from there!",
+        "growing": "Newark is probably named after Newark-on-Trent, a town in England. That was the hometown of the minister who helped start the city."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Branch Brook Park in Newark has more than 5,000 cherry trees, more than anywhere else in the United States. Every April they bloom pink and white all at once.",
+      "levels": {
+        "starter": "Newark has lots of cherry trees! They bloom pink and white.",
+        "early": "Branch Brook Park in Newark has over 5,000 cherry trees! That is more than anywhere else in America.",
+        "growing": "Branch Brook Park in Newark has more than 5,000 cherry trees. No place in the United States has more! Every April, they all bloom pink and white at once."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Cathedral Basilica of the Sacred Heart in Newark is one of the biggest churches in the United States. It took more than 50 years to build and has towers that rise more than 230 feet.",
+      "levels": {
+        "starter": "Newark has a huge church. It took so long to build!",
+        "early": "Newark's Cathedral Basilica is one of America's biggest churches. It took more than 50 years to build!",
+        "growing": "Newark's Cathedral Basilica of the Sacred Heart is one of America's biggest churches. It took more than 50 years to build. Its towers rise more than 230 feet!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Newark is home to people of many faiths. Its enormous Catholic cathedral welcomes thousands of worshippers, and churches, mosques, and temples can be found across the city's neighborhoods.",
+      "levels": {
+        "starter": "People of many faiths live in Newark. There are churches, mosques, and temples.",
+        "early": "Newark is home to people of many faiths. Its huge Catholic cathedral welcomes thousands! There are also churches, mosques, and temples.",
+        "growing": "Newark is home to people of many faiths. Its enormous Catholic cathedral welcomes thousands of worshippers. Churches, mosques, and temples can be found across the city."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most people in Newark speak English, but you will hear Spanish and Portuguese all over the city, especially in the Ironbound neighborhood, where many families came from Portugal and Brazil.",
+      "levels": {
+        "starter": "Most people in Newark speak English. You hear Spanish and Portuguese too!",
+        "early": "Most people in Newark speak English. You will hear Spanish and Portuguese too! Many families came from Portugal and Brazil.",
+        "growing": "Most people in Newark speak English. You will hear Spanish and Portuguese all over the city too. Many families in the Ironbound neighborhood came from Portugal and Brazil."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Ironbound is a lively Newark neighborhood that got its name because railroad tracks surround it on all sides like an iron fence.",
+      "levels": {
+        "starter": "The Ironbound is in Newark. Train tracks go all around it!",
+        "early": "The Ironbound is a lively Newark neighborhood. Railroad tracks surround it like an iron fence! That is how it got its name.",
+        "growing": "The Ironbound is a lively Newark neighborhood. It got its name because railroad tracks circle it like an iron fence."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "In Newark's Ironbound neighborhood, bakeries sell Portuguese custard tarts called pasteis de nata, and restaurants grill whole fish and serve them with crispy potatoes.",
+      "levels": {
+        "starter": "Bakeries in Newark sell custard tarts! Cooks grill whole fish too.",
+        "early": "Ironbound bakeries in Newark sell Portuguese custard tarts. Restaurants grill whole fish and serve crispy potatoes!",
+        "growing": "In Newark's Ironbound, bakeries sell Portuguese custard tarts called pasteis de nata. Restaurants grill whole fish and serve them with crispy potatoes!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The Italian hot dog was invented in Newark. It is a fried hot dog stuffed into a round pizza bread with fried potatoes, peppers, and onions piled on top.",
+      "levels": {
+        "starter": "The Italian hot dog is from Newark! It comes in pizza bread.",
+        "early": "The Italian hot dog was invented in Newark. It comes in round pizza bread. Potatoes go on top!",
+        "growing": "The Italian hot dog was invented in Newark. A fried hot dog is stuffed into round pizza bread. Then fried potatoes, peppers, and onions are piled on top!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Newark's Prudential Center is a big arena downtown that fans call The Rock, where the New Jersey Devils play hockey and famous singers hold concerts.",
+      "levels": {
+        "starter": "Newark has a big arena. Fans call it The Rock!",
+        "early": "The Prudential Center is a big arena in Newark. Fans call it The Rock! The New Jersey Devils play hockey there.",
+        "growing": "Newark's Prudential Center is a big downtown arena that fans call The Rock. The New Jersey Devils play hockey there, and famous singers hold concerts."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Thomas Edison had a workshop in Newark when he was a young inventor. There he built better telegraph machines and a stock ticker before he moved on to inventing the light bulb elsewhere.",
+      "levels": {
+        "starter": "Young Thomas Edison worked in Newark! Later he made the light bulb.",
+        "early": "Young Thomas Edison had a workshop in Newark. He built better telegraph machines there! Later, he invented the light bulb.",
+        "growing": "Thomas Edison had a workshop in Newark when he was a young inventor. There he built better telegraph machines and a stock ticker. Later, he invented the light bulb somewhere else."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "An inventor named Seth Boyden made the first patent leather in Newark more than 200 years ago. His shiny leather was soon used for fancy shoes all over the country.",
+      "levels": {
+        "starter": "Seth Boyden made shiny leather in Newark! It was used for fancy shoes.",
+        "early": "Seth Boyden made the first patent leather in Newark. His shiny leather was used for fancy shoes!",
+        "growing": "More than 200 years ago, inventor Seth Boyden made the first patent leather in Newark. His shiny leather was soon used for fancy shoes all over the country."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "For a long time Newark was a city of factories, making leather goods, jewelry, hats, and more. Ships and trains carried the things made in Newark all over the world.",
+      "levels": {
+        "starter": "Newark had lots of factories. They made hats and jewelry!",
+        "early": "For a long time, Newark was a city of factories. They made leather, jewelry, hats, and more!",
+        "growing": "For a long time, Newark was a city of factories. They made leather goods, jewelry, hats, and more. Ships and trains carried them all over the world!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Whitney Houston, one of the most famous singers of all time, was born in Newark and first sang in a church choir there as a little girl.",
+      "levels": {
+        "starter": "Whitney Houston was born in Newark. She first sang in a choir!",
+        "early": "Whitney Houston was a very famous singer. She was born in Newark. She first sang in a church choir there!",
+        "growing": "Whitney Houston, one of the most famous singers of all time, was born in Newark. As a little girl, she first sang in a church choir there."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Shaquille O'Neal, the giant basketball star who stands more than 7 feet tall, was born in Newark.",
+      "levels": {
+        "starter": "Shaquille O'Neal was born in Newark. He is so tall!",
+        "early": "Basketball star Shaquille O'Neal was born in Newark. He is more than 7 feet tall!",
+        "growing": "Shaquille O'Neal, the giant basketball star, was born in Newark. He stands more than 7 feet tall!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Newark is a jazz city. The great singer Sarah Vaughan grew up here, and a famous radio station in Newark plays jazz all day and night for listeners around the world.",
+      "levels": {
+        "starter": "Newark is a jazz city! A radio station plays it all day.",
+        "early": "Newark is a jazz city. The great singer Sarah Vaughan grew up there! A radio station plays jazz all day and night.",
+        "growing": "Newark is a jazz city, and the great singer Sarah Vaughan grew up there. A Newark radio station plays jazz all day and night for listeners around the world."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Newark Museum of Art is the biggest museum in New Jersey. It has a planetarium, a garden, and one of the best collections of art from Tibet anywhere in the world.",
+      "levels": {
+        "starter": "Newark has New Jersey's biggest museum! It has art and a garden.",
+        "early": "Newark's art museum is the biggest in New Jersey. It has a planetarium and a garden! It has art from Tibet too.",
+        "growing": "The Newark Museum of Art is New Jersey's biggest museum. It has a planetarium and a garden. It also has one of the world's best collections of art from Tibet!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Newark's City Hall is topped with a gleaming golden dome. Newark is also the county seat of Essex County, where the county's leaders meet.",
+      "levels": {
+        "starter": "Newark's City Hall has a gold dome. It is so shiny!",
+        "early": "Newark's City Hall is topped with a shiny golden dome. Newark is the county seat of Essex County.",
+        "growing": "A gleaming golden dome sits on top of Newark's City Hall. The city is also the county seat of Essex County, where county leaders meet."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Newark's airport, opened in 1928, was one of the first big airports in the United States, and it is one of the busiest in the country, with planes taking off and landing every minute.",
+      "levels": {
+        "starter": "Newark has a very busy airport! Planes take off every minute.",
+        "early": "Newark's airport opened in 1928. It was one of the first big airports in America! Planes take off and land every minute.",
+        "growing": "Newark's airport, opened in 1928, was one of the first big airports in America. It is also one of the busiest, with planes taking off and landing every minute!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Port Newark is one of the busiest shipping ports in America. Giant cranes lift metal containers full of toys, clothes, and furniture off ships from all over the world.",
+      "levels": {
+        "starter": "Port Newark is very busy! Big cranes lift boxes off ships.",
+        "early": "Port Newark is one of the busiest ports in America. Giant cranes lift big boxes off ships! They hold toys and clothes.",
+        "growing": "Port Newark is one of the busiest shipping ports in America. Giant cranes lift metal containers off ships from all over the world. The containers are full of toys, clothes, and furniture!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every June, Newark's Ironbound throws a huge Portugal Day festival with parades, folk dancing, and music, one of the biggest Portuguese celebrations outside Portugal.",
+      "levels": {
+        "starter": "Newark has a big Portugal Day party! There is music and dancing.",
+        "early": "Every June, the Ironbound has a huge Portugal Day festival. There are parades, folk dancing, and music!",
+        "growing": "Every June, Newark's Ironbound throws a Portugal Day festival with parades, folk dancing, and music. It is one of the biggest Portuguese celebrations outside Portugal!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Herons, egrets, and ducks wade along the Passaic River in Newark, and ospreys build big stick nests near Newark Bay so they can swoop down and catch fish.",
+      "levels": {
+        "starter": "Birds wade in the river in Newark. Ospreys catch fish!",
+        "early": "Herons, egrets, and ducks wade in Newark's Passaic River. Ospreys build big stick nests and catch fish!",
+        "growing": "Herons, egrets, and ducks wade along the Passaic River in Newark. Near Newark Bay, ospreys build big stick nests and swoop down to catch fish!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Wars of America statue in Newark's Military Park has 42 human figures and 2 horses. It was carved by Gutzon Borglum, the same artist who sculpted Mount Rushmore.",
+      "levels": {
+        "starter": "Newark has a big statue. The artist also made Mount Rushmore!",
+        "early": "A Newark statue has 42 people and 2 horses! Its artist also carved Mount Rushmore.",
+        "growing": "The Wars of America statue stands in Newark's Military Park. It has 42 human figures and 2 horses. Gutzon Borglum carved it, the same artist who sculpted Mount Rushmore!"
+      }
+    }
   ]
 }

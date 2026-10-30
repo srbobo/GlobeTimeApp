@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-fl",
   "facts": [
-    { "topic": "government", "text": "Tallahassee is the capital of Florida, and its new Capitol is a 22-story tower where lawmakers meet, standing right behind the little old Capitol with its red-and-white striped awnings." },
-    { "topic": "landmarks", "text": "The Old Capitol in Tallahassee has been restored to look the way it did in 1902, with a shiny dome, candy-striped awnings and a colorful stained glass window up top." },
-    { "topic": "landmarks", "text": "From the observation deck at the top of Florida's Capitol tower in Tallahassee, on a clear day you can see all the way to the state of Georgia." },
-    { "topic": "geography", "text": "Tallahassee sits in the Florida Panhandle, the skinny part of the state in the far north, only about 20 miles from the Georgia border." },
-    { "topic": "geography", "text": "Unlike most of flat Florida, Tallahassee is built on rolling hills of red clay, so bicycles have to work hard going up and get a fun coast going down." },
-    { "topic": "geography", "text": "Tallahassee is closer to Atlanta, Georgia, than it is to Miami, Florida, which is a long drive of about 480 miles to the south." },
-    { "topic": "history", "text": "The name Tallahassee comes from a word in the Muskogee language meaning old fields or old town, named for the farmlands left behind by the Apalachee people." },
-    { "topic": "history", "text": "Tallahassee was chosen as Florida's capital in 1824 because it sat halfway between the two biggest towns at the time, Saint Augustine and Pensacola." },
-    { "topic": "history", "text": "At Mission San Luis in Tallahassee, you can walk into a rebuilt Apalachee council house, a round building with a thatched roof so big that hundreds of people could meet inside." },
-    { "topic": "culture", "text": "Tallahassee is famous for its canopy roads, where huge live oak trees meet overhead and drape Spanish moss down like curtains, making the roads feel like green tunnels." },
-    { "topic": "culture", "text": "Tallahassee is a college town, home to Florida State University and Florida A and M University, so on football weekends the whole city turns garnet and gold or orange and green." },
-    { "topic": "population", "text": "About 200,000 people live in Tallahassee, and the city grows busier every fall when tens of thousands of college students arrive." },
-    { "topic": "language", "text": "People in Tallahassee speak English, often with a soft Southern accent, and you are likely to be greeted with a friendly y'all." },
-    { "topic": "food", "text": "Tallahassee loves Southern cooking, like fried chicken, cheesy grits, collard greens and sweet tea so sugary it makes your teeth tingle." },
-    { "topic": "food", "text": "Boiled peanuts, cooked soft and salty in their shells, are a favorite roadside snack around Tallahassee, and tupelo honey from nearby river swamps is prized all over the country." },
-    { "topic": "religion", "text": "Many people in Tallahassee are Christian, and the city has hundreds of churches, from small country chapels to large congregations that fill up on Sunday mornings." },
-    { "topic": "animals", "text": "At the Tallahassee Museum, visitors walk on raised boardwalks through the woods to see Florida panthers, black bears, red wolves and alligators living in natural habitats." },
-    { "topic": "animals", "text": "Just south of Tallahassee at Wakulla Springs, you can ride a glass-bottom boat over one of the deepest freshwater springs in the world and spot manatees, turtles and alligators." },
-    { "topic": "animals", "text": "Each October, thousands of monarch butterflies gather on the coast near Tallahassee to rest before flying across the Gulf of Mexico." },
-    { "topic": "science", "text": "Tallahassee is home to a laboratory with some of the most powerful magnets on Earth, thousands of times stronger than a refrigerator magnet, which scientists use to study materials." },
-    { "topic": "science", "text": "Spanish moss hanging from Tallahassee's oaks is not really moss at all, but a flowering plant related to the pineapple that drinks water right out of the air." },
-    { "topic": "fun", "text": "Lake Jackson in Tallahassee sometimes disappears when a hole in its bottom opens up and drains the water underground, and then it slowly fills again over the years." },
-    { "topic": "sports", "text": "Football is huge in Tallahassee, where Florida State's Seminoles play in a stadium that holds nearly 80,000 cheering fans." },
-    { "topic": "music", "text": "Florida A and M University's marching band, called the Marching 100, is famous around the world for its high-stepping, dancing style and has even performed at a Super Bowl." },
-    { "topic": "holidays", "text": "Every spring, Tallahassee throws a festival called Springtime Tallahassee with a big parade, just when the azaleas and dogwood trees burst into pink and white blooms." }
+    {
+      "topic": "government",
+      "text": "Tallahassee is the capital of Florida, and its new Capitol is a 22-story tower where lawmakers meet, standing right behind the little old Capitol with its red-and-white striped awnings.",
+      "levels": {
+        "starter": "Tallahassee is the capital of Florida. It has a tall new Capitol!",
+        "early": "Tallahassee is the capital of Florida. Its new Capitol is a tower 22 stories tall! It stands behind the little old Capitol.",
+        "growing": "Tallahassee is the capital of Florida. Lawmakers meet in its new Capitol, a 22-story tower. It stands right behind the little old Capitol with red-and-white striped awnings!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Old Capitol in Tallahassee has been restored to look the way it did in 1902, with a shiny dome, candy-striped awnings and a colorful stained glass window up top.",
+      "levels": {
+        "starter": "The Old Capitol has candy stripes! It has a shiny dome too.",
+        "early": "The Old Capitol looks the way it did long ago. It has a shiny dome and candy-striped awnings!",
+        "growing": "The Old Capitol in Tallahassee now looks the way it did in 1902. It has a shiny dome, candy-striped awnings, and a colorful stained glass window."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "From the observation deck at the top of Florida's Capitol tower in Tallahassee, on a clear day you can see all the way to the state of Georgia.",
+      "levels": {
+        "starter": "Go to the top of the Capitol! You can see Georgia from there.",
+        "early": "From Florida's Capitol tower, you can see far! On clear days, you can see Georgia.",
+        "growing": "From the Capitol tower's observation deck, you can see a long way. On a clear day, you can see all the way to Georgia!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Tallahassee sits in the Florida Panhandle, the skinny part of the state in the far north, only about 20 miles from the Georgia border.",
+      "levels": {
+        "starter": "Tallahassee is in the north of Florida. Georgia is very close!",
+        "early": "Tallahassee is in the skinny north part of Florida. It is only about 20 miles from Georgia!",
+        "growing": "Tallahassee sits in the Florida Panhandle, the skinny far north part of the state. It is only about 20 miles from the Georgia border!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Unlike most of flat Florida, Tallahassee is built on rolling hills of red clay, so bicycles have to work hard going up and get a fun coast going down.",
+      "levels": {
+        "starter": "Tallahassee has lots of hills! Bikes go fast down them.",
+        "early": "Most of Florida is flat. But Tallahassee has red clay hills! Bikes coast down them for fun.",
+        "growing": "Unlike most of flat Florida, Tallahassee is built on rolling hills of red clay. Bicycles have to work hard going up, but get a fun coast going down!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Tallahassee is closer to Atlanta, Georgia, than it is to Miami, Florida, which is a long drive of about 480 miles to the south.",
+      "levels": {
+        "starter": "Miami is far from Tallahassee! Atlanta in Georgia is closer.",
+        "early": "Tallahassee is closer to Atlanta, Georgia, than to Miami, Florida! Miami is about 480 miles south.",
+        "growing": "Tallahassee is closer to Atlanta, Georgia, than it is to Miami, Florida. Driving to Miami is a long trip of about 480 miles to the south!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The name Tallahassee comes from a word in the Muskogee language meaning old fields or old town, named for the farmlands left behind by the Apalachee people.",
+      "levels": {
+        "starter": "Tallahassee means old fields! It is a Muskogee word.",
+        "early": "The name Tallahassee means old fields or old town. It comes from the Muskogee language!",
+        "growing": "The name Tallahassee comes from a Muskogee word meaning old fields or old town. It was named for farmlands left behind by the Apalachee people."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Tallahassee was chosen as Florida's capital in 1824 because it sat halfway between the two biggest towns at the time, Saint Augustine and Pensacola.",
+      "levels": {
+        "starter": "Tallahassee was halfway between two big towns. So it became the capital!",
+        "early": "Tallahassee became Florida's capital in 1824. It was halfway between the two biggest towns!",
+        "growing": "Tallahassee was chosen as Florida's capital in 1824. It sat halfway between the two biggest towns at the time, Saint Augustine and Pensacola."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "At Mission San Luis in Tallahassee, you can walk into a rebuilt Apalachee council house, a round building with a thatched roof so big that hundreds of people could meet inside.",
+      "levels": {
+        "starter": "This round house has a straw roof. Lots of people can fit inside!",
+        "early": "Mission San Luis has a rebuilt Apalachee council house. It is round, with a thatched roof! Hundreds of people could meet inside.",
+        "growing": "At Mission San Luis, you can walk into a rebuilt Apalachee council house. This round building has a thatched roof. It is so big that hundreds of people could meet inside!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Tallahassee is famous for its canopy roads, where huge live oak trees meet overhead and drape Spanish moss down like curtains, making the roads feel like green tunnels.",
+      "levels": {
+        "starter": "Big trees meet over the roads. They make green tunnels!",
+        "early": "Tallahassee has canopy roads. Huge oak trees meet overhead and make green tunnels! Spanish moss hangs down like curtains.",
+        "growing": "Tallahassee is famous for its canopy roads. Huge live oak trees meet overhead and drape Spanish moss down like curtains. The roads feel like green tunnels!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Tallahassee is a college town, home to Florida State University and Florida A and M University, so on football weekends the whole city turns garnet and gold or orange and green.",
+      "levels": {
+        "starter": "Tallahassee has two big colleges. Fans wear their team colors!",
+        "early": "Tallahassee is home to two big universities. On football weekends, the whole city wears team colors!",
+        "growing": "Tallahassee is home to Florida State University and Florida A and M University. On football weekends, the city turns garnet and gold or orange and green!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 200,000 people live in Tallahassee, and the city grows busier every fall when tens of thousands of college students arrive.",
+      "levels": {
+        "starter": "Lots of people live in Tallahassee. In fall, students come too!",
+        "early": "About 200,000 people live in Tallahassee. Each fall, tens of thousands of college students arrive!",
+        "growing": "About 200,000 people live in Tallahassee. The city grows busier every fall, when tens of thousands of college students arrive!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Tallahassee speak English, often with a soft Southern accent, and you are likely to be greeted with a friendly y'all.",
+      "levels": {
+        "starter": "People in Tallahassee may say y'all! It is a friendly word.",
+        "early": "People in Tallahassee speak English with a soft Southern accent. They may greet you with a friendly y'all!",
+        "growing": "People in Tallahassee speak English, often with a soft Southern accent. You are likely to be greeted with a friendly y'all!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Tallahassee loves Southern cooking, like fried chicken, cheesy grits, collard greens and sweet tea so sugary it makes your teeth tingle.",
+      "levels": {
+        "starter": "Tallahassee loves fried chicken and grits! The tea is very sweet.",
+        "early": "Tallahassee loves Southern food like fried chicken and cheesy grits. The sweet tea makes your teeth tingle!",
+        "growing": "Tallahassee loves Southern cooking, like fried chicken, cheesy grits, and collard greens. The sweet tea is so sugary it makes your teeth tingle!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Boiled peanuts, cooked soft and salty in their shells, are a favorite roadside snack around Tallahassee, and tupelo honey from nearby river swamps is prized all over the country.",
+      "levels": {
+        "starter": "People near Tallahassee eat boiled peanuts. Honey from the swamps is famous!",
+        "early": "Boiled peanuts are a favorite snack around Tallahassee. Tupelo honey from nearby swamps is prized across the country!",
+        "growing": "Boiled peanuts are a favorite roadside snack around Tallahassee. They are cooked soft and salty in their shells. Tupelo honey from nearby river swamps is prized all over the country!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Tallahassee are Christian, and the city has hundreds of churches, from small country chapels to large congregations that fill up on Sunday mornings.",
+      "levels": {
+        "starter": "Many people in Tallahassee are Christian. There are lots of churches!",
+        "early": "Many people in Tallahassee are Christian. The city has hundreds of churches, big and small!",
+        "growing": "Many people in Tallahassee are Christian. The city has hundreds of churches, from small country chapels to big ones. Some large congregations fill up on Sunday mornings!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "At the Tallahassee Museum, visitors walk on raised boardwalks through the woods to see Florida panthers, black bears, red wolves and alligators living in natural habitats.",
+      "levels": {
+        "starter": "The Tallahassee Museum has bears and wolves! You walk on boardwalks in the woods.",
+        "early": "The Tallahassee Museum has boardwalks through the woods. You can see panthers, bears, and alligators!",
+        "growing": "At the Tallahassee Museum, visitors walk on raised boardwalks through the woods. They can see Florida panthers, black bears, red wolves, and alligators in natural habitats!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Just south of Tallahassee at Wakulla Springs, you can ride a glass-bottom boat over one of the deepest freshwater springs in the world and spot manatees, turtles and alligators.",
+      "levels": {
+        "starter": "Ride a boat with a glass bottom! You may see manatees and turtles.",
+        "early": "At Wakulla Springs, you can ride a glass-bottom boat. You might spot manatees, turtles, and alligators!",
+        "growing": "Wakulla Springs, south of Tallahassee, is one of the world's deepest freshwater springs. You can ride a glass-bottom boat over it. You might spot manatees, turtles, and alligators!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Each October, thousands of monarch butterflies gather on the coast near Tallahassee to rest before flying across the Gulf of Mexico.",
+      "levels": {
+        "starter": "Monarch butterflies rest near Tallahassee! Then they fly over the sea.",
+        "early": "Each October, thousands of monarch butterflies rest on the coast. Then they fly across the Gulf of Mexico!",
+        "growing": "Each October, thousands of monarch butterflies gather on the coast near Tallahassee to rest. Then they fly across the Gulf of Mexico!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Tallahassee is home to a laboratory with some of the most powerful magnets on Earth, thousands of times stronger than a refrigerator magnet, which scientists use to study materials.",
+      "levels": {
+        "starter": "Tallahassee has super strong magnets! They are much stronger than fridge magnets.",
+        "early": "A Tallahassee lab has some of Earth's strongest magnets! Scientists use them to study materials.",
+        "growing": "Tallahassee is home to a lab with some of the most powerful magnets on Earth. They are thousands of times stronger than a refrigerator magnet! Scientists use them to study materials."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Spanish moss hanging from Tallahassee's oaks is not really moss at all, but a flowering plant related to the pineapple that drinks water right out of the air.",
+      "levels": {
+        "starter": "Spanish moss is not really moss! It drinks water from the air.",
+        "early": "Spanish moss is not really moss at all! It is a plant related to the pineapple.",
+        "growing": "The Spanish moss on Tallahassee's oaks is not really moss. It is a flowering plant related to the pineapple. It drinks water right out of the air!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Lake Jackson in Tallahassee sometimes disappears when a hole in its bottom opens up and drains the water underground, and then it slowly fills again over the years.",
+      "levels": {
+        "starter": "Lake Jackson can vanish! A hole drains it. It fills again slowly.",
+        "early": "Sometimes Lake Jackson disappears! A hole in its bottom drains the water underground. Over the years, it slowly fills again.",
+        "growing": "Lake Jackson in Tallahassee sometimes disappears! A hole in its bottom opens up and drains the water underground. Then, over the years, the lake slowly fills again."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Football is huge in Tallahassee, where Florida State's Seminoles play in a stadium that holds nearly 80,000 cheering fans.",
+      "levels": {
+        "starter": "Football is huge in Tallahassee! The big stadium holds so many fans.",
+        "early": "Football is huge in Tallahassee. Nearly 80,000 fans fit in the Seminoles' stadium!",
+        "growing": "Football is huge in Tallahassee. Florida State's Seminoles play in a stadium that holds nearly 80,000 cheering fans!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Florida A and M University's marching band, called the Marching 100, is famous around the world for its high-stepping, dancing style and has even performed at a Super Bowl.",
+      "levels": {
+        "starter": "A college band here is famous! They dance as they march.",
+        "early": "The Marching 100 is a famous college band in Tallahassee. They high-step and dance as they march!",
+        "growing": "Florida A and M University's marching band is called the Marching 100. It is famous around the world for its high-stepping, dancing style. It has even performed at a Super Bowl!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every spring, Tallahassee throws a festival called Springtime Tallahassee with a big parade, just when the azaleas and dogwood trees burst into pink and white blooms.",
+      "levels": {
+        "starter": "Each spring, Tallahassee has a big parade! Pink and white flowers bloom.",
+        "early": "Every spring, Tallahassee throws a festival with a big parade. Azaleas and dogwood trees bloom pink and white!",
+        "growing": "Every spring, Tallahassee throws a festival called Springtime Tallahassee with a big parade. It comes just when the azaleas and dogwood trees burst into pink and white blooms!"
+      }
+    }
   ]
 }

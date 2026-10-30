@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-asia",
   "facts": [
-    { "topic": "geography", "text": "Mount Everest, the tallest mountain in the world, stands on Nepal's border with Tibet. Its peak is about 29,000 feet high, more than five miles up in the sky!" },
-    { "topic": "geography", "text": "Eight of the ten highest mountains on Earth are in Nepal or on its borders. The whole range is called the Himalayas, which means home of snow." },
-    { "topic": "geography", "text": "Nepal is squeezed between India and China. In the south it is flat and steamy jungle, and in the north it rises to icy peaks, all within about 100 miles." },
-    { "topic": "landmarks", "text": "The Boudhanath stupa in Kathmandu is one of the biggest in the world. Painted eyes on its golden tower look out in all four directions." },
-    { "topic": "landmarks", "text": "Lumbini, in southern Nepal, is where the Buddha was born more than 2,500 years ago. Visitors from around the world come to see its peaceful gardens and temples." },
-    { "topic": "landmarks", "text": "The old squares of Kathmandu, Patan, and Bhaktapur are filled with pagoda temples with carved wooden windows and roofs stacked like hats." },
-    { "topic": "population", "text": "About 30 million people live in Nepal. Many live in the Kathmandu Valley, but others live in tiny villages high in the mountains, reached only by walking trails." },
-    { "topic": "language", "text": "Nepali is the main language of Nepal, but more than 100 languages are spoken there. People greet each other by pressing palms together and saying namaste." },
-    { "topic": "religion", "text": "Most people in Nepal are Hindu, and many are Buddhist. The two religions mix happily, and people often pray at each other's temples." },
-    { "topic": "food", "text": "Dal bhat is the everyday meal of Nepal: a plate of rice with lentil soup and vegetables. Hikers joke that it gives dal bhat power, 24 hour!" },
-    { "topic": "food", "text": "Momos are juicy steamed dumplings filled with vegetables or meat and dipped in spicy tomato sauce. They are Nepal's favorite snack." },
-    { "topic": "food", "text": "High in the mountains, people drink salty butter tea and chew a super hard cheese made from yak milk called chhurpi." },
-    { "topic": "animals", "text": "Chitwan National Park in Nepal's lowlands is home to Bengal tigers, one-horned rhinos, and sloth bears. Rhinos wade through tall elephant grass." },
-    { "topic": "animals", "text": "Yaks are shaggy, horned animals that carry heavy loads on steep mountain trails. Their thick coats keep them warm in freezing wind." },
-    { "topic": "animals", "text": "The danphe, or Himalayan monal, is Nepal's national bird. The male shimmers in blue, green, purple, and copper, like a rainbow with feathers." },
-    { "topic": "culture", "text": "Sherpa people live in the high valleys near Everest and are famous as mountain guides. Tenzing Norgay Sherpa was one of the first two people to stand on top of Everest in 1953." },
-    { "topic": "culture", "text": "In Kathmandu, a young girl is chosen to be the Kumari, a living goddess. She lives in a special palace and appears at festivals in red clothes and gold." },
-    { "topic": "culture", "text": "Strings of prayer flags in blue, white, red, green, and yellow flutter from bridges and mountain passes in Nepal. People believe the wind carries their good wishes." },
-    { "topic": "history", "text": "Nepal was never ruled by a European country, which makes it unusual in Asia. It was a kingdom for hundreds of years before it became a republic." },
-    { "topic": "government", "text": "Kathmandu, the capital of Nepal, sits in a bowl-shaped valley about 4,600 feet above sea level, surrounded by green hills." },
-    { "topic": "science", "text": "The Himalayas are still growing! India is slowly pushing into Asia, and Mount Everest rises a tiny bit higher almost every year." },
-    { "topic": "sports", "text": "Volleyball is the national sport of Nepal, and soccer and cricket are also very popular. Kids play on any flat patch of ground they can find." },
-    { "topic": "music", "text": "Nepali folk songs are played on a two-headed drum called a madal and a small fiddle called a sarangi. A favorite song is Resham Firiri." },
-    { "topic": "holidays", "text": "During the festival of Tihar, there is a whole day for honoring dogs. People put flower garlands around their necks and give them treats." },
-    { "topic": "fun", "text": "Nepal's flag is the only national flag that is not a rectangle. It looks like two triangles stacked on top of each other, with a moon and a sun." }
+    {
+      "topic": "geography",
+      "text": "Mount Everest, the tallest mountain in the world, stands on Nepal's border with Tibet. Its peak is about 29,000 feet high, more than five miles up in the sky!",
+      "levels": {
+        "starter": "Mount Everest is the world's tallest mountain! It is on the edge of Nepal.",
+        "early": "Mount Everest is the tallest mountain in the world! It stands on Nepal's border with Tibet.",
+        "growing": "Mount Everest, the tallest mountain in the world, stands on Nepal's border with Tibet. Its peak is about 29,000 feet high. That is more than five miles up!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Eight of the ten highest mountains on Earth are in Nepal or on its borders. The whole range is called the Himalayas, which means home of snow.",
+      "levels": {
+        "starter": "The Himalayas are in Nepal. The name means home of snow!",
+        "early": "Earth's ten highest mountains? Eight are in Nepal or on its borders! The range is the Himalayas.",
+        "growing": "Eight of the ten highest mountains on Earth are in Nepal or along its borders. The whole range is called the Himalayas, meaning home of snow."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Nepal is squeezed between India and China. In the south it is flat and steamy jungle, and in the north it rises to icy peaks, all within about 100 miles.",
+      "levels": {
+        "starter": "Nepal has hot jungle and icy peaks. They are close together!",
+        "early": "Nepal sits between India and China. The south is steamy jungle. The north has icy peaks!",
+        "growing": "Nepal is squeezed between India and China. The south is flat, steamy jungle, and the north rises to icy peaks. All of this fits within about 100 miles!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Boudhanath stupa in Kathmandu is one of the biggest in the world. Painted eyes on its golden tower look out in all four directions.",
+      "levels": {
+        "starter": "Big painted eyes look out from Boudhanath. They look all four ways!",
+        "early": "Kathmandu's Boudhanath stupa is one of the world's biggest. Painted eyes on its tower look all four ways!",
+        "growing": "In Kathmandu, the Boudhanath stupa is one of the biggest in the world. On its golden tower, painted eyes look out in all four directions."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Lumbini, in southern Nepal, is where the Buddha was born more than 2,500 years ago. Visitors from around the world come to see its peaceful gardens and temples.",
+      "levels": {
+        "starter": "The Buddha was born in Lumbini. It has quiet gardens.",
+        "early": "The Buddha was born in Lumbini, in southern Nepal. That was more than 2,500 years ago.",
+        "growing": "Lumbini, in southern Nepal, is where the Buddha was born more than 2,500 years ago. People from around the world visit its peaceful gardens and temples."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The old squares of Kathmandu, Patan, and Bhaktapur are filled with pagoda temples with carved wooden windows and roofs stacked like hats.",
+      "levels": {
+        "starter": "Kathmandu has old temples. Their roofs stack up like hats!",
+        "early": "The old squares of Kathmandu are full of temples. Their roofs are stacked like hats!",
+        "growing": "The old squares of Kathmandu, Patan, and Bhaktapur are filled with pagoda temples. They have carved wooden windows and roofs stacked like hats."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 30 million people live in Nepal. Many live in the Kathmandu Valley, but others live in tiny villages high in the mountains, reached only by walking trails.",
+      "levels": {
+        "starter": "Lots of people live in Nepal. Some live high in the mountains!",
+        "early": "About 30 million people live in Nepal. Some tiny mountain villages are reached only by trails!",
+        "growing": "About 30 million people live in Nepal. Many live in the Kathmandu Valley. Others live in tiny mountain villages that you can only reach by walking trails."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Nepali is the main language of Nepal, but more than 100 languages are spoken there. People greet each other by pressing palms together and saying namaste.",
+      "levels": {
+        "starter": "People in Nepal say namaste. They press their palms together!",
+        "early": "Nepali is the main language of Nepal. People greet each other by saying namaste!",
+        "growing": "Nepali is the main language, but more than 100 languages are spoken in Nepal. People greet each other by pressing their palms together and saying namaste."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Nepal are Hindu, and many are Buddhist. The two religions mix happily, and people often pray at each other's temples.",
+      "levels": {
+        "starter": "Nepal has Hindus and Buddhists. They pray at each other's temples!",
+        "early": "Most people in Nepal are Hindu, and many are Buddhist. They often pray at each other's temples!",
+        "growing": "Most people in Nepal are Hindu, and many are Buddhist. The two religions mix happily. People often pray at each other's temples."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Dal bhat is the everyday meal of Nepal: a plate of rice with lentil soup and vegetables. Hikers joke that it gives dal bhat power, 24 hour!",
+      "levels": {
+        "starter": "Dal bhat is rice and lentil soup. Nepal eats it every day!",
+        "early": "Dal bhat is the everyday meal of Nepal. It is rice with lentil soup and vegetables!",
+        "growing": "In Nepal, the everyday meal is dal bhat. It is a plate of rice with lentil soup and vegetables. Hikers joke that it gives dal bhat power, 24 hour!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Momos are juicy steamed dumplings filled with vegetables or meat and dipped in spicy tomato sauce. They are Nepal's favorite snack.",
+      "levels": {
+        "starter": "Momos are little dumplings. People in Nepal love them!",
+        "early": "Momos are juicy steamed dumplings. They are Nepal's favorite snack, dipped in spicy sauce!",
+        "growing": "Momos are juicy steamed dumplings filled with vegetables or meat. People dip them in spicy tomato sauce. They are Nepal's favorite snack!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "High in the mountains, people drink salty butter tea and chew a super hard cheese made from yak milk called chhurpi.",
+      "levels": {
+        "starter": "Mountain people drink salty tea. They chew very hard cheese!",
+        "early": "High in the mountains, people drink salty butter tea. They chew a super hard cheese called chhurpi!",
+        "growing": "High in the mountains, people drink salty butter tea. They also chew chhurpi, a super hard cheese made from yak milk."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Chitwan National Park in Nepal's lowlands is home to Bengal tigers, one-horned rhinos, and sloth bears. Rhinos wade through tall elephant grass.",
+      "levels": {
+        "starter": "Tigers and rhinos live in Chitwan Park. Rhinos wade in tall grass!",
+        "early": "Chitwan National Park has tigers, rhinos, and sloth bears! Rhinos wade through tall grass there.",
+        "growing": "Bengal tigers, one-horned rhinos, and sloth bears live in Chitwan National Park. This park is in Nepal's lowlands. Rhinos wade through tall elephant grass."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Yaks are shaggy, horned animals that carry heavy loads on steep mountain trails. Their thick coats keep them warm in freezing wind.",
+      "levels": {
+        "starter": "Yaks are shaggy animals. They carry heavy loads!",
+        "early": "Yaks are shaggy animals with horns. They carry heavy loads up steep mountain trails!",
+        "growing": "Yaks are shaggy, horned animals that carry heavy loads on steep mountain trails. Their thick coats keep them warm, even in freezing wind."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The danphe, or Himalayan monal, is Nepal's national bird. The male shimmers in blue, green, purple, and copper, like a rainbow with feathers.",
+      "levels": {
+        "starter": "The danphe is Nepal's bird. The male shines like a rainbow!",
+        "early": "The danphe is Nepal's national bird. The male shines blue, green, purple, and copper!",
+        "growing": "Nepal's national bird is the danphe, or Himalayan monal. The male shimmers in blue, green, purple, and copper, like a rainbow with feathers!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Sherpa people live in the high valleys near Everest and are famous as mountain guides. Tenzing Norgay Sherpa was one of the first two people to stand on top of Everest in 1953.",
+      "levels": {
+        "starter": "Sherpa people live near Everest. They are famous mountain guides!",
+        "early": "Sherpa people live near Everest and are famous mountain guides. Tenzing Norgay was one of the first two on top!",
+        "growing": "Sherpa people live in the high valleys near Everest and are famous as mountain guides. In 1953, Tenzing Norgay Sherpa was one of the first two on top of Everest."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Kathmandu, a young girl is chosen to be the Kumari, a living goddess. She lives in a special palace and appears at festivals in red clothes and gold.",
+      "levels": {
+        "starter": "One girl is picked as the Kumari. She is called a living goddess!",
+        "early": "A young girl in Kathmandu is chosen as the Kumari. She is called a living goddess!",
+        "growing": "In Kathmandu, a young girl is chosen to be the Kumari, a living goddess. She lives in a special palace. At festivals, she appears in red clothes and gold."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Strings of prayer flags in blue, white, red, green, and yellow flutter from bridges and mountain passes in Nepal. People believe the wind carries their good wishes.",
+      "levels": {
+        "starter": "Bright prayer flags flap in Nepal. People think the wind takes their wishes!",
+        "early": "Bright prayer flags flutter from bridges in Nepal. People believe the wind carries their good wishes!",
+        "growing": "In Nepal, strings of prayer flags flutter from bridges and mountain passes. They are blue, white, red, green, and yellow. People believe the wind carries their good wishes."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Nepal was never ruled by a European country, which makes it unusual in Asia. It was a kingdom for hundreds of years before it became a republic.",
+      "levels": {
+        "starter": "Nepal had kings for a long time. No European land ever ruled it!",
+        "early": "No European country ever ruled Nepal. That makes it unusual in Asia! It was a kingdom for hundreds of years.",
+        "growing": "Nepal was never ruled by a European country, which is unusual in Asia. It was a kingdom for hundreds of years before it became a republic."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Kathmandu, the capital of Nepal, sits in a bowl-shaped valley about 4,600 feet above sea level, surrounded by green hills.",
+      "levels": {
+        "starter": "Kathmandu is in a valley. Green hills are all around it!",
+        "early": "Kathmandu, the capital, sits in a bowl-shaped valley. Green hills surround it!",
+        "growing": "Kathmandu, the capital of Nepal, sits in a valley shaped like a bowl. It is about 4,600 feet above sea level, with green hills all around."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Himalayas are still growing! India is slowly pushing into Asia, and Mount Everest rises a tiny bit higher almost every year.",
+      "levels": {
+        "starter": "The Himalayas are still growing! Everest gets a tiny bit taller.",
+        "early": "The Himalayas are still growing! Mount Everest rises a tiny bit higher almost every year.",
+        "growing": "The Himalayas are still growing! India is slowly pushing into Asia. Because of this, Mount Everest rises a tiny bit higher almost every year."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Volleyball is the national sport of Nepal, and soccer and cricket are also very popular. Kids play on any flat patch of ground they can find.",
+      "levels": {
+        "starter": "Volleyball is Nepal's sport! Kids play on any flat spot.",
+        "early": "Volleyball is the national sport of Nepal. Kids play on any flat ground they can find!",
+        "growing": "Volleyball is Nepal's national sport, and soccer and cricket are popular too. Kids play on any flat patch of ground they can find!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Nepali folk songs are played on a two-headed drum called a madal and a small fiddle called a sarangi. A favorite song is Resham Firiri.",
+      "levels": {
+        "starter": "Nepali folk songs use a drum. A small fiddle plays too!",
+        "early": "Nepali folk songs are played on a drum, the madal. A small fiddle called a sarangi plays too!",
+        "growing": "Nepali folk songs are played on a madal, a drum with two heads. A small fiddle called a sarangi joins in. One favorite song is Resham Firiri."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "During the festival of Tihar, there is a whole day for honoring dogs. People put flower garlands around their necks and give them treats.",
+      "levels": {
+        "starter": "Nepal has a day to honor dogs! Dogs get flowers and treats.",
+        "early": "In the Tihar festival, one day is for honoring dogs! They get flower necklaces and treats.",
+        "growing": "Tihar is a festival in Nepal, and one whole day of it honors dogs. People give dogs treats and put flower garlands around their necks!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Nepal's flag is the only national flag that is not a rectangle. It looks like two triangles stacked on top of each other, with a moon and a sun.",
+      "levels": {
+        "starter": "Nepal's flag is not a rectangle! It has a moon and a sun.",
+        "early": "Nepal's flag is not a rectangle. No other national flag is like that! It looks like two stacked triangles.",
+        "growing": "Nepal's flag is the only national flag that is not a rectangle. It looks like two stacked triangles, with a moon and a sun on it."
+      }
+    }
   ]
 }

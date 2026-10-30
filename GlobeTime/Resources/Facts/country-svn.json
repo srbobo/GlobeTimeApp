@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-europe",
   "facts": [
-    { "topic": "geography", "text": "Slovenia is a small country in Europe where the Alps meet the Adriatic Sea. In one day you can ski on a snowy mountain in the morning and dip your toes in the sea by afternoon." },
-    { "topic": "geography", "text": "Slovenia's tallest mountain is Triglav, about 9,400 feet high. Its name means three heads, and climbing it is a tradition that many Slovenians try at least once." },
-    { "topic": "geography", "text": "More than half of Slovenia is covered in forest. It is one of the greenest, most tree-filled countries in all of Europe." },
-    { "topic": "landmarks", "text": "Lake Bled has a tiny island in the middle with a church on it. Visitors ride wooden boats called pletnas to the island and climb 99 steps to ring the church's wishing bell." },
-    { "topic": "landmarks", "text": "Predjama Castle is built right into the mouth of a huge cave in a cliff. It is the biggest cave castle in the world, and secret tunnels lead from the castle deep into the rock." },
-    { "topic": "landmarks", "text": "Postojna Cave is so big that visitors ride an underground train through it. The train rolls past glittering stone icicles that took thousands of years to grow." },
-    { "topic": "landmarks", "text": "Ljubljana, the capital, is a city of dragons. Four green dragon statues guard the Dragon Bridge, and a dragon appears on the city's flag and coat of arms." },
-    { "topic": "population", "text": "About 2 million people live in Slovenia. Ljubljana, the capital, is a cozy city of about 300,000 people where cars are not allowed in the old town center." },
-    { "topic": "language", "text": "People in Slovenia speak Slovene. It is one of the few languages in the world with a special word form just for talking about exactly two things, like two friends or two cats." },
-    { "topic": "food", "text": "Potica is Slovenia's favorite cake, a soft rolled dough filled with ground walnuts, poppy seeds, or tarragon. Grandmothers bake it for Christmas and Easter." },
-    { "topic": "food", "text": "Slovenians love a sausage called kranjska klobasa, which is smoked, boiled, and served with mustard and horseradish. It is so special that only certain butchers may make it." },
-    { "topic": "religion", "text": "Most people in Slovenia are Roman Catholic. Small white churches with pointed steeples sit on hilltops all over the countryside, and many towns hold saint's day festivals." },
-    { "topic": "animals", "text": "Deep in Slovenia's caves lives the olm, a pale pink salamander with no eyes that can live to be 100 years old. Locals once thought it was a baby dragon!" },
-    { "topic": "animals", "text": "Slovenia has about a thousand brown bears living in its forests, one of the largest groups of bears in Europe. They mostly eat berries, nuts, and bugs." },
-    { "topic": "animals", "text": "The famous white Lipizzaner horses were first bred at a farm called Lipica in Slovenia more than 400 years ago. The foals are born dark and turn white as they grow up." },
-    { "topic": "culture", "text": "Slovenia is a nation of beekeepers. Many families keep hives painted with colorful pictures, and the country's gentle gray bee, the Carniolan bee, is famous around the world." },
-    { "topic": "holidays", "text": "Every winter in the town of Ptuj, people dress up as Kurents, friendly furry monsters covered in sheepskin, with long red tongues and cowbells around their waists, to scare the winter away." },
-    { "topic": "history", "text": "A legend says the hero Jason and his Argonauts sailed up a river to the spot where Ljubljana is now and fought a dragon in the marsh. That is why the city's symbol is a dragon." },
-    { "topic": "sports", "text": "Skiing is the national sport of Slovenia, and most children learn to ski when they are small. At Planica, ski jumpers fly through the air for more than 700 feet!" },
-    { "topic": "music", "text": "Slovenian folk music is full of accordions and brass. The cheerful polka tunes of Alpine bands from Slovenia are played at parties across the whole Alps region." },
-    { "topic": "science", "text": "The word karst, which scientists everywhere use for land full of caves and sinkholes, comes from the Kras region of Slovenia, where this kind of land was first studied." },
-    { "topic": "science", "text": "A Slovenian engineer named Herman Potocnik drew up plans for a wheel-shaped space station in 1929, decades before anyone went to space. His ideas inspired later rocket scientists." },
-    { "topic": "government", "text": "Ljubljana is the capital of Slovenia. The flag has white, blue, and red stripes with a shield showing Mount Triglav and three gold stars." },
-    { "topic": "holidays", "text": "Slovenian children may get presents from three different gift-bringers in December: Saint Nicholas on December 6, Santa Claus at Christmas, and Grandfather Frost at New Year." },
-    { "topic": "fun", "text": "Slovenia is the only country in the world whose name has the word love hiding inside it. Look closely: S-L-O-V-E-N-I-A." }
+    {
+      "topic": "geography",
+      "text": "Slovenia is a small country in Europe where the Alps meet the Adriatic Sea. In one day you can ski on a snowy mountain in the morning and dip your toes in the sea by afternoon.",
+      "levels": {
+        "starter": "Slovenia has mountains and a sea! Ski in the morning. Dip your toes later!",
+        "early": "In Slovenia, the Alps meet the Adriatic Sea. You can ski and dip your toes in one day!",
+        "growing": "Slovenia is a small European country where the Alps meet the Adriatic Sea. You can ski in the morning and dip your toes in the sea by afternoon!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Slovenia's tallest mountain is Triglav, about 9,400 feet high. Its name means three heads, and climbing it is a tradition that many Slovenians try at least once.",
+      "levels": {
+        "starter": "Triglav is the tallest mountain here. Its name means three heads!",
+        "early": "Slovenia's tallest mountain is Triglav. Its name means three heads!",
+        "growing": "Triglav, Slovenia's tallest mountain, is about 9,400 feet high. Its name means three heads, and many Slovenians try to climb it at least once."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "More than half of Slovenia is covered in forest. It is one of the greenest, most tree-filled countries in all of Europe.",
+      "levels": {
+        "starter": "Slovenia has lots of trees! Over half of it is forest.",
+        "early": "More than half of Slovenia is forest. It is one of the greenest countries in Europe!",
+        "growing": "Forest covers more than half of Slovenia. It is one of the greenest, most tree-filled countries in all of Europe."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Lake Bled has a tiny island in the middle with a church on it. Visitors ride wooden boats called pletnas to the island and climb 99 steps to ring the church's wishing bell.",
+      "levels": {
+        "starter": "Lake Bled has a tiny island. You can ring a wishing bell!",
+        "early": "Lake Bled has a tiny island with a church. Visitors ring its wishing bell!",
+        "growing": "Lake Bled has a tiny island with a church in the middle. Visitors ride wooden boats there and climb 99 steps to ring the wishing bell!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Predjama Castle is built right into the mouth of a huge cave in a cliff. It is the biggest cave castle in the world, and secret tunnels lead from the castle deep into the rock.",
+      "levels": {
+        "starter": "Predjama Castle is built in a cave! It has secret tunnels.",
+        "early": "Predjama Castle is built into a huge cave. It is the biggest cave castle in the world!",
+        "growing": "Predjama Castle is built right into the mouth of a huge cave in a cliff. It is the world's biggest cave castle, with secret tunnels leading deep into the rock!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Postojna Cave is so big that visitors ride an underground train through it. The train rolls past glittering stone icicles that took thousands of years to grow.",
+      "levels": {
+        "starter": "Postojna Cave is so big! You ride a train in it.",
+        "early": "Postojna Cave is huge. Visitors ride a train through it!",
+        "growing": "Visitors ride an underground train through the huge Postojna Cave. They roll past glittering stone icicles that grew for thousands of years!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Ljubljana, the capital, is a city of dragons. Four green dragon statues guard the Dragon Bridge, and a dragon appears on the city's flag and coat of arms.",
+      "levels": {
+        "starter": "Ljubljana is a city of dragons! Green dragons guard a bridge.",
+        "early": "Ljubljana is a city of dragons. Four green dragon statues guard the Dragon Bridge!",
+        "growing": "Ljubljana, the capital, is a city of dragons. Four green dragon statues guard the Dragon Bridge. A dragon is also on the city's flag and coat of arms!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 2 million people live in Slovenia. Ljubljana, the capital, is a cozy city of about 300,000 people where cars are not allowed in the old town center.",
+      "levels": {
+        "starter": "Ljubljana's old town has no cars! It is a cozy city.",
+        "early": "About 2 million people live in Slovenia. Cars are not allowed in Ljubljana's old town!",
+        "growing": "About 2 million people live in Slovenia. Ljubljana, the capital, is a cozy city of about 300,000 people. Cars are not allowed in its old town center!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Slovenia speak Slovene. It is one of the few languages in the world with a special word form just for talking about exactly two things, like two friends or two cats.",
+      "levels": {
+        "starter": "People in Slovenia speak Slovene. It has a form just for two!",
+        "early": "People in Slovenia speak Slovene. It has a special word form just for two things!",
+        "growing": "People in Slovenia speak Slovene. It has a special word form for exactly two things, like two cats. Few other languages in the world have this!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Potica is Slovenia's favorite cake, a soft rolled dough filled with ground walnuts, poppy seeds, or tarragon. Grandmothers bake it for Christmas and Easter.",
+      "levels": {
+        "starter": "Potica is a cake from Slovenia! Grandmas bake it for Christmas.",
+        "early": "Potica is Slovenia's favorite cake. It is soft rolled dough. It can be filled with walnuts!",
+        "growing": "Potica, Slovenia's favorite cake, is soft rolled dough filled with walnuts, poppy seeds, or tarragon. Grandmothers bake it for Christmas and Easter."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Slovenians love a sausage called kranjska klobasa, which is smoked, boiled, and served with mustard and horseradish. It is so special that only certain butchers may make it.",
+      "levels": {
+        "starter": "Slovenians love a special sausage! It comes with mustard.",
+        "early": "Slovenians love a smoked sausage called kranjska klobasa. Only certain butchers may make it!",
+        "growing": "Slovenians love a sausage called kranjska klobasa. It is smoked, boiled, and served with mustard and horseradish. It is so special that only certain butchers may make it."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Slovenia are Roman Catholic. Small white churches with pointed steeples sit on hilltops all over the countryside, and many towns hold saint's day festivals.",
+      "levels": {
+        "starter": "Small white churches sit on hills. You can see them all over!",
+        "early": "Most people in Slovenia are Catholic. Small white churches sit on hilltops all over!",
+        "growing": "Most people in Slovenia are Roman Catholic. Small white churches with pointed steeples sit on hilltops. Many towns hold saint's day festivals."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Deep in Slovenia's caves lives the olm, a pale pink salamander with no eyes that can live to be 100 years old. Locals once thought it was a baby dragon!",
+      "levels": {
+        "starter": "The olm has no eyes. Some thought it was a baby dragon!",
+        "early": "The olm is a pale salamander with no eyes. Locals once thought it was a baby dragon!",
+        "growing": "Deep in Slovenia's caves lives the olm, a pale pink salamander with no eyes. It can live to be 100 years old! Locals once thought it was a baby dragon."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Slovenia has about a thousand brown bears living in its forests, one of the largest groups of bears in Europe. They mostly eat berries, nuts, and bugs.",
+      "levels": {
+        "starter": "Brown bears live in Slovenia's woods! They eat berries and nuts.",
+        "early": "About a thousand brown bears live in Slovenia's forests. They mostly eat berries, nuts, and bugs!",
+        "growing": "Slovenia's forests have about a thousand brown bears. That is one of the largest groups of bears in Europe! They mostly eat berries, nuts, and bugs."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The famous white Lipizzaner horses were first bred at a farm called Lipica in Slovenia more than 400 years ago. The foals are born dark and turn white as they grow up.",
+      "levels": {
+        "starter": "Lipizzaner horses are white. Baby horses are born dark!",
+        "early": "White Lipizzaner horses were first bred in Slovenia. Their foals are born dark and turn white!",
+        "growing": "The famous white Lipizzaner horses were first bred at Lipica, Slovenia, over 400 years ago. Their foals are born dark and turn white as they grow up."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Slovenia is a nation of beekeepers. Many families keep hives painted with colorful pictures, and the country's gentle gray bee, the Carniolan bee, is famous around the world.",
+      "levels": {
+        "starter": "Lots of people in Slovenia keep bees! Their hives are painted.",
+        "early": "Slovenia is a nation of beekeepers. Many families keep hives painted with pictures!",
+        "growing": "Slovenia is a nation of beekeepers, and many families keep colorful painted hives. Its gentle gray Carniolan bee is famous around the world."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every winter in the town of Ptuj, people dress up as Kurents, friendly furry monsters covered in sheepskin, with long red tongues and cowbells around their waists, to scare the winter away.",
+      "levels": {
+        "starter": "In Ptuj, people dress as furry Kurents! They scare winter away.",
+        "early": "Every winter in Ptuj, people dress up as Kurents. These friendly, furry monsters scare winter away!",
+        "growing": "Every winter in Ptuj, people dress up as Kurents, friendly furry monsters in sheepskin. With long red tongues and cowbells, they scare the winter away!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "A legend says the hero Jason and his Argonauts sailed up a river to the spot where Ljubljana is now and fought a dragon in the marsh. That is why the city's symbol is a dragon.",
+      "levels": {
+        "starter": "A legend tells of a dragon here! That is why Ljubljana has dragons.",
+        "early": "A legend says Jason fought a dragon near Ljubljana. That is why the city's symbol is a dragon!",
+        "growing": "In a legend, the hero Jason and his Argonauts sailed to where Ljubljana is now. They fought a dragon in the marsh. That is why the city's symbol is a dragon!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Skiing is the national sport of Slovenia, and most children learn to ski when they are small. At Planica, ski jumpers fly through the air for more than 700 feet!",
+      "levels": {
+        "starter": "Kids in Slovenia learn to ski! Ski jumpers fly so far.",
+        "early": "Skiing is the national sport of Slovenia. At Planica, ski jumpers fly over 700 feet!",
+        "growing": "Skiing is Slovenia's national sport, and most children learn to ski when they are small. At Planica, ski jumpers fly through the air for over 700 feet!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Slovenian folk music is full of accordions and brass. The cheerful polka tunes of Alpine bands from Slovenia are played at parties across the whole Alps region.",
+      "levels": {
+        "starter": "Slovenia has happy polka music! It has lots of accordions.",
+        "early": "Slovenian folk music is full of accordions and brass. Its polka tunes are cheerful!",
+        "growing": "Slovenian folk music is full of accordions and brass. Cheerful polka tunes from Slovenia's Alpine bands are played at parties across the Alps."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The word karst, which scientists everywhere use for land full of caves and sinkholes, comes from the Kras region of Slovenia, where this kind of land was first studied.",
+      "levels": {
+        "starter": "Karst is land with lots of caves. The word comes from Slovenia!",
+        "early": "Karst means land full of caves and sinkholes. The word comes from a region in Slovenia!",
+        "growing": "Scientists everywhere use the word karst for land full of caves and sinkholes. It comes from the Kras region of Slovenia, where this land was first studied."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A Slovenian engineer named Herman Potocnik drew up plans for a wheel-shaped space station in 1929, decades before anyone went to space. His ideas inspired later rocket scientists.",
+      "levels": {
+        "starter": "Herman Potocnik drew a space station! It was shaped like a wheel.",
+        "early": "Herman Potocnik drew plans for a wheel-shaped space station. He did it before anyone went to space!",
+        "growing": "In 1929, a Slovenian engineer named Herman Potocnik drew plans for a wheel-shaped space station. That was decades before anyone went to space! His ideas inspired later rocket scientists."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Ljubljana is the capital of Slovenia. The flag has white, blue, and red stripes with a shield showing Mount Triglav and three gold stars.",
+      "levels": {
+        "starter": "Ljubljana is the capital. The flag has three gold stars!",
+        "early": "Ljubljana is the capital of Slovenia. Its flag is white, blue, and red!",
+        "growing": "The capital of Slovenia is Ljubljana. Its flag has white, blue, and red stripes. A shield on it shows Mount Triglav and three gold stars."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Slovenian children may get presents from three different gift-bringers in December: Saint Nicholas on December 6, Santa Claus at Christmas, and Grandfather Frost at New Year.",
+      "levels": {
+        "starter": "Three gift-bringers may visit kids here! One is Santa Claus.",
+        "early": "Slovenian kids may get gifts from three gift-bringers in December! One is Santa Claus.",
+        "growing": "In December, Slovenian children may get presents from three gift-bringers. Saint Nicholas comes on December 6 and Santa Claus at Christmas. Grandfather Frost comes at New Year!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Slovenia is the only country in the world whose name has the word love hiding inside it. Look closely: S-L-O-V-E-N-I-A.",
+      "levels": {
+        "starter": "Look at the name Slovenia. Love is hiding in it!",
+        "early": "Slovenia has the word love hiding in its name! No other country does. Look: S-L-O-V-E-N-I-A!",
+        "growing": "Slovenia is the only country in the world with love hiding in its name. Look closely: S-L-O-V-E-N-I-A!"
+      }
+    }
   ]
 }

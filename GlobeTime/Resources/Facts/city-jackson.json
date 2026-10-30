@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-ms",
   "facts": [
-    { "topic": "geography", "text": "Jackson is the capital of Mississippi and sits near the center of the state, on the banks of the Pearl River." },
-    { "topic": "geography", "text": "On the edge of Jackson is the Ross Barnett Reservoir, a lake on the Pearl River that covers about 33,000 acres. Families go there to fish, sail, and camp." },
-    { "topic": "science", "text": "Jackson is one of the only cities in the world built on top of a volcano. Do not worry, it is extinct and buried almost 3,000 feet underground, right below a sports arena." },
-    { "topic": "population", "text": "About 150,000 people live in Jackson, which makes it the biggest city in Mississippi." },
-    { "topic": "landmarks", "text": "The Mississippi State Capitol in Jackson is topped with a golden eagle about 8 feet tall. The building was modeled after the United States Capitol in Washington." },
-    { "topic": "landmarks", "text": "The Old Capitol in Jackson is a graceful building from 1839 with tall white columns. It was Mississippi's capitol long ago and is now a museum." },
-    { "topic": "landmarks", "text": "Jackson has a natural science museum with a 100,000-gallon aquarium and a swamp exhibit where kids can watch alligators and turtles up close." },
-    { "topic": "culture", "text": "Jackson's official nickname is the City with Soul. It is known for blues, gospel, and soul music, and for the friendly, welcoming way people treat visitors." },
-    { "topic": "culture", "text": "Every four years, Jackson hosts one of the most important ballet competitions in the world. Young dancers travel from many countries to perform there." },
-    { "topic": "food", "text": "Comeback sauce is a tangy pink sauce invented in Jackson's restaurants long ago. People in Jackson put it on fries, crackers, salads, and just about everything." },
-    { "topic": "food", "text": "Fried catfish is a favorite dinner in Jackson, served with crunchy hushpuppies, which are little balls of fried cornbread. Mississippi farms raise more catfish than any other state." },
-    { "topic": "food", "text": "Sweet tea is the drink of choice in Jackson, poured over ice on hot afternoons, and biscuits with butter are on breakfast tables all over town." },
-    { "topic": "religion", "text": "Many families in Jackson go to church on Sunday, often Baptist or Methodist churches, and the services ring with gospel singing and clapping." },
-    { "topic": "language", "text": "Kids in Jackson learn to spell their state with a chant: M, I, crooked letter, crooked letter, I, crooked letter, crooked letter, I, humpback, humpback, I!" },
-    { "topic": "language", "text": "People in Jackson speak English with a warm Southern accent and often say y'all when talking to a group of friends." },
-    { "topic": "history", "text": "Jackson was founded in 1821 to be Mississippi's capital. It was built at a spot called LeFleur's Bluff, where a French Canadian trader once ran a trading post." },
-    { "topic": "history", "text": "Medgar Evers, a brave leader who worked for equal rights for everyone, lived in Jackson. His home is now a national monument where people learn about his life." },
-    { "topic": "history", "text": "Jackson has a museum that tells the story of the civil rights movement, when ordinary people worked together to make sure everyone in Mississippi was treated fairly." },
-    { "topic": "animals", "text": "Alligators, turtles, and great blue herons live along the Pearl River and the big reservoir on the edge of Jackson." },
-    { "topic": "sports", "text": "Jackson State University's marching band is called the Sonic Boom of the South. It is so famous that many fans come to football games just to watch the band." },
-    { "topic": "music", "text": "Jackson is home to a record company that has recorded gospel, blues, and soul singers for decades, and the city has markers along the Mississippi Blues Trail." },
-    { "topic": "people", "text": "Eudora Welty, one of America's most beloved writers, lived in the same house in Jackson for about 75 years. It is now a museum with her garden still blooming." },
-    { "topic": "holidays", "text": "Every October, the Mississippi State Fair comes to Jackson with rides, livestock shows, and a long line of people waiting for hot biscuits dripping with syrup." },
-    { "topic": "government", "text": "The Governor's Mansion in Jackson was finished in 1842. It is one of the oldest houses in the United States where governors have lived without a break." },
-    { "topic": "fun", "text": "Just outside Jackson is a petrified forest, where giant logs turned to stone about 36 million years ago. Some are as long as a school bus!" }
+    {
+      "topic": "geography",
+      "text": "Jackson is the capital of Mississippi and sits near the center of the state, on the banks of the Pearl River.",
+      "levels": {
+        "starter": "Jackson is the capital of Mississippi. It sits by a river!",
+        "early": "Jackson is the capital of Mississippi. It is near the middle of the state. It sits on the Pearl River.",
+        "growing": "Jackson is the capital of Mississippi. It sits near the center of the state, on the banks of the Pearl River."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "On the edge of Jackson is the Ross Barnett Reservoir, a lake on the Pearl River that covers about 33,000 acres. Families go there to fish, sail, and camp.",
+      "levels": {
+        "starter": "A big lake is near Jackson. Families fish and camp there!",
+        "early": "The Ross Barnett Reservoir is a big lake near Jackson. Families go there to fish, sail, and camp!",
+        "growing": "The Ross Barnett Reservoir on the edge of Jackson covers about 33,000 acres. This lake on the Pearl River is where families fish, sail, and camp."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Jackson is one of the only cities in the world built on top of a volcano. Do not worry, it is extinct and buried almost 3,000 feet underground, right below a sports arena.",
+      "levels": {
+        "starter": "Jackson sits on a very old volcano! It is buried deep down.",
+        "early": "Jackson is built on top of a volcano! Do not worry. It is extinct and buried deep underground.",
+        "growing": "Jackson is one of the only cities in the world built on a volcano. Do not worry, it is extinct! It is buried almost 3,000 feet below a sports arena."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 150,000 people live in Jackson, which makes it the biggest city in Mississippi.",
+      "levels": {
+        "starter": "Lots of people live in Jackson! It is Mississippi's biggest city.",
+        "early": "About 150,000 people live in Jackson. It is the biggest city in Mississippi!",
+        "growing": "About 150,000 people live in Jackson. That makes it the biggest city in the state of Mississippi."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Mississippi State Capitol in Jackson is topped with a golden eagle about 8 feet tall. The building was modeled after the United States Capitol in Washington.",
+      "levels": {
+        "starter": "A gold eagle tops the capitol! It is very tall.",
+        "early": "Jackson's State Capitol has a golden eagle on top! It is about 8 feet tall.",
+        "growing": "Jackson's State Capitol is topped with a golden eagle about 8 feet tall. It was modeled after the United States Capitol in Washington."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Old Capitol in Jackson is a graceful building from 1839 with tall white columns. It was Mississippi's capitol long ago and is now a museum.",
+      "levels": {
+        "starter": "The Old Capitol has tall white columns. It is a museum now!",
+        "early": "The Old Capitol in Jackson has tall white columns. It was the capitol long ago. Now it is a museum!",
+        "growing": "The Old Capitol in Jackson is a graceful building from 1839 with tall white columns. It was Mississippi's capitol long ago, and now it is a museum."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Jackson has a natural science museum with a 100,000-gallon aquarium and a swamp exhibit where kids can watch alligators and turtles up close.",
+      "levels": {
+        "starter": "Kids can see gators up close! Jackson's science museum has them.",
+        "early": "Jackson's science museum has a huge aquarium. Kids can watch alligators and turtles in a swamp exhibit!",
+        "growing": "Jackson has a natural science museum with a 100,000-gallon aquarium. In its swamp exhibit, kids can watch alligators and turtles up close!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Jackson's official nickname is the City with Soul. It is known for blues, gospel, and soul music, and for the friendly, welcoming way people treat visitors.",
+      "levels": {
+        "starter": "Blues and soul music fill Jackson! It is the City with Soul.",
+        "early": "Jackson's nickname is the City with Soul. It is known for blues, gospel, and soul music! People there are friendly to visitors.",
+        "growing": "Jackson's official nickname is the City with Soul. It is known for blues, gospel, and soul music. People there treat visitors in a friendly, welcoming way."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every four years, Jackson hosts one of the most important ballet competitions in the world. Young dancers travel from many countries to perform there.",
+      "levels": {
+        "starter": "Ballet dancers come to Jackson. They come from far away!",
+        "early": "Every four years, Jackson hosts a big ballet contest. Young dancers come from many countries to dance!",
+        "growing": "Every four years, young dancers from many countries travel to Jackson. They perform in one of the most important ballet competitions in the world!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Comeback sauce is a tangy pink sauce invented in Jackson's restaurants long ago. People in Jackson put it on fries, crackers, salads, and just about everything.",
+      "levels": {
+        "starter": "Comeback sauce is pink! People in Jackson put it on everything.",
+        "early": "Comeback sauce is a tangy pink sauce from Jackson. People put it on fries, crackers, and salads!",
+        "growing": "Comeback sauce is a tangy pink sauce invented in Jackson's restaurants long ago. People there put it on fries, crackers, salads, and just about everything!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fried catfish is a favorite dinner in Jackson, served with crunchy hushpuppies, which are little balls of fried cornbread. Mississippi farms raise more catfish than any other state.",
+      "levels": {
+        "starter": "People in Jackson love fried catfish! They eat it with hushpuppies.",
+        "early": "Fried catfish is a favorite dinner in Jackson. It comes with hushpuppies, which are fried cornbread balls!",
+        "growing": "Fried catfish is a favorite dinner in Jackson, served with crunchy hushpuppies. Hushpuppies are little balls of fried cornbread. Mississippi farms raise more catfish than any other state!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Sweet tea is the drink of choice in Jackson, poured over ice on hot afternoons, and biscuits with butter are on breakfast tables all over town.",
+      "levels": {
+        "starter": "People in Jackson drink sweet tea! They eat biscuits too.",
+        "early": "Sweet tea over ice is the favorite drink in Jackson. Biscuits with butter are on breakfast tables all over town!",
+        "growing": "Sweet tea is the drink of choice in Jackson, poured over ice on hot afternoons. Biscuits with butter are on breakfast tables all over town."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many families in Jackson go to church on Sunday, often Baptist or Methodist churches, and the services ring with gospel singing and clapping.",
+      "levels": {
+        "starter": "Many families in Jackson go to church. They sing and clap!",
+        "early": "Many families in Jackson go to church on Sunday. The services ring with gospel singing and clapping!",
+        "growing": "Many families in Jackson go to church on Sunday, often at Baptist or Methodist churches. The services ring with gospel singing and clapping."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Kids in Jackson learn to spell their state with a chant: M, I, crooked letter, crooked letter, I, crooked letter, crooked letter, I, humpback, humpback, I!",
+      "levels": {
+        "starter": "Kids in Jackson have a spelling chant! It spells Mississippi.",
+        "early": "Kids in Jackson spell Mississippi with a chant. It goes M, I, crooked letter, crooked letter, I!",
+        "growing": "Kids in Jackson learn to spell their state with a chant. It goes M, I, crooked letter, crooked letter, I, and keeps going!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Jackson speak English with a warm Southern accent and often say y'all when talking to a group of friends.",
+      "levels": {
+        "starter": "People in Jackson often say y'all. They say it to a group!",
+        "early": "People in Jackson speak English with a warm Southern accent. They often say y'all to a group of friends!",
+        "growing": "People in Jackson speak English with a warm Southern accent. When talking to a group of friends, they often say y'all!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Jackson was founded in 1821 to be Mississippi's capital. It was built at a spot called LeFleur's Bluff, where a French Canadian trader once ran a trading post.",
+      "levels": {
+        "starter": "Jackson was built to be the capital! A trader once worked there.",
+        "early": "Jackson was founded in 1821 to be Mississippi's capital. It was built at a spot called LeFleur's Bluff!",
+        "growing": "Jackson was founded in 1821 to be Mississippi's capital. It was built at a spot called LeFleur's Bluff. A French Canadian trader once ran a trading post there."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Medgar Evers, a brave leader who worked for equal rights for everyone, lived in Jackson. His home is now a national monument where people learn about his life.",
+      "levels": {
+        "starter": "Medgar Evers lived in Jackson. He worked for equal rights for everyone.",
+        "early": "Medgar Evers was a brave leader who lived in Jackson. He worked for equal rights for everyone!",
+        "growing": "Medgar Evers was a brave leader who worked for equal rights for everyone. He lived in Jackson, and his home is now a national monument."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Jackson has a museum that tells the story of the civil rights movement, when ordinary people worked together to make sure everyone in Mississippi was treated fairly.",
+      "levels": {
+        "starter": "A Jackson museum tells a true story. People worked to make things fair!",
+        "early": "Jackson has a museum about the civil rights movement. People worked together so everyone was treated fairly!",
+        "growing": "Jackson has a museum that tells the story of the civil rights movement. Ordinary people worked together to make sure everyone in Mississippi was treated fairly."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Alligators, turtles, and great blue herons live along the Pearl River and the big reservoir on the edge of Jackson.",
+      "levels": {
+        "starter": "Gators and turtles live by Jackson. Big blue birds live there too!",
+        "early": "Alligators, turtles, and great blue herons live near Jackson. They live along the river and the big lake!",
+        "growing": "Alligators, turtles, and great blue herons all live near Jackson. You can find them along the Pearl River and the big reservoir nearby."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Jackson State University's marching band is called the Sonic Boom of the South. It is so famous that many fans come to football games just to watch the band.",
+      "levels": {
+        "starter": "Jackson State has a famous band! Fans come just to watch it.",
+        "early": "Jackson State's band is the Sonic Boom of the South! Many fans come to games just to see it.",
+        "growing": "Jackson State University's marching band is called the Sonic Boom of the South. It is so famous that many fans come to football games just for the band!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Jackson is home to a record company that has recorded gospel, blues, and soul singers for decades, and the city has markers along the Mississippi Blues Trail.",
+      "levels": {
+        "starter": "Gospel and blues singers record in Jackson! A record company is there.",
+        "early": "A Jackson record company records gospel, blues, and soul singers. The city has Blues Trail markers too!",
+        "growing": "A record company in Jackson has recorded gospel, blues, and soul singers for decades. The city also has markers along the Mississippi Blues Trail."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Eudora Welty, one of America's most beloved writers, lived in the same house in Jackson for about 75 years. It is now a museum with her garden still blooming.",
+      "levels": {
+        "starter": "Eudora Welty was a writer. Her Jackson house is a museum now!",
+        "early": "Eudora Welty was a much loved writer. She lived in one Jackson house for about 75 years!",
+        "growing": "Eudora Welty was one of America's most beloved writers. She lived in the same house in Jackson for about 75 years. It is now a museum with her garden still blooming."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every October, the Mississippi State Fair comes to Jackson with rides, livestock shows, and a long line of people waiting for hot biscuits dripping with syrup.",
+      "levels": {
+        "starter": "The state fair comes to Jackson! It has rides and hot biscuits.",
+        "early": "Every October, the Mississippi State Fair comes to Jackson! It has rides, animal shows, and hot biscuits with syrup.",
+        "growing": "Every October, the Mississippi State Fair comes to Jackson with rides and livestock shows. People wait in a long line for hot biscuits dripping with syrup!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The Governor's Mansion in Jackson was finished in 1842. It is one of the oldest houses in the United States where governors have lived without a break.",
+      "levels": {
+        "starter": "The Governor's Mansion is very old! Governors still live there.",
+        "early": "The Governor's Mansion in Jackson was finished in 1842. Governors have lived there ever since!",
+        "growing": "The Governor's Mansion in Jackson was finished in 1842. It is one of America's oldest homes where governors have lived nonstop."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Just outside Jackson is a petrified forest, where giant logs turned to stone about 36 million years ago. Some are as long as a school bus!",
+      "levels": {
+        "starter": "Logs turned to stone near Jackson! Some are as long as a bus.",
+        "early": "Near Jackson, giant logs turned to stone long ago! Some are as long as a school bus.",
+        "growing": "Just outside Jackson is a petrified forest. Giant logs there turned to stone about 36 million years ago. Some are as long as a school bus!"
+      }
+    }
   ]
 }

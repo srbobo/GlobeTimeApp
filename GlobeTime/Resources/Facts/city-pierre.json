@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-sd",
   "facts": [
-    { "topic": "language", "text": "Pierre is spelled like the French name, but people here say it like the word peer. If you say pee-AIR, the locals will know you are a visitor!" },
-    { "topic": "government", "text": "Pierre is the capital of South Dakota. The state's lawmakers travel here every winter to meet in the Capitol building and make the state's laws." },
-    { "topic": "population", "text": "Only about 14,000 people live in Pierre, which makes it one of the two smallest state capitals in the whole United States." },
-    { "topic": "geography", "text": "Pierre sits on the east bank of the wide Missouri River, almost exactly in the middle of South Dakota. That central spot is a big reason it was chosen as the capital." },
-    { "topic": "geography", "text": "The Missouri River is a time zone line here. Pierre is on Central Time, but the town of Fort Pierre, just across the bridge, is on Mountain Time, one hour earlier." },
-    { "topic": "landmarks", "text": "The South Dakota State Capitol in Pierre has a tall copper dome and a grand marble staircase. It was finished more than 100 years ago and is free for anyone to visit." },
-    { "topic": "fun", "text": "The floor of the Capitol is made of thousands of tiny tiles. A few of them are blue instead of white, and visitors love hunting for the hidden blue tiles." },
-    { "topic": "landmarks", "text": "Capitol Lake, right next to the Capitol, is fed by a warm underground spring. The water stays open even in freezing winters, so geese and ducks live there all year." },
-    { "topic": "history", "text": "When South Dakota became a state, several towns wanted to be the capital. After a few big statewide votes, Pierre won the job for good." },
-    { "topic": "history", "text": "The explorers Lewis and Clark came up the Missouri River past this spot a long time ago and met Lakota people near where Pierre and Fort Pierre stand now." },
-    { "topic": "history", "text": "Did you know some schoolchildren across the river from Pierre found a lead plate buried on a hill? French explorers had left it there more than 250 years ago." },
-    { "topic": "science", "text": "A layer of gray rock called the Pierre Shale is named after this city. It formed when a shallow sea covered the plains, and it holds fossils of giant swimming reptiles." },
-    { "topic": "science", "text": "Just north of town, the Oahe Dam holds back the Missouri River. It is one of the largest dams made of packed earth in the world, and it makes electricity for many homes." },
-    { "topic": "geography", "text": "Lake Oahe, the lake behind the dam, stretches about 230 miles north all the way into North Dakota. That is farther than most families drive on a road trip!" },
-    { "topic": "animals", "text": "Pierre is famous for walleye, a tasty fish with glowing eyes. People come from far away to fish for walleye in the river and Lake Oahe." },
-    { "topic": "animals", "text": "In winter, bald eagles gather along the Missouri River below the Oahe Dam, where the water stays open and the fishing is easy." },
-    { "topic": "animals", "text": "The grasslands around Pierre are home to ring-necked pheasants, the state bird. Male pheasants have shiny green heads, red faces, and very long tails." },
-    { "topic": "food", "text": "A favorite snack in Pierre is chislic, little cubes of meat cooked on sticks and served with salty crackers. It is a South Dakota specialty." },
-    { "topic": "food", "text": "Families around Pierre love a fresh walleye fry, and for dessert many bake kuchen, a soft German cake filled with fruit or custard." },
-    { "topic": "culture", "text": "Lakota people have lived along this stretch of the Missouri River for a very long time, and Lakota communities near Pierre hold powwows with drumming and dancing." },
-    { "topic": "culture", "text": "A museum in Pierre is built right into a hillside, like a traditional earth lodge. Inside, it tells the story of South Dakota's people, from Native nations to pioneers." },
-    { "topic": "religion", "text": "Pierre has many churches of different Christian faiths, and Lakota families in the area also keep their own sacred traditions and ceremonies." },
-    { "topic": "holidays", "text": "Every December, the Capitol in Pierre fills with nearly 100 decorated Christmas trees from towns and groups all over South Dakota." },
-    { "topic": "sports", "text": "The high school teams in Pierre are called the Governors, a fitting name for a capital city. In summer, people cheer for baseball games by the river." },
-    { "topic": "fun", "text": "Pierre is one of only a few state capitals with no interstate highway running through it, so the roads into town are quiet two-lane highways across the prairie." }
+    {
+      "topic": "language",
+      "text": "Pierre is spelled like the French name, but people here say it like the word peer. If you say pee-AIR, the locals will know you are a visitor!",
+      "levels": {
+        "starter": "Say Pierre like the word peer! Visitors say pee-AIR.",
+        "early": "Pierre is spelled like a French name. But people here say it like peer! Visitors say pee-AIR.",
+        "growing": "Pierre is spelled like the French name. But people here say it like the word peer! If you say pee-AIR, the locals will know you are a visitor."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Pierre is the capital of South Dakota. The state's lawmakers travel here every winter to meet in the Capitol building and make the state's laws.",
+      "levels": {
+        "starter": "Pierre is the capital of South Dakota. Lawmakers meet there in winter!",
+        "early": "Pierre is the capital of South Dakota. Every winter, lawmakers meet in the Capitol to make laws!",
+        "growing": "Pierre is the capital of South Dakota. Every winter, the state's lawmakers travel here to meet in the Capitol and make laws."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Only about 14,000 people live in Pierre, which makes it one of the two smallest state capitals in the whole United States.",
+      "levels": {
+        "starter": "Not many people live in Pierre. It is a very small capital!",
+        "early": "Only about 14,000 people live in Pierre. It is one of the two smallest state capitals!",
+        "growing": "Only about 14,000 people live in Pierre. That makes it one of the two smallest state capitals in the whole United States!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Pierre sits on the east bank of the wide Missouri River, almost exactly in the middle of South Dakota. That central spot is a big reason it was chosen as the capital.",
+      "levels": {
+        "starter": "Pierre is in South Dakota's middle. That helped make it the capital!",
+        "early": "Pierre is near the middle of South Dakota. That is a big reason it became the capital!",
+        "growing": "Pierre sits on the east bank of the wide Missouri River. It is almost exactly in the middle of South Dakota. That is a big reason it became the capital!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Missouri River is a time zone line here. Pierre is on Central Time, but the town of Fort Pierre, just across the bridge, is on Mountain Time, one hour earlier.",
+      "levels": {
+        "starter": "Cross the bridge from Pierre. The time changes by one hour!",
+        "early": "The Missouri River is a time zone line here. Across the bridge, Fort Pierre is one hour earlier!",
+        "growing": "The Missouri River is a time zone line here. Pierre is on Central Time. Just across the bridge, Fort Pierre is on Mountain Time, one hour earlier!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The South Dakota State Capitol in Pierre has a tall copper dome and a grand marble staircase. It was finished more than 100 years ago and is free for anyone to visit.",
+      "levels": {
+        "starter": "Pierre's Capitol has a copper dome. Anyone can visit for free!",
+        "early": "Pierre's Capitol has a tall copper dome and marble stairs. It is free for anyone to visit!",
+        "growing": "Pierre's State Capitol has a tall copper dome and a grand marble staircase. It was finished over 100 years ago, and anyone can visit for free!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The floor of the Capitol is made of thousands of tiny tiles. A few of them are blue instead of white, and visitors love hunting for the hidden blue tiles.",
+      "levels": {
+        "starter": "The Capitol floor has tiny tiles. A few are blue. Can you find them?",
+        "early": "The Capitol floor has thousands of tiny white tiles. A few are blue! Visitors love hunting for them.",
+        "growing": "The floor of the Capitol is made of thousands of tiny tiles. A few of them are blue instead of white. Visitors love hunting for the hidden blue tiles!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Capitol Lake, right next to the Capitol, is fed by a warm underground spring. The water stays open even in freezing winters, so geese and ducks live there all year.",
+      "levels": {
+        "starter": "A warm spring feeds Capitol Lake. Ducks live there all year!",
+        "early": "Capitol Lake is fed by a warm spring. The water does not freeze in winter! Geese and ducks stay all year.",
+        "growing": "Capitol Lake, right next to the Capitol, is fed by a warm underground spring. The water stays open even in freezing winters. Geese and ducks live there all year!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "When South Dakota became a state, several towns wanted to be the capital. After a few big statewide votes, Pierre won the job for good.",
+      "levels": {
+        "starter": "Many towns wanted to be the capital. Pierre won!",
+        "early": "Several towns wanted to be South Dakota's capital. After a few big votes, Pierre won!",
+        "growing": "Several towns wanted to be the capital when South Dakota became a state. Pierre won the job for good after a few big statewide votes!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The explorers Lewis and Clark came up the Missouri River past this spot a long time ago and met Lakota people near where Pierre and Fort Pierre stand now.",
+      "levels": {
+        "starter": "Lewis and Clark came up the river. They met Lakota people here!",
+        "early": "Long ago, Lewis and Clark came up the Missouri River. They met Lakota people near where Pierre is now!",
+        "growing": "Long ago, the explorers Lewis and Clark came up the Missouri River past this spot. They met Lakota people near where Pierre and Fort Pierre stand now."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Did you know some schoolchildren across the river from Pierre found a lead plate buried on a hill? French explorers had left it there more than 250 years ago.",
+      "levels": {
+        "starter": "Kids found a buried metal plate! French explorers left it long ago.",
+        "early": "Schoolkids found a lead plate buried on a hill! French explorers left it over 250 years ago.",
+        "growing": "Some schoolchildren across the river from Pierre found a lead plate buried on a hill. French explorers had left it there more than 250 years ago!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A layer of gray rock called the Pierre Shale is named after this city. It formed when a shallow sea covered the plains, and it holds fossils of giant swimming reptiles.",
+      "levels": {
+        "starter": "A gray rock is named for Pierre! It has giant sea reptile fossils.",
+        "early": "The Pierre Shale is a gray rock named for Pierre. It formed under a sea. It holds giant reptile fossils!",
+        "growing": "A layer of gray rock called the Pierre Shale is named after this city. It formed when a shallow sea covered the plains. It holds fossils of giant swimming reptiles!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Just north of town, the Oahe Dam holds back the Missouri River. It is one of the largest dams made of packed earth in the world, and it makes electricity for many homes.",
+      "levels": {
+        "starter": "A big dam is near Pierre. It makes power for homes!",
+        "early": "The Oahe Dam holds back the Missouri River near Pierre. It is one of the world's largest earth dams!",
+        "growing": "Just north of town, the Oahe Dam holds back the Missouri River. It is one of the largest dams made of packed earth in the world. It makes electricity for many homes!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Lake Oahe, the lake behind the dam, stretches about 230 miles north all the way into North Dakota. That is farther than most families drive on a road trip!",
+      "levels": {
+        "starter": "Lake Oahe is very, very long. It goes to North Dakota!",
+        "early": "Lake Oahe stretches about 230 miles north into North Dakota. That is farther than most road trips!",
+        "growing": "Lake Oahe, the lake behind the dam, stretches about 230 miles north into North Dakota. That is farther than most families drive on a road trip!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Pierre is famous for walleye, a tasty fish with glowing eyes. People come from far away to fish for walleye in the river and Lake Oahe.",
+      "levels": {
+        "starter": "Pierre is famous for walleye. It is a fish with glowing eyes!",
+        "early": "Walleye is a tasty fish with glowing eyes. People come from far away to catch it near Pierre!",
+        "growing": "Walleye, a tasty fish with glowing eyes, made Pierre famous. People travel from far away to catch them in the river and in Lake Oahe!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In winter, bald eagles gather along the Missouri River below the Oahe Dam, where the water stays open and the fishing is easy.",
+      "levels": {
+        "starter": "In winter, bald eagles come to fish! The river water stays open.",
+        "early": "In winter, bald eagles gather by the Oahe Dam. The water stays open, so fishing is easy!",
+        "growing": "In winter, bald eagles gather along the Missouri River below the Oahe Dam. The water stays open there, and the fishing is easy!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The grasslands around Pierre are home to ring-necked pheasants, the state bird. Male pheasants have shiny green heads, red faces, and very long tails.",
+      "levels": {
+        "starter": "Pheasants live near Pierre. Males have green heads and long tails!",
+        "early": "Ring-necked pheasants live in the grasslands around Pierre. Males have shiny green heads and very long tails!",
+        "growing": "Ring-necked pheasants, the state bird, live in the grasslands around Pierre. The males have shiny green heads, red faces, and very long tails!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite snack in Pierre is chislic, little cubes of meat cooked on sticks and served with salty crackers. It is a South Dakota specialty.",
+      "levels": {
+        "starter": "Chislic is a snack in Pierre. It is meat on sticks!",
+        "early": "Chislic is a favorite snack in Pierre. It is little cubes of meat cooked on sticks!",
+        "growing": "A favorite snack in Pierre is chislic, little cubes of meat cooked on sticks. It is served with salty crackers and is a South Dakota specialty!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Families around Pierre love a fresh walleye fry, and for dessert many bake kuchen, a soft German cake filled with fruit or custard.",
+      "levels": {
+        "starter": "Families near Pierre love fried fish. Kuchen is a soft cake!",
+        "early": "Families around Pierre love a fresh walleye fry. For dessert, many bake kuchen, a soft German cake!",
+        "growing": "Families around Pierre love a fresh walleye fry. For dessert, many bake kuchen, a soft German cake filled with fruit or custard!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Lakota people have lived along this stretch of the Missouri River for a very long time, and Lakota communities near Pierre hold powwows with drumming and dancing.",
+      "levels": {
+        "starter": "Lakota people have lived here long. They hold powwows with drums!",
+        "early": "Lakota people have lived here for a very long time. Near Pierre, they hold powwows with drums and dancing!",
+        "growing": "Lakota people have lived along the Missouri River here for a very long time. Lakota communities near Pierre hold powwows with drumming and dancing."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "A museum in Pierre is built right into a hillside, like a traditional earth lodge. Inside, it tells the story of South Dakota's people, from Native nations to pioneers.",
+      "levels": {
+        "starter": "Pierre has a museum inside a hill! It tells about South Dakota's people.",
+        "early": "A museum in Pierre is built into a hillside. It is like a traditional earth lodge! It tells about South Dakota's people.",
+        "growing": "In Pierre, a museum is built right into a hillside, like a traditional earth lodge. It tells the story of South Dakota's people, from Native nations to pioneers!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Pierre has many churches of different Christian faiths, and Lakota families in the area also keep their own sacred traditions and ceremonies.",
+      "levels": {
+        "starter": "Pierre has many kinds of churches. Lakota people keep their own sacred ways!",
+        "early": "Pierre has many churches of different Christian faiths. Lakota families keep their own sacred traditions too!",
+        "growing": "Pierre has many churches of different Christian faiths. Lakota families in the area also keep their own sacred traditions and ceremonies."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every December, the Capitol in Pierre fills with nearly 100 decorated Christmas trees from towns and groups all over South Dakota.",
+      "levels": {
+        "starter": "The Capitol fills with Christmas trees! They come from all over.",
+        "early": "Each December, nearly 100 Christmas trees fill the Capitol! They come from all over South Dakota.",
+        "growing": "Every December, the Capitol in Pierre fills with nearly 100 decorated Christmas trees. They come from towns and groups all over South Dakota!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The high school teams in Pierre are called the Governors, a fitting name for a capital city. In summer, people cheer for baseball games by the river.",
+      "levels": {
+        "starter": "Pierre's school teams are the Governors! That fits a capital.",
+        "early": "Pierre's high school teams are called the Governors. That is a good name for a capital!",
+        "growing": "Pierre's high school teams are called the Governors, a fitting name for a capital city. In summer, people cheer for baseball games by the river!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Pierre is one of only a few state capitals with no interstate highway running through it, so the roads into town are quiet two-lane highways across the prairie.",
+      "levels": {
+        "starter": "No big highway goes through Pierre. The roads are quiet!",
+        "early": "No interstate highway runs through Pierre. Only a few capitals are like that! Quiet roads cross the prairie into town.",
+        "growing": "Only a few state capitals have no interstate highway, and Pierre is one of them. Quiet two-lane highways cross the prairie into town instead!"
+      }
+    }
   ]
 }

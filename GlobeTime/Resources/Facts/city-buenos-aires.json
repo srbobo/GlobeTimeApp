@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-arg",
   "facts": [
-    { "topic": "geography", "text": "Buenos Aires sits on the shore of the Rio de la Plata, a river mouth so wide, about 30 miles across at the city, that you cannot see Uruguay on the other side." },
-    { "topic": "language", "text": "The name Buenos Aires means good airs or fair winds in Spanish, a name sailors gave the place long ago." },
-    { "topic": "population", "text": "About 3 million people live in the city of Buenos Aires, and about 15 million live in the greater area, one of the largest in all the Americas." },
-    { "topic": "language", "text": "People in Buenos Aires speak Spanish with a musical accent shaped by Italian immigrants, and they often say che, which means something like hey." },
-    { "topic": "culture", "text": "Tango, the dramatic dance with sweeping legs and close turns, was born in the streets and dance halls of Buenos Aires more than a hundred years ago." },
-    { "topic": "food", "text": "Asado is the Argentine barbecue, and in Buenos Aires families gather on Sundays to slowly grill meats over glowing coals." },
-    { "topic": "food", "text": "Dulce de leche, a sweet milky caramel, is spread on toast, swirled into ice cream and sandwiched between alfajor cookies all over Buenos Aires." },
-    { "topic": "food", "text": "Friends in Buenos Aires share mate, a warm herbal tea sipped through a metal straw from a hollow gourd that they pass around the circle." },
-    { "topic": "religion", "text": "Most people in Buenos Aires are Catholic, and Pope Francis was born and grew up in the city, where he loved soccer and the tango." },
-    { "topic": "landmarks", "text": "The Obelisco is a white stone needle about 220 feet tall in the center of Buenos Aires, standing on one of the widest avenues in the world." },
-    { "topic": "government", "text": "Argentina's president works in the Casa Rosada, the Pink House, on the Plaza de Mayo in Buenos Aires, and legend says it was painted by mixing red and white paint." },
-    { "topic": "landmarks", "text": "In the La Boca neighborhood, a little street called Caminito is lined with tin houses painted bright red, yellow, blue and green with leftover paint from ships." },
-    { "topic": "music", "text": "The Teatro Colon in Buenos Aires is one of the greatest opera houses in the world, famous for sound so perfect that a whisper on stage can be heard in the top balcony." },
-    { "topic": "landmarks", "text": "El Ateneo Grand Splendid is a bookstore built inside a grand old theater in Buenos Aires, where you can read on the balconies and sip cocoa on the stage." },
-    { "topic": "landmarks", "text": "A giant steel flower sculpture called Floralis Generica stands in a Buenos Aires park, about 75 feet tall, designed to open its petals each morning and close them at night." },
-    { "topic": "history", "text": "Buenos Aires was founded twice by Spanish settlers, first in 1536 and again in 1580, after the first little town was abandoned." },
-    { "topic": "history", "text": "Between 1880 and 1930, millions of immigrants arrived in Buenos Aires by ship, most from Italy and Spain, which is why so many families there have Italian last names." },
-    { "topic": "people", "text": "People from Buenos Aires are called portenos, which means people of the port, because the city grew up around its busy harbor." },
-    { "topic": "sports", "text": "Buenos Aires is soccer-crazy, and the biggest game of all is between Boca Juniors and River Plate. Boca's stadium is nicknamed La Bombonera, the chocolate box." },
-    { "topic": "animals", "text": "Right next to downtown Buenos Aires is a wild nature reserve on the riverbank where hundreds of kinds of birds, lizards and big furry rodents called coypu live." },
-    { "topic": "science", "text": "Buenos Aires has a planetarium in a park that looks like a flying saucer landed on the grass, and inside kids watch stars swirl across a dome." },
-    { "topic": "holidays", "text": "Christmas in Buenos Aires falls in the middle of summer, so families celebrate on warm nights with fireworks at midnight and ice cream for dessert." },
-    { "topic": "fun", "text": "Buenos Aires has more bookstores for its size than almost any other city in the world, so there is a shop full of books on nearly every main street." },
-    { "topic": "fun", "text": "The Buenos Aires subway, called the Subte, opened in 1913 and was the first underground railway in all of Latin America." },
-    { "topic": "culture", "text": "In the San Telmo neighborhood, a statue of Mafalda, a curious comic strip girl loved all over Argentina, sits on a bench, and kids line up to sit beside her." }
+    {
+      "topic": "geography",
+      "text": "Buenos Aires sits on the shore of the Rio de la Plata, a river mouth so wide, about 30 miles across at the city, that you cannot see Uruguay on the other side.",
+      "levels": {
+        "starter": "Buenos Aires has a very wide river! You cannot see the other side!",
+        "early": "Buenos Aires sits on the Rio de la Plata. It is about 30 miles wide. You cannot see Uruguay across it!",
+        "growing": "Buenos Aires sits on the Rio de la Plata, a very wide river mouth. At the city, it is about 30 miles across, so you cannot see Uruguay!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Buenos Aires means good airs or fair winds in Spanish, a name sailors gave the place long ago.",
+      "levels": {
+        "starter": "Buenos Aires means good airs. Sailors gave it that name!",
+        "early": "In Spanish, Buenos Aires means good airs or fair winds. Sailors named it long ago!",
+        "growing": "The name Buenos Aires means good airs or fair winds in Spanish. Sailors gave the place this name long ago."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 3 million people live in the city of Buenos Aires, and about 15 million live in the greater area, one of the largest in all the Americas.",
+      "levels": {
+        "starter": "Lots of people live in Buenos Aires! Even more live all around it.",
+        "early": "About 3 million people live in Buenos Aires. About 15 million live in the whole area around it!",
+        "growing": "About 3 million people live in the city of Buenos Aires. About 15 million live in the greater area. It is one of the largest in all the Americas."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Buenos Aires speak Spanish with a musical accent shaped by Italian immigrants, and they often say che, which means something like hey.",
+      "levels": {
+        "starter": "People in Buenos Aires speak Spanish. They say che. It is like hey!",
+        "early": "People in Buenos Aires speak Spanish with a musical accent. They often say che, which means something like hey!",
+        "growing": "People in Buenos Aires speak Spanish with a musical accent shaped by Italian immigrants. They often say che, which means something like hey!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Tango, the dramatic dance with sweeping legs and close turns, was born in the streets and dance halls of Buenos Aires more than a hundred years ago.",
+      "levels": {
+        "starter": "Tango is a dance. It was born in Buenos Aires!",
+        "early": "Tango is a dramatic dance with sweeping legs. It began in Buenos Aires over 100 years ago!",
+        "growing": "Tango is a dramatic dance with sweeping legs and close turns. It was born in the streets and dance halls of Buenos Aires. That was more than a hundred years ago!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Asado is the Argentine barbecue, and in Buenos Aires families gather on Sundays to slowly grill meats over glowing coals.",
+      "levels": {
+        "starter": "In Buenos Aires, people grill on Sundays! This barbecue is called asado.",
+        "early": "Asado is the Argentine barbecue. In Buenos Aires, families gather on Sundays to grill meat!",
+        "growing": "Asado is the Argentine barbecue. In Buenos Aires, families gather on Sundays to slowly grill meats over glowing coals."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Dulce de leche, a sweet milky caramel, is spread on toast, swirled into ice cream and sandwiched between alfajor cookies all over Buenos Aires.",
+      "levels": {
+        "starter": "Dulce de leche is a sweet caramel. It goes on toast and ice cream!",
+        "early": "Dulce de leche is a sweet, milky caramel. People in Buenos Aires spread it on toast and cookies!",
+        "growing": "Dulce de leche is a sweet, milky caramel. All over Buenos Aires, people spread it on toast and swirl it into ice cream. They also sandwich it between alfajor cookies!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Friends in Buenos Aires share mate, a warm herbal tea sipped through a metal straw from a hollow gourd that they pass around the circle.",
+      "levels": {
+        "starter": "Friends in Buenos Aires share mate tea. They pass it around!",
+        "early": "Friends in Buenos Aires share mate, a warm tea. They sip it from a gourd with a metal straw!",
+        "growing": "Friends in Buenos Aires share mate, a warm herbal tea. They sip it through a metal straw from a hollow gourd. Then they pass it around the circle!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Buenos Aires are Catholic, and Pope Francis was born and grew up in the city, where he loved soccer and the tango.",
+      "levels": {
+        "starter": "Pope Francis grew up in Buenos Aires. He loved soccer and tango!",
+        "early": "Most people in Buenos Aires are Catholic. Pope Francis grew up there. He loved soccer and tango!",
+        "growing": "Most people in Buenos Aires are Catholic. Pope Francis was born and grew up in the city. He loved soccer and the tango there!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Obelisco is a white stone needle about 220 feet tall in the center of Buenos Aires, standing on one of the widest avenues in the world.",
+      "levels": {
+        "starter": "The Obelisco is very tall and white. It stands on a super wide street!",
+        "early": "The Obelisco in Buenos Aires is a white stone needle. It stands on one of the widest streets anywhere!",
+        "growing": "The Obelisco is a white stone needle in the center of Buenos Aires. It is about 220 feet tall and stands on one of the world's widest avenues!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Argentina's president works in the Casa Rosada, the Pink House, on the Plaza de Mayo in Buenos Aires, and legend says it was painted by mixing red and white paint.",
+      "levels": {
+        "starter": "Argentina's president works in the Pink House! It is in Buenos Aires.",
+        "early": "Argentina's president works in the Casa Rosada, the Pink House. Legend says the pink came from red and white paint!",
+        "growing": "Argentina's president works in the Casa Rosada, the Pink House, in Buenos Aires. Legend says it was painted by mixing red and white paint!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the La Boca neighborhood, a little street called Caminito is lined with tin houses painted bright red, yellow, blue and green with leftover paint from ships.",
+      "levels": {
+        "starter": "The houses on Caminito are bright colors! The paint came from ships.",
+        "early": "A little street called Caminito has bright tin houses. They were painted with paint left over from ships!",
+        "growing": "In the La Boca neighborhood, a little street called Caminito is lined with tin houses. They are painted bright red, yellow, blue, and green with leftover paint from ships!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The Teatro Colon in Buenos Aires is one of the greatest opera houses in the world, famous for sound so perfect that a whisper on stage can be heard in the top balcony.",
+      "levels": {
+        "starter": "Teatro Colon has perfect sound! A whisper there reaches the top.",
+        "early": "Teatro Colon is one of the world's greatest opera houses. Even a whisper on stage reaches the top seats!",
+        "growing": "The Teatro Colon in Buenos Aires is one of the world's greatest opera houses. Its sound is so perfect that a stage whisper reaches the top balcony!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "El Ateneo Grand Splendid is a bookstore built inside a grand old theater in Buenos Aires, where you can read on the balconies and sip cocoa on the stage.",
+      "levels": {
+        "starter": "This bookstore is in an old theater. You can sip cocoa on the stage!",
+        "early": "El Ateneo is a bookstore in an old theater. You can sip cocoa on its stage!",
+        "growing": "El Ateneo Grand Splendid is a bookstore inside a grand old theater. It is in Buenos Aires. You can read on the balconies and sip cocoa on the stage!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A giant steel flower sculpture called Floralis Generica stands in a Buenos Aires park, about 75 feet tall, designed to open its petals each morning and close them at night.",
+      "levels": {
+        "starter": "Buenos Aires has a giant steel flower! It was made to open each morning.",
+        "early": "Floralis Generica is a giant steel flower in Buenos Aires. It was made to open and close its petals!",
+        "growing": "A giant steel flower called Floralis Generica stands in a Buenos Aires park. It is about 75 feet tall. It was designed to open its petals each morning and close at night!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Buenos Aires was founded twice by Spanish settlers, first in 1536 and again in 1580, after the first little town was abandoned.",
+      "levels": {
+        "starter": "Buenos Aires was started two times! The first little town was left empty.",
+        "early": "Spanish settlers founded Buenos Aires twice! The first little town was left empty. So they started again!",
+        "growing": "Spanish settlers founded Buenos Aires twice, first in 1536 and again in 1580. They tried again after the first little town was abandoned."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Between 1880 and 1930, millions of immigrants arrived in Buenos Aires by ship, most from Italy and Spain, which is why so many families there have Italian last names.",
+      "levels": {
+        "starter": "Ships brought many people to Buenos Aires! So many families have Italian names.",
+        "early": "Millions of people came to Buenos Aires by ship. Most came from Italy and Spain. Many families there have Italian last names!",
+        "growing": "Between 1880 and 1930, millions of immigrants came to Buenos Aires by ship. Most were from Italy and Spain, so many families there have Italian last names!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "People from Buenos Aires are called portenos, which means people of the port, because the city grew up around its busy harbor.",
+      "levels": {
+        "starter": "People from Buenos Aires are called portenos. It means people of the port!",
+        "early": "People from Buenos Aires are called portenos. It means people of the port! The city grew up around its harbor.",
+        "growing": "People from Buenos Aires are called portenos, which means people of the port. They got this name because the city grew up around its busy harbor."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Buenos Aires is soccer-crazy, and the biggest game of all is between Boca Juniors and River Plate. Boca's stadium is nicknamed La Bombonera, the chocolate box.",
+      "levels": {
+        "starter": "Buenos Aires loves soccer! One stadium is called the chocolate box.",
+        "early": "Buenos Aires is soccer-crazy! The biggest game is Boca Juniors against River Plate. Boca's stadium is called the chocolate box!",
+        "growing": "Buenos Aires is soccer-crazy, and its biggest game is Boca Juniors against River Plate. Boca's stadium is nicknamed La Bombonera, the chocolate box!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Right next to downtown Buenos Aires is a wild nature reserve on the riverbank where hundreds of kinds of birds, lizards and big furry rodents called coypu live.",
+      "levels": {
+        "starter": "Buenos Aires has wild land by downtown! Birds and lizards live there.",
+        "early": "A wild nature reserve sits next to downtown Buenos Aires. Hundreds of kinds of birds live there!",
+        "growing": "Right next to downtown Buenos Aires is a wild nature reserve on the riverbank. Hundreds of kinds of birds live there, plus lizards and big furry rodents called coypu!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Buenos Aires has a planetarium in a park that looks like a flying saucer landed on the grass, and inside kids watch stars swirl across a dome.",
+      "levels": {
+        "starter": "Buenos Aires has a star show. Its building looks like a flying saucer!",
+        "early": "A planetarium in Buenos Aires looks like a flying saucer! Inside, kids watch stars swirl across a dome.",
+        "growing": "A Buenos Aires planetarium looks like a flying saucer landed on the grass. Inside, kids watch stars swirl across a dome!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Christmas in Buenos Aires falls in the middle of summer, so families celebrate on warm nights with fireworks at midnight and ice cream for dessert.",
+      "levels": {
+        "starter": "Christmas in Buenos Aires is in summer! Fireworks go off at midnight.",
+        "early": "Christmas in Buenos Aires comes in the middle of summer. Families watch fireworks at midnight and eat ice cream!",
+        "growing": "Christmas in Buenos Aires falls in the middle of summer. Families celebrate on warm nights with fireworks at midnight and ice cream for dessert!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Buenos Aires has more bookstores for its size than almost any other city in the world, so there is a shop full of books on nearly every main street.",
+      "levels": {
+        "starter": "Buenos Aires has so many book shops! Almost every main street has one.",
+        "early": "Buenos Aires has tons of bookstores. Few cities have more for their size! Nearly every main street has a book shop.",
+        "growing": "For its size, Buenos Aires has more bookstores than almost any city in the world. There is a book shop on nearly every main street!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The Buenos Aires subway, called the Subte, opened in 1913 and was the first underground railway in all of Latin America.",
+      "levels": {
+        "starter": "The Subte runs under Buenos Aires! It was the first in Latin America.",
+        "early": "The Buenos Aires subway is called the Subte. It opened in 1913. It was the first in Latin America!",
+        "growing": "The Buenos Aires subway, called the Subte, opened in 1913. It was the first underground railway in all of Latin America!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In the San Telmo neighborhood, a statue of Mafalda, a curious comic strip girl loved all over Argentina, sits on a bench, and kids line up to sit beside her.",
+      "levels": {
+        "starter": "Mafalda's statue sits on a bench. Kids line up to sit by her!",
+        "early": "Mafalda is a comic strip girl. Her statue sits on a bench in Buenos Aires. Kids line up to sit by her!",
+        "growing": "Mafalda is a curious comic strip girl loved all over Argentina. In Buenos Aires, her statue sits on a bench in San Telmo. Kids line up to sit beside her!"
+      }
+    }
   ]
 }

@@ -266,7 +266,6 @@ struct ReadingLevelPicker: View {
                     row(for: level)
                 }
                 .buttonStyle(.plain)
-                .accessibilityElement(children: .combine)
                 .accessibilityAddTraits(selection == level ? .isSelected : [])
                 .accessibilityIdentifier("editor.level.\(level.rawValue)")
             }

@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "Illinois sits right in the middle of the United States. Lake Michigan touches its northeast corner, and the mighty Mississippi River forms its whole western edge." },
-    { "topic": "population", "text": "More than 12 million people live in Illinois, and more than half of them live in or near the big city of Chicago." },
-    { "topic": "landmarks", "text": "Willis Tower in Chicago is about 1,450 feet tall with 110 floors. For almost 25 years it was the tallest building in the whole world." },
-    { "topic": "landmarks", "text": "Chicago has a giant shiny sculpture called Cloud Gate, but everyone calls it The Bean. It is 33 feet tall, and people love to see their reflections bend and stretch on it." },
-    { "topic": "food", "text": "Chicago is famous for deep dish pizza. It is baked in a deep pan with a thick crust, the cheese goes on the bottom, and the tomato sauce goes on top!" },
-    { "topic": "food", "text": "Illinois grows more pumpkins than any other state. Most of the canned pumpkin used for pumpkin pies in America comes from the town of Morton, Illinois." },
-    { "topic": "culture", "text": "Illinois is called the Land of Lincoln because Abraham Lincoln lived in the city of Springfield for many years before he became president." },
-    { "topic": "language", "text": "Most people in Illinois speak English, and in Chicago's neighborhoods you can also hear Spanish, Polish, Chinese, and many other languages." },
-    { "topic": "religion", "text": "Many people in Illinois are Christian, including lots of Catholics and Protestants, and Chicago is home to beautiful churches, synagogues, mosques, and temples." },
-    { "topic": "religion", "text": "North of Chicago stands the Baha'i House of Worship, a white temple with nine sides and a lacy dome. It is the only one of its kind in North America." },
-    { "topic": "history", "text": "Abraham Lincoln worked as a lawyer in Springfield, Illinois. His old house there is kept just as it was so visitors can walk through the rooms where he lived." },
-    { "topic": "history", "text": "After a big fire in 1871, the people of Chicago rebuilt their city with tall new buildings. Chicago became the home of the world's first skyscraper." },
-    { "topic": "fun", "text": "The very first Ferris wheel was built in Chicago in 1893 for a World's Fair. It was 264 feet tall and could carry more than 2,000 people at once!" },
-    { "topic": "science", "text": "At a science lab called Fermilab, near Chicago, scientists use a giant ring about four miles around to speed up tiny particles and learn what the universe is made of." },
-    { "topic": "animals", "text": "The bright red cardinal is the state bird of Illinois, and the white-tailed deer is the state animal. You can spot both in parks and forests all over the state." },
-    { "topic": "animals", "text": "The monarch butterfly is the state insect of Illinois. Every fall, monarchs flutter across the state on their long journey south to Mexico." },
-    { "topic": "sports", "text": "Wrigley Field in Chicago opened in 1914 and is one of the oldest baseball parks in America. Its outfield walls are covered in leafy green ivy." },
-    { "topic": "music", "text": "Chicago is famous for the blues. Long ago, musicians moved there from the South, plugged in electric guitars, and created a new sound that spread around the world." },
-    { "topic": "people", "text": "Walt Disney, the man who created Mickey Mouse, was born in Chicago, Illinois." },
-    { "topic": "government", "text": "Springfield is the capital of Illinois, even though Chicago is much bigger. Illinois has had three different capital cities over the years." },
-    { "topic": "geography", "text": "Illinois is nicknamed the Prairie State because tall grasses once covered most of it. It is very flat, and its highest point is only about 1,235 feet high." },
-    { "topic": "holidays", "text": "Every year for Saint Patrick's Day, the city of Chicago dyes the Chicago River bright green for a few hours!" },
-    { "topic": "fun", "text": "Long ago, engineers in Chicago made the Chicago River flow backward, away from Lake Michigan, to help keep the lake's drinking water clean." },
-    { "topic": "culture", "text": "The famous old highway Route 66 starts in Chicago and crosses Illinois on its long way west to California." },
-    { "topic": "fun", "text": "The small town of Metropolis, Illinois calls itself the hometown of Superman, and a 15-foot Superman statue stands in front of the courthouse." }
+    {
+      "topic": "geography",
+      "text": "Illinois sits right in the middle of the United States. Lake Michigan touches its northeast corner, and the mighty Mississippi River forms its whole western edge.",
+      "levels": {
+        "starter": "Illinois is in the middle of America. A big river runs down one side!",
+        "early": "Illinois sits in the middle of the United States. Lake Michigan touches one corner. The Mississippi River forms its west side!",
+        "growing": "Illinois sits right in the middle of the United States. Lake Michigan touches its northeast corner. The mighty Mississippi River forms its whole western edge."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 12 million people live in Illinois, and more than half of them live in or near the big city of Chicago.",
+      "levels": {
+        "starter": "Lots of people live in Illinois. Many live near Chicago!",
+        "early": "More than 12 million people live in Illinois. More than half live in or near Chicago!",
+        "growing": "More than 12 million people live in Illinois. More than half of them live in or near the big city of Chicago."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Willis Tower in Chicago is about 1,450 feet tall with 110 floors. For almost 25 years it was the tallest building in the whole world.",
+      "levels": {
+        "starter": "Willis Tower is in Chicago. It is very, very tall!",
+        "early": "Willis Tower in Chicago has 110 floors. It was once the tallest building in the world!",
+        "growing": "Willis Tower in Chicago is about 1,450 feet tall with 110 floors. For almost 25 years, it was the tallest building in the world!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Chicago has a giant shiny sculpture called Cloud Gate, but everyone calls it The Bean. It is 33 feet tall, and people love to see their reflections bend and stretch on it.",
+      "levels": {
+        "starter": "Chicago has a big, shiny art piece. People call it The Bean!",
+        "early": "Chicago has a giant shiny sculpture called The Bean. People love to see their reflections on it!",
+        "growing": "Chicago has a giant shiny sculpture called Cloud Gate. Everyone calls it The Bean! People love to see their reflections bend and stretch on it."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Chicago is famous for deep dish pizza. It is baked in a deep pan with a thick crust, the cheese goes on the bottom, and the tomato sauce goes on top!",
+      "levels": {
+        "starter": "Chicago has deep dish pizza. The cheese goes on the bottom!",
+        "early": "Chicago is famous for deep dish pizza. The cheese goes on the bottom. The sauce goes on top!",
+        "growing": "Chicago is famous for deep dish pizza. It is baked in a deep pan with a thick crust. The cheese goes on the bottom, and the sauce goes on top!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Illinois grows more pumpkins than any other state. Most of the canned pumpkin used for pumpkin pies in America comes from the town of Morton, Illinois.",
+      "levels": {
+        "starter": "Illinois grows lots of pumpkins. No state grows more!",
+        "early": "Illinois grows more pumpkins than any other state. Most canned pumpkin for pies comes from Morton, Illinois!",
+        "growing": "Illinois grows more pumpkins than any other state. Most of the canned pumpkin used for pumpkin pies in America comes from Morton!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Illinois is called the Land of Lincoln because Abraham Lincoln lived in the city of Springfield for many years before he became president.",
+      "levels": {
+        "starter": "Abraham Lincoln lived in Illinois. It is the Land of Lincoln!",
+        "early": "Illinois is called the Land of Lincoln. Abraham Lincoln lived in Springfield before he was president!",
+        "growing": "Illinois is called the Land of Lincoln. Abraham Lincoln lived in the city of Springfield for many years before he became president."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most people in Illinois speak English, and in Chicago's neighborhoods you can also hear Spanish, Polish, Chinese, and many other languages.",
+      "levels": {
+        "starter": "Most people in Illinois speak English. Chicago has lots of languages too!",
+        "early": "Most people in Illinois speak English. In Chicago, you can also hear Spanish, Polish, and Chinese!",
+        "growing": "Most people in Illinois speak English. In Chicago's neighborhoods, you can also hear Spanish, Polish, Chinese, and many other languages."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Illinois are Christian, including lots of Catholics and Protestants, and Chicago is home to beautiful churches, synagogues, mosques, and temples.",
+      "levels": {
+        "starter": "Many people in Illinois are Christian. Chicago has lots of places to pray.",
+        "early": "Many people in Illinois are Christian. Chicago has churches, synagogues, mosques, and temples!",
+        "growing": "Many people in Illinois are Christian, including lots of Catholics and Protestants. Chicago is home to beautiful churches, synagogues, mosques, and temples."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "North of Chicago stands the Baha'i House of Worship, a white temple with nine sides and a lacy dome. It is the only one of its kind in North America.",
+      "levels": {
+        "starter": "A white temple is near Chicago. It has nine sides!",
+        "early": "North of Chicago is the Baha'i House of Worship. It is a white temple with nine sides!",
+        "growing": "North of Chicago is the Baha'i House of Worship. It is a white temple with nine sides and a lacy dome. It is the only one of its kind in North America!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Abraham Lincoln worked as a lawyer in Springfield, Illinois. His old house there is kept just as it was so visitors can walk through the rooms where he lived.",
+      "levels": {
+        "starter": "Abraham Lincoln had a house in Illinois. You can walk in it!",
+        "early": "Abraham Lincoln worked as a lawyer in Springfield, Illinois. You can still walk through his old house!",
+        "growing": "Abraham Lincoln worked as a lawyer in Springfield, Illinois. His old house is kept just as it was. Visitors can walk through the rooms where he lived!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "After a big fire in 1871, the people of Chicago rebuilt their city with tall new buildings. Chicago became the home of the world's first skyscraper.",
+      "levels": {
+        "starter": "Chicago had a big fire long ago. Then it built tall buildings!",
+        "early": "After a big fire, Chicago built tall new buildings. It had the world's first skyscraper!",
+        "growing": "After a big fire in 1871, the people of Chicago rebuilt their city. They built tall new buildings. Chicago became home to the world's first skyscraper!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The very first Ferris wheel was built in Chicago in 1893 for a World's Fair. It was 264 feet tall and could carry more than 2,000 people at once!",
+      "levels": {
+        "starter": "The first Ferris wheel was in Chicago. It was so big!",
+        "early": "The very first Ferris wheel was built in Chicago. It could carry more than 2,000 people!",
+        "growing": "In 1893, the very first Ferris wheel was built in Chicago for a World's Fair. It was 264 feet tall! It could carry more than 2,000 people at once."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "At a science lab called Fermilab, near Chicago, scientists use a giant ring about four miles around to speed up tiny particles and learn what the universe is made of.",
+      "levels": {
+        "starter": "Scientists near Chicago have a giant ring. Tiny bits zoom in it!",
+        "early": "Fermilab near Chicago has a giant ring. It speeds up tiny bits. Scientists learn what the universe is made of!",
+        "growing": "At Fermilab, near Chicago, scientists use a giant ring about four miles around. They speed up tiny particles to learn what the universe is made of."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The bright red cardinal is the state bird of Illinois, and the white-tailed deer is the state animal. You can spot both in parks and forests all over the state.",
+      "levels": {
+        "starter": "Illinois has red cardinals and deer. You can spot both!",
+        "early": "The red cardinal is the state bird of Illinois. The white-tailed deer is the state animal!",
+        "growing": "The bright red cardinal is the state bird of Illinois. The white-tailed deer is the state animal. You can spot both in parks and forests all over the state."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The monarch butterfly is the state insect of Illinois. Every fall, monarchs flutter across the state on their long journey south to Mexico.",
+      "levels": {
+        "starter": "Monarch butterflies fly over Illinois. They go to Mexico!",
+        "early": "The monarch butterfly is the state insect of Illinois. Every fall, monarchs fly south to Mexico!",
+        "growing": "The monarch butterfly is the state insect of Illinois. Every fall, monarchs flutter across Illinois on a long trip south to Mexico."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Wrigley Field in Chicago opened in 1914 and is one of the oldest baseball parks in America. Its outfield walls are covered in leafy green ivy.",
+      "levels": {
+        "starter": "Wrigley Field is a very old ballpark. Green ivy grows on its walls!",
+        "early": "Wrigley Field in Chicago is a very old baseball park. Green ivy covers its walls!",
+        "growing": "Wrigley Field in Chicago opened in 1914. It is one of the oldest baseball parks in America. Its outfield walls are covered in leafy green ivy!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Chicago is famous for the blues. Long ago, musicians moved there from the South, plugged in electric guitars, and created a new sound that spread around the world.",
+      "levels": {
+        "starter": "Chicago is famous for blues music. Electric guitars made a new sound!",
+        "early": "Chicago is famous for the blues. Long ago, musicians moved there and plugged in electric guitars! A new sound was born.",
+        "growing": "Chicago is famous for the blues. Long ago, musicians moved there from the South and plugged in electric guitars. They created a new sound that spread around the world!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Walt Disney, the man who created Mickey Mouse, was born in Chicago, Illinois.",
+      "levels": {
+        "starter": "Walt Disney was born in Chicago. He made Mickey Mouse!",
+        "early": "Walt Disney made Mickey Mouse. He was born in Chicago, Illinois!",
+        "growing": "Walt Disney created Mickey Mouse. He was born in the city of Chicago, Illinois!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Springfield is the capital of Illinois, even though Chicago is much bigger. Illinois has had three different capital cities over the years.",
+      "levels": {
+        "starter": "Springfield is the capital of Illinois. It is not Chicago!",
+        "early": "Springfield is the capital of Illinois. Chicago is much bigger! Illinois has had three capitals.",
+        "growing": "Chicago is much bigger, but Springfield is the capital of Illinois. Over the years, Illinois has had three different capital cities."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Illinois is nicknamed the Prairie State because tall grasses once covered most of it. It is very flat, and its highest point is only about 1,235 feet high.",
+      "levels": {
+        "starter": "Illinois is the Prairie State. Tall grass once grew all over!",
+        "early": "Illinois is called the Prairie State. Tall grasses once covered most of it. It is very flat!",
+        "growing": "Illinois is nicknamed the Prairie State because tall grasses once covered most of it. It is very flat. Its highest point is only about 1,235 feet high."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every year for Saint Patrick's Day, the city of Chicago dyes the Chicago River bright green for a few hours!",
+      "levels": {
+        "starter": "Chicago makes its river green! It is for Saint Patrick's Day.",
+        "early": "On Saint Patrick's Day, Chicago dyes its river bright green! It stays green for a few hours.",
+        "growing": "Every year for Saint Patrick's Day, Chicago dyes the Chicago River bright green. The color lasts for a few hours!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Long ago, engineers in Chicago made the Chicago River flow backward, away from Lake Michigan, to help keep the lake's drinking water clean.",
+      "levels": {
+        "starter": "Chicago made its river go backward! That kept the lake clean.",
+        "early": "Long ago, Chicago made its river flow backward. This helped keep the lake water clean!",
+        "growing": "Long ago, engineers in Chicago made the Chicago River flow backward, away from Lake Michigan. This helped keep the lake's drinking water clean."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The famous old highway Route 66 starts in Chicago and crosses Illinois on its long way west to California.",
+      "levels": {
+        "starter": "Route 66 is an old road. It starts in Chicago!",
+        "early": "The famous old road Route 66 starts in Chicago. It goes all the way to California!",
+        "growing": "The famous old highway Route 66 starts in Chicago. It crosses Illinois on its long way west to California."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The small town of Metropolis, Illinois calls itself the hometown of Superman, and a 15-foot Superman statue stands in front of the courthouse.",
+      "levels": {
+        "starter": "One town says it is Superman's home. It has a big Superman statue!",
+        "early": "Metropolis, Illinois calls itself the hometown of Superman. A big Superman statue stands there!",
+        "growing": "The small town of Metropolis, Illinois calls itself the hometown of Superman. A 15-foot Superman statue stands in front of the courthouse!"
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-mn",
   "facts": [
-    { "topic": "geography", "text": "Minneapolis is built on both sides of the Mississippi River. Saint Anthony Falls, right downtown, is the only big natural waterfall along the entire length of the river." },
-    { "topic": "geography", "text": "Minneapolis is called the City of Lakes because it has more than a dozen lakes inside the city. In summer people swim and paddle canoes, and in winter they skate on the ice." },
-    { "topic": "geography", "text": "Minneapolis and Saint Paul sit side by side across the river, so people call them the Twin Cities. Saint Paul is Minnesota's capital, but Minneapolis is the bigger twin." },
-    { "topic": "landmarks", "text": "The Stone Arch Bridge curves gracefully across the Mississippi River near the falls. Trains once rumbled over it, but now it is just for people walking and riding bikes." },
-    { "topic": "landmarks", "text": "In the Minneapolis Sculpture Garden, a giant spoon as long as a school bus holds a bright red cherry the size of a car. Water sprays from the cherry's stem like a fountain." },
-    { "topic": "landmarks", "text": "Minnehaha Falls is a 53-foot waterfall tucked inside a city park. In the coldest part of winter, the whole waterfall freezes into a giant curtain of ice." },
-    { "topic": "landmarks", "text": "Downtown Minneapolis has miles of glass walkways called skyways that connect the buildings high above the streets. People can walk to lunch in winter without ever stepping outside." },
-    { "topic": "population", "text": "About 430,000 people live in Minneapolis, making it the biggest city in Minnesota. Together with Saint Paul and nearby towns, the area is home to more than 3 million people." },
-    { "topic": "food", "text": "The Juicy Lucy was invented in Minneapolis. It is a cheeseburger with the cheese sealed inside the meat, so when you bite in, warm melted cheese oozes out." },
-    { "topic": "food", "text": "Hotdish is a favorite comfort meal in Minneapolis, baked in one big pan with meat, vegetables, creamy soup, and a crunchy layer of tater tots on top." },
-    { "topic": "food", "text": "Betty Crocker, the friendly face on cake mixes and cookbooks, was dreamed up in Minneapolis to answer baking questions. She was never a real person, but millions trusted her recipes." },
-    { "topic": "history", "text": "Long ago, Minneapolis was called the Mill City. Huge flour mills powered by the waterfall ground more flour than anywhere else on Earth, and the old mill ruins are now a museum." },
-    { "topic": "language", "text": "The name Minnehaha comes from the Dakota language and means waterfall. Besides English, you will hear Somali, Hmong, and Spanish spoken in Minneapolis neighborhoods." },
-    { "topic": "culture", "text": "Many families in Minneapolis have roots in Sweden and Norway. The American Swedish Institute, housed in a castle-like mansion, celebrates those traditions with crafts and treats." },
-    { "topic": "culture", "text": "Minneapolis has one of the largest Somali communities in the United States. Shops and restaurants serve spiced rice, sweet tea, and tasty samosas from East Africa." },
-    { "topic": "culture", "text": "The Guthrie Theater is a deep blue building beside the river with a long walkway called the Endless Bridge that sticks out over the edge with a view of the falls." },
-    { "topic": "religion", "text": "Many people in Minneapolis belong to Lutheran churches, a Christian tradition brought by Scandinavian settlers. The city also has mosques, synagogues, and Buddhist and Hindu temples." },
-    { "topic": "music", "text": "The musician Prince grew up in Minneapolis and made the city famous for its music. The club where he often played has silver stars painted on its black walls to honor musicians." },
-    { "topic": "sports", "text": "The Minnesota Vikings football team plays in Minneapolis in a glass stadium shaped like a giant Viking ship. Fans blow a huge horn and shout Skol before kickoff." },
-    { "topic": "sports", "text": "When the lakes in Minneapolis freeze solid, people shovel off the snow and play hockey right on the ice. A big pond hockey tournament is held on a city lake every winter." },
-    { "topic": "animals", "text": "Bald eagles nest in the tall trees along the Mississippi River in Minneapolis. You can sometimes watch them swoop down and snatch a fish from the water with their claws." },
-    { "topic": "science", "text": "The first battery-powered pacemaker that a person could wear was invented in the Minneapolis area. It is a small device that helps a heart keep a steady beat." },
-    { "topic": "holidays", "text": "Every summer, the Minneapolis Aquatennial festival celebrates the city's lakes with fireworks, parades, and a race of homemade boats built out of empty milk cartons." },
-    { "topic": "fun", "text": "Minneapolis has so many parks that nearly every home in the city is within a six block walk of one. The parks are connected by long paths for biking and walking." },
-    { "topic": "government", "text": "Minneapolis is led by a mayor and a city council whose members are chosen by the people. The city is also the main town of Hennepin County, Minnesota's largest county." }
+    {
+      "topic": "geography",
+      "text": "Minneapolis is built on both sides of the Mississippi River. Saint Anthony Falls, right downtown, is the only big natural waterfall along the entire length of the river.",
+      "levels": {
+        "starter": "Minneapolis is on the Mississippi River. Its waterfall is the only big one!",
+        "early": "Minneapolis is on both sides of the Mississippi River. Saint Anthony Falls is downtown! It is the river's only big natural waterfall.",
+        "growing": "Minneapolis is built on both sides of the Mississippi River. Saint Anthony Falls, right downtown, is the only big natural waterfall along the whole river."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Minneapolis is called the City of Lakes because it has more than a dozen lakes inside the city. In summer people swim and paddle canoes, and in winter they skate on the ice.",
+      "levels": {
+        "starter": "Minneapolis is the City of Lakes! People skate on them in winter.",
+        "early": "Minneapolis is called the City of Lakes. It has more than a dozen! People swim in summer and skate in winter.",
+        "growing": "Minneapolis is called the City of Lakes because it has more than a dozen lakes. In summer, people swim and paddle canoes. In winter, they skate on the ice!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Minneapolis and Saint Paul sit side by side across the river, so people call them the Twin Cities. Saint Paul is Minnesota's capital, but Minneapolis is the bigger twin.",
+      "levels": {
+        "starter": "Minneapolis and Saint Paul are twins! People call them the Twin Cities.",
+        "early": "Minneapolis and Saint Paul are the Twin Cities. Saint Paul is the capital, but Minneapolis is bigger!",
+        "growing": "Minneapolis and Saint Paul sit side by side across the river. People call them the Twin Cities! Saint Paul is Minnesota's capital, but Minneapolis is the bigger twin."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Stone Arch Bridge curves gracefully across the Mississippi River near the falls. Trains once rumbled over it, but now it is just for people walking and riding bikes.",
+      "levels": {
+        "starter": "The Stone Arch Bridge crosses the river. Now people walk and bike on it!",
+        "early": "The Stone Arch Bridge curves across the Mississippi River. Trains once rumbled over it! Now it is just for walking and biking.",
+        "growing": "The Stone Arch Bridge curves gracefully across the Mississippi River near the falls. Trains once rumbled over it. Now it is just for people walking and riding bikes!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the Minneapolis Sculpture Garden, a giant spoon as long as a school bus holds a bright red cherry the size of a car. Water sprays from the cherry's stem like a fountain.",
+      "levels": {
+        "starter": "A giant spoon holds a red cherry! Water sprays out of it.",
+        "early": "In Minneapolis, a giant spoon holds a red cherry. The spoon is as long as a bus! Water sprays from the stem.",
+        "growing": "The Minneapolis Sculpture Garden has a giant spoon as long as a school bus. It holds a bright red cherry the size of a car! Water sprays from its stem."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Minnehaha Falls is a 53-foot waterfall tucked inside a city park. In the coldest part of winter, the whole waterfall freezes into a giant curtain of ice.",
+      "levels": {
+        "starter": "Minnehaha Falls is in a city park. In winter, it turns to ice!",
+        "early": "Minnehaha Falls is a 53-foot waterfall in a city park. When it is very cold, the whole waterfall freezes!",
+        "growing": "Minnehaha Falls is a 53-foot waterfall tucked inside a city park. In the coldest part of winter, the whole thing freezes. It becomes a giant curtain of ice!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Downtown Minneapolis has miles of glass walkways called skyways that connect the buildings high above the streets. People can walk to lunch in winter without ever stepping outside.",
+      "levels": {
+        "starter": "Glass skyways link the buildings! People walk high above the streets.",
+        "early": "Downtown Minneapolis has miles of glass skyways. They link buildings high above the streets! People can walk to lunch without going outside.",
+        "growing": "Downtown Minneapolis has miles of glass walkways called skyways. They connect the buildings high above the streets. In winter, people can walk to lunch without ever stepping outside!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 430,000 people live in Minneapolis, making it the biggest city in Minnesota. Together with Saint Paul and nearby towns, the area is home to more than 3 million people.",
+      "levels": {
+        "starter": "Lots of people live in Minneapolis! It is Minnesota's biggest city.",
+        "early": "More than 400,000 people live in Minneapolis. It is Minnesota's biggest city! More than 3 million live in the whole area.",
+        "growing": "About 430,000 people live in Minneapolis, the biggest city in Minnesota. With Saint Paul and nearby towns, more than 3 million people live in the area."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The Juicy Lucy was invented in Minneapolis. It is a cheeseburger with the cheese sealed inside the meat, so when you bite in, warm melted cheese oozes out.",
+      "levels": {
+        "starter": "The Juicy Lucy is a burger. The cheese is inside! It came from Minneapolis.",
+        "early": "The Juicy Lucy was invented in Minneapolis. It is a cheeseburger with the cheese inside! Warm cheese oozes out when you bite.",
+        "growing": "The Juicy Lucy was invented in Minneapolis. It is a cheeseburger with the cheese sealed inside the meat. When you bite in, warm melted cheese oozes out!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Hotdish is a favorite comfort meal in Minneapolis, baked in one big pan with meat, vegetables, creamy soup, and a crunchy layer of tater tots on top.",
+      "levels": {
+        "starter": "Hotdish is baked in one big pan! Tater tots go on top.",
+        "early": "Hotdish is a favorite meal in Minneapolis. It has meat, vegetables, and creamy soup. Crunchy tater tots go on top!",
+        "growing": "Hotdish is a favorite comfort meal in Minneapolis. It is baked in one big pan with meat, vegetables, and creamy soup. A crunchy layer of tater tots goes on top!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Betty Crocker, the friendly face on cake mixes and cookbooks, was dreamed up in Minneapolis to answer baking questions. She was never a real person, but millions trusted her recipes.",
+      "levels": {
+        "starter": "Betty Crocker was not a real person! People still trusted her recipes.",
+        "early": "Betty Crocker is the face on cake mixes. She was dreamed up in Minneapolis! She was never a real person.",
+        "growing": "Betty Crocker is the friendly face on cake mixes and cookbooks. She was dreamed up in Minneapolis to answer baking questions. She was never a real person, but millions trusted her recipes!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, Minneapolis was called the Mill City. Huge flour mills powered by the waterfall ground more flour than anywhere else on Earth, and the old mill ruins are now a museum.",
+      "levels": {
+        "starter": "Minneapolis was called the Mill City. Its mills made lots of flour!",
+        "early": "Long ago, Minneapolis was called the Mill City. Its mills made more flour than anywhere on Earth! The waterfall powered them.",
+        "growing": "Long ago, Minneapolis was called the Mill City. Huge flour mills powered by the waterfall ground more flour than anywhere else on Earth. The old mill ruins are now a museum!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Minnehaha comes from the Dakota language and means waterfall. Besides English, you will hear Somali, Hmong, and Spanish spoken in Minneapolis neighborhoods.",
+      "levels": {
+        "starter": "Minnehaha means waterfall! It is a Dakota word. Some people speak Somali or Hmong.",
+        "early": "The name Minnehaha comes from the Dakota language. It means waterfall! People in Minneapolis also speak Somali, Hmong, and Spanish.",
+        "growing": "The name Minnehaha comes from the Dakota language and means waterfall. Besides English, you will hear Somali, Hmong, and Spanish in Minneapolis neighborhoods."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Many families in Minneapolis have roots in Sweden and Norway. The American Swedish Institute, housed in a castle-like mansion, celebrates those traditions with crafts and treats.",
+      "levels": {
+        "starter": "Many families in Minneapolis have Swedish roots! Some have roots in Norway.",
+        "early": "Many families in Minneapolis have roots in Sweden and Norway. The American Swedish Institute is in a castle-like house!",
+        "growing": "Many families in Minneapolis have roots in Sweden and Norway. The American Swedish Institute, in a castle-like mansion, celebrates those traditions with crafts and treats."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Minneapolis has one of the largest Somali communities in the United States. Shops and restaurants serve spiced rice, sweet tea, and tasty samosas from East Africa.",
+      "levels": {
+        "starter": "Many Somali families live in Minneapolis! Shops sell sweet tea and samosas.",
+        "early": "Minneapolis has one of the biggest Somali communities in America. Shops serve spiced rice, sweet tea, and samosas!",
+        "growing": "Minneapolis has one of the largest Somali communities in the United States. Its shops and restaurants serve tasty samosas, spiced rice, and sweet tea from East Africa!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Guthrie Theater is a deep blue building beside the river with a long walkway called the Endless Bridge that sticks out over the edge with a view of the falls.",
+      "levels": {
+        "starter": "The Guthrie Theater is deep blue! Its Endless Bridge sticks way out.",
+        "early": "The Guthrie Theater is deep blue. Its Endless Bridge sticks out over the edge! It has a view of the falls.",
+        "growing": "The Guthrie Theater is a deep blue building beside the river. Its long walkway, the Endless Bridge, sticks out over the edge. It has a view of the falls!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Minneapolis belong to Lutheran churches, a Christian tradition brought by Scandinavian settlers. The city also has mosques, synagogues, and Buddhist and Hindu temples.",
+      "levels": {
+        "starter": "Many in Minneapolis go to Lutheran churches. There are mosques and temples too!",
+        "early": "Many in Minneapolis are Lutheran. Scandinavian settlers brought this Christian faith! The city also has mosques, synagogues, and temples.",
+        "growing": "Many people in Minneapolis belong to Lutheran churches. Scandinavian settlers brought this Christian tradition. The city also has mosques, synagogues, and Buddhist and Hindu temples."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The musician Prince grew up in Minneapolis and made the city famous for its music. The club where he often played has silver stars painted on its black walls to honor musicians.",
+      "levels": {
+        "starter": "Prince grew up in Minneapolis! He made the city famous for music.",
+        "early": "Prince grew up in Minneapolis. He made the city famous for music! A club there honors musicians with silver stars.",
+        "growing": "Prince grew up in Minneapolis and made the city famous for its music. The club where he often played has silver stars painted on its black walls. The stars honor musicians!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The Minnesota Vikings football team plays in Minneapolis in a glass stadium shaped like a giant Viking ship. Fans blow a huge horn and shout Skol before kickoff.",
+      "levels": {
+        "starter": "The Vikings' stadium looks like a ship! Fans blow a huge horn.",
+        "early": "The Vikings football team plays in Minneapolis. Their glass stadium looks like a Viking ship! Fans blow a horn and shout Skol.",
+        "growing": "The Minnesota Vikings football team plays in Minneapolis. Their glass stadium is shaped like a giant Viking ship! Fans blow a huge horn and shout Skol before kickoff."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "When the lakes in Minneapolis freeze solid, people shovel off the snow and play hockey right on the ice. A big pond hockey tournament is held on a city lake every winter.",
+      "levels": {
+        "starter": "The lakes freeze in winter. People play hockey on the ice!",
+        "early": "When Minneapolis lakes freeze, people play hockey on them! Each winter, a big pond hockey contest is held.",
+        "growing": "When the lakes in Minneapolis freeze solid, people shovel off the snow. Then they play hockey right on the ice! Every winter, a city lake hosts a big pond hockey tournament."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Bald eagles nest in the tall trees along the Mississippi River in Minneapolis. You can sometimes watch them swoop down and snatch a fish from the water with their claws.",
+      "levels": {
+        "starter": "Bald eagles nest by the river! They swoop down to catch fish.",
+        "early": "Bald eagles nest by the river in Minneapolis. They swoop down and grab fish from the water!",
+        "growing": "Bald eagles nest in the tall trees along the Mississippi River in Minneapolis. You can sometimes watch them swoop down and snatch a fish with their claws!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The first battery-powered pacemaker that a person could wear was invented in the Minneapolis area. It is a small device that helps a heart keep a steady beat.",
+      "levels": {
+        "starter": "A pacemaker helps a heart keep time. Minneapolis made the first one to wear!",
+        "early": "A pacemaker helps a heart keep a steady beat. The first one people could wear came from near Minneapolis!",
+        "growing": "A pacemaker is a small device that helps a heart keep a steady beat. The first battery-powered one that a person could wear was invented near Minneapolis."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every summer, the Minneapolis Aquatennial festival celebrates the city's lakes with fireworks, parades, and a race of homemade boats built out of empty milk cartons.",
+      "levels": {
+        "starter": "Minneapolis has a summer lake party! People race boats made of milk cartons.",
+        "early": "Every summer, the Aquatennial festival celebrates the lakes of Minneapolis. People race boats made from milk cartons!",
+        "growing": "Every summer, the Minneapolis Aquatennial festival celebrates the city's lakes. There are fireworks, parades, and a race of homemade boats built from empty milk cartons!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Minneapolis has so many parks that nearly every home in the city is within a six block walk of one. The parks are connected by long paths for biking and walking.",
+      "levels": {
+        "starter": "Minneapolis has so many parks! Most homes are close to one.",
+        "early": "Minneapolis has so many parks! Nearly every home is a short walk from one. Long paths for biking connect them.",
+        "growing": "Minneapolis has so many parks! Nearly every home in the city is within a six block walk of one. Long paths for biking and walking connect the parks."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Minneapolis is led by a mayor and a city council whose members are chosen by the people. The city is also the main town of Hennepin County, Minnesota's largest county.",
+      "levels": {
+        "starter": "A mayor and a council lead Minneapolis. The people choose them!",
+        "early": "Minneapolis has a mayor and a city council. The people choose the council members. It is the main town of Hennepin County.",
+        "growing": "Minneapolis is led by a mayor and a city council. The council members are chosen by the people. The city is also the main town of Hennepin County, Minnesota's largest county."
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-prk",
   "facts": [
-    { "topic": "geography", "text": "Pyongyang sits beside the wide Taedong River in the western part of North Korea, and the river keeps flowing west until it reaches the Yellow Sea." },
-    { "topic": "geography", "text": "The name Pyongyang means flat land in Korean, and much of the city really is built on a flat plain with low hills around it." },
-    { "topic": "geography", "text": "Moran Hill is a leafy park right in the middle of Pyongyang where families climb up for picnics and dancing on holidays." },
-    { "topic": "geography", "text": "The Taedong River has islands in the middle of it, and one island, called Rungra, holds a giant stadium and a water park." },
-    { "topic": "population", "text": "About 3 million people live in Pyongyang, which makes it by far the biggest city in North Korea." },
-    { "topic": "landmarks", "text": "The Juche Tower rises about 560 feet above the riverbank, and the big red torch shape on top glows at night like a candle." },
-    { "topic": "landmarks", "text": "Pyongyang has its own Arch of Triumph that stands about 200 feet tall, which is even taller than the famous arch in Paris, France." },
-    { "topic": "landmarks", "text": "The Ryugyong Hotel is shaped like a giant pointed pyramid with 105 floors, and it towers over every other building in the city." },
-    { "topic": "landmarks", "text": "Rungrado May Day Stadium can hold more than 100,000 people, and its huge roof looks like a flower with sixteen petals opening up." },
-    { "topic": "landmarks", "text": "The subway in Pyongyang is one of the deepest in the world, more than 300 feet underground, with chandeliers and colorful murals in the stations." },
-    { "topic": "culture", "text": "Pyongyang is famous for enormous shows where thousands of gymnasts and dancers move together while children in the stands flip colored cards to make giant pictures." },
-    { "topic": "culture", "text": "At the Schoolchildren's Palace in Pyongyang, kids go after school to practice music, dancing, drawing, and even embroidery." },
-    { "topic": "culture", "text": "Pyongyang has a nickname, the city of willows, because so many willow trees droop gracefully along its riverbanks." },
-    { "topic": "food", "text": "The most famous dish in Pyongyang is cold noodles called raengmyon, made from buckwheat and served in an icy broth, even in the middle of winter." },
-    { "topic": "food", "text": "Pyongyang onban is a warm bowl of rice topped with chicken and a mung bean pancake, all covered in hot soup." },
-    { "topic": "food", "text": "Families in Pyongyang make big batches of kimchi, spicy pickled cabbage, every autumn so they have plenty to eat all winter long." },
-    { "topic": "language", "text": "People in Pyongyang speak Korean and write with an alphabet whose letters are stacked into little blocks, one block for each syllable." },
-    { "topic": "religion", "text": "Old Buddhist temples such as Kwangbop Temple still stand in the hills around Pyongyang, and many families keep the Korean tradition of honoring their ancestors." },
-    { "topic": "history", "text": "Pyongyang is one of the oldest cities in Korea, and an old legend says it was founded by a king named Tangun more than 4,000 years ago." },
-    { "topic": "history", "text": "About 1,500 years ago Pyongyang was the capital of an ancient Korean kingdom called Koguryo, and painted royal tombs from that time can still be seen nearby." },
-    { "topic": "animals", "text": "The big zoo near Mount Taesong in Pyongyang has tigers and elephants, and it even has a special house just for pet dogs." },
-    { "topic": "sports", "text": "Every spring Pyongyang holds a marathon where runners loop through the city streets and finish with a lap inside a packed stadium." },
-    { "topic": "music", "text": "Children in Pyongyang learn to play the kayagum, a long wooden instrument with twelve strings that players pluck while sitting on the floor." },
-    { "topic": "science", "text": "Pyongyang has a huge science center on an island in the river, and from above the building is shaped like an atom with electrons circling around it." },
-    { "topic": "fun", "text": "Some of the subway trains rumbling under Pyongyang once carried passengers in Berlin, Germany, and were shipped all the way to Korea." }
+    {
+      "topic": "geography",
+      "text": "Pyongyang sits beside the wide Taedong River in the western part of North Korea, and the river keeps flowing west until it reaches the Yellow Sea.",
+      "levels": {
+        "starter": "Pyongyang is by a wide river. It flows to the sea!",
+        "early": "Pyongyang sits beside the wide Taedong River. The river flows west to the Yellow Sea!",
+        "growing": "Pyongyang sits beside the wide Taedong River in the western part of North Korea. From there, the river flows west all the way to the Yellow Sea."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The name Pyongyang means flat land in Korean, and much of the city really is built on a flat plain with low hills around it.",
+      "levels": {
+        "starter": "Pyongyang means flat land! Much of it is flat.",
+        "early": "In Korean, Pyongyang means flat land. Much of the city really is flat!",
+        "growing": "The name Pyongyang means flat land in Korean. Sure enough, much of the city sits on a flat plain with low hills around."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Moran Hill is a leafy park right in the middle of Pyongyang where families climb up for picnics and dancing on holidays.",
+      "levels": {
+        "starter": "Moran Hill is a park in Pyongyang. Families picnic there!",
+        "early": "Moran Hill is a leafy park in Pyongyang. Families picnic and dance there on holidays!",
+        "growing": "Moran Hill is a leafy park right in the middle of Pyongyang. On holidays, families climb up for picnics and dancing."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Taedong River has islands in the middle of it, and one island, called Rungra, holds a giant stadium and a water park.",
+      "levels": {
+        "starter": "The river in Pyongyang has islands! One has a big water park.",
+        "early": "The Taedong River has islands in it. One island has a giant stadium and a water park!",
+        "growing": "The Taedong River has islands in the middle of it. One of them, called Rungra, holds a giant stadium and a water park."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 3 million people live in Pyongyang, which makes it by far the biggest city in North Korea.",
+      "levels": {
+        "starter": "Lots of people live in Pyongyang! No city in North Korea is bigger.",
+        "early": "About 3 million people live in Pyongyang. It is the biggest city in North Korea by far!",
+        "growing": "About 3 million people live in Pyongyang. No other city in North Korea comes close to that size!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Juche Tower rises about 560 feet above the riverbank, and the big red torch shape on top glows at night like a candle.",
+      "levels": {
+        "starter": "Pyongyang has a very tall tower. Its top glows like a candle!",
+        "early": "The Juche Tower in Pyongyang is about 560 feet tall. Its red torch top glows at night like a candle!",
+        "growing": "The Juche Tower rises about 560 feet above the riverbank in Pyongyang. At night, the big red torch shape on top glows like a candle."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Pyongyang has its own Arch of Triumph that stands about 200 feet tall, which is even taller than the famous arch in Paris, France.",
+      "levels": {
+        "starter": "Pyongyang has a big arch. It is taller than one in Paris!",
+        "early": "Pyongyang has its own Arch of Triumph. It is about 200 feet tall! It is taller than the arch in Paris.",
+        "growing": "Pyongyang has its own Arch of Triumph, which stands about 200 feet tall. That is even taller than the famous arch in Paris, France!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Ryugyong Hotel is shaped like a giant pointed pyramid with 105 floors, and it towers over every other building in the city.",
+      "levels": {
+        "starter": "A huge hotel looks like a pyramid! It is the tallest in Pyongyang.",
+        "early": "The Ryugyong Hotel is shaped like a giant pyramid. It has 105 floors! It is the tallest building in Pyongyang.",
+        "growing": "The Ryugyong Hotel is shaped like a giant pointed pyramid with 105 floors. It rises high above every other building in Pyongyang."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Rungrado May Day Stadium can hold more than 100,000 people, and its huge roof looks like a flower with sixteen petals opening up.",
+      "levels": {
+        "starter": "Pyongyang has a huge stadium. Its roof looks like a flower!",
+        "early": "Rungrado May Day Stadium can hold over 100,000 people! Its roof looks like a big flower.",
+        "growing": "Rungrado May Day Stadium can hold more than 100,000 people. Its huge roof looks like a flower opening up with sixteen petals."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The subway in Pyongyang is one of the deepest in the world, more than 300 feet underground, with chandeliers and colorful murals in the stations.",
+      "levels": {
+        "starter": "Pyongyang's subway is deep under the ground! Stations have fancy lights.",
+        "early": "Pyongyang's subway is one of the world's deepest! It is more than 300 feet underground. Stations have chandeliers and murals.",
+        "growing": "Pyongyang's subway runs more than 300 feet underground, making it one of the world's deepest. Its stations have chandeliers and colorful murals."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Pyongyang is famous for enormous shows where thousands of gymnasts and dancers move together while children in the stands flip colored cards to make giant pictures.",
+      "levels": {
+        "starter": "Pyongyang has huge shows. Kids flip cards to make big pictures!",
+        "early": "Pyongyang is famous for huge shows. Thousands of dancers move together! Kids flip colored cards to make pictures.",
+        "growing": "Pyongyang is famous for enormous shows where thousands of gymnasts and dancers move together. In the stands, children flip colored cards to make giant pictures!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "At the Schoolchildren's Palace in Pyongyang, kids go after school to practice music, dancing, drawing, and even embroidery.",
+      "levels": {
+        "starter": "After school, kids go to a palace! They play music and draw.",
+        "early": "In Pyongyang, kids go to the Schoolchildren's Palace after school. They practice music, dancing, and drawing!",
+        "growing": "After school, kids in Pyongyang go to the Schoolchildren's Palace. There, they practice music, dancing, drawing, and even embroidery!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Pyongyang has a nickname, the city of willows, because so many willow trees droop gracefully along its riverbanks.",
+      "levels": {
+        "starter": "Pyongyang is called the city of willows! Lots of willow trees grow there.",
+        "early": "Pyongyang is called the city of willows. Many willow trees droop along its rivers!",
+        "growing": "Pyongyang has a nickname, the city of willows. That is because so many willow trees droop gracefully along its riverbanks."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The most famous dish in Pyongyang is cold noodles called raengmyon, made from buckwheat and served in an icy broth, even in the middle of winter.",
+      "levels": {
+        "starter": "Pyongyang is famous for cold noodles. People eat them even in winter!",
+        "early": "Cold noodles are the most famous dish in Pyongyang. They come in icy soup, even in winter!",
+        "growing": "The most famous dish in Pyongyang is raengmyon, cold buckwheat noodles. They are served in an icy broth, even in the middle of winter!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Pyongyang onban is a warm bowl of rice topped with chicken and a mung bean pancake, all covered in hot soup.",
+      "levels": {
+        "starter": "Pyongyang onban is rice with chicken. Hot soup goes on top!",
+        "early": "Pyongyang onban is a warm bowl of rice and chicken. It is all covered in hot soup!",
+        "growing": "Pyongyang onban is a warm bowl of rice. It is topped with chicken and a mung bean pancake, then covered in hot soup."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Families in Pyongyang make big batches of kimchi, spicy pickled cabbage, every autumn so they have plenty to eat all winter long.",
+      "levels": {
+        "starter": "Families in Pyongyang make lots of kimchi! They eat it all winter.",
+        "early": "Every fall, families in Pyongyang make lots of kimchi. It is spicy pickled cabbage!",
+        "growing": "Every autumn, families in Pyongyang make big batches of kimchi, a spicy pickled cabbage. That way, they have plenty to eat all winter long."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Pyongyang speak Korean and write with an alphabet whose letters are stacked into little blocks, one block for each syllable.",
+      "levels": {
+        "starter": "People in Pyongyang speak Korean. Its letters stack into blocks!",
+        "early": "People in Pyongyang speak Korean. They write letters stacked into little blocks!",
+        "growing": "People in Pyongyang speak Korean. In their alphabet, letters are stacked into little blocks, with one block for each syllable."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Old Buddhist temples such as Kwangbop Temple still stand in the hills around Pyongyang, and many families keep the Korean tradition of honoring their ancestors.",
+      "levels": {
+        "starter": "Pyongyang has old temples in its hills. Many honor their ancestors.",
+        "early": "Old Buddhist temples still stand in the hills around Pyongyang. Many families honor their ancestors!",
+        "growing": "Old Buddhist temples, such as Kwangbop Temple, still stand in the hills around Pyongyang. Many families also keep the Korean tradition of honoring their ancestors."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Pyongyang is one of the oldest cities in Korea, and an old legend says it was founded by a king named Tangun more than 4,000 years ago.",
+      "levels": {
+        "starter": "Pyongyang is a very old city! A story says a king started it.",
+        "early": "Pyongyang is one of the oldest cities in Korea. A legend says King Tangun founded it!",
+        "growing": "Pyongyang is one of the oldest cities in Korea. An old legend says a king named Tangun founded it more than 4,000 years ago."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "About 1,500 years ago Pyongyang was the capital of an ancient Korean kingdom called Koguryo, and painted royal tombs from that time can still be seen nearby.",
+      "levels": {
+        "starter": "Long ago, Pyongyang was a capital! Old painted tombs are nearby.",
+        "early": "About 1,500 years ago, Pyongyang was the capital of Koguryo. This was an ancient Korean kingdom.",
+        "growing": "About 1,500 years ago, Pyongyang was the capital of an ancient Korean kingdom called Koguryo. Nearby, you can still see painted royal tombs from that time."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The big zoo near Mount Taesong in Pyongyang has tigers and elephants, and it even has a special house just for pet dogs.",
+      "levels": {
+        "starter": "The zoo in Pyongyang has tigers! It has a house just for dogs.",
+        "early": "Pyongyang's big zoo has tigers and elephants. It even has a special house for pet dogs!",
+        "growing": "The big zoo near Mount Taesong in Pyongyang has tigers and elephants. There is even a special house just for pet dogs!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Every spring Pyongyang holds a marathon where runners loop through the city streets and finish with a lap inside a packed stadium.",
+      "levels": {
+        "starter": "Pyongyang has a big race each spring! Runners end in a stadium.",
+        "early": "Every spring, Pyongyang holds a marathon. Runners loop through the city streets! They finish inside a packed stadium.",
+        "growing": "Every spring, Pyongyang holds a marathon through the city streets. Runners finish with a lap inside a packed stadium!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Children in Pyongyang learn to play the kayagum, a long wooden instrument with twelve strings that players pluck while sitting on the floor.",
+      "levels": {
+        "starter": "Kids in Pyongyang learn the kayagum. It has twelve strings!",
+        "early": "Children in Pyongyang learn to play the kayagum. It is a long wooden instrument with twelve strings!",
+        "growing": "Children in Pyongyang learn to play the kayagum, a long wooden instrument with twelve strings. Players sit on the floor and pluck the strings."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Pyongyang has a huge science center on an island in the river, and from above the building is shaped like an atom with electrons circling around it.",
+      "levels": {
+        "starter": "Pyongyang has a huge science center. From above, it looks like an atom!",
+        "early": "Pyongyang has a huge science center on an island. From above, it is shaped like an atom!",
+        "growing": "Pyongyang has a huge science center on an island in the river. Seen from above, the building is shaped like an atom with electrons circling around it."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Some of the subway trains rumbling under Pyongyang once carried passengers in Berlin, Germany, and were shipped all the way to Korea.",
+      "levels": {
+        "starter": "Some trains in Pyongyang came from Berlin! They took a long trip.",
+        "early": "Some subway trains in Pyongyang once ran in Berlin, Germany. They were shipped all the way to Korea!",
+        "growing": "Some of the subway trains rumbling under Pyongyang once carried passengers in Berlin, Germany. Later, they were shipped all the way to Korea."
+      }
+    }
   ]
 }

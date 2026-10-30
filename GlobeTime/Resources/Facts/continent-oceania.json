@@ -4,30 +4,230 @@
   "level": "continent",
   "parentId": null,
   "facts": [
-    { "topic": "geography", "text": "Oceania is made up of Australia, New Zealand, Papua New Guinea and thousands of smaller islands scattered across the Pacific Ocean. It is the smallest continent by land." },
-    { "topic": "geography", "text": "Australia is the only place on Earth that is both a country and a continent. It is almost as big as the United States, not counting Alaska and Hawaii." },
-    { "topic": "geography", "text": "The middle of Australia is a huge, dry, red desert that people call the Outback. It is so empty that most Australians live near the coast instead." },
-    { "topic": "landmarks", "text": "The Sydney Opera House in Australia has a roof shaped like giant white sails. It sits right on the harbor, and concerts, plays and ballets are performed inside." },
-    { "topic": "landmarks", "text": "Uluru is a giant red rock that rises out of the desert in the middle of Australia. It is more than 1,000 feet high, nearly six miles around, and sacred to the Aboriginal people who live nearby." },
-    { "topic": "landmarks", "text": "The Great Barrier Reef, off the coast of Australia, is the biggest coral reef in the world, about 1,400 miles long. It is so big that astronauts can see it from space." },
-    { "topic": "landmarks", "text": "On Easter Island, far out in the Pacific, nearly 900 giant stone heads called moai stand watch. The island's people carved them from volcanic rock hundreds of years ago." },
-    { "topic": "animals", "text": "Kangaroos live only in Australia and nearby islands. A big kangaroo can hop more than 25 feet in a single jump, and a baby kangaroo, called a joey, rides in its mother's pouch." },
-    { "topic": "animals", "text": "Koalas sleep for up to 20 hours a day. They live in eucalyptus trees in Australia and eat almost nothing but the leaves, which would make most other animals sick." },
-    { "topic": "animals", "text": "The platypus of Australia looks like a mix of different animals. It has a duck's bill, a beaver's tail and webbed feet, and even though it is a mammal, it lays eggs." },
-    { "topic": "animals", "text": "The kiwi is a fuzzy brown bird from New Zealand that cannot fly and comes out mostly at night. New Zealanders are so proud of it that they call themselves Kiwis." },
-    { "topic": "population", "text": "More than 40 million people live in Oceania, and more than half of them live in Australia. Many of the islands have only a few thousand people each." },
-    { "topic": "population", "text": "Even though Australia is huge, most Australians live in just a few big cities along the coast, like Sydney, Melbourne, Brisbane and Perth." },
-    { "topic": "language", "text": "English is the main language in Australia and New Zealand. In New Zealand, the Maori language is official too, and kia ora is the Maori way to say hello." },
-    { "topic": "language", "text": "Papua New Guinea has more languages than any other country in the world, more than 800 of them. Many are spoken by only a single village or valley." },
-    { "topic": "culture", "text": "Aboriginal Australians have lived in Australia for more than 50,000 years, making theirs one of the oldest living cultures on Earth. They tell ancient stories through songs, dances and dot paintings." },
-    { "topic": "culture", "text": "The Maori people of New Zealand perform a powerful dance called the haka, with stamping feet and loud chanting. A traditional Maori greeting is the hongi, pressing noses and foreheads together." },
-    { "topic": "food", "text": "Australians love meat pies, sausages cooked on the barbecue, and a salty spread called Vegemite that they put on toast. A sweet cake called a lamington is covered in chocolate and coconut." },
-    { "topic": "food", "text": "On many Pacific islands, families cook feasts in an earth oven, a pit filled with hot stones. Fish, pork, sweet potatoes and taro are wrapped in leaves and buried to cook for hours." },
-    { "topic": "religion", "text": "Christianity is the main religion across most of Oceania. On many Pacific islands, Sunday is a quiet day when families dress up for church and sing hymns together." },
-    { "topic": "history", "text": "Long ago, Polynesian sailors crossed thousands of miles of open ocean in double canoes, finding their way by the stars, the waves and the flight of birds. They settled islands from Hawaii to New Zealand." },
-    { "topic": "science", "text": "Oceania is in the Southern Hemisphere, so its seasons are flipped from the United States. Christmas comes in the middle of summer, and July is one of the coldest months." },
-    { "topic": "sports", "text": "Rugby is hugely popular in New Zealand and the Pacific islands, and the New Zealand team performs the haka before every game. Surfing began with the people of ancient Polynesia and Hawaii." },
-    { "topic": "fun", "text": "There are more kangaroos in Australia than there are people. Scientists think there may be nearly twice as many!" },
-    { "topic": "music", "text": "The didgeridoo is an Aboriginal Australian instrument made from a hollow tree trunk. It makes a deep, buzzing drone, and skilled players can keep the sound going without stopping to breathe." }
+    {
+      "topic": "geography",
+      "text": "Oceania is made up of Australia, New Zealand, Papua New Guinea and thousands of smaller islands scattered across the Pacific Ocean. It is the smallest continent by land.",
+      "levels": {
+        "starter": "Oceania has lots of islands. No continent has less land!",
+        "early": "Oceania has Australia, New Zealand, and thousands of islands. It is the smallest continent by land.",
+        "growing": "Oceania includes Australia, New Zealand, Papua New Guinea, and thousands of smaller islands. They are spread across the Pacific Ocean. It is the smallest continent by land."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Australia is the only place on Earth that is both a country and a continent. It is almost as big as the United States, not counting Alaska and Hawaii.",
+      "levels": {
+        "starter": "Australia is a country. It is a continent too!",
+        "early": "Australia is both a country and a continent. No other place on Earth is both!",
+        "growing": "Australia is the only place on Earth that is both a country and a continent. It is almost as big as the United States without Alaska and Hawaii."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The middle of Australia is a huge, dry, red desert that people call the Outback. It is so empty that most Australians live near the coast instead.",
+      "levels": {
+        "starter": "The Outback is a big red desert. It is very empty!",
+        "early": "The middle of Australia is a huge, dry, red desert. People call it the Outback. Most people live by the coast.",
+        "growing": "The middle of Australia is a huge, dry, red desert called the Outback. It is so empty that most Australians live near the coast instead."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Sydney Opera House in Australia has a roof shaped like giant white sails. It sits right on the harbor, and concerts, plays and ballets are performed inside.",
+      "levels": {
+        "starter": "The roof looks like big white sails. It is the Sydney Opera House!",
+        "early": "The Sydney Opera House roof looks like white sails. It sits right on the harbor!",
+        "growing": "The Sydney Opera House in Australia has a roof shaped like giant white sails. It sits on the harbor. Concerts, plays, and ballets happen inside."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Uluru is a giant red rock that rises out of the desert in the middle of Australia. It is more than 1,000 feet high, nearly six miles around, and sacred to the Aboriginal people who live nearby.",
+      "levels": {
+        "starter": "Uluru is a giant red rock. It is very tall!",
+        "early": "Uluru is a giant red rock in Australia's desert. It is more than 1,000 feet high!",
+        "growing": "Uluru is a giant red rock in the middle of Australia. It is more than 1,000 feet high and nearly six miles around. It is sacred to the Aboriginal people nearby."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Great Barrier Reef, off the coast of Australia, is the biggest coral reef in the world, about 1,400 miles long. It is so big that astronauts can see it from space.",
+      "levels": {
+        "starter": "The Great Barrier Reef is very big. Astronauts can see it from space!",
+        "early": "The Great Barrier Reef is the world's biggest coral reef. Astronauts can see it from space!",
+        "growing": "Off the coast of Australia lies the Great Barrier Reef, the world's biggest coral reef. It is about 1,400 miles long. It is so big that astronauts can see it from space!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "On Easter Island, far out in the Pacific, nearly 900 giant stone heads called moai stand watch. The island's people carved them from volcanic rock hundreds of years ago.",
+      "levels": {
+        "starter": "Easter Island has big stone heads. They are very old!",
+        "early": "Easter Island has nearly 900 giant stone heads. They are called moai. People carved them long ago.",
+        "growing": "On Easter Island, far out in the Pacific, nearly 900 giant stone heads stand watch. They are called moai. The island's people carved them from volcanic rock hundreds of years ago."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Kangaroos live only in Australia and nearby islands. A big kangaroo can hop more than 25 feet in a single jump, and a baby kangaroo, called a joey, rides in its mother's pouch.",
+      "levels": {
+        "starter": "A baby kangaroo rides in a pouch. Kangaroos hop far!",
+        "early": "Kangaroos live only in Australia and nearby islands. A big one can hop more than 25 feet! Babies ride in a pouch.",
+        "growing": "Kangaroos live only in Australia and nearby islands. A big kangaroo can hop more than 25 feet in one jump! A baby kangaroo, called a joey, rides in its mother's pouch."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Koalas sleep for up to 20 hours a day. They live in eucalyptus trees in Australia and eat almost nothing but the leaves, which would make most other animals sick.",
+      "levels": {
+        "starter": "Koalas can sleep most of the day. They eat leaves!",
+        "early": "Koalas can sleep up to 20 hours a day! They live in trees in Australia and eat the leaves.",
+        "growing": "Koalas sleep for up to 20 hours a day. They live in eucalyptus trees in Australia. They eat almost nothing but the leaves, which would make most other animals sick!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The platypus of Australia looks like a mix of different animals. It has a duck's bill, a beaver's tail and webbed feet, and even though it is a mammal, it lays eggs.",
+      "levels": {
+        "starter": "The platypus has a duck bill. It lays eggs!",
+        "early": "The platypus has a duck's bill and a beaver's tail. It is a mammal, but it lays eggs!",
+        "growing": "The platypus of Australia looks like a mix of different animals. It has a duck's bill, a beaver's tail, and webbed feet. It is a mammal, but it lays eggs!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The kiwi is a fuzzy brown bird from New Zealand that cannot fly and comes out mostly at night. New Zealanders are so proud of it that they call themselves Kiwis.",
+      "levels": {
+        "starter": "The kiwi is a fuzzy bird. It cannot fly! It lives in New Zealand.",
+        "early": "The kiwi is a fuzzy brown bird from New Zealand. It cannot fly. New Zealanders call themselves Kiwis!",
+        "growing": "The kiwi is a fuzzy brown bird from New Zealand. It cannot fly and comes out mostly at night. New Zealanders are so proud of it that they call themselves Kiwis!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 40 million people live in Oceania, and more than half of them live in Australia. Many of the islands have only a few thousand people each.",
+      "levels": {
+        "starter": "Lots of people live in Oceania. Most live in Australia!",
+        "early": "More than 40 million people live in Oceania. More than half live in Australia. Many islands have only a few thousand people.",
+        "growing": "More than 40 million people live in Oceania. More than half of them live in Australia. Many of the islands have only a few thousand people each."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Even though Australia is huge, most Australians live in just a few big cities along the coast, like Sydney, Melbourne, Brisbane and Perth.",
+      "levels": {
+        "starter": "Australia is very big. Most people live in a few cities!",
+        "early": "Australia is huge. Most Australians live in a few cities by the sea. Sydney and Perth are two!",
+        "growing": "Even though Australia is huge, most Australians live in just a few big cities. These cities are along the coast, like Sydney, Melbourne, Brisbane, and Perth."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is the main language in Australia and New Zealand. In New Zealand, the Maori language is official too, and kia ora is the Maori way to say hello.",
+      "levels": {
+        "starter": "People in New Zealand say kia ora. It means hello!",
+        "early": "English is the main language in Australia and New Zealand. Kia ora means hello in Maori!",
+        "growing": "English is the main language in Australia and New Zealand. In New Zealand, the Maori language is official too. Kia ora is the Maori way to say hello!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Papua New Guinea has more languages than any other country in the world, more than 800 of them. Many are spoken by only a single village or valley.",
+      "levels": {
+        "starter": "Papua New Guinea has lots of languages. No other country has more!",
+        "early": "Papua New Guinea has more than 800 languages! No other country in the world has more.",
+        "growing": "Papua New Guinea has more than 800 languages. That is more than any other country in the world! Many are spoken by only one village or valley."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Aboriginal Australians have lived in Australia for more than 50,000 years, making theirs one of the oldest living cultures on Earth. They tell ancient stories through songs, dances and dot paintings.",
+      "levels": {
+        "starter": "Aboriginal people have a very old culture. They tell stories in songs and dances.",
+        "early": "Aboriginal people have lived in Australia for over 50,000 years! They tell old stories through songs, dances, and paintings.",
+        "growing": "Aboriginal Australians have lived in Australia for more than 50,000 years. Theirs is one of the oldest living cultures on Earth. They tell ancient stories through songs, dances, and dot paintings."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Maori people of New Zealand perform a powerful dance called the haka, with stamping feet and loud chanting. A traditional Maori greeting is the hongi, pressing noses and foreheads together.",
+      "levels": {
+        "starter": "The haka is a Maori dance. People stamp and chant!",
+        "early": "The haka is a strong Maori dance. Dancers stamp their feet and chant loudly. One Maori greeting is pressing noses together!",
+        "growing": "The Maori people of New Zealand perform a powerful dance, the haka. It has stamping feet and loud chanting. In a greeting called the hongi, people press noses and foreheads together."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Australians love meat pies, sausages cooked on the barbecue, and a salty spread called Vegemite that they put on toast. A sweet cake called a lamington is covered in chocolate and coconut.",
+      "levels": {
+        "starter": "Australians love meat pies. They also love Vegemite on toast!",
+        "early": "Australians love meat pies and sausages on the barbecue. They also spread salty Vegemite on toast!",
+        "growing": "Australians love meat pies, barbecued sausages, and a salty spread called Vegemite on toast. A sweet cake called a lamington is covered in chocolate and coconut."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "On many Pacific islands, families cook feasts in an earth oven, a pit filled with hot stones. Fish, pork, sweet potatoes and taro are wrapped in leaves and buried to cook for hours.",
+      "levels": {
+        "starter": "Some island families cook in the ground. They use hot stones!",
+        "early": "On many Pacific islands, families cook in an earth oven. It is a pit with hot stones! Food is wrapped in leaves.",
+        "growing": "On many Pacific islands, families cook feasts in an earth oven. This is a pit filled with hot stones. Fish, pork, and taro are wrapped in leaves and buried for hours."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Christianity is the main religion across most of Oceania. On many Pacific islands, Sunday is a quiet day when families dress up for church and sing hymns together.",
+      "levels": {
+        "starter": "Many island families go to church. They sing on Sunday!",
+        "early": "Christianity is the main religion in most of Oceania. On many islands, families dress up for church on Sunday.",
+        "growing": "Christianity is the main religion across most of Oceania. On many Pacific islands, Sunday is a quiet day. Families dress up for church and sing hymns together."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, Polynesian sailors crossed thousands of miles of open ocean in double canoes, finding their way by the stars, the waves and the flight of birds. They settled islands from Hawaii to New Zealand.",
+      "levels": {
+        "starter": "Polynesian sailors went far in canoes. They found the way by the stars!",
+        "early": "Long ago, Polynesian sailors crossed the ocean in double canoes. They found their way by the stars, waves, and birds!",
+        "growing": "Long ago, Polynesian sailors crossed thousands of miles of open ocean in double canoes. They found their way by stars, waves, and birds. They settled islands from Hawaii to New Zealand."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Oceania is in the Southern Hemisphere, so its seasons are flipped from the United States. Christmas comes in the middle of summer, and July is one of the coldest months.",
+      "levels": {
+        "starter": "Oceania has Christmas in the summer! July is cold.",
+        "early": "Oceania's seasons are flipped from the United States. Christmas comes in summer, and July is cold!",
+        "growing": "Oceania is in the Southern Hemisphere, so its seasons are flipped from the United States. Christmas is in the middle of summer! July is one of the coldest months."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Rugby is hugely popular in New Zealand and the Pacific islands, and the New Zealand team performs the haka before every game. Surfing began with the people of ancient Polynesia and Hawaii.",
+      "levels": {
+        "starter": "Rugby is big in New Zealand. The team does the haka!",
+        "early": "Rugby is very popular in New Zealand. The team does the haka before every game!",
+        "growing": "Rugby is hugely popular in New Zealand and the Pacific islands. The New Zealand team performs the haka before every game. Surfing began with the people of ancient Polynesia and Hawaii."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "There are more kangaroos in Australia than there are people. Scientists think there may be nearly twice as many!",
+      "levels": {
+        "starter": "Australia has more kangaroos than people! That is a lot.",
+        "early": "There are more kangaroos in Australia than people. There may be nearly twice as many!",
+        "growing": "Australia has more kangaroos than people. Scientists think there may be nearly twice as many kangaroos as people!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The didgeridoo is an Aboriginal Australian instrument made from a hollow tree trunk. It makes a deep, buzzing drone, and skilled players can keep the sound going without stopping to breathe.",
+      "levels": {
+        "starter": "The didgeridoo is made from a tree. It makes a deep buzz!",
+        "early": "The didgeridoo is made from a hollow tree trunk. It makes a deep, buzzing sound! Aboriginal Australians play it.",
+        "growing": "The didgeridoo is an Aboriginal Australian instrument made from a hollow tree trunk. It makes a deep, buzzing drone. Skilled players can keep the sound going without stopping to breathe!"
+      }
+    }
   ]
 }

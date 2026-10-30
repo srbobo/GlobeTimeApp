@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-wi",
   "facts": [
-    { "topic": "geography", "text": "Downtown Madison sits on a skinny strip of land called an isthmus, squeezed between two big lakes, Lake Mendota and Lake Monona, so water sparkles on both sides." },
-    { "topic": "geography", "text": "Madison is surrounded by five lakes, and when they freeze in winter, people walk, skate, and even drive little ice fishing huts out onto the thick ice." },
-    { "topic": "population", "text": "About 270,000 people live in Madison, making it the second biggest city in Wisconsin after Milwaukee." },
-    { "topic": "language", "text": "The Ho-Chunk people, who have lived around Madison for thousands of years, call this land Teejop, which means Four Lakes." },
-    { "topic": "language", "text": "Madison is named after James Madison, the fourth president of the United States, and many downtown streets are named after men who signed the United States Constitution." },
-    { "topic": "history", "text": "When Madison was chosen as Wisconsin's capital in 1836, there was no town there at all, just a plan drawn on paper and a few cabins in the woods." },
-    { "topic": "history", "text": "Long before the city existed, Native Americans built hundreds of mounds of earth shaped like birds and animals around Madison's lakes, and some can still be seen in parks." },
-    { "topic": "landmarks", "text": "The Wisconsin State Capitol in the middle of Madison has a huge white dome, the only granite dome in the United States, topped by a golden statue named Wisconsin." },
-    { "topic": "landmarks", "text": "By law, no building near the Capitol in Madison is allowed to be taller than the base of its dome, so the dome can be seen from all over the city." },
-    { "topic": "landmarks", "text": "Monona Terrace is a curving white building on the lakeshore designed by the famous architect Frank Lloyd Wright, with a rooftop garden where you can look out over the water." },
-    { "topic": "food", "text": "Wisconsin is famous for cheese, and in Madison people love fried cheese curds, little squeaky chunks of cheese battered and fried until golden." },
-    { "topic": "food", "text": "Every Saturday in warm weather, the Dane County Farmers Market circles the Capitol Square, and it is one of the biggest farmers markets in the whole country." },
-    { "topic": "food", "text": "The University of Wisconsin in Madison makes its own ice cream at a place called Babcock Hall, using milk from the university's very own cows." },
-    { "topic": "culture", "text": "On sunny days students and families in Madison gather on the Memorial Union Terrace by Lake Mendota, sitting in bright green, yellow, and orange sunburst chairs." },
-    { "topic": "culture", "text": "Madison is a big bicycle city, with miles of bike paths looping around its lakes, and many people pedal to work and school even in the snow." },
-    { "topic": "religion", "text": "Madison has many churches, synagogues, mosques, and temples. One of them, the First Unitarian Meeting House, was designed by Frank Lloyd Wright with a roof shaped like the front of a ship." },
-    { "topic": "animals", "text": "Wisconsin's state animal is the badger, and the University of Wisconsin in Madison has a cheerful badger mascot named Bucky who wears a red and white striped sweater." },
-    { "topic": "sports", "text": "At Wisconsin Badgers football games in Madison, the whole stadium jumps up and down to a song called Jump Around between the third and fourth quarters, shaking the stands." },
-    { "topic": "music", "text": "In summer, thousands of people spread blankets on the Capitol lawn in Madison for free outdoor orchestra concerts called Concerts on the Square." },
-    { "topic": "science", "text": "Scientists at the University of Wisconsin in Madison figured out how to add vitamin D to milk, which helped children all over the world grow strong bones." },
-    { "topic": "science", "text": "Lake Mendota in Madison may be the most studied lake on Earth. Scientists have been measuring its water and its ice for more than 100 years." },
-    { "topic": "government", "text": "Madison is where Wisconsin's governor and lawmakers work, inside the Capitol building that sits right in the center of the city, with streets spreading out from it in all directions." },
-    { "topic": "people", "text": "John Muir, the famous nature lover who helped create national parks, went to college in Madison, and a tree-filled spot at the university is named for him." },
-    { "topic": "holidays", "text": "On the Fourth of July, Madison sets off fireworks over Lake Monona, and families watch from the shore, from boats, and from the rooftop of Monona Terrace." },
-    { "topic": "fun", "text": "Madison has a nickname, Mad City, and its people are sometimes called cheeseheads because Wisconsin makes so much cheese that fans even wear foam cheese hats!" }
+    {
+      "topic": "geography",
+      "text": "Downtown Madison sits on a skinny strip of land called an isthmus, squeezed between two big lakes, Lake Mendota and Lake Monona, so water sparkles on both sides.",
+      "levels": {
+        "starter": "Madison sits between two big lakes! Water is on both sides.",
+        "early": "Downtown Madison sits on a skinny strip of land. It is squeezed between two big lakes! Water sparkles on both sides.",
+        "growing": "Downtown Madison sits on an isthmus, a skinny strip of land between two big lakes. The lakes are Lake Mendota and Lake Monona. Water sparkles on both sides!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Madison is surrounded by five lakes, and when they freeze in winter, people walk, skate, and even drive little ice fishing huts out onto the thick ice.",
+      "levels": {
+        "starter": "Madison has five lakes. In winter, people walk on the ice!",
+        "early": "Five lakes surround Madison. In winter they freeze! People walk, skate, and drive fishing huts onto the ice.",
+        "growing": "Madison is surrounded by five lakes. When they freeze in winter, people walk and skate on the thick ice. They even drive little ice fishing huts out onto it!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 270,000 people live in Madison, making it the second biggest city in Wisconsin after Milwaukee.",
+      "levels": {
+        "starter": "Lots of people live in Madison. It is a big city in Wisconsin!",
+        "early": "About 270,000 people live in Madison. It is the second biggest city in Wisconsin!",
+        "growing": "About 270,000 people live in Madison. Only Milwaukee is bigger, so Madison is the second biggest city in Wisconsin."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The Ho-Chunk people, who have lived around Madison for thousands of years, call this land Teejop, which means Four Lakes.",
+      "levels": {
+        "starter": "The Ho-Chunk people live near Madison. They call it Teejop! Teejop means Four Lakes.",
+        "early": "The Ho-Chunk people call Madison's land Teejop. It means Four Lakes! They have lived there for thousands of years.",
+        "growing": "The Ho-Chunk people have lived around Madison for thousands of years. They call this land Teejop, which means Four Lakes."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Madison is named after James Madison, the fourth president of the United States, and many downtown streets are named after men who signed the United States Constitution.",
+      "levels": {
+        "starter": "Madison is named for a president! His name was James Madison.",
+        "early": "Madison is named after James Madison, the fourth president. Many streets are named after Constitution signers!",
+        "growing": "Madison is named after James Madison, the fourth president of the United States. Many downtown streets are named after men who signed the Constitution."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "When Madison was chosen as Wisconsin's capital in 1836, there was no town there at all, just a plan drawn on paper and a few cabins in the woods.",
+      "levels": {
+        "starter": "Madison was picked to be the capital. But there was no town yet!",
+        "early": "Madison was chosen as Wisconsin's capital in 1836. There was no town there at all! There was just a plan on paper.",
+        "growing": "When Madison was chosen as Wisconsin's capital in 1836, there was no town there. There was just a plan drawn on paper and a few cabins in the woods."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long before the city existed, Native Americans built hundreds of mounds of earth shaped like birds and animals around Madison's lakes, and some can still be seen in parks.",
+      "levels": {
+        "starter": "Native Americans built mounds shaped like animals. You can still see some!",
+        "early": "Long ago, Native Americans built earth mounds near Madison's lakes. They are shaped like birds and animals! Some are in parks.",
+        "growing": "Long before the city existed, Native Americans built hundreds of earth mounds around Madison's lakes. They are shaped like birds and animals, and some can still be seen in parks."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Wisconsin State Capitol in the middle of Madison has a huge white dome, the only granite dome in the United States, topped by a golden statue named Wisconsin.",
+      "levels": {
+        "starter": "Madison's Capitol has a huge white dome. A gold statue sits on top!",
+        "early": "The Wisconsin State Capitol has a huge white dome. It is America's only granite dome! A golden statue tops it.",
+        "growing": "The Wisconsin State Capitol in Madison has a huge white dome. It is the only granite dome in the United States! A golden statue named Wisconsin stands on top."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "By law, no building near the Capitol in Madison is allowed to be taller than the base of its dome, so the dome can be seen from all over the city.",
+      "levels": {
+        "starter": "Buildings near the Capitol must stay short. Then all can see the dome!",
+        "early": "A Madison law keeps buildings near the Capitol short. That way, the dome can be seen all over!",
+        "growing": "By law, buildings near Madison's Capitol cannot be taller than the base of its dome. That way, the dome can be seen from all over the city!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Monona Terrace is a curving white building on the lakeshore designed by the famous architect Frank Lloyd Wright, with a rooftop garden where you can look out over the water.",
+      "levels": {
+        "starter": "Monona Terrace is a curvy white building. It has a garden on the roof!",
+        "early": "Monona Terrace is a curving white building by the lake. Frank Lloyd Wright designed it! It has a rooftop garden.",
+        "growing": "Monona Terrace is a curving white building on the lakeshore. It was designed by the famous architect Frank Lloyd Wright. From its rooftop garden, you can look out over the water."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Wisconsin is famous for cheese, and in Madison people love fried cheese curds, little squeaky chunks of cheese battered and fried until golden.",
+      "levels": {
+        "starter": "Wisconsin is famous for cheese! In Madison, people love cheese curds.",
+        "early": "Wisconsin is famous for cheese. In Madison, people love fried cheese curds! They are little squeaky chunks of cheese.",
+        "growing": "Wisconsin is famous for cheese, and people in Madison love fried cheese curds. These little squeaky chunks of cheese are battered and fried until golden!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Every Saturday in warm weather, the Dane County Farmers Market circles the Capitol Square, and it is one of the biggest farmers markets in the whole country.",
+      "levels": {
+        "starter": "Madison has a big farmers market! It goes around the Capitol.",
+        "early": "On warm Saturdays, a farmers market circles the Capitol Square. It is one of the biggest in the country!",
+        "growing": "Every Saturday in warm weather, the Dane County Farmers Market circles the Capitol Square. It is one of the biggest farmers markets in the whole country!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The University of Wisconsin in Madison makes its own ice cream at a place called Babcock Hall, using milk from the university's very own cows.",
+      "levels": {
+        "starter": "The college in Madison makes ice cream! It uses milk from its own cows.",
+        "early": "The University of Wisconsin makes its own ice cream! It uses milk from the university's own cows.",
+        "growing": "The University of Wisconsin in Madison makes its own ice cream at Babcock Hall. It uses milk from the university's very own cows!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "On sunny days students and families in Madison gather on the Memorial Union Terrace by Lake Mendota, sitting in bright green, yellow, and orange sunburst chairs.",
+      "levels": {
+        "starter": "People in Madison sit by the lake. The chairs are bright colors!",
+        "early": "On sunny days, people in Madison gather by Lake Mendota. They sit in bright green, yellow, and orange chairs!",
+        "growing": "Students and families gather on the Memorial Union Terrace by Lake Mendota on sunny days. They sit in bright sunburst chairs of green, yellow, and orange."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Madison is a big bicycle city, with miles of bike paths looping around its lakes, and many people pedal to work and school even in the snow.",
+      "levels": {
+        "starter": "Lots of people ride bikes in Madison. Some ride even in snow!",
+        "early": "Madison is a big bike city. Bike paths loop around its lakes! Many people bike to work and school, even in snow.",
+        "growing": "Madison is a big bicycle city, with miles of bike paths looping around its lakes. Many people pedal to work and school, even in the snow!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Madison has many churches, synagogues, mosques, and temples. One of them, the First Unitarian Meeting House, was designed by Frank Lloyd Wright with a roof shaped like the front of a ship.",
+      "levels": {
+        "starter": "Madison has many places to pray. One roof looks like a ship!",
+        "early": "Madison has many churches, synagogues, mosques, and temples. Frank Lloyd Wright designed one. Its roof is like a ship!",
+        "growing": "Madison has many churches, synagogues, mosques, and temples. One, the First Unitarian Meeting House, was designed by Frank Lloyd Wright. Its roof is shaped like the front of a ship!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Wisconsin's state animal is the badger, and the University of Wisconsin in Madison has a cheerful badger mascot named Bucky who wears a red and white striped sweater.",
+      "levels": {
+        "starter": "Bucky the Badger cheers in Madison! He wears a striped sweater.",
+        "early": "Wisconsin's state animal is the badger. The college in Madison has a badger mascot named Bucky! He wears a striped sweater.",
+        "growing": "Wisconsin's state animal is the badger. The University of Wisconsin in Madison has a cheerful badger mascot named Bucky. He wears a red and white striped sweater!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "At Wisconsin Badgers football games in Madison, the whole stadium jumps up and down to a song called Jump Around between the third and fourth quarters, shaking the stands.",
+      "levels": {
+        "starter": "Madison fans jump at games! The stands shake.",
+        "early": "At Madison football games, the whole stadium jumps! They jump to a song called Jump Around. The stands shake!",
+        "growing": "At Badgers football games in Madison, the whole stadium jumps up and down. It happens between the third and fourth quarters. The song is Jump Around, and the stands shake!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "In summer, thousands of people spread blankets on the Capitol lawn in Madison for free outdoor orchestra concerts called Concerts on the Square.",
+      "levels": {
+        "starter": "In summer, Madison has free concerts! People sit on the grass.",
+        "early": "In summer, crowds spread blankets on the Capitol lawn. They hear free outdoor orchestra concerts! They are called Concerts on the Square.",
+        "growing": "In summer, thousands of people spread blankets on the Capitol lawn in Madison. They come for free outdoor orchestra concerts called Concerts on the Square!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Scientists at the University of Wisconsin in Madison figured out how to add vitamin D to milk, which helped children all over the world grow strong bones.",
+      "levels": {
+        "starter": "Madison scientists put vitamin D in milk! It helps kids grow strong bones.",
+        "early": "Scientists in Madison learned to add vitamin D to milk. It helped children everywhere grow strong bones!",
+        "growing": "Scientists at the University of Wisconsin figured out how to add vitamin D to milk. This helped children all over the world grow strong bones!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Lake Mendota in Madison may be the most studied lake on Earth. Scientists have been measuring its water and its ice for more than 100 years.",
+      "levels": {
+        "starter": "Lake Mendota is in Madison. People have studied it a long time!",
+        "early": "Lake Mendota may be the most studied lake on Earth! Scientists have measured it for over 100 years.",
+        "growing": "Lake Mendota in Madison may be the most studied lake on Earth. Scientists have been measuring its water and ice for more than 100 years!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Madison is where Wisconsin's governor and lawmakers work, inside the Capitol building that sits right in the center of the city, with streets spreading out from it in all directions.",
+      "levels": {
+        "starter": "Wisconsin's leaders work in Madison. The Capitol is in the middle!",
+        "early": "Wisconsin's governor and lawmakers work in Madison. The Capitol sits right in the center of the city! Streets spread out from it.",
+        "growing": "Wisconsin's governor and lawmakers work in Madison, inside the Capitol building. It sits in the center of the city, with streets spreading out in all directions."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "John Muir, the famous nature lover who helped create national parks, went to college in Madison, and a tree-filled spot at the university is named for him.",
+      "levels": {
+        "starter": "John Muir loved nature. He went to college in Madison!",
+        "early": "John Muir loved nature and helped create national parks. He went to college in Madison!",
+        "growing": "John Muir was a famous nature lover who helped create national parks. He went to college in Madison. A tree-filled spot at the university is named for him."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On the Fourth of July, Madison sets off fireworks over Lake Monona, and families watch from the shore, from boats, and from the rooftop of Monona Terrace.",
+      "levels": {
+        "starter": "Madison has fireworks over a lake! Families watch from boats.",
+        "early": "Madison sets off fireworks over Lake Monona on July Fourth. Families watch from the shore and from boats!",
+        "growing": "On the Fourth of July, Madison sets off fireworks over Lake Monona. Families watch from the shore, from boats, and from the rooftop of Monona Terrace!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Madison has a nickname, Mad City, and its people are sometimes called cheeseheads because Wisconsin makes so much cheese that fans even wear foam cheese hats!",
+      "levels": {
+        "starter": "Madison is called Mad City! Some fans wear cheese hats.",
+        "early": "Madison's nickname is Mad City. People there are sometimes called cheeseheads. Some fans even wear foam cheese hats!",
+        "growing": "Madison has a nickname, Mad City. Its people are sometimes called cheeseheads, because Wisconsin makes so much cheese. Fans even wear foam cheese hats!"
+      }
+    }
   ]
 }

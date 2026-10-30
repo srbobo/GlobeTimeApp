@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-rwa",
   "facts": [
-    { "topic": "geography", "text": "Kigali is the capital of Rwanda, a country nicknamed the land of a thousand hills. The city spreads over many green hills and the valleys between them, so every road seems to go up or down." },
-    { "topic": "geography", "text": "Kigali sits right in the center of Rwanda, about 5,000 feet (1,500 meters) above sea level. Even though it is close to the equator, the high ground keeps the weather pleasantly mild all year." },
-    { "topic": "population", "text": "More than 1 million people live in Kigali. It is Rwanda's biggest city by far, and it has grown very quickly, with new buildings rising on the hilltops." },
-    { "topic": "history", "text": "Kigali was founded in 1907, when a German explorer and official named Richard Kandt built a house on a hill here. His brick house is now a museum." },
-    { "topic": "history", "text": "Kigali became the capital of Rwanda in 1962, when the country became independent. Before that, it was a small town, and the kings of Rwanda had lived elsewhere." },
-    { "topic": "landmarks", "text": "The Kigali Convention Centre has a huge round dome shaped like the woven top of a traditional Rwandan king's house. At night it glows in changing rainbow colors." },
-    { "topic": "landmarks", "text": "Kimironko Market is Kigali's biggest market, a maze of stalls piled with pineapples, avocados, beans, and bright fabrics that tailors sew into clothes while you wait." },
-    { "topic": "landmarks", "text": "Downtown Kigali has a car-free street where people stroll, sit at cafe tables, and listen to music, with views across the valleys to the hills on the other side." },
-    { "topic": "culture", "text": "On the last Saturday of every month, Kigali stops for Umuganda. Shops close, traffic halts, and neighbors come together to sweep streets, trim hedges, and plant trees." },
-    { "topic": "culture", "text": "Kigali is one of the cleanest cities in Africa. Plastic bags are not allowed in Rwanda, and the streets are swept every day, so you will rarely see litter." },
-    { "topic": "culture", "text": "Rwandans weave agaseke, cone-shaped baskets with pointed lids, in black, red, and natural colors. In Kigali they are given as gifts and sold in markets and galleries." },
-    { "topic": "food", "text": "Kigali's favorite evening food is brochettes, skewers of grilled goat or beef served with grilled plantains or fries. Friends gather at outdoor grills to share them." },
-    { "topic": "food", "text": "Rwandans love milk so much that Kigali has milk bars! People stop in to drink big mugs of fresh warm milk or thick, sour fermented milk called ikivuguto." },
-    { "topic": "food", "text": "Rwanda grows some of the best coffee in the world on its hillsides, and Kigali is full of cozy cafes where the beans are roasted and brewed fresh." },
-    { "topic": "language", "text": "Almost everyone in Kigali speaks Kinyarwanda. Many people also speak English, French, or Swahili. To say hello, you say muraho, and thank you is murakoze." },
-    { "topic": "religion", "text": "Most people in Kigali are Christian, and on Sunday mornings the churches overflow with singing, clapping, and dancing choirs in matching outfits." },
-    { "topic": "religion", "text": "The Nyamirambo neighborhood of Kigali is home to many of the city's Muslims. Its Grand Mosque has a tall minaret, and the streets are lined with colorful shops and murals." },
-    { "topic": "animals", "text": "Grey crowned cranes, with golden feathers on their heads, live safely at a wetland sanctuary right inside Kigali. Many were rescued from people who had kept them as pets." },
-    { "topic": "animals", "text": "Visitors who want to see Rwanda's famous mountain gorillas begin their trip in Kigali, then drive about three hours north to the misty volcanoes where the gorillas live." },
-    { "topic": "sports", "text": "Cycling is huge in Kigali. Every year the Tour du Rwanda bike race ends here, and crowds line the steep streets to cheer the riders up the hills." },
-    { "topic": "sports", "text": "Twice a month, Kigali holds Car Free Day. Main roads close to traffic, and thousands of people jog, bike, and do group exercises in the streets." },
-    { "topic": "music", "text": "Intore dancers are Rwanda's famous performers. In Kigali they leap high in the air wearing long grass headdresses that swish like a lion's mane, while drummers pound the ingoma drums." },
-    { "topic": "science", "text": "In 2016, leaders from around the world met in Kigali and agreed to cut back on certain gases used in refrigerators and air conditioners that warm the planet. The agreement is named after the city." },
-    { "topic": "holidays", "text": "Umuganura, Rwanda's harvest festival, is celebrated in Kigali on the first Friday of August. It is a time to give thanks for the year's food with music, dancing, and sharing." },
-    { "topic": "government", "text": "Rwanda's parliament meets in Kigali, and it became famous as the first parliament in the world where women held more than half of the seats." }
+    {
+      "topic": "geography",
+      "text": "Kigali is the capital of Rwanda, a country nicknamed the land of a thousand hills. The city spreads over many green hills and the valleys between them, so every road seems to go up or down.",
+      "levels": {
+        "starter": "Kigali is on lots of green hills! Roads go up and down.",
+        "early": "Kigali is the capital of Rwanda. Rwanda is called the land of a thousand hills! Kigali spreads over many green hills.",
+        "growing": "Kigali is the capital of Rwanda, nicknamed the land of a thousand hills. The city spreads over many green hills and valleys. Every road seems to go up or down!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Kigali sits right in the center of Rwanda, about 5,000 feet (1,500 meters) above sea level. Even though it is close to the equator, the high ground keeps the weather pleasantly mild all year.",
+      "levels": {
+        "starter": "Kigali is high up. It stays mild all year!",
+        "early": "Kigali sits high up in the middle of Rwanda. It is near the equator but stays mild!",
+        "growing": "Kigali sits right in the center of Rwanda, about 5,000 feet above sea level. It is near the equator, yet the high ground keeps it mild all year."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 1 million people live in Kigali. It is Rwanda's biggest city by far, and it has grown very quickly, with new buildings rising on the hilltops.",
+      "levels": {
+        "starter": "Kigali is Rwanda's biggest city! It has grown very fast.",
+        "early": "More than 1 million people live in Kigali. It is by far Rwanda's biggest city!",
+        "growing": "More than 1 million people live in Kigali, by far the biggest city in Rwanda. It has grown very quickly, with new buildings rising on the hilltops."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Kigali was founded in 1907, when a German explorer and official named Richard Kandt built a house on a hill here. His brick house is now a museum.",
+      "levels": {
+        "starter": "Kigali started with one brick house! It is a museum now.",
+        "early": "Kigali was founded in 1907. Richard Kandt built a brick house on a hill there. It is now a museum!",
+        "growing": "Kigali was founded in 1907, when Richard Kandt built a house on a hill there. He was a German explorer and official. His brick house is now a museum!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Kigali became the capital of Rwanda in 1962, when the country became independent. Before that, it was a small town, and the kings of Rwanda had lived elsewhere.",
+      "levels": {
+        "starter": "Kigali became the capital of Rwanda! Before, it was a small town.",
+        "early": "Kigali became Rwanda's capital in 1962. That was when Rwanda became independent! Before that, it was a small town.",
+        "growing": "In 1962, Rwanda became independent, and Kigali became its capital. Before that, it was a small town. The kings of Rwanda had lived somewhere else."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Kigali Convention Centre has a huge round dome shaped like the woven top of a traditional Rwandan king's house. At night it glows in changing rainbow colors.",
+      "levels": {
+        "starter": "Kigali has a huge round dome! At night it glows rainbow colors.",
+        "early": "The Kigali Convention Centre has a huge round dome. At night, it glows in rainbow colors!",
+        "growing": "The Kigali Convention Centre has a huge round dome. It is shaped like the woven top of a traditional Rwandan king's house. At night, it glows in changing rainbow colors!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Kimironko Market is Kigali's biggest market, a maze of stalls piled with pineapples, avocados, beans, and bright fabrics that tailors sew into clothes while you wait.",
+      "levels": {
+        "starter": "Kimironko is Kigali's biggest market! It has pineapples and bright cloth.",
+        "early": "Kimironko Market is Kigali's biggest market. Tailors there can sew clothes while you wait!",
+        "growing": "Kimironko Market is the biggest market in Kigali. It is a maze of stalls piled with pineapples, avocados, beans, and bright fabrics. Tailors sew the fabric into clothes while you wait!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Downtown Kigali has a car-free street where people stroll, sit at cafe tables, and listen to music, with views across the valleys to the hills on the other side.",
+      "levels": {
+        "starter": "One street in Kigali has no cars! People stroll and hear music there.",
+        "early": "Downtown Kigali has a street with no cars. People stroll, sit at cafes, and listen to music!",
+        "growing": "Downtown Kigali has a car-free street. People stroll, sit at cafe tables, and listen to music. They can see across the valleys to the hills on the other side."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "On the last Saturday of every month, Kigali stops for Umuganda. Shops close, traffic halts, and neighbors come together to sweep streets, trim hedges, and plant trees.",
+      "levels": {
+        "starter": "Once a month, Kigali stops for Umuganda! Neighbors plant trees.",
+        "early": "Once a month, Kigali stops for Umuganda. Shops close and traffic halts. Neighbors sweep streets and plant trees together!",
+        "growing": "On the last Saturday of every month, Kigali stops for Umuganda. Shops close and traffic halts. Then neighbors work together to sweep streets, trim hedges, and plant trees!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Kigali is one of the cleanest cities in Africa. Plastic bags are not allowed in Rwanda, and the streets are swept every day, so you will rarely see litter.",
+      "levels": {
+        "starter": "Kigali is very clean! Plastic bags are not allowed.",
+        "early": "Kigali is one of the cleanest cities in Africa. Rwanda does not allow plastic bags!",
+        "growing": "Kigali is one of the cleanest cities in Africa. Plastic bags are not allowed in Rwanda, and the streets are swept every day. You will rarely see litter!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Rwandans weave agaseke, cone-shaped baskets with pointed lids, in black, red, and natural colors. In Kigali they are given as gifts and sold in markets and galleries.",
+      "levels": {
+        "starter": "Rwandans weave pointy baskets! People give them as gifts.",
+        "early": "Rwandans weave agaseke, baskets shaped like cones with pointed lids. In Kigali, they are given as gifts!",
+        "growing": "Rwandans weave agaseke, cone-shaped baskets with pointed lids, in black, red, and natural colors. In Kigali, people give them as gifts and sell them in markets and galleries."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Kigali's favorite evening food is brochettes, skewers of grilled goat or beef served with grilled plantains or fries. Friends gather at outdoor grills to share them.",
+      "levels": {
+        "starter": "In Kigali, people love meat on sticks! Friends share them at night.",
+        "early": "Kigali's favorite evening food is brochettes. These are sticks of grilled goat or beef!",
+        "growing": "Kigali's favorite evening food is brochettes, skewers of grilled goat or beef. They come with grilled plantains or fries. Friends gather at outdoor grills to share them!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Rwandans love milk so much that Kigali has milk bars! People stop in to drink big mugs of fresh warm milk or thick, sour fermented milk called ikivuguto.",
+      "levels": {
+        "starter": "Kigali has milk bars! People drink big mugs of milk.",
+        "early": "Rwandans love milk so much that Kigali has milk bars! People drink big mugs of warm milk there.",
+        "growing": "Rwandans love milk so much that Kigali has milk bars! People stop in for big mugs of fresh warm milk. Some drink thick, sour fermented milk called ikivuguto."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Rwanda grows some of the best coffee in the world on its hillsides, and Kigali is full of cozy cafes where the beans are roasted and brewed fresh.",
+      "levels": {
+        "starter": "Rwanda grows very good coffee! Kigali has lots of cafes.",
+        "early": "Rwanda grows some of the best coffee in the world! Kigali has many cozy cafes.",
+        "growing": "Rwanda grows some of the world's best coffee on its hillsides. Kigali is full of cozy cafes, where the beans are roasted and brewed fresh."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Almost everyone in Kigali speaks Kinyarwanda. Many people also speak English, French, or Swahili. To say hello, you say muraho, and thank you is murakoze.",
+      "levels": {
+        "starter": "In Kigali, hello is muraho! Thank you is murakoze.",
+        "early": "Almost everyone in Kigali speaks Kinyarwanda. Hello is muraho, and thank you is murakoze!",
+        "growing": "Almost everyone in Kigali speaks Kinyarwanda, and many also speak English, French, or Swahili. To say hello, you say muraho. Thank you is murakoze!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Kigali are Christian, and on Sunday mornings the churches overflow with singing, clapping, and dancing choirs in matching outfits.",
+      "levels": {
+        "starter": "Most people in Kigali are Christian. Sunday churches are full of song!",
+        "early": "Most people in Kigali are Christian. On Sundays, churches are full of singing and dancing choirs!",
+        "growing": "Most people in Kigali are Christian. On Sunday mornings, the churches overflow with singing and clapping. Choirs dance in matching outfits!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "The Nyamirambo neighborhood of Kigali is home to many of the city's Muslims. Its Grand Mosque has a tall minaret, and the streets are lined with colorful shops and murals.",
+      "levels": {
+        "starter": "Many Muslims live in Nyamirambo! Its mosque has a tall tower.",
+        "early": "Many of Kigali's Muslims live in Nyamirambo. Its Grand Mosque has a tall minaret!",
+        "growing": "The Nyamirambo neighborhood is home to many of Kigali's Muslims. Its Grand Mosque has a tall minaret. Colorful shops and murals line the streets!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Grey crowned cranes, with golden feathers on their heads, live safely at a wetland sanctuary right inside Kigali. Many were rescued from people who had kept them as pets.",
+      "levels": {
+        "starter": "Cranes with gold feathers live in Kigali! They are safe there.",
+        "early": "Grey crowned cranes live safely at a wetland in Kigali. Many were rescued from being kept as pets!",
+        "growing": "Grey crowned cranes have golden feathers on their heads. They live safely at a wetland sanctuary right inside Kigali. Many were rescued from people who kept them as pets."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Visitors who want to see Rwanda's famous mountain gorillas begin their trip in Kigali, then drive about three hours north to the misty volcanoes where the gorillas live.",
+      "levels": {
+        "starter": "Gorilla trips start in Kigali! The apes live on misty volcanoes.",
+        "early": "Trips to see Rwanda's mountain gorillas start in Kigali. Then visitors drive about three hours north!",
+        "growing": "Visitors who want to see Rwanda's famous mountain gorillas begin their trip in Kigali. Then they drive about three hours north to the misty volcanoes where the gorillas live."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Cycling is huge in Kigali. Every year the Tour du Rwanda bike race ends here, and crowds line the steep streets to cheer the riders up the hills.",
+      "levels": {
+        "starter": "People in Kigali love bike races! Crowds cheer on the steep streets.",
+        "early": "Cycling is huge in Kigali. Every year, the Tour du Rwanda bike race ends there!",
+        "growing": "Cycling is huge in Kigali, where the Tour du Rwanda bike race ends every year. Crowds line the steep streets to cheer the riders up the hills!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Twice a month, Kigali holds Car Free Day. Main roads close to traffic, and thousands of people jog, bike, and do group exercises in the streets.",
+      "levels": {
+        "starter": "Kigali has Car Free Days! People jog and bike in the streets.",
+        "early": "Twice a month, Kigali holds Car Free Day. Main roads close, and people jog and bike!",
+        "growing": "Kigali holds Car Free Day twice a month. Main roads close to traffic. Thousands of people jog, bike, and do group exercises in the streets!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Intore dancers are Rwanda's famous performers. In Kigali they leap high in the air wearing long grass headdresses that swish like a lion's mane, while drummers pound the ingoma drums.",
+      "levels": {
+        "starter": "Intore dancers leap high! Their grass headdresses swish like lion manes.",
+        "early": "Intore dancers are Rwanda's famous performers. In Kigali, they leap high while drummers pound drums!",
+        "growing": "Intore dancers are Rwanda's famous performers. In Kigali, they leap high in the air. Their long grass headdresses swish like a lion's mane, while drummers pound the ingoma drums!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "In 2016, leaders from around the world met in Kigali and agreed to cut back on certain gases used in refrigerators and air conditioners that warm the planet. The agreement is named after the city.",
+      "levels": {
+        "starter": "World leaders met in Kigali! They agreed to help the planet.",
+        "early": "In 2016, world leaders met in Kigali. They agreed to cut certain gases that warm the planet!",
+        "growing": "In 2016, leaders from around the world met in Kigali. They agreed to cut back on certain planet-warming gases used in fridges and air conditioners. The deal is named after the city!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Umuganura, Rwanda's harvest festival, is celebrated in Kigali on the first Friday of August. It is a time to give thanks for the year's food with music, dancing, and sharing.",
+      "levels": {
+        "starter": "Umuganura is a harvest party! People give thanks for food.",
+        "early": "Umuganura is Rwanda's harvest festival. In Kigali, people give thanks with music and dancing!",
+        "growing": "On the first Friday of August, Kigali celebrates Umuganura, Rwanda's harvest festival. People give thanks for the year's food with music, dancing, and sharing."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Rwanda's parliament meets in Kigali, and it became famous as the first parliament in the world where women held more than half of the seats.",
+      "levels": {
+        "starter": "Rwanda's parliament meets in Kigali. It was first to be mostly women!",
+        "early": "Rwanda's parliament meets in Kigali. It became the world's first parliament with mostly women!",
+        "growing": "Rwanda's parliament meets in Kigali. It became famous as the world's first parliament with women in over half the seats!"
+      }
+    }
   ]
 }

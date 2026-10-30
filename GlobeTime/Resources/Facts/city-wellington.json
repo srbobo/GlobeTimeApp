@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-nzl",
   "facts": [
-    { "topic": "government", "text": "Wellington is the capital of New Zealand, and its parliament meets in a round building that everyone calls the Beehive because of its shape." },
-    { "topic": "geography", "text": "Wellington sits at the very bottom tip of New Zealand's North Island, wrapped around a deep blue harbor and climbing up steep green hills." },
-    { "topic": "geography", "text": "Wellington is the southernmost capital city in the world, closer to Antarctica than any other country's capital." },
-    { "topic": "geography", "text": "Cook Strait separates New Zealand's two main islands, and ferries from Wellington cross it in about three hours over some of the roughest water anywhere." },
-    { "topic": "science", "text": "Wind gets squeezed through Cook Strait between the islands, so Wellington is one of the windiest cities on Earth, and locals joke that you can lean into the wind without falling." },
-    { "topic": "landmarks", "text": "A bright red cable car has carried people from Wellington's main shopping street up the hill to the botanic garden since 1902, with a view of the whole harbor at the top." },
-    { "topic": "landmarks", "text": "Te Papa, New Zealand's national museum on Wellington's waterfront, is free to visit, and inside is a colossal squid about 14 feet long, the only one on display in the world." },
-    { "topic": "landmarks", "text": "Wellington's Old Government Buildings look like they are made of stone, but they are really one of the biggest wooden buildings in the world, built from kauri timber in 1876." },
-    { "topic": "culture", "text": "Wellington is sometimes called Wellywood, because the Lord of the Rings and Hobbit movies were made there, and a workshop in the city built the costumes and creatures." },
-    { "topic": "culture", "text": "Wellington is said to have more cafes per person than New York City, and the flat white, a creamy coffee drink, is a local favorite." },
-    { "topic": "language", "text": "People in Wellington speak English, and Maori, the language of New Zealand's first people, is official too. You will hear kia ora, which means hello, all over the city." },
-    { "topic": "language", "text": "The Maori name for Wellington is Te Whanganui-a-Tara, which means the great harbor of Tara, named for a chief who explored it long ago." },
-    { "topic": "food", "text": "Fish and chips is a Wellington favorite, eaten right out of the paper on the waterfront while seagulls watch hopefully." },
-    { "topic": "food", "text": "Hokey pokey ice cream, vanilla with crunchy bits of honeycomb toffee, is a New Zealand treat you can find in every Wellington ice cream shop." },
-    { "topic": "population", "text": "About 215,000 people live in Wellington, and about half a million in the whole region, so it is much smaller than Auckland, New Zealand's biggest city." },
-    { "topic": "religion", "text": "Many people in Wellington are Christian, and Old Saint Paul's, a church built of wood in 1866, has a ceiling that looks like the inside of an upside-down ship." },
-    { "topic": "history", "text": "Wellington became the capital in 1865, taking over from Auckland, because it sits in the middle of the country where people from both islands could reach it." },
-    { "topic": "history", "text": "The city is named after the Duke of Wellington, a British general famous for winning the Battle of Waterloo, who never actually visited New Zealand." },
-    { "topic": "animals", "text": "Zealandia is a huge fenced valley in the middle of Wellington where rare native birds like the kiwi and the kaka parrot live safely, and some fly out to visit backyards." },
-    { "topic": "animals", "text": "Tuatara, spiky reptiles that look like little dragons and whose relatives lived with the dinosaurs, live in Wellington's Zealandia sanctuary and can live more than 100 years." },
-    { "topic": "animals", "text": "Little blue penguins, the smallest penguins in the world at about 13 inches tall, nest along Wellington's shoreline, and road signs warn drivers to watch for them." },
-    { "topic": "sports", "text": "Rugby is the favorite sport in Wellington, and the city's big round stadium is nicknamed the Cake Tin because of its shape." },
-    { "topic": "people", "text": "Katherine Mansfield, one of New Zealand's most famous writers, was born in Wellington in 1888, and the house where she grew up is now a museum." },
-    { "topic": "holidays", "text": "Each winter, Wellington celebrates Matariki, the Maori New Year, when a cluster of stars rises before dawn and people gather for food, stories, and lights on the waterfront." },
-    { "topic": "fun", "text": "Many houses in Wellington cling to hills so steep that families have their own tiny private cable cars to carry groceries from the street up to the front door." }
+    {
+      "topic": "government",
+      "text": "Wellington is the capital of New Zealand, and its parliament meets in a round building that everyone calls the Beehive because of its shape.",
+      "levels": {
+        "starter": "Wellington is the capital of New Zealand! Leaders meet in the Beehive.",
+        "early": "Wellington is the capital of New Zealand. The parliament meets in a round building called the Beehive!",
+        "growing": "Wellington is the capital of New Zealand. Its parliament meets in a round building. Everyone calls it the Beehive because of its shape!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Wellington sits at the very bottom tip of New Zealand's North Island, wrapped around a deep blue harbor and climbing up steep green hills.",
+      "levels": {
+        "starter": "Wellington is by a deep blue harbor! Steep green hills rise up.",
+        "early": "Wellington sits at the bottom tip of the North Island. It wraps around a deep blue harbor!",
+        "growing": "Wellington sits at the very bottom tip of New Zealand's North Island. It wraps around a deep blue harbor and climbs up steep green hills."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Wellington is the southernmost capital city in the world, closer to Antarctica than any other country's capital.",
+      "levels": {
+        "starter": "Wellington is very far south. No capital city is farther south!",
+        "early": "Wellington is the southernmost capital city in the world! It is closer to Antarctica than any other capital.",
+        "growing": "Wellington is the southernmost capital city in the world. It is closer to Antarctica than any other country's capital!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Cook Strait separates New Zealand's two main islands, and ferries from Wellington cross it in about three hours over some of the roughest water anywhere.",
+      "levels": {
+        "starter": "Ferries from Wellington cross the sea! The water is very rough.",
+        "early": "Cook Strait lies between New Zealand's two main islands. Ferries from Wellington cross its very rough water!",
+        "growing": "Cook Strait separates New Zealand's two main islands. Ferries from Wellington cross it in about three hours. Its water is some of the roughest anywhere!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Wind gets squeezed through Cook Strait between the islands, so Wellington is one of the windiest cities on Earth, and locals joke that you can lean into the wind without falling.",
+      "levels": {
+        "starter": "Wellington is very windy! Locals joke you can lean on it.",
+        "early": "Wellington is one of the windiest cities on Earth! People joke that you can lean on the wind.",
+        "growing": "Wind gets squeezed between the islands through Cook Strait. So Wellington is one of the windiest cities on Earth! Locals joke that you can lean into the wind without falling."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A bright red cable car has carried people from Wellington's main shopping street up the hill to the botanic garden since 1902, with a view of the whole harbor at the top.",
+      "levels": {
+        "starter": "A red cable car climbs a hill! You can see the harbor.",
+        "early": "A bright red cable car climbs a hill in Wellington. At the top, you can see the whole harbor!",
+        "growing": "Since 1902, a red cable car has carried people up a hill in Wellington. It goes to the botanic garden. At the top, you can see the whole harbor!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Te Papa, New Zealand's national museum on Wellington's waterfront, is free to visit, and inside is a colossal squid about 14 feet long, the only one on display in the world.",
+      "levels": {
+        "starter": "Te Papa has a giant squid! It is free to visit.",
+        "early": "Te Papa is in Wellington. It has a colossal squid about 14 feet long! No other place shows one.",
+        "growing": "Te Papa, New Zealand's national museum on Wellington's waterfront, is free to visit. Inside is a colossal squid about 14 feet long. It is the only one on display in the world!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Wellington's Old Government Buildings look like they are made of stone, but they are really one of the biggest wooden buildings in the world, built from kauri timber in 1876.",
+      "levels": {
+        "starter": "An old Wellington building looks like stone. But it is made of wood!",
+        "early": "Wellington's Old Government Buildings look like stone. They are really wood! They are one of the world's biggest wooden buildings.",
+        "growing": "Wellington's Old Government Buildings look like they are made of stone. But they are really one of the biggest wooden buildings in the world! They were built from kauri timber in 1876."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Wellington is sometimes called Wellywood, because the Lord of the Rings and Hobbit movies were made there, and a workshop in the city built the costumes and creatures.",
+      "levels": {
+        "starter": "The Hobbit movies were made in Wellington! Some call it Wellywood.",
+        "early": "Wellington is sometimes called Wellywood! The Lord of the Rings movies were made there. A city workshop built the costumes.",
+        "growing": "Wellington is sometimes called Wellywood. The Lord of the Rings and Hobbit movies were made there. A workshop in the city built the costumes and creatures!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Wellington is said to have more cafes per person than New York City, and the flat white, a creamy coffee drink, is a local favorite.",
+      "levels": {
+        "starter": "Wellington has so many cafes! People love creamy coffee there.",
+        "early": "Wellington may have more cafes per person than New York! The flat white, a creamy coffee, is a favorite.",
+        "growing": "Wellington is said to have more cafes per person than New York City. The flat white, a creamy coffee drink, is a local favorite!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Wellington speak English, and Maori, the language of New Zealand's first people, is official too. You will hear kia ora, which means hello, all over the city.",
+      "levels": {
+        "starter": "People in Wellington say kia ora. It means hello!",
+        "early": "People in Wellington speak English and Maori. Both are official! Kia ora means hello, and you hear it all over.",
+        "growing": "People in Wellington speak English. Maori, the language of New Zealand's first people, is official too. You will hear kia ora, which means hello, all over the city!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The Maori name for Wellington is Te Whanganui-a-Tara, which means the great harbor of Tara, named for a chief who explored it long ago.",
+      "levels": {
+        "starter": "Wellington has a Maori name. It means the great harbor of Tara!",
+        "early": "The Maori name for Wellington is Te Whanganui-a-Tara. It means the great harbor of Tara! Tara was a chief.",
+        "growing": "The Maori name for Wellington is Te Whanganui-a-Tara. It means the great harbor of Tara. Tara was a chief who explored the harbor long ago!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fish and chips is a Wellington favorite, eaten right out of the paper on the waterfront while seagulls watch hopefully.",
+      "levels": {
+        "starter": "People in Wellington eat fish and chips! Seagulls watch them.",
+        "early": "Fish and chips is a Wellington favorite! People eat it out of the paper by the water. Seagulls watch hopefully.",
+        "growing": "Fish and chips is a Wellington favorite. People eat it right out of the paper on the waterfront. Nearby, seagulls watch hopefully!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Hokey pokey ice cream, vanilla with crunchy bits of honeycomb toffee, is a New Zealand treat you can find in every Wellington ice cream shop.",
+      "levels": {
+        "starter": "Hokey pokey ice cream has crunchy bits! Every shop in Wellington has it.",
+        "early": "Hokey pokey ice cream is vanilla with crunchy toffee bits. Every ice cream shop in Wellington has it!",
+        "growing": "Hokey pokey ice cream is vanilla with crunchy bits of honeycomb toffee. This New Zealand treat is in every Wellington ice cream shop!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 215,000 people live in Wellington, and about half a million in the whole region, so it is much smaller than Auckland, New Zealand's biggest city.",
+      "levels": {
+        "starter": "Wellington is much smaller than Auckland! Auckland is New Zealand's biggest city.",
+        "early": "About 215,000 people live in Wellington. It is much smaller than Auckland, New Zealand's biggest city!",
+        "growing": "About 215,000 people live in Wellington, and about half a million in the whole region. So it is much smaller than Auckland, New Zealand's biggest city."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Wellington are Christian, and Old Saint Paul's, a church built of wood in 1866, has a ceiling that looks like the inside of an upside-down ship.",
+      "levels": {
+        "starter": "A Wellington church is all wood! Its ceiling looks like an upside-down ship.",
+        "early": "Many people in Wellington are Christian. Old Saint Paul's is a church built of wood. Its ceiling looks like an upside-down ship!",
+        "growing": "Many people in Wellington are Christian. Old Saint Paul's is a wooden church built in 1866. Its ceiling looks like the inside of an upside-down ship!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Wellington became the capital in 1865, taking over from Auckland, because it sits in the middle of the country where people from both islands could reach it.",
+      "levels": {
+        "starter": "Wellington became the capital long ago! It sits in the middle.",
+        "early": "Wellington became the capital, taking over from Auckland. It sits in the middle of the country!",
+        "growing": "Wellington became the capital in 1865, taking over from Auckland. It sits in the middle of the country. People from both islands could reach it there!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The city is named after the Duke of Wellington, a British general famous for winning the Battle of Waterloo, who never actually visited New Zealand.",
+      "levels": {
+        "starter": "Wellington is named for a duke. He never came to New Zealand!",
+        "early": "The city is named after the Duke of Wellington. He was a famous British general. He never visited New Zealand!",
+        "growing": "The city is named after the Duke of Wellington, a famous British general. He won the Battle of Waterloo. But he never actually visited New Zealand!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Zealandia is a huge fenced valley in the middle of Wellington where rare native birds like the kiwi and the kaka parrot live safely, and some fly out to visit backyards.",
+      "levels": {
+        "starter": "Kiwi birds live safely in Wellington! A big fence keeps them safe.",
+        "early": "Zealandia is a huge fenced valley in Wellington. Rare birds like the kiwi live there safely! Some fly out to visit backyards.",
+        "growing": "Zealandia is a huge fenced valley in the middle of Wellington. Rare native birds like the kiwi and the kaka parrot live there safely. Some fly out to visit backyards!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Tuatara, spiky reptiles that look like little dragons and whose relatives lived with the dinosaurs, live in Wellington's Zealandia sanctuary and can live more than 100 years.",
+      "levels": {
+        "starter": "Tuatara look like little dragons! They can live a very long time.",
+        "early": "Tuatara are spiky reptiles that look like little dragons! They can live more than 100 years! Some live in Wellington.",
+        "growing": "Tuatara are spiky reptiles that look like little dragons. Their relatives lived with the dinosaurs! They live in Wellington's Zealandia sanctuary and can live over 100 years."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Little blue penguins, the smallest penguins in the world at about 13 inches tall, nest along Wellington's shoreline, and road signs warn drivers to watch for them.",
+      "levels": {
+        "starter": "Tiny blue penguins nest by Wellington! Signs tell drivers to watch.",
+        "early": "Little blue penguins are the smallest in the world! They nest along Wellington's shore. Road signs warn drivers about them.",
+        "growing": "Little blue penguins are the smallest penguins in the world, about 13 inches tall. They nest along Wellington's shoreline. Road signs warn drivers to watch for them!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Rugby is the favorite sport in Wellington, and the city's big round stadium is nicknamed the Cake Tin because of its shape.",
+      "levels": {
+        "starter": "Wellington loves rugby! Its stadium is called the Cake Tin.",
+        "early": "Rugby is the favorite sport in Wellington. The big round stadium is called the Cake Tin!",
+        "growing": "Rugby is the favorite sport in Wellington. The city's big round stadium is nicknamed the Cake Tin because of its shape!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Katherine Mansfield, one of New Zealand's most famous writers, was born in Wellington in 1888, and the house where she grew up is now a museum.",
+      "levels": {
+        "starter": "A famous writer was born in Wellington! Her home is a museum.",
+        "early": "Katherine Mansfield was born in Wellington. She is one of New Zealand's most famous writers! Her home is now a museum.",
+        "growing": "Katherine Mansfield, one of New Zealand's most famous writers, was born in Wellington in 1888. The house where she grew up is now a museum."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Each winter, Wellington celebrates Matariki, the Maori New Year, when a cluster of stars rises before dawn and people gather for food, stories, and lights on the waterfront.",
+      "levels": {
+        "starter": "Matariki is the Maori New Year. Stars rise before the sun!",
+        "early": "Each winter, Wellington celebrates Matariki, the Maori New Year. A group of stars rises before dawn! People share food and stories.",
+        "growing": "Each winter, Wellington celebrates Matariki, the Maori New Year. It comes when a cluster of stars rises before dawn. People gather for food, stories, and lights on the waterfront!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Many houses in Wellington cling to hills so steep that families have their own tiny private cable cars to carry groceries from the street up to the front door.",
+      "levels": {
+        "starter": "Some Wellington homes have tiny cable cars! The hills are so steep.",
+        "early": "Many houses in Wellington sit on very steep hills. Some families have tiny cable cars to carry groceries up!",
+        "growing": "Many houses in Wellington cling to very steep hills. Some families have their own tiny private cable cars. They carry groceries from the street up to the front door!"
+      }
+    }
   ]
 }

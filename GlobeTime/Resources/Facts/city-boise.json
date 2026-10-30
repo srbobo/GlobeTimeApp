@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-id",
   "facts": [
-    { "topic": "geography", "text": "Boise is the capital and biggest city of Idaho, sitting in a valley where dry foothills of the Rocky Mountains rise right behind the downtown buildings." },
-    { "topic": "geography", "text": "The Boise River flows right through the middle of the city, and a 25-mile path of parks and trails called the Greenbelt follows it along both banks." },
-    { "topic": "language", "text": "The name Boise comes from French trappers who called the tree-lined river the wooded river, and locals pronounce it with a soft s sound at the end, like boy-see." },
-    { "topic": "fun", "text": "Boise is nicknamed the City of Trees, because after the dusty plains all around, its riverbanks and streets are shaded by thousands of leafy trees." },
-    { "topic": "landmarks", "text": "The Idaho State Capitol in Boise is the only state capitol in the country heated with hot water that comes naturally from deep underground." },
-    { "topic": "science", "text": "Hot springs under Boise feed the biggest geothermal heating system in the United States, warming downtown buildings with water from deep in the earth." },
-    { "topic": "culture", "text": "Boise has one of the largest Basque communities in America, with a downtown Basque Block where you can watch dancers, eat Basque food and visit a museum." },
-    { "topic": "language", "text": "On Boise's Basque Block you might hear Euskara, the ancient Basque language from the mountains between Spain and France, spoken far from its home." },
-    { "topic": "food", "text": "Idaho grows more potatoes than any other state, and in Boise you can even order an ice cream potato, vanilla ice cream shaped like a potato and dusted with cocoa." },
-    { "topic": "food", "text": "Finger steaks, strips of steak fried in a crispy batter and dipped in sauce, were invented in Boise and are still a favorite snack there." },
-    { "topic": "religion", "text": "Many families in Boise go to Christian churches on Sundays, and the city has a temple of the Church of Jesus Christ of Latter-day Saints with a tall white spire." },
-    { "topic": "population", "text": "About 240,000 people live in Boise, and the valley of towns around it is home to more than 700,000 people, the biggest group of neighbors in Idaho." },
-    { "topic": "history", "text": "Boise began in 1863 as a fort built to protect travelers on the Oregon Trail, the long wagon road that pioneers followed west, which passed right by the city." },
-    { "topic": "history", "text": "Gold was discovered in the mountains near Boise in 1862, and thousands of miners rushed in, helping the little town grow." },
-    { "topic": "animals", "text": "The World Center for Birds of Prey in Boise cares for falcons, eagles and huge California condors, and it helped the peregrine falcon come back from almost disappearing." },
-    { "topic": "animals", "text": "At a nature center along the Boise River, kids can peek through underwater windows and watch trout swimming in a real stream." },
-    { "topic": "sports", "text": "The Boise State University football team plays on a bright blue field, the first college football field in the country that was not green." },
-    { "topic": "sports", "text": "In summer, thousands of people float lazily down the Boise River on inner tubes and rafts, right through the middle of the city." },
-    { "topic": "sports", "text": "Boise even has a whitewater park in its river where surfers and kayakers ride a wave downtown, and a ski area sits only about 16 miles away." },
-    { "topic": "government", "text": "Boise is where Idaho's lawmakers meet, and on top of the capitol dome is a bronze eagle more than 5 feet tall that watches over the city." },
-    { "topic": "geography", "text": "Table Rock is a flat-topped hill above Boise where you can see the whole valley, and sandstone from this hill was used to build the state capitol." },
-    { "topic": "culture", "text": "Every summer, Boise's Shakespeare festival performs plays in an outdoor theater by the river, where families picnic on the grass as the sun goes down." },
-    { "topic": "fun", "text": "Freak Alley in downtown Boise is an alleyway covered from end to end in colorful murals painted by local artists." },
-    { "topic": "holidays", "text": "Every year at the end of summer, dozens of giant hot air balloons lift off from a Boise park at sunrise and drift gently over the city." },
-    { "topic": "music", "text": "Boise hosts a big music festival every spring where hundreds of bands play on stages all over downtown." }
+    {
+      "topic": "geography",
+      "text": "Boise is the capital and biggest city of Idaho, sitting in a valley where dry foothills of the Rocky Mountains rise right behind the downtown buildings.",
+      "levels": {
+        "starter": "Boise is the biggest city in Idaho. Hills rise behind it!",
+        "early": "Boise is the capital and biggest city of Idaho. Dry hills rise right behind the downtown buildings!",
+        "growing": "Boise is the capital and biggest city of Idaho. It sits in a valley. Dry foothills of the Rocky Mountains rise right behind downtown."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Boise River flows right through the middle of the city, and a 25-mile path of parks and trails called the Greenbelt follows it along both banks.",
+      "levels": {
+        "starter": "A river runs through Boise. A long path goes along it!",
+        "early": "The Boise River flows through the middle of the city. A 25-mile path called the Greenbelt follows it!",
+        "growing": "The Boise River flows right through the middle of the city. A 25-mile path of parks and trails called the Greenbelt follows both banks."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Boise comes from French trappers who called the tree-lined river the wooded river, and locals pronounce it with a soft s sound at the end, like boy-see.",
+      "levels": {
+        "starter": "Say Boise like boy-see! The name came from French trappers.",
+        "early": "The name Boise comes from French trappers. They called the river the wooded river! People say it like boy-see.",
+        "growing": "The name Boise comes from French trappers who called the tree-lined river the wooded river. Locals say it with a soft s sound, like boy-see."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Boise is nicknamed the City of Trees, because after the dusty plains all around, its riverbanks and streets are shaded by thousands of leafy trees.",
+      "levels": {
+        "starter": "Look at all the trees! Boise is the City of Trees.",
+        "early": "Boise is called the City of Trees. Thousands of leafy trees shade its streets and riverbanks!",
+        "growing": "Boise is nicknamed the City of Trees. Dusty plains are all around, but thousands of leafy trees shade its streets."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Idaho State Capitol in Boise is the only state capitol in the country heated with hot water that comes naturally from deep underground.",
+      "levels": {
+        "starter": "Idaho's capitol is heated by hot water! It comes from deep underground.",
+        "early": "The Idaho State Capitol is in Boise. Hot water from deep underground heats it! No other capitol is like that.",
+        "growing": "The Idaho State Capitol in Boise is heated with hot water from deep underground. It is the only state capitol in the country heated this way!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Hot springs under Boise feed the biggest geothermal heating system in the United States, warming downtown buildings with water from deep in the earth.",
+      "levels": {
+        "starter": "Hot springs are under Boise. They warm the buildings!",
+        "early": "Hot springs under Boise warm downtown buildings. It is America's biggest system of its kind!",
+        "growing": "Hot springs under Boise feed the biggest geothermal heating system in the United States. It warms downtown buildings with water from deep in the earth."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Boise has one of the largest Basque communities in America, with a downtown Basque Block where you can watch dancers, eat Basque food and visit a museum.",
+      "levels": {
+        "starter": "Boise has a Basque Block. You can watch dancers there!",
+        "early": "Boise has one of the biggest Basque groups in America. On the Basque Block, you can watch dancers!",
+        "growing": "Boise has one of the largest Basque communities in America. On the Basque Block, you can watch dancers, eat Basque food, and visit a museum."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "On Boise's Basque Block you might hear Euskara, the ancient Basque language from the mountains between Spain and France, spoken far from its home.",
+      "levels": {
+        "starter": "Some people in Boise speak Euskara. It is a very old language!",
+        "early": "On Boise's Basque Block, you might hear Euskara. It is a very old language from far away!",
+        "growing": "On Boise's Basque Block, you might hear Euskara. It is the ancient Basque language from the mountains between Spain and France!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Idaho grows more potatoes than any other state, and in Boise you can even order an ice cream potato, vanilla ice cream shaped like a potato and dusted with cocoa.",
+      "levels": {
+        "starter": "Idaho grows lots of potatoes! Boise has an ice cream potato.",
+        "early": "Idaho grows more potatoes than any other state. In Boise, you can order an ice cream potato!",
+        "growing": "Idaho grows more potatoes than any other state. In Boise, you can order an ice cream potato. It is vanilla ice cream shaped like a potato and dusted with cocoa!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Finger steaks, strips of steak fried in a crispy batter and dipped in sauce, were invented in Boise and are still a favorite snack there.",
+      "levels": {
+        "starter": "Finger steaks were first made in Boise! They are crispy.",
+        "early": "Finger steaks are strips of steak fried in crispy batter. They were invented in Boise!",
+        "growing": "Finger steaks are strips of steak fried in a crispy batter and dipped in sauce. They were invented in Boise and are still a favorite snack there."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many families in Boise go to Christian churches on Sundays, and the city has a temple of the Church of Jesus Christ of Latter-day Saints with a tall white spire.",
+      "levels": {
+        "starter": "Many families in Boise go to church. One temple has a tall white spire!",
+        "early": "Many families in Boise go to Christian churches on Sundays. Boise also has a temple with a tall white spire!",
+        "growing": "Many families in Boise go to Christian churches on Sundays. The city has a temple of the Church of Jesus Christ of Latter-day Saints. It has a tall white spire."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 240,000 people live in Boise, and the valley of towns around it is home to more than 700,000 people, the biggest group of neighbors in Idaho.",
+      "levels": {
+        "starter": "Lots of people live in Boise. Even more live nearby!",
+        "early": "About 240,000 people live in Boise. More than 700,000 people live in the valley around it!",
+        "growing": "About 240,000 people live in Boise. More than 700,000 people live in the valley of towns around it. That is the biggest group of neighbors in Idaho!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Boise began in 1863 as a fort built to protect travelers on the Oregon Trail, the long wagon road that pioneers followed west, which passed right by the city.",
+      "levels": {
+        "starter": "Long ago, Boise began as a fort. It kept travelers safe!",
+        "early": "Boise began in 1863 as a fort. It protected travelers on the Oregon Trail!",
+        "growing": "Boise began in 1863 as a fort to protect travelers on the Oregon Trail. Pioneers followed this long wagon road west, right past the city."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Gold was discovered in the mountains near Boise in 1862, and thousands of miners rushed in, helping the little town grow.",
+      "levels": {
+        "starter": "Gold was found near Boise! Lots of miners rushed in.",
+        "early": "Gold was found in the mountains near Boise in 1862. Thousands of miners rushed in, and the town grew!",
+        "growing": "Gold was discovered in the mountains near Boise in 1862. Thousands of miners rushed in, which helped the little town grow."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The World Center for Birds of Prey in Boise cares for falcons, eagles and huge California condors, and it helped the peregrine falcon come back from almost disappearing.",
+      "levels": {
+        "starter": "Falcons and eagles get help in Boise! A bird center cares for them.",
+        "early": "The World Center for Birds of Prey is in Boise. It cares for falcons, eagles, and huge condors!",
+        "growing": "The World Center for Birds of Prey in Boise cares for falcons, eagles, and condors. It helped the peregrine falcon come back from almost disappearing!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "At a nature center along the Boise River, kids can peek through underwater windows and watch trout swimming in a real stream.",
+      "levels": {
+        "starter": "Kids can peek at fish in Boise! They look through underwater windows.",
+        "early": "Kids can peek through underwater windows by the Boise River. They watch trout swim in a real stream!",
+        "growing": "At a nature center along the Boise River, kids can peek through underwater windows. They can watch trout swimming in a real stream!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The Boise State University football team plays on a bright blue field, the first college football field in the country that was not green.",
+      "levels": {
+        "starter": "Boise State has a blue football field! It is not green.",
+        "early": "Boise State's football team plays on a bright blue field! Before it, every college field was green.",
+        "growing": "The Boise State University football team plays on a bright blue field. It was the first college football field in the country that was not green."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "In summer, thousands of people float lazily down the Boise River on inner tubes and rafts, right through the middle of the city.",
+      "levels": {
+        "starter": "People float down the Boise River! They ride on tubes in summer.",
+        "early": "In summer, thousands of people float down the Boise River. They ride inner tubes and rafts right through the city!",
+        "growing": "In summer, thousands of people float lazily down the Boise River on tubes and rafts. They drift right through the middle of the city!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Boise even has a whitewater park in its river where surfers and kayakers ride a wave downtown, and a ski area sits only about 16 miles away.",
+      "levels": {
+        "starter": "Surfers ride a wave in Boise's river! A ski area is close by too.",
+        "early": "Boise has a whitewater park in its river. Surfers and kayakers ride a wave downtown! A ski area is close by too.",
+        "growing": "Boise even has a whitewater park in its river. Surfers and kayakers ride a wave right downtown! A ski area sits only about 16 miles away."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Boise is where Idaho's lawmakers meet, and on top of the capitol dome is a bronze eagle more than 5 feet tall that watches over the city.",
+      "levels": {
+        "starter": "Idaho's lawmakers meet in Boise. A big eagle sits on the dome!",
+        "early": "Idaho's lawmakers meet in Boise. A bronze eagle sits on top of the capitol dome. It is more than 5 feet tall!",
+        "growing": "Boise is where Idaho's lawmakers meet. On top of the capitol dome is a bronze eagle more than 5 feet tall. It watches over the city!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Table Rock is a flat-topped hill above Boise where you can see the whole valley, and sandstone from this hill was used to build the state capitol.",
+      "levels": {
+        "starter": "Table Rock is a flat hill. You can see the whole valley!",
+        "early": "Table Rock is a flat-topped hill above Boise. Its stone was used to build the state capitol!",
+        "growing": "From Table Rock, a flat-topped hill above Boise, you can see the whole valley. Sandstone from this hill was used to build the state capitol!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every summer, Boise's Shakespeare festival performs plays in an outdoor theater by the river, where families picnic on the grass as the sun goes down.",
+      "levels": {
+        "starter": "In summer, Boise has plays outside! Families picnic on the grass.",
+        "early": "Every summer, Boise has a Shakespeare festival by the river. Families picnic on the grass as the sun goes down!",
+        "growing": "Every summer, Boise's Shakespeare festival performs plays in an outdoor theater by the river. Families picnic on the grass as the sun goes down."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Freak Alley in downtown Boise is an alleyway covered from end to end in colorful murals painted by local artists.",
+      "levels": {
+        "starter": "Freak Alley is full of art! Local artists painted the walls.",
+        "early": "Freak Alley in downtown Boise is covered in colorful murals! Local artists painted them.",
+        "growing": "Freak Alley in downtown Boise is covered from end to end in colorful murals. Local artists painted them all!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every year at the end of summer, dozens of giant hot air balloons lift off from a Boise park at sunrise and drift gently over the city.",
+      "levels": {
+        "starter": "Big hot air balloons float over Boise! They go up at sunrise.",
+        "early": "Each year, giant hot air balloons rise over Boise. They lift off at sunrise at the end of summer!",
+        "growing": "Every year at the end of summer, Boise has a big balloon launch. At sunrise, dozens of giant hot air balloons lift off from a park. They drift gently over the city."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Boise hosts a big music festival every spring where hundreds of bands play on stages all over downtown.",
+      "levels": {
+        "starter": "Bands play all over Boise in spring! It is a big music festival.",
+        "early": "Every spring, Boise hosts a big music festival. Hundreds of bands play all over downtown!",
+        "growing": "Boise hosts a big music festival every spring. Hundreds of bands play on stages all over downtown!"
+      }
+    }
   ]
 }

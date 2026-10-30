@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-swz",
   "facts": [
-    { "topic": "government", "text": "Lobamba is the royal and traditional capital of Eswatini. The king opens parliament here, while the everyday government offices are in Mbabane, about 10 miles away." },
-    { "topic": "culture", "text": "Lobamba is home to the royal village of Ludzidzini, where the Queen Mother of Eswatini lives. She is called the Indlovukazi, which means the Great She-Elephant." },
-    { "topic": "geography", "text": "Lobamba lies in the Ezulwini Valley, whose name means Valley of Heaven. Green hills roll in every direction, and the Mdzimba Mountains rise up behind the royal village." },
-    { "topic": "population", "text": "Only about 10,000 people live in Lobamba, so it is more like a small town than a big city, even though some of Eswatini's most important buildings are here." },
-    { "topic": "language", "text": "People in Lobamba speak siSwati and English. The greeting sawubona means I see you, and the answer is yebo, which means yes." },
-    { "topic": "language", "text": "The name Eswatini means land of the Swazi people in siSwati. The country used to be called Swaziland, a name given by English speakers." },
-    { "topic": "religion", "text": "Most people in Lobamba are Christian and go to church on Sundays. Many families also honor their ancestors in traditional Swazi ceremonies." },
-    { "topic": "holidays", "text": "Every year at the Umhlanga Reed Dance in Lobamba, thousands of young women in bright beaded skirts carry tall reeds to the Queen Mother and sing and dance for days." },
-    { "topic": "holidays", "text": "At the Incwala ceremony around December, people gather in Lobamba to celebrate the harvest. There is singing, dancing, and the eating of the first fruits of the new season." },
-    { "topic": "landmarks", "text": "The parliament of Eswatini meets in Lobamba, where lawmakers from all over the kingdom gather to make laws. Visitors can see its building near the National Museum." },
-    { "topic": "landmarks", "text": "The National Museum in Lobamba shows Swazi history and culture. Outside, kids can walk through a traditional homestead of beehive-shaped grass huts." },
-    { "topic": "landmarks", "text": "Somhlolo National Stadium in Lobamba is the biggest stadium in Eswatini. Soccer matches, concerts, and national celebrations are held there." },
-    { "topic": "history", "text": "King Sobhuza the Second ruled Eswatini for about 82 years, one of the longest reigns in all of history. A memorial park in Lobamba honors him." },
-    { "topic": "history", "text": "Lobamba has been the home of Swazi kings and queens for about 200 years, which makes it the oldest capital in the kingdom." },
-    { "topic": "culture", "text": "Traditional Swazi homes are beehive huts, round houses with domed roofs woven from grass. They stay cool in summer and warm in winter." },
-    { "topic": "culture", "text": "At ceremonies in Lobamba, men wear colorful cloth wraps called emahiya and carry shields and sticks, while women wear bright beaded skirts and fancy hairstyles." },
-    { "topic": "food", "text": "A favorite food in Lobamba is a thick corn porridge eaten with the hands and dipped into stews of beans, pumpkin, or spinach. Sour milk is a popular drink." },
-    { "topic": "food", "text": "Sugarcane grows all over Eswatini, and children in Lobamba love to chew on a stick of fresh cane for its sweet juice." },
-    { "topic": "animals", "text": "At Mlilwane Wildlife Sanctuary, just down the road from Lobamba, zebras, warthogs, and antelope wander freely. Because there are no lions, visitors can walk or bike among the animals." },
-    { "topic": "animals", "text": "Hippos splash in the ponds at the Mlilwane sanctuary near Lobamba, and crocodiles sunbathe on the muddy banks, so visitors watch them from a safe distance." },
-    { "topic": "music", "text": "Swazi men perform a stomping dance called sibhaca, slamming their feet down in perfect time with the drums while singing in deep voices." },
-    { "topic": "sports", "text": "Soccer is the most popular sport in Lobamba. The national team plays its home games at the stadium in town, and children play on grassy fields nearby." },
-    { "topic": "geography", "text": "Eswatini is a small, landlocked kingdom tucked between South Africa and Mozambique. Lobamba sits in the middle region, where the weather is mild all year." },
-    { "topic": "science", "text": "Natural hot springs bubble up out of the ground in the Ezulwini Valley near Lobamba. The water is heated deep inside the Earth, and people have soaked in it for a very long time." },
-    { "topic": "people", "text": "Almost everyone in Lobamba belongs to the Swazi people, who share one language and one culture, something quite rare for a country in Africa." }
+    {
+      "topic": "government",
+      "text": "Lobamba is the royal and traditional capital of Eswatini. The king opens parliament here, while the everyday government offices are in Mbabane, about 10 miles away.",
+      "levels": {
+        "starter": "Lobamba is a royal capital. The king opens parliament here!",
+        "early": "Lobamba is the royal capital of Eswatini. The king opens parliament here! Other offices are in Mbabane.",
+        "growing": "Lobamba is the royal and traditional capital of Eswatini, and the king opens parliament here. The everyday government offices are in Mbabane, about 10 miles away."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Lobamba is home to the royal village of Ludzidzini, where the Queen Mother of Eswatini lives. She is called the Indlovukazi, which means the Great She-Elephant.",
+      "levels": {
+        "starter": "The Queen Mother lives in Lobamba. Her title means Great She-Elephant!",
+        "early": "The Queen Mother of Eswatini lives in Lobamba. Her title means the Great She-Elephant!",
+        "growing": "The Queen Mother of Eswatini lives in Lobamba, in the royal village of Ludzidzini. She is called the Indlovukazi, which means the Great She-Elephant."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Lobamba lies in the Ezulwini Valley, whose name means Valley of Heaven. Green hills roll in every direction, and the Mdzimba Mountains rise up behind the royal village.",
+      "levels": {
+        "starter": "Lobamba is in the Valley of Heaven! Green hills roll all around.",
+        "early": "Lobamba is in the Ezulwini Valley. Its name means Valley of Heaven! Green hills roll all around.",
+        "growing": "Lobamba lies in the Ezulwini Valley, whose name means Valley of Heaven. Green hills roll everywhere, and the Mdzimba Mountains rise behind the royal village."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Only about 10,000 people live in Lobamba, so it is more like a small town than a big city, even though some of Eswatini's most important buildings are here.",
+      "levels": {
+        "starter": "Not many people live in Lobamba. It is like a small town!",
+        "early": "Only about 10,000 people live in Lobamba. It is more like a small town than a city!",
+        "growing": "Only about 10,000 people live in Lobamba, so it feels more like a small town. Still, some of Eswatini's most important buildings are here."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Lobamba speak siSwati and English. The greeting sawubona means I see you, and the answer is yebo, which means yes.",
+      "levels": {
+        "starter": "People in Lobamba say sawubona. It means I see you!",
+        "early": "People in Lobamba speak siSwati and English. Hello is sawubona, which means I see you! The answer is yebo, which means yes.",
+        "growing": "People in Lobamba speak siSwati and English. To greet someone, they say sawubona, meaning I see you. The answer is yebo, meaning yes!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Eswatini means land of the Swazi people in siSwati. The country used to be called Swaziland, a name given by English speakers.",
+      "levels": {
+        "starter": "Eswatini means land of the Swazi people! It was once called Swaziland.",
+        "early": "In siSwati, Eswatini means land of the Swazi people. The country used to be called Swaziland!",
+        "growing": "In siSwati, the name Eswatini means land of the Swazi people. The country used to be called Swaziland, a name given by English speakers."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Lobamba are Christian and go to church on Sundays. Many families also honor their ancestors in traditional Swazi ceremonies.",
+      "levels": {
+        "starter": "Most people in Lobamba are Christian. Many honor their ancestors too!",
+        "early": "Most people in Lobamba are Christian. They go to church on Sundays. Many families also honor their ancestors.",
+        "growing": "Most people in Lobamba are Christian, and they go to church on Sundays. In traditional Swazi ceremonies, many families also honor their ancestors."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every year at the Umhlanga Reed Dance in Lobamba, thousands of young women in bright beaded skirts carry tall reeds to the Queen Mother and sing and dance for days.",
+      "levels": {
+        "starter": "Lobamba has a Reed Dance each year. Young women carry tall reeds!",
+        "early": "Lobamba holds the Umhlanga Reed Dance. Young women bring tall reeds to the Queen Mother! They sing and dance for days.",
+        "growing": "Every year, thousands of young women come to Lobamba for the Umhlanga Reed Dance. In bright beaded skirts, they carry tall reeds to the Queen Mother. They sing and dance for days!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "At the Incwala ceremony around December, people gather in Lobamba to celebrate the harvest. There is singing, dancing, and the eating of the first fruits of the new season.",
+      "levels": {
+        "starter": "People come to Lobamba for Incwala. They sing and eat the first fruits!",
+        "early": "Around December, people gather in Lobamba for Incwala. They celebrate the harvest with singing and dancing!",
+        "growing": "Around December, people gather in Lobamba for the Incwala ceremony to celebrate the harvest. There is singing, dancing, and eating the first fruits of the new season."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The parliament of Eswatini meets in Lobamba, where lawmakers from all over the kingdom gather to make laws. Visitors can see its building near the National Museum.",
+      "levels": {
+        "starter": "Lawmakers meet in Lobamba. They make the laws for Eswatini!",
+        "early": "The parliament of Eswatini meets in Lobamba. Lawmakers from all over the kingdom make laws there!",
+        "growing": "The parliament of Eswatini meets in Lobamba. Lawmakers from all over the kingdom gather there to make laws. Its building stands near the National Museum."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The National Museum in Lobamba shows Swazi history and culture. Outside, kids can walk through a traditional homestead of beehive-shaped grass huts.",
+      "levels": {
+        "starter": "Lobamba has a museum. Kids can walk through grass huts!",
+        "early": "The National Museum in Lobamba shows Swazi history. Outside, kids can explore grass huts shaped like beehives!",
+        "growing": "Lobamba's National Museum shows Swazi history and culture. Outside the museum, kids can walk through a traditional homestead with beehive-shaped grass huts."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Somhlolo National Stadium in Lobamba is the biggest stadium in Eswatini. Soccer matches, concerts, and national celebrations are held there.",
+      "levels": {
+        "starter": "Lobamba has the biggest stadium in Eswatini! Soccer games are played there.",
+        "early": "Lobamba has the biggest stadium in Eswatini. It hosts soccer matches and concerts!",
+        "growing": "Somhlolo National Stadium in Lobamba is the biggest stadium in Eswatini. It hosts soccer matches, concerts, and national celebrations."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "King Sobhuza the Second ruled Eswatini for about 82 years, one of the longest reigns in all of history. A memorial park in Lobamba honors him.",
+      "levels": {
+        "starter": "King Sobhuza ruled for so, so long! A park honors him in Lobamba.",
+        "early": "King Sobhuza the Second ruled Eswatini for about 82 years. A park in Lobamba honors him!",
+        "growing": "King Sobhuza the Second ruled Eswatini for about 82 years. That is one of the longest reigns in all of history! A memorial park in Lobamba honors him."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Lobamba has been the home of Swazi kings and queens for about 200 years, which makes it the oldest capital in the kingdom.",
+      "levels": {
+        "starter": "Kings and queens have lived in Lobamba. It is very, very old!",
+        "early": "Swazi royals have lived in Lobamba for about 200 years. It is the oldest capital in the kingdom!",
+        "growing": "Lobamba has been the home of Swazi kings and queens for about 200 years. That makes it the oldest capital in the kingdom."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Traditional Swazi homes are beehive huts, round houses with domed roofs woven from grass. They stay cool in summer and warm in winter.",
+      "levels": {
+        "starter": "Old Swazi homes look like beehives! They are made of grass.",
+        "early": "Traditional Swazi homes are beehive huts made of grass. They stay cool in summer and warm in winter!",
+        "growing": "Traditional Swazi homes are beehive huts. These round houses have domed roofs woven from grass. Inside, they stay cool in summer and warm in winter!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "At ceremonies in Lobamba, men wear colorful cloth wraps called emahiya and carry shields and sticks, while women wear bright beaded skirts and fancy hairstyles.",
+      "levels": {
+        "starter": "In Lobamba, men carry shields at ceremonies. Women wear bright beaded skirts!",
+        "early": "At ceremonies in Lobamba, men wear wraps and carry shields. Women wear bright beaded skirts!",
+        "growing": "At ceremonies in Lobamba, men wear colorful cloth wraps called emahiya. They carry shields and sticks, while women wear bright beaded skirts and fancy hairstyles."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite food in Lobamba is a thick corn porridge eaten with the hands and dipped into stews of beans, pumpkin, or spinach. Sour milk is a popular drink.",
+      "levels": {
+        "starter": "People in Lobamba eat thick corn porridge. They use their hands!",
+        "early": "A favorite food in Lobamba is thick corn porridge. People eat it with their hands! Sour milk is a popular drink.",
+        "growing": "A favorite food in Lobamba is a thick corn porridge, eaten with the hands. People dip it into stews of beans, pumpkin, or spinach. Sour milk is a popular drink."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Sugarcane grows all over Eswatini, and children in Lobamba love to chew on a stick of fresh cane for its sweet juice.",
+      "levels": {
+        "starter": "Kids in Lobamba chew sugarcane. It has sweet juice!",
+        "early": "Sugarcane grows all over Eswatini. Kids in Lobamba love chewing it for sweet juice!",
+        "growing": "Sugarcane grows all over Eswatini. Children in Lobamba love chewing a stick of fresh cane for its sweet juice."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "At Mlilwane Wildlife Sanctuary, just down the road from Lobamba, zebras, warthogs, and antelope wander freely. Because there are no lions, visitors can walk or bike among the animals.",
+      "levels": {
+        "starter": "Zebras roam near Lobamba. There are no lions. You can walk by them!",
+        "early": "Zebras and warthogs roam free near Lobamba. There are no lions, so you can walk among them!",
+        "growing": "Mlilwane Wildlife Sanctuary is just down the road from Lobamba. Zebras, warthogs, and antelope wander freely there. With no lions around, visitors can walk or bike among the animals."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Hippos splash in the ponds at the Mlilwane sanctuary near Lobamba, and crocodiles sunbathe on the muddy banks, so visitors watch them from a safe distance.",
+      "levels": {
+        "starter": "Hippos splash in ponds near Lobamba! Crocodiles lie in the sun.",
+        "early": "Hippos splash in the ponds near Lobamba. Crocodiles sunbathe on the muddy banks! Visitors watch from a safe distance.",
+        "growing": "Hippos splash in the ponds at the Mlilwane sanctuary near Lobamba. Crocodiles sunbathe on the muddy banks, so visitors keep a safe distance."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Swazi men perform a stomping dance called sibhaca, slamming their feet down in perfect time with the drums while singing in deep voices.",
+      "levels": {
+        "starter": "Swazi men do a stomping dance. They sing in deep voices!",
+        "early": "Swazi men do a stomping dance called sibhaca. They slam their feet down with the drums!",
+        "growing": "Swazi men perform a stomping dance called sibhaca. They slam their feet down in perfect time with the drums, singing in deep voices."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the most popular sport in Lobamba. The national team plays its home games at the stadium in town, and children play on grassy fields nearby.",
+      "levels": {
+        "starter": "Soccer is big in Lobamba! The national team plays there.",
+        "early": "Soccer is the most popular sport in Lobamba. The national team plays home games in town!",
+        "growing": "Soccer is the most popular sport in Lobamba. The national team plays its home games at the stadium in town. Kids play on grassy fields nearby."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Eswatini is a small, landlocked kingdom tucked between South Africa and Mozambique. Lobamba sits in the middle region, where the weather is mild all year.",
+      "levels": {
+        "starter": "Eswatini is a small kingdom. Lobamba is in the middle!",
+        "early": "Eswatini is a small kingdom with no sea. Lobamba is in the middle. The weather is mild all year!",
+        "growing": "Eswatini is a small, landlocked kingdom between South Africa and Mozambique. Lobamba is in the middle part of the country, with mild weather all year."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Natural hot springs bubble up out of the ground in the Ezulwini Valley near Lobamba. The water is heated deep inside the Earth, and people have soaked in it for a very long time.",
+      "levels": {
+        "starter": "Hot water bubbles up near Lobamba! The Earth warms it.",
+        "early": "Hot springs bubble up near Lobamba. The water is heated deep inside the Earth!",
+        "growing": "Natural hot springs bubble up in the Ezulwini Valley near Lobamba. Their water is heated deep inside the Earth. For a very long time, people have come to soak in it."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Almost everyone in Lobamba belongs to the Swazi people, who share one language and one culture, something quite rare for a country in Africa.",
+      "levels": {
+        "starter": "Almost all people in Lobamba are Swazi. They share one language!",
+        "early": "Almost everyone in Lobamba is Swazi. They share one language and one culture! That is rare for an African country.",
+        "growing": "Almost everyone in Lobamba belongs to the Swazi people. They share one language and one culture. For a country in Africa, that is quite rare!"
+      }
+    }
   ]
 }

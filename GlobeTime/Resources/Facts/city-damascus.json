@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-syr",
   "facts": [
-    { "topic": "history", "text": "Damascus is one of the oldest cities on Earth. People have lived there for thousands and thousands of years, longer than almost anywhere else." },
-    { "topic": "geography", "text": "Damascus is the capital of Syria. It sits on a high plain about 2,200 feet above the sea, with a mountain called Qasioun rising right behind it." },
-    { "topic": "geography", "text": "The Barada River flows through Damascus and waters a ring of gardens and orchards called the Ghouta, a green oasis at the edge of the desert." },
-    { "topic": "geography", "text": "In winter, snow sometimes dusts the mountains above Damascus, while summers in the city are hot, dry, and sunny almost every day." },
-    { "topic": "population", "text": "More than 2 million people live in Damascus, making it one of the biggest cities in the Middle East." },
-    { "topic": "language", "text": "People in Damascus speak Arabic. In a village nearby called Maaloula, some people still speak Aramaic, the language Jesus spoke 2,000 years ago." },
-    { "topic": "religion", "text": "Most people in Damascus are Muslim, and the city also has one of the oldest Christian communities in the world, living in a neighborhood called Bab Touma." },
-    { "topic": "religion", "text": "The Umayyad Mosque in Damascus is one of the oldest and largest mosques in the world. Its walls shimmer with golden mosaics of trees and rivers." },
-    { "topic": "landmarks", "text": "Souq al-Hamidiyah in Damascus is a long covered market. Sunlight pokes through little holes in its iron roof, making bright spots dance on the floor." },
-    { "topic": "landmarks", "text": "The Old City of Damascus is surrounded by ancient stone walls with seven gates. One street, called Straight Street, has been there since Roman times." },
-    { "topic": "landmarks", "text": "The Azm Palace in Damascus has walls striped in black and white stone, shady courtyards, splashing fountains, and lemon trees." },
-    { "topic": "culture", "text": "Old houses in Damascus hide secret courtyards behind plain walls, with fountains, orange trees, and jasmine vines climbing up to the rooftops." },
-    { "topic": "culture", "text": "Damascus is called the City of Jasmine. On summer evenings, the sweet smell of white jasmine flowers drifts through the narrow streets." },
-    { "topic": "culture", "text": "Craftsmen in Damascus make wooden boxes decorated with tiny pieces of mother of pearl, and the fancy cloth called damask is named after the city." },
-    { "topic": "food", "text": "Bakdash, an ice cream shop in Damascus, has been open since 1885. Workers pound the ice cream with big wooden mallets and roll it in pistachios." },
-    { "topic": "food", "text": "Sweet shops in Damascus pile up trays of baklava, sesame cookies called barazek, and date-filled cookies called maamoul, all dusted with pistachios." },
-    { "topic": "food", "text": "Street sellers in Damascus carry huge brass jugs on their backs and pour cold tamarind or licorice juice for thirsty shoppers." },
-    { "topic": "history", "text": "About 1,300 years ago, Damascus was the capital of a huge empire that stretched from Spain all the way to India." },
-    { "topic": "science", "text": "Nearly 900 years ago, a hospital in Damascus was one of the first places in the world where doctors were trained. The building is now a museum of old medicine and science." },
-    { "topic": "science", "text": "The National Museum of Damascus holds a tiny clay tablet with one of the first alphabets ever written, made more than 3,000 years ago." },
-    { "topic": "people", "text": "Nizar Qabbani, one of the most loved poets in the Arabic language, was born in Damascus and wrote poems about the jasmine of his hometown." },
-    { "topic": "animals", "text": "The Damascus goat, named after the city, has very long floppy ears and a curved nose. Farmers around Damascus have raised these goats for ages." },
-    { "topic": "holidays", "text": "During Ramadan in Damascus, a drummer walks the streets before dawn to wake families for breakfast, and lanterns light up the Old City at night." },
-    { "topic": "music", "text": "Musicians in Damascus play the oud, a pear-shaped stringed instrument, and the qanun, a flat instrument with many strings plucked with tiny picks." },
-    { "topic": "fun", "text": "Storytellers in Damascus have entertained cafe crowds for hundreds of years, acting out old tales of heroes while listeners sip tea and cheer." }
+    {
+      "topic": "history",
+      "text": "Damascus is one of the oldest cities on Earth. People have lived there for thousands and thousands of years, longer than almost anywhere else.",
+      "levels": {
+        "starter": "Damascus is one of the oldest cities! People have lived there so long.",
+        "early": "Damascus is one of the oldest cities on Earth. People have lived there for thousands of years!",
+        "growing": "Damascus is one of the oldest cities on Earth. People have lived there for thousands and thousands of years, longer than almost anywhere else!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Damascus is the capital of Syria. It sits on a high plain about 2,200 feet above the sea, with a mountain called Qasioun rising right behind it.",
+      "levels": {
+        "starter": "Damascus is the capital of Syria. A mountain is right behind it!",
+        "early": "Damascus is the capital of Syria. It sits on a high, flat plain. A mountain called Qasioun rises behind it!",
+        "growing": "Damascus is the capital of Syria. It sits on a high plain about 2,200 feet above the sea. The mountain Qasioun rises right behind it."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Barada River flows through Damascus and waters a ring of gardens and orchards called the Ghouta, a green oasis at the edge of the desert.",
+      "levels": {
+        "starter": "A river runs through Damascus. Green gardens grow by the desert!",
+        "early": "The Barada River flows through Damascus. It waters a green ring of gardens and orchards. The desert is close by!",
+        "growing": "The Barada River flows through Damascus. It waters a ring of gardens and orchards called the Ghouta. This green oasis sits at the edge of the desert."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "In winter, snow sometimes dusts the mountains above Damascus, while summers in the city are hot, dry, and sunny almost every day.",
+      "levels": {
+        "starter": "In winter, snow can dust the mountains. Damascus summers are hot and sunny!",
+        "early": "In winter, snow sometimes dusts the mountains above Damascus. Summers are hot, dry, and sunny almost every day!",
+        "growing": "In winter, snow sometimes dusts the mountains above Damascus. But summers in the city are hot, dry, and sunny almost every day."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 2 million people live in Damascus, making it one of the biggest cities in the Middle East.",
+      "levels": {
+        "starter": "Lots of people live in Damascus. It is a very big city!",
+        "early": "More than 2 million people live in Damascus. It is one of the Middle East's biggest cities!",
+        "growing": "More than 2 million people live in Damascus. That makes it one of the biggest cities in the Middle East."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Damascus speak Arabic. In a village nearby called Maaloula, some people still speak Aramaic, the language Jesus spoke 2,000 years ago.",
+      "levels": {
+        "starter": "People in Damascus speak Arabic. Some nearby speak Aramaic! Jesus spoke it long ago.",
+        "early": "People in Damascus speak Arabic. In a nearby village, some people still speak Aramaic. Jesus spoke it 2,000 years ago!",
+        "growing": "People in Damascus speak Arabic. In Maaloula, a village nearby, some people still speak Aramaic. That is the language Jesus spoke 2,000 years ago."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Damascus are Muslim, and the city also has one of the oldest Christian communities in the world, living in a neighborhood called Bab Touma.",
+      "levels": {
+        "starter": "Most people in Damascus are Muslim. Christians have lived there long too!",
+        "early": "Most people in Damascus are Muslim. It also has one of the world's oldest Christian groups! They live in Bab Touma.",
+        "growing": "Most people in Damascus are Muslim. The city also has one of the oldest Christian communities in the world. Its home is a neighborhood called Bab Touma."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "The Umayyad Mosque in Damascus is one of the oldest and largest mosques in the world. Its walls shimmer with golden mosaics of trees and rivers.",
+      "levels": {
+        "starter": "The Umayyad Mosque is old and big! Its walls shine with gold.",
+        "early": "The Umayyad Mosque in Damascus is very old and huge. Its walls shimmer with gold pictures of trees and rivers!",
+        "growing": "The Umayyad Mosque is one of the oldest and largest mosques in the world. Its walls shimmer with golden mosaics of trees and rivers!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Souq al-Hamidiyah in Damascus is a long covered market. Sunlight pokes through little holes in its iron roof, making bright spots dance on the floor.",
+      "levels": {
+        "starter": "Souq al-Hamidiyah is a long market. Light comes through holes in the roof!",
+        "early": "Souq al-Hamidiyah in Damascus is a long, covered market. Sunlight pokes through little holes in its roof. Bright spots dance below!",
+        "growing": "Souq al-Hamidiyah in Damascus is a long covered market. Sunlight pokes through holes in its iron roof, and bright spots dance on the floor!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Old City of Damascus is surrounded by ancient stone walls with seven gates. One street, called Straight Street, has been there since Roman times.",
+      "levels": {
+        "starter": "Old Damascus has stone walls. They have seven gates!",
+        "early": "Old stone walls circle the Old City of Damascus. They have seven gates. Straight Street is from Roman times!",
+        "growing": "Ancient stone walls with seven gates surround the Old City of Damascus. One street, called Straight Street, has been there since Roman times!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Azm Palace in Damascus has walls striped in black and white stone, shady courtyards, splashing fountains, and lemon trees.",
+      "levels": {
+        "starter": "The Azm Palace has striped walls. Lemon trees grow there too!",
+        "early": "The Azm Palace has walls striped black and white. It has shady courtyards, fountains, and lemon trees!",
+        "growing": "The Azm Palace in Damascus has walls striped in black and white stone. Inside are shady courtyards, splashing fountains, and lemon trees!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Old houses in Damascus hide secret courtyards behind plain walls, with fountains, orange trees, and jasmine vines climbing up to the rooftops.",
+      "levels": {
+        "starter": "Old houses in Damascus hide secret yards! They have fountains and trees.",
+        "early": "Old houses in Damascus hide secret courtyards behind plain walls. Inside are fountains and orange trees! Jasmine vines climb to the roofs.",
+        "growing": "Behind plain walls, old houses in Damascus hide secret courtyards. They have fountains, orange trees, and jasmine vines that climb up to the rooftops!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Damascus is called the City of Jasmine. On summer evenings, the sweet smell of white jasmine flowers drifts through the narrow streets.",
+      "levels": {
+        "starter": "Damascus is called the City of Jasmine. The flowers smell sweet!",
+        "early": "Damascus is called the City of Jasmine. On summer evenings, a sweet smell drifts through the streets!",
+        "growing": "Damascus is called the City of Jasmine. On summer evenings, white jasmine flowers fill its narrow streets with a sweet smell."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Craftsmen in Damascus make wooden boxes decorated with tiny pieces of mother of pearl, and the fancy cloth called damask is named after the city.",
+      "levels": {
+        "starter": "Damask cloth is named for Damascus! People there make fancy wood boxes.",
+        "early": "Craftsmen in Damascus decorate wooden boxes with mother of pearl. A fancy cloth called damask is named after the city!",
+        "growing": "Craftsmen in Damascus make wooden boxes decorated with tiny pieces of mother of pearl. Damask, a fancy cloth, gets its name from the city too!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Bakdash, an ice cream shop in Damascus, has been open since 1885. Workers pound the ice cream with big wooden mallets and roll it in pistachios.",
+      "levels": {
+        "starter": "Bakdash is an old ice cream shop. Workers pound the ice cream!",
+        "early": "Bakdash is an ice cream shop in Damascus. It has been open since 1885! Workers pound the ice cream with mallets.",
+        "growing": "Bakdash, an ice cream shop in Damascus, has been open since 1885. Workers pound the ice cream with big wooden mallets, then roll it in pistachios!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Sweet shops in Damascus pile up trays of baklava, sesame cookies called barazek, and date-filled cookies called maamoul, all dusted with pistachios.",
+      "levels": {
+        "starter": "Damascus sweet shops pile up treats! Pistachios dust them all.",
+        "early": "Sweet shops in Damascus pile up baklava and cookies. Some cookies are filled with dates. All are dusted with pistachios!",
+        "growing": "Sweet shops in Damascus pile up trays of baklava and sesame cookies called barazek. There are also date-filled cookies called maamoul, all dusted with pistachios!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Street sellers in Damascus carry huge brass jugs on their backs and pour cold tamarind or licorice juice for thirsty shoppers.",
+      "levels": {
+        "starter": "Sellers carry big jugs on their backs! They pour cold juice.",
+        "early": "Sellers in Damascus carry huge brass jugs on their backs. They pour cold juice for thirsty shoppers!",
+        "growing": "Street sellers in Damascus carry huge brass jugs on their backs. They pour cold tamarind or licorice juice for thirsty shoppers!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "About 1,300 years ago, Damascus was the capital of a huge empire that stretched from Spain all the way to India.",
+      "levels": {
+        "starter": "Long ago, Damascus was a capital. Its empire was huge!",
+        "early": "Long ago, Damascus was the capital of a huge empire. It stretched all the way from Spain to India!",
+        "growing": "About 1,300 years ago, Damascus was the capital of a huge empire. That empire stretched all the way from Spain to India!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Nearly 900 years ago, a hospital in Damascus was one of the first places in the world where doctors were trained. The building is now a museum of old medicine and science.",
+      "levels": {
+        "starter": "An old hospital in Damascus trained doctors. Now it is a museum!",
+        "early": "Damascus had a hospital long ago. This hospital was one of the first to train doctors! Its building is now a museum.",
+        "growing": "Nearly 900 years ago, a hospital in Damascus trained doctors. It was one of the first places in the world to do that. It is now a museum of medicine and science."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The National Museum of Damascus holds a tiny clay tablet with one of the first alphabets ever written, made more than 3,000 years ago.",
+      "levels": {
+        "starter": "A tiny clay tablet is in Damascus. It has one of the first alphabets!",
+        "early": "A museum in Damascus has a tiny clay tablet. It shows one of the first alphabets! It is over 3,000 years old.",
+        "growing": "The National Museum of Damascus holds a tiny clay tablet. It was made more than 3,000 years ago. It shows one of the first alphabets ever written!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Nizar Qabbani, one of the most loved poets in the Arabic language, was born in Damascus and wrote poems about the jasmine of his hometown.",
+      "levels": {
+        "starter": "Nizar Qabbani was born in Damascus. He wrote poems about jasmine!",
+        "early": "Nizar Qabbani was born in Damascus. He is one of the most loved Arabic poets! He wrote about its jasmine.",
+        "growing": "Nizar Qabbani was born in Damascus. He became one of the most loved poets in the Arabic language. He wrote poems about the jasmine of his hometown."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Damascus goat, named after the city, has very long floppy ears and a curved nose. Farmers around Damascus have raised these goats for ages.",
+      "levels": {
+        "starter": "The Damascus goat has very long ears. Its nose is curved!",
+        "early": "The Damascus goat is named after the city. It has very long, floppy ears and a curved nose!",
+        "growing": "This goat is named after Damascus. It has very long floppy ears and a curved nose. Farmers around the city have raised these goats for ages."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "During Ramadan in Damascus, a drummer walks the streets before dawn to wake families for breakfast, and lanterns light up the Old City at night.",
+      "levels": {
+        "starter": "In Ramadan, a drummer wakes people up! Lanterns glow at night.",
+        "early": "During Ramadan, a drummer walks the streets before dawn. He wakes families to eat breakfast! Lanterns light up old Damascus at night.",
+        "growing": "During Ramadan in Damascus, a drummer walks the streets before dawn. He wakes families up for breakfast. At night, lanterns light up the Old City."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Musicians in Damascus play the oud, a pear-shaped stringed instrument, and the qanun, a flat instrument with many strings plucked with tiny picks.",
+      "levels": {
+        "starter": "Musicians in Damascus play the oud. It is shaped like a pear!",
+        "early": "Musicians in Damascus play the oud and the qanun. The oud is shaped like a pear. The qanun has many strings!",
+        "growing": "Musicians in Damascus play the oud, a pear-shaped stringed instrument. They also play the qanun, a flat instrument with many strings plucked with tiny picks."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Storytellers in Damascus have entertained cafe crowds for hundreds of years, acting out old tales of heroes while listeners sip tea and cheer.",
+      "levels": {
+        "starter": "Storytellers in Damascus tell tales of heroes! People sip tea and cheer.",
+        "early": "Storytellers in Damascus act out hero tales in cafes. People sip tea and cheer! This has gone on for hundreds of years.",
+        "growing": "For hundreds of years, storytellers in Damascus have entertained cafe crowds. They act out old tales of heroes while listeners sip tea and cheer!"
+      }
+    }
   ]
 }

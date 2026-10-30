@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-omn",
   "facts": [
-    { "topic": "geography", "text": "Muscat lies on the coast of the Gulf of Oman, squeezed between the sparkling sea and the rocky brown Hajar Mountains. The city stretches long and thin along the shore." },
-    { "topic": "geography", "text": "Summers in Muscat are very hot, with temperatures often climbing above 110 degrees. The sky is sunny almost every day of the year, and rain is rare." },
-    { "topic": "science", "text": "The dark, jagged mountains around Muscat are made of rock that was once the floor of an ancient ocean, pushed up onto land. Scientists travel from all over the world to study them." },
-    { "topic": "population", "text": "More than a million people live in Muscat, making it the biggest city in Oman. Many of them moved there from other countries to work, so you hear many languages." },
-    { "topic": "landmarks", "text": "The Grand Mosque in Muscat has one of the largest handmade carpets in the world. It took about 600 weavers four years to make, and it covers a floor the size of a football field." },
-    { "topic": "landmarks", "text": "Inside the Grand Mosque hangs a chandelier about 46 feet tall, as high as a four-story building. It sparkles with thousands of crystals and glows with hundreds of lights." },
-    { "topic": "landmarks", "text": "Al Alam Palace is the sultan's palace in old Muscat, with bold blue and gold columns. Two old stone forts built by Portuguese sailors stand guard on the rocks on either side." },
-    { "topic": "landmarks", "text": "The Mutrah Souq is one of the oldest markets in Arabia. Under its wooden roof, shopkeepers sell frankincense, silver jewelry, colorful cloth, and spices piled in fragrant heaps." },
-    { "topic": "landmarks", "text": "A giant white incense burner, as big as a small building, stands on a hilltop above Muscat's harbor. From the park around it, you can see the whole bay and the boats below." },
-    { "topic": "culture", "text": "Buildings in Muscat must be painted white or light colors, and there are no tall skyscrapers. From the sea, the city looks like rows of white sugar cubes against the mountains." },
-    { "topic": "culture", "text": "Men in Muscat wear a long white robe called a dishdasha and an embroidered round cap called a kumma. The robe has a little tassel at the neck that is often dipped in perfume." },
-    { "topic": "culture", "text": "When you visit a home in Muscat, you are served sweet dates and tiny cups of coffee flavored with cardamom. Gently shaking your empty cup is the polite way to say you have had enough." },
-    { "topic": "culture", "text": "Frankincense, a tree sap that smells sweet and smoky when burned, has been treasured in Oman for thousands of years. Homes in Muscat burn it to welcome guests." },
-    { "topic": "language", "text": "Arabic is the official language of Muscat, and English is spoken widely too. Because Omani sailors once traded with East Africa, some families in the city also speak Swahili." },
-    { "topic": "religion", "text": "Most people in Muscat are Muslim, and the call to prayer sounds from mosques across the city five times each day. Muscat also has Hindu temples and churches for people from other lands." },
-    { "topic": "food", "text": "For special holidays in Muscat, families make shuwa, meat rubbed with spices, wrapped in banana leaves, and buried in a sand oven to cook slowly for a day or two." },
-    { "topic": "food", "text": "Omani halwa is a sticky, jelly-like sweet made with sugar, rosewater, saffron, and nuts. In Muscat, it is served to guests in a big dish, and everyone takes a spoonful." },
-    { "topic": "food", "text": "Dates are eaten every day in Muscat, and Oman grows dozens of kinds. Some are soft and sticky like caramel, while others are drier and chewier." },
-    { "topic": "history", "text": "Muscat has been a busy seaport for more than a thousand years. Omani sailors set out from its harbor in wooden boats called dhows to trade with India and Africa." },
-    { "topic": "history", "text": "About 500 years ago, Portuguese sailors built stone forts on the cliffs above Muscat's harbor. The forts still stand, watching over the water just as they did long ago." },
-    { "topic": "animals", "text": "Boats sail out from Muscat early in the morning to find dolphins. Pods of spinner dolphins leap and twirl out of the water, and sometimes hundreds swim together." },
-    { "topic": "animals", "text": "Sea turtles crawl onto beaches along the coast near Muscat at night to lay their eggs in the sand. Weeks later, tiny hatchlings dig out and scurry down to the sea." },
-    { "topic": "sports", "text": "Camel racing is a beloved sport around Muscat. The camels gallop along a sandy track, and the owners drive alongside in cars, cheering their animals on." },
-    { "topic": "music", "text": "Muscat has a Royal Opera House with marble floors and carved wood, where musicians from around the world perform. Oman also started the first symphony orchestra in the Arabian Gulf." },
-    { "topic": "government", "text": "Muscat is the capital of Oman, a country ruled by a sultan. Each November, the city is decorated with lights and red, white, and green flags for Oman's National Day." }
+    {
+      "topic": "geography",
+      "text": "Muscat lies on the coast of the Gulf of Oman, squeezed between the sparkling sea and the rocky brown Hajar Mountains. The city stretches long and thin along the shore.",
+      "levels": {
+        "starter": "Muscat sits by the sea. Rocky mountains are right behind it!",
+        "early": "Muscat is squeezed between the sea and rocky mountains. The city is long and thin!",
+        "growing": "Muscat lies on the Gulf of Oman. It is squeezed between the sparkling sea and the rocky Hajar Mountains. The city stretches long and thin along the shore."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Summers in Muscat are very hot, with temperatures often climbing above 110 degrees. The sky is sunny almost every day of the year, and rain is rare.",
+      "levels": {
+        "starter": "Muscat is very hot in summer! It is sunny almost every day.",
+        "early": "Summers in Muscat often get above 110 degrees! It is sunny almost every day, and rain is rare.",
+        "growing": "Summers in Muscat are very hot, often climbing above 110 degrees. The sky is sunny almost every day of the year, and rain is rare."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The dark, jagged mountains around Muscat are made of rock that was once the floor of an ancient ocean, pushed up onto land. Scientists travel from all over the world to study them.",
+      "levels": {
+        "starter": "These mountains were once the ocean floor! They are near Muscat.",
+        "early": "The rock in Muscat's mountains was once an ocean floor! Scientists come from all over to study it.",
+        "growing": "The dark, jagged mountains around Muscat are made of rock from an ancient ocean floor. It was pushed up onto land! Scientists travel from all over the world to study them."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than a million people live in Muscat, making it the biggest city in Oman. Many of them moved there from other countries to work, so you hear many languages.",
+      "levels": {
+        "starter": "Muscat is the biggest city in Oman! People come from many lands.",
+        "early": "More than a million people live in Muscat. It is the biggest city in Oman!",
+        "growing": "More than a million people live in Muscat, the biggest city in Oman. Many moved there from other countries to work, so you hear many languages."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Grand Mosque in Muscat has one of the largest handmade carpets in the world. It took about 600 weavers four years to make, and it covers a floor the size of a football field.",
+      "levels": {
+        "starter": "The Grand Mosque has a huge carpet! People made it by hand.",
+        "early": "The Grand Mosque in Muscat has a giant handmade carpet. About 600 weavers worked on it for four years!",
+        "growing": "Muscat's Grand Mosque has one of the world's largest handmade carpets. About 600 weavers took four years to make it. It covers a floor the size of a football field!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Inside the Grand Mosque hangs a chandelier about 46 feet tall, as high as a four-story building. It sparkles with thousands of crystals and glows with hundreds of lights.",
+      "levels": {
+        "starter": "A huge chandelier hangs in the mosque! It is very tall and sparkly.",
+        "early": "The Grand Mosque has a chandelier about 46 feet tall! It sparkles with thousands of crystals.",
+        "growing": "A chandelier about 46 feet tall hangs inside the Grand Mosque. That is as high as a four-story building! It sparkles with thousands of crystals and glows with hundreds of lights."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Al Alam Palace is the sultan's palace in old Muscat, with bold blue and gold columns. Two old stone forts built by Portuguese sailors stand guard on the rocks on either side.",
+      "levels": {
+        "starter": "The sultan's palace is blue and gold! Two old forts stand by it.",
+        "early": "The sultan's palace in Muscat has blue and gold columns. Two old stone forts stand guard nearby!",
+        "growing": "Al Alam Palace, the sultan's palace in old Muscat, has bold blue and gold columns. Portuguese sailors built two old stone forts on the rocks on either side. They stand guard!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Mutrah Souq is one of the oldest markets in Arabia. Under its wooden roof, shopkeepers sell frankincense, silver jewelry, colorful cloth, and spices piled in fragrant heaps.",
+      "levels": {
+        "starter": "Mutrah Souq is a very old market! It smells of spices.",
+        "early": "Mutrah Souq is one of the oldest markets in Arabia. Shops sell silver, cloth, and spices!",
+        "growing": "The Mutrah Souq is one of the oldest markets in Arabia. Under its wooden roof, shopkeepers sell frankincense, silver jewelry, cloth, and spices in fragrant heaps."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A giant white incense burner, as big as a small building, stands on a hilltop above Muscat's harbor. From the park around it, you can see the whole bay and the boats below.",
+      "levels": {
+        "starter": "A giant incense burner sits up high! You can see the whole bay.",
+        "early": "A giant white incense burner sits above Muscat's harbor. It is as big as a small building!",
+        "growing": "A giant incense burner sits on a hilltop above Muscat's harbor. It is as big as a small building! From its park, you can see the whole bay and the boats below."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Buildings in Muscat must be painted white or light colors, and there are no tall skyscrapers. From the sea, the city looks like rows of white sugar cubes against the mountains.",
+      "levels": {
+        "starter": "Muscat's buildings are white or light! They look like sugar cubes.",
+        "early": "Buildings in Muscat must be white or light colors. From the sea, they look like sugar cubes!",
+        "growing": "Buildings in Muscat must be painted white or light colors. There are no tall skyscrapers! From the sea, the city looks like rows of white sugar cubes against the mountains."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Men in Muscat wear a long white robe called a dishdasha and an embroidered round cap called a kumma. The robe has a little tassel at the neck that is often dipped in perfume.",
+      "levels": {
+        "starter": "Men in Muscat wear long white robes! The robe has a little tassel.",
+        "early": "Men in Muscat wear long white robes called dishdashas. Each robe's tassel is often dipped in perfume!",
+        "growing": "Men in Muscat wear a long white robe called a dishdasha. They also wear an embroidered round cap called a kumma. The robe's little neck tassel is often dipped in perfume!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "When you visit a home in Muscat, you are served sweet dates and tiny cups of coffee flavored with cardamom. Gently shaking your empty cup is the polite way to say you have had enough.",
+      "levels": {
+        "starter": "In Muscat, guests get dates and coffee. Shake your cup when you are done!",
+        "early": "Guests in Muscat get dates and tiny cups of coffee. Gently shake your empty cup when you have had enough!",
+        "growing": "Visitors to a Muscat home get sweet dates and tiny cups of cardamom coffee. Gently shaking your empty cup is the polite way to say you have had enough."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Frankincense, a tree sap that smells sweet and smoky when burned, has been treasured in Oman for thousands of years. Homes in Muscat burn it to welcome guests.",
+      "levels": {
+        "starter": "Frankincense smells sweet and smoky! Homes in Muscat burn it.",
+        "early": "Frankincense is a tree sap that smells sweet and smoky. Homes in Muscat burn it to welcome guests!",
+        "growing": "Frankincense is a tree sap that smells sweet and smoky when burned. It has been treasured in Oman for thousands of years. Homes in Muscat burn it to welcome guests."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Arabic is the official language of Muscat, and English is spoken widely too. Because Omani sailors once traded with East Africa, some families in the city also speak Swahili.",
+      "levels": {
+        "starter": "People in Muscat speak Arabic. Some speak Swahili too!",
+        "early": "Arabic is the official language of Muscat. Many people speak English too. Some families even speak Swahili!",
+        "growing": "Arabic is the official language of Muscat, and English is widely spoken too. Omani sailors once traded with East Africa, so some families also speak Swahili."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Muscat are Muslim, and the call to prayer sounds from mosques across the city five times each day. Muscat also has Hindu temples and churches for people from other lands.",
+      "levels": {
+        "starter": "Most people in Muscat are Muslim. Prayer calls ring out each day!",
+        "early": "Most people in Muscat are Muslim. The call to prayer sounds five times a day! There are temples and churches too.",
+        "growing": "Most people in Muscat are Muslim. The call to prayer sounds from mosques five times each day. Muscat also has Hindu temples and churches for people from other lands."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "For special holidays in Muscat, families make shuwa, meat rubbed with spices, wrapped in banana leaves, and buried in a sand oven to cook slowly for a day or two.",
+      "levels": {
+        "starter": "Shuwa meat cooks in a sand oven! It cooks for a day or two.",
+        "early": "Muscat families make shuwa for holidays. Spiced meat is buried in a sand oven! It cooks slowly for a day or two.",
+        "growing": "For special holidays in Muscat, families make shuwa. Meat is rubbed with spices and wrapped in banana leaves. Then it is buried in a sand oven for a day or two."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Omani halwa is a sticky, jelly-like sweet made with sugar, rosewater, saffron, and nuts. In Muscat, it is served to guests in a big dish, and everyone takes a spoonful.",
+      "levels": {
+        "starter": "Halwa is a sticky sweet! Everyone takes a spoonful.",
+        "early": "Omani halwa is a sticky, jelly-like sweet. In Muscat, guests share it from a big dish!",
+        "growing": "Omani halwa is a sticky, jelly-like sweet made with sugar, rosewater, saffron, and nuts. In Muscat, guests are served it in a big dish, and everyone takes a spoonful."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Dates are eaten every day in Muscat, and Oman grows dozens of kinds. Some are soft and sticky like caramel, while others are drier and chewier.",
+      "levels": {
+        "starter": "People in Muscat eat dates every day! Some are soft like caramel.",
+        "early": "Dates are eaten every day in Muscat. Oman grows dozens of kinds! Some are as sticky as caramel.",
+        "growing": "People in Muscat eat dates every day, and Oman grows dozens of kinds. Some are soft and sticky like caramel. Others are drier and chewier."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Muscat has been a busy seaport for more than a thousand years. Omani sailors set out from its harbor in wooden boats called dhows to trade with India and Africa.",
+      "levels": {
+        "starter": "Muscat is a very old port! Boats sailed from it to India.",
+        "early": "For over a thousand years, Muscat has been a port. Sailors left in dhows to trade with India and Africa!",
+        "growing": "Muscat has been a busy seaport for more than a thousand years. Omani sailors left its harbor in wooden dhows to trade with India and Africa."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "About 500 years ago, Portuguese sailors built stone forts on the cliffs above Muscat's harbor. The forts still stand, watching over the water just as they did long ago.",
+      "levels": {
+        "starter": "Old forts sit above Muscat's harbor! They still watch the water.",
+        "early": "Portuguese sailors built forts above Muscat's harbor long ago. The forts still stand!",
+        "growing": "About 500 years ago, Portuguese sailors built stone forts on the cliffs above Muscat's harbor. They still stand there, watching over the water like long ago."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Boats sail out from Muscat early in the morning to find dolphins. Pods of spinner dolphins leap and twirl out of the water, and sometimes hundreds swim together.",
+      "levels": {
+        "starter": "Boats from Muscat go find dolphins! They leap and spin.",
+        "early": "Boats leave Muscat early to find dolphins. Spinner dolphins leap and twirl out of the water!",
+        "growing": "Boats sail out from Muscat early in the morning to find dolphins. Spinner dolphins leap and twirl out of the water, and sometimes hundreds swim together!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Sea turtles crawl onto beaches along the coast near Muscat at night to lay their eggs in the sand. Weeks later, tiny hatchlings dig out and scurry down to the sea.",
+      "levels": {
+        "starter": "Sea turtles lay eggs near Muscat! Baby turtles run to the sea.",
+        "early": "At night, sea turtles lay eggs on beaches near Muscat. Weeks later, tiny babies hurry to the sea!",
+        "growing": "At night, sea turtles crawl onto beaches near Muscat to lay their eggs. Weeks later, tiny hatchlings dig out and scurry down to the sea."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Camel racing is a beloved sport around Muscat. The camels gallop along a sandy track, and the owners drive alongside in cars, cheering their animals on.",
+      "levels": {
+        "starter": "Camels race near Muscat! Owners drive by and cheer.",
+        "early": "Camel racing is loved around Muscat. Owners drive cars beside the camels, cheering them on!",
+        "growing": "Camel racing is a beloved sport around Muscat. The camels gallop along a sandy track. Their owners drive alongside in cars, cheering them on!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Muscat has a Royal Opera House with marble floors and carved wood, where musicians from around the world perform. Oman also started the first symphony orchestra in the Arabian Gulf.",
+      "levels": {
+        "starter": "Muscat has a royal opera house! Musicians come from far away.",
+        "early": "Muscat has a Royal Opera House with marble floors. Musicians from around the world play there!",
+        "growing": "Muscat's Royal Opera House has marble floors and carved wood. Musicians from around the world perform there. Oman also started the first symphony orchestra in the Arabian Gulf."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Muscat is the capital of Oman, a country ruled by a sultan. Each November, the city is decorated with lights and red, white, and green flags for Oman's National Day.",
+      "levels": {
+        "starter": "Muscat is the capital of Oman! A sultan rules Oman.",
+        "early": "Muscat is the capital of Oman. In November, lights and flags fill the city!",
+        "growing": "Muscat is the capital of Oman, a country ruled by a sultan. Each November, Muscat celebrates Oman's National Day. The city is decorated with lights and red, white, and green flags."
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "The Green Mountains run down the middle of Vermont like a backbone. The Long Trail follows them for about 270 miles from one end of the state to the other." },
-    { "topic": "geography", "text": "Lake Champlain stretches more than 100 miles along Vermont's western edge. Some people say a friendly lake monster named Champ lives in it!" },
-    { "topic": "geography", "text": "Mount Mansfield is Vermont's tallest mountain. From far away, its peaks look like the profile of a face, with a forehead, a nose, and a chin." },
-    { "topic": "geography", "text": "Vermont is the only state in New England that does not touch the ocean. Instead, it has rolling hills, green valleys, and thick forests." },
-    { "topic": "population", "text": "Only about 650,000 people live in Vermont, fewer than in almost any other state. Montpelier is the smallest state capital in the country." },
-    { "topic": "language", "text": "The name Vermont comes from the French words for green mountain. Most Vermonters speak English, and some families near Canada also speak French." },
-    { "topic": "culture", "text": "On Town Meeting Day each March, neighbors in Vermont towns gather in one room to talk and vote on how their town should be run." },
-    { "topic": "culture", "text": "Every fall, Vermont's hillsides turn bright red, orange, and gold. Visitors called leaf peepers come from far away just to see the colors." },
-    { "topic": "food", "text": "Vermont makes more maple syrup than any other state. It takes about 40 gallons of tree sap boiled down to make just one gallon of syrup." },
-    { "topic": "food", "text": "A Vermont treat called sugar on snow is made by pouring hot maple syrup onto fresh snow, where it turns chewy like taffy." },
-    { "topic": "food", "text": "Vermont is famous for sharp cheddar cheese, made from the milk of the many dairy cows that graze on its green hills." },
-    { "topic": "food", "text": "Apple pie is the official state pie of Vermont, and a state law suggests serving it with a glass of milk, a slice of cheddar, or a scoop of ice cream." },
-    { "topic": "religion", "text": "Many Vermonters are Christian. Nearly every village has a small white church with a tall steeple standing beside the town green." },
-    { "topic": "history", "text": "Before it joined the United States, Vermont was its own independent republic for 14 years. It became the fourteenth state in 1791." },
-    { "topic": "history", "text": "Vermont's first constitution was one of the first in the world to say that no person could be kept as a slave." },
-    { "topic": "landmarks", "text": "Vermont has more than 100 covered bridges. These wooden bridges have roofs and walls to protect them from snow and rain." },
-    { "topic": "landmarks", "text": "The Vermont State House in Montpelier has a shiny golden dome, topped by a statue of a goddess holding a bundle of wheat." },
-    { "topic": "landmarks", "text": "The Bennington Battle Monument is a stone tower about 306 feet tall, the tallest structure in all of Vermont." },
-    { "topic": "animals", "text": "The Morgan horse, a strong and gentle breed, was first raised in Vermont more than 200 years ago. It is the official state animal." },
-    { "topic": "animals", "text": "Moose wander Vermont's northern forests. A grown moose can stand six feet tall at the shoulder and weigh more than 1,000 pounds." },
-    { "topic": "sports", "text": "Vermont is a skiing state, with big mountains like Stowe and Jay Peak. Modern snowboarding got its start here too, when a Vermonter began building boards in his barn." },
-    { "topic": "people", "text": "Calvin Coolidge was born in the tiny village of Plymouth Notch. When he became president, his own father swore him in by lamplight in the family home." },
-    { "topic": "science", "text": "Wilson Bentley of Jericho, Vermont, was the first person to photograph a single snowflake, and he proved that no two snowflakes are exactly alike." },
-    { "topic": "government", "text": "Vermont does not allow any billboards along its roads, so drivers see only trees, farms, and mountains out the window." },
-    { "topic": "fun", "text": "At an ice cream factory in Waterbury, there is a Flavor Graveyard with little tombstones for ice cream flavors that are no longer made." }
+    {
+      "topic": "geography",
+      "text": "The Green Mountains run down the middle of Vermont like a backbone. The Long Trail follows them for about 270 miles from one end of the state to the other.",
+      "levels": {
+        "starter": "The Green Mountains run down Vermont. A long trail goes along them!",
+        "early": "The Green Mountains run down the middle of Vermont. The Long Trail follows them for about 270 miles!",
+        "growing": "The Green Mountains run down the middle of Vermont like a backbone. The Long Trail follows them for about 270 miles, end to end!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Lake Champlain stretches more than 100 miles along Vermont's western edge. Some people say a friendly lake monster named Champ lives in it!",
+      "levels": {
+        "starter": "Lake Champlain is very long. Some say a nice monster lives there!",
+        "early": "Lake Champlain runs more than 100 miles along Vermont. Some say a friendly lake monster named Champ lives there!",
+        "growing": "Lake Champlain stretches for more than 100 miles along the western edge of Vermont. Some people say a friendly lake monster named Champ lives there!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Mount Mansfield is Vermont's tallest mountain. From far away, its peaks look like the profile of a face, with a forehead, a nose, and a chin.",
+      "levels": {
+        "starter": "Vermont's tallest mountain is Mount Mansfield. It looks like a face!",
+        "early": "Mount Mansfield is Vermont's tallest mountain. From far away, it looks like a face! It has a nose and a chin.",
+        "growing": "Mount Mansfield is Vermont's tallest mountain. From far away, its peaks look like a face seen from the side. You can spot a forehead, a nose, and a chin!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Vermont is the only state in New England that does not touch the ocean. Instead, it has rolling hills, green valleys, and thick forests.",
+      "levels": {
+        "starter": "Vermont does not touch the ocean. It has green hills!",
+        "early": "In New England, only Vermont does not touch the ocean. It has hills, valleys, and thick forests instead!",
+        "growing": "Vermont is the only New England state with no ocean shore. It has rolling hills, green valleys, and thick forests instead."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Only about 650,000 people live in Vermont, fewer than in almost any other state. Montpelier is the smallest state capital in the country.",
+      "levels": {
+        "starter": "Vermont has fewer people than most states. Its capital is the smallest of all!",
+        "early": "Only about 650,000 people live in Vermont. Montpelier is the smallest state capital in the country!",
+        "growing": "Only about 650,000 people live in Vermont, fewer than in almost any other state. Its capital, Montpelier, is the smallest state capital in the country."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Vermont comes from the French words for green mountain. Most Vermonters speak English, and some families near Canada also speak French.",
+      "levels": {
+        "starter": "Vermont means green mountain. It comes from French!",
+        "early": "The name Vermont comes from French words for green mountain. Most Vermonters speak English. Some families near Canada also speak French!",
+        "growing": "Vermont's name comes from French words that mean green mountain. Most Vermonters speak English, and some families near Canada also speak French."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "On Town Meeting Day each March, neighbors in Vermont towns gather in one room to talk and vote on how their town should be run.",
+      "levels": {
+        "starter": "In Vermont, neighbors meet each March. They talk and vote in one room!",
+        "early": "Each March, Vermont towns have Town Meeting Day. Neighbors meet in one room to talk and vote!",
+        "growing": "On Town Meeting Day each March, neighbors in Vermont towns gather in one room. They talk and vote on how their town should be run."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every fall, Vermont's hillsides turn bright red, orange, and gold. Visitors called leaf peepers come from far away just to see the colors.",
+      "levels": {
+        "starter": "Vermont hills turn red in the fall. People come from far to see!",
+        "early": "Every fall, Vermont's hills turn red, orange, and gold. Leaf peepers come from far away to see them!",
+        "growing": "Every fall, Vermont's hillsides turn bright red, orange, and gold. Visitors called leaf peepers travel from far away just to see the colors!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Vermont makes more maple syrup than any other state. It takes about 40 gallons of tree sap boiled down to make just one gallon of syrup.",
+      "levels": {
+        "starter": "Vermont makes the most maple syrup! It comes from trees.",
+        "early": "Vermont makes the most maple syrup of any state. About 40 gallons of sap make just one gallon!",
+        "growing": "Vermont makes more maple syrup than any other state. To make one gallon of syrup, about 40 gallons of tree sap are boiled down!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A Vermont treat called sugar on snow is made by pouring hot maple syrup onto fresh snow, where it turns chewy like taffy.",
+      "levels": {
+        "starter": "Sugar on snow is a Vermont treat. Hot syrup gets chewy on snow!",
+        "early": "Sugar on snow is a Vermont treat. Hot maple syrup is poured onto fresh snow. It turns chewy like taffy!",
+        "growing": "Sugar on snow is a Vermont treat. To make it, pour hot maple syrup onto fresh snow. It turns chewy, just like taffy!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Vermont is famous for sharp cheddar cheese, made from the milk of the many dairy cows that graze on its green hills.",
+      "levels": {
+        "starter": "Vermont is famous for cheese. Cows eat grass on green hills!",
+        "early": "Vermont is famous for sharp cheddar cheese. It is made from the milk of dairy cows!",
+        "growing": "Vermont is famous for sharp cheddar cheese. Many dairy cows graze on its green hills, and their milk makes the cheese."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Apple pie is the official state pie of Vermont, and a state law suggests serving it with a glass of milk, a slice of cheddar, or a scoop of ice cream.",
+      "levels": {
+        "starter": "Apple pie is the Vermont state pie. You can have it with ice cream!",
+        "early": "Apple pie is Vermont's state pie. A law suggests milk, cheddar, or ice cream with it!",
+        "growing": "Apple pie is the official state pie of Vermont. A state law suggests serving it with milk, cheddar, or a scoop of ice cream!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many Vermonters are Christian. Nearly every village has a small white church with a tall steeple standing beside the town green.",
+      "levels": {
+        "starter": "Many Vermont towns have a white church. It has a tall, pointy top!",
+        "early": "Many Vermonters are Christian. Nearly every village has a small white church. It stands by the town green!",
+        "growing": "Many Vermonters are Christian. Nearly every village has a small white church with a tall steeple. It stands beside the town green."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Before it joined the United States, Vermont was its own independent republic for 14 years. It became the fourteenth state in 1791.",
+      "levels": {
+        "starter": "Long ago, Vermont was its own country! Then it joined the United States.",
+        "early": "Long ago, Vermont was its own country for 14 years! Then it became the fourteenth state.",
+        "growing": "For 14 years, Vermont was its own independent republic. Then, in 1791, it joined the United States as the fourteenth state."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Vermont's first constitution was one of the first in the world to say that no person could be kept as a slave.",
+      "levels": {
+        "starter": "Vermont made a rule long ago. No person could be a slave!",
+        "early": "Vermont's first constitution made a rule. No person could be kept as a slave! It was one of the world's first.",
+        "growing": "Vermont's first constitution said that no person could be kept as a slave. It was one of the first in the world to say so!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Vermont has more than 100 covered bridges. These wooden bridges have roofs and walls to protect them from snow and rain.",
+      "levels": {
+        "starter": "Vermont has lots of bridges with roofs! The roofs keep off snow.",
+        "early": "Vermont has more than 100 covered bridges! These wooden bridges have roofs and walls. They keep out snow and rain.",
+        "growing": "There are more than 100 covered bridges in Vermont. Each wooden bridge has a roof and walls to protect it from snow and rain."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Vermont State House in Montpelier has a shiny golden dome, topped by a statue of a goddess holding a bundle of wheat.",
+      "levels": {
+        "starter": "Vermont's State House has a gold dome. A statue stands on top!",
+        "early": "Vermont's State House has a shiny golden dome. On top is a statue of a goddess holding wheat!",
+        "growing": "The Vermont State House in Montpelier has a shiny golden dome. A statue of a goddess holding a bundle of wheat stands on top!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Bennington Battle Monument is a stone tower about 306 feet tall, the tallest structure in all of Vermont.",
+      "levels": {
+        "starter": "Vermont has a very tall stone tower. Nothing there is taller!",
+        "early": "The Bennington Battle Monument is a tall stone tower. It is about 306 feet tall! Nothing in Vermont is taller.",
+        "growing": "The Bennington Battle Monument is a stone tower about 306 feet tall. It is the tallest structure in all of Vermont!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Morgan horse, a strong and gentle breed, was first raised in Vermont more than 200 years ago. It is the official state animal.",
+      "levels": {
+        "starter": "The Morgan horse is strong and gentle. It is from Vermont!",
+        "early": "The Morgan horse is strong and gentle. It was first raised in Vermont! It is the state animal.",
+        "growing": "The Morgan horse is a strong and gentle breed. It was first raised in Vermont more than 200 years ago. It is the official state animal!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Moose wander Vermont's northern forests. A grown moose can stand six feet tall at the shoulder and weigh more than 1,000 pounds.",
+      "levels": {
+        "starter": "Moose live in the woods of Vermont. They are very big!",
+        "early": "Moose wander in Vermont's forests. A grown moose can stand six feet at the shoulder!",
+        "growing": "Moose wander through Vermont's northern forests. A grown moose can stand six feet tall at the shoulder. It can weigh more than 1,000 pounds!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Vermont is a skiing state, with big mountains like Stowe and Jay Peak. Modern snowboarding got its start here too, when a Vermonter began building boards in his barn.",
+      "levels": {
+        "starter": "Modern snowboarding began in Vermont. A man made boards in his barn!",
+        "early": "Vermont is a skiing state, with big mountains like Stowe. Modern snowboarding started there too! A man built boards in his barn.",
+        "growing": "Vermont is a skiing state, with big mountains like Stowe and Jay Peak. Modern snowboarding got its start there too, when a Vermonter built boards in his barn."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Calvin Coolidge was born in the tiny village of Plymouth Notch. When he became president, his own father swore him in by lamplight in the family home.",
+      "levels": {
+        "starter": "Calvin Coolidge came from a tiny village. His dad swore him in as president!",
+        "early": "Calvin Coolidge was born in tiny Plymouth Notch. His father swore him in as president by lamplight!",
+        "growing": "Calvin Coolidge was born in the tiny village of Plymouth Notch. When he became president, his father swore him in by lamplight at the family home."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Wilson Bentley of Jericho, Vermont, was the first person to photograph a single snowflake, and he proved that no two snowflakes are exactly alike.",
+      "levels": {
+        "starter": "Wilson Bentley took photos of snowflakes. No two are the same!",
+        "early": "Wilson Bentley was the first to photograph a snowflake! He showed no two are exactly alike.",
+        "growing": "Wilson Bentley of Jericho, Vermont, was the first person to photograph a single snowflake. He proved that no two snowflakes are exactly alike!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Vermont does not allow any billboards along its roads, so drivers see only trees, farms, and mountains out the window.",
+      "levels": {
+        "starter": "Vermont roads have no big ad signs. You see trees and farms instead!",
+        "early": "Vermont does not allow billboards along its roads. Drivers see only trees, farms, and mountains!",
+        "growing": "Vermont does not allow any billboards along its roads. Out the window, drivers see only trees, farms, and mountains."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "At an ice cream factory in Waterbury, there is a Flavor Graveyard with little tombstones for ice cream flavors that are no longer made.",
+      "levels": {
+        "starter": "Some ice cream flavors stopped being made. In Waterbury, they get little stones!",
+        "early": "An ice cream factory in Waterbury has a Flavor Graveyard. It has little tombstones for flavors no longer made!",
+        "growing": "At an ice cream factory in Waterbury, there is a Flavor Graveyard. Little tombstones mark ice cream flavors that are no longer made!"
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-ca",
   "facts": [
-    { "topic": "population", "text": "About 4 million people live in Los Angeles, making it the second-biggest city in the United States. More than 13 million live in the wide area around it." },
-    { "topic": "language", "text": "Los Angeles means The Angels in Spanish. Its full name when it was founded was much longer, The Town of Our Lady the Queen of the Angels, which is why it is nicknamed the City of Angels." },
-    { "topic": "language", "text": "English and Spanish are both heard everywhere in Los Angeles, and people in the city speak more than 100 other languages at home, including Korean, Armenian, Tagalog, and Chinese." },
-    { "topic": "geography", "text": "Los Angeles stretches from sandy Pacific beaches to tall mountains. The San Gabriel Mountains rise behind the city, and some peaks get snow while people swim at the beach below." },
-    { "topic": "geography", "text": "Los Angeles has a sunny, mild climate with about 300 sunny days a year and only about 15 inches of rain, almost all of it falling in winter." },
-    { "topic": "history", "text": "Los Angeles was founded in 1781 by 44 settlers from Mexico who built a small farming town beside a river. Olvera Street, the oldest street in the city, still stands where they settled." },
-    { "topic": "history", "text": "Los Angeles hosted the Summer Olympics in 1932 and again in 1984, and both times the athletes competed in a giant stadium called the Coliseum." },
-    { "topic": "culture", "text": "Hollywood, a neighborhood of Los Angeles, is the movie capital of the world. Movie makers moved here in the early 1900s because the sunshine let them film outdoors almost every day." },
-    { "topic": "landmarks", "text": "The Hollywood Sign sits on a hillside above Los Angeles, with letters about 45 feet tall. It was first built in 1923 as an advertisement for houses, and it originally said Hollywoodland." },
-    { "topic": "landmarks", "text": "Along the Hollywood Walk of Fame, more than 2,700 pink stars set in the sidewalk honor movie stars, singers, and even cartoon characters like Mickey Mouse and Snoopy." },
-    { "topic": "landmarks", "text": "Outside the Chinese Theatre in Hollywood, famous actors have pressed their hands and feet into wet cement for almost 100 years, so visitors can compare hand sizes with the stars." },
-    { "topic": "landmarks", "text": "Griffith Observatory sits on a hill above Los Angeles. Visitors look through its big telescope for free at night and see the city lights spread out like a glittering carpet below." },
-    { "topic": "science", "text": "In the middle of Los Angeles, black tar still bubbles up from the ground at the La Brea Tar Pits. Scientists have dug up bones of mammoths, saber-toothed cats, and dire wolves trapped there long ago." },
-    { "topic": "science", "text": "Los Angeles sits near the San Andreas Fault, where two giant pieces of the Earth's crust slide past each other. The city creeps a couple of inches closer to San Francisco every year!" },
-    { "topic": "landmarks", "text": "The Watts Towers are tall, lacy spires in Los Angeles built by one man, Simon Rodia, over 33 years using steel, cement, broken bottles, and seashells, all by hand." },
-    { "topic": "landmarks", "text": "Venice Beach in Los Angeles has real canals with little bridges, built more than 100 years ago to look like Venice, Italy. Ducks paddle past the houses along the water." },
-    { "topic": "fun", "text": "Angels Flight in downtown Los Angeles is one of the shortest railways in the world. Its two little orange cars carry riders up a steep hill about the length of a football field." },
-    { "topic": "food", "text": "The French dip sandwich and the Cobb salad were both invented in Los Angeles. Tacos are everywhere too, and food trucks park on street corners serving them late into the night." },
-    { "topic": "religion", "text": "Los Angeles has a huge Catholic cathedral downtown and an old Spanish mission in the San Fernando Valley, plus many synagogues, mosques, Buddhist temples, and churches of every kind." },
-    { "topic": "animals", "text": "Mountain lions live in the hills right inside Los Angeles, and coyotes trot through neighborhoods at night. Flocks of wild green parrots squawk in the city's palm trees." },
-    { "topic": "animals", "text": "Gray whales swim past the coast of Los Angeles every winter on their long trip from Alaska to Mexico, and boats take families out to watch them spout and splash." },
-    { "topic": "sports", "text": "Los Angeles has famous teams in every big sport, like the Dodgers in baseball and the Lakers in basketball. Dodger Stadium is one of the oldest ballparks in the major leagues." },
-    { "topic": "music", "text": "The Capitol Records building in Hollywood looks like a stack of records on a turntable. A light on its tall needle blinks the word Hollywood in Morse code every night." },
-    { "topic": "people", "text": "Walt Disney drew Mickey Mouse for the first time at his small Los Angeles studio in 1928. His company grew into one of the biggest entertainment companies in the world." },
-    { "topic": "holidays", "text": "Every Chinese New Year, the Golden Dragon Parade twists through the streets of Los Angeles's Chinatown with dancers, drums, and a long dragon costume carried by many people." }
+    {
+      "topic": "population",
+      "text": "About 4 million people live in Los Angeles, making it the second-biggest city in the United States. More than 13 million live in the wide area around it.",
+      "levels": {
+        "starter": "So many people live in Los Angeles! It is a huge city.",
+        "early": "About 4 million people live in Los Angeles. It is the second-biggest city in America!",
+        "growing": "About 4 million people live in Los Angeles, the second-biggest city in the United States. More than 13 million live in the wide area around it!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Los Angeles means The Angels in Spanish. Its full name when it was founded was much longer, The Town of Our Lady the Queen of the Angels, which is why it is nicknamed the City of Angels.",
+      "levels": {
+        "starter": "Los Angeles means The Angels in Spanish. It is called the City of Angels!",
+        "early": "Los Angeles means The Angels in Spanish. Its first name was much longer! It is called the City of Angels.",
+        "growing": "Los Angeles means The Angels in Spanish. Its full first name was The Town of Our Lady the Queen of the Angels! That is why it is called the City of Angels."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English and Spanish are both heard everywhere in Los Angeles, and people in the city speak more than 100 other languages at home, including Korean, Armenian, Tagalog, and Chinese.",
+      "levels": {
+        "starter": "Los Angeles has lots of languages! You hear English and Spanish all over.",
+        "early": "You hear English and Spanish all over Los Angeles. People there speak more than 100 other languages too!",
+        "growing": "English and Spanish are heard everywhere in Los Angeles. People speak more than 100 other languages at home, like Korean, Armenian, Tagalog, and Chinese!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Los Angeles stretches from sandy Pacific beaches to tall mountains. The San Gabriel Mountains rise behind the city, and some peaks get snow while people swim at the beach below.",
+      "levels": {
+        "starter": "Los Angeles has beaches and mountains. Snow is on top. People swim below!",
+        "early": "Los Angeles stretches from sandy beaches to tall mountains. Some peaks get snow while people swim below!",
+        "growing": "Los Angeles stretches from sandy Pacific beaches to tall mountains. The San Gabriel Mountains rise behind the city. Some peaks get snow while people swim at the beach below!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Los Angeles has a sunny, mild climate with about 300 sunny days a year and only about 15 inches of rain, almost all of it falling in winter.",
+      "levels": {
+        "starter": "Los Angeles is sunny! It does not rain a lot.",
+        "early": "Los Angeles has about 300 sunny days a year. Almost all its rain falls in winter!",
+        "growing": "Los Angeles has a sunny, mild climate with about 300 sunny days a year. It gets only about 15 inches of rain, almost all in winter!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Los Angeles was founded in 1781 by 44 settlers from Mexico who built a small farming town beside a river. Olvera Street, the oldest street in the city, still stands where they settled.",
+      "levels": {
+        "starter": "Los Angeles began as a farm town. People from Mexico built it!",
+        "early": "Los Angeles was started by 44 settlers from Mexico. They built a small farming town by a river!",
+        "growing": "Los Angeles was founded in 1781 by 44 settlers from Mexico. They built a small farming town beside a river. Olvera Street, the city's oldest street, still stands where they settled."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Los Angeles hosted the Summer Olympics in 1932 and again in 1984, and both times the athletes competed in a giant stadium called the Coliseum.",
+      "levels": {
+        "starter": "Los Angeles had the Olympics two times! They were in a giant stadium.",
+        "early": "Los Angeles hosted the Summer Olympics two times. Both times, athletes competed in the Coliseum!",
+        "growing": "Los Angeles hosted the Summer Olympics in 1932 and again in 1984. Both times, the athletes competed in a giant stadium called the Coliseum."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Hollywood, a neighborhood of Los Angeles, is the movie capital of the world. Movie makers moved here in the early 1900s because the sunshine let them film outdoors almost every day.",
+      "levels": {
+        "starter": "Hollywood is the home of movies! Sunny days let people film outside.",
+        "early": "Hollywood is the movie capital of the world. Movie makers came for the sunshine. They could film outside almost every day!",
+        "growing": "Hollywood, a neighborhood of Los Angeles, is the movie capital of the world. Movie makers moved here in the early 1900s for the sunshine. It let them film outdoors almost every day!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Hollywood Sign sits on a hillside above Los Angeles, with letters about 45 feet tall. It was first built in 1923 as an advertisement for houses, and it originally said Hollywoodland.",
+      "levels": {
+        "starter": "The Hollywood Sign sits on a hill. Its letters are very big!",
+        "early": "The Hollywood Sign sits on a hill above Los Angeles. It first said Hollywoodland!",
+        "growing": "The Hollywood Sign above Los Angeles has letters about 45 feet tall. It was built in 1923 as an ad for houses. At first, it said Hollywoodland!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Along the Hollywood Walk of Fame, more than 2,700 pink stars set in the sidewalk honor movie stars, singers, and even cartoon characters like Mickey Mouse and Snoopy.",
+      "levels": {
+        "starter": "Hollywood has pink stars in the sidewalk! One is for Mickey Mouse.",
+        "early": "The Walk of Fame has more than 2,700 pink stars! Even Mickey Mouse has one.",
+        "growing": "The Hollywood Walk of Fame has more than 2,700 pink stars in the sidewalk. They honor movie stars, singers, and even cartoon characters like Mickey Mouse and Snoopy!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Outside the Chinese Theatre in Hollywood, famous actors have pressed their hands and feet into wet cement for almost 100 years, so visitors can compare hand sizes with the stars.",
+      "levels": {
+        "starter": "Movie stars press hands into wet cement! You can match your hand to theirs.",
+        "early": "At the Chinese Theatre, stars pressed hands into wet cement. They pressed their feet in too! Visitors compare hand sizes.",
+        "growing": "At the Chinese Theatre in Hollywood, stars press their hands and feet into wet cement. They have done it for almost 100 years! Visitors can compare hand sizes with the stars."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Griffith Observatory sits on a hill above Los Angeles. Visitors look through its big telescope for free at night and see the city lights spread out like a glittering carpet below.",
+      "levels": {
+        "starter": "Griffith Observatory sits on a hill. Its big telescope is free at night!",
+        "early": "Griffith Observatory sits on a hill above Los Angeles. At night, you can use its big telescope for free!",
+        "growing": "Griffith Observatory sits on a hill above Los Angeles. At night, visitors look through its big telescope for free. The city lights spread out below like a glittering carpet!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "In the middle of Los Angeles, black tar still bubbles up from the ground at the La Brea Tar Pits. Scientists have dug up bones of mammoths, saber-toothed cats, and dire wolves trapped there long ago.",
+      "levels": {
+        "starter": "Black tar bubbles up in Los Angeles! Mammoth bones were found there.",
+        "early": "Tar bubbles up at the La Brea Tar Pits! Scientists found mammoth bones there. It is right in Los Angeles.",
+        "growing": "The La Brea Tar Pits are in the middle of Los Angeles. Black tar still bubbles up there! Scientists have dug up bones of mammoths, saber-toothed cats, and dire wolves."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Los Angeles sits near the San Andreas Fault, where two giant pieces of the Earth's crust slide past each other. The city creeps a couple of inches closer to San Francisco every year!",
+      "levels": {
+        "starter": "The ground under Los Angeles moves! It creeps a tiny bit each year.",
+        "early": "Los Angeles sits near the San Andreas Fault. The ground there slides! Each year, the city creeps closer to San Francisco.",
+        "growing": "Los Angeles sits near the San Andreas Fault. There, two giant pieces of Earth's crust slide past each other. Every year, the city creeps a couple of inches closer to San Francisco!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Watts Towers are tall, lacy spires in Los Angeles built by one man, Simon Rodia, over 33 years using steel, cement, broken bottles, and seashells, all by hand.",
+      "levels": {
+        "starter": "One man built the Watts Towers! He used shells and bottles.",
+        "early": "One man, Simon Rodia, built the Watts Towers by hand. It took him 33 years!",
+        "growing": "The Watts Towers are tall, lacy spires in Los Angeles. One man, Simon Rodia, built them by hand over 33 years. He used steel, cement, broken bottles, and seashells!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Venice Beach in Los Angeles has real canals with little bridges, built more than 100 years ago to look like Venice, Italy. Ducks paddle past the houses along the water.",
+      "levels": {
+        "starter": "Venice Beach has canals with little bridges! Ducks swim past the houses.",
+        "early": "Venice Beach has real canals with little bridges! They were built to look like Venice, Italy. Ducks paddle past the houses.",
+        "growing": "Venice Beach in Los Angeles has real canals with little bridges. They were built more than 100 years ago to look like Venice, Italy. Ducks paddle past the houses along the water!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Angels Flight in downtown Los Angeles is one of the shortest railways in the world. Its two little orange cars carry riders up a steep hill about the length of a football field.",
+      "levels": {
+        "starter": "Angels Flight is a very short train! It goes up a steep hill.",
+        "early": "Angels Flight is one of the world's shortest railways! Two little orange cars carry riders up a steep hill.",
+        "growing": "Angels Flight in Los Angeles is one of the world's shortest railways. Its two little orange cars carry riders up a steep hill. It is about as long as a football field!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The French dip sandwich and the Cobb salad were both invented in Los Angeles. Tacos are everywhere too, and food trucks park on street corners serving them late into the night.",
+      "levels": {
+        "starter": "Los Angeles made the French dip sandwich! It has lots of tacos too.",
+        "early": "The French dip sandwich was invented in Los Angeles. So was the Cobb salad! Food trucks sell tacos late at night.",
+        "growing": "The French dip sandwich and the Cobb salad were both invented in Los Angeles. Tacos are everywhere too, and food trucks serve them late into the night!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Los Angeles has a huge Catholic cathedral downtown and an old Spanish mission in the San Fernando Valley, plus many synagogues, mosques, Buddhist temples, and churches of every kind.",
+      "levels": {
+        "starter": "Los Angeles has a huge church! It has lots of places to pray.",
+        "early": "Los Angeles has a huge Catholic cathedral downtown. There is an old Spanish mission too. It has synagogues, mosques, and temples too!",
+        "growing": "Los Angeles has a huge Catholic cathedral downtown. An old Spanish mission stands in the San Fernando Valley. The city also has synagogues, mosques, Buddhist temples, and churches of every kind."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Mountain lions live in the hills right inside Los Angeles, and coyotes trot through neighborhoods at night. Flocks of wild green parrots squawk in the city's palm trees.",
+      "levels": {
+        "starter": "Wild parrots live in Los Angeles! They squawk in palm trees.",
+        "early": "Mountain lions live in the hills of Los Angeles. Wild green parrots squawk in the palm trees!",
+        "growing": "Mountain lions live in the hills right inside Los Angeles. Coyotes trot through neighborhoods at night. Flocks of wild green parrots squawk in the palm trees!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Gray whales swim past the coast of Los Angeles every winter on their long trip from Alaska to Mexico, and boats take families out to watch them spout and splash.",
+      "levels": {
+        "starter": "Gray whales swim past Los Angeles! Boats take families to see them.",
+        "early": "Every winter, gray whales swim past Los Angeles. They go from Alaska to Mexico! Families watch them from boats.",
+        "growing": "Every winter, gray whales swim past Los Angeles. They are on a long trip from Alaska to Mexico. Boats take families out to watch them spout and splash!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Los Angeles has famous teams in every big sport, like the Dodgers in baseball and the Lakers in basketball. Dodger Stadium is one of the oldest ballparks in the major leagues.",
+      "levels": {
+        "starter": "Los Angeles has lots of big teams! The Dodgers play baseball.",
+        "early": "Los Angeles has famous teams in every big sport. The Dodgers play baseball, and the Lakers play basketball!",
+        "growing": "Los Angeles has famous teams in every big sport, like the Dodgers and the Lakers. Dodger Stadium is one of the oldest ballparks in the major leagues!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The Capitol Records building in Hollywood looks like a stack of records on a turntable. A light on its tall needle blinks the word Hollywood in Morse code every night.",
+      "levels": {
+        "starter": "A Hollywood building looks like records! A light on top blinks a word.",
+        "early": "The Capitol Records building looks like a stack of records! A light on top blinks Hollywood in Morse code.",
+        "growing": "The Capitol Records building in Hollywood looks like a stack of records on a turntable. Every night, a light on its tall needle blinks Hollywood in Morse code!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Walt Disney drew Mickey Mouse for the first time at his small Los Angeles studio in 1928. His company grew into one of the biggest entertainment companies in the world.",
+      "levels": {
+        "starter": "Walt Disney drew Mickey Mouse! He did it in Los Angeles.",
+        "early": "Walt Disney first drew Mickey Mouse in Los Angeles. His company grew to be very big!",
+        "growing": "In 1928, Walt Disney first drew Mickey Mouse at his small Los Angeles studio. His company grew into one of the biggest entertainment companies in the world!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every Chinese New Year, the Golden Dragon Parade twists through the streets of Los Angeles's Chinatown with dancers, drums, and a long dragon costume carried by many people.",
+      "levels": {
+        "starter": "A long dragon dances in Los Angeles! Many people carry it.",
+        "early": "Every Chinese New Year, Los Angeles has a dragon parade! Many people carry a long dragon costume.",
+        "growing": "Every Chinese New Year, the Golden Dragon Parade twists through Chinatown in Los Angeles. It has dancers, drums, and a long dragon costume carried by many people!"
+      }
+    }
   ]
 }

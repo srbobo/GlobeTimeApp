@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-de",
   "facts": [
-    { "topic": "government", "text": "Wilmington is the biggest city in Delaware, but it is not the state capital. That job belongs to Dover, a smaller town about 45 miles to the south." },
-    { "topic": "geography", "text": "Wilmington sits where the Christina River and Brandywine Creek meet the wide Delaware River, about halfway between Philadelphia and Baltimore." },
-    { "topic": "geography", "text": "Just south of Wilmington, the Delaware Memorial Bridge carries cars across the Delaware River to New Jersey on two matching suspension bridges side by side." },
-    { "topic": "landmarks", "text": "Fort Christina Park marks the spot where Swedish settlers landed in 1638, and a tall stone monument there was a gift from the people of Sweden." },
-    { "topic": "landmarks", "text": "The Grand Opera House in Wilmington opened in 1871, and its fancy front is made of cast iron painted to look like white marble." },
-    { "topic": "landmarks", "text": "Nemours Estate near Wilmington is a grand mansion with fountains, pools, and some of the largest French-style gardens in North America." },
-    { "topic": "landmarks", "text": "Winterthur, just outside Wilmington, is a mansion with 175 rooms packed with old American furniture and treasures, surrounded by nearly 1,000 acres of gardens and woods." },
-    { "topic": "culture", "text": "Wilmington's Little Italy neighborhood is famous for its Italian restaurants and bakeries, and families have lived there for more than 100 years." },
-    { "topic": "culture", "text": "The Delaware Art Museum in Wilmington holds hundreds of pictures by Howard Pyle, a Wilmington artist who drew the swashbuckling pirates in many old storybooks." },
-    { "topic": "food", "text": "A sandwich called the Bobbie was invented in Wilmington: a roll stuffed with turkey, stuffing, and cranberry sauce, like Thanksgiving dinner you can hold in your hand." },
-    { "topic": "food", "text": "Ships full of bananas from Central America arrive at the Port of Wilmington, which handles more bananas than almost any other port in North America." },
-    { "topic": "food", "text": "Scrapple, a crispy fried slice made of pork and cornmeal, is an old-fashioned breakfast favorite in Wilmington and the rest of Delaware." },
-    { "topic": "language", "text": "Most people in Wilmington speak English, and many families speak Spanish at home, so you will see signs in both languages in some neighborhoods." },
-    { "topic": "population", "text": "Wilmington is Delaware's biggest city, yet only about 70,000 people live there, fewer than in many suburbs of large cities." },
-    { "topic": "religion", "text": "Old Swedes Church in Wilmington was built in 1698 and is one of the oldest churches in the United States still used for worship." },
-    { "topic": "history", "text": "Wilmington began as a Swedish colony called Fort Christina in 1638, named after the young queen of Sweden, and it was the first Swedish settlement in North America." },
-    { "topic": "history", "text": "In 1802, a Frenchman named E. I. du Pont built gunpowder mills along the Brandywine near Wilmington, and his little company grew into one of the biggest in the world." },
-    { "topic": "history", "text": "Thomas Garrett, a Wilmington shopkeeper, worked with Harriet Tubman to help thousands of people escaping slavery find their way to freedom." },
-    { "topic": "science", "text": "Nylon, the stretchy material in stockings, toothbrushes, and parachutes, was invented in 1935 by scientists at a laboratory in Wilmington." },
-    { "topic": "science", "text": "Kevlar, a fiber so strong it can stop a bullet yet light enough to wear, was invented in Wilmington in 1965 by a chemist named Stephanie Kwolek." },
-    { "topic": "animals", "text": "Peregrine falcons, the fastest animals on Earth, nest on top of a skyscraper in downtown Wilmington and swoop over the streets at more than 200 miles per hour." },
-    { "topic": "sports", "text": "The Wilmington Blue Rocks baseball team plays by the river, and whenever they score, a mascot dressed as a giant celery stalk runs out to dance." },
-    { "topic": "music", "text": "Jazz trumpeter Clifford Brown was born in Wilmington, and every summer the city holds a free jazz festival in his honor in the middle of downtown." },
-    { "topic": "holidays", "text": "Every June, Wilmington's Little Italy throws the Saint Anthony's Italian Festival, a week of carnival rides, music, and mountains of pasta and cannoli." },
-    { "topic": "fun", "text": "Delaware has no sales tax, so when you buy a toy or a book in Wilmington, the price on the tag is exactly what you pay at the register." }
+    {
+      "topic": "government",
+      "text": "Wilmington is the biggest city in Delaware, but it is not the state capital. That job belongs to Dover, a smaller town about 45 miles to the south.",
+      "levels": {
+        "starter": "Wilmington is Delaware's biggest city. But Dover is the capital!",
+        "early": "Wilmington is the biggest city in Delaware. But the capital is Dover, a smaller town!",
+        "growing": "Wilmington is Delaware's biggest city, but it is not the state capital. Dover is the capital. It is a smaller town about 45 miles to the south."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Wilmington sits where the Christina River and Brandywine Creek meet the wide Delaware River, about halfway between Philadelphia and Baltimore.",
+      "levels": {
+        "starter": "Rivers meet at Wilmington! The Delaware River is wide there.",
+        "early": "Wilmington sits on the wide Delaware River. It is about halfway between Philadelphia and Baltimore!",
+        "growing": "Wilmington sits where the Christina River and Brandywine Creek meet the wide Delaware River. It is about halfway between Philadelphia and Baltimore."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Just south of Wilmington, the Delaware Memorial Bridge carries cars across the Delaware River to New Jersey on two matching suspension bridges side by side.",
+      "levels": {
+        "starter": "Two matching bridges cross the river! Cars drive to New Jersey.",
+        "early": "The Delaware Memorial Bridge is just south of Wilmington. It is two matching bridges side by side! Cars cross to New Jersey.",
+        "growing": "The Delaware Memorial Bridge is just south of Wilmington. It carries cars across the Delaware River to New Jersey. It is two matching suspension bridges side by side!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Fort Christina Park marks the spot where Swedish settlers landed in 1638, and a tall stone monument there was a gift from the people of Sweden.",
+      "levels": {
+        "starter": "Swedes landed at Fort Christina Park! Sweden gave a tall stone monument there.",
+        "early": "Fort Christina Park marks where Swedish settlers landed in 1638. A tall stone monument there was a gift from Sweden!",
+        "growing": "Fort Christina Park marks the spot where Swedish settlers landed in 1638. A tall stone monument there was a gift from the people of Sweden."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Grand Opera House in Wilmington opened in 1871, and its fancy front is made of cast iron painted to look like white marble.",
+      "levels": {
+        "starter": "The Grand Opera House looks like marble. But it is painted iron!",
+        "early": "The Grand Opera House in Wilmington opened in 1871. Its fancy front looks like white marble. But it is really painted iron!",
+        "growing": "The Grand Opera House in Wilmington opened in 1871. Its fancy front is made of cast iron, painted to look like white marble!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Nemours Estate near Wilmington is a grand mansion with fountains, pools, and some of the largest French-style gardens in North America.",
+      "levels": {
+        "starter": "Nemours is a grand mansion! It has fountains and big gardens.",
+        "early": "Nemours Estate near Wilmington is a grand mansion. It has fountains, pools, and huge French-style gardens!",
+        "growing": "Nemours Estate near Wilmington is a grand mansion with fountains and pools. It has some of the largest French-style gardens in North America!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Winterthur, just outside Wilmington, is a mansion with 175 rooms packed with old American furniture and treasures, surrounded by nearly 1,000 acres of gardens and woods.",
+      "levels": {
+        "starter": "Winterthur has lots and lots of rooms! They are full of old treasures.",
+        "early": "Winterthur is a mansion just outside Wilmington. It has 175 rooms full of old American treasures! Gardens and woods surround it.",
+        "growing": "Winterthur is a mansion just outside Wilmington. Its 175 rooms are packed with old American furniture and treasures. Nearly 1,000 acres of gardens and woods surround it!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Wilmington's Little Italy neighborhood is famous for its Italian restaurants and bakeries, and families have lived there for more than 100 years.",
+      "levels": {
+        "starter": "Wilmington has a Little Italy! It is famous for Italian food.",
+        "early": "Wilmington's Little Italy is famous for Italian restaurants and bakeries. Families have lived there for over 100 years!",
+        "growing": "Wilmington's Little Italy neighborhood is famous for its Italian restaurants and bakeries. Families have lived there for more than 100 years."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Delaware Art Museum in Wilmington holds hundreds of pictures by Howard Pyle, a Wilmington artist who drew the swashbuckling pirates in many old storybooks.",
+      "levels": {
+        "starter": "Howard Pyle drew pirates for storybooks! He was from Wilmington.",
+        "early": "Howard Pyle was a Wilmington artist. He drew pirates in many old storybooks! The Delaware Art Museum has hundreds of his pictures.",
+        "growing": "The Delaware Art Museum in Wilmington holds hundreds of pictures by Howard Pyle. He was a Wilmington artist who drew the swashbuckling pirates in many old storybooks!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A sandwich called the Bobbie was invented in Wilmington: a roll stuffed with turkey, stuffing, and cranberry sauce, like Thanksgiving dinner you can hold in your hand.",
+      "levels": {
+        "starter": "The Bobbie is a sandwich from Wilmington! It is like Thanksgiving in your hand.",
+        "early": "The Bobbie sandwich was invented in Wilmington. It has turkey, stuffing, and cranberry sauce on a roll! It is like Thanksgiving dinner.",
+        "growing": "A sandwich called the Bobbie was invented in Wilmington. It is a roll stuffed with turkey, stuffing, and cranberry sauce. It is like Thanksgiving dinner you can hold in your hand!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Ships full of bananas from Central America arrive at the Port of Wilmington, which handles more bananas than almost any other port in North America.",
+      "levels": {
+        "starter": "Ships bring lots of bananas to Wilmington! It is a big banana port.",
+        "early": "Ships full of bananas come to the Port of Wilmington. Few ports in North America handle more bananas!",
+        "growing": "Ships full of bananas from Central America arrive at the Port of Wilmington. It handles more bananas than almost any other port in North America!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Scrapple, a crispy fried slice made of pork and cornmeal, is an old-fashioned breakfast favorite in Wilmington and the rest of Delaware.",
+      "levels": {
+        "starter": "Scrapple is a crispy fried slice! People eat it for breakfast.",
+        "early": "Scrapple is a crispy fried slice of pork and cornmeal. It is an old breakfast favorite in Wilmington!",
+        "growing": "Scrapple is a crispy fried slice made of pork and cornmeal. It is an old-fashioned breakfast favorite in Wilmington and the rest of Delaware."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most people in Wilmington speak English, and many families speak Spanish at home, so you will see signs in both languages in some neighborhoods.",
+      "levels": {
+        "starter": "People in Wilmington speak English. Many families speak Spanish too!",
+        "early": "Most people in Wilmington speak English. Many families speak Spanish at home. Some signs are in both languages!",
+        "growing": "Most people in Wilmington speak English, and many families speak Spanish at home. In some neighborhoods, you will see signs in both languages!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Wilmington is Delaware's biggest city, yet only about 70,000 people live there, fewer than in many suburbs of large cities.",
+      "levels": {
+        "starter": "Wilmington is Delaware's biggest city. But it is not very big!",
+        "early": "Wilmington is Delaware's biggest city. Yet only about 70,000 people live there! That is fewer than many suburbs.",
+        "growing": "Wilmington is Delaware's biggest city, yet only about 70,000 people live there. That is fewer than in many suburbs of large cities!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Old Swedes Church in Wilmington was built in 1698 and is one of the oldest churches in the United States still used for worship.",
+      "levels": {
+        "starter": "Old Swedes Church is very old! People still pray there.",
+        "early": "Old Swedes Church in Wilmington was built in 1698. It is one of America's oldest churches! People still worship there.",
+        "growing": "Old Swedes Church in Wilmington was built in 1698. It is one of the oldest churches in the United States still used for worship."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Wilmington began as a Swedish colony called Fort Christina in 1638, named after the young queen of Sweden, and it was the first Swedish settlement in North America.",
+      "levels": {
+        "starter": "Wilmington began as a Swedish colony! It was named for a young queen.",
+        "early": "Wilmington began as Fort Christina. It was named for Sweden's young queen! It was the first Swedish settlement in North America.",
+        "growing": "Wilmington began as a Swedish colony called Fort Christina in 1638. It was named after the young queen of Sweden. It was the first Swedish settlement in North America!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1802, a Frenchman named E. I. du Pont built gunpowder mills along the Brandywine near Wilmington, and his little company grew into one of the biggest in the world.",
+      "levels": {
+        "starter": "A Frenchman built mills near Wilmington. His little company grew huge!",
+        "early": "A Frenchman named du Pont built mills near Wilmington. They made gunpowder. His little company grew into one of the world's biggest!",
+        "growing": "In 1802, a Frenchman named du Pont built gunpowder mills along the Brandywine near Wilmington. His little company grew into one of the biggest in the world!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Thomas Garrett, a Wilmington shopkeeper, worked with Harriet Tubman to help thousands of people escaping slavery find their way to freedom.",
+      "levels": {
+        "starter": "Thomas Garrett helped people find freedom! He worked with Harriet Tubman.",
+        "early": "Thomas Garrett was a shopkeeper in Wilmington. He worked with Harriet Tubman. They helped thousands of people escape slavery to freedom!",
+        "growing": "Thomas Garrett was a Wilmington shopkeeper who worked with Harriet Tubman. Together, they helped thousands of people escaping slavery find their way to freedom."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Nylon, the stretchy material in stockings, toothbrushes, and parachutes, was invented in 1935 by scientists at a laboratory in Wilmington.",
+      "levels": {
+        "starter": "Nylon was made in Wilmington! It is very stretchy.",
+        "early": "Nylon was invented in Wilmington in 1935. This stretchy stuff is in toothbrushes and parachutes!",
+        "growing": "Nylon is the stretchy material in stockings, toothbrushes, and parachutes. It was invented in 1935 by scientists at a laboratory in Wilmington."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Kevlar, a fiber so strong it can stop a bullet yet light enough to wear, was invented in Wilmington in 1965 by a chemist named Stephanie Kwolek.",
+      "levels": {
+        "starter": "Kevlar is a super strong fiber! It was made in Wilmington.",
+        "early": "Kevlar is a very strong but light fiber. It can stop a bullet! Stephanie Kwolek invented it in Wilmington.",
+        "growing": "Kevlar is a fiber so strong it can stop a bullet. Yet it is light enough to wear! A chemist named Stephanie Kwolek invented it in Wilmington in 1965."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Peregrine falcons, the fastest animals on Earth, nest on top of a skyscraper in downtown Wilmington and swoop over the streets at more than 200 miles per hour.",
+      "levels": {
+        "starter": "Falcons nest on a Wilmington skyscraper! They are the fastest animals on Earth.",
+        "early": "Peregrine falcons nest on a Wilmington skyscraper. They are the fastest animals on Earth! They swoop at over 200 miles per hour.",
+        "growing": "Peregrine falcons nest on top of a skyscraper in downtown Wilmington. They are the fastest animals on Earth! They swoop over the streets at more than 200 miles per hour."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The Wilmington Blue Rocks baseball team plays by the river, and whenever they score, a mascot dressed as a giant celery stalk runs out to dance.",
+      "levels": {
+        "starter": "A giant celery dances at baseball games! It happens when the team scores.",
+        "early": "The Wilmington Blue Rocks baseball team plays by the river. When they score, a giant celery mascot dances!",
+        "growing": "The Wilmington Blue Rocks baseball team plays by the river. Whenever they score, a mascot dressed as a giant celery stalk runs out to dance!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Jazz trumpeter Clifford Brown was born in Wilmington, and every summer the city holds a free jazz festival in his honor in the middle of downtown.",
+      "levels": {
+        "starter": "Clifford Brown played the trumpet! He was born in Wilmington.",
+        "early": "Jazz trumpeter Clifford Brown was born in Wilmington. Each summer, a free jazz festival honors him!",
+        "growing": "Jazz trumpeter Clifford Brown was born in Wilmington. Every summer, the city holds a free jazz festival downtown in his honor!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every June, Wilmington's Little Italy throws the Saint Anthony's Italian Festival, a week of carnival rides, music, and mountains of pasta and cannoli.",
+      "levels": {
+        "starter": "Little Italy has a June festival! There are rides and lots of pasta.",
+        "early": "Wilmington's Little Italy has a big festival every June. It lasts a week! There are rides, music, pasta, and cannoli.",
+        "growing": "Every June, Wilmington's Little Italy throws the Saint Anthony's Italian Festival. It is a week of carnival rides, music, and mountains of pasta and cannoli!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Delaware has no sales tax, so when you buy a toy or a book in Wilmington, the price on the tag is exactly what you pay at the register.",
+      "levels": {
+        "starter": "Delaware has no sales tax! You pay just the tag price.",
+        "early": "Delaware has no sales tax. In Wilmington, a toy costs just what the tag says!",
+        "growing": "Delaware has no sales tax. Buy a toy or a book in Wilmington. The price on the tag is exactly what you pay!"
+      }
+    }
   ]
 }

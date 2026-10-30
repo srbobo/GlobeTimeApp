@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-africa",
   "facts": [
-    { "topic": "geography", "text": "Algeria is the largest country in Africa and the tenth largest in the world. It is more than three times the size of Texas." },
-    { "topic": "geography", "text": "More than four-fifths of Algeria is covered by the Sahara Desert, with golden sand dunes, rocky plateaus, and mountains of weathered stone." },
-    { "topic": "geography", "text": "Along the Mediterranean coast in the north, Algeria is green and mild, with farms, forests, and most of the cities. This strip of land is called the Tell." },
-    { "topic": "geography", "text": "The Hoggar Mountains rise in the deep Sahara with jagged peaks of dark volcanic rock. Nights there can be cold enough for frost, even in the desert." },
-    { "topic": "language", "text": "Arabic and Berber, also called Tamazight, are Algeria's official languages. Many people also speak French, and street signs often show two or three languages." },
-    { "topic": "population", "text": "About 45 million people live in Algeria, and almost all of them live near the coast in the north, far from the great desert." },
-    { "topic": "landmarks", "text": "Algiers, the capital, is called Algiers the White because of its gleaming white buildings that climb the hills above a curved blue bay." },
-    { "topic": "landmarks", "text": "The Casbah of Algiers is a maze of narrow, winding streets, steep staircases, and old houses with hidden courtyards, built hundreds of years ago." },
-    { "topic": "landmarks", "text": "Timgad is an ancient Roman city in Algeria with straight streets laid out like a checkerboard, a grand arch, and a theater for 3,500 people, all still standing." },
-    { "topic": "landmarks", "text": "Djemila, which means beautiful in Arabic, is another Roman city on a mountainside, with temples and arches that have stood for nearly 2,000 years." },
-    { "topic": "culture", "text": "Algerians greet friends and family warmly, often with kisses on the cheek, and sweet mint tea or strong coffee is offered to every guest." },
-    { "topic": "culture", "text": "In the Sahara, the Tuareg people are known as the blue people, because the indigo dye in their flowing robes and face veils rubs off onto their skin." },
-    { "topic": "culture", "text": "Algerian weddings can last several days, with henna designs painted on the bride's hands, music, dancing, and huge platters of couscous for everyone." },
-    { "topic": "food", "text": "Couscous is the national dish of Algeria. Tiny steamed grains of wheat are piled with vegetables and meat in a rich sauce, and families often share it on Fridays." },
-    { "topic": "food", "text": "Dates are a favorite treat in Algeria. The Deglet Nour date, whose name means date of light, is so sweet and golden you can almost see through it." },
-    { "topic": "food", "text": "Algerians love sweet pastries made with honey and almonds, like makroud, little diamond-shaped cookies filled with dates and dipped in honey." },
-    { "topic": "religion", "text": "Almost everyone in Algeria is Muslim. During the holy month of Ramadan, families fast during the day and gather at sunset for a meal that often begins with dates and milk." },
-    { "topic": "history", "text": "Thousands of years ago, people painted pictures of giraffes, elephants, and cattle on rocks at Tassili, showing that the Sahara was once green and full of animals." },
-    { "topic": "history", "text": "Algeria was part of the Roman Empire about 2,000 years ago. Before that, it was home to the Numidian kingdom, famous for its fast horses and skilled riders." },
-    { "topic": "animals", "text": "The fennec fox, Algeria's national animal, is the smallest fox in the world. Its enormous ears help it stay cool and hear beetles moving under the sand." },
-    { "topic": "animals", "text": "Camels called dromedaries, with one hump, carry people and goods across the Sahara. They can go more than a week without a drink of water." },
-    { "topic": "animals", "text": "In the mountains of northern Algeria lives the Barbary macaque, a monkey with no tail. It is the only kind of monkey that lives wild in Africa north of the Sahara." },
-    { "topic": "science", "text": "The Sahara in Algeria is one of the driest places on Earth, but deep under the sand are huge pools of ancient water, left from a time when rain fell there long ago." },
-    { "topic": "sports", "text": "Soccer is the most popular sport in Algeria. Fans fill the stadiums wearing green and white, the colors of the national team, which is nicknamed the Desert Foxes." },
-    { "topic": "music", "text": "A kind of music called rai began in the Algerian city of Oran. It mixes old folk songs with drums, accordions, and modern instruments, and people dance to it at parties." }
+    {
+      "topic": "geography",
+      "text": "Algeria is the largest country in Africa and the tenth largest in the world. It is more than three times the size of Texas.",
+      "levels": {
+        "starter": "Algeria is the biggest country in Africa! It is so big.",
+        "early": "Algeria is the largest country in Africa. It is more than three times as big as Texas!",
+        "growing": "No country in Africa is bigger than Algeria. It is the tenth largest country in the world. It is more than three times the size of Texas!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "More than four-fifths of Algeria is covered by the Sahara Desert, with golden sand dunes, rocky plateaus, and mountains of weathered stone.",
+      "levels": {
+        "starter": "Most of Algeria is desert. It has big sand dunes!",
+        "early": "Most of Algeria is the Sahara Desert. It has golden sand dunes and stony mountains!",
+        "growing": "More than four-fifths of Algeria is covered by the Sahara Desert. It has golden sand dunes, rocky plateaus, and mountains of weathered stone."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Along the Mediterranean coast in the north, Algeria is green and mild, with farms, forests, and most of the cities. This strip of land is called the Tell.",
+      "levels": {
+        "starter": "The north of Algeria is green. Most cities are there!",
+        "early": "Northern Algeria, by the sea, is green and mild. This strip of land is called the Tell!",
+        "growing": "Along the Mediterranean coast in the north, Algeria is green and mild. It has farms, forests, and most of the cities. This strip is called the Tell."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Hoggar Mountains rise in the deep Sahara with jagged peaks of dark volcanic rock. Nights there can be cold enough for frost, even in the desert.",
+      "levels": {
+        "starter": "The Hoggar Mountains are in the desert. Nights there can be very cold!",
+        "early": "The Hoggar Mountains rise in the Sahara. They have dark, jagged peaks. Nights can bring frost!",
+        "growing": "The Hoggar Mountains rise in the deep Sahara, with jagged peaks of dark volcanic rock. Even in the desert, nights there can be cold enough for frost."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Arabic and Berber, also called Tamazight, are Algeria's official languages. Many people also speak French, and street signs often show two or three languages.",
+      "levels": {
+        "starter": "People in Algeria speak Arabic and Berber. Many speak French too!",
+        "early": "Arabic and Berber are the official languages of Algeria. Many people speak French too!",
+        "growing": "Algeria's official languages are Arabic and Berber, which is also called Tamazight. Many people speak French too. Street signs often show two or three languages."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 45 million people live in Algeria, and almost all of them live near the coast in the north, far from the great desert.",
+      "levels": {
+        "starter": "Lots of people live in Algeria. Most live by the sea!",
+        "early": "About 45 million people live in Algeria. Almost all of them live near the northern coast!",
+        "growing": "About 45 million people live in Algeria. Almost all of them live near the northern coast, far from the great desert."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Algiers, the capital, is called Algiers the White because of its gleaming white buildings that climb the hills above a curved blue bay.",
+      "levels": {
+        "starter": "Algiers is called Algiers the White. Its buildings are white!",
+        "early": "Algiers, the capital, is called Algiers the White. Its white buildings climb the hills!",
+        "growing": "Algiers, the capital, is called Algiers the White. Its gleaming white buildings climb the hills above a curved blue bay."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Casbah of Algiers is a maze of narrow, winding streets, steep staircases, and old houses with hidden courtyards, built hundreds of years ago.",
+      "levels": {
+        "starter": "The Casbah is like a maze! Its streets twist and turn.",
+        "early": "The Casbah of Algiers is a maze of narrow streets. It was built hundreds of years ago!",
+        "growing": "The Casbah of Algiers is a maze of narrow, winding streets and steep staircases. Its old houses have hidden courtyards, and they were built hundreds of years ago."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Timgad is an ancient Roman city in Algeria with straight streets laid out like a checkerboard, a grand arch, and a theater for 3,500 people, all still standing.",
+      "levels": {
+        "starter": "Timgad is an old Roman city. Its streets are very straight!",
+        "early": "Timgad is an old Roman city in Algeria. Its straight streets look like a checkerboard!",
+        "growing": "Timgad is an ancient Roman city in Algeria. Its straight streets are laid out like a checkerboard. It also has a grand arch and a theater for 3,500 people!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Djemila, which means beautiful in Arabic, is another Roman city on a mountainside, with temples and arches that have stood for nearly 2,000 years.",
+      "levels": {
+        "starter": "Djemila means beautiful. It is a very old Roman city!",
+        "early": "Djemila means beautiful in Arabic. It is an old Roman city on a mountainside!",
+        "growing": "Djemila, which means beautiful in Arabic, is a Roman city on a mountainside. Its temples and arches have stood for nearly 2,000 years."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Algerians greet friends and family warmly, often with kisses on the cheek, and sweet mint tea or strong coffee is offered to every guest.",
+      "levels": {
+        "starter": "In Algeria, friends often kiss hello. Guests get mint tea or coffee!",
+        "early": "Algerians often greet friends with a kiss on the cheek. Every guest gets mint tea or coffee!",
+        "growing": "Algerians greet friends and family warmly, often with kisses on the cheek. Sweet mint tea or strong coffee is offered to every guest."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In the Sahara, the Tuareg people are known as the blue people, because the indigo dye in their flowing robes and face veils rubs off onto their skin.",
+      "levels": {
+        "starter": "The Tuareg are called the blue people. Blue dye rubs off on them!",
+        "early": "The Tuareg of the Sahara are called the blue people. Blue dye from their robes rubs onto their skin!",
+        "growing": "In the Sahara, the Tuareg people are known as the blue people. Indigo dye from their flowing robes and face veils rubs off onto their skin!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Algerian weddings can last several days, with henna designs painted on the bride's hands, music, dancing, and huge platters of couscous for everyone.",
+      "levels": {
+        "starter": "Weddings in Algeria can last days! There is lots of music.",
+        "early": "Algerian weddings can last several days! The bride gets henna designs painted on her hands.",
+        "growing": "Algerian weddings can last several days. Henna designs are painted on the bride's hands. There is music, dancing, and huge platters of couscous for everyone!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Couscous is the national dish of Algeria. Tiny steamed grains of wheat are piled with vegetables and meat in a rich sauce, and families often share it on Fridays.",
+      "levels": {
+        "starter": "Couscous is tiny bits of wheat. Families often eat it on Fridays!",
+        "early": "Couscous is the national dish of Algeria. It is tiny grains of wheat with vegetables and meat!",
+        "growing": "Couscous is the national dish of Algeria. Tiny steamed grains of wheat are piled with vegetables and meat in a rich sauce. Families often share it on Fridays."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Dates are a favorite treat in Algeria. The Deglet Nour date, whose name means date of light, is so sweet and golden you can almost see through it.",
+      "levels": {
+        "starter": "Dates are a sweet treat in Algeria. One kind is almost see-through!",
+        "early": "Dates are a favorite treat in Algeria. Deglet Nour means date of light. You can almost see through it!",
+        "growing": "Dates are a favorite treat in Algeria. The Deglet Nour date's name means date of light. It is so sweet and golden you can almost see through it!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Algerians love sweet pastries made with honey and almonds, like makroud, little diamond-shaped cookies filled with dates and dipped in honey.",
+      "levels": {
+        "starter": "Algerians love sweet treats with honey. Some are filled with dates!",
+        "early": "Algerians love sweet pastries made with honey and almonds. Makroud are little cookies filled with dates!",
+        "growing": "Algerians love sweet pastries made with honey and almonds. One is makroud, a little diamond-shaped cookie filled with dates and dipped in honey."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Almost everyone in Algeria is Muslim. During the holy month of Ramadan, families fast during the day and gather at sunset for a meal that often begins with dates and milk.",
+      "levels": {
+        "starter": "Most people in Algeria are Muslim. At Ramadan, they eat at sunset!",
+        "early": "Almost everyone in Algeria is Muslim. In Ramadan, families fast by day. They eat at sunset, often with dates and milk!",
+        "growing": "Almost everyone in Algeria is Muslim. During the holy month of Ramadan, families fast during the day. At sunset, they gather for a meal that often begins with dates and milk."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Thousands of years ago, people painted pictures of giraffes, elephants, and cattle on rocks at Tassili, showing that the Sahara was once green and full of animals.",
+      "levels": {
+        "starter": "Long ago, people painted giraffes on rocks. The desert was green then!",
+        "early": "Long ago, people at Tassili painted animals on rocks. They show the Sahara was once green!",
+        "growing": "Thousands of years ago, people painted giraffes, elephants, and cattle on rocks at Tassili. The pictures show that the Sahara was once green and full of animals."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Algeria was part of the Roman Empire about 2,000 years ago. Before that, it was home to the Numidian kingdom, famous for its fast horses and skilled riders.",
+      "levels": {
+        "starter": "Long ago, Algeria had a kingdom. It had very fast horses!",
+        "early": "Algeria was part of the Roman Empire long ago. Before that, the Numidian kingdom was famous for fast horses!",
+        "growing": "Algeria was part of the Roman Empire about 2,000 years ago. Before that, it was home to the Numidian kingdom. It was famous for its fast horses and skilled riders."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The fennec fox, Algeria's national animal, is the smallest fox in the world. Its enormous ears help it stay cool and hear beetles moving under the sand.",
+      "levels": {
+        "starter": "The fennec fox is the smallest fox! Its huge ears hear bugs in sand.",
+        "early": "The fennec fox is the smallest fox in the world. Its huge ears hear beetles under the sand!",
+        "growing": "Algeria's national animal is the fennec fox, the smallest fox in the world. Its giant ears keep it cool. They also hear beetles moving under the sand!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Camels called dromedaries, with one hump, carry people and goods across the Sahara. They can go more than a week without a drink of water.",
+      "levels": {
+        "starter": "Camels carry people across the Sahara. They can go a week without water!",
+        "early": "Camels with one hump carry people across the Sahara. They can go over a week without water!",
+        "growing": "Camels called dromedaries have one hump. They carry people and goods across the Sahara. They can go more than a week without a drink of water!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In the mountains of northern Algeria lives the Barbary macaque, a monkey with no tail. It is the only kind of monkey that lives wild in Africa north of the Sahara.",
+      "levels": {
+        "starter": "The Barbary macaque has no tail! It lives in the mountains of Algeria.",
+        "early": "The Barbary macaque is a monkey with no tail. It lives in the mountains of Algeria!",
+        "growing": "In the mountains of northern Algeria lives the Barbary macaque, a monkey with no tail. It is the only kind of monkey living wild in Africa north of the Sahara."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Sahara in Algeria is one of the driest places on Earth, but deep under the sand are huge pools of ancient water, left from a time when rain fell there long ago.",
+      "levels": {
+        "starter": "The Sahara is very dry. But water hides deep under the sand!",
+        "early": "The Sahara is one of the driest places on Earth. But deep under the sand are huge pools of water!",
+        "growing": "The Sahara in Algeria is one of the driest places on Earth. Yet deep under the sand lie huge pools of ancient water. It is left from rains that fell long ago."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the most popular sport in Algeria. Fans fill the stadiums wearing green and white, the colors of the national team, which is nicknamed the Desert Foxes.",
+      "levels": {
+        "starter": "Algeria loves soccer! Its team is called the Desert Foxes.",
+        "early": "Soccer is the most popular sport in Algeria. Fans wear green and white for the Desert Foxes!",
+        "growing": "Soccer is the most popular sport in Algeria. Fans fill the stadiums wearing green and white, the colors of the national team. The team is nicknamed the Desert Foxes!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "A kind of music called rai began in the Algerian city of Oran. It mixes old folk songs with drums, accordions, and modern instruments, and people dance to it at parties.",
+      "levels": {
+        "starter": "Rai music began in Oran. People dance to it at parties!",
+        "early": "A kind of music called rai began in Oran, Algeria. People dance to it at parties!",
+        "growing": "A kind of music called rai began in the Algerian city of Oran. It mixes old folk songs with drums, accordions, and modern instruments. People dance to it at parties!"
+      }
+    }
   ]
 }

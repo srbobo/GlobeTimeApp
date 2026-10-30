@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-aut",
   "facts": [
-    { "topic": "government", "text": "Vienna is the capital of Austria, and it is also one of the country's nine states, so the city has its own little government just like a province." },
-    { "topic": "geography", "text": "Vienna lies on the Danube River in the far east of Austria, so close to the border that Slovakia's capital, Bratislava, is only about 40 miles away." },
-    { "topic": "geography", "text": "The Vienna Woods, a range of forested hills, wrap around the west side of the city, and people hike and picnic there on weekends." },
-    { "topic": "geography", "text": "Danube Island is a long, skinny island in the river that stretches about 13 miles, and it is Vienna's giant playground for biking, swimming, and picnics." },
-    { "topic": "landmarks", "text": "Saint Stephen's Cathedral has a tall tower about 445 feet high, and its roof is covered with about 230,000 glazed tiles arranged in bright zigzag patterns." },
-    { "topic": "landmarks", "text": "Schoenbrunn Palace was the summer home of Austria's emperors. It has 1,441 rooms, and its gardens hold a maze and the oldest zoo in the world." },
-    { "topic": "landmarks", "text": "The Giant Ferris Wheel in Vienna's Prater park was built in 1897 and stands about 212 feet tall, and its red cabins have been turning for more than 100 years." },
-    { "topic": "landmarks", "text": "The Hofburg Palace was home to Austria's rulers for more than 600 years, and the Spanish Riding School inside it still trains its famous white horses." },
-    { "topic": "animals", "text": "The Lipizzaner horses of Vienna's Spanish Riding School are born dark and slowly turn white as they grow up, and they dance to classical music in a grand hall." },
-    { "topic": "animals", "text": "Schoenbrunn Zoo opened in 1752, making it the oldest zoo still running anywhere in the world, and it has been home to elephants, giraffes, and even giant pandas." },
-    { "topic": "music", "text": "Vienna is called the City of Music. Mozart, Beethoven, Haydn, Schubert, and Strauss all lived and wrote music here." },
-    { "topic": "music", "text": "The Vienna Boys' Choir has been singing since 1498, more than 500 years, and the boys perform in sailor suits." },
-    { "topic": "music", "text": "Every New Year's Day, the Vienna Philharmonic plays a concert of waltzes and polkas that is watched on television by millions of people around the world." },
-    { "topic": "culture", "text": "The waltz, a spinning dance in three-beat time, became famous in Vienna, and every winter the city holds hundreds of fancy balls where people dance it." },
-    { "topic": "culture", "text": "Vienna's coffee houses are famous. People sit for hours with a cup of coffee, a newspaper, and a slice of cake, and nobody ever rushes them." },
-    { "topic": "food", "text": "The Sachertorte is a rich chocolate cake with a thin layer of apricot jam, invented in Vienna in 1832 by a 16-year-old kitchen apprentice named Franz Sacher." },
-    { "topic": "food", "text": "Wiener Schnitzel, a thin slice of veal coated in crumbs and fried golden, is Vienna's most famous dish. Wiener simply means from Vienna." },
-    { "topic": "food", "text": "Apple strudel, paper-thin pastry wrapped around apples, raisins, and cinnamon, is a favorite dessert in Vienna, served warm with vanilla sauce." },
-    { "topic": "language", "text": "People in Vienna speak German, but with their own Viennese accent and special words. The city's name in German is Wien." },
-    { "topic": "population", "text": "About 1.9 million people live in Vienna, more than one out of every five people in all of Austria." },
-    { "topic": "religion", "text": "Most people in Vienna who follow a religion are Catholic, and the city is full of grand churches, but it also has old synagogues, mosques, and Orthodox churches." },
-    { "topic": "history", "text": "For hundreds of years Vienna was the capital of the huge Habsburg empire, and emperors and empresses ruled over many lands from its palaces." },
-    { "topic": "people", "text": "Empress Maria Theresa ruled from Vienna for 40 years in the 1700s and had 16 children, and a giant statue of her sits between two museums in the city." },
-    { "topic": "science", "text": "Vienna's tap water flows straight from Alpine mountain springs through long pipes, so it is as fresh and cold as a mountain stream." },
-    { "topic": "holidays", "text": "In December, Vienna fills with Christmas markets. The biggest one, in front of City Hall, has a giant tree, hot punch, and trees glowing with lights." }
+    {
+      "topic": "government",
+      "text": "Vienna is the capital of Austria, and it is also one of the country's nine states, so the city has its own little government just like a province.",
+      "levels": {
+        "starter": "Vienna is the capital of Austria. It is a state too!",
+        "early": "Vienna is the capital of Austria. It is also one of the country's nine states!",
+        "growing": "Vienna is the capital of Austria. It is also one of Austria's nine states. So the city has its own little government, just like a province."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Vienna lies on the Danube River in the far east of Austria, so close to the border that Slovakia's capital, Bratislava, is only about 40 miles away.",
+      "levels": {
+        "starter": "Vienna is on the Danube River. Another capital is close by!",
+        "early": "Vienna sits on the Danube River in eastern Austria. Slovakia's capital is only about 40 miles away!",
+        "growing": "Vienna lies on the Danube River in the far east of Austria. It is near the border. Bratislava, the capital of Slovakia, is only about 40 miles away!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Vienna Woods, a range of forested hills, wrap around the west side of the city, and people hike and picnic there on weekends.",
+      "levels": {
+        "starter": "Hills with woods wrap around Vienna. People picnic there on weekends!",
+        "early": "The Vienna Woods are hills covered in forest. People hike and picnic there on weekends!",
+        "growing": "A range of forested hills called the Vienna Woods wraps around the city's west side. On weekends, people hike and have picnics there."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Danube Island is a long, skinny island in the river that stretches about 13 miles, and it is Vienna's giant playground for biking, swimming, and picnics.",
+      "levels": {
+        "starter": "Danube Island is long and skinny. Kids bike and swim there!",
+        "early": "Danube Island is a long, skinny island in Vienna. It is about 13 miles long!",
+        "growing": "Danube Island is a long, skinny island in the river, stretching about 13 miles. It is Vienna's giant playground for biking, swimming, and picnics!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Saint Stephen's Cathedral has a tall tower about 445 feet high, and its roof is covered with about 230,000 glazed tiles arranged in bright zigzag patterns.",
+      "levels": {
+        "starter": "Saint Stephen's Cathedral has a zigzag roof! It is very tall.",
+        "early": "Saint Stephen's Cathedral has a tower about 445 feet tall. Its roof has bright zigzag tiles!",
+        "growing": "Saint Stephen's Cathedral has a tower about 445 feet high. About 230,000 glazed tiles cover its roof in bright zigzag patterns!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Schoenbrunn Palace was the summer home of Austria's emperors. It has 1,441 rooms, and its gardens hold a maze and the oldest zoo still running in the world.",
+      "levels": {
+        "starter": "Schoenbrunn Palace has so many rooms! It even has a zoo.",
+        "early": "Schoenbrunn Palace has 1,441 rooms! Its gardens hold a maze. The world's oldest working zoo is there too!",
+        "growing": "Austria's emperors spent their summers at Schoenbrunn Palace, which has 1,441 rooms. In its gardens are a maze and the oldest zoo still running in the world!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Giant Ferris Wheel in Vienna's Prater park was built in 1897 and stands about 212 feet tall, and its red cabins have been turning for more than 100 years.",
+      "levels": {
+        "starter": "Vienna has a giant Ferris wheel. It is very old!",
+        "early": "The Giant Ferris Wheel in Vienna was built in 1897. Its red cabins have turned for over 100 years!",
+        "growing": "The Giant Ferris Wheel in Vienna's Prater park was built in 1897. It is about 212 feet tall. Its red cabins have been turning for more than 100 years!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Hofburg Palace was home to Austria's rulers for more than 600 years, and the Spanish Riding School inside it still trains its famous white horses.",
+      "levels": {
+        "starter": "Rulers lived in the Hofburg Palace. White horses train there!",
+        "early": "Austria's rulers lived in the Hofburg for over 600 years. Famous white horses still train there!",
+        "growing": "For more than 600 years, Austria's rulers lived in the Hofburg Palace. Inside it, the Spanish Riding School still trains famous white horses."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Lipizzaner horses of Vienna's Spanish Riding School are born dark and slowly turn white as they grow up, and they dance to classical music in a grand hall.",
+      "levels": {
+        "starter": "Vienna's famous horses are born dark. They turn white as they grow!",
+        "early": "The Lipizzaner horses in Vienna are born dark. They slowly turn white and dance to music!",
+        "growing": "The Lipizzaner horses of Vienna's Spanish Riding School are born dark. They slowly turn white as they grow up. They dance to classical music in a grand hall!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Schoenbrunn Zoo opened in 1752, making it the oldest zoo still running anywhere in the world, and it has been home to elephants, giraffes, and even giant pandas.",
+      "levels": {
+        "starter": "Vienna has the oldest zoo still open! Pandas have lived there.",
+        "early": "Schoenbrunn Zoo opened in 1752. It is the oldest zoo still running in the world!",
+        "growing": "Schoenbrunn Zoo opened in 1752. It is the oldest zoo still running anywhere in the world! It has been home to elephants, giraffes, and even giant pandas."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Vienna is called the City of Music. Mozart, Beethoven, Haydn, Schubert, and Strauss all lived and wrote music here.",
+      "levels": {
+        "starter": "Vienna is the City of Music! Mozart lived there.",
+        "early": "Vienna is called the City of Music. Mozart and Beethoven lived and wrote music there!",
+        "growing": "Vienna is known as the City of Music. Mozart, Beethoven, Haydn, Schubert, and Strauss all lived and wrote music there."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The Vienna Boys' Choir has been singing since 1498, more than 500 years, and the boys perform in sailor suits.",
+      "levels": {
+        "starter": "The Vienna Boys' Choir is very old. The boys wear sailor suits!",
+        "early": "The Vienna Boys' Choir began in 1498. That is more than 500 years ago! The boys wear sailor suits.",
+        "growing": "The Vienna Boys' Choir has sung since 1498, for more than 500 years. The boys wear sailor suits when they perform!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Every New Year's Day, the Vienna Philharmonic plays a concert of waltzes and polkas that is watched on television by millions of people around the world.",
+      "levels": {
+        "starter": "On New Year's Day, Vienna plays waltzes! Millions watch on TV.",
+        "early": "Every New Year's Day, the Vienna Philharmonic plays waltzes. Millions of people around the world watch on TV!",
+        "growing": "Every New Year's Day, the Vienna Philharmonic plays a concert of waltzes and polkas. Millions of people around the world watch it on television."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The waltz, a spinning dance in three-beat time, became famous in Vienna, and every winter the city holds hundreds of fancy balls where people dance it.",
+      "levels": {
+        "starter": "The waltz is a spinning dance. Vienna has fancy balls in winter!",
+        "early": "The waltz became famous in Vienna. It is a spinning dance! Each winter, the city holds hundreds of fancy balls.",
+        "growing": "The waltz is a spinning dance in three-beat time, and it became famous in Vienna. Every winter, the city holds hundreds of fancy balls where people dance it."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Vienna's coffee houses are famous. People sit for hours with a cup of coffee, a newspaper, and a slice of cake, and nobody ever rushes them.",
+      "levels": {
+        "starter": "Vienna has famous coffee houses. Nobody rushes you there!",
+        "early": "Vienna's coffee houses are famous. People sit for hours with coffee and cake! Nobody rushes them.",
+        "growing": "Vienna is famous for its coffee houses. People can sit for hours with coffee, a newspaper, and a slice of cake. Nobody ever rushes them!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The Sachertorte is a rich chocolate cake with a thin layer of apricot jam, invented in Vienna in 1832 by a 16-year-old kitchen apprentice named Franz Sacher.",
+      "levels": {
+        "starter": "Sachertorte is a rich chocolate cake. A teen in Vienna made it first!",
+        "early": "The Sachertorte is a chocolate cake with apricot jam. A 16-year-old in Vienna invented it!",
+        "growing": "The Sachertorte is a rich chocolate cake with a thin layer of apricot jam. A 16-year-old kitchen apprentice named Franz Sacher invented it in Vienna in 1832."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Wiener Schnitzel, a thin slice of veal coated in crumbs and fried golden, is Vienna's most famous dish. Wiener simply means from Vienna.",
+      "levels": {
+        "starter": "Wiener Schnitzel is a famous Vienna dish. Wiener means from Vienna!",
+        "early": "Wiener Schnitzel is Vienna's most famous dish. It is thin meat fried golden. Wiener means from Vienna!",
+        "growing": "Vienna's most famous dish is Wiener Schnitzel. It is a thin slice of veal, coated in crumbs and fried golden. Wiener simply means from Vienna!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Apple strudel, paper-thin pastry wrapped around apples, raisins, and cinnamon, is a favorite dessert in Vienna, served warm with vanilla sauce.",
+      "levels": {
+        "starter": "Vienna loves warm apple strudel! It has apples and raisins inside.",
+        "early": "Apple strudel is a favorite dessert in Vienna. It is thin pastry wrapped around apples!",
+        "growing": "Apple strudel is a favorite dessert in Vienna. Paper-thin pastry is wrapped around apples, raisins, and cinnamon. It is served warm with vanilla sauce!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Vienna speak German, but with their own Viennese accent and special words. The city's name in German is Wien.",
+      "levels": {
+        "starter": "People in Vienna speak German. They call the city Wien!",
+        "early": "People in Vienna speak German with their own accent. In German, the city is called Wien!",
+        "growing": "Vienna's people speak German with their own Viennese accent and some special words. In German, the city's name is Wien."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 1.9 million people live in Vienna, more than one out of every five people in all of Austria.",
+      "levels": {
+        "starter": "So many people live in Vienna! More than one in five Austrians do.",
+        "early": "About 1.9 million people live in Vienna. That is more than one in five people in Austria!",
+        "growing": "Vienna is home to about 1.9 million people. That is more than one out of every five people in all of Austria."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Vienna who follow a religion are Catholic, and the city is full of grand churches, but it also has old synagogues, mosques, and Orthodox churches.",
+      "levels": {
+        "starter": "Vienna has many grand churches. It has mosques too!",
+        "early": "Most people in Vienna who follow a religion are Catholic. The city also has synagogues and mosques!",
+        "growing": "Most people in Vienna who follow a religion are Catholic. The city is full of grand churches. It also has old synagogues, mosques, and Orthodox churches."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "For hundreds of years Vienna was the capital of the huge Habsburg empire, and emperors and empresses ruled over many lands from its palaces.",
+      "levels": {
+        "starter": "Vienna was the capital of an empire! Emperors ruled from its palaces.",
+        "early": "Vienna was the capital of the huge Habsburg empire. Emperors and empresses ruled from its palaces!",
+        "growing": "For hundreds of years, Vienna was the capital of the huge Habsburg empire. From its palaces, emperors and empresses ruled over many lands."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Empress Maria Theresa ruled from Vienna for 40 years in the 1700s and had 16 children, and a giant statue of her sits between two museums in the city.",
+      "levels": {
+        "starter": "Maria Theresa ruled from Vienna. She had sixteen kids!",
+        "early": "Empress Maria Theresa ruled from Vienna for 40 years. She had 16 children!",
+        "growing": "Empress Maria Theresa ruled from Vienna for 40 years in the 1700s. She had 16 children! A giant statue of her sits between two museums in the city."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Vienna's tap water flows straight from Alpine mountain springs through long pipes, so it is as fresh and cold as a mountain stream.",
+      "levels": {
+        "starter": "Vienna's tap water comes from the mountains! It is fresh and cold.",
+        "early": "Vienna's tap water flows from mountain springs in the Alps. It is fresh and cold!",
+        "growing": "Vienna's tap water flows straight from springs in the Alps through long pipes. That is why it is as fresh and cold as a mountain stream!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "In December, Vienna fills with Christmas markets. The biggest one, in front of City Hall, has a giant tree, hot punch, and trees glowing with lights.",
+      "levels": {
+        "starter": "Vienna has Christmas markets in December. Trees glow with lights!",
+        "early": "In December, Vienna fills with Christmas markets. The biggest one is in front of City Hall!",
+        "growing": "In December, Christmas markets pop up all over Vienna. The biggest one is in front of City Hall. It has a giant tree, hot punch, and trees glowing with lights!"
+      }
+    }
   ]
 }

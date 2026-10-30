@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-ia",
   "facts": [
-    { "topic": "language", "text": "Des Moines is pronounced duh MOYN. Both of the letter s sounds are silent, because the name comes from French." },
-    { "topic": "language", "text": "The name Des Moines comes from the French name for the river that runs through the city, and people have argued for years about what it originally meant!" },
-    { "topic": "geography", "text": "Des Moines is the capital of Iowa and sits right in the middle of the state, where the Des Moines River and the Raccoon River meet." },
-    { "topic": "geography", "text": "All around Des Moines are gently rolling hills covered in farms. In summer, fields of tall green corn stretch as far as you can see." },
-    { "topic": "population", "text": "About 215,000 people live in Des Moines, the biggest city in Iowa, and about one in five Iowans lives in the area around it." },
-    { "topic": "landmarks", "text": "The Iowa State Capitol in Des Moines has five domes. The big one in the middle is covered in real gold and shines in the sun." },
-    { "topic": "landmarks", "text": "Downtown Des Moines has about 4 miles of covered walkways called skywalks that connect the buildings, so people can walk around without going out in the cold." },
-    { "topic": "landmarks", "text": "In a sculpture park in Des Moines there is a giant hollow statue of a man made entirely out of metal letters. You can walk right inside it." },
-    { "topic": "landmarks", "text": "Terrace Hill is a red brick mansion in Des Moines with a 90-foot tower. It was built more than 150 years ago, and the governor of Iowa lives there." },
-    { "topic": "religion", "text": "Des Moines has churches of many kinds, including a Catholic cathedral and a basilica with a big copper dome, as well as mosques and Buddhist temples." },
-    { "topic": "culture", "text": "The Iowa State Fair in Des Moines is one of the biggest fairs in the country. Every August it draws about a million visitors over eleven days." },
-    { "topic": "culture", "text": "On Saturday mornings from spring to fall, a farmers market fills many blocks of downtown Des Moines with fresh vegetables, flowers, and food stands." },
-    { "topic": "food", "text": "At the Iowa State Fair in Des Moines, a sculptor carves a life-sized cow out of about 600 pounds of butter. It has been a tradition for more than 100 years." },
-    { "topic": "food", "text": "Iowa's favorite sandwich is the pork tenderloin, a flattened piece of pork that is breaded and fried until it hangs way over the edges of the bun." },
-    { "topic": "food", "text": "Fairgoers in Des Moines love food on a stick. The state fair sells dozens of kinds, from corn dogs to deep-fried candy bars to pork chops on a stick." },
-    { "topic": "sports", "text": "Every April, Des Moines hosts the Drake Relays, a famous track meet where college runners and even Olympic stars race in front of big crowds." },
-    { "topic": "sports", "text": "The Iowa Cubs play minor league baseball in Des Moines in a ballpark where fans can see the golden Capitol dome from their seats." },
-    { "topic": "music", "text": "On the night before the Fourth of July, the Des Moines Symphony plays a free concert on the Capitol lawn, and fireworks burst over the golden dome." },
-    { "topic": "animals", "text": "In winter, bald eagles gather along the Des Moines River to catch fish in the open water below the dams, sometimes dozens at a time." },
-    { "topic": "animals", "text": "The Blank Park Zoo in Des Moines lets kids feed giraffes and watch sea lions splash, right in the middle of farm country." },
-    { "topic": "science", "text": "Henry Wallace, who grew up in Des Moines, developed new kinds of corn that grew bigger and stronger. He started a seed company there that helped feed the world." },
-    { "topic": "history", "text": "Des Moines began as a fort built in 1843 where the two rivers meet. It became the capital of Iowa in 1857." },
-    { "topic": "government", "text": "Inside the Iowa State Capitol in Des Moines is a beautiful law library with five levels of books, reached by curling iron spiral staircases." },
-    { "topic": "people", "text": "Shawn Johnson, who won an Olympic gold medal in gymnastics, grew up near Des Moines and trained at a gym just outside the city." },
-    { "topic": "holidays", "text": "In October, the World Food Prize is given out in Des Moines to honor people who help feed hungry people around the world. It is like a Nobel Prize for food." }
+    {
+      "topic": "language",
+      "text": "Des Moines is pronounced duh MOYN. Both of the letter s sounds are silent, because the name comes from French.",
+      "levels": {
+        "starter": "Say Des Moines like duh MOYN. Both s letters are quiet!",
+        "early": "Des Moines is said duh MOYN. Both s sounds are silent, because the name is French!",
+        "growing": "You say Des Moines like duh MOYN. Both letter s sounds are silent, because the name comes from French."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Des Moines comes from the French name for the river that runs through the city, and people have argued for years about what it originally meant!",
+      "levels": {
+        "starter": "The city is named for its river! People argue about what it means.",
+        "early": "Des Moines is named after its river. The name is French. People have argued for years about what it meant!",
+        "growing": "The name Des Moines comes from the French name for the river through the city. People have argued for years about what it first meant!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Des Moines is the capital of Iowa and sits right in the middle of the state, where the Des Moines River and the Raccoon River meet.",
+      "levels": {
+        "starter": "Des Moines is the capital of Iowa. Two rivers meet here!",
+        "early": "Des Moines is the capital of Iowa. It sits in the middle, where two rivers meet.",
+        "growing": "Des Moines is the capital of Iowa. It sits right in the middle of the state. The Des Moines River and the Raccoon River meet there."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "All around Des Moines are gently rolling hills covered in farms. In summer, fields of tall green corn stretch as far as you can see.",
+      "levels": {
+        "starter": "Farms are all around Des Moines. Corn grows tall!",
+        "early": "Rolling hills with farms are all around Des Moines. In summer, tall corn stretches far and wide!",
+        "growing": "Gently rolling hills covered in farms surround Des Moines. In summer, fields of tall green corn stretch as far as you can see."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 215,000 people live in Des Moines, the biggest city in Iowa, and about one in five Iowans lives in the area around it.",
+      "levels": {
+        "starter": "Des Moines is Iowa's biggest city! Lots of people live there.",
+        "early": "More than 200,000 people live in Des Moines. It is the biggest city in Iowa!",
+        "growing": "About 215,000 people live in Des Moines, the biggest city in Iowa. About one in five Iowans lives in the area around it."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Iowa State Capitol in Des Moines has five domes. The big one in the middle is covered in real gold and shines in the sun.",
+      "levels": {
+        "starter": "The capitol has five domes. One is real gold!",
+        "early": "The Iowa Capitol in Des Moines has five domes. The middle one is covered in real gold!",
+        "growing": "The Iowa State Capitol in Des Moines has five domes. The middle dome is covered in real gold, and it shines in the sun!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Downtown Des Moines has about 4 miles of covered walkways called skywalks that connect the buildings, so people can walk around without going out in the cold.",
+      "levels": {
+        "starter": "Covered paths link the city. You stay out of the cold!",
+        "early": "Downtown Des Moines has about 4 miles of skywalks. They let people stay out of the cold!",
+        "growing": "Downtown Des Moines has about 4 miles of covered walkways called skywalks. They connect the buildings, so people can stay out of the cold."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In a sculpture park in Des Moines there is a giant hollow statue of a man made entirely out of metal letters. You can walk right inside it.",
+      "levels": {
+        "starter": "A big man is made of letters! You can walk inside him.",
+        "early": "A giant statue of a man is made of letters! You can walk right inside it.",
+        "growing": "A sculpture park in Des Moines has a giant hollow statue of a man. It is made entirely of metal letters, and you can walk inside!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Terrace Hill is a red brick mansion in Des Moines with a 90-foot tower. It was built more than 150 years ago, and the governor of Iowa lives there.",
+      "levels": {
+        "starter": "Iowa's governor lives in a red house! It has a tall tower.",
+        "early": "Terrace Hill is a red brick mansion in Des Moines. The governor of Iowa lives there!",
+        "growing": "Terrace Hill is a red brick mansion in Des Moines with a 90-foot tower. It is more than 150 years old, and the governor of Iowa lives there."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Des Moines has churches of many kinds, including a Catholic cathedral and a basilica with a big copper dome, as well as mosques and Buddhist temples.",
+      "levels": {
+        "starter": "Des Moines has many kinds of churches. It has temples too!",
+        "early": "Des Moines has churches of many kinds. It also has mosques and Buddhist temples.",
+        "growing": "Des Moines has a cathedral and a basilica with a big copper dome. It also has other churches, mosques, and Buddhist temples."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Iowa State Fair in Des Moines is one of the biggest fairs in the country. Every August it draws about a million visitors over eleven days.",
+      "levels": {
+        "starter": "The Iowa State Fair is so big! Lots of people come.",
+        "early": "The Iowa State Fair in Des Moines is huge! About a million people come every August.",
+        "growing": "The Iowa State Fair in Des Moines is one of the biggest in the country. Every August, about a million visitors come over eleven days!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "On Saturday mornings from spring to fall, a farmers market fills many blocks of downtown Des Moines with fresh vegetables, flowers, and food stands.",
+      "levels": {
+        "starter": "A big market fills the streets! It has food and flowers.",
+        "early": "On Saturday mornings, a farmers market fills downtown Des Moines. It has vegetables, flowers, and food!",
+        "growing": "On Saturday mornings from spring to fall, a farmers market fills downtown Des Moines. Many blocks have fresh vegetables, flowers, and food stands."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "At the Iowa State Fair in Des Moines, a sculptor carves a life-sized cow out of about 600 pounds of butter. It has been a tradition for more than 100 years.",
+      "levels": {
+        "starter": "One cow at the fair is butter!",
+        "early": "At the state fair, a cow is carved from butter! It is as big as a real cow.",
+        "growing": "At the Iowa State Fair, a sculptor carves a life-sized cow out of butter. It takes about 600 pounds, and the tradition is over 100 years old!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Iowa's favorite sandwich is the pork tenderloin, a flattened piece of pork that is breaded and fried until it hangs way over the edges of the bun.",
+      "levels": {
+        "starter": "Iowa loves pork sandwiches. The meat is bigger than the bun!",
+        "early": "The pork tenderloin is the favorite sandwich in Iowa. The fried pork hangs way over the bun!",
+        "growing": "The favorite sandwich in Iowa is the pork tenderloin. It is a flat piece of breaded, fried pork. It hangs way over the edges of the bun!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fairgoers in Des Moines love food on a stick. The state fair sells dozens of kinds, from corn dogs to deep-fried candy bars to pork chops on a stick.",
+      "levels": {
+        "starter": "Fair food comes on a stick! Yum!",
+        "early": "Fair fans in Des Moines love food on a stick! There are corn dogs and even pork chops!",
+        "growing": "Fairgoers in Des Moines love food on a stick. The state fair sells dozens of kinds. There are corn dogs, fried candy bars, and pork chops on a stick!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Every April, Des Moines hosts the Drake Relays, a famous track meet where college runners and even Olympic stars race in front of big crowds.",
+      "levels": {
+        "starter": "Fast runners race in Des Moines! Big crowds watch.",
+        "early": "Every April, Des Moines hosts the Drake Relays. College runners and Olympic stars race there!",
+        "growing": "Every April, Des Moines hosts the Drake Relays, a famous track meet. College runners and even Olympic stars race in front of big crowds."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The Iowa Cubs play minor league baseball in Des Moines in a ballpark where fans can see the golden Capitol dome from their seats.",
+      "levels": {
+        "starter": "Fans watch baseball in Des Moines. They can see a gold dome!",
+        "early": "The Iowa Cubs play baseball in Des Moines. Fans can see the golden Capitol dome from their seats!",
+        "growing": "The Iowa Cubs play minor league baseball in Des Moines. From their ballpark seats, fans can see the golden Capitol dome."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "On the night before the Fourth of July, the Des Moines Symphony plays a free concert on the Capitol lawn, and fireworks burst over the golden dome.",
+      "levels": {
+        "starter": "Music plays by the capitol at night. Then fireworks pop!",
+        "early": "The night before the Fourth, there is a free concert. Fireworks burst over the golden dome!",
+        "growing": "The night before the Fourth of July, the Des Moines Symphony plays for free. The concert is on the Capitol lawn. Fireworks burst over the golden dome!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In winter, bald eagles gather along the Des Moines River to catch fish in the open water below the dams, sometimes dozens at a time.",
+      "levels": {
+        "starter": "Eagles come to the river in winter. They catch fish!",
+        "early": "In winter, bald eagles gather by the Des Moines River. They catch fish below the dams!",
+        "growing": "In winter, bald eagles gather along the Des Moines River, sometimes dozens at a time. They catch fish in the open water below the dams."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Blank Park Zoo in Des Moines lets kids feed giraffes and watch sea lions splash, right in the middle of farm country.",
+      "levels": {
+        "starter": "Kids can feed giraffes at the zoo!",
+        "early": "At the Blank Park Zoo, kids can feed giraffes. They can watch sea lions splash too!",
+        "growing": "At the Blank Park Zoo in Des Moines, kids feed giraffes and watch sea lions. It is right in the middle of farm country!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Henry Wallace, who grew up in Des Moines, developed new kinds of corn that grew bigger and stronger. He started a seed company there that helped feed the world.",
+      "levels": {
+        "starter": "Henry Wallace made new kinds of corn. They grew big and strong!",
+        "early": "Henry Wallace of Des Moines made bigger, stronger corn. His seed company helped feed the world!",
+        "growing": "Henry Wallace grew up in Des Moines. He developed new kinds of corn that grew bigger and stronger. His seed company there helped feed the world."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Des Moines began as a fort built in 1843 where the two rivers meet. It became the capital of Iowa in 1857.",
+      "levels": {
+        "starter": "Des Moines began as a fort. Two rivers meet there.",
+        "early": "Des Moines began as a fort where two rivers meet. Later, it became the capital of Iowa.",
+        "growing": "Des Moines began in 1843 as a fort where the two rivers meet. In 1857, it became the capital of Iowa."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Inside the Iowa State Capitol in Des Moines is a beautiful law library with five levels of books, reached by curling iron spiral staircases.",
+      "levels": {
+        "starter": "The capitol has a library. It has twisty stairs!",
+        "early": "The Iowa Capitol has a beautiful law library. It has five levels of books and spiral stairs!",
+        "growing": "Inside the Iowa State Capitol in Des Moines is a beautiful law library. Its five levels of books are reached by curling iron spiral staircases."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Shawn Johnson, who won an Olympic gold medal in gymnastics, grew up near Des Moines and trained at a gym just outside the city.",
+      "levels": {
+        "starter": "Shawn Johnson won a gold medal! She grew up near here.",
+        "early": "Shawn Johnson won an Olympic gold medal in gymnastics. She grew up near Des Moines!",
+        "growing": "Shawn Johnson won an Olympic gold medal in gymnastics. She grew up near Des Moines and trained at a gym just outside the city."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "In October, the World Food Prize is given out in Des Moines to honor people who help feed hungry people around the world. It is like a Nobel Prize for food.",
+      "levels": {
+        "starter": "Des Moines gives a big food prize! It honors people who feed others.",
+        "early": "The World Food Prize is given out in Des Moines. It honors people who help feed the world!",
+        "growing": "Every October, the World Food Prize is given out in Des Moines. It honors people who help feed hungry people around the world. It is like a Nobel Prize for food!"
+      }
+    }
   ]
 }

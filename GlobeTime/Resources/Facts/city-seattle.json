@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-wa",
   "facts": [
-    { "topic": "landmarks", "text": "The Space Needle in Seattle is about 605 feet tall and looks like a flying saucer on a stand, and it was built for a World's Fair in 1962 to show what the future might look like." },
-    { "topic": "landmarks", "text": "Pike Place Market in Seattle has been selling fresh food since 1907, and the fish sellers there are famous for tossing big salmon through the air to each other." },
-    { "topic": "landmarks", "text": "Under a bridge in Seattle's Fremont neighborhood lives a giant concrete troll with a shiny hubcap eye, clutching a real Volkswagen Beetle car in its hand." },
-    { "topic": "landmarks", "text": "Near Pike Place Market is Seattle's Gum Wall, a brick alley where people have stuck thousands and thousands of pieces of colorful chewed gum." },
-    { "topic": "geography", "text": "Seattle is squeezed between two big bodies of water, the salty Puget Sound on the west and freshwater Lake Washington on the east, so ferries and bridges are everywhere." },
-    { "topic": "geography", "text": "On clear days, the people of Seattle can see Mount Rainier, a snowy volcano more than 14,000 feet tall, floating above the city about 60 miles away." },
-    { "topic": "geography", "text": "Seattle is famous for rainy weather, but it is really the gray, drizzly days that are common, and the city gets less total rain than New York or Miami." },
-    { "topic": "geography", "text": "Seattle is nicknamed the Emerald City because evergreen trees keep the hills and parks green all year round, even in the middle of winter." },
-    { "topic": "culture", "text": "Seattle is crazy about coffee, and the very first Starbucks coffee shop opened near Pike Place Market in 1971, where the oldest Starbucks still pours cups for long lines of visitors." },
-    { "topic": "culture", "text": "The Museum of Pop Culture in Seattle is a wild, wavy building covered in shiny colored metal, filled with guitars, movie monsters and science fiction costumes." },
-    { "topic": "culture", "text": "Big green and white ferries carry cars and people across Puget Sound from Seattle every day, and Washington has the largest ferry system in the United States." },
-    { "topic": "food", "text": "Seattle sits on waters full of salmon, so people there grill it, smoke it and even sell it as salmon jerky at the market." },
-    { "topic": "food", "text": "A Seattle dog is a hot dog topped with cream cheese and grilled onions, a strange combination that people in the city swear is delicious." },
-    { "topic": "food", "text": "In summer, markets in Seattle overflow with Rainier cherries, sweet yellow and red cherries named after the big mountain nearby." },
-    { "topic": "population", "text": "About 750,000 people live in Seattle, and around 4 million live in the area around it, making it the biggest city in the Pacific Northwest." },
-    { "topic": "language", "text": "People in Seattle speak English, and the city's name comes from Chief Seattle, a Native American leader whose people spoke a language called Lushootseed." },
-    { "topic": "religion", "text": "People in Seattle follow many different religions, and the city has churches, temples, mosques and synagogues, including Saint James Cathedral with its two tall towers." },
-    { "topic": "history", "text": "In 1889, a great fire burned down Seattle's downtown, so the city rebuilt its streets one story higher, and you can tour the old sidewalks still hidden underground." },
-    { "topic": "history", "text": "When gold was found in Alaska and the Yukon in 1897, Seattle became the place where miners bought their supplies before sailing north, and the city boomed." },
-    { "topic": "animals", "text": "Families of orcas, black and white whales as long as a school bus, swim in the waters of Puget Sound near Seattle and can sometimes be seen from the ferries." },
-    { "topic": "animals", "text": "At the Ballard Locks in Seattle, you can look through underwater windows and watch salmon climbing a fish ladder as they swim home to lay their eggs." },
-    { "topic": "sports", "text": "Seattle Seahawks football fans call themselves the 12s, and they once cheered so loudly that a nearby machine for measuring earthquakes picked up the shaking." },
-    { "topic": "science", "text": "The Pacific Science Center in Seattle has white arches, a butterfly house and a planetarium, and nearby factories build some of the biggest airplanes in the world." },
-    { "topic": "music", "text": "Seattle is the hometown of guitar legend Jimi Hendrix, and in the 1990s a loud, fuzzy style of rock music called grunge was born in the city's clubs." },
-    { "topic": "government", "text": "Seattle is the biggest city in the state of Washington, but it is not the capital, because that job belongs to the smaller city of Olympia to the south." }
+    {
+      "topic": "landmarks",
+      "text": "The Space Needle in Seattle is about 605 feet tall and looks like a flying saucer on a stand, and it was built for a World's Fair in 1962 to show what the future might look like.",
+      "levels": {
+        "starter": "The Space Needle is very tall. It looks like a flying saucer!",
+        "early": "The Space Needle in Seattle is about 605 feet tall. It looks like a flying saucer on a stand!",
+        "growing": "Seattle's Space Needle is about 605 feet tall. It looks like a flying saucer on a stand! It was built for a 1962 World's Fair to show what the future might be."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Pike Place Market in Seattle has been selling fresh food since 1907, and the fish sellers there are famous for tossing big salmon through the air to each other.",
+      "levels": {
+        "starter": "At Pike Place Market, people toss fish! The fish fly through the air.",
+        "early": "Pike Place Market has sold fresh food since 1907! Fish sellers toss big salmon to each other.",
+        "growing": "Pike Place Market in Seattle has been selling fresh food since 1907. Its fish sellers are famous for tossing big salmon through the air to each other!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Under a bridge in Seattle's Fremont neighborhood lives a giant concrete troll with a shiny hubcap eye, clutching a real Volkswagen Beetle car in its hand.",
+      "levels": {
+        "starter": "A giant troll sits under a bridge! It holds a real car.",
+        "early": "A giant concrete troll sits under a bridge in Seattle. It holds a real Volkswagen Beetle car!",
+        "growing": "Under a bridge in Seattle's Fremont neighborhood sits a giant concrete troll. It has a shiny hubcap eye and clutches a real Volkswagen Beetle in its hand!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Near Pike Place Market is Seattle's Gum Wall, a brick alley where people have stuck thousands and thousands of pieces of colorful chewed gum.",
+      "levels": {
+        "starter": "Seattle has a wall covered in gum! It is very colorful.",
+        "early": "The Gum Wall is an alley near Pike Place Market. People have stuck thousands of pieces of gum on it!",
+        "growing": "Near Pike Place Market is Seattle's Gum Wall, a brick alley. People have stuck thousands and thousands of pieces of colorful chewed gum there!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Seattle is squeezed between two big bodies of water, the salty Puget Sound on the west and freshwater Lake Washington on the east, so ferries and bridges are everywhere.",
+      "levels": {
+        "starter": "Seattle has water on two sides! Ferries and bridges are everywhere.",
+        "early": "Seattle sits between salty Puget Sound and Lake Washington. So ferries and bridges are everywhere!",
+        "growing": "Seattle is squeezed between two big bodies of water. Salty Puget Sound lies to the west, and freshwater Lake Washington lies to the east. That is why ferries and bridges are everywhere!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "On clear days, the people of Seattle can see Mount Rainier, a snowy volcano more than 14,000 feet tall, floating above the city about 60 miles away.",
+      "levels": {
+        "starter": "Mount Rainier is a snowy volcano. You can see it from Seattle!",
+        "early": "On clear days, people in Seattle can see Mount Rainier! It is a snowy volcano over 14,000 feet tall.",
+        "growing": "On clear days, people in Seattle can see Mount Rainier floating above the city. This snowy volcano is more than 14,000 feet tall and about 60 miles away!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Seattle is famous for rainy weather, but it is really the gray, drizzly days that are common, and the city gets less total rain than New York or Miami.",
+      "levels": {
+        "starter": "Seattle has lots of gray days. But New York gets more rain!",
+        "early": "Seattle is famous for rainy weather. But it is mostly gray and drizzly! It gets less rain than New York or Miami.",
+        "growing": "Seattle is famous for rainy weather. But what is really common there is gray, drizzly days. In fact, the city gets less total rain than New York or Miami!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Seattle is nicknamed the Emerald City because evergreen trees keep the hills and parks green all year round, even in the middle of winter.",
+      "levels": {
+        "starter": "Seattle is the Emerald City! Its trees stay green all year.",
+        "early": "Seattle is nicknamed the Emerald City. Evergreen trees keep its hills and parks green all year!",
+        "growing": "Seattle is nicknamed the Emerald City. Its evergreen trees keep the hills and parks green all year, even in winter!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Seattle is crazy about coffee, and the very first Starbucks coffee shop opened near Pike Place Market in 1971, where the oldest Starbucks still pours cups for long lines of visitors.",
+      "levels": {
+        "starter": "People in Seattle love coffee! The first Starbucks opened there.",
+        "early": "Seattle is crazy about coffee! The first Starbucks opened near Pike Place Market in 1971. People still line up there!",
+        "growing": "Seattle is crazy about coffee. The very first Starbucks opened near Pike Place Market in 1971. There, the oldest Starbucks still pours cups for long lines of visitors!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Museum of Pop Culture in Seattle is a wild, wavy building covered in shiny colored metal, filled with guitars, movie monsters and science fiction costumes.",
+      "levels": {
+        "starter": "A wavy, shiny museum is in Seattle! It has guitars inside.",
+        "early": "Seattle's Museum of Pop Culture is a wild, wavy building. It is filled with guitars and costumes!",
+        "growing": "The Museum of Pop Culture in Seattle is a wild, wavy building. It is covered in shiny colored metal. Inside are guitars, movie monsters, and science fiction costumes!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Big green and white ferries carry cars and people across Puget Sound from Seattle every day, and Washington has the largest ferry system in the United States.",
+      "levels": {
+        "starter": "Big ferries carry cars across the water! They leave Seattle every day.",
+        "early": "Big green and white ferries leave Seattle every day. Washington has the biggest ferry system in America!",
+        "growing": "Every day, green and white ferries carry cars and people across Puget Sound from Seattle. Washington has the largest ferry system in the United States!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Seattle sits on waters full of salmon, so people there grill it, smoke it and even sell it as salmon jerky at the market.",
+      "levels": {
+        "starter": "Lots of salmon swim near Seattle. People grill it and smoke it!",
+        "early": "Seattle's waters are full of salmon. People grill it, smoke it, and even sell salmon jerky!",
+        "growing": "Seattle sits on waters full of salmon. People grill it, smoke it, and even sell it as salmon jerky at the market!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A Seattle dog is a hot dog topped with cream cheese and grilled onions, a strange combination that people in the city swear is delicious.",
+      "levels": {
+        "starter": "A Seattle dog is a hot dog. It has cream cheese on top!",
+        "early": "A Seattle dog is a hot dog. It is topped with cream cheese and grilled onions! People there say it is delicious.",
+        "growing": "A Seattle dog is a hot dog topped with cream cheese and grilled onions. It is a strange combination, but people in the city swear it is delicious!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "In summer, markets in Seattle overflow with Rainier cherries, sweet yellow and red cherries named after the big mountain nearby.",
+      "levels": {
+        "starter": "Seattle has sweet cherries in summer! They are red and yellow.",
+        "early": "In summer, Seattle markets are full of Rainier cherries. They are named after a big mountain nearby!",
+        "growing": "In summer, markets in Seattle overflow with Rainier cherries. These sweet yellow and red cherries are named after the big mountain nearby."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 750,000 people live in Seattle, and around 4 million live in the area around it, making it the biggest city in the Pacific Northwest.",
+      "levels": {
+        "starter": "Lots of people live in Seattle. It is a very big city!",
+        "early": "About 750,000 people live in Seattle. It is the biggest city in the Pacific Northwest!",
+        "growing": "About 750,000 people live in Seattle. Around 4 million live in the area around it. That makes it the biggest city in the Pacific Northwest!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Seattle speak English, and the city's name comes from Chief Seattle, a Native American leader whose people spoke a language called Lushootseed.",
+      "levels": {
+        "starter": "Seattle is named for Chief Seattle. He was a Native American leader.",
+        "early": "Seattle is named after Chief Seattle, a Native American leader. His people spoke a language called Lushootseed.",
+        "growing": "People in Seattle speak English. The city's name comes from Chief Seattle, a Native American leader. His people spoke a language called Lushootseed."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "People in Seattle follow many different religions, and the city has churches, temples, mosques and synagogues, including Saint James Cathedral with its two tall towers.",
+      "levels": {
+        "starter": "People in Seattle have many faiths. One church has two tall towers!",
+        "early": "People in Seattle follow many religions. The city has churches, temples, mosques, and synagogues. Saint James Cathedral has two tall towers!",
+        "growing": "People in Seattle follow many different religions. The city has churches, temples, mosques, and synagogues. Saint James Cathedral stands out with its two tall towers!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1889, a great fire burned down Seattle's downtown, so the city rebuilt its streets one story higher, and you can tour the old sidewalks still hidden underground.",
+      "levels": {
+        "starter": "Seattle's old sidewalks are under the ground! You can walk on them.",
+        "early": "Long ago, a fire burned Seattle's downtown. The city built its streets one story higher! You can tour the old sidewalks underground.",
+        "growing": "In 1889, a great fire burned down Seattle's downtown. The city rebuilt its streets one story higher. You can still tour the old sidewalks hidden underground!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "When gold was found in Alaska and the Yukon in 1897, Seattle became the place where miners bought their supplies before sailing north, and the city boomed.",
+      "levels": {
+        "starter": "Gold was found up north! Miners shopped in Seattle first. Seattle grew fast!",
+        "early": "Gold was found up north in Alaska. Miners bought supplies in Seattle before sailing there. The city boomed!",
+        "growing": "In 1897, gold was found in Alaska and the Yukon. Seattle became the place where miners bought their supplies before sailing north. The city boomed!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Families of orcas, black and white whales as long as a school bus, swim in the waters of Puget Sound near Seattle and can sometimes be seen from the ferries.",
+      "levels": {
+        "starter": "Orcas swim near Seattle! They are black and white whales.",
+        "early": "Families of black and white orcas swim near Seattle. These whales are as long as a school bus!",
+        "growing": "Families of orcas swim in Puget Sound near Seattle. These black and white whales are as long as a school bus. Sometimes people see them from the ferries!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "At the Ballard Locks in Seattle, you can look through underwater windows and watch salmon climbing a fish ladder as they swim home to lay their eggs.",
+      "levels": {
+        "starter": "Salmon climb a fish ladder in Seattle! You can watch through a window.",
+        "early": "At the Ballard Locks, you can look through underwater windows. Salmon climb a fish ladder to swim home!",
+        "growing": "At the Ballard Locks in Seattle, you can look through underwater windows. Salmon climb a fish ladder there as they swim home to lay their eggs!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Seattle Seahawks football fans call themselves the 12s, and they once cheered so loudly that a nearby machine for measuring earthquakes picked up the shaking.",
+      "levels": {
+        "starter": "Seahawks fans cheer very loud! An earthquake machine felt it once.",
+        "early": "Seattle Seahawks fans call themselves the 12s. They once cheered so loudly! A machine that measures earthquakes picked it up.",
+        "growing": "Seattle Seahawks football fans call themselves the 12s. They once cheered so loudly that the ground shook. A nearby machine for measuring earthquakes picked it up!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Pacific Science Center in Seattle has white arches, a butterfly house and a planetarium, and nearby factories build some of the biggest airplanes in the world.",
+      "levels": {
+        "starter": "Seattle's science center has a butterfly house! Big planes are built nearby.",
+        "early": "Seattle's science center has white arches and a butterfly house! Nearby, factories build some of the biggest planes.",
+        "growing": "The Pacific Science Center in Seattle has white arches, a butterfly house, and a planetarium. Nearby factories build some of the biggest airplanes in the world!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Seattle is the hometown of guitar legend Jimi Hendrix, and in the 1990s a loud, fuzzy style of rock music called grunge was born in the city's clubs.",
+      "levels": {
+        "starter": "Jimi Hendrix was from Seattle! He played the guitar.",
+        "early": "Seattle is the hometown of guitar star Jimi Hendrix. Loud, fuzzy grunge music was born there too!",
+        "growing": "Seattle is the hometown of guitar legend Jimi Hendrix. In the 1990s, loud, fuzzy grunge rock was born in the city's clubs!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Seattle is the biggest city in the state of Washington, but it is not the capital, because that job belongs to the smaller city of Olympia to the south.",
+      "levels": {
+        "starter": "Seattle is the biggest city in Washington. But it is not the capital!",
+        "early": "Seattle is the biggest city in Washington. But the capital is Olympia, a smaller city!",
+        "growing": "Seattle is Washington's biggest city, but it is not the state capital. That job belongs to Olympia, a smaller city to the south."
+      }
+    }
   ]
 }
