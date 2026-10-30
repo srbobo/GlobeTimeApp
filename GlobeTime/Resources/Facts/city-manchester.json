@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-nh",
   "facts": [
-    { "topic": "geography", "text": "Manchester is the biggest city in New Hampshire, and it sits along the Merrimack River about an hour's drive north of Boston." },
-    { "topic": "geography", "text": "The city grew up around the Amoskeag Falls, a place where the Merrimack River tumbles over rocks, and that rushing water once powered giant factories." },
-    { "topic": "geography", "text": "Lake Massabesic, a big lake on the east edge of Manchester, provides the city's drinking water, so no swimming is allowed, but people love to sail, fish, and hike around it." },
-    { "topic": "population", "text": "About 115,000 people live in Manchester, which is more than any other city in New Hampshire, and more than any city in Maine or Vermont, too." },
-    { "topic": "language", "text": "People in Manchester speak English, but many families have French-Canadian roots, and long ago whole neighborhoods on the west side of the river spoke French." },
-    { "topic": "language", "text": "Manchester was named after Manchester, England, a famous factory city, because its founders hoped it would grow into a great mill town too. Before that, it was called Derryfield." },
-    { "topic": "history", "text": "Long ago Manchester was home to the largest cotton mill complex in the world, and its red brick mill buildings stretch for about a mile along the river." },
-    { "topic": "history", "text": "For thousands of years before the city existed, Native American people gathered at Amoskeag Falls every spring to catch fish swimming up the river." },
-    { "topic": "landmarks", "text": "The Millyard in Manchester is a long row of old red brick mill buildings along the river, now filled with offices, schools, restaurants, and a science museum." },
-    { "topic": "landmarks", "text": "Inside Manchester's SEE Science Center is a model of the whole Millyard built from about 3 million LEGO bricks, with thousands of tiny LEGO people hard at work." },
-    { "topic": "landmarks", "text": "The Currier Museum of Art in Manchester has paintings by famous artists, and it also owns a real house designed by Frank Lloyd Wright that visitors can tour." },
-    { "topic": "food", "text": "Many people say chicken tenders were invented in Manchester at a restaurant called the Puritan Backroom, and they are still a favorite meal in the city." },
-    { "topic": "food", "text": "Because so many Manchester families came from French Canada, you can find poutine, which is French fries covered with gravy and cheese curds, on many menus." },
-    { "topic": "food", "text": "The Red Arrow Diner on Lowell Street has been serving pancakes, burgers, and pie around the clock since 1922, and it almost never closes." },
-    { "topic": "culture", "text": "Manchester is nicknamed the Queen City, and some people jokingly call it Manch Vegas, even though it is a quiet New England city with brick buildings and tree-lined streets." },
-    { "topic": "culture", "text": "Throughout the year, Manchester holds festivals celebrating the many cultures of the people who settled there, with Greek, French-Canadian, Irish, and Latino food, music, and dancing." },
-    { "topic": "religion", "text": "Manchester has many beautiful old churches built by mill workers, including the Cathedral of Saint Joseph, where the Catholic bishop of New Hampshire is based." },
-    { "topic": "religion", "text": "Just west of Manchester, a community of Benedictine monks lives, prays, and teaches at Saint Anselm Abbey and College, which they founded more than 130 years ago." },
-    { "topic": "animals", "text": "Every spring, fish called shad and river herring swim up the Merrimack River, and at the Amoskeag Fishways in Manchester, people watch them climb a fish ladder through underwater windows." },
-    { "topic": "animals", "text": "The fisher, a furry dark-brown animal related to weasels, lives in New Hampshire's woods, and Manchester's baseball team is named the Fisher Cats after it." },
-    { "topic": "sports", "text": "The New Hampshire Fisher Cats play minor league baseball in a ballpark right beside the Merrimack River in downtown Manchester, with fireworks on summer nights." },
-    { "topic": "science", "text": "The inventor Dean Kamen, who created the Segway, works in Manchester's Millyard, and he started FIRST, a robot-building competition for kids that spread around the world." },
-    { "topic": "government", "text": "Although Manchester is New Hampshire's biggest city, it is not the capital. The state government meets in Concord, a smaller city a short drive to the north." },
-    { "topic": "people", "text": "The comedian and actor Adam Sandler grew up in Manchester and went to Manchester Central High School." },
-    { "topic": "fun", "text": "Manchester has a stone tower called Weston Observatory on a hill in Derryfield Park, and from the top you can see the whole city and the mountains beyond." }
+    {
+      "topic": "geography",
+      "text": "Manchester is the biggest city in New Hampshire, and it sits along the Merrimack River about an hour's drive north of Boston.",
+      "levels": {
+        "starter": "Manchester is New Hampshire's biggest city! It sits by a river.",
+        "early": "Manchester is the biggest city in New Hampshire. It sits along the Merrimack River, north of Boston.",
+        "growing": "Manchester is the biggest city in New Hampshire. It sits along the Merrimack River, about an hour's drive north of Boston."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The city grew up around the Amoskeag Falls, a place where the Merrimack River tumbles over rocks, and that rushing water once powered giant factories.",
+      "levels": {
+        "starter": "Manchester grew by the Amoskeag Falls. The water ran giant factories!",
+        "early": "Manchester grew up around the Amoskeag Falls. There, the river tumbles over rocks. The rushing water once powered giant factories!",
+        "growing": "Manchester grew up around the Amoskeag Falls, where the Merrimack River tumbles over rocks. That rushing water once powered giant factories."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Lake Massabesic, a big lake on the east edge of Manchester, provides the city's drinking water, so no swimming is allowed, but people love to sail, fish, and hike around it.",
+      "levels": {
+        "starter": "Lake Massabesic gives the city water. You cannot swim there! But you can fish.",
+        "early": "Lake Massabesic gives Manchester its drinking water. So no swimming is allowed! But people sail, fish, and hike there.",
+        "growing": "Lake Massabesic is on the east edge of Manchester. It gives the city its drinking water, so no swimming is allowed. But people love to sail, fish, and hike around it."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 115,000 people live in Manchester, which is more than any other city in New Hampshire, and more than any city in Maine or Vermont, too.",
+      "levels": {
+        "starter": "Lots of people live in Manchester. It is the biggest city around!",
+        "early": "About 115,000 people live in Manchester. It is the biggest city in New Hampshire. Cities in Maine and Vermont are smaller too!",
+        "growing": "About 115,000 people live in Manchester. That is more than any other city in New Hampshire. No city in Maine or Vermont has as many people, either!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Manchester speak English, but many families have French-Canadian roots, and long ago whole neighborhoods on the west side of the river spoke French.",
+      "levels": {
+        "starter": "Many families here came from French Canada. Long ago, many spoke French!",
+        "early": "People in Manchester speak English. But many families have French-Canadian roots. Long ago, whole neighborhoods spoke French!",
+        "growing": "People in Manchester speak English, but many families have French-Canadian roots. Long ago, whole neighborhoods on the west side of the river spoke French!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Manchester was named after Manchester, England, a famous factory city, because its founders hoped it would grow into a great mill town too. Before that, it was called Derryfield.",
+      "levels": {
+        "starter": "This city is named for Manchester, England! It was once called Derryfield.",
+        "early": "Manchester is named after Manchester, England. Its founders wanted a big mill town too! Before that, it was Derryfield.",
+        "growing": "Manchester was named after Manchester, England, a famous factory city. Its founders hoped it would grow into a great mill town too. Before that, it was called Derryfield."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago Manchester was home to the largest cotton mill complex in the world, and its red brick mill buildings stretch for about a mile along the river.",
+      "levels": {
+        "starter": "Manchester once had the biggest cotton mills! Red brick mills line the river.",
+        "early": "Manchester once had the world's biggest cotton mills! Its red brick mills stretch about a mile.",
+        "growing": "Long ago, Manchester was home to the largest cotton mill complex in the world. Its red brick mill buildings stretch for about a mile along the river."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "For thousands of years before the city existed, Native American people gathered at Amoskeag Falls every spring to catch fish swimming up the river.",
+      "levels": {
+        "starter": "Native Americans fished at the falls! They came each spring long ago.",
+        "early": "Every spring, Native American people came to Amoskeag Falls. They caught fish there for thousands of years!",
+        "growing": "For thousands of years before the city existed, Native American people gathered at Amoskeag Falls. Every spring, they came to catch fish swimming up the river."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Millyard in Manchester is a long row of old red brick mill buildings along the river, now filled with offices, schools, restaurants, and a science museum.",
+      "levels": {
+        "starter": "The Millyard has old red brick mills. Now they have schools and a museum!",
+        "early": "The Millyard is a long row of old brick mills. Now they hold offices, schools, and a science museum!",
+        "growing": "The Millyard is a long row of old red brick mill buildings by the river. Now they are filled with offices, schools, restaurants, and a science museum."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Inside Manchester's SEE Science Center is a model of the whole Millyard built from about 3 million LEGO bricks, with thousands of tiny LEGO people hard at work.",
+      "levels": {
+        "starter": "A science museum has a LEGO model! It has lots of tiny LEGO people.",
+        "early": "Manchester's science center has a LEGO model of the Millyard. It uses about 3 million LEGO bricks!",
+        "growing": "Inside Manchester's SEE Science Center is a model of the whole Millyard. It is built from about 3 million LEGO bricks. Thousands of tiny LEGO people are hard at work!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Currier Museum of Art in Manchester has paintings by famous artists, and it also owns a real house designed by Frank Lloyd Wright that visitors can tour.",
+      "levels": {
+        "starter": "The Currier Museum owns a real house! You can tour it.",
+        "early": "The Currier Museum of Art has famous paintings. It also owns a house by Frank Lloyd Wright! You can tour it.",
+        "growing": "The Currier Museum of Art in Manchester has paintings by famous artists. It also owns a real house designed by Frank Lloyd Wright that visitors can tour!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Many people say chicken tenders were invented in Manchester at a restaurant called the Puritan Backroom, and they are still a favorite meal in the city.",
+      "levels": {
+        "starter": "Chicken tenders may have started in Manchester! People there love them.",
+        "early": "Many people say chicken tenders were invented in Manchester. The restaurant was the Puritan Backroom. They are still a city favorite!",
+        "growing": "Many people say chicken tenders were invented in Manchester. The story says they came from a restaurant called the Puritan Backroom. They are still a favorite meal in the city!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Because so many Manchester families came from French Canada, you can find poutine, which is French fries covered with gravy and cheese curds, on many menus.",
+      "levels": {
+        "starter": "Poutine is fries with gravy and cheese! You can get it in Manchester.",
+        "early": "Many Manchester families came from French Canada. So you can find poutine there! It is fries with gravy and cheese curds.",
+        "growing": "So many Manchester families came from French Canada that poutine is on many menus. Poutine is French fries covered with gravy and cheese curds!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The Red Arrow Diner on Lowell Street has been serving pancakes, burgers, and pie around the clock since 1922, and it almost never closes.",
+      "levels": {
+        "starter": "The Red Arrow Diner almost never closes! You can get pie anytime.",
+        "early": "The Red Arrow Diner serves pancakes, burgers, and pie. It is open day and night! It almost never closes.",
+        "growing": "Since 1922, the Red Arrow Diner has served pancakes, burgers, and pie. It is open around the clock and almost never closes!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Manchester is nicknamed the Queen City, and some people jokingly call it Manch Vegas, even though it is a quiet New England city with brick buildings and tree-lined streets.",
+      "levels": {
+        "starter": "Manchester is called the Queen City! As a joke, some say Manch Vegas.",
+        "early": "Manchester is nicknamed the Queen City. As a joke, some call it Manch Vegas! But it is a quiet city.",
+        "growing": "Manchester is nicknamed the Queen City. Some people jokingly call it Manch Vegas. But it is really a quiet New England city with brick buildings and tree-lined streets."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Throughout the year, Manchester holds festivals celebrating the many cultures of the people who settled there, with Greek, French-Canadian, Irish, and Latino food, music, and dancing.",
+      "levels": {
+        "starter": "Manchester has lots of festivals! There is food, music, and dancing.",
+        "early": "All year, Manchester holds festivals for its many cultures. There is Greek, Irish, and Latino food and music!",
+        "growing": "Throughout the year, Manchester holds festivals for the many cultures of people who settled there. They have Greek, French-Canadian, Irish, and Latino food, music, and dancing!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Manchester has many beautiful old churches built by mill workers, including the Cathedral of Saint Joseph, where the Catholic bishop of New Hampshire is based.",
+      "levels": {
+        "starter": "Mill workers built many old churches here. They are so pretty!",
+        "early": "Mill workers built many beautiful old churches in Manchester. One is the Cathedral of Saint Joseph! The state's Catholic bishop works there.",
+        "growing": "Manchester has many beautiful old churches built by mill workers. One is the Cathedral of Saint Joseph. The Catholic bishop of New Hampshire is based there."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Just west of Manchester, a community of Benedictine monks lives, prays, and teaches at Saint Anselm Abbey and College, which they founded more than 130 years ago.",
+      "levels": {
+        "starter": "Monks live and pray near Manchester. They teach at a college too!",
+        "early": "Benedictine monks live just west of Manchester. They pray and teach at Saint Anselm Abbey and College.",
+        "growing": "Benedictine monks live, pray, and teach at Saint Anselm Abbey and College. It is just west of Manchester. The monks founded it more than 130 years ago."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Every spring, fish called shad and river herring swim up the Merrimack River, and at the Amoskeag Fishways in Manchester, people watch them climb a fish ladder through underwater windows.",
+      "levels": {
+        "starter": "Fish climb a fish ladder in spring! People watch through windows.",
+        "early": "Every spring, fish swim up the Merrimack River. In Manchester, they climb a fish ladder! People watch through underwater windows.",
+        "growing": "Every spring, fish called shad and river herring swim up the Merrimack River. At the Amoskeag Fishways, people watch them climb a fish ladder through underwater windows!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The fisher, a furry dark-brown animal related to weasels, lives in New Hampshire's woods, and Manchester's baseball team is named the Fisher Cats after it.",
+      "levels": {
+        "starter": "A fisher is a furry brown animal. The ball team is named for it!",
+        "early": "The fisher is a furry, dark-brown animal. It is related to weasels. Manchester's baseball team, the Fisher Cats, is named after it!",
+        "growing": "The fisher is a furry dark-brown animal related to weasels. It lives in New Hampshire's woods. Manchester's baseball team, the Fisher Cats, is named after it!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The New Hampshire Fisher Cats play minor league baseball in a ballpark right beside the Merrimack River in downtown Manchester, with fireworks on summer nights.",
+      "levels": {
+        "starter": "The Fisher Cats play by the river. Summer nights have fireworks!",
+        "early": "The Fisher Cats play baseball in downtown Manchester. Their ballpark is right by the river. Summer nights have fireworks!",
+        "growing": "The New Hampshire Fisher Cats play minor league baseball in downtown Manchester. Their ballpark sits right beside the Merrimack River, with fireworks on summer nights!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The inventor Dean Kamen, who created the Segway, works in Manchester's Millyard, and he started FIRST, a robot-building competition for kids that spread around the world.",
+      "levels": {
+        "starter": "Dean Kamen works in Manchester. He started a robot contest for kids!",
+        "early": "Inventor Dean Kamen works in Manchester's Millyard. He made the Segway! He also started FIRST, a robot contest for kids.",
+        "growing": "Inventor Dean Kamen, who created the Segway, works in Manchester's Millyard. He started FIRST, a robot-building competition for kids that spread around the world!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Although Manchester is New Hampshire's biggest city, it is not the capital. The state government meets in Concord, a smaller city a short drive to the north.",
+      "levels": {
+        "starter": "Manchester is not the capital. Concord is! It is a smaller city.",
+        "early": "Manchester is New Hampshire's biggest city. But it is not the capital! The government meets in Concord, to the north.",
+        "growing": "Manchester is New Hampshire's biggest city, but it is not the capital. The state government meets in Concord, a smaller city a short drive to the north."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "The comedian and actor Adam Sandler grew up in Manchester and went to Manchester Central High School.",
+      "levels": {
+        "starter": "Adam Sandler grew up in Manchester! He makes people laugh.",
+        "early": "Adam Sandler is a funny actor. He grew up in Manchester. He went to Manchester Central High School!",
+        "growing": "The comedian and actor Adam Sandler grew up in Manchester. He went to Manchester Central High School there."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Manchester has a stone tower called Weston Observatory on a hill in Derryfield Park, and from the top you can see the whole city and the mountains beyond.",
+      "levels": {
+        "starter": "A stone tower sits on a hill. See the whole city from the top!",
+        "early": "Weston Observatory is a stone tower in Derryfield Park. From the top, you see the city and mountains!",
+        "growing": "Manchester has a stone tower called Weston Observatory on a hill in Derryfield Park. From the top, you can see the whole city and the mountains beyond!"
+      }
+    }
   ]
 }

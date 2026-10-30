@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-asia",
   "facts": [
-    { "topic": "geography", "text": "Malaysia comes in two pieces! One part is on the Malay Peninsula, and the other is on the island of Borneo, about 400 miles away across the South China Sea." },
-    { "topic": "geography", "text": "Mount Kinabalu on the island of Borneo rises about 13,400 feet, making it one of the highest mountains in Southeast Asia." },
-    { "topic": "geography", "text": "Some of Malaysia's rainforests are among the oldest on Earth. Taman Negara forest has been growing for about 130 million years, since the time of dinosaurs." },
-    { "topic": "landmarks", "text": "The Petronas Twin Towers in Kuala Lumpur are about 1,480 feet tall. A skybridge connects them high above the street, and they were once the tallest buildings in the world." },
-    { "topic": "landmarks", "text": "The Batu Caves are giant limestone caves with a Hindu temple inside. Visitors climb 272 steps past a golden statue that is about 140 feet tall." },
-    { "topic": "population", "text": "More than 30 million people live in Malaysia. They come from many backgrounds, including Malay, Chinese, Indian, and native peoples of Borneo." },
-    { "topic": "language", "text": "The national language is Malay. To say thank you, you say terima kasih. Many Malaysians also speak English, Chinese, or Tamil." },
-    { "topic": "religion", "text": "Islam is the main religion in Malaysia, and many Malaysians are also Buddhist, Christian, or Hindu. Mosques, temples, and churches often stand on the same street." },
-    { "topic": "food", "text": "Nasi lemak is Malaysia's national dish. It is rice cooked in coconut milk, served with a boiled egg, peanuts, crunchy little fish, cucumber, and spicy sauce." },
-    { "topic": "food", "text": "Roti canai is a flaky, buttery flatbread that cooks toss and stretch in the air. People tear it into pieces and dip it in curry, even for breakfast." },
-    { "topic": "food", "text": "Durian is called the king of fruits in Malaysia. It has a spiky shell and a smell so strong that it is not allowed in some hotels and trains!" },
-    { "topic": "animals", "text": "Orangutans swing through the rainforests of Borneo. Their name means person of the forest in the Malay language." },
-    { "topic": "animals", "text": "The Rafflesia flower in Malaysia's jungles is one of the biggest flowers in the world, more than 2 feet across. It smells like rotten meat to attract flies!" },
-    { "topic": "animals", "text": "Proboscis monkeys live only on Borneo. The males have big, floppy noses that hang down over their mouths." },
-    { "topic": "culture", "text": "In the state of Kelantan, people fly giant kites called wau bulan, or moon kites. Some are bigger than a grown-up and hum as they fly." },
-    { "topic": "culture", "text": "Malaysians have an open house tradition. During festivals, families invite neighbors of every background to come in and share a meal." },
-    { "topic": "holidays", "text": "Hari Raya Aidilfitri marks the end of the fasting month of Ramadan. Families travel back to their home villages, wear new clothes, and eat lots of cookies." },
-    { "topic": "history", "text": "The old port city of Melaka welcomed traders from China, India, Arabia, and Europe hundreds of years ago. Its streets still show buildings from all those visitors." },
-    { "topic": "history", "text": "Malaysia became an independent country in 1957. Its first leader shouted Merdeka, which means freedom, seven times to a cheering crowd." },
-    { "topic": "government", "text": "Malaysia has a king, but in an unusual way. Nine royal rulers take turns, and every five years a different one becomes king." },
-    { "topic": "science", "text": "The Sarawak Chamber in Gunung Mulu National Park is one of the largest cave rooms in the world. Scientists say about 40 jumbo jets could fit inside." },
-    { "topic": "sports", "text": "Badminton is Malaysia's favorite sport, and its players are among the best on Earth. Kids also play sepak takraw, a game like volleyball played with the feet." },
-    { "topic": "music", "text": "At Malay weddings, musicians play hand drums called kompang, beating out lively rhythms while guests clap along." },
-    { "topic": "people", "text": "Movie star Michelle Yeoh grew up in Malaysia. She started out as a ballet dancer and became famous for action films." },
-    { "topic": "fun", "text": "Malaysia's flag has 14 stripes and a star with 14 points, one for each state and the national government. Its nickname is Jalur Gemilang, the Stripes of Glory." }
+    {
+      "topic": "geography",
+      "text": "Malaysia comes in two pieces! One part is on the Malay Peninsula, and the other is on the island of Borneo, about 400 miles away across the South China Sea.",
+      "levels": {
+        "starter": "Malaysia comes in two pieces! The sea is between them.",
+        "early": "Malaysia comes in two pieces! One is on a peninsula. The other is on the island of Borneo.",
+        "growing": "Malaysia comes in two pieces! One part is on the Malay Peninsula. The other is on Borneo, about 400 miles away across the South China Sea."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Mount Kinabalu on the island of Borneo rises about 13,400 feet, making it one of the highest mountains in Southeast Asia.",
+      "levels": {
+        "starter": "Mount Kinabalu is very tall! It is on the island of Borneo.",
+        "early": "Mount Kinabalu is on the island of Borneo. It is one of Southeast Asia's highest mountains!",
+        "growing": "Mount Kinabalu, on the island of Borneo, rises about 13,400 feet. It is one of the highest mountains in Southeast Asia!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Some of Malaysia's rainforests are among the oldest on Earth. Taman Negara forest has been growing for about 130 million years, since the time of dinosaurs.",
+      "levels": {
+        "starter": "Some forests in Malaysia are very old! They have grown since the dinosaurs.",
+        "early": "Some of Malaysia's rainforests are among the oldest on Earth. Taman Negara has grown since the dinosaurs!",
+        "growing": "Some of Malaysia's rainforests are among the oldest on Earth. The Taman Negara forest has been growing for about 130 million years, since dinosaur times!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Petronas Twin Towers in Kuala Lumpur are about 1,480 feet tall. A skybridge connects them high above the street, and they were once the tallest buildings in the world.",
+      "levels": {
+        "starter": "The Petronas Twin Towers are very tall! A bridge joins them.",
+        "early": "The Petronas Twin Towers are in Kuala Lumpur. A skybridge connects them high above the street!",
+        "growing": "The Petronas Twin Towers in Kuala Lumpur are about 1,480 feet tall. A skybridge connects them high up. They were once the tallest buildings in the world!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Batu Caves are giant limestone caves with a Hindu temple inside. Visitors climb 272 steps past a golden statue that is about 140 feet tall.",
+      "levels": {
+        "starter": "The Batu Caves have a temple inside! You climb lots of steps.",
+        "early": "The Batu Caves have a Hindu temple inside. Visitors climb 272 steps past a huge gold statue!",
+        "growing": "The Batu Caves are giant limestone caves with a Hindu temple inside. Visitors climb 272 steps, past a golden statue about 140 feet tall!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 30 million people live in Malaysia. They come from many backgrounds, including Malay, Chinese, Indian, and native peoples of Borneo.",
+      "levels": {
+        "starter": "Lots of people live in Malaysia! They come from many backgrounds.",
+        "early": "More than 30 million people live in Malaysia. They are Malay, Chinese, Indian, and more!",
+        "growing": "More than 30 million people live in Malaysia. They come from many backgrounds, like Malay, Chinese, Indian, and the native peoples of Borneo."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The national language is Malay. To say thank you, you say terima kasih. Many Malaysians also speak English, Chinese, or Tamil.",
+      "levels": {
+        "starter": "People in Malaysia speak Malay. Thank you is terima kasih!",
+        "early": "The national language of Malaysia is Malay. To say thank you, say terima kasih!",
+        "growing": "Malay is Malaysia's national language. You say terima kasih to mean thank you. Many Malaysians also speak English, Chinese, or Tamil."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Islam is the main religion in Malaysia, and many Malaysians are also Buddhist, Christian, or Hindu. Mosques, temples, and churches often stand on the same street.",
+      "levels": {
+        "starter": "Islam is the main religion in Malaysia. Mosques and temples share streets!",
+        "early": "Islam is the main religion in Malaysia. Many people are also Buddhist, Christian, or Hindu!",
+        "growing": "Islam is the main religion in Malaysia, and many people are Buddhist, Christian, or Hindu. Mosques, temples, and churches often stand on the same street!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Nasi lemak is Malaysia's national dish. It is rice cooked in coconut milk, served with a boiled egg, peanuts, crunchy little fish, cucumber, and spicy sauce.",
+      "levels": {
+        "starter": "Nasi lemak is rice in coconut milk! It comes with an egg.",
+        "early": "Nasi lemak is Malaysia's national dish. It is rice cooked in coconut milk! It comes with egg, peanuts, and spicy sauce.",
+        "growing": "Nasi lemak, Malaysia's national dish, is rice cooked in coconut milk. It comes with a boiled egg, peanuts, crunchy little fish, cucumber, and spicy sauce."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Roti canai is a flaky, buttery flatbread that cooks toss and stretch in the air. People tear it into pieces and dip it in curry, even for breakfast.",
+      "levels": {
+        "starter": "Cooks toss roti canai in the air! People dip it in curry.",
+        "early": "Roti canai is a flaky, buttery flatbread. Cooks toss and stretch it in the air!",
+        "growing": "Cooks toss and stretch roti canai in the air to make this flaky, buttery flatbread. People tear it up and dip it in curry, even for breakfast!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Durian is called the king of fruits in Malaysia. It has a spiky shell and a smell so strong that it is not allowed in some hotels and trains!",
+      "levels": {
+        "starter": "Durian smells so strong! Some hotels and trains ban it.",
+        "early": "Durian is called the king of fruits. Its smell is so strong that some trains ban it!",
+        "growing": "In Malaysia, durian is called the king of fruits. It has a spiky shell and a very strong smell. Some hotels and trains do not even allow it!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Orangutans swing through the rainforests of Borneo. Their name means person of the forest in the Malay language.",
+      "levels": {
+        "starter": "Orangutans swing in the trees of Borneo! Their name means person of the forest.",
+        "early": "Orangutans swing through the rainforests of Borneo. In Malay, their name means person of the forest!",
+        "growing": "Orangutans swing through the rainforests of Borneo. In the Malay language, their name means person of the forest!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Rafflesia flower in Malaysia's jungles is one of the biggest flowers in the world, more than 2 feet across. It smells like rotten meat to attract flies!",
+      "levels": {
+        "starter": "The Rafflesia is a giant flower! It smells like rotten meat.",
+        "early": "The Rafflesia is one of the world's biggest flowers! It smells like rotten meat to attract flies.",
+        "growing": "The Rafflesia flower grows in Malaysia's jungles. It is one of the biggest flowers in the world, more than 2 feet across. It smells like rotten meat to attract flies!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Proboscis monkeys live only on Borneo. The males have big, floppy noses that hang down over their mouths.",
+      "levels": {
+        "starter": "Proboscis monkeys live only on Borneo! The males have big floppy noses.",
+        "early": "Proboscis monkeys live only on Borneo. The males have big, floppy noses that hang down!",
+        "growing": "Proboscis monkeys live only on the island of Borneo. The males have big, floppy noses that hang down over their mouths!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In the state of Kelantan, people fly giant kites called wau bulan, or moon kites. Some are bigger than a grown-up and hum as they fly.",
+      "levels": {
+        "starter": "In Kelantan, people fly giant moon kites! Some hum as they fly.",
+        "early": "In Kelantan, people fly giant moon kites called wau bulan. Some are bigger than a grown-up!",
+        "growing": "In the state of Kelantan, people fly giant moon kites called wau bulan. Some are bigger than a grown-up, and they hum as they fly!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Malaysians have an open house tradition. During festivals, families invite neighbors of every background to come in and share a meal.",
+      "levels": {
+        "starter": "Malaysians have open houses! Neighbors come in to eat.",
+        "early": "Malaysians have open houses at festival time. Neighbors of every background come to share a meal!",
+        "growing": "In Malaysia, families hold open houses during festivals. They invite neighbors of every background to come in and share a meal!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Hari Raya Aidilfitri marks the end of the fasting month of Ramadan. Families travel back to their home villages, wear new clothes, and eat lots of cookies.",
+      "levels": {
+        "starter": "Hari Raya ends the month of Ramadan! Families eat lots of cookies.",
+        "early": "Hari Raya Aidilfitri marks the end of Ramadan. Families go home, wear new clothes, and eat cookies!",
+        "growing": "Hari Raya Aidilfitri marks the end of Ramadan, the month of fasting. Families travel back to their home villages, wear new clothes, and eat lots of cookies!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The old port city of Melaka welcomed traders from China, India, Arabia, and Europe hundreds of years ago. Its streets still show buildings from all those visitors.",
+      "levels": {
+        "starter": "Long ago, traders came to Melaka! They came from far away.",
+        "early": "Long ago, Melaka welcomed traders from far away. Its streets still show their buildings!",
+        "growing": "Hundreds of years ago, traders came to Melaka from China, India, Arabia, and Europe. Its streets still show buildings from all those visitors!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Malaysia became an independent country in 1957. Its first leader shouted Merdeka, which means freedom, seven times to a cheering crowd.",
+      "levels": {
+        "starter": "Malaysia's first leader shouted Merdeka! It means freedom. He shouted it seven times!",
+        "early": "Malaysia became an independent country in 1957. Its first leader shouted Merdeka seven times! It means freedom.",
+        "growing": "Malaysia became an independent country in 1957. Its first leader shouted Merdeka, which means freedom, seven times to a cheering crowd!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Malaysia has a king, but in an unusual way. Nine royal rulers take turns, and every five years a different one becomes king.",
+      "levels": {
+        "starter": "Malaysia has a king! Nine rulers take turns being king.",
+        "early": "Malaysia has a king, but in an unusual way. Nine royal rulers take turns being king!",
+        "growing": "Malaysia has a king, but it works in an unusual way. The nine royal rulers take turns. A new one becomes king every five years!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Sarawak Chamber in Gunung Mulu National Park is one of the largest cave rooms in the world. Scientists say about 40 jumbo jets could fit inside.",
+      "levels": {
+        "starter": "The Sarawak Chamber is so big! Lots of big jets could fit inside.",
+        "early": "The Sarawak Chamber is a giant cave room in Malaysia. Scientists say about 40 jumbo jets could fit inside!",
+        "growing": "The Sarawak Chamber is in Gunung Mulu National Park. It is one of the largest cave rooms in the world. Scientists say about 40 jumbo jets could fit inside!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Badminton is Malaysia's favorite sport, and its players are among the best on Earth. Kids also play sepak takraw, a game like volleyball played with the feet.",
+      "levels": {
+        "starter": "Malaysia loves badminton! Its players are some of the best.",
+        "early": "Badminton is Malaysia's favorite sport. Kids also play sepak takraw. It is like volleyball, but with feet!",
+        "growing": "Badminton is Malaysia's favorite sport. Its players are among the best on Earth! Kids also play sepak takraw, which is like volleyball played with the feet."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "At Malay weddings, musicians play hand drums called kompang, beating out lively rhythms while guests clap along.",
+      "levels": {
+        "starter": "At Malay weddings, people play hand drums! Guests clap along.",
+        "early": "At Malay weddings, musicians play hand drums called kompang. Guests clap along to the beat!",
+        "growing": "At Malay weddings, musicians beat out lively rhythms on hand drums called kompang. The guests clap along!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Movie star Michelle Yeoh grew up in Malaysia. She started out as a ballet dancer and became famous for action films.",
+      "levels": {
+        "starter": "Michelle Yeoh grew up in Malaysia! She is a movie star.",
+        "early": "Movie star Michelle Yeoh grew up in Malaysia. She started out as a ballet dancer!",
+        "growing": "Michelle Yeoh, the movie star, grew up in Malaysia. She started out as a ballet dancer, then became famous for action films!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Malaysia's flag has 14 stripes and a star with 14 points, one for each state and the national government. Its nickname is Jalur Gemilang, the Stripes of Glory.",
+      "levels": {
+        "starter": "Malaysia's flag has lots of stripes! It has a star too.",
+        "early": "Malaysia's flag has 14 stripes and a 14-point star. Its nickname is the Stripes of Glory!",
+        "growing": "Malaysia's flag has 14 stripes and a 14-point star. Each one stands for a state or the national government. Its nickname, Jalur Gemilang, means the Stripes of Glory!"
+      }
+    }
   ]
 }

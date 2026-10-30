@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-nga",
   "facts": [
-    { "topic": "population", "text": "More than 15 million people live in and around Lagos, making it one of the largest cities in all of Africa. Its streets, markets, and buses are busy from morning until night." },
-    { "topic": "geography", "text": "Lagos is built on islands and the mainland around a big lagoon on the Atlantic coast. Bridges connect the pieces of the city across the water." },
-    { "topic": "language", "text": "The name Lagos means lakes in Portuguese, given by Portuguese sailors long ago. The people who first lived here, the Yoruba, call the city Eko." },
-    { "topic": "language", "text": "English is the official language, and most people also speak Yoruba or a lively mix called Nigerian Pidgin. In Pidgin, asking How far? means How are you?" },
-    { "topic": "landmarks", "text": "The Third Mainland Bridge stretches about 7 miles across the lagoon. It is one of the longest bridges in Africa, and thousands of cars cross it every hour." },
-    { "topic": "landmarks", "text": "The National Theatre in Lagos is shaped like a giant military hat! Plays, concerts, and movie events are held inside." },
-    { "topic": "landmarks", "text": "At the Lekki Conservation Centre, you can walk on a swaying canopy walkway high in the treetops, one of the longest in Africa, while monkeys watch from the branches." },
-    { "topic": "culture", "text": "Lagos is the home of Nollywood, Nigeria's movie business. Nollywood makes more movies each year than Hollywood does, and people watch them all over Africa." },
-    { "topic": "music", "text": "A musician from Lagos named Fela Kuti created a style of music called Afrobeat, mixing jazz, funk, and African drumming. Lagos is still famous for its music." },
-    { "topic": "food", "text": "Jollof rice is a Lagos favorite: rice cooked in a spicy tomato and pepper sauce until it turns bright orange-red. Families often argue happily about who makes it best." },
-    { "topic": "food", "text": "At night, street cooks grill suya, thin slices of spicy meat on sticks, over hot coals. Puff-puff, little fried dough balls dusted with sugar, are a favorite sweet treat." },
-    { "topic": "religion", "text": "In Lagos, churches and mosques often stand on the same street. Many people are Christian, many are Muslim, and some follow traditional Yoruba beliefs." },
-    { "topic": "holidays", "text": "At the Eyo Festival, hundreds of dancers in flowing white robes and wide hats parade through Lagos Island, carrying long staffs to honor important people of the past." },
-    { "topic": "fun", "text": "The yellow minibuses of Lagos, called danfos, zip through the city painted yellow with black stripes. Riders call out their stops, and the driver's helper collects the fares." },
-    { "topic": "fun", "text": "Traffic jams in Lagos are so common that people call them go-slows. Clever sellers walk between the cars offering cold drinks, snacks, and even toys to waiting drivers." },
-    { "topic": "history", "text": "Lagos used to be the capital of Nigeria. The capital later moved to Abuja, but Lagos stayed the biggest and busiest city in the country." },
-    { "topic": "history", "text": "Lagos began as a small fishing village on an island. Portuguese sailors arrived in the 1400s, and the town slowly grew into a huge port city." },
-    { "topic": "government", "text": "Lagos is in Lagos State, the smallest of Nigeria's states by land but one of the most crowded. The city's leaders work hard to build roads, bridges, and schools for so many people." },
-    { "topic": "science", "text": "A brand-new neighborhood called Eko Atlantic is being built on land pulled up from the sea. A giant wall of concrete blocks protects it from the ocean waves." },
-    { "topic": "people", "text": "Thousands of families live in Makoko, a neighborhood of wooden houses built on stilts over the lagoon. Children there paddle to school in canoes!" },
-    { "topic": "animals", "text": "Mona monkeys with white and brown fur leap through the trees at the Lekki Conservation Centre, and fishermen on the lagoon catch tilapia and croaker to sell at the markets." },
-    { "topic": "sports", "text": "Soccer is the most popular sport in Lagos. Kids play on sandy beaches and in every open space, and the whole city cheers when Nigeria's national team plays." },
-    { "topic": "culture", "text": "At big Lagos parties, called owambe, the guests often wear matching outfits sewn from the same bright patterned cloth, so everyone can tell who belongs to the celebration." },
-    { "topic": "landmarks", "text": "The Nike Art Gallery in Lagos has four floors packed with thousands of paintings, carvings, and woven cloths. It is one of the biggest art galleries in West Africa." },
-    { "topic": "geography", "text": "Lagos sits only a few feet above sea level, and its rainy season lasts about half the year. Sandy beaches line the ocean side of the city, like Tarkwa Bay, which you reach by boat." }
+    {
+      "topic": "population",
+      "text": "More than 15 million people live in and around Lagos, making it one of the largest cities in all of Africa. Its streets, markets, and buses are busy from morning until night.",
+      "levels": {
+        "starter": "Lots of people live in Lagos. It is one of Africa's biggest cities!",
+        "early": "More than 15 million people live in and around Lagos. It is one of Africa's biggest cities!",
+        "growing": "More than 15 million people live in and around Lagos. It is one of the largest cities in all of Africa. Its streets and markets are busy from morning until night."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Lagos is built on islands and the mainland around a big lagoon on the Atlantic coast. Bridges connect the pieces of the city across the water.",
+      "levels": {
+        "starter": "Lagos sits on islands and the mainland. Bridges link the parts!",
+        "early": "Lagos is built around a big lagoon by the ocean. Its islands and mainland are linked by bridges!",
+        "growing": "Lagos wraps around a big lagoon on the Atlantic coast. Part of Lagos is on islands, and part is on the mainland. Bridges join the pieces across the water."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Lagos means lakes in Portuguese, given by Portuguese sailors long ago. The people who first lived here, the Yoruba, call the city Eko.",
+      "levels": {
+        "starter": "Lagos means lakes! The Yoruba call the city Eko.",
+        "early": "Lagos means lakes in Portuguese. The Yoruba people who first lived here call it Eko!",
+        "growing": "Long ago, Portuguese sailors named the city Lagos, which means lakes in Portuguese. The Yoruba, who first lived here, call the city Eko."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is the official language, and most people also speak Yoruba or a lively mix called Nigerian Pidgin. In Pidgin, asking How far? means How are you?",
+      "levels": {
+        "starter": "People in Lagos say How far? It means How are you?",
+        "early": "English is official in Lagos. Most people also speak Yoruba or Pidgin. In Pidgin, How far? means How are you?",
+        "growing": "English is the official language in Lagos. Most people also speak Yoruba or a lively mix called Nigerian Pidgin. In Pidgin, How far? means How are you?"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Third Mainland Bridge stretches about 7 miles across the lagoon. It is one of the longest bridges in Africa, and thousands of cars cross it every hour.",
+      "levels": {
+        "starter": "Lagos has a very long bridge! Lots of cars cross it.",
+        "early": "Lagos has a bridge about 7 miles long! It is one of the longest bridges in Africa.",
+        "growing": "The Third Mainland Bridge stretches about 7 miles across the lagoon in Lagos. It is one of Africa's longest bridges, and thousands of cars cross it every hour!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The National Theatre in Lagos is shaped like a giant military hat! Plays, concerts, and movie events are held inside.",
+      "levels": {
+        "starter": "Lagos has a hat-shaped theater! It looks like an army hat.",
+        "early": "Lagos has a theater shaped like a giant military hat! Plays and concerts are held inside.",
+        "growing": "The National Theatre in Lagos is shaped like a giant military hat! Inside, there are plays, concerts, and movie events."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "At the Lekki Conservation Centre, you can walk on a swaying canopy walkway high in the treetops, one of the longest in Africa, while monkeys watch from the branches.",
+      "levels": {
+        "starter": "Walk high in the trees in Lagos! Monkeys watch from the branches.",
+        "early": "At Lekki Conservation Centre, you can walk in the treetops! Monkeys watch from the branches.",
+        "growing": "At the Lekki Conservation Centre, you can cross a swaying walkway high in the treetops. It is one of the longest in Africa, and monkeys watch from the branches!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Lagos is the home of Nollywood, Nigeria's movie business. Nollywood makes more movies each year than Hollywood does, and people watch them all over Africa.",
+      "levels": {
+        "starter": "Lagos is the home of Nollywood. It makes more movies than Hollywood!",
+        "early": "Lagos is home to Nollywood, Nigeria's movie business. It makes more movies than Hollywood each year!",
+        "growing": "Lagos is the home of Nollywood, Nigeria's movie business. Each year, Nollywood makes more movies than Hollywood, and people watch them all over Africa."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "A musician from Lagos named Fela Kuti created a style of music called Afrobeat, mixing jazz, funk, and African drumming. Lagos is still famous for its music.",
+      "levels": {
+        "starter": "Fela Kuti was from Lagos. He made Afrobeat music! Lagos is famous for music.",
+        "early": "Fela Kuti was a musician from Lagos. He created Afrobeat, mixing jazz, funk, and African drums!",
+        "growing": "A musician from Lagos named Fela Kuti created a style called Afrobeat. It mixes jazz, funk, and African drumming. Lagos is still famous for its music!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Jollof rice is a Lagos favorite: rice cooked in a spicy tomato and pepper sauce until it turns bright orange-red. Families often argue happily about who makes it best.",
+      "levels": {
+        "starter": "Lagos loves jollof rice. It is orange-red and spicy!",
+        "early": "Jollof rice is a Lagos favorite. Spicy tomato sauce turns it orange-red! Families argue happily about who makes it best.",
+        "growing": "Jollof rice is a Lagos favorite. The rice cooks in a spicy tomato and pepper sauce until it turns bright orange-red. Families often argue happily about who makes it best!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "At night, street cooks grill suya, thin slices of spicy meat on sticks, over hot coals. Puff-puff, little fried dough balls dusted with sugar, are a favorite sweet treat.",
+      "levels": {
+        "starter": "At night, cooks grill meat on sticks. Puff-puff is a sweet treat!",
+        "early": "At night, street cooks grill suya, spicy meat on sticks. Puff-puff is fried dough with sugar!",
+        "growing": "At night, street cooks grill suya over hot coals. Suya is thin slices of spicy meat on sticks. For a sweet treat, people love puff-puff, fried dough balls with sugar!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "In Lagos, churches and mosques often stand on the same street. Many people are Christian, many are Muslim, and some follow traditional Yoruba beliefs.",
+      "levels": {
+        "starter": "In Lagos, churches and mosques share streets. Many people are Christian or Muslim.",
+        "early": "Churches and mosques often share a street in Lagos. Many people are Christian, and many are Muslim. Some follow traditional Yoruba beliefs.",
+        "growing": "Churches and mosques often share the same street in Lagos. Many people there are Christian or Muslim, and some follow traditional Yoruba beliefs."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "At the Eyo Festival, hundreds of dancers in flowing white robes and wide hats parade through Lagos Island, carrying long staffs to honor important people of the past.",
+      "levels": {
+        "starter": "At the Eyo Festival, dancers wear white! They parade through Lagos.",
+        "early": "At the Eyo Festival, dancers wear flowing white robes. Hundreds parade through Lagos Island with long staffs!",
+        "growing": "At the Eyo Festival, hundreds of dancers parade through Lagos Island. They wear flowing white robes and wide hats. Their long staffs honor important people of the past."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The yellow minibuses of Lagos, called danfos, zip through the city painted yellow with black stripes. Riders call out their stops, and the driver's helper collects the fares.",
+      "levels": {
+        "starter": "Lagos has yellow buses with black stripes! They are called danfos.",
+        "early": "The yellow minibuses of Lagos are called danfos. They have black stripes and zip all over the city!",
+        "growing": "The yellow minibuses of Lagos, called danfos, have black stripes and zip through the city. Riders call out their stops, and a helper collects the fares."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Traffic jams in Lagos are so common that people call them go-slows. Clever sellers walk between the cars offering cold drinks, snacks, and even toys to waiting drivers.",
+      "levels": {
+        "starter": "Lagos has lots of traffic jams. People call them go-slows!",
+        "early": "Traffic jams in Lagos are called go-slows. Sellers walk between the cars with drinks, snacks, and toys!",
+        "growing": "Traffic jams in Lagos are so common that people call them go-slows. Clever sellers walk between the cars, offering cold drinks, snacks, and even toys!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Lagos used to be the capital of Nigeria. The capital later moved to Abuja, but Lagos stayed the biggest and busiest city in the country.",
+      "levels": {
+        "starter": "Lagos used to be Nigeria's capital. It is still its biggest city!",
+        "early": "Lagos used to be the capital of Nigeria. Now the capital is Abuja. Lagos is still Nigeria's biggest city!",
+        "growing": "Lagos used to be the capital of Nigeria. Later the capital moved to Abuja. Still, Lagos stayed the biggest and busiest city in the country."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Lagos began as a small fishing village on an island. Portuguese sailors arrived in the 1400s, and the town slowly grew into a huge port city.",
+      "levels": {
+        "starter": "Lagos was once a small fishing village. Now it is a huge port city!",
+        "early": "Lagos began as a small fishing village on an island. It slowly grew into a huge port city!",
+        "growing": "Lagos began as a small fishing village on an island. Portuguese sailors arrived in the 1400s. Then the town slowly grew into a huge port city."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Lagos is in Lagos State, the smallest of Nigeria's states by land but one of the most crowded. The city's leaders work hard to build roads, bridges, and schools for so many people.",
+      "levels": {
+        "starter": "Lagos State is very small. But lots of people live there!",
+        "early": "Lagos State is the smallest state in Nigeria by land. But it is one of the most crowded!",
+        "growing": "Lagos is in Lagos State, the smallest of Nigeria's states by land. It is also one of the most crowded. The city's leaders work hard to build roads, bridges, and schools."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A brand-new neighborhood called Eko Atlantic is being built on land pulled up from the sea. A giant wall of concrete blocks protects it from the ocean waves.",
+      "levels": {
+        "starter": "Lagos is making land from the sea! A big wall keeps the waves out.",
+        "early": "Eko Atlantic is being built on land from the sea. A giant wall protects it from waves!",
+        "growing": "Eko Atlantic is a brand-new neighborhood being built on land pulled up from the sea. A giant wall of concrete blocks protects it from the ocean waves."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Thousands of families live in Makoko, a neighborhood of wooden houses built on stilts over the lagoon. Children there paddle to school in canoes!",
+      "levels": {
+        "starter": "In Makoko, houses stand over the water! Kids paddle to school.",
+        "early": "In Makoko, wooden houses stand on stilts over the lagoon. Children paddle canoes to school!",
+        "growing": "Thousands of families live in Makoko, where wooden houses stand on stilts over the lagoon. Children there paddle to school in canoes!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Mona monkeys with white and brown fur leap through the trees at the Lekki Conservation Centre, and fishermen on the lagoon catch tilapia and croaker to sell at the markets.",
+      "levels": {
+        "starter": "Mona monkeys leap through trees in Lagos! Fishermen catch fish in the lagoon.",
+        "early": "Brown and white Mona monkeys leap through the trees. Fishermen on the lagoon catch fish to sell!",
+        "growing": "At the Lekki Conservation Centre, Mona monkeys with white and brown fur leap through trees. On the lagoon, fishermen catch tilapia and croaker to sell at the markets."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the most popular sport in Lagos. Kids play on sandy beaches and in every open space, and the whole city cheers when Nigeria's national team plays.",
+      "levels": {
+        "starter": "Lagos loves soccer! Kids play on the beach. The whole city cheers for Nigeria!",
+        "early": "Soccer is the most popular sport in Lagos. Kids play on sandy beaches. The whole city cheers for Nigeria's team!",
+        "growing": "Soccer is the most popular sport in Lagos. Kids play on sandy beaches and in every open space. The whole city cheers when Nigeria's national team plays!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "At big Lagos parties, called owambe, the guests often wear matching outfits sewn from the same bright patterned cloth, so everyone can tell who belongs to the celebration.",
+      "levels": {
+        "starter": "At big Lagos parties, guests match! They wear the same bright cloth.",
+        "early": "Big Lagos parties are called owambe. Guests often wear matching outfits from the same bright cloth!",
+        "growing": "Big Lagos parties are called owambe. Guests often wear matching outfits sewn from the same bright patterned cloth. That way, everyone can tell who belongs to the celebration!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Nike Art Gallery in Lagos has four floors packed with thousands of paintings, carvings, and woven cloths. It is one of the biggest art galleries in West Africa.",
+      "levels": {
+        "starter": "The Nike Art Gallery is in Lagos. It has four floors of art!",
+        "early": "Lagos has the Nike Art Gallery. It has four floors packed with art! It is one of West Africa's biggest.",
+        "growing": "The Nike Art Gallery in Lagos has four floors of art. Thousands of paintings, carvings, and woven cloths fill it! It is one of the biggest art galleries in West Africa."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Lagos sits only a few feet above sea level, and its rainy season lasts about half the year. Sandy beaches line the ocean side of the city, like Tarkwa Bay, which you reach by boat.",
+      "levels": {
+        "starter": "Lagos sits very low by the sea. The rainy season is half the year!",
+        "early": "Lagos is only a few feet above sea level. Its rainy season lasts about half the year!",
+        "growing": "Lagos sits only a few feet above sea level. Its rainy season lasts about half the year. You can reach one sandy beach, Tarkwa Bay, by boat!"
+      }
+    }
   ]
 }

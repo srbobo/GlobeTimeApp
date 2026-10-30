@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-europe",
   "facts": [
-    { "topic": "geography", "text": "The United Kingdom is made up of four parts: England, Scotland, Wales, and Northern Ireland, and most of it is on an island called Great Britain." },
-    { "topic": "geography", "text": "No place in the United Kingdom is more than about 75 miles from the sea, so a beach is never too far away." },
-    { "topic": "geography", "text": "The tallest mountain in the United Kingdom is Ben Nevis in Scotland, about 4,400 feet high, and its top is often hidden in clouds." },
-    { "topic": "geography", "text": "In Northern Ireland, the Giant's Causeway is made of about 40,000 stone columns shaped like hexagons, formed by cooling lava long ago." },
-    { "topic": "landmarks", "text": "The famous clock tower in London is often called Big Ben, but Big Ben is really the name of the giant bell inside that rings every hour." },
-    { "topic": "landmarks", "text": "Stonehenge is a ring of giant standing stones in England that people set up about 5,000 years ago, and nobody knows exactly why." },
-    { "topic": "landmarks", "text": "The Tower of London keeps the sparkling Crown Jewels, and a group of ravens lives there because a legend says the kingdom will fall if they leave." },
-    { "topic": "landmarks", "text": "Edinburgh Castle in Scotland sits on top of an old volcano, looking down over the city from its rocky perch." },
-    { "topic": "food", "text": "Fish and chips is a favorite meal in the United Kingdom: crispy fried fish with thick fried potatoes, often sprinkled with salt and vinegar." },
-    { "topic": "food", "text": "People in the United Kingdom drink about 100 million cups of tea every day, usually with a splash of milk." },
-    { "topic": "food", "text": "A Sunday roast is a big family meal of roasted meat, potatoes, and vegetables, served with puffy Yorkshire puddings and gravy." },
-    { "topic": "food", "text": "Afternoon tea is a treat of little sandwiches, warm scones with jam and cream, and tiny cakes stacked on a tall stand." },
-    { "topic": "language", "text": "The English language was born here, and it has since spread so far that more than a billion people around the world can speak it." },
-    { "topic": "language", "text": "In Wales, many people speak Welsh, and one Welsh village has a name that is 58 letters long!" },
-    { "topic": "culture", "text": "London is famous for its red double-decker buses, black taxi cabs, and bright red telephone boxes." },
-    { "topic": "culture", "text": "In the United Kingdom, cars drive on the left side of the road, so visitors have to be extra careful when crossing the street." },
-    { "topic": "culture", "text": "At Christmas, families pull paper crackers that pop open with a bang and hold a paper crown, a tiny toy, and a silly joke." },
-    { "topic": "religion", "text": "Westminster Abbey in London is a grand church where kings and queens have been crowned for almost 1,000 years." },
-    { "topic": "population", "text": "About 67 million people live in the United Kingdom, and about 9 million of them live in and around London, the capital." },
-    { "topic": "history", "text": "Almost 2,000 years ago, the Romans built a stone wall across northern England called Hadrian's Wall, and you can still walk along parts of it." },
-    { "topic": "history", "text": "The first underground train line in the whole world opened in London more than 150 years ago, and Londoners call it the Tube." },
-    { "topic": "animals", "text": "Hedgehogs, red foxes, and little red squirrels live in gardens and woods across the United Kingdom, and robins hop around in winter." },
-    { "topic": "sports", "text": "The rules of soccer, which people in the United Kingdom call football, were first written down in England more than 150 years ago." },
-    { "topic": "science", "text": "Isaac Newton, who figured out how gravity works, lived in England, and a story says he got the idea when he watched an apple fall from a tree." },
-    { "topic": "people", "text": "William Shakespeare, who wrote plays about 400 years ago, lived in England, and his plays are still performed all over the world." }
+    {
+      "topic": "geography",
+      "text": "The United Kingdom is made up of four parts: England, Scotland, Wales, and Northern Ireland, and most of it is on an island called Great Britain.",
+      "levels": {
+        "starter": "The United Kingdom has four parts. Most of it is on an island!",
+        "early": "The United Kingdom has four parts. They are England, Scotland, Wales, and Northern Ireland!",
+        "growing": "The United Kingdom is made up of England, Scotland, Wales, and Northern Ireland. Most of it is on an island called Great Britain."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "No place in the United Kingdom is more than about 75 miles from the sea, so a beach is never too far away.",
+      "levels": {
+        "starter": "The sea is never far away here!",
+        "early": "In the United Kingdom, the sea is never far. Every place is within about 75 miles of it!",
+        "growing": "No place in the United Kingdom is more than about 75 miles from the sea. A beach is never too far away!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The tallest mountain in the United Kingdom is Ben Nevis in Scotland, about 4,400 feet high, and its top is often hidden in clouds.",
+      "levels": {
+        "starter": "Ben Nevis is the tallest mountain here. Its top hides in clouds!",
+        "early": "Ben Nevis is the United Kingdom's tallest mountain. Its top is often hidden in clouds!",
+        "growing": "Ben Nevis, in Scotland, is the tallest mountain in the United Kingdom. It is about 4,400 feet high, and clouds often hide its top."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "In Northern Ireland, the Giant's Causeway is made of about 40,000 stone columns shaped like hexagons, formed by cooling lava long ago.",
+      "levels": {
+        "starter": "The Giant's Causeway has so many stones! They were made by lava long ago.",
+        "early": "The Giant's Causeway has about 40,000 stone columns. They were made by cooling lava long ago!",
+        "growing": "The Giant's Causeway in Northern Ireland has about 40,000 stone columns. They are shaped like hexagons and formed long ago from cooling lava."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The famous clock tower in London is often called Big Ben, but Big Ben is really the name of the giant bell inside that rings every hour.",
+      "levels": {
+        "starter": "Big Ben is not the tower! It is a big bell inside.",
+        "early": "People often call London's clock tower Big Ben. But Big Ben is really the giant bell inside!",
+        "growing": "The famous clock tower in London is often called Big Ben. But Big Ben is really the giant bell inside. It rings every hour!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Stonehenge is a ring of giant standing stones in England that people set up about 5,000 years ago, and nobody knows exactly why.",
+      "levels": {
+        "starter": "Stonehenge is a ring of big stones. No one knows just why!",
+        "early": "Stonehenge is a ring of giant stones in England. People set it up about 5,000 years ago! Nobody knows exactly why.",
+        "growing": "Stonehenge is a ring of giant standing stones in England. People raised them about 5,000 years ago. Nobody knows exactly why!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Tower of London keeps the sparkling Crown Jewels, and a group of ravens lives there because a legend says the kingdom will fall if they leave.",
+      "levels": {
+        "starter": "Ravens live at the Tower of London. A story says they must stay!",
+        "early": "The Tower of London keeps the Crown Jewels. Ravens live there too, because of a legend!",
+        "growing": "The Tower of London keeps the sparkling Crown Jewels. A group of ravens lives there, too. A legend says the kingdom will fall if they leave!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Edinburgh Castle in Scotland sits on top of an old volcano, looking down over the city from its rocky perch.",
+      "levels": {
+        "starter": "Edinburgh Castle sits on an old volcano! It looks down on the city.",
+        "early": "Edinburgh Castle sits on top of an old volcano. It looks down over the city!",
+        "growing": "In Scotland, Edinburgh Castle sits on top of an old volcano. From its rocky perch, it looks down over the city."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fish and chips is a favorite meal in the United Kingdom: crispy fried fish with thick fried potatoes, often sprinkled with salt and vinegar.",
+      "levels": {
+        "starter": "People here love fish and chips! Chips are thick fried potatoes.",
+        "early": "In the United Kingdom, people love fish and chips! It is crispy fried fish with thick fried potatoes.",
+        "growing": "Fish and chips is a favorite meal in the United Kingdom. It is crispy fried fish with thick fried potatoes, often sprinkled with salt and vinegar."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "People in the United Kingdom drink about 100 million cups of tea every day, usually with a splash of milk.",
+      "levels": {
+        "starter": "People here drink so much tea! Most add a bit of milk.",
+        "early": "People in the United Kingdom love tea. They drink about 100 million cups a day!",
+        "growing": "Every day, people in the United Kingdom drink about 100 million cups of tea. They usually add a splash of milk!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A Sunday roast is a big family meal of roasted meat, potatoes, and vegetables, served with puffy Yorkshire puddings and gravy.",
+      "levels": {
+        "starter": "On Sunday, families eat a big roast! It has meat and gravy.",
+        "early": "A Sunday roast is a big family meal. It has roasted meat, potatoes, and gravy!",
+        "growing": "A Sunday roast is a big family meal of roasted meat, potatoes, and vegetables. It comes with puffy Yorkshire puddings and gravy!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Afternoon tea is a treat of little sandwiches, warm scones with jam and cream, and tiny cakes stacked on a tall stand.",
+      "levels": {
+        "starter": "Afternoon tea is a treat! Tiny cakes sit on a tall stand.",
+        "early": "Afternoon tea is a special treat. It has little sandwiches, warm scones, and tiny cakes!",
+        "growing": "Afternoon tea is a treat with little sandwiches and warm scones with jam and cream. Tiny cakes are stacked on a tall stand!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The English language was born here, and it has since spread so far that more than a billion people around the world can speak it.",
+      "levels": {
+        "starter": "English began here! Lots of people speak it now.",
+        "early": "The English language was born here. More than a billion people can speak it!",
+        "growing": "The English language was born in the United Kingdom. It has spread around the world. More than a billion people can speak it!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "In Wales, many people speak Welsh, and one Welsh village has a name that is 58 letters long!",
+      "levels": {
+        "starter": "Many people in Wales speak Welsh. One village has a very long name!",
+        "early": "In Wales, many people speak Welsh. One Welsh village has a name 58 letters long!",
+        "growing": "Many people in Wales speak Welsh. One village there has a Welsh name that is 58 letters long!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "London is famous for its red double-decker buses, black taxi cabs, and bright red telephone boxes.",
+      "levels": {
+        "starter": "London has red buses with an upstairs! It has black taxis too.",
+        "early": "London is famous for its red double-decker buses. It also has black taxis and red phone boxes!",
+        "growing": "London is famous for its red double-decker buses and black taxi cabs. Its bright red telephone boxes are famous too!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In the United Kingdom, cars drive on the left side of the road, so visitors have to be extra careful when crossing the street.",
+      "levels": {
+        "starter": "Cars drive on the left side here! Be careful when you cross.",
+        "early": "Cars in the United Kingdom drive on the left! Visitors must be extra careful crossing streets.",
+        "growing": "In the United Kingdom, cars drive on the left side of the road. Visitors have to be extra careful when they cross the street!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "At Christmas, families pull paper crackers that pop open with a bang and hold a paper crown, a tiny toy, and a silly joke.",
+      "levels": {
+        "starter": "Christmas crackers go pop! Inside is a toy and a joke.",
+        "early": "At Christmas, families pull paper crackers that pop open! Inside are a paper crown, a toy, and a joke.",
+        "growing": "At Christmas, families pull paper crackers that pop open with a bang. Inside each one is a paper crown, a tiny toy, and a silly joke!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Westminster Abbey in London is a grand church where kings and queens have been crowned for almost 1,000 years.",
+      "levels": {
+        "starter": "Westminster Abbey is a big church. Kings and queens get crowned there!",
+        "early": "Westminster Abbey is a grand church in London. Kings and queens are crowned there!",
+        "growing": "Westminster Abbey is a grand church in London. For almost 1,000 years, kings and queens have been crowned there!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 67 million people live in the United Kingdom, and about 9 million of them live in and around London, the capital.",
+      "levels": {
+        "starter": "Lots of people live in London! It is the capital.",
+        "early": "About 67 million people live in the United Kingdom. About 9 million live in and around London!",
+        "growing": "About 67 million people live in the United Kingdom. About 9 million of them live in and around London, the capital."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Almost 2,000 years ago, the Romans built a stone wall across northern England called Hadrian's Wall, and you can still walk along parts of it.",
+      "levels": {
+        "starter": "The Romans built Hadrian's Wall long ago. You can still walk along it!",
+        "early": "Long ago, the Romans built Hadrian's Wall across England. You can still walk along parts of it!",
+        "growing": "Almost 2,000 years ago, the Romans built Hadrian's Wall, a stone wall across northern England. You can still walk along parts of it!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The first underground train line in the whole world opened in London more than 150 years ago, and Londoners call it the Tube.",
+      "levels": {
+        "starter": "London had the first underground train! People call it the Tube.",
+        "early": "The world's first underground train line opened in London. Londoners call it the Tube!",
+        "growing": "London opened the world's first underground train line more than 150 years ago. Londoners call it the Tube!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Hedgehogs, red foxes, and little red squirrels live in gardens and woods across the United Kingdom, and robins hop around in winter.",
+      "levels": {
+        "starter": "Hedgehogs live in gardens here! Robins hop around in winter.",
+        "early": "Hedgehogs and red foxes live in gardens and woods here. Robins hop around in winter!",
+        "growing": "Hedgehogs, red foxes, and little red squirrels live all across the United Kingdom. They live in gardens and woods. In winter, robins hop around!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The rules of soccer, which people in the United Kingdom call football, were first written down in England more than 150 years ago.",
+      "levels": {
+        "starter": "Soccer rules were first written in England! People there call it football.",
+        "early": "The rules of soccer were first written down in England. People there call it football!",
+        "growing": "More than 150 years ago, the rules of soccer were first written down in England. In the United Kingdom, people call the game football!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Isaac Newton, who figured out how gravity works, lived in England, and a story says he got the idea when he watched an apple fall from a tree.",
+      "levels": {
+        "starter": "Isaac Newton figured out gravity! A story says an apple helped.",
+        "early": "Isaac Newton figured out how gravity works. A story says a falling apple gave him the idea!",
+        "growing": "Isaac Newton, who lived in England, figured out how gravity works. A story says he got the idea by watching an apple fall from a tree."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "William Shakespeare, who wrote plays about 400 years ago, lived in England, and his plays are still performed all over the world.",
+      "levels": {
+        "starter": "William Shakespeare wrote plays long ago. People still put them on!",
+        "early": "William Shakespeare wrote plays about 400 years ago in England. People all over the world still perform them!",
+        "growing": "About 400 years ago, William Shakespeare lived in England and wrote plays. His plays are still performed all around the world!"
+      }
+    }
   ]
 }

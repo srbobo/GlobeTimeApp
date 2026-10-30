@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-esp",
   "facts": [
-    { "topic": "geography", "text": "Madrid sits almost exactly in the center of Spain, high up on a plateau about 2,100 feet above sea level, which makes it one of the highest capital cities in Europe." },
-    { "topic": "geography", "text": "On clear winter days you can see the snowy peaks of the Guadarrama Mountains from Madrid, and many families drive up there to ski on weekends." },
-    { "topic": "population", "text": "More than 3 million people live in Madrid, and more than 6 million live in the city and its suburbs, making it the biggest city in Spain." },
-    { "topic": "language", "text": "Someone from Madrid is called a madrileno, and locals also call themselves gatos, which means cats, because of an old story about a soldier who climbed the city wall like a cat." },
-    { "topic": "history", "text": "Madrid started as a small fortress built by Muslim rulers more than 1,100 years ago, and its old name was Mayrit." },
-    { "topic": "history", "text": "In 1561, King Philip the Second moved his royal court to Madrid, and that is how a small town in the middle of Spain became the capital of a huge kingdom." },
-    { "topic": "landmarks", "text": "The Royal Palace of Madrid has more than 3,000 rooms, making it the largest royal palace in western Europe, and the king still uses it for important ceremonies." },
-    { "topic": "landmarks", "text": "The Prado Museum in Madrid is one of the greatest art museums in the world, full of paintings by Spanish masters like Velazquez and Goya." },
-    { "topic": "landmarks", "text": "In the Puerta del Sol, Madrid's most famous square, there is a statue of a bear standing on its back legs to munch berries from a strawberry tree. It is the symbol of the city." },
-    { "topic": "landmarks", "text": "Madrid has a real ancient Egyptian temple! The Temple of Debod was a gift from Egypt and was rebuilt stone by stone in a park near the Royal Palace." },
-    { "topic": "food", "text": "One of Madrid's favorite treats is churros con chocolate, long fried dough sticks dipped in a cup of thick, hot chocolate, often eaten for breakfast or late at night." },
-    { "topic": "food", "text": "Cocido madrileno is Madrid's famous stew of chickpeas, vegetables, and meats. It is served in stages: first the soup, then the vegetables, then the meat." },
-    { "topic": "culture", "text": "People in Madrid eat dinner very late, often at nine or ten at night, and on warm evenings whole families stroll through the streets and plazas together." },
-    { "topic": "culture", "text": "Every Sunday morning, a huge open-air flea market called El Rastro fills the streets of old Madrid with stalls selling clothes, toys, antiques, and treasures." },
-    { "topic": "religion", "text": "Most people in Madrid are Catholic. The Almudena Cathedral stands right next to the Royal Palace and took more than 100 years to finish building." },
-    { "topic": "religion", "text": "Madrid's patron saint is San Isidro, a humble farmer who lived in the city about 900 years ago, and every May the city holds a big festival in his honor." },
-    { "topic": "holidays", "text": "On New Year's Eve, crowds pack the Puerta del Sol and eat one grape for each of the twelve strokes of the clock at midnight, for twelve months of good luck." },
-    { "topic": "sports", "text": "Madrid is home to two famous soccer teams, Real Madrid and Atletico de Madrid, and when they play each other the whole city buzzes with excitement." },
-    { "topic": "sports", "text": "Real Madrid plays at the Santiago Bernabeu stadium, and the club has won the top European championship more times than any other team in the world." },
-    { "topic": "music", "text": "A kind of Spanish musical theater called zarzuela, with singing, dancing, and jokes, was born in Madrid, and the city still has a special theater just for it." },
-    { "topic": "science", "text": "Madrid's subway, called the Metro, is one of the longest underground train systems in the world, with hundreds of stations beneath the city." },
-    { "topic": "animals", "text": "Casa de Campo, Madrid's biggest park, is about five times larger than Central Park in New York, and it is home to wild rabbits and hundreds of kinds of birds." },
-    { "topic": "government", "text": "Madrid is where Spain's government meets, and the king of Spain lives just outside the city in a quieter palace called La Zarzuela, surrounded by woods." },
-    { "topic": "people", "text": "Miguel de Cervantes, who wrote the famous story of Don Quixote, lived in Madrid, and a monument to him and his characters stands in the Plaza de Espana." },
-    { "topic": "fun", "text": "In the Puerta del Sol there is a plaque in the sidewalk marked Kilometer Zero, the spot from which all the distances on Spain's main roads are measured." }
+    {
+      "topic": "geography",
+      "text": "Madrid sits almost exactly in the center of Spain, high up on a plateau about 2,100 feet above sea level, which makes it one of the highest capital cities in Europe.",
+      "levels": {
+        "starter": "Madrid is in the middle of Spain. It sits up high!",
+        "early": "Madrid is almost exactly in the center of Spain. It is about 2,100 feet up! It is one of Europe's highest capitals.",
+        "growing": "Madrid sits almost exactly in the center of Spain. It is high up on a plateau, about 2,100 feet above sea level. It is one of Europe's highest capital cities."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "On clear winter days you can see the snowy peaks of the Guadarrama Mountains from Madrid, and many families drive up there to ski on weekends.",
+      "levels": {
+        "starter": "You can see snowy mountains from Madrid! Families go there to ski.",
+        "early": "In winter, you can see snowy mountains from Madrid. Many families drive up to ski on weekends!",
+        "growing": "On clear winter days, Madrid has a view of the snowy Guadarrama Mountains. Many families drive up there to ski on weekends."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 3 million people live in Madrid, and more than 6 million live in the city and its suburbs, making it the biggest city in Spain.",
+      "levels": {
+        "starter": "Madrid is the biggest city in Spain! Lots of people live there.",
+        "early": "More than 3 million people live in Madrid. It is the biggest city in Spain!",
+        "growing": "More than 3 million people live in Madrid. Counting its suburbs, more than 6 million people live there. It is the biggest city in Spain!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Someone from Madrid is called a madrileno, and locals also call themselves gatos, which means cats, because of an old story about a soldier who climbed the city wall like a cat.",
+      "levels": {
+        "starter": "People from Madrid call themselves cats! It comes from an old story.",
+        "early": "Locals in Madrid call themselves gatos. That means cats! A story says a soldier climbed the wall like one.",
+        "growing": "Someone from Madrid is called a madrileno. Locals also call themselves gatos, which means cats. An old story tells of a soldier who climbed the city wall like a cat!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Madrid started as a small fortress built by Muslim rulers more than 1,100 years ago, and its old name was Mayrit.",
+      "levels": {
+        "starter": "Madrid began as a small fort. That was very long ago!",
+        "early": "Madrid began as a small fort over 1,100 years ago. Muslim rulers built it. Its old name was Mayrit!",
+        "growing": "Madrid started as a small fortress built by Muslim rulers more than 1,100 years ago. Its old name was Mayrit."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1561, King Philip the Second moved his royal court to Madrid, and that is how a small town in the middle of Spain became the capital of a huge kingdom.",
+      "levels": {
+        "starter": "A king moved to Madrid long ago. Then it became the capital!",
+        "early": "In 1561, a king moved his court to Madrid. That made the small town a capital!",
+        "growing": "In 1561, King Philip the Second moved his royal court to Madrid. That is how a small town became the capital of a huge kingdom!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Royal Palace of Madrid has more than 3,000 rooms, making it the largest royal palace in western Europe, and the king still uses it for important ceremonies.",
+      "levels": {
+        "starter": "Madrid has a huge royal palace. It has lots and lots of rooms!",
+        "early": "The Royal Palace of Madrid has more than 3,000 rooms! The king still uses it for big events.",
+        "growing": "The Royal Palace of Madrid has more than 3,000 rooms. It is the largest royal palace in western Europe. The king still uses it for important ceremonies!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Prado Museum in Madrid is one of the greatest art museums in the world, full of paintings by Spanish masters like Velazquez and Goya.",
+      "levels": {
+        "starter": "Madrid has a great art museum. It has lots of paintings!",
+        "early": "The Prado Museum is in Madrid. It is one of the world's best art museums! It has paintings by Goya and Velazquez.",
+        "growing": "The Prado Museum in Madrid is one of the greatest art museums in the world. It is full of paintings by Spanish masters like Velazquez and Goya."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the Puerta del Sol, Madrid's most famous square, there is a statue of a bear standing on its back legs to munch berries from a strawberry tree. It is the symbol of the city.",
+      "levels": {
+        "starter": "Madrid has a statue of a bear. It eats berries from a tree!",
+        "early": "A bear statue in Madrid eats berries from a tree. It is the symbol of the city!",
+        "growing": "Madrid's most famous square is the Puerta del Sol. There, a bear statue stands up to munch berries from a strawberry tree. It is the symbol of the city."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Madrid has a real ancient Egyptian temple! The Temple of Debod was a gift from Egypt and was rebuilt stone by stone in a park near the Royal Palace.",
+      "levels": {
+        "starter": "Madrid has a real Egyptian temple! It was a gift.",
+        "early": "Madrid has a real ancient Egyptian temple! It was a gift from Egypt. It was rebuilt stone by stone!",
+        "growing": "Madrid has a real ancient Egyptian temple! The Temple of Debod was a gift from Egypt. It was rebuilt stone by stone in a park near the Royal Palace."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "One of Madrid's favorite treats is churros con chocolate, long fried dough sticks dipped in a cup of thick, hot chocolate, often eaten for breakfast or late at night.",
+      "levels": {
+        "starter": "Madrid loves churros! People dip them in hot chocolate.",
+        "early": "Churros con chocolate is a favorite treat in Madrid. Long fried dough sticks are dipped in thick hot chocolate!",
+        "growing": "One of Madrid's favorite treats is churros con chocolate. Long fried dough sticks are dipped in thick, hot chocolate. They are often eaten for breakfast or late at night!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Cocido madrileno is Madrid's famous stew of chickpeas, vegetables, and meats. It is served in stages: first the soup, then the vegetables, then the meat.",
+      "levels": {
+        "starter": "Madrid has a famous stew. You eat it in three parts!",
+        "early": "Cocido madrileno is Madrid's famous stew. It is eaten in three parts. First soup, then vegetables, then meat!",
+        "growing": "Madrid's famous stew, cocido madrileno, is made of chickpeas, vegetables, and meats. It comes in stages. First comes the soup, then the vegetables, and then the meat!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "People in Madrid eat dinner very late, often at nine or ten at night, and on warm evenings whole families stroll through the streets and plazas together.",
+      "levels": {
+        "starter": "People in Madrid eat dinner very late! Families take walks at night.",
+        "early": "In Madrid, dinner is often at nine or ten! On warm evenings, whole families stroll the streets together.",
+        "growing": "People in Madrid eat dinner very late, often at nine or ten at night. On warm evenings, whole families stroll through the streets and plazas together."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every Sunday morning, a huge open-air flea market called El Rastro fills the streets of old Madrid with stalls selling clothes, toys, antiques, and treasures.",
+      "levels": {
+        "starter": "Madrid has a big market on Sunday. It sells toys and clothes!",
+        "early": "Every Sunday morning, a huge flea market fills old Madrid! It is called El Rastro. It sells clothes, toys, and treasures.",
+        "growing": "El Rastro is a huge open-air flea market in old Madrid. Every Sunday morning, its stalls fill the streets. They sell clothes, toys, antiques, and treasures!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Madrid are Catholic. The Almudena Cathedral stands right next to the Royal Palace and took more than 100 years to finish building.",
+      "levels": {
+        "starter": "Most people in Madrid are Catholic. One church took very long to build!",
+        "early": "Most people in Madrid are Catholic. The Almudena Cathedral took over 100 years to build! It is next to the Royal Palace.",
+        "growing": "Most people in Madrid are Catholic. The Almudena Cathedral stands right next to the Royal Palace. It took more than 100 years to finish building!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Madrid's patron saint is San Isidro, a humble farmer who lived in the city about 900 years ago, and every May the city holds a big festival in his honor.",
+      "levels": {
+        "starter": "A farmer is the saint of Madrid! Madrid has a big party for him.",
+        "early": "Madrid's patron saint is San Isidro, a humble farmer. Every May, the city holds a big festival for him!",
+        "growing": "Madrid's patron saint is San Isidro, a humble farmer. He lived in the city about 900 years ago. Every May, Madrid holds a big festival in his honor!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On New Year's Eve, crowds pack the Puerta del Sol and eat one grape for each of the twelve strokes of the clock at midnight, for twelve months of good luck.",
+      "levels": {
+        "starter": "Madrid eats grapes on New Year's Eve! They eat twelve for good luck.",
+        "early": "On New Year's Eve, crowds in Madrid eat twelve grapes. It is one per clock bong, for good luck!",
+        "growing": "On New Year's Eve, crowds pack Madrid's Puerta del Sol. At midnight, they eat one grape for each of the clock's twelve strokes. That is for twelve months of good luck!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Madrid is home to two famous soccer teams, Real Madrid and Atletico de Madrid, and when they play each other the whole city buzzes with excitement.",
+      "levels": {
+        "starter": "Madrid has two big soccer teams! The city buzzes when they meet.",
+        "early": "Madrid has two famous soccer teams. When they play each other, the whole city buzzes!",
+        "growing": "Madrid is home to two famous soccer teams, Real Madrid and Atletico de Madrid. When they play each other, the whole city buzzes with excitement!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Real Madrid plays at the Santiago Bernabeu stadium, and the club has won the top European championship more times than any other team in the world.",
+      "levels": {
+        "starter": "Real Madrid is a soccer team. It has won so many big cups!",
+        "early": "Real Madrid plays at the Santiago Bernabeu stadium. It has won Europe's top championship the most times!",
+        "growing": "Real Madrid plays at the Santiago Bernabeu stadium. No other team in the world has won the top European championship as many times!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "A kind of Spanish musical theater called zarzuela, with singing, dancing, and jokes, was born in Madrid, and the city still has a special theater just for it.",
+      "levels": {
+        "starter": "Zarzuela began in Madrid! It has singing, dancing, and jokes.",
+        "early": "Zarzuela is a kind of Spanish musical show. It has singing, dancing, and jokes! It was born in Madrid.",
+        "growing": "A kind of Spanish musical theater called zarzuela was born in Madrid. It mixes singing, dancing, and jokes. Madrid still has a special theater just for it!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Madrid's subway, called the Metro, is one of the longest underground train systems in the world, with hundreds of stations beneath the city.",
+      "levels": {
+        "starter": "Madrid has a very long subway. It has lots of stops!",
+        "early": "Madrid's subway is called the Metro. It is one of the longest in the world! It has hundreds of stations.",
+        "growing": "Madrid's subway is called the Metro. It is one of the longest underground train systems in the world. Hundreds of stations lie beneath the city!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Casa de Campo, Madrid's biggest park, is about five times larger than Central Park in New York, and it is home to wild rabbits and hundreds of kinds of birds.",
+      "levels": {
+        "starter": "Madrid has a huge park. Wild rabbits live there!",
+        "early": "Casa de Campo is Madrid's biggest park. It is about five times bigger than Central Park! Wild rabbits live there.",
+        "growing": "Casa de Campo is Madrid's biggest park. It is about five times larger than Central Park in New York! Wild rabbits and hundreds of kinds of birds live there."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Madrid is where Spain's government meets, and the king of Spain lives just outside the city in a quieter palace called La Zarzuela, surrounded by woods.",
+      "levels": {
+        "starter": "Spain's leaders meet in Madrid. The king lives near the city!",
+        "early": "Spain's government meets in Madrid. The king lives just outside the city. His palace is surrounded by woods!",
+        "growing": "Madrid is where Spain's government meets. The king lives just outside the city in a quieter palace called La Zarzuela. It is surrounded by woods."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Miguel de Cervantes, who wrote the famous story of Don Quixote, lived in Madrid, and a monument to him and his characters stands in the Plaza de Espana.",
+      "levels": {
+        "starter": "Cervantes wrote a famous story. He lived in Madrid!",
+        "early": "Miguel de Cervantes wrote the famous story of Don Quixote. He lived in Madrid! A monument to him is there.",
+        "growing": "Miguel de Cervantes, who wrote the famous story of Don Quixote, lived in Madrid. A monument to him and his characters stands in the Plaza de Espana."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "In the Puerta del Sol there is a plaque in the sidewalk marked Kilometer Zero, the spot from which all the distances on Spain's main roads are measured.",
+      "levels": {
+        "starter": "Madrid has a spot called Kilometer Zero! Roads are measured from it.",
+        "early": "A plaque in Madrid is marked Kilometer Zero. All of Spain's main roads are measured from that spot!",
+        "growing": "In Madrid's Puerta del Sol, a plaque in the sidewalk is marked Kilometer Zero. It is the spot from which distances on all of Spain's main roads are measured."
+      }
+    }
   ]
 }

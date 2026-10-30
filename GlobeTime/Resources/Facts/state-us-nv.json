@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "Nevada is the driest state in the United States, and most of it is desert with mountains, getting only about 10 inches of rain a year." },
-    { "topic": "geography", "text": "Nevada has more than 300 mountain ranges, more than any other state, which is why it is sometimes called the most mountainous state." },
-    { "topic": "geography", "text": "Lake Tahoe, on the border of Nevada and California, is so clear and deep that it holds enough water to cover the whole state of California 14 inches deep." },
-    { "topic": "landmarks", "text": "The Hoover Dam on the Nevada border is a giant concrete wall about 726 feet tall that holds back the Colorado River to make Lake Mead." },
-    { "topic": "landmarks", "text": "Las Vegas, Nevada, is famous for its bright lights, and a long street called the Strip has hotels shaped like a pyramid, a castle, and a tiny city of Paris." },
-    { "topic": "landmarks", "text": "Great Basin National Park in Nevada has ancient bristlecone pine trees that are thousands of years old, among the oldest living things on Earth." },
-    { "topic": "animals", "text": "Nevada has more wild horses than any other state, and herds of mustangs roam free across its deserts and mountains." },
-    { "topic": "animals", "text": "Desert bighorn sheep, Nevada's state animal, can climb steep rocky cliffs and go for days without drinking water." },
-    { "topic": "population", "text": "About 3 million people live in Nevada, and most of them live near Las Vegas, even though the state is huge and mostly empty desert." },
-    { "topic": "culture", "text": "Nevada is nicknamed the Silver State because of the huge amounts of silver miners found there a long time ago." },
-    { "topic": "culture", "text": "Rodeos and cowboy poetry gatherings are a big part of life in Nevada's small towns, where ranching has gone on for more than 100 years." },
-    { "topic": "food", "text": "Huge all-you-can-eat buffets are a Las Vegas, Nevada, tradition, where you can pile your plate with foods from all over the world." },
-    { "topic": "food", "text": "Basque shepherds came to Nevada long ago, and their restaurants still serve big family-style dinners of soup, beans, lamb, and bread." },
-    { "topic": "religion", "text": "Many people in Nevada are Christian, and the state also has many Latter-day Saint members, especially in towns near the Utah border." },
-    { "topic": "language", "text": "English is the main language in Nevada, and Spanish is spoken by many families, while the Paiute and Shoshone people keep their own languages alive." },
-    { "topic": "history", "text": "A huge silver discovery called the Comstock Lode in Nevada a long time ago made the town of Virginia City one of the richest in the West." },
-    { "topic": "history", "text": "Nevada became a state during the Civil War, and its whole state constitution was sent to Washington by telegraph, the longest telegram ever sent at the time." },
-    { "topic": "science", "text": "Hoover Dam makes electricity for millions of people in Nevada, Arizona, and California using the power of falling water." },
-    { "topic": "science", "text": "Nevada is one of the sunniest places in America, so giant fields of solar panels in the desert turn sunlight into electricity." },
-    { "topic": "government", "text": "Carson City is the capital of Nevada, and it is one of the smallest state capitals, named after a famous frontier scout named Kit Carson." },
-    { "topic": "sports", "text": "Skiing and snowboarding are popular at the resorts around Lake Tahoe, Nevada, where the mountains get deep snow in winter." },
-    { "topic": "people", "text": "The author Mark Twain got his famous pen name while working as a newspaper writer in Virginia City, Nevada." },
-    { "topic": "music", "text": "Las Vegas, Nevada, is called the Entertainment Capital of the World because famous singers perform shows there every night of the year." },
-    { "topic": "holidays", "text": "Nevada celebrates its own holiday called Nevada Day every October, with a big parade in Carson City to mark the day it became a state." },
-    { "topic": "fun", "text": "Did you know Nevada has a stretch of road called the Extraterrestrial Highway, named for all the stories about UFOs seen in the desert nearby?" }
+    {
+      "topic": "geography",
+      "text": "Nevada is the driest state in the United States, and most of it is desert with mountains, getting only about 10 inches of rain a year.",
+      "levels": {
+        "starter": "Nevada is very dry. It is mostly desert!",
+        "early": "Nevada is the driest state in the country. It gets only about 10 inches of rain a year!",
+        "growing": "Nevada is the driest state in the United States. Most of it is desert with mountains. It gets only about 10 inches of rain a year."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Nevada has more than 300 mountain ranges, more than any other state, which is why it is sometimes called the most mountainous state.",
+      "levels": {
+        "starter": "Nevada has lots and lots of mountains!",
+        "early": "Nevada has more than 300 mountain ranges. That is more than any other state!",
+        "growing": "Nevada has more than 300 mountain ranges, more than any other state. That is why it is sometimes called the most mountainous state."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Lake Tahoe, on the border of Nevada and California, is so clear and deep that it holds enough water to cover the whole state of California 14 inches deep.",
+      "levels": {
+        "starter": "Lake Tahoe is very clear. It is very deep too!",
+        "early": "Lake Tahoe is very clear and deep. It could cover all of California in water!",
+        "growing": "Lake Tahoe, on the Nevada and California border, is clear and deep. It holds enough water to cover all of California 14 inches deep!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Hoover Dam on the Nevada border is a giant concrete wall about 726 feet tall that holds back the Colorado River to make Lake Mead.",
+      "levels": {
+        "starter": "Hoover Dam is a big, big wall. It holds back a river!",
+        "early": "Hoover Dam is a giant wall over 700 feet tall. It holds back the Colorado River!",
+        "growing": "Hoover Dam on the Nevada border is a giant concrete wall about 726 feet tall. It holds back the Colorado River to make Lake Mead."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Las Vegas, Nevada, is famous for its bright lights, and a long street called the Strip has hotels shaped like a pyramid, a castle, and a tiny city of Paris.",
+      "levels": {
+        "starter": "Las Vegas has bright lights. One hotel looks like a castle!",
+        "early": "Las Vegas is famous for bright lights. Its hotels look like a pyramid and a castle!",
+        "growing": "Las Vegas, Nevada, is famous for its bright lights. On the Strip, hotels look like a pyramid, a castle, and a tiny Paris!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Great Basin National Park in Nevada has ancient bristlecone pine trees that are thousands of years old, among the oldest living things on Earth.",
+      "levels": {
+        "starter": "Some Nevada trees are very, very old!",
+        "early": "Great Basin National Park has bristlecone pine trees. They are thousands of years old!",
+        "growing": "Great Basin National Park in Nevada has ancient bristlecone pine trees. They are thousands of years old, among the oldest living things on Earth."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Nevada has more wild horses than any other state, and herds of mustangs roam free across its deserts and mountains.",
+      "levels": {
+        "starter": "Wild horses run free in Nevada!",
+        "early": "Nevada has more wild horses than any other state. They roam free!",
+        "growing": "Nevada has more wild horses than any other state. Herds of mustangs roam free across its deserts and mountains."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Desert bighorn sheep, Nevada's state animal, can climb steep rocky cliffs and go for days without drinking water.",
+      "levels": {
+        "starter": "Bighorn sheep can climb steep rocks. Wow!",
+        "early": "Desert bighorn sheep can climb steep cliffs. They can go for days without water!",
+        "growing": "The desert bighorn sheep is the state animal of Nevada. It can climb steep rocky cliffs and go for days without drinking water."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 3 million people live in Nevada, and most of them live near Las Vegas, even though the state is huge and mostly empty desert.",
+      "levels": {
+        "starter": "Lots of people live in Nevada. Most live near Las Vegas!",
+        "early": "About 3 million people live in Nevada. Most of them live near Las Vegas.",
+        "growing": "About 3 million people live in Nevada. Most live near Las Vegas, even though the state is huge and mostly empty desert."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Nevada is nicknamed the Silver State because of the huge amounts of silver miners found there a long time ago.",
+      "levels": {
+        "starter": "Nevada is the Silver State. Long ago, people found lots of silver!",
+        "early": "Nevada is called the Silver State. Long ago, miners found lots of silver there!",
+        "growing": "Nevada is nicknamed the Silver State. That is because miners found huge amounts of silver there a long time ago."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Rodeos and cowboy poetry gatherings are a big part of life in Nevada's small towns, where ranching has gone on for more than 100 years.",
+      "levels": {
+        "starter": "Small towns in Nevada have rodeos. They have cowboy poems too!",
+        "early": "Small Nevada towns love rodeos and cowboy poems. Ranching there goes back over 100 years.",
+        "growing": "Rodeos and cowboy poetry gatherings are a big part of life in small Nevada towns. Ranching there has gone on for more than 100 years."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Huge all-you-can-eat buffets are a Las Vegas, Nevada, tradition, where you can pile your plate with foods from all over the world.",
+      "levels": {
+        "starter": "Las Vegas has big buffets. You can eat and eat!",
+        "early": "Las Vegas is known for huge buffets. You can fill your plate with food from all over!",
+        "growing": "Huge all-you-can-eat buffets are a tradition in Las Vegas, Nevada. You can pile your plate with foods from all over the world."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Basque shepherds came to Nevada long ago, and their restaurants still serve big family-style dinners of soup, beans, lamb, and bread.",
+      "levels": {
+        "starter": "Basque shepherds came to Nevada. They serve big dinners!",
+        "early": "Basque shepherds came to Nevada long ago. Their restaurants serve big family dinners!",
+        "growing": "Basque shepherds came to Nevada long ago. Their restaurants still serve big family-style dinners of soup, beans, lamb, and bread."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Nevada are Christian, and the state also has many Latter-day Saint members, especially in towns near the Utah border.",
+      "levels": {
+        "starter": "Many people in Nevada are Christian. Some are Latter-day Saints.",
+        "early": "Many people in Nevada are Christian. The state also has many Latter-day Saints.",
+        "growing": "Many people in Nevada are Christian. The state also has many Latter-day Saint members, especially in towns near the Utah border."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is the main language in Nevada, and Spanish is spoken by many families, while the Paiute and Shoshone people keep their own languages alive.",
+      "levels": {
+        "starter": "People in Nevada speak English. Many speak Spanish too!",
+        "early": "Most people in Nevada speak English. Many families speak Spanish. The Paiute and Shoshone people keep their languages too.",
+        "growing": "English is the main language in Nevada, and many families speak Spanish. The Paiute and Shoshone people keep their own languages alive."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "A huge silver discovery called the Comstock Lode in Nevada a long time ago made the town of Virginia City one of the richest in the West.",
+      "levels": {
+        "starter": "Lots of silver was found here. Virginia City got rich!",
+        "early": "Long ago, a huge silver find was made in Nevada. It made Virginia City very rich!",
+        "growing": "Long ago, a huge silver discovery called the Comstock Lode was made in Nevada. It made Virginia City one of the richest towns in the West."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Nevada became a state during the Civil War, and its whole state constitution was sent to Washington by telegraph, the longest telegram ever sent at the time.",
+      "levels": {
+        "starter": "Nevada sent its rules by wire. It was very long!",
+        "early": "Nevada became a state during the Civil War. It sent its rules to Washington by telegraph!",
+        "growing": "Nevada became a state during the Civil War. It sent its whole constitution to Washington by telegraph. It was the longest telegram ever sent at the time!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Hoover Dam makes electricity for millions of people in Nevada, Arizona, and California using the power of falling water.",
+      "levels": {
+        "starter": "Hoover Dam makes power from water. Lots of people use it!",
+        "early": "Hoover Dam makes electricity from falling water. Millions of people in three states use it!",
+        "growing": "Hoover Dam uses the power of falling water to make electricity. It powers millions of people in Nevada, Arizona, and California."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Nevada is one of the sunniest places in America, so giant fields of solar panels in the desert turn sunlight into electricity.",
+      "levels": {
+        "starter": "Nevada is very sunny. Solar panels catch the sun!",
+        "early": "Nevada is one of the sunniest places in America. Big fields of solar panels turn sunlight into power!",
+        "growing": "Nevada is one of the sunniest places in America. Giant fields of solar panels in the desert turn sunlight into electricity."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Carson City is the capital of Nevada, and it is one of the smallest state capitals, named after a famous frontier scout named Kit Carson.",
+      "levels": {
+        "starter": "Carson City is the capital. It is small!",
+        "early": "Carson City is the capital of Nevada. It is one of the smallest state capitals.",
+        "growing": "Carson City is the capital of Nevada and one of the smallest state capitals. It is named after a famous frontier scout, Kit Carson."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Skiing and snowboarding are popular at the resorts around Lake Tahoe, Nevada, where the mountains get deep snow in winter.",
+      "levels": {
+        "starter": "Lake Tahoe gets lots of snow. People ski there!",
+        "early": "The mountains around Lake Tahoe get deep snow. People ski and snowboard there!",
+        "growing": "Skiing and snowboarding are popular around Lake Tahoe, Nevada. The mountains there get deep snow in winter."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "The author Mark Twain got his famous pen name while working as a newspaper writer in Virginia City, Nevada.",
+      "levels": {
+        "starter": "Mark Twain got his pen name here!",
+        "early": "Mark Twain was a famous author. He got his pen name in Virginia City, Nevada!",
+        "growing": "The author Mark Twain got his famous pen name in Virginia City, Nevada. He was working there as a newspaper writer."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Las Vegas, Nevada, is called the Entertainment Capital of the World because famous singers perform shows there every night of the year.",
+      "levels": {
+        "starter": "Singers sing in Las Vegas every night!",
+        "early": "Las Vegas is called the Entertainment Capital of the World. Famous singers put on shows every night!",
+        "growing": "Las Vegas, Nevada, is called the Entertainment Capital of the World. Famous singers perform shows there every night of the year."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Nevada celebrates its own holiday called Nevada Day every October, with a big parade in Carson City to mark the day it became a state.",
+      "levels": {
+        "starter": "Nevada has its own holiday. It has a big parade!",
+        "early": "Every October, Nevada has its own holiday called Nevada Day. There is a big parade!",
+        "growing": "Every October, Nevada celebrates its own holiday called Nevada Day. A big parade in Carson City marks the day it became a state."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Did you know Nevada has a stretch of road called the Extraterrestrial Highway, named for all the stories about UFOs seen in the desert nearby?",
+      "levels": {
+        "starter": "One road is named for UFO stories!",
+        "early": "Nevada has a road called the Extraterrestrial Highway. It is named for UFO stories!",
+        "growing": "Nevada has a stretch of road called the Extraterrestrial Highway. It is named for all the stories about UFOs seen in the desert nearby."
+      }
+    }
   ]
 }

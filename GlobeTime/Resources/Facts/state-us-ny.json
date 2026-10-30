@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "New York State is much more than its famous city, with tall mountains, deep forests, and big lakes stretching all the way to Canada." },
-    { "topic": "geography", "text": "Niagara Falls on the border of New York and Canada sends about 750,000 gallons of water tumbling over the edge every single second." },
-    { "topic": "geography", "text": "The Adirondack Park in northern New York is bigger than Yellowstone, Yosemite, Glacier, and Grand Canyon national parks put together." },
-    { "topic": "geography", "text": "New York touches two of the Great Lakes, Lake Erie and Lake Ontario, and also reaches the Atlantic Ocean at Long Island." },
-    { "topic": "landmarks", "text": "The Statue of Liberty in New York Harbor is about 305 feet tall from the ground to the tip of her torch, and she was a gift from the people of France." },
-    { "topic": "landmarks", "text": "The Empire State Building in New York City has 102 floors, and on a clear day you can see five different states from the top." },
-    { "topic": "landmarks", "text": "Central Park in the middle of New York City is so big that it has a zoo, a castle, lakes, and about 20 playgrounds inside it." },
-    { "topic": "animals", "text": "Black bears, moose, and bald eagles live in the wild mountains of New York's Adirondacks, far from the busy city." },
-    { "topic": "animals", "text": "The beaver is New York's state animal, and these busy builders have come back to the state's rivers and ponds after almost disappearing." },
-    { "topic": "population", "text": "About 20 million people live in New York State, and more than 8 million of them live in New York City, the biggest city in the country." },
-    { "topic": "culture", "text": "Broadway in New York City is the most famous street for theater in the world, where actors sing and dance in big musicals every night." },
-    { "topic": "culture", "text": "New York is nicknamed the Empire State, and New York City is called the Big Apple." },
-    { "topic": "food", "text": "New York City is famous for its thin, foldable pizza slices, chewy bagels with cream cheese, and hot dogs sold from carts on the street." },
-    { "topic": "food", "text": "Buffalo wings, spicy chicken wings served with celery and blue cheese dip, were invented in the city of Buffalo, New York." },
-    { "topic": "food", "text": "New York grows more apples than almost any other state, and the state makes lots of cheese, yogurt, and maple syrup too." },
-    { "topic": "religion", "text": "New York is home to people of nearly every religion in the world, and New York City has more Jewish residents than any city outside of Israel." },
-    { "topic": "language", "text": "English is the main language in New York, but people in New York City speak about 800 different languages, more than any other city on Earth." },
-    { "topic": "history", "text": "A long time ago, New York City was a Dutch town called New Amsterdam before the English took over and renamed it." },
-    { "topic": "history", "text": "The Erie Canal, dug across New York State about 200 years ago, let boats carry goods from the Great Lakes all the way to the Atlantic Ocean." },
-    { "topic": "science", "text": "George Eastman of Rochester, New York, started the Kodak company and made cameras simple enough for ordinary families to take their own pictures." },
-    { "topic": "government", "text": "Albany, not New York City, is the capital of New York State, and it is one of the oldest cities in the whole country." },
-    { "topic": "sports", "text": "The Baseball Hall of Fame is in Cooperstown, New York, a little village where fans go to see the history of the game." },
-    { "topic": "sports", "text": "Lake Placid, New York, has hosted the Winter Olympics twice, and you can still ride a bobsled down the Olympic track." },
-    { "topic": "music", "text": "Hip hop music was born in the Bronx, a part of New York City, where young people at block parties mixed beats and rhymed over them." },
-    { "topic": "holidays", "text": "Every New Year's Eve, a giant glowing ball drops in Times Square in New York City while huge crowds count down to midnight." }
+    {
+      "topic": "geography",
+      "text": "New York State is much more than its famous city, with tall mountains, deep forests, and big lakes stretching all the way to Canada.",
+      "levels": {
+        "starter": "New York is not just a city. It has mountains and lakes!",
+        "early": "New York State is more than its famous city. It has tall mountains, deep forests, and big lakes!",
+        "growing": "New York State is much more than its famous city. It has tall mountains, deep forests, and big lakes stretching all the way to Canada."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Niagara Falls on the border of New York and Canada sends about 750,000 gallons of water tumbling over the edge every single second.",
+      "levels": {
+        "starter": "Niagara Falls is in New York. So much water falls each second!",
+        "early": "Niagara Falls is between New York and Canada. Huge amounts of water tumble over every second!",
+        "growing": "Niagara Falls is on the border of New York and Canada. About 750,000 gallons of water tumble over the edge every single second!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Adirondack Park in northern New York is bigger than Yellowstone, Yosemite, Glacier, and Grand Canyon national parks put together.",
+      "levels": {
+        "starter": "The Adirondack Park is huge! It is bigger than four parks together.",
+        "early": "The Adirondack Park is in northern New York. It is bigger than four famous national parks put together!",
+        "growing": "The Adirondack Park in northern New York is huge. It is bigger than Yellowstone, Yosemite, Glacier, and Grand Canyon national parks put together!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "New York touches two of the Great Lakes, Lake Erie and Lake Ontario, and also reaches the Atlantic Ocean at Long Island.",
+      "levels": {
+        "starter": "New York touches two big lakes. It touches the ocean too!",
+        "early": "New York touches Lake Erie and Lake Ontario. It also reaches the Atlantic Ocean!",
+        "growing": "New York touches two of the Great Lakes, Lake Erie and Lake Ontario. It also reaches the Atlantic Ocean at Long Island."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Statue of Liberty in New York Harbor is about 305 feet tall from the ground to the tip of her torch, and she was a gift from the people of France.",
+      "levels": {
+        "starter": "The Statue of Liberty is very tall. It was a gift from France!",
+        "early": "The Statue of Liberty stands in New York Harbor. She was a gift from the people of France!",
+        "growing": "The Statue of Liberty stands in New York Harbor. From the ground to her torch, she is about 305 feet tall! She was a gift from the people of France."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Empire State Building in New York City has 102 floors, and on a clear day you can see five different states from the top.",
+      "levels": {
+        "starter": "The Empire State Building is very tall. You can see far from the top!",
+        "early": "The Empire State Building has 102 floors! From the top, you can see five states.",
+        "growing": "The Empire State Building in New York City has 102 floors. On a clear day, you can see five different states from the top!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Central Park in the middle of New York City is so big that it has a zoo, a castle, lakes, and about 20 playgrounds inside it.",
+      "levels": {
+        "starter": "Central Park is very big. It has a zoo and a castle!",
+        "early": "Central Park is in the middle of New York City. It has a zoo, a castle, and lakes!",
+        "growing": "Central Park in the middle of New York City is huge. It has a zoo, a castle, lakes, and about 20 playgrounds inside it!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Black bears, moose, and bald eagles live in the wild mountains of New York's Adirondacks, far from the busy city.",
+      "levels": {
+        "starter": "Bears and moose live in New York! Eagles live there too.",
+        "early": "Black bears, moose, and bald eagles live in New York. They live in the wild Adirondacks, far from the city!",
+        "growing": "Black bears, moose, and bald eagles live in the wild mountains of New York's Adirondacks. That is far from the busy city!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The beaver is New York's state animal, and these busy builders have come back to the state's rivers and ponds after almost disappearing.",
+      "levels": {
+        "starter": "The beaver is New York's animal. Beavers almost went away. Now they are back!",
+        "early": "The beaver is New York's state animal. These busy builders almost disappeared. Now they are back in rivers and ponds!",
+        "growing": "The beaver is New York's state animal. These busy builders almost disappeared, but they have come back to rivers and ponds!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 20 million people live in New York State, and more than 8 million of them live in New York City, the biggest city in the country.",
+      "levels": {
+        "starter": "Lots of people live in New York. Many live in New York City!",
+        "early": "About 20 million people live in New York State. More than 8 million live in New York City!",
+        "growing": "About 20 million people live in New York State. More than 8 million live in New York City. It is the biggest city in the country!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Broadway in New York City is the most famous street for theater in the world, where actors sing and dance in big musicals every night.",
+      "levels": {
+        "starter": "Broadway is a famous street. Actors sing and dance there!",
+        "early": "Broadway in New York City is famous for theater. Actors sing and dance in big shows every night!",
+        "growing": "Broadway in New York City is the most famous theater street in the world. Every night, actors sing and dance in big musicals there!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "New York is nicknamed the Empire State, and New York City is called the Big Apple.",
+      "levels": {
+        "starter": "New York is the Empire State. New York City is the Big Apple!",
+        "early": "New York's nickname is the Empire State. New York City is called the Big Apple!",
+        "growing": "New York's nickname is the Empire State. And New York City has a nickname too. It is called the Big Apple!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "New York City is famous for its thin, foldable pizza slices, chewy bagels with cream cheese, and hot dogs sold from carts on the street.",
+      "levels": {
+        "starter": "New York City has thin pizza. It has bagels too!",
+        "early": "New York City is famous for thin, foldable pizza. It also has bagels and hot dogs from carts!",
+        "growing": "New York City is famous for its thin, foldable pizza slices. It also has chewy bagels with cream cheese and hot dogs sold from street carts!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Buffalo wings, spicy chicken wings served with celery and blue cheese dip, were invented in the city of Buffalo, New York.",
+      "levels": {
+        "starter": "Buffalo wings came from Buffalo, New York. They are spicy!",
+        "early": "Buffalo wings are spicy chicken wings. They were invented in Buffalo, New York!",
+        "growing": "Buffalo wings are spicy chicken wings served with celery and blue cheese dip. They were invented in the city of Buffalo, New York!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "New York grows more apples than almost any other state, and the state makes lots of cheese, yogurt, and maple syrup too.",
+      "levels": {
+        "starter": "New York grows lots of apples. It makes cheese too!",
+        "early": "New York grows more apples than almost any other state. It makes maple syrup too!",
+        "growing": "New York grows more apples than almost any other state. It also makes lots of cheese, yogurt, and maple syrup!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "New York is home to people of nearly every religion in the world, and New York City has more Jewish residents than any city outside of Israel.",
+      "levels": {
+        "starter": "New York has people of many faiths. Lots of Jewish people live there!",
+        "early": "People of nearly every religion live in New York. Many Jewish people live in New York City!",
+        "growing": "New York is home to people of nearly every religion in the world. New York City has more Jewish residents than any city outside of Israel."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is the main language in New York, but people in New York City speak about 800 different languages, more than any other city on Earth.",
+      "levels": {
+        "starter": "New York City has so many languages. No city has more!",
+        "early": "Most people in New York speak English. But people in New York City speak about 800 languages!",
+        "growing": "English is the main language in New York. People in New York City speak about 800 different languages. That is more than any other city on Earth!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "A long time ago, New York City was a Dutch town called New Amsterdam before the English took over and renamed it.",
+      "levels": {
+        "starter": "Long ago, New York City was Dutch. It was called New Amsterdam!",
+        "early": "Long ago, New York City was a Dutch town. It was called New Amsterdam! Then the English renamed it.",
+        "growing": "A long time ago, New York City was a Dutch town called New Amsterdam. Then the English took over and gave it a new name."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The Erie Canal, dug across New York State about 200 years ago, let boats carry goods from the Great Lakes all the way to the Atlantic Ocean.",
+      "levels": {
+        "starter": "The Erie Canal was dug long ago. Boats carried goods on it!",
+        "early": "The Erie Canal was dug across New York long ago. Boats carried goods from the Great Lakes to the ocean!",
+        "growing": "The Erie Canal was dug across New York State about 200 years ago. It let boats carry goods from the Great Lakes to the Atlantic Ocean!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "George Eastman of Rochester, New York, started the Kodak company and made cameras simple enough for ordinary families to take their own pictures.",
+      "levels": {
+        "starter": "George Eastman made easy cameras. Families could take their own pictures!",
+        "early": "George Eastman of Rochester, New York, started Kodak. He made cameras simple enough for families to use!",
+        "growing": "George Eastman of Rochester, New York, started the Kodak company. He made cameras simple enough for ordinary families to take their own pictures!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Albany, not New York City, is the capital of New York State, and it is one of the oldest cities in the whole country.",
+      "levels": {
+        "starter": "Albany is the capital of New York. It is a very old city!",
+        "early": "Albany is New York's capital, not New York City! It is one of America's oldest cities.",
+        "growing": "Albany, not New York City, is the capital of New York State. It is one of the oldest cities in the whole country!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The Baseball Hall of Fame is in Cooperstown, New York, a little village where fans go to see the history of the game.",
+      "levels": {
+        "starter": "Cooperstown has the Baseball Hall of Fame. Fans go to see it!",
+        "early": "The Baseball Hall of Fame is in Cooperstown, New York. Fans go there to see baseball history!",
+        "growing": "The Baseball Hall of Fame is in Cooperstown, New York. Fans come to this little village to see the history of the game!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Lake Placid, New York, has hosted the Winter Olympics twice, and you can still ride a bobsled down the Olympic track.",
+      "levels": {
+        "starter": "Lake Placid had the Olympics twice! You can still ride a bobsled there.",
+        "early": "Lake Placid, New York, has hosted the Winter Olympics twice. You can still ride a bobsled on the Olympic track!",
+        "growing": "The Winter Olympics have come to Lake Placid, New York, two times. Visitors can still ride a bobsled down the Olympic track!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Hip hop music was born in the Bronx, a part of New York City, where young people at block parties mixed beats and rhymed over them.",
+      "levels": {
+        "starter": "Hip hop began in New York City. Young people rhymed over beats!",
+        "early": "Hip hop was born in the Bronx, New York City. Young people mixed beats and rhymed at block parties!",
+        "growing": "Hip hop music was born in the Bronx, a part of New York City. At block parties, young people mixed beats and rhymed over them!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every New Year's Eve, a giant glowing ball drops in Times Square in New York City while huge crowds count down to midnight.",
+      "levels": {
+        "starter": "A giant ball drops in Times Square! Lots of people count down.",
+        "early": "On New Year's Eve, a ball drops in Times Square. It glows! Huge crowds count down to midnight.",
+        "growing": "Every New Year's Eve, a giant glowing ball drops in Times Square. Huge crowds in New York City count down to midnight!"
+      }
+    }
   ]
 }

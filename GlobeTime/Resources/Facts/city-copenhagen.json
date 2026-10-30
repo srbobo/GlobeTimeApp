@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-dnk",
   "facts": [
-    { "topic": "geography", "text": "Copenhagen is the capital of Denmark. It sits on the east coast of the island of Zealand, and part of the city spills onto a second island called Amager." },
-    { "topic": "geography", "text": "Copenhagen is very flat, and the sea is everywhere. Canals wind through the city, and you can look across the water and see Sweden on a clear day." },
-    { "topic": "population", "text": "About 650,000 people live in the city of Copenhagen, and well over a million live in the wider area around it." },
-    { "topic": "language", "text": "People in Copenhagen speak Danish. The name of the city in Danish is Kobenhavn, which means merchants' harbor." },
-    { "topic": "religion", "text": "Most people in Copenhagen belong to the Lutheran Christian church. The city's cathedral holds famous marble statues of Jesus and his twelve apostles." },
-    { "topic": "landmarks", "text": "The Little Mermaid statue sits on a rock by the harbor in Copenhagen. She is only about 4 feet tall, but people come from all over the world to see her." },
-    { "topic": "landmarks", "text": "Nyhavn is a canal in Copenhagen lined with houses painted red, yellow, and blue. Old wooden sailing ships are tied up along the water." },
-    { "topic": "landmarks", "text": "The Round Tower in Copenhagen has no stairs inside. Instead, a wide spiral ramp winds up and up, and a legend says a Russian emperor once rode a horse to the top." },
-    { "topic": "landmarks", "text": "The Church of Our Saviour in Copenhagen has a twisting golden staircase on the outside of its spire. Brave visitors climb 400 steps to the top." },
-    { "topic": "landmarks", "text": "Rosenborg Castle in Copenhagen was built by a king about 400 years ago. Deep in its cellar, you can see the royal crowns sparkling with jewels." },
-    { "topic": "culture", "text": "Copenhagen has more bicycles than cars. Wide bike lanes run everywhere, and parents pedal their kids to school in big box bikes." },
-    { "topic": "culture", "text": "Danes in Copenhagen love a cozy feeling they call hygge, which means candles, blankets, hot chocolate, and good friends on a dark winter night." },
-    { "topic": "food", "text": "Smorrebrod is Copenhagen's favorite lunch: one slice of dark rye bread piled high with fish, eggs, or meat and decorated like a tiny work of art." },
-    { "topic": "food", "text": "Hot dog carts stand on corners all over Copenhagen. The Danish hot dog comes with crispy fried onions, pickles, and three kinds of sauce." },
-    { "topic": "food", "text": "The flaky pastries Americans call Danish are baked fresh every morning in Copenhagen, but the Danes call them Vienna bread." },
-    { "topic": "history", "text": "Copenhagen started as a small fishing village. About 850 years ago a bishop named Absalon built a castle there, and the town grew into a city." },
-    { "topic": "government", "text": "The Danish parliament meets in Christiansborg Palace in Copenhagen, and the royal family lives nearby at Amalienborg Palace." },
-    { "topic": "government", "text": "Every day at noon, royal guards wearing tall black bearskin hats and blue uniforms march through Copenhagen to change shifts at the palace." },
-    { "topic": "people", "text": "Hans Christian Andersen, who wrote The Little Mermaid and The Ugly Duckling, lived in Copenhagen for many years in houses along the Nyhavn canal." },
-    { "topic": "science", "text": "Niels Bohr, who grew up in Copenhagen, helped figure out how tiny atoms are built. Another Copenhagen scientist, Hans Christian Orsted, discovered that electricity makes magnets." },
-    { "topic": "animals", "text": "The Copenhagen Zoo is one of the oldest zoos in Europe, and graceful white swans, Denmark's national bird, glide on the lakes in the middle of the city." },
-    { "topic": "sports", "text": "The harbor water in Copenhagen is so clean that people swim in it. In summer, kids jump off wooden docks right in the middle of the city." },
-    { "topic": "fun", "text": "Tivoli Gardens is an amusement park in the heart of Copenhagen that opened in 1843. Walt Disney visited it and got ideas for building Disneyland." },
-    { "topic": "fun", "text": "Did you know you can ski in Copenhagen? One building that turns trash into energy has a grassy ski slope built right on its sloping roof!" },
-    { "topic": "holidays", "text": "On the night of June 23rd, people in Copenhagen gather on beaches to light big bonfires, sing songs, and celebrate the longest days of summer." }
+    {
+      "topic": "geography",
+      "text": "Copenhagen is the capital of Denmark. It sits on the east coast of the island of Zealand, and part of the city spills onto a second island called Amager.",
+      "levels": {
+        "starter": "Copenhagen is the capital of Denmark! It is on two islands.",
+        "early": "Copenhagen is the capital of Denmark. It sits on the island of Zealand. Part of it is on Amager!",
+        "growing": "Copenhagen is the capital of Denmark. It sits on the east coast of the island of Zealand. Part of the city spills onto a second island, Amager."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Copenhagen is very flat, and the sea is everywhere. Canals wind through the city, and you can look across the water and see Sweden on a clear day.",
+      "levels": {
+        "starter": "Copenhagen is flat. You can see Sweden on clear days!",
+        "early": "Copenhagen is very flat, and the sea is all around. On a clear day, you can see Sweden!",
+        "growing": "Copenhagen is very flat, and water is everywhere. Canals wind through the city. On a clear day, you can look across the water and see Sweden!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 650,000 people live in the city of Copenhagen, and well over a million live in the wider area around it.",
+      "levels": {
+        "starter": "Lots of people live in Copenhagen! Even more live near it.",
+        "early": "About 650,000 people live in Copenhagen. Over a million live in the area around it!",
+        "growing": "About 650,000 people live in the city of Copenhagen. Counting the area around it, well over a million people live there."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Copenhagen speak Danish. The name of the city in Danish is Kobenhavn, which means merchants' harbor.",
+      "levels": {
+        "starter": "People in Copenhagen speak Danish! The name means a harbor for traders.",
+        "early": "People in Copenhagen speak Danish. In Danish, the city is called Kobenhavn. It means merchants' harbor!",
+        "growing": "People in Copenhagen speak Danish. The Danish name for the city is Kobenhavn, which means merchants' harbor."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Copenhagen belong to the Lutheran Christian church. The city's cathedral holds famous marble statues of Jesus and his twelve apostles.",
+      "levels": {
+        "starter": "Most people in Copenhagen are Lutheran Christians. A church there has famous statues!",
+        "early": "Most people in Copenhagen belong to the Lutheran church. The cathedral has famous marble statues!",
+        "growing": "Most people in Copenhagen are members of the Lutheran Christian church. The cathedral there has famous marble statues of Jesus and his twelve apostles."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Little Mermaid statue sits on a rock by the harbor in Copenhagen. She is only about 4 feet tall, but people come from all over the world to see her.",
+      "levels": {
+        "starter": "The Little Mermaid statue is small. People come from far to see her!",
+        "early": "The Little Mermaid statue sits on a rock in Copenhagen. She is only about 4 feet tall!",
+        "growing": "The Little Mermaid statue sits on a rock by the harbor in Copenhagen. She is only about 4 feet tall. Still, people come from all over the world to see her!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Nyhavn is a canal in Copenhagen lined with houses painted red, yellow, and blue. Old wooden sailing ships are tied up along the water.",
+      "levels": {
+        "starter": "Nyhavn has red, yellow, and blue houses! Old ships sit by them.",
+        "early": "Nyhavn is a canal in Copenhagen. Its houses are painted red, yellow, and blue! Old wooden ships are tied up there.",
+        "growing": "In Copenhagen, the Nyhavn canal is lined with red, yellow, and blue houses. Along the water, you can see old wooden sailing ships tied up."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Round Tower in Copenhagen has no stairs inside. Instead, a wide spiral ramp winds up and up, and a legend says a Russian emperor once rode a horse to the top.",
+      "levels": {
+        "starter": "The Round Tower has no stairs! A ramp goes up and up.",
+        "early": "The Round Tower has no stairs inside. A wide ramp spirals up instead! A legend says an emperor rode a horse up.",
+        "growing": "The Round Tower in Copenhagen has no stairs inside. Instead, a wide spiral ramp winds up and up. A legend says a Russian emperor once rode a horse to the top!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Church of Our Saviour in Copenhagen has a twisting golden staircase on the outside of its spire. Brave visitors climb 400 steps to the top.",
+      "levels": {
+        "starter": "One church has gold stairs outside! Brave people climb to the top.",
+        "early": "The Church of Our Saviour has gold stairs outside! Brave visitors climb 400 steps.",
+        "growing": "Copenhagen's Church of Our Saviour has a twisting golden staircase outside its spire. Brave visitors climb 400 steps to reach the top!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Rosenborg Castle in Copenhagen was built by a king about 400 years ago. Deep in its cellar, you can see the royal crowns sparkling with jewels.",
+      "levels": {
+        "starter": "A king built Rosenborg Castle long ago. Royal crowns sparkle inside!",
+        "early": "A king built Rosenborg Castle about 400 years ago. Deep in its cellar, royal crowns sparkle with jewels!",
+        "growing": "About 400 years ago, a king built Rosenborg Castle in Copenhagen. Down in its cellar, the royal crowns sparkle with jewels!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Copenhagen has more bicycles than cars. Wide bike lanes run everywhere, and parents pedal their kids to school in big box bikes.",
+      "levels": {
+        "starter": "Copenhagen has more bikes than cars! Parents pedal kids to school.",
+        "early": "Copenhagen has more bicycles than cars! Parents pedal their kids to school in big box bikes.",
+        "growing": "Copenhagen has more bicycles than cars, and wide bike lanes run everywhere. Parents give their kids rides to school in big box bikes!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Danes in Copenhagen love a cozy feeling they call hygge, which means candles, blankets, hot chocolate, and good friends on a dark winter night.",
+      "levels": {
+        "starter": "Danes love hygge! It is a cozy feeling.",
+        "early": "People in Copenhagen love a cozy feeling called hygge. Think candles, blankets, and hot chocolate!",
+        "growing": "Danes in Copenhagen love a cozy feeling they call hygge. Think of candles, blankets, hot chocolate, and good friends on a dark winter night."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Smorrebrod is Copenhagen's favorite lunch: one slice of dark rye bread piled high with fish, eggs, or meat and decorated like a tiny work of art.",
+      "levels": {
+        "starter": "Smorrebrod is bread piled high with food! It looks like tiny art.",
+        "early": "Smorrebrod is a favorite lunch in Copenhagen. It is rye bread piled with fish, eggs, or meat!",
+        "growing": "Smorrebrod is Copenhagen's favorite lunch. It is one slice of dark rye bread, piled high with fish, eggs, or meat. It is decorated like a tiny work of art!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Hot dog carts stand on corners all over Copenhagen. The Danish hot dog comes with crispy fried onions, pickles, and three kinds of sauce.",
+      "levels": {
+        "starter": "Copenhagen has hot dog carts! The hot dogs have crispy onions.",
+        "early": "Hot dog carts stand on corners all over Copenhagen. Danish hot dogs come with crispy fried onions!",
+        "growing": "You can find hot dog carts on corners all over Copenhagen. A Danish hot dog comes with crispy fried onions, pickles, and three kinds of sauce!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The flaky pastries Americans call Danish are baked fresh every morning in Copenhagen, but the Danes call them Vienna bread.",
+      "levels": {
+        "starter": "Americans call this pastry a Danish. Danes call it Vienna bread!",
+        "early": "In Copenhagen, pastries are baked fresh every morning. Americans call them Danish, but Danes call them Vienna bread!",
+        "growing": "Americans call these flaky pastries Danish. In Copenhagen, they are baked fresh every morning, but the Danes call them Vienna bread!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Copenhagen started as a small fishing village. About 850 years ago a bishop named Absalon built a castle there, and the town grew into a city.",
+      "levels": {
+        "starter": "Copenhagen was once a fishing village. A bishop built a castle there!",
+        "early": "Copenhagen began as a fishing village. A bishop named Absalon built a castle there. Then it grew into a city!",
+        "growing": "Copenhagen was once just a small fishing village. About 850 years ago, a bishop named Absalon built a castle there. After that, the town grew into a city."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The Danish parliament meets in Christiansborg Palace in Copenhagen, and the royal family lives nearby at Amalienborg Palace.",
+      "levels": {
+        "starter": "Denmark's leaders meet in a palace! The royal family lives nearby.",
+        "early": "The Danish parliament meets in Christiansborg Palace. The royal family lives nearby at Amalienborg Palace!",
+        "growing": "In Copenhagen, the Danish parliament meets in Christiansborg Palace. Close by, the royal family lives in another palace, Amalienborg."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Every day at noon, royal guards wearing tall black bearskin hats and blue uniforms march through Copenhagen to change shifts at the palace.",
+      "levels": {
+        "starter": "Royal guards wear tall black hats! They march at noon each day.",
+        "early": "Every day at noon, royal guards march through Copenhagen. They wear tall black bearskin hats!",
+        "growing": "Every day at noon, royal guards march through Copenhagen to change shifts at the palace. They wear blue uniforms and tall black bearskin hats!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Hans Christian Andersen, who wrote The Little Mermaid and The Ugly Duckling, lived in Copenhagen for many years in houses along the Nyhavn canal.",
+      "levels": {
+        "starter": "Hans Christian Andersen wrote The Little Mermaid! He lived in Copenhagen.",
+        "early": "Hans Christian Andersen wrote The Ugly Duckling. He lived by Copenhagen's Nyhavn canal for many years!",
+        "growing": "Hans Christian Andersen wrote The Little Mermaid and The Ugly Duckling. For many years, he lived in Copenhagen, in houses along the Nyhavn canal."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Niels Bohr, who grew up in Copenhagen, helped figure out how tiny atoms are built. Another Copenhagen scientist, Hans Christian Orsted, discovered that electricity makes magnets.",
+      "levels": {
+        "starter": "Niels Bohr grew up in Copenhagen. He helped explain tiny atoms!",
+        "early": "Niels Bohr grew up in Copenhagen. He helped figure out how tiny atoms are built!",
+        "growing": "Niels Bohr grew up in Copenhagen and helped figure out how tiny atoms are built. Hans Christian Orsted, another Copenhagen scientist, found that electricity makes magnets!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Copenhagen Zoo is one of the oldest zoos in Europe, and graceful white swans, Denmark's national bird, glide on the lakes in the middle of the city.",
+      "levels": {
+        "starter": "Copenhagen has a very old zoo! White swans glide on city lakes.",
+        "early": "The Copenhagen Zoo is one of the oldest in Europe. White swans glide on the city's lakes!",
+        "growing": "The Copenhagen Zoo is one of the oldest zoos in Europe. Graceful white swans, Denmark's national bird, glide on lakes in the middle of the city."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The harbor water in Copenhagen is so clean that people swim in it. In summer, kids jump off wooden docks right in the middle of the city.",
+      "levels": {
+        "starter": "Copenhagen's harbor is so clean! Kids jump in and swim.",
+        "early": "Copenhagen's harbor water is so clean, people swim in it! In summer, kids jump off wooden docks.",
+        "growing": "In Copenhagen, the harbor water is clean enough for swimming. In summer, kids jump off wooden docks right in the middle of the city!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Tivoli Gardens is an amusement park in the heart of Copenhagen that opened in 1843. Walt Disney visited it and got ideas for building Disneyland.",
+      "levels": {
+        "starter": "Tivoli Gardens is a fun park! It gave Walt Disney ideas.",
+        "early": "Tivoli Gardens is an amusement park in Copenhagen. Walt Disney visited and got ideas for Disneyland!",
+        "growing": "Tivoli Gardens, an amusement park in the heart of Copenhagen, opened in 1843. Walt Disney once visited, and it gave him ideas for Disneyland!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Did you know you can ski in Copenhagen? One building that turns trash into energy has a grassy ski slope built right on its sloping roof!",
+      "levels": {
+        "starter": "You can ski in Copenhagen! A ski slope is on a roof.",
+        "early": "You can ski in Copenhagen! One building turns trash into energy. It has a ski slope on its roof!",
+        "growing": "Did you know you can ski in Copenhagen? One building turns trash into energy. Its sloping roof has a grassy ski slope built right on it!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On the night of June 23rd, people in Copenhagen gather on beaches to light big bonfires, sing songs, and celebrate the longest days of summer.",
+      "levels": {
+        "starter": "People in Copenhagen light beach fires! They sing for long summer days.",
+        "early": "On June 23rd, people in Copenhagen light beach bonfires. They sing and celebrate long summer days!",
+        "growing": "On the night of June 23rd, people in Copenhagen gather on beaches to light bonfires. They sing songs and celebrate the longest days of summer!"
+      }
+    }
   ]
 }

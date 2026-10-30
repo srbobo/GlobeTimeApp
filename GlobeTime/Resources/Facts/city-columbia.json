@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-sc",
   "facts": [
-    { "topic": "geography", "text": "Columbia is the capital of South Carolina and sits almost exactly in the middle of the state, where the Broad and Saluda rivers meet to form the Congaree River." },
-    { "topic": "geography", "text": "Columbia was built where the land changes from hard rock to soft, sandy soil. That is why the rivers have rushing rapids right in the city, where kayakers love to paddle." },
-    { "topic": "geography", "text": "Summers in Columbia are so hot and steamy that the city calls itself Famously Hot. Temperatures often climb above 95 degrees in July and August." },
-    { "topic": "geography", "text": "A short drive from Columbia, Congaree National Park has some of the tallest trees in the eastern United States, growing in a swampy forest you explore on a boardwalk." },
-    { "topic": "population", "text": "About 137,000 people live in Columbia, and about 800,000 live in the area around it. It is one of the two biggest cities in South Carolina, along with Charleston." },
-    { "topic": "history", "text": "Columbia was one of the first planned cities in America. It was laid out in 1786 with very wide streets, and a story says people hoped mosquitoes could not fly all the way across them." },
-    { "topic": "history", "text": "The city is named after Christopher Columbus. In the 1700s, Columbia was a poetic nickname for America itself, so it seemed a grand name for a brand new capital." },
-    { "topic": "people", "text": "Woodrow Wilson, who grew up to be president of the United States, lived in Columbia as a teenager. The house his family built there is now a museum." },
-    { "topic": "landmarks", "text": "The South Carolina State House in Columbia has a shiny copper dome. Six bronze stars on its outside walls mark the spots where cannonballs struck during a war long ago." },
-    { "topic": "landmarks", "text": "At EdVenture, a giant children's museum in Columbia, kids can climb inside Eddie, a statue of a boy about 40 feet tall, and slide right out of his stomach." },
-    { "topic": "landmarks", "text": "Riverbanks Zoo in Columbia has more than 2,000 animals, from gorillas to koalas. Visitors can feed giraffes by hand and ride a zip line high above the river." },
-    { "topic": "landmarks", "text": "The South Carolina State Museum in Columbia is inside an old cotton mill. It has a planetarium, a telescope observatory, and a life-size model of a prehistoric shark as long as a school bus." },
-    { "topic": "science", "text": "The old mill that now holds Columbia's state museum made history in 1894 as the first textile mill in the world to run entirely on electricity." },
-    { "topic": "animals", "text": "Every summer evening, hundreds of thousands of purple martins swirl down to roost on a small island in Lake Murray near Columbia, one of the biggest bird gatherings in North America." },
-    { "topic": "animals", "text": "In late spring, fireflies in the forest near Columbia blink on and off all at the same time, lighting up the dark woods like strings of Christmas lights." },
-    { "topic": "culture", "text": "Columbia is nicknamed Soda City, a joke from the shortened name Cola. Every Saturday, Main Street fills with the Soda City Market, with food trucks, music, and crafts." },
-    { "topic": "culture", "text": "On game days in Columbia, fans of the University of South Carolina Gamecocks wear garnet and black and wave white towels while a song called Sandstorm shakes the stadium." },
-    { "topic": "food", "text": "Barbecue around Columbia is special because the sauce is made with mustard. It is golden yellow, tangy, and sweet, and you will not find it in most other places." },
-    { "topic": "food", "text": "Boiled peanuts are the official snack of South Carolina. Around Columbia, roadside stands sell them warm and salty in paper bags, and you squeeze the soft shells open." },
-    { "topic": "food", "text": "South Carolina grows more peaches than Georgia, and in summer, peach stands around Columbia sell juicy fruit, peach ice cream, and peach cobbler." },
-    { "topic": "language", "text": "People in Columbia speak English with a Southern accent, and the rivers around the city, the Congaree, Saluda, and Wateree, carry the names of Native American peoples who lived there first." },
-    { "topic": "religion", "text": "Most people in Columbia are Christian, and tall church steeples stand near the State House. The city also has synagogues, mosques, and temples where neighbors of other faiths gather." },
-    { "topic": "government", "text": "South Carolina's lawmakers meet inside the State House in Columbia, and the governor lives in a mansion a few blocks away, in a neighborhood full of old oak trees." },
-    { "topic": "fun", "text": "Columbia has a fire hydrant sculpture that is about 40 feet tall, said to be the biggest in the world. It leans to one side as if a giant truck bumped into it." },
-    { "topic": "holidays", "text": "Every October, the South Carolina State Fair comes to Columbia with rides, prize pumpkins, and farm animals. A real rocket standing at the fairgrounds is the place where friends meet up." }
+    {
+      "topic": "geography",
+      "text": "Columbia is the capital of South Carolina and sits almost exactly in the middle of the state, where the Broad and Saluda rivers meet to form the Congaree River.",
+      "levels": {
+        "starter": "Columbia is the capital of South Carolina. Two rivers meet there!",
+        "early": "Columbia is the capital of South Carolina. Two rivers meet there to make the Congaree River!",
+        "growing": "Columbia is the capital of South Carolina, in almost the exact middle of the state. There, the Broad and Saluda rivers meet to form the Congaree River."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Columbia was built where the land changes from hard rock to soft, sandy soil. That is why the rivers have rushing rapids right in the city, where kayakers love to paddle.",
+      "levels": {
+        "starter": "The rivers in Columbia rush fast. People love to paddle there!",
+        "early": "In Columbia, hard rock turns into soft, sandy soil. That makes rushing rapids in the rivers! Kayakers love to paddle there.",
+        "growing": "Columbia was built where hard rock changes to soft, sandy soil. That is why its rivers have rushing rapids right in the city. Kayakers love to paddle them!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Summers in Columbia are so hot and steamy that the city calls itself Famously Hot. Temperatures often climb above 95 degrees in July and August.",
+      "levels": {
+        "starter": "Summer in Columbia is very hot! It calls itself Famously Hot.",
+        "early": "Columbia summers are hot and steamy! The city calls itself Famously Hot. It often gets above 95 degrees!",
+        "growing": "Summers in Columbia are so hot and steamy that the city calls itself Famously Hot. In July and August, it often climbs above 95 degrees!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "A short drive from Columbia, Congaree National Park has some of the tallest trees in the eastern United States, growing in a swampy forest you explore on a boardwalk.",
+      "levels": {
+        "starter": "Near Columbia, there are very tall trees! You walk through on a boardwalk.",
+        "early": "Congaree National Park is near Columbia. It has some of the tallest trees in the East!",
+        "growing": "Congaree National Park is a short drive from Columbia. It has some of the tallest trees in the eastern United States. You explore its swampy forest on a boardwalk!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 137,000 people live in Columbia, and about 800,000 live in the area around it. It is one of the two biggest cities in South Carolina, along with Charleston.",
+      "levels": {
+        "starter": "Lots of people live in Columbia. It is a big city!",
+        "early": "About 800,000 people live in and around Columbia. It and Charleston are South Carolina's two biggest cities!",
+        "growing": "About 137,000 people live in Columbia, and about 800,000 live in the area around it. Columbia and Charleston are the two biggest cities in South Carolina!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Columbia was one of the first planned cities in America. It was laid out in 1786 with very wide streets, and a story says people hoped mosquitoes could not fly all the way across them.",
+      "levels": {
+        "starter": "Columbia has very wide streets. A story says mosquitoes were the reason!",
+        "early": "Columbia was one of the first planned cities in America. A story says its wide streets were to stop mosquitoes!",
+        "growing": "Columbia was one of the first planned cities in America. It was laid out in 1786 with very wide streets. A story says people hoped mosquitoes could not fly across them!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The city is named after Christopher Columbus. In the 1700s, Columbia was a poetic nickname for America itself, so it seemed a grand name for a brand new capital.",
+      "levels": {
+        "starter": "Columbia is named after Christopher Columbus! It was a fancy name for America.",
+        "early": "Columbia is named after Christopher Columbus. Long ago, Columbia was a nickname for America itself!",
+        "growing": "The city is named after Christopher Columbus. In the 1700s, Columbia was a poetic nickname for America. It seemed like a grand name for a brand new capital!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Woodrow Wilson, who grew up to be president of the United States, lived in Columbia as a teenager. The house his family built there is now a museum.",
+      "levels": {
+        "starter": "Woodrow Wilson lived here as a teen! Later, he became president.",
+        "early": "Woodrow Wilson lived in Columbia as a teenager. Later, he became president of the United States!",
+        "growing": "Woodrow Wilson lived in Columbia as a teenager, long before he became president. The house his family built there is now a museum!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The South Carolina State House in Columbia has a shiny copper dome. Six bronze stars on its outside walls mark the spots where cannonballs struck during a war long ago.",
+      "levels": {
+        "starter": "The State House has a shiny dome. Stars mark old cannonball spots!",
+        "early": "The State House in Columbia has a shiny copper dome. Six bronze stars mark where cannonballs hit it long ago!",
+        "growing": "The South Carolina State House in Columbia has a shiny copper dome. Six bronze stars on its walls mark where cannonballs struck during a war long ago."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "At EdVenture, a giant children's museum in Columbia, kids can climb inside Eddie, a statue of a boy about 40 feet tall, and slide right out of his stomach.",
+      "levels": {
+        "starter": "Eddie is a giant boy statue. Kids slide out of his tummy!",
+        "early": "At EdVenture, kids climb inside a statue named Eddie. He is about 40 feet tall! Kids slide out of his stomach.",
+        "growing": "At EdVenture, a giant children's museum in Columbia, kids can climb inside Eddie. Eddie is a statue of a boy about 40 feet tall. Kids slide right out of his stomach!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Riverbanks Zoo in Columbia has more than 2,000 animals, from gorillas to koalas. Visitors can feed giraffes by hand and ride a zip line high above the river.",
+      "levels": {
+        "starter": "Columbia has a big zoo. You can feed the giraffes!",
+        "early": "Riverbanks Zoo in Columbia has more than 2,000 animals! You can even feed giraffes by hand.",
+        "growing": "Riverbanks Zoo in Columbia has more than 2,000 animals, from gorillas to koalas. Visitors can feed giraffes by hand and ride a zip line high above the river!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The South Carolina State Museum in Columbia is inside an old cotton mill. It has a planetarium, a telescope observatory, and a life-size model of a prehistoric shark as long as a school bus.",
+      "levels": {
+        "starter": "A museum has a giant shark model! It is as long as a bus.",
+        "early": "The State Museum is in an old cotton mill. It has a shark model as long as a bus!",
+        "growing": "Columbia's state museum is inside an old cotton mill. It has a planetarium and a telescope observatory. Its life-size model of a prehistoric shark is as long as a school bus!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The old mill that now holds Columbia's state museum made history in 1894 as the first textile mill in the world to run entirely on electricity.",
+      "levels": {
+        "starter": "Columbia's museum was once a mill. It was the first all-electric one!",
+        "early": "Columbia's state museum was once a mill. It was the world's first all-electric cloth mill!",
+        "growing": "The old mill that now holds Columbia's state museum made history in 1894. It was the first textile mill in the world to run entirely on electricity!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Every summer evening, hundreds of thousands of purple martins swirl down to roost on a small island in Lake Murray near Columbia, one of the biggest bird gatherings in North America.",
+      "levels": {
+        "starter": "On summer nights, birds swirl down. So many sleep on one little island!",
+        "early": "Every summer evening, purple martins swirl down to an island. Hundreds of thousands of birds sleep there!",
+        "growing": "On summer evenings, hundreds of thousands of purple martins swirl down to roost. They land on a small island in Lake Murray. It is one of North America's biggest bird gatherings!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In late spring, fireflies in the forest near Columbia blink on and off all at the same time, lighting up the dark woods like strings of Christmas lights.",
+      "levels": {
+        "starter": "Fireflies blink all at the same time! The woods glow like lights.",
+        "early": "Fireflies near Columbia blink on and off together! The woods look like Christmas lights.",
+        "growing": "In late spring, fireflies near Columbia blink on and off all at the same time. They light up the dark woods like strings of Christmas lights!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Columbia is nicknamed Soda City, a joke from the shortened name Cola. Every Saturday, Main Street fills with the Soda City Market, with food trucks, music, and crafts.",
+      "levels": {
+        "starter": "Columbia is called Soda City! It has a fun market on Saturdays.",
+        "early": "Columbia is nicknamed Soda City, from its short name Cola. Every Saturday, Main Street has a big market!",
+        "growing": "Columbia is nicknamed Soda City, a joke from its short name, Cola. Every Saturday, the Soda City Market fills Main Street with food trucks, music, and crafts!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "On game days in Columbia, fans of the University of South Carolina Gamecocks wear garnet and black and wave white towels while a song called Sandstorm shakes the stadium.",
+      "levels": {
+        "starter": "Fans wave white towels at games! A loud song shakes the stadium.",
+        "early": "In Columbia, Gamecocks fans wear garnet and black. They wave white towels while a song shakes the stadium!",
+        "growing": "On game days in Columbia, University of South Carolina Gamecocks fans wear garnet and black. They wave white towels while a song called Sandstorm shakes the stadium!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Barbecue around Columbia is special because the sauce is made with mustard. It is golden yellow, tangy, and sweet, and you will not find it in most other places.",
+      "levels": {
+        "starter": "Columbia barbecue sauce has mustard! It is yellow and sweet.",
+        "early": "Barbecue sauce around Columbia is made with mustard! It is golden yellow, tangy, and sweet.",
+        "growing": "Barbecue around Columbia is special because the sauce is made with mustard. It is golden yellow, tangy, and sweet, and most other places do not have it!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Boiled peanuts are the official snack of South Carolina. Around Columbia, roadside stands sell them warm and salty in paper bags, and you squeeze the soft shells open.",
+      "levels": {
+        "starter": "Boiled peanuts are a warm, salty snack. You squeeze the shells open!",
+        "early": "Boiled peanuts are South Carolina's state snack. Near Columbia, stands sell them warm and salty! You squeeze the soft shells open.",
+        "growing": "Boiled peanuts are the official snack of South Carolina. Around Columbia, roadside stands sell them warm and salty in paper bags. You squeeze the soft shells open!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "South Carolina grows more peaches than Georgia, and in summer, peach stands around Columbia sell juicy fruit, peach ice cream, and peach cobbler.",
+      "levels": {
+        "starter": "South Carolina grows more peaches than Georgia! Stands sell peach ice cream.",
+        "early": "South Carolina grows more peaches than Georgia! In summer, stands sell peach ice cream and cobbler.",
+        "growing": "South Carolina grows more peaches than Georgia. In summer, peach stands around Columbia sell juicy fruit, peach ice cream, and peach cobbler!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Columbia speak English with a Southern accent, and the rivers around the city, the Congaree, Saluda, and Wateree, carry the names of Native American peoples who lived there first.",
+      "levels": {
+        "starter": "People in Columbia have a Southern accent. Rivers have Native names!",
+        "early": "People in Columbia speak English with a Southern accent. The rivers are named for Native American peoples!",
+        "growing": "People in Columbia speak English with a Southern accent. Three rivers carry the names of Native American peoples who lived there first. They are the Congaree, Saluda, and Wateree."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Columbia are Christian, and tall church steeples stand near the State House. The city also has synagogues, mosques, and temples where neighbors of other faiths gather.",
+      "levels": {
+        "starter": "Most people in Columbia are Christian. There are other faiths too!",
+        "early": "Most people in Columbia are Christian. The city also has synagogues, mosques, and temples!",
+        "growing": "Most people in Columbia are Christian, and tall church steeples stand near the State House. The city also has synagogues, mosques, and temples for neighbors of other faiths."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "South Carolina's lawmakers meet inside the State House in Columbia, and the governor lives in a mansion a few blocks away, in a neighborhood full of old oak trees.",
+      "levels": {
+        "starter": "Lawmakers meet in the State House. The governor lives close by!",
+        "early": "South Carolina's lawmakers meet in the State House in Columbia. The governor lives in a mansion nearby!",
+        "growing": "South Carolina's lawmakers meet inside the State House in Columbia. The governor lives in a mansion a few blocks away, among old oak trees."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Columbia has a fire hydrant sculpture that is about 40 feet tall, said to be the biggest in the world. It leans to one side as if a giant truck bumped into it.",
+      "levels": {
+        "starter": "Columbia has a giant fire hydrant! It leans to one side.",
+        "early": "Columbia has a fire hydrant statue about 40 feet tall! It leans like a truck bumped it.",
+        "growing": "Columbia has a fire hydrant sculpture that is about 40 feet tall. Some say it is the biggest in the world! It leans as if a giant truck bumped it."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every October, the South Carolina State Fair comes to Columbia with rides, prize pumpkins, and farm animals. A real rocket standing at the fairgrounds is the place where friends meet up.",
+      "levels": {
+        "starter": "A big fair comes to Columbia! Friends meet by a real rocket.",
+        "early": "Every October, the state fair comes to Columbia. It has rides, big pumpkins, and farm animals! Friends meet at a real rocket.",
+        "growing": "Every October, the South Carolina State Fair comes to Columbia. It has rides, prize pumpkins, and farm animals. Friends meet up at a real rocket at the fairgrounds!"
+      }
+    }
   ]
 }

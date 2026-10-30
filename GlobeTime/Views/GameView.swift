@@ -26,9 +26,11 @@ struct GameView: View {
                 } else {
                     VStack(spacing: 0) {
                         globeColumn
+                        // The panel is sized first so a fact's text is never squeezed; the globe takes what is left.
                         panel
                             .padding(.horizontal, 16)
                             .padding(.bottom, 12)
+                            .layoutPriority(1)
                     }
                 }
             }

@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-europe",
   "facts": [
-    { "topic": "geography", "text": "Sweden is a long, skinny country in northern Europe. From top to bottom it stretches about 1,000 miles, so the far north and the far south have very different weather." },
-    { "topic": "geography", "text": "Sweden has nearly 100,000 lakes and tens of thousands of islands. In summer, families paddle canoes and swim in the cool, clear water." },
-    { "topic": "geography", "text": "In the far north of Sweden, the sun does not set at all for weeks in summer. People call it the midnight sun, and kids can play outside at midnight in broad daylight!" },
-    { "topic": "landmarks", "text": "Stockholm, the capital, is built on 14 islands joined by more than 50 bridges. Boats glide between the islands past colorful old buildings." },
-    { "topic": "population", "text": "About 10 million people live in Sweden. Most live in the south, where the big cities of Stockholm, Gothenburg, and Malmo are, while the far north is mostly wild and empty." },
-    { "topic": "language", "text": "People in Sweden speak Swedish. A favorite Swedish word is lagom, which means not too much and not too little, just the right amount." },
-    { "topic": "culture", "text": "Fika is a Swedish word for taking a break with coffee or juice and something sweet, like a cinnamon bun. Friends, families, and even offices stop for fika every day." },
-    { "topic": "food", "text": "Swedish meatballs are small, round, and served with brown gravy, mashed potatoes, and a tart red jam made from lingonberries that grow wild in the forest." },
-    { "topic": "food", "text": "Sweden has a holiday just for cinnamon buns! On Cinnamon Bun Day, October 4, bakeries fill with the smell of warm, sugary, twisted buns called kanelbullar." },
-    { "topic": "religion", "text": "Most churches in Sweden belong to the Lutheran Church of Sweden. The cathedral in Uppsala has two tall spires and is the tallest church in all of Scandinavia." },
-    { "topic": "holidays", "text": "On December 13, Saint Lucia Day, girls and boys in Sweden dress in long white gowns and walk in a candlelit procession singing songs, with the leader wearing a crown of candles." },
-    { "topic": "holidays", "text": "Midsummer is one of Sweden's biggest celebrations. In late June, people raise a tall pole covered in leaves and flowers, wear flower crowns, and dance around it in circles." },
-    { "topic": "landmarks", "text": "In Stockholm's Vasa Museum you can see a real wooden warship that sank in 1628 and sat on the bottom of the harbor for more than 300 years before it was lifted out almost whole." },
-    { "topic": "landmarks", "text": "Each winter in the far north of Sweden, workers build a hotel made entirely of ice and snow. Guests sleep on ice beds covered with reindeer skins, and it melts away every spring." },
-    { "topic": "animals", "text": "Sweden is home to hundreds of thousands of moose. These huge, gangly animals are so common that yellow road signs warn drivers to watch out for them." },
-    { "topic": "people", "text": "In northern Sweden, the Sami people herd reindeer across the snowy land, as their families have done for hundreds of years. Reindeer pull sleds and give milk and warm fur." },
-    { "topic": "culture", "text": "The Dala horse is Sweden's most famous souvenir. These little wooden horses are carved by hand and painted bright red with flowery patterns." },
-    { "topic": "history", "text": "More than a thousand years ago, Vikings sailed from Sweden in long wooden ships with dragon heads on the front. They traded and explored as far away as Russia and Turkey." },
-    { "topic": "people", "text": "Astrid Lindgren, a Swedish author, wrote the stories about Pippi Longstocking, a strong, freckled girl with red braids who lives alone with a horse and a monkey." },
-    { "topic": "science", "text": "Anders Celsius, a Swedish scientist, invented the temperature scale that most of the world uses. On his scale, water freezes at zero degrees and boils at 100." },
-    { "topic": "science", "text": "A Swedish inventor named Alfred Nobel left his fortune to create the Nobel Prizes. Every December, winners come to Stockholm to receive gold medals from the king of Sweden." },
-    { "topic": "sports", "text": "Every March, thousands of skiers race 56 miles across the snowy forests of Sweden in the Vasaloppet, one of the oldest and longest cross-country ski races in the world." },
-    { "topic": "music", "text": "The pop group ABBA came from Sweden and sold hundreds of millions of records. Sweden is famous for its catchy pop songs that are sung all over the world." },
-    { "topic": "government", "text": "Stockholm is the capital of Sweden. The country has a king, and the flag is bright blue with a yellow cross." },
-    { "topic": "fun", "text": "On Christmas Eve, millions of Swedish families gather around the TV at three o'clock to watch the same old Donald Duck cartoons that have aired every year since 1960." }
+    {
+      "topic": "geography",
+      "text": "Sweden is a long, skinny country in northern Europe. From top to bottom it stretches about 1,000 miles, so the far north and the far south have very different weather.",
+      "levels": {
+        "starter": "Sweden is long and thin. The north and south have different weather!",
+        "early": "Sweden is a long, skinny country in northern Europe. It stretches about 1,000 miles!",
+        "growing": "Sweden is a long, skinny country in northern Europe. It stretches about 1,000 miles from top to bottom. So the far north and far south have very different weather!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Sweden has nearly 100,000 lakes and tens of thousands of islands. In summer, families paddle canoes and swim in the cool, clear water.",
+      "levels": {
+        "starter": "Sweden has so many lakes! Families swim in them in summer.",
+        "early": "Sweden has nearly 100,000 lakes and lots of islands! In summer, families paddle canoes and swim.",
+        "growing": "There are nearly 100,000 lakes in Sweden, plus tens of thousands of islands. In summer, families canoe and swim in the cool, clear water."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "In the far north of Sweden, the sun does not set at all for weeks in summer. People call it the midnight sun, and kids can play outside at midnight in broad daylight!",
+      "levels": {
+        "starter": "In summer, the far north stays light! Kids play at midnight.",
+        "early": "In summer, the far north has the midnight sun. The sun does not set for weeks! Kids play out at midnight.",
+        "growing": "In summer, the sun does not set at all for weeks in Sweden's far north. People call it the midnight sun. Kids can play outside at midnight in broad daylight!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Stockholm, the capital, is built on 14 islands joined by more than 50 bridges. Boats glide between the islands past colorful old buildings.",
+      "levels": {
+        "starter": "Stockholm is built on islands! Lots of bridges join them.",
+        "early": "Stockholm, the capital, is built on 14 islands. More than 50 bridges join them!",
+        "growing": "The capital, Stockholm, sits on 14 islands. More than 50 bridges connect them. Boats glide between the islands, past colorful old buildings."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 10 million people live in Sweden. Most live in the south, where the big cities of Stockholm, Gothenburg, and Malmo are, while the far north is mostly wild and empty.",
+      "levels": {
+        "starter": "Most Swedes live in the south. The far north is wild!",
+        "early": "About 10 million people live in Sweden. Most live in the south, where the big cities are!",
+        "growing": "About 10 million people live in Sweden. Most live in the south, home to the big cities of Stockholm, Gothenburg, and Malmo. The far north is mostly wild and empty."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Sweden speak Swedish. A favorite Swedish word is lagom, which means not too much and not too little, just the right amount.",
+      "levels": {
+        "starter": "Lagom is a Swedish word. It means just right!",
+        "early": "People in Sweden speak Swedish. A favorite word is lagom. It means just the right amount!",
+        "growing": "People in Sweden speak Swedish. One favorite Swedish word is lagom. It means not too much and not too little, just the right amount."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Fika is a Swedish word for taking a break with coffee or juice and something sweet, like a cinnamon bun. Friends, families, and even offices stop for fika every day.",
+      "levels": {
+        "starter": "Fika is a snack break! Swedes have one every day.",
+        "early": "Fika is a Swedish snack break. People have coffee or juice and something sweet! Even offices stop for it every day.",
+        "growing": "Fika is a Swedish word for taking a break. People have coffee or juice and something sweet, like a cinnamon bun. Friends, families, and even offices stop for fika every day!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Swedish meatballs are small, round, and served with brown gravy, mashed potatoes, and a tart red jam made from lingonberries that grow wild in the forest.",
+      "levels": {
+        "starter": "Swedish meatballs are small and round. They come with red jam!",
+        "early": "Swedish meatballs come with brown gravy and mashed potatoes. They also come with lingonberry jam!",
+        "growing": "Swedish meatballs are small and round. They are served with brown gravy, mashed potatoes, and a tart red jam. The jam is made from lingonberries that grow wild in the forest."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Sweden has a holiday just for cinnamon buns! On Cinnamon Bun Day, October 4, bakeries fill with the smell of warm, sugary, twisted buns called kanelbullar.",
+      "levels": {
+        "starter": "Sweden has a day for cinnamon buns! It is in October.",
+        "early": "Sweden has a holiday just for cinnamon buns! It is called Cinnamon Bun Day, on October 4.",
+        "growing": "Sweden has a holiday just for cinnamon buns! On Cinnamon Bun Day, October 4, bakeries smell of warm, sugary, twisted buns called kanelbullar."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most churches in Sweden belong to the Lutheran Church of Sweden. The cathedral in Uppsala has two tall spires and is the tallest church in all of Scandinavia.",
+      "levels": {
+        "starter": "Uppsala has a very tall church. It has two pointy tops!",
+        "early": "The cathedral in Uppsala has two tall spires. It is the tallest church in Scandinavia!",
+        "growing": "Most churches in Sweden belong to the Lutheran Church of Sweden. Uppsala's cathedral, with its two tall spires, is the tallest church in all of Scandinavia!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On December 13, Saint Lucia Day, girls and boys in Sweden dress in long white gowns and walk in a candlelit procession singing songs, with the leader wearing a crown of candles.",
+      "levels": {
+        "starter": "On Lucia Day, kids wear white gowns. One wears a crown of candles!",
+        "early": "On Saint Lucia Day, Swedish kids wear long white gowns. The leader wears a crown of candles!",
+        "growing": "On December 13, Saint Lucia Day, Swedish girls and boys wear long white gowns. They walk in a candlelit line, singing songs. The leader wears a crown of candles!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Midsummer is one of Sweden's biggest celebrations. In late June, people raise a tall pole covered in leaves and flowers, wear flower crowns, and dance around it in circles.",
+      "levels": {
+        "starter": "Midsummer is a big party in Sweden. People wear flower crowns!",
+        "early": "Midsummer is one of Sweden's biggest parties. People wear flower crowns and dance around a pole!",
+        "growing": "Midsummer is one of Sweden's biggest celebrations. In late June, people raise a tall pole covered in leaves and flowers. They wear flower crowns and dance around it in circles!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In Stockholm's Vasa Museum you can see a real wooden warship that sank in 1628 and sat on the bottom of the harbor for more than 300 years before it was lifted out almost whole.",
+      "levels": {
+        "starter": "A real old ship sank long ago. Now you can see it!",
+        "early": "Stockholm's Vasa Museum has a real wooden warship. It sank in 1628 and was lifted out!",
+        "growing": "In Stockholm's Vasa Museum, you can see a real wooden warship that sank in 1628. It sat on the harbor floor for over 300 years. Then it was lifted out almost whole!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Each winter in the far north of Sweden, workers build a hotel made entirely of ice and snow. Guests sleep on ice beds covered with reindeer skins, and it melts away every spring.",
+      "levels": {
+        "starter": "Sweden has a hotel made of ice! It melts every spring.",
+        "early": "Workers in Sweden build a hotel of ice each winter. It melts away every spring!",
+        "growing": "Each winter in northern Sweden, workers build a hotel of ice and snow. Guests sleep on ice beds covered with reindeer skins. Every spring, the whole hotel melts away!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Sweden is home to hundreds of thousands of moose. These huge, gangly animals are so common that yellow road signs warn drivers to watch out for them.",
+      "levels": {
+        "starter": "Sweden has lots of moose! Road signs tell cars to watch out.",
+        "early": "Sweden is home to hundreds of thousands of moose! Yellow road signs warn drivers about them.",
+        "growing": "Hundreds of thousands of moose live in Sweden. These huge, gangly animals are very common. Yellow road signs even warn drivers to watch out for them!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "In northern Sweden, the Sami people herd reindeer across the snowy land, as their families have done for hundreds of years. Reindeer pull sleds and give milk and warm fur.",
+      "levels": {
+        "starter": "The Sami people herd reindeer. Reindeer pull sleds!",
+        "early": "In northern Sweden, the Sami people herd reindeer. Their families have done this for hundreds of years!",
+        "growing": "In northern Sweden, the Sami people herd reindeer across the snowy land. Their families have done this for hundreds of years. Reindeer pull sleds and give milk and warm fur."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Dala horse is Sweden's most famous souvenir. These little wooden horses are carved by hand and painted bright red with flowery patterns.",
+      "levels": {
+        "starter": "Dala horses are made of wood. They are bright red!",
+        "early": "The Dala horse is Sweden's most famous souvenir. It is a little red wooden horse!",
+        "growing": "The Dala horse is Sweden's most famous souvenir. Each little wooden horse is carved by hand. They are painted bright red with flowery patterns."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "More than a thousand years ago, Vikings sailed from Sweden in long wooden ships with dragon heads on the front. They traded and explored as far away as Russia and Turkey.",
+      "levels": {
+        "starter": "Vikings sailed from Sweden long ago. Their ships had dragon heads!",
+        "early": "Long ago, Vikings sailed from Sweden in long wooden ships. They traded as far away as Turkey!",
+        "growing": "More than a thousand years ago, Vikings sailed from Sweden in long wooden ships. Dragon heads decorated the fronts. They traded and explored as far away as Russia and Turkey."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Astrid Lindgren, a Swedish author, wrote the stories about Pippi Longstocking, a strong, freckled girl with red braids who lives alone with a horse and a monkey.",
+      "levels": {
+        "starter": "A Swedish author made Pippi Longstocking! Pippi has a horse and a monkey.",
+        "early": "Astrid Lindgren from Sweden wrote about Pippi Longstocking. Pippi lives alone with a horse and a monkey!",
+        "growing": "Astrid Lindgren, a Swedish author, wrote the stories about Pippi Longstocking. Pippi is a strong, freckled girl with red braids. She lives alone with a horse and a monkey!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Anders Celsius, a Swedish scientist, invented the temperature scale that most of the world uses. On his scale, water freezes at zero degrees and boils at 100.",
+      "levels": {
+        "starter": "Anders Celsius came from Sweden. On his scale, water freezes at zero!",
+        "early": "Swedish scientist Anders Celsius made a temperature scale. Most of the world uses it! On it, water freezes at zero.",
+        "growing": "The Swedish scientist Anders Celsius invented a temperature scale. Most of the world uses it! On his scale, water freezes at zero degrees and boils at 100."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A Swedish inventor named Alfred Nobel left his fortune to create the Nobel Prizes. Every December, winners come to Stockholm to receive gold medals from the king of Sweden.",
+      "levels": {
+        "starter": "Alfred Nobel made the Nobel Prizes. Winners get gold medals from the king!",
+        "early": "A Swedish inventor named Alfred Nobel started the Nobel Prizes. In Stockholm, winners get gold medals from the king!",
+        "growing": "A Swedish inventor named Alfred Nobel left his fortune to create the Nobel Prizes. Every December, the winners come to Stockholm. There, the king of Sweden gives them gold medals."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Every March, thousands of skiers race 56 miles across the snowy forests of Sweden in the Vasaloppet, one of the oldest and longest cross-country ski races in the world.",
+      "levels": {
+        "starter": "The Vasaloppet is a long ski race! Lots of skiers race in March.",
+        "early": "Every March, thousands of skiers race 56 miles in Sweden. The race is called the Vasaloppet!",
+        "growing": "Every March, thousands of skiers race 56 miles across Sweden's snowy forests. The Vasaloppet is one of the world's oldest and longest cross-country ski races."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The pop group ABBA came from Sweden and sold hundreds of millions of records. Sweden is famous for its catchy pop songs that are sung all over the world.",
+      "levels": {
+        "starter": "ABBA is a pop group from Sweden. They sold lots and lots of records!",
+        "early": "The pop group ABBA came from Sweden. They sold hundreds of millions of records!",
+        "growing": "ABBA, a pop group from Sweden, sold hundreds of millions of records. Sweden is famous for catchy pop songs that are sung all over the world."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Stockholm is the capital of Sweden. The country has a king, and the flag is bright blue with a yellow cross.",
+      "levels": {
+        "starter": "Sweden has a king. Its flag is blue and yellow!",
+        "early": "Stockholm is the capital of Sweden. Sweden has a king! Its flag is blue with a yellow cross.",
+        "growing": "Sweden's capital is Stockholm, and the country has a king. The Swedish flag is bright blue with a yellow cross."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "On Christmas Eve, millions of Swedish families gather around the TV at three o'clock to watch the same old Donald Duck cartoons that have aired every year since 1960.",
+      "levels": {
+        "starter": "Lots of Swedes watch Donald Duck! It is on Christmas Eve.",
+        "early": "On Christmas Eve, millions of Swedish families watch Donald Duck. It happens at three o'clock!",
+        "growing": "On Christmas Eve, millions of Swedish families gather around the TV at three o'clock. They watch the same old Donald Duck cartoons, shown every year since 1960!"
+      }
+    }
   ]
 }

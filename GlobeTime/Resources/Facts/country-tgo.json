@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-africa",
   "facts": [
-    { "topic": "geography", "text": "Togo is a long, thin country in West Africa. It is only about 35 miles wide along the coast, but it stretches north for more than 300 miles, like a tall sliver of land." },
-    { "topic": "geography", "text": "Togo has a short, sandy coast on the Atlantic Ocean lined with palm trees. The capital city, Lomé, sits right on the beach at the border with Ghana." },
-    { "topic": "geography", "text": "The tallest point in Togo is Mount Agou, about 3,200 feet high. Villages with coffee and cocoa farms climb its green slopes, and from the top you can see far into Ghana." },
-    { "topic": "geography", "text": "Northern Togo is a land of golden grasslands and scattered trees called savanna, while the south is greener and wetter, with forests and coconut palms." },
-    { "topic": "population", "text": "About 9 million people live in Togo. Lomé, the capital, is the biggest city, with busy markets, beaches, and about 2 million people." },
-    { "topic": "language", "text": "French is the official language of Togo. At home, many people speak Ewe in the south or Kabye in the north, and about 40 different languages are spoken in all." },
-    { "topic": "language", "text": "In the Ewe language of southern Togo, the word for hello is woezo, which also means welcome. Visitors are often greeted with a smile and a woezo." },
-    { "topic": "food", "text": "A favorite food in Togo is fufu, made by pounding boiled yams with a big wooden stick until they turn into a soft, stretchy ball that is dipped into spicy sauce." },
-    { "topic": "food", "text": "Grilled fish from the ocean is a treat in Togo. People eat it with a thick corn dough called pate and a tomato and pepper sauce, often with their fingers." },
-    { "topic": "religion", "text": "People in Togo follow different religions. Many are Christian, some are Muslim, and many practice Vodun, a traditional faith that honors nature spirits and ancestors." },
-    { "topic": "landmarks", "text": "In northern Togo, the Batammariba people build amazing mud houses called takienta that look like tiny castles, with round towers and thatched cone roofs." },
-    { "topic": "landmarks", "text": "Near the hill town of Kpalimé, waterfalls tumble down through thick forest. Hikers walk through clouds of colorful butterflies to reach the cool pools below." },
-    { "topic": "animals", "text": "The forests around Kpalimé in Togo are famous for butterflies. Hundreds of kinds flutter through the trees, in blues, oranges, and yellows." },
-    { "topic": "animals", "text": "Sea turtles crawl onto Togo's beaches at night to bury their eggs in the sand. Villagers help guard the nests until the baby turtles scurry to the sea." },
-    { "topic": "animals", "text": "In the Fazao-Malfakassa National Park, forest elephants, monkeys, and antelope hide among the hills and woodlands of central Togo." },
-    { "topic": "history", "text": "In Lomé's big market, powerful businesswomen called the Nana Benz once sold colorful cloth. They became so successful that they drove fancy Mercedes-Benz cars, which gave them their nickname." },
-    { "topic": "culture", "text": "People in Togo love bright printed cloth called pagne. Women wrap it into dresses and head scarves, and the patterns often carry special meanings." },
-    { "topic": "history", "text": "The name Togo comes from the village of Togoville on the shore of Lake Togo, a wide lagoon near the coast. In the Ewe language, the name means something like by the water." },
-    { "topic": "holidays", "text": "Togo became an independent country in 1960. Every year on April 27, people celebrate with parades, music, and dancing in the streets of Lomé." },
-    { "topic": "sports", "text": "Soccer is the biggest sport in Togo. The national team is nicknamed the Sparrow Hawks, and kids kick balls on the beach in Lomé until the sun goes down." },
-    { "topic": "culture", "text": "Every July in the town of Kara, young men take part in Evala, a wrestling festival. Wrestlers from different villages grapple in the dirt while crowds cheer and drums beat." },
-    { "topic": "music", "text": "Drums are the heartbeat of music in Togo. At Ewe celebrations, drummers play fast, layered rhythms while dancers perform the agbadja, shaking their shoulders to the beat." },
-    { "topic": "science", "text": "Togo is one of the world's producers of phosphate, a rock dug from the ground and turned into fertilizer that helps crops grow on farms all over the world." },
-    { "topic": "government", "text": "Lomé is the capital of Togo. The flag has green and yellow stripes with a red square in the corner holding a single white star." },
-    { "topic": "fun", "text": "Lomé is one of the only capital cities in the world that sits directly on a border. You can walk from downtown to the edge of Ghana in just a few minutes." }
+    {
+      "topic": "geography",
+      "text": "Togo is a long, thin country in West Africa. It is only about 35 miles wide along the coast, but it stretches north for more than 300 miles, like a tall sliver of land.",
+      "levels": {
+        "starter": "Togo is long and thin! It looks like a tall strip.",
+        "early": "Togo is a long, thin country in West Africa. Its coast is only about 35 miles wide!",
+        "growing": "Togo is a long, thin country in West Africa. Along the coast, it is only about 35 miles wide. But it stretches more than 300 miles to the north!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Togo has a short, sandy coast on the Atlantic Ocean lined with palm trees. The capital city, Lomé, sits right on the beach at the border with Ghana.",
+      "levels": {
+        "starter": "Togo has sandy beaches and palm trees! Lomé sits right on the beach.",
+        "early": "Togo has a short, sandy coast with palm trees. The capital, Lomé, sits right on the beach!",
+        "growing": "Togo has a short, sandy Atlantic coast lined with palm trees. Its capital, Lomé, is right on the beach, next to the border with Ghana."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The tallest point in Togo is Mount Agou, about 3,200 feet high. Villages with coffee and cocoa farms climb its green slopes, and from the top you can see far into Ghana.",
+      "levels": {
+        "starter": "Mount Agou is the top of Togo! You can see Ghana from it.",
+        "early": "Mount Agou is the tallest point in Togo. Coffee and cocoa farms grow on its green slopes!",
+        "growing": "Mount Agou, the tallest point in Togo, is about 3,200 feet high. Villages with coffee and cocoa farms climb its green slopes. From the top, you can see far into Ghana!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Northern Togo is a land of golden grasslands and scattered trees called savanna, while the south is greener and wetter, with forests and coconut palms.",
+      "levels": {
+        "starter": "North Togo has golden grass. The south is green and wet!",
+        "early": "Northern Togo has golden grasslands called savanna. The south is greener, with forests and coconut palms!",
+        "growing": "Northern Togo is a land of golden grasslands and scattered trees, called savanna. The south is greener and wetter, with forests and coconut palms."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 9 million people live in Togo. Lomé, the capital, is the biggest city, with busy markets, beaches, and about 2 million people.",
+      "levels": {
+        "starter": "Lomé is the biggest city in Togo! It has busy markets.",
+        "early": "About 9 million people live in Togo. About 2 million of them live in Lomé, the capital!",
+        "growing": "About 9 million people live in Togo. Lomé, the capital and biggest city, has busy markets, beaches, and about 2 million people."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "French is the official language of Togo. At home, many people speak Ewe in the south or Kabye in the north, and about 40 different languages are spoken in all.",
+      "levels": {
+        "starter": "People in Togo speak French. Many speak Ewe or Kabye at home!",
+        "early": "French is the official language of Togo. At home, many people speak Ewe or Kabye!",
+        "growing": "French is the official language of Togo. At home, many people speak Ewe in the south or Kabye in the north. About 40 languages are spoken in all!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "In the Ewe language of southern Togo, the word for hello is woezo, which also means welcome. Visitors are often greeted with a smile and a woezo.",
+      "levels": {
+        "starter": "In Togo, people say woezo! It means hello and welcome.",
+        "early": "In the Ewe language, hello is woezo. It also means welcome! Visitors often get a smile and a woezo.",
+        "growing": "In the Ewe language of southern Togo, woezo means hello and also welcome. Visitors are often greeted with a smile and a woezo!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite food in Togo is fufu, made by pounding boiled yams with a big wooden stick until they turn into a soft, stretchy ball that is dipped into spicy sauce.",
+      "levels": {
+        "starter": "Fufu is made from yams. It is soft and stretchy!",
+        "early": "Fufu is a favorite food in Togo. People pound yams until they turn soft and stretchy!",
+        "growing": "A favorite food in Togo is fufu. To make it, people pound boiled yams with a big wooden stick. The yams turn into a soft, stretchy ball for dipping in spicy sauce!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Grilled fish from the ocean is a treat in Togo. People eat it with a thick corn dough called pate and a tomato and pepper sauce, often with their fingers.",
+      "levels": {
+        "starter": "Grilled fish is a treat in Togo! People often eat it with their fingers.",
+        "early": "Grilled fish is a treat in Togo. People eat it with a thick corn dough called pate!",
+        "growing": "In Togo, grilled fish from the ocean is a treat. It comes with a thick corn dough called pate and a tomato and pepper sauce. People often eat it with their fingers!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "People in Togo follow different religions. Many are Christian, some are Muslim, and many practice Vodun, a traditional faith that honors nature spirits and ancestors.",
+      "levels": {
+        "starter": "People in Togo have different faiths. Many honor nature spirits.",
+        "early": "People in Togo follow different religions. Many are Christian, some are Muslim, and many follow Vodun!",
+        "growing": "Togo has people of different religions. Many are Christian and some are Muslim. Many practice Vodun, a traditional faith that honors nature spirits and ancestors."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In northern Togo, the Batammariba people build amazing mud houses called takienta that look like tiny castles, with round towers and thatched cone roofs.",
+      "levels": {
+        "starter": "Mud houses here look like tiny castles! They have round towers.",
+        "early": "The Batammariba people build mud houses called takienta. They look like tiny castles with round towers!",
+        "growing": "The Batammariba people of northern Togo build amazing mud houses called takienta. With round towers and thatched cone roofs, they look like tiny castles!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Near the hill town of Kpalimé, waterfalls tumble down through thick forest. Hikers walk through clouds of colorful butterflies to reach the cool pools below.",
+      "levels": {
+        "starter": "Waterfalls tumble near Kpalimé! Butterflies fly all around.",
+        "early": "Near Kpalimé, waterfalls tumble through thick forest. Hikers walk through clouds of butterflies!",
+        "growing": "Near the hill town of Kpalimé, waterfalls tumble down through thick forest. Hikers pass through clouds of colorful butterflies to reach the cool pools below!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The forests around Kpalimé in Togo are famous for butterflies. Hundreds of kinds flutter through the trees, in blues, oranges, and yellows.",
+      "levels": {
+        "starter": "Lots of butterflies live near Kpalimé! They are blue, orange, and yellow.",
+        "early": "The forests near Kpalimé are famous for butterflies. Hundreds of kinds flutter through the trees!",
+        "growing": "The forests around Kpalimé in Togo are famous for butterflies. Hundreds of kinds of blue, orange, and yellow butterflies flutter through the trees!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Sea turtles crawl onto Togo's beaches at night to bury their eggs in the sand. Villagers help guard the nests until the baby turtles scurry to the sea.",
+      "levels": {
+        "starter": "Sea turtles lay eggs on the beach! Then babies run to the sea.",
+        "early": "Sea turtles bury their eggs on Togo's beaches at night. Villagers guard the nests until babies scurry to sea!",
+        "growing": "At night, sea turtles crawl onto Togo's beaches to bury their eggs in the sand. Villagers help guard the nests until the baby turtles scurry to the sea!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In the Fazao-Malfakassa National Park, forest elephants, monkeys, and antelope hide among the hills and woodlands of central Togo.",
+      "levels": {
+        "starter": "Elephants and monkeys live in Togo's hills! They hide in the woods.",
+        "early": "Forest elephants, monkeys, and antelope live in Fazao-Malfakassa National Park. They hide in the hills and woods!",
+        "growing": "Fazao-Malfakassa National Park is in central Togo. Forest elephants, monkeys, and antelope hide among its hills and woodlands!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In Lomé's big market, powerful businesswomen called the Nana Benz once sold colorful cloth. They became so successful that they drove fancy Mercedes-Benz cars, which gave them their nickname.",
+      "levels": {
+        "starter": "Some women in Lomé sold bright cloth. They drove fancy cars!",
+        "early": "The Nana Benz were women who sold cloth in Lomé. They did so well that they drove fancy cars!",
+        "growing": "In Lomé's big market, powerful businesswomen called the Nana Benz once sold colorful cloth. They did so well that they drove fancy Mercedes-Benz cars, which gave them their nickname!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "People in Togo love bright printed cloth called pagne. Women wrap it into dresses and head scarves, and the patterns often carry special meanings.",
+      "levels": {
+        "starter": "People in Togo love bright cloth! Women make dresses from it.",
+        "early": "People in Togo love bright printed cloth called pagne. Women wrap it into dresses and head scarves!",
+        "growing": "People in Togo love a bright printed cloth called pagne. Women wrap it into dresses and head scarves, and its patterns often have special meanings."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The name Togo comes from the village of Togoville on the shore of Lake Togo, a wide lagoon near the coast. In the Ewe language, the name means something like by the water.",
+      "levels": {
+        "starter": "Togo got its name from a village. The village is by a lake!",
+        "early": "Togo is named after Togoville, a village by Lake Togo. In Ewe, the name means something like by the water!",
+        "growing": "Togo gets its name from Togoville, a village on Lake Togo near the coast. In the Ewe language, the name means something like by the water."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Togo became an independent country in 1960. Every year on April 27, people celebrate with parades, music, and dancing in the streets of Lomé.",
+      "levels": {
+        "starter": "Togo has a big party each April! People dance in the streets.",
+        "early": "Togo became an independent country in 1960. Every April 27, people dance in the streets of Lomé!",
+        "growing": "Togo became an independent country in 1960. Every year on April 27, the streets of Lomé fill with parades, music, and dancing!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the biggest sport in Togo. The national team is nicknamed the Sparrow Hawks, and kids kick balls on the beach in Lomé until the sun goes down.",
+      "levels": {
+        "starter": "Soccer is the top sport in Togo! Kids play on the beach till dark.",
+        "early": "Soccer is the biggest sport in Togo. The national team is called the Sparrow Hawks!",
+        "growing": "Soccer is the biggest sport in Togo. Its national team is nicknamed the Sparrow Hawks! In Lomé, kids kick balls on the beach until the sun goes down."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every July in the town of Kara, young men take part in Evala, a wrestling festival. Wrestlers from different villages grapple in the dirt while crowds cheer and drums beat.",
+      "levels": {
+        "starter": "Kara has a wrestling party each July! Drums beat and people cheer.",
+        "early": "Every July, the town of Kara holds a wrestling festival. Crowds cheer and drums beat!",
+        "growing": "Every July, young men in Kara take part in Evala, a wrestling festival. Wrestlers from different villages grapple in the dirt as crowds cheer and drums beat!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Drums are the heartbeat of music in Togo. At Ewe celebrations, drummers play fast, layered rhythms while dancers perform the agbadja, shaking their shoulders to the beat.",
+      "levels": {
+        "starter": "Togo's music has lots of drums! Dancers shake their shoulders.",
+        "early": "Drums are the heartbeat of music in Togo. Dancers shake their shoulders to the beat!",
+        "growing": "In Togo, drums are the heartbeat of music. At Ewe celebrations, drummers play fast, layered rhythms. Dancers perform the agbadja, shaking their shoulders to the beat!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Togo is one of the world's producers of phosphate, a rock dug from the ground and turned into fertilizer that helps crops grow on farms all over the world.",
+      "levels": {
+        "starter": "Togo digs up a rock called phosphate. It helps crops grow!",
+        "early": "Togo digs up a rock called phosphate. It is made into fertilizer that helps crops grow!",
+        "growing": "Togo is one of the world's producers of phosphate, a rock dug from the ground. It is turned into fertilizer that helps crops grow on farms all over the world."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Lomé is the capital of Togo. The flag has green and yellow stripes with a red square in the corner holding a single white star.",
+      "levels": {
+        "starter": "Lomé is the capital of Togo. The flag has a white star!",
+        "early": "Lomé is the capital of Togo. Its flag has green and yellow stripes! A white star sits in a red square.",
+        "growing": "Lomé is the capital of Togo. Its flag has green and yellow stripes. In the corner, a red square holds a single white star!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Lomé is one of the only capital cities in the world that sits directly on a border. You can walk from downtown to the edge of Ghana in just a few minutes.",
+      "levels": {
+        "starter": "Lomé sits right next to Ghana! You can walk there fast.",
+        "early": "Lomé is one of few capitals right on a border. You can walk to the edge of Ghana in minutes!",
+        "growing": "Lomé is one of the world's only capital cities that sits right on a border. From downtown, you can walk to the edge of Ghana in just a few minutes!"
+      }
+    }
   ]
 }

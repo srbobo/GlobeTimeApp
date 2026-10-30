@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-asia",
   "facts": [
-    { "topic": "geography", "text": "Georgia is a country tucked between the Black Sea and the towering Caucasus Mountains, right where Europe and Asia meet." },
-    { "topic": "geography", "text": "Georgia shares its name with an American state, but this Georgia is on the other side of the world, and its people call it Sakartvelo." },
-    { "topic": "geography", "text": "The highest peak in Georgia, Mount Shkhara, is more than 17,000 feet tall, higher than any mountain in the lower 48 United States." },
-    { "topic": "geography", "text": "One of the deepest caves ever explored is in Georgia. It plunges more than 7,000 feet into the earth, deeper than five Empire State Buildings stacked up." },
-    { "topic": "landmarks", "text": "In the mountain village of Ushguli, families still live beside tall stone towers built hundreds of years ago, about 7,000 feet above the sea." },
-    { "topic": "landmarks", "text": "Vardzia is a monastery carved into the side of a cliff, with hundreds of rooms connected by tunnels and stairs cut from the rock." },
-    { "topic": "landmarks", "text": "The Gergeti Trinity Church sits alone on a high green hill with a giant snowy mountain, Kazbek, rising behind it." },
-    { "topic": "landmarks", "text": "The capital, Tbilisi, has an old town full of wooden balconies, a glass bridge shaped like a wave, and a crooked clock tower that leans like it is tired." },
-    { "topic": "food", "text": "Khachapuri is a warm Georgian cheese bread, and one kind is shaped like a boat with an egg cracked into the melted cheese in the middle." },
-    { "topic": "food", "text": "Khinkali are big dumplings with a twisted knob on top. You hold the knob, slurp the soup inside, eat the dumpling, and leave the knob on your plate." },
-    { "topic": "food", "text": "Churchkhela is a chewy Georgian candy made by dipping a string of walnuts in thick grape juice until it looks like a lumpy candle." },
-    { "topic": "food", "text": "People in Georgia have grown grapes for about 8,000 years, and they still store the juice in huge clay pots buried in the ground." },
-    { "topic": "language", "text": "Georgian has its own alphabet with 33 curly letters that look like no other writing in the world." },
-    { "topic": "language", "text": "In the Georgian language, the word for mother is deda, and the word for father is mama, which sounds backward to English speakers!" },
-    { "topic": "culture", "text": "A Georgian feast is called a supra, and one person, the tamada, gives toast after toast to friendship, family, and guests all evening long." },
-    { "topic": "culture", "text": "Georgians say that a guest is a gift from God, and families will offer visitors food and a place to stay even if they just met." },
-    { "topic": "culture", "text": "In traditional Georgian dance, men leap and spin on the very tips of their toes, without special shoes, while women glide as if floating." },
-    { "topic": "religion", "text": "Most Georgians are Orthodox Christians, and Georgia became a Christian country about 1,700 years ago, one of the first in the world." },
-    { "topic": "population", "text": "About 3.7 million people live in Georgia, and about a third of them live in or near the capital city, Tbilisi." },
-    { "topic": "history", "text": "In the Greek legend of Jason and the Argonauts, the heroes sailed to a land called Colchis to find the Golden Fleece, and Colchis was in western Georgia." },
-    { "topic": "history", "text": "Scientists found bones of early humans in Georgia that are about 1.8 million years old, the oldest ever found outside of Africa." },
-    { "topic": "animals", "text": "The Caucasian tur, a sturdy wild goat with thick curved horns, climbs steep cliffs in Georgia's mountains where few other animals can go." },
-    { "topic": "music", "text": "Georgians sing in rich harmonies with three different voices at once, and one of their songs was sent into space on the Voyager spacecraft." },
-    { "topic": "science", "text": "The name Tbilisi means warm place, because the city grew up around natural hot springs that still bubble up from underground." },
-    { "topic": "holidays", "text": "For New Year, many Georgian families decorate a chichilaki, a small white tree made from a hazelnut branch shaved into soft, fluffy curls." }
+    {
+      "topic": "geography",
+      "text": "Georgia is a country tucked between the Black Sea and the towering Caucasus Mountains, right where Europe and Asia meet.",
+      "levels": {
+        "starter": "Georgia sits where Europe and Asia meet! It is by the Black Sea.",
+        "early": "Georgia sits between the Black Sea and tall mountains. It is right where Europe and Asia meet!",
+        "growing": "Georgia is tucked between the Black Sea and the towering Caucasus Mountains. It sits right where Europe and Asia meet."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Georgia shares its name with an American state, but this Georgia is on the other side of the world, and its people call it Sakartvelo.",
+      "levels": {
+        "starter": "This Georgia is not in America! People there call it Sakartvelo.",
+        "early": "This Georgia is not the American state. It is far away! Its people call it Sakartvelo.",
+        "growing": "Georgia shares its name with an American state. But this Georgia is on the other side of the world! Its people call it Sakartvelo."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The highest peak in Georgia, Mount Shkhara, is more than 17,000 feet tall, higher than any mountain in the lower 48 United States.",
+      "levels": {
+        "starter": "Mount Shkhara is very tall! It is the tallest in Georgia.",
+        "early": "Mount Shkhara is the highest peak in Georgia. It is more than 17,000 feet tall!",
+        "growing": "Mount Shkhara, the highest peak in Georgia, is more than 17,000 feet tall. No mountain in the lower 48 United States is that high!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "One of the deepest caves ever explored is in Georgia. It plunges more than 7,000 feet into the earth, deeper than five Empire State Buildings stacked up.",
+      "levels": {
+        "starter": "Georgia has one of the deepest caves! It goes way, way down.",
+        "early": "One of the deepest caves ever explored is in Georgia. It goes down more than 7,000 feet!",
+        "growing": "Georgia has one of the deepest caves ever explored. It plunges over 7,000 feet down, deeper than five Empire State Buildings stacked up!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the mountain village of Ushguli, families still live beside tall stone towers built hundreds of years ago, about 7,000 feet above the sea.",
+      "levels": {
+        "starter": "Ushguli has tall old stone towers. Families live right by them!",
+        "early": "In Ushguli, families live beside tall stone towers. The towers are hundreds of years old!",
+        "growing": "High in the mountains, about 7,000 feet above the sea, is the village of Ushguli. Families there still live beside stone towers built hundreds of years ago!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Vardzia is a monastery carved into the side of a cliff, with hundreds of rooms connected by tunnels and stairs cut from the rock.",
+      "levels": {
+        "starter": "Vardzia is cut into a cliff! It has lots of rooms.",
+        "early": "Vardzia is a monastery carved into a cliff. It has hundreds of rooms linked by tunnels!",
+        "growing": "Vardzia is a monastery carved into the side of a cliff. It has hundreds of rooms, joined by tunnels and stairs cut from the rock!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Gergeti Trinity Church sits alone on a high green hill with a giant snowy mountain, Kazbek, rising behind it.",
+      "levels": {
+        "starter": "A church sits alone on a hill. A snowy mountain rises behind it!",
+        "early": "Gergeti Trinity Church sits alone on a green hill. Snowy Mount Kazbek rises behind it!",
+        "growing": "The Gergeti Trinity Church stands all alone on a high green hill. Behind it rises Kazbek, a giant snowy mountain!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The capital, Tbilisi, has an old town full of wooden balconies, a glass bridge shaped like a wave, and a crooked clock tower that leans like it is tired.",
+      "levels": {
+        "starter": "Tbilisi has a clock tower that leans! It looks tired.",
+        "early": "Tbilisi has a glass bridge shaped like a wave. Its crooked clock tower leans like it is tired!",
+        "growing": "The capital, Tbilisi, has an old town full of wooden balconies. There is a glass bridge shaped like a wave. A crooked clock tower leans as if it is tired!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Khachapuri is a warm Georgian cheese bread, and one kind is shaped like a boat with an egg cracked into the melted cheese in the middle.",
+      "levels": {
+        "starter": "Khachapuri is warm cheese bread. One kind looks like a boat!",
+        "early": "Khachapuri is a warm cheese bread from Georgia. One boat-shaped kind has an egg in the middle!",
+        "growing": "Khachapuri is a warm Georgian cheese bread. One kind is shaped like a boat. An egg is cracked into the melted cheese in its middle!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Khinkali are big dumplings with a twisted knob on top. You hold the knob, slurp the soup inside, eat the dumpling, and leave the knob on your plate.",
+      "levels": {
+        "starter": "Khinkali are big dumplings. You hold them by the knob. Slurp the soup inside!",
+        "early": "Khinkali are big dumplings with a knob on top. Hold the knob and slurp the soup inside! Then leave the knob!",
+        "growing": "Khinkali are big dumplings with a twisted knob on top. You hold the knob and slurp the soup inside. Then you eat the dumpling and leave the knob on your plate!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Churchkhela is a chewy Georgian candy made by dipping a string of walnuts in thick grape juice until it looks like a lumpy candle.",
+      "levels": {
+        "starter": "Churchkhela is a chewy candy. It looks like a lumpy candle!",
+        "early": "Churchkhela is a chewy candy from Georgia. It is walnuts on a string, dipped in grape juice!",
+        "growing": "Churchkhela is a chewy Georgian candy. To make it, people dip a string of walnuts in thick grape juice. It ends up looking like a lumpy candle!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "People in Georgia have grown grapes for about 8,000 years, and they still store the juice in huge clay pots buried in the ground.",
+      "levels": {
+        "starter": "For ages, Georgia has grown grapes! The juice goes in pots underground.",
+        "early": "People in Georgia have grown grapes for about 8,000 years! They store the juice in huge buried clay pots.",
+        "growing": "People in Georgia have been growing grapes for about 8,000 years. They still store the juice in huge clay pots that are buried in the ground!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Georgian has its own alphabet with 33 curly letters that look like no other writing in the world.",
+      "levels": {
+        "starter": "Georgian has its own curly letters! They look like no other writing.",
+        "early": "Georgian has its own alphabet. Its 33 curly letters look like no other writing!",
+        "growing": "The Georgian language has its own alphabet with 33 curly letters. They look like no other writing in the world!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "In the Georgian language, the word for mother is deda, and the word for father is mama, which sounds backward to English speakers!",
+      "levels": {
+        "starter": "In Georgian, mama means dad! And deda means mom!",
+        "early": "In Georgian, the word for mother is deda. The word for father is mama! That sounds backward to English speakers.",
+        "growing": "In the Georgian language, mother is deda and father is mama. To English speakers, that sounds backward!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "A Georgian feast is called a supra, and one person, the tamada, gives toast after toast to friendship, family, and guests all evening long.",
+      "levels": {
+        "starter": "A Georgian feast is called a supra. One person makes lots of toasts!",
+        "early": "A Georgian feast is called a supra. One person, the tamada, gives toast after toast!",
+        "growing": "In Georgia, a feast is called a supra. One person, the tamada, gives toast after toast all evening long. The toasts are to friendship, family, and guests!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Georgians say that a guest is a gift from God, and families will offer visitors food and a place to stay even if they just met.",
+      "levels": {
+        "starter": "Georgians say guests are a gift! Families feed them and let them stay.",
+        "early": "Georgians say a guest is a gift from God. Families offer visitors food and a place to stay!",
+        "growing": "In Georgia, people say a guest is a gift from God. Even someone they just met may be offered food and a place to stay!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In traditional Georgian dance, men leap and spin on the very tips of their toes, without special shoes, while women glide as if floating.",
+      "levels": {
+        "starter": "Men in Georgia dance on their toes! Women look like they float.",
+        "early": "In Georgian dance, men leap and spin on their toes! Women glide like they are floating.",
+        "growing": "In traditional Georgian dance, men leap and spin on the very tips of their toes. They do it without special shoes, while the women glide as if floating!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most Georgians are Orthodox Christians, and Georgia became a Christian country about 1,700 years ago, one of the first in the world.",
+      "levels": {
+        "starter": "Most Georgians are Christian. Georgia became Christian long, long ago!",
+        "early": "Most Georgians are Orthodox Christians. Georgia was one of the world's first Christian countries!",
+        "growing": "Most Georgians are Orthodox Christians. About 1,700 years ago, Georgia became one of the first Christian countries in the world."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 3.7 million people live in Georgia, and about a third of them live in or near the capital city, Tbilisi.",
+      "levels": {
+        "starter": "Lots of people live in Georgia. Many live near Tbilisi!",
+        "early": "About 3.7 million people live in Georgia. About a third live in or near Tbilisi!",
+        "growing": "Georgia is home to about 3.7 million people. About one out of every three lives in or near the capital city, Tbilisi."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In the Greek legend of Jason and the Argonauts, the heroes sailed to a land called Colchis to find the Golden Fleece, and Colchis was in western Georgia.",
+      "levels": {
+        "starter": "A Greek tale has a Golden Fleece. Heroes sail to Georgia to find it!",
+        "early": "In a Greek legend, heroes sail to Colchis. They want the Golden Fleece! Colchis was in western Georgia.",
+        "growing": "In a Greek legend, Jason and the Argonauts sailed to a land called Colchis. They were searching for the Golden Fleece. Colchis was in western Georgia!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Scientists found bones of early humans in Georgia that are about 1.8 million years old, the oldest ever found outside of Africa.",
+      "levels": {
+        "starter": "Very old bones were found in Georgia! They are from early people.",
+        "early": "Scientists found very old bones of early humans in Georgia. They are about 1.8 million years old!",
+        "growing": "In Georgia, scientists found bones of early humans about 1.8 million years old. They are the oldest ever found outside of Africa!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Caucasian tur, a sturdy wild goat with thick curved horns, climbs steep cliffs in Georgia's mountains where few other animals can go.",
+      "levels": {
+        "starter": "Wild goats climb steep cliffs in Georgia! Few other animals can go there.",
+        "early": "The Caucasian tur is a wild goat with curved horns. It climbs cliffs where few animals can go!",
+        "growing": "The Caucasian tur is a sturdy wild goat with thick, curved horns. It climbs steep cliffs in Georgia's mountains, where few other animals can go!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Georgians sing in rich harmonies with three different voices at once, and one of their songs was sent into space on the Voyager spacecraft.",
+      "levels": {
+        "starter": "Georgians sing with three voices at once! One song went to space.",
+        "early": "Georgians sing songs with three different voices at once. One of their songs was sent into space!",
+        "growing": "Georgians sing in rich harmonies, with three different voices at the same time. One of their songs even flew into space on the Voyager spacecraft!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The name Tbilisi means warm place, because the city grew up around natural hot springs that still bubble up from underground.",
+      "levels": {
+        "starter": "Tbilisi means warm place! Hot springs bubble up there.",
+        "early": "The name Tbilisi means warm place. The city grew up around hot springs that still bubble!",
+        "growing": "Tbilisi's name means warm place. The city grew up around natural hot springs, which still bubble up from underground!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "For New Year, many Georgian families decorate a chichilaki, a small white tree made from a hazelnut branch shaved into soft, fluffy curls.",
+      "levels": {
+        "starter": "A chichilaki is a fluffy white tree. It is for New Year!",
+        "early": "For New Year, many Georgian families decorate a chichilaki. It is a small white tree with fluffy curls!",
+        "growing": "For New Year, many Georgian families decorate a chichilaki. This small white tree is made from a hazelnut branch shaved into soft, fluffy curls!"
+      }
+    }
   ]
 }

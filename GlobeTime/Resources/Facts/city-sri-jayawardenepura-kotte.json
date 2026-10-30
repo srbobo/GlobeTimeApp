@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-lka",
   "facts": [
-    { "topic": "government", "text": "Sri Jayawardenepura Kotte is the official capital of Sri Lanka, and the country's lawmakers meet in a parliament building that sits on its own little island in the middle of a lake." },
-    { "topic": "geography", "text": "Kotte lies just a few miles east of Colombo, Sri Lanka's biggest city, so the two places have grown together and feel like one giant neighborhood." },
-    { "topic": "geography", "text": "The city is built on low, wet land full of marshes, canals and a lake called Diyawanna, so water is never far away." },
-    { "topic": "landmarks", "text": "The parliament building in Kotte was designed by a famous Sri Lankan architect named Geoffrey Bawa, and its roofs look like a stack of wide copper hats floating above the water." },
-    { "topic": "landmarks", "text": "In the oldest part of Kotte, you can still see pieces of thick stone walls from a fort that protected the city hundreds of years ago." },
-    { "topic": "landmarks", "text": "The Kotte Raja Maha Vihara is an ancient Buddhist temple in the city, with a white dome-shaped stupa and colorful wall paintings that tell stories from long ago." },
-    { "topic": "history", "text": "About 600 years ago, Kotte was the capital of a powerful kingdom, and its fort was surrounded by swamps and water that worked like a giant natural moat." },
-    { "topic": "history", "text": "A king named Parakramabahu the Sixth ruled from Kotte in the 1400s, and he was the last king to rule the whole island of Sri Lanka as one kingdom." },
-    { "topic": "language", "text": "The word Kotte means fort in Sinhala, and the long name Sri Jayawardenepura means something like the glorious city of growing victory." },
-    { "topic": "language", "text": "People in Kotte speak Sinhala and Tamil, and Sinhala letters are round and curly, so a page of writing looks a little like rows of tiny bubbles." },
-    { "topic": "population", "text": "About 100,000 people live in Kotte itself, but it is part of the huge Colombo area, where millions of people live and work." },
-    { "topic": "religion", "text": "Most people in Kotte are Buddhist, and on full moon nights, called Poya days, families visit temples dressed in white and bring flowers and small oil lamps." },
-    { "topic": "food", "text": "A favorite breakfast in Kotte is hoppers, bowl-shaped pancakes made from rice flour and coconut milk, with crispy edges and a soft middle, sometimes with an egg inside." },
-    { "topic": "food", "text": "Rice and curry is the everyday meal in Kotte, with a plate of rice surrounded by small helpings of vegetable, lentil, fish or chicken curries and spicy coconut sambol." },
-    { "topic": "food", "text": "At night, cooks in Kotte make kottu roti by chopping flatbread with vegetables and eggs on a hot griddle, and the clang-clang of their metal blades is the sound of dinnertime." },
-    { "topic": "culture", "text": "Street vendors in Kotte sell king coconuts, bright orange coconuts whose sweet water you sip straight from the shell with a straw on a hot afternoon." },
-    { "topic": "fun", "text": "Many families in Kotte get around in tuk-tuks, little three-wheeled taxis that zip through traffic and are often painted in bright colors." },
-    { "topic": "animals", "text": "Big water monitor lizards, some longer than a grown-up is tall, swim in Kotte's canals and lake and sun themselves on the grassy banks." },
-    { "topic": "animals", "text": "At sunset in Kotte, flocks of large fruit bats called flying foxes leave the trees and flap across the sky looking for ripe fruit to eat." },
-    { "topic": "sports", "text": "Cricket is the favorite sport in Kotte, and children play it in yards and lanes using whatever they can find for a bat and wickets." },
-    { "topic": "holidays", "text": "During Vesak in May, Kotte glows with paper lanterns and lit-up displays, and people set up stalls that give away free food and drinks to anyone passing by." },
-    { "topic": "music", "text": "Baila is a bouncy, happy style of music loved in Kotte and all over Sri Lanka, and it goes back to songs brought by Portuguese sailors hundreds of years ago." },
-    { "topic": "people", "text": "Geoffrey Bawa, the architect who designed Kotte's parliament, is one of the most famous architects in Asia, known for buildings that let in the breeze and blend into gardens and water." },
-    { "topic": "science", "text": "Diyawanna Lake and the marshes around Kotte act like a giant sponge, soaking up heavy monsoon rains and helping to keep nearby streets from flooding." },
-    { "topic": "fun", "text": "The full name Sri Jayawardenepura Kotte is one of the longest capital city names in the world, so most people simply call it Kotte." }
+    {
+      "topic": "government",
+      "text": "Sri Jayawardenepura Kotte is the official capital of Sri Lanka, and the country's lawmakers meet in a parliament building that sits on its own little island in the middle of a lake.",
+      "levels": {
+        "starter": "Kotte is Sri Lanka's official capital. Lawmakers meet on a lake island!",
+        "early": "Kotte is the official capital of Sri Lanka. Its lawmakers meet on a little island in a lake!",
+        "growing": "Sri Jayawardenepura Kotte is the official capital of Sri Lanka. Lawmakers meet in a parliament building there. It sits on its own little island in the middle of a lake!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Kotte lies just a few miles east of Colombo, Sri Lanka's biggest city, so the two places have grown together and feel like one giant neighborhood.",
+      "levels": {
+        "starter": "Kotte is next to Colombo. They feel like one big town!",
+        "early": "Kotte is near Colombo, Sri Lanka's biggest city. The two have grown together!",
+        "growing": "Kotte lies just a few miles east of Colombo, Sri Lanka's biggest city. The two places have grown together and feel like one giant neighborhood!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The city is built on low, wet land full of marshes, canals and a lake called Diyawanna, so water is never far away.",
+      "levels": {
+        "starter": "Kotte is on low, wet land. Water is always close!",
+        "early": "Kotte is on low, wet land with marshes and canals. Water is never far away!",
+        "growing": "Kotte is built on low, wet land full of marshes and canals. It also has a lake called Diyawanna, so water is never far away!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The parliament building in Kotte was designed by a famous Sri Lankan architect named Geoffrey Bawa, and its roofs look like a stack of wide copper hats floating above the water.",
+      "levels": {
+        "starter": "The parliament roofs look like copper hats! They seem to float on the water.",
+        "early": "Geoffrey Bawa designed the parliament building in Kotte. Its roofs look like a stack of copper hats!",
+        "growing": "A famous Sri Lankan architect named Geoffrey Bawa designed the parliament building in Kotte. Its roofs look like a stack of wide copper hats floating above the water!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the oldest part of Kotte, you can still see pieces of thick stone walls from a fort that protected the city hundreds of years ago.",
+      "levels": {
+        "starter": "Kotte has old stone walls. They are from a fort!",
+        "early": "In old Kotte, you can still see thick stone walls. They are from a fort long ago!",
+        "growing": "In the oldest part of Kotte, you can still see pieces of thick stone walls. They are from a fort that protected the city hundreds of years ago."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Kotte Raja Maha Vihara is an ancient Buddhist temple in the city, with a white dome-shaped stupa and colorful wall paintings that tell stories from long ago.",
+      "levels": {
+        "starter": "Kotte has a very old temple. Its wall paintings tell stories!",
+        "early": "The Kotte Raja Maha Vihara is an old Buddhist temple. It has a white dome and colorful paintings!",
+        "growing": "The Kotte Raja Maha Vihara is an ancient Buddhist temple. It has a white dome-shaped stupa. Colorful wall paintings there tell stories from long ago!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "About 600 years ago, Kotte was the capital of a powerful kingdom, and its fort was surrounded by swamps and water that worked like a giant natural moat.",
+      "levels": {
+        "starter": "Long ago, Kotte had a fort. Swamps and water kept it safe!",
+        "early": "About 600 years ago, Kotte was a kingdom's capital! Water and swamps around its fort worked like a moat.",
+        "growing": "About 600 years ago, Kotte was the capital of a powerful kingdom. Swamps and water all around its fort worked like a giant natural moat!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "A king named Parakramabahu the Sixth ruled from Kotte in the 1400s, and he was the last king to rule the whole island of Sri Lanka as one kingdom.",
+      "levels": {
+        "starter": "Kotte's king ruled the whole island! He was the last to do so.",
+        "early": "King Parakramabahu the Sixth ruled from Kotte in the 1400s. He was the last king to rule the whole island!",
+        "growing": "In the 1400s, a king named Parakramabahu the Sixth ruled from Kotte. He was the last king to rule all of Sri Lanka as one kingdom."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The word Kotte means fort in Sinhala, and the long name Sri Jayawardenepura means something like the glorious city of growing victory.",
+      "levels": {
+        "starter": "Kotte means fort! Its long name is about victory.",
+        "early": "Kotte means fort in Sinhala. Its long name means something like city of victory!",
+        "growing": "In Sinhala, the word Kotte means fort. The long name Sri Jayawardenepura means something like the glorious city of growing victory!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Kotte speak Sinhala and Tamil, and Sinhala letters are round and curly, so a page of writing looks a little like rows of tiny bubbles.",
+      "levels": {
+        "starter": "Sinhala letters are round and curly. They look like bubbles!",
+        "early": "People in Kotte speak Sinhala and Tamil. Sinhala letters are round and curly, like tiny bubbles!",
+        "growing": "People in Kotte speak Sinhala and Tamil. Sinhala letters are round and curly. A page of writing looks a little like rows of tiny bubbles!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 100,000 people live in Kotte itself, but it is part of the huge Colombo area, where millions of people live and work.",
+      "levels": {
+        "starter": "Kotte is part of the Colombo area. It is huge!",
+        "early": "About 100,000 people live in Kotte. It is part of the huge Colombo area. Millions of people live there!",
+        "growing": "About 100,000 people live in Kotte itself. Kotte is part of the huge Colombo area, where millions of people live and work."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Kotte are Buddhist, and on full moon nights, called Poya days, families visit temples dressed in white and bring flowers and small oil lamps.",
+      "levels": {
+        "starter": "On full moon nights, families visit temples. They wear white!",
+        "early": "Most people in Kotte are Buddhist. On full moon nights, families visit temples dressed in white!",
+        "growing": "Most people in Kotte are Buddhist. On full moon nights, called Poya days, families visit temples dressed in white. They bring flowers and small oil lamps!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite breakfast in Kotte is hoppers, bowl-shaped pancakes made from rice flour and coconut milk, with crispy edges and a soft middle, sometimes with an egg inside.",
+      "levels": {
+        "starter": "Hoppers are pancakes shaped like bowls! Some have an egg inside.",
+        "early": "Kotte loves hoppers for breakfast. They are bowl-shaped pancakes with crispy edges!",
+        "growing": "Hoppers are a favorite breakfast in Kotte. They are bowl-shaped pancakes made from rice flour and coconut milk. They have crispy edges, a soft middle, and sometimes an egg inside!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Rice and curry is the everyday meal in Kotte, with a plate of rice surrounded by small helpings of vegetable, lentil, fish or chicken curries and spicy coconut sambol.",
+      "levels": {
+        "starter": "Rice and curry is the everyday meal! Small curries go around the rice.",
+        "early": "Rice and curry is the everyday meal in Kotte. Small helpings of curry go around the rice!",
+        "growing": "Rice and curry is the everyday meal in Kotte. A plate of rice comes with small helpings of vegetable, lentil, fish, or chicken curries. Spicy coconut sambol goes with it too!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "At night, cooks in Kotte make kottu roti by chopping flatbread with vegetables and eggs on a hot griddle, and the clang-clang of their metal blades is the sound of dinnertime.",
+      "levels": {
+        "starter": "Cooks chop bread on a hot grill. Clang, clang! It is dinner time.",
+        "early": "At night, cooks in Kotte make kottu roti. They chop flatbread, vegetables, and eggs on a hot griddle. Clang, clang!",
+        "growing": "At night, cooks in Kotte make kottu roti. They chop flatbread with vegetables and eggs on a hot griddle. The clang-clang of their metal blades means dinnertime!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Street vendors in Kotte sell king coconuts, bright orange coconuts whose sweet water you sip straight from the shell with a straw on a hot afternoon.",
+      "levels": {
+        "starter": "King coconuts are bright orange! You sip them with a straw.",
+        "early": "Street sellers in Kotte sell king coconuts. They are bright orange, with sweet water inside!",
+        "growing": "Street vendors in Kotte sell king coconuts, which are bright orange. On a hot afternoon, you sip the sweet water from the shell with a straw!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Many families in Kotte get around in tuk-tuks, little three-wheeled taxis that zip through traffic and are often painted in bright colors.",
+      "levels": {
+        "starter": "Tuk-tuks have three wheels! They zip through traffic.",
+        "early": "Many families in Kotte ride in tuk-tuks. These little taxis have three wheels and zip through traffic!",
+        "growing": "Many families in Kotte get around in tuk-tuks, little three-wheeled taxis. They zip through traffic and are often painted in bright colors!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Big water monitor lizards, some longer than a grown-up is tall, swim in Kotte's canals and lake and sun themselves on the grassy banks.",
+      "levels": {
+        "starter": "Big lizards swim in Kotte's lake! Some are longer than a grown-up.",
+        "early": "Big water monitor lizards swim in Kotte's canals. Some are longer than a grown-up is tall!",
+        "growing": "Big water monitor lizards swim in Kotte's canals and lake. Some are longer than a grown-up is tall! They sun themselves on the grassy banks."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "At sunset in Kotte, flocks of large fruit bats called flying foxes leave the trees and flap across the sky looking for ripe fruit to eat.",
+      "levels": {
+        "starter": "At sunset, big bats fly out! They look for fruit.",
+        "early": "At sunset, flying foxes flap across the sky! These big fruit bats look for ripe fruit.",
+        "growing": "At sunset in Kotte, flocks of large fruit bats called flying foxes leave the trees. They flap across the sky looking for ripe fruit to eat!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Cricket is the favorite sport in Kotte, and children play it in yards and lanes using whatever they can find for a bat and wickets.",
+      "levels": {
+        "starter": "Kids in Kotte love cricket! They play in yards and lanes.",
+        "early": "Cricket is the favorite sport in Kotte. Kids play it in yards and lanes!",
+        "growing": "Cricket is the favorite sport in Kotte. Children play it in yards and lanes. They use whatever they find for a bat and wickets!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "During Vesak in May, Kotte glows with paper lanterns and lit-up displays, and people set up stalls that give away free food and drinks to anyone passing by.",
+      "levels": {
+        "starter": "At Vesak, Kotte glows with lanterns! People give out free food.",
+        "early": "During Vesak in May, Kotte glows with paper lanterns. Stalls give free food and drinks to everyone!",
+        "growing": "During Vesak in May, Kotte glows with paper lanterns and lit-up displays. People set up stalls that give away free food and drinks to anyone passing by!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Baila is a bouncy, happy style of music loved in Kotte and all over Sri Lanka, and it goes back to songs brought by Portuguese sailors hundreds of years ago.",
+      "levels": {
+        "starter": "Baila is happy, bouncy music! It began with sailors long ago.",
+        "early": "Baila is bouncy, happy music loved all over Sri Lanka. It goes back to songs from Portuguese sailors!",
+        "growing": "Baila is a bouncy, happy style of music loved all over Sri Lanka, including Kotte. It goes back to songs brought by Portuguese sailors hundreds of years ago!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Geoffrey Bawa, the architect who designed Kotte's parliament, is one of the most famous architects in Asia, known for buildings that let in the breeze and blend into gardens and water.",
+      "levels": {
+        "starter": "Geoffrey Bawa planned buildings. They let in the breeze!",
+        "early": "Geoffrey Bawa designed Kotte's parliament. He is one of Asia's most famous architects!",
+        "growing": "Kotte's parliament was designed by Geoffrey Bawa, one of Asia's most famous architects. His buildings let in the breeze and blend into gardens and water!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Diyawanna Lake and the marshes around Kotte act like a giant sponge, soaking up heavy monsoon rains and helping to keep nearby streets from flooding.",
+      "levels": {
+        "starter": "The lake is like a big sponge! It soaks up lots of rain.",
+        "early": "Diyawanna Lake and the marshes act like a giant sponge. They soak up heavy rain and help stop floods!",
+        "growing": "Diyawanna Lake and the marshes around Kotte act like a giant sponge. They soak up heavy monsoon rains and help keep nearby streets from flooding!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The full name Sri Jayawardenepura Kotte is one of the longest capital city names in the world, so most people simply call it Kotte.",
+      "levels": {
+        "starter": "This city has a very long name! Most people say Kotte.",
+        "early": "It has one of the world's longest capital city names! Most people just call it Kotte.",
+        "growing": "Sri Jayawardenepura Kotte is one of the longest capital city names in the world. So most people simply call it Kotte!"
+      }
+    }
   ]
 }

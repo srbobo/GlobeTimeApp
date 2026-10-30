@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-tcd",
   "facts": [
-    { "topic": "geography", "text": "N'Djamena is the capital of Chad, and it sits right on the banks of the Chari River, close to the spot where the Logone River flows into it." },
-    { "topic": "geography", "text": "If you stand on the riverbank in N'Djamena and look across the water, you are looking at a different country. The town of Kousseri in Cameroon is right on the other side!" },
-    { "topic": "fun", "text": "A bridge over the river links N'Djamena to Cameroon, so people can walk or ride from one country to another in just a few minutes." },
-    { "topic": "population", "text": "More than a million people live in N'Djamena, which makes it by far the biggest city in Chad." },
-    { "topic": "language", "text": "People in N'Djamena speak French and Arabic, the two official languages of Chad, and many families also speak one of the country's many local languages at home." },
-    { "topic": "religion", "text": "Most people in N'Djamena are Muslim, and the call to prayer rings out from the city's big Grand Mosque. There is also a large Catholic cathedral for the city's Christians." },
-    { "topic": "food", "text": "A favorite meal in N'Djamena is grilled capitaine, a huge river fish caught in the Chari, served with a soft ball of millet porridge called boule for dipping in sauce." },
-    { "topic": "food", "text": "On hot days, people in N'Djamena cool off with karkanji, a bright red, sweet drink made from hibiscus flowers." },
-    { "topic": "landmarks", "text": "The Chad National Museum in N'Djamena shows off treasures from the country's past, including the story of Toumai, a very old fossil skull that scientists found in the desert of Chad." },
-    { "topic": "landmarks", "text": "The Grand Marche is N'Djamena's enormous central market, where you can find spices, colorful cloth, sandals, radios, and almost anything else you can imagine." },
-    { "topic": "history", "text": "N'Djamena was started more than a hundred years ago as a small French fort called Fort-Lamy. The city was given its new name, N'Djamena, in 1973." },
-    { "topic": "history", "text": "Long ago, when airplanes first began flying across Africa, pilots stopped at N'Djamena's airfield to rest and refuel before continuing their long journeys." },
-    { "topic": "culture", "text": "The name N'Djamena comes from the name of a nearby village, and it means a place where you can rest." },
-    { "topic": "culture", "text": "Chad has more than one hundred different peoples, each with its own traditions, and many of them live side by side in N'Djamena, sharing foods, music, and festivals." },
-    { "topic": "animals", "text": "Hippos live in the Chari River near N'Djamena. They spend the hot days cooling off in the water and come out at night to munch on grass." },
-    { "topic": "animals", "text": "Camels, goats, and donkeys walk along the streets of N'Djamena, carrying loads and sharing the roads with cars and motorbikes." },
-    { "topic": "science", "text": "N'Djamena is one of the hottest capital cities in the world. In the hottest months, afternoon temperatures often climb past 100 degrees Fahrenheit (38 degrees Celsius)." },
-    { "topic": "science", "text": "During the dry season, a dusty wind called the harmattan blows in from the Sahara Desert, and the sky over N'Djamena can turn hazy and orange." },
-    { "topic": "geography", "text": "The rains come to N'Djamena in summer. The Chari River rises high, and the dry, dusty land around the city turns green for a few months." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in N'Djamena, and kids play it on sandy lots all over the city. Chad's national team plays its big games in a stadium right in the capital." },
-    { "topic": "government", "text": "N'Djamena is where Chad's leaders meet. The president's palace and the National Assembly building are both in the city." },
-    { "topic": "music", "text": "Music in N'Djamena mixes many traditions. You might hear drums, the wooden xylophone called a balafon from the south, and long metal trumpets from the north." },
-    { "topic": "holidays", "text": "Every year on August 11, Chad celebrates its Independence Day, and N'Djamena fills with parades, flags, and music." },
-    { "topic": "fun", "text": "Motorcycle taxis called clandos zip all around N'Djamena. Hop on the back and the driver will whisk you across town!" },
-    { "topic": "people", "text": "Fishermen in N'Djamena paddle long wooden canoes called pirogues on the Chari River, casting their nets just as their grandparents did." }
+    {
+      "topic": "geography",
+      "text": "N'Djamena is the capital of Chad, and it sits right on the banks of the Chari River, close to the spot where the Logone River flows into it.",
+      "levels": {
+        "starter": "N'Djamena is the capital of Chad. It sits by a river!",
+        "early": "N'Djamena is the capital of Chad. It sits on the banks of the Chari River. The Logone River flows in nearby!",
+        "growing": "N'Djamena is the capital of Chad. It sits on the banks of the Chari River. Close by, the Logone River flows into the Chari."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "If you stand on the riverbank in N'Djamena and look across the water, you are looking at a different country. The town of Kousseri in Cameroon is right on the other side!",
+      "levels": {
+        "starter": "Look across the river from N'Djamena. You see another country!",
+        "early": "Look across the river from N'Djamena. You are looking at a different country! The town there is Kousseri, in Cameroon.",
+        "growing": "Stand on the riverbank in N'Djamena and look across the water. You are looking at a different country! Kousseri, a town in Cameroon, is right on the other side."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "A bridge over the river links N'Djamena to Cameroon, so people can walk or ride from one country to another in just a few minutes.",
+      "levels": {
+        "starter": "A bridge goes from N'Djamena to Cameroon. You can walk across!",
+        "early": "A bridge links N'Djamena to Cameroon. People walk or ride across in just a few minutes!",
+        "growing": "A bridge over the river links N'Djamena to Cameroon. People can walk or ride from one country to another in just a few minutes!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than a million people live in N'Djamena, which makes it by far the biggest city in Chad.",
+      "levels": {
+        "starter": "N'Djamena is the biggest city in Chad! Lots of people live there.",
+        "early": "More than a million people live in N'Djamena. It is by far the biggest city in Chad!",
+        "growing": "More than a million people live in N'Djamena. That makes it by far the biggest city in the country of Chad."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in N'Djamena speak French and Arabic, the two official languages of Chad, and many families also speak one of the country's many local languages at home.",
+      "levels": {
+        "starter": "People in N'Djamena speak French and Arabic! Many speak other languages at home.",
+        "early": "People in N'Djamena speak French and Arabic. They are Chad's two official languages! Many families speak another language at home.",
+        "growing": "People in N'Djamena speak French and Arabic, the two official languages of Chad. Many families also speak one of the country's many local languages at home."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in N'Djamena are Muslim, and the call to prayer rings out from the city's big Grand Mosque. There is also a large Catholic cathedral for the city's Christians.",
+      "levels": {
+        "starter": "Most people in N'Djamena are Muslim. There is a big church too!",
+        "early": "Most people in N'Djamena are Muslim. The call to prayer rings from the Grand Mosque. There is a big Catholic church too!",
+        "growing": "Most people in N'Djamena are Muslim. The call to prayer rings out from the city's big Grand Mosque. There is also a large Catholic cathedral for its Christians."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite meal in N'Djamena is grilled capitaine, a huge river fish caught in the Chari, served with a soft ball of millet porridge called boule for dipping in sauce.",
+      "levels": {
+        "starter": "N'Djamena loves a huge river fish! It comes with soft boule.",
+        "early": "Grilled capitaine is a favorite meal in N'Djamena. It is a huge river fish! It comes with a soft ball called boule.",
+        "growing": "A favorite meal in N'Djamena is grilled capitaine, a huge fish caught in the Chari. It comes with boule, a soft ball of millet porridge for dipping in sauce."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "On hot days, people in N'Djamena cool off with karkanji, a bright red, sweet drink made from hibiscus flowers.",
+      "levels": {
+        "starter": "Karkanji is a sweet red drink! It is made from flowers.",
+        "early": "On hot days, people in N'Djamena drink karkanji. It is a sweet red drink made from flowers!",
+        "growing": "On hot days, people in N'Djamena cool off with karkanji. It is a bright red, sweet drink made from hibiscus flowers."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Chad National Museum in N'Djamena shows off treasures from the country's past, including the story of Toumai, a very old fossil skull that scientists found in the desert of Chad.",
+      "levels": {
+        "starter": "N'Djamena has a museum. It shows a very old fossil skull!",
+        "early": "The Chad National Museum is in N'Djamena. It tells about Toumai, a very old fossil skull!",
+        "growing": "The Chad National Museum in N'Djamena shows treasures from the country's past. It tells the story of Toumai, a very old fossil skull. Scientists found it in the desert of Chad."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Grand Marche is N'Djamena's enormous central market, where you can find spices, colorful cloth, sandals, radios, and almost anything else you can imagine.",
+      "levels": {
+        "starter": "N'Djamena has a huge market. You can find almost anything there!",
+        "early": "The Grand Marche is a huge market in N'Djamena. It sells spices, cloth, sandals, radios, and more!",
+        "growing": "The Grand Marche is N'Djamena's enormous central market. You can find spices, colorful cloth, sandals, radios, and almost anything else you can imagine!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "N'Djamena was started more than a hundred years ago as a small French fort called Fort-Lamy. The city was given its new name, N'Djamena, in 1973.",
+      "levels": {
+        "starter": "N'Djamena once had a different name. It was Fort-Lamy!",
+        "early": "N'Djamena started as a small French fort called Fort-Lamy. It got the name N'Djamena in 1973!",
+        "growing": "N'Djamena started more than a hundred years ago as a small French fort called Fort-Lamy. In 1973, the city was given its new name, N'Djamena."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, when airplanes first began flying across Africa, pilots stopped at N'Djamena's airfield to rest and refuel before continuing their long journeys.",
+      "levels": {
+        "starter": "Long ago, planes stopped in N'Djamena. Pilots rested there!",
+        "early": "Long ago, planes first flew across Africa. Pilots stopped in N'Djamena to rest and get fuel!",
+        "growing": "Long ago, when airplanes first began flying across Africa, pilots stopped at N'Djamena's airfield. They rested and refueled before continuing their long journeys."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The name N'Djamena comes from the name of a nearby village, and it means a place where you can rest.",
+      "levels": {
+        "starter": "N'Djamena means a place to rest! It comes from a village name.",
+        "early": "The name N'Djamena comes from a nearby village. It means a place where you can rest!",
+        "growing": "The name N'Djamena comes from the name of a nearby village. It means a place where you can rest."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Chad has more than one hundred different peoples, each with its own traditions, and many of them live side by side in N'Djamena, sharing foods, music, and festivals.",
+      "levels": {
+        "starter": "Many groups live in N'Djamena together! They share food and music.",
+        "early": "Chad has more than one hundred different peoples. Many live side by side in N'Djamena. They share foods, music, and festivals!",
+        "growing": "Chad has more than one hundred different peoples, each with its own traditions. Many of them live side by side in N'Djamena, sharing foods, music, and festivals."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Hippos live in the Chari River near N'Djamena. They spend the hot days cooling off in the water and come out at night to munch on grass.",
+      "levels": {
+        "starter": "Hippos live in a river near N'Djamena! They eat grass at night.",
+        "early": "Hippos live in the Chari River near N'Djamena. They cool off in the water all day! At night, they eat grass.",
+        "growing": "Hippos live in the Chari River near N'Djamena. They cool off in the water on hot days. At night, they come out to munch on grass!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Camels, goats, and donkeys walk along the streets of N'Djamena, carrying loads and sharing the roads with cars and motorbikes.",
+      "levels": {
+        "starter": "Camels walk the streets of N'Djamena! Goats and donkeys do too.",
+        "early": "Camels, goats, and donkeys walk the streets of N'Djamena. They share the roads with cars and motorbikes!",
+        "growing": "Camels, goats, and donkeys walk along the streets of N'Djamena carrying loads. They share the roads with cars and motorbikes!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "N'Djamena is one of the hottest capital cities in the world. In the hottest months, afternoon temperatures often climb past 100 degrees Fahrenheit (38 degrees Celsius).",
+      "levels": {
+        "starter": "N'Djamena is very, very hot! It is one of the hottest capitals.",
+        "early": "N'Djamena is one of the hottest capitals in the world! Afternoons often go past 100 degrees.",
+        "growing": "N'Djamena is one of the world's hottest capital cities. During the hottest months, afternoons are often over 100 degrees Fahrenheit (38 degrees Celsius)!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "During the dry season, a dusty wind called the harmattan blows in from the Sahara Desert, and the sky over N'Djamena can turn hazy and orange.",
+      "levels": {
+        "starter": "A dusty wind blows into N'Djamena. The sky turns orange!",
+        "early": "A dusty wind called the harmattan blows from the Sahara. The sky over N'Djamena can turn hazy and orange!",
+        "growing": "In the dry season, a dusty wind called the harmattan blows in from the Sahara. It can turn the sky over N'Djamena hazy and orange."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The rains come to N'Djamena in summer. The Chari River rises high, and the dry, dusty land around the city turns green for a few months.",
+      "levels": {
+        "starter": "Rain comes to N'Djamena in summer. The land turns green!",
+        "early": "Rain comes to N'Djamena in summer. The Chari River rises high! The dry land turns green for a few months.",
+        "growing": "In summer, the rains arrive in N'Djamena. The Chari River rises high. The dry, dusty land around the city turns green for a few months!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in N'Djamena, and kids play it on sandy lots all over the city. Chad's national team plays its big games in a stadium right in the capital.",
+      "levels": {
+        "starter": "Kids in N'Djamena play soccer on sand! It is the top sport.",
+        "early": "Soccer is the favorite sport in N'Djamena. Kids play it on sandy lots all over the city!",
+        "growing": "Soccer is the favorite sport in N'Djamena. Kids play it on sandy lots all over the city. Chad's national team plays its big games in a stadium right there."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "N'Djamena is where Chad's leaders meet. The president's palace and the National Assembly building are both in the city.",
+      "levels": {
+        "starter": "Chad's leaders meet in N'Djamena. The president has a palace there!",
+        "early": "Chad's leaders meet in N'Djamena. The president's palace is in the city! So is the National Assembly.",
+        "growing": "N'Djamena is where Chad's leaders meet. Both the president's palace and the National Assembly building are found in the city."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Music in N'Djamena mixes many traditions. You might hear drums, the wooden xylophone called a balafon from the south, and long metal trumpets from the north.",
+      "levels": {
+        "starter": "N'Djamena has lots of kinds of music! You might hear drums.",
+        "early": "Music in N'Djamena mixes many traditions. You might hear drums, a balafon, and long trumpets!",
+        "growing": "Music in N'Djamena mixes many traditions. You might hear drums and a wooden xylophone from the south called a balafon. Long metal trumpets come from the north!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every year on August 11, Chad celebrates its Independence Day, and N'Djamena fills with parades, flags, and music.",
+      "levels": {
+        "starter": "Every August, N'Djamena has parades! It is Chad's Independence Day.",
+        "early": "Every year on August 11, Chad celebrates Independence Day. N'Djamena fills with parades, flags, and music!",
+        "growing": "Chad's Independence Day is on August 11 each year. On that day, N'Djamena fills with parades, flags, and music!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Motorcycle taxis called clandos zip all around N'Djamena. Hop on the back and the driver will whisk you across town!",
+      "levels": {
+        "starter": "Motorbike taxis zip around N'Djamena! Hop on the back.",
+        "early": "Motorcycle taxis called clandos zip around N'Djamena. Hop on the back for a fast ride across town!",
+        "growing": "In N'Djamena, motorcycle taxis called clandos zip all around. Riders hop on the back, and the driver whisks them across town!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Fishermen in N'Djamena paddle long wooden canoes called pirogues on the Chari River, casting their nets just as their grandparents did.",
+      "levels": {
+        "starter": "Fishermen in N'Djamena paddle long canoes. Their grandparents did too!",
+        "early": "Fishermen in N'Djamena paddle long wooden canoes called pirogues. They cast nets just like their grandparents did!",
+        "growing": "On the Chari River, fishermen in N'Djamena paddle long wooden canoes called pirogues. They cast their nets just as their grandparents did."
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-hun",
   "facts": [
-    { "topic": "geography", "text": "Budapest was once two cities, hilly Buda on the west bank of the Danube River and flat Pest on the east bank, which joined together in 1873." },
-    { "topic": "landmarks", "text": "Hungary's Parliament building in Budapest is one of the largest in the world, with nearly 700 rooms and a dome about 315 feet tall." },
-    { "topic": "landmarks", "text": "The Chain Bridge was the first permanent bridge across the Danube in Budapest, and stone lions guard each end. Legend says the sculptor forgot to carve their tongues." },
-    { "topic": "landmarks", "text": "Fisherman's Bastion on Castle Hill has white towers and turrets that look like a fairy-tale castle, with wonderful views across the river." },
-    { "topic": "culture", "text": "Budapest is called the City of Spas because about 120 hot springs bubble up beneath it, and people soak in grand old bathhouses all year, even playing chess in the warm water." },
-    { "topic": "science", "text": "Every day about 70 million liters of naturally hot water flow up from under Budapest, warmed deep inside the earth." },
-    { "topic": "population", "text": "About 1.7 million people live in Budapest, which is about one out of every six people in Hungary." },
-    { "topic": "language", "text": "Hungarians speak Magyar, a language unlike any of its neighbors, and szia is a friendly way to say hi or bye in Budapest." },
-    { "topic": "language", "text": "In Budapest, people say their family name first and their given name second, so a boy named Peter Nagy would introduce himself as Nagy Peter." },
-    { "topic": "food", "text": "Goulash is a hearty soup of beef, potatoes and red paprika that warms up families in Budapest on cold days." },
-    { "topic": "food", "text": "Chimney cake is a Budapest street treat, a long spiral of sweet dough baked on a spit until it is crunchy and golden, then rolled in sugar and cinnamon." },
-    { "topic": "food", "text": "Langos, a puffy fried dough topped with sour cream and grated cheese, is sold at markets and swimming baths all over Budapest." },
-    { "topic": "religion", "text": "Most people in Budapest are Christian, and Saint Stephen's Basilica is about 315 feet (96 meters) tall, exactly the same height as the Parliament building." },
-    { "topic": "religion", "text": "The Dohany Street Synagogue in Budapest is the largest synagogue in Europe, with two onion-shaped towers and room for about 3,000 people." },
-    { "topic": "history", "text": "The number 96 is special in Budapest because the Magyar people arrived in Hungary in the year 896, and for a long time no building was allowed to be taller than 96 meters." },
-    { "topic": "history", "text": "Budapest's yellow Metro Line 1 opened in 1896 and is the oldest underground railway in mainland Europe, still carrying passengers under the city." },
-    { "topic": "landmarks", "text": "Vajdahunyad Castle in Budapest's City Park was built in 1896 to show off castle styles from all of Hungary's history, and the lake beside it is for boating in summer and skating in winter." },
-    { "topic": "geography", "text": "Margaret Island is a long park island in the Danube between Buda and Pest, with a musical fountain, a tiny zoo and almost no cars." },
-    { "topic": "science", "text": "More than 200 caves wind beneath Budapest's Buda hills, carved out over ages by hot water bubbling up from below." },
-    { "topic": "sports", "text": "Hungary has won more Olympic gold medals in water polo than any other country, and Budapest's pools are where many of its stars learned to play." },
-    { "topic": "music", "text": "Every August, Budapest hosts the Sziget Festival on an island in the Danube, one of the biggest music festivals in Europe." },
-    { "topic": "people", "text": "Erno Rubik, the inventor of the Rubik's Cube puzzle, was born in Budapest and created his famous twisting cube there in 1974." },
-    { "topic": "fun", "text": "In the hills of Budapest there is a Children's Railway, where kids aged 10 to 14 wear uniforms and work as conductors and ticket sellers on a real train." },
-    { "topic": "holidays", "text": "On August 20, Hungary's national day, Budapest lights up the sky with enormous fireworks over the Danube." },
-    { "topic": "government", "text": "Hungary's Holy Crown, more than a thousand years old, is kept inside the Parliament building in Budapest under the great dome." }
+    {
+      "topic": "geography",
+      "text": "Budapest was once two cities, hilly Buda on the west bank of the Danube River and flat Pest on the east bank, which joined together in 1873.",
+      "levels": {
+        "starter": "Budapest was once two cities. Buda and Pest joined up!",
+        "early": "Budapest was once two cities, Buda and Pest. The Danube River ran between them. They joined in 1873!",
+        "growing": "Budapest was once two cities on the Danube River. Hilly Buda was on the west bank, and flat Pest on the east. They joined together in 1873."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Hungary's Parliament building in Budapest is one of the largest in the world, with nearly 700 rooms and a dome about 315 feet tall.",
+      "levels": {
+        "starter": "Budapest has a huge Parliament building. It has lots of rooms!",
+        "early": "Hungary's Parliament in Budapest has nearly 700 rooms! It is one of the largest in the world.",
+        "growing": "Hungary's Parliament building in Budapest is one of the largest in the world. It has nearly 700 rooms and a dome about 315 feet tall."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Chain Bridge was the first permanent bridge across the Danube in Budapest, and stone lions guard each end. Legend says the sculptor forgot to carve their tongues.",
+      "levels": {
+        "starter": "Stone lions guard a bridge in Budapest. A story says they have no tongues!",
+        "early": "Stone lions guard the Chain Bridge in Budapest. Legend says the artist forgot to carve their tongues!",
+        "growing": "The Chain Bridge was the first permanent bridge across the Danube in Budapest. Stone lions guard each end. Legend says the sculptor forgot to carve their tongues!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Fisherman's Bastion on Castle Hill has white towers and turrets that look like a fairy-tale castle, with wonderful views across the river.",
+      "levels": {
+        "starter": "Fisherman's Bastion is in Budapest. It looks like a fairy castle!",
+        "early": "Fisherman's Bastion in Budapest has white towers. It looks like a fairy-tale castle! The views across the river are wonderful.",
+        "growing": "Fisherman's Bastion on Castle Hill in Budapest has white towers and turrets. It looks like a fairy-tale castle, with wonderful views across the river."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Budapest is called the City of Spas because about 120 hot springs bubble up beneath it, and people soak in grand old bathhouses all year, even playing chess in the warm water.",
+      "levels": {
+        "starter": "Budapest has lots of hot springs. People play chess in warm baths!",
+        "early": "Budapest has about 120 hot springs! People soak in big bathhouses. Some even play chess in the warm water.",
+        "growing": "About 120 hot springs bubble up beneath Budapest, the City of Spas. People soak in grand old bathhouses all year. Some even play chess in the warm water!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Every day about 70 million liters of naturally hot water flow up from under Budapest, warmed deep inside the earth.",
+      "levels": {
+        "starter": "Hot water flows up under Budapest. Lots comes up each day!",
+        "early": "Hot water flows up under Budapest every day. It is about 70 million liters! It is warmed deep inside the earth.",
+        "growing": "Every day, about 70 million liters of naturally hot water flow up from under Budapest. It is warmed deep inside the earth."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 1.7 million people live in Budapest, which is about one out of every six people in Hungary.",
+      "levels": {
+        "starter": "Lots of people live in Budapest. It is a very big city!",
+        "early": "About 1.7 million people live in Budapest. That is about one out of six people in Hungary!",
+        "growing": "About 1.7 million people live in Budapest. That is about one out of every six people who live in Hungary."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Hungarians speak Magyar, a language unlike any of its neighbors, and szia is a friendly way to say hi or bye in Budapest.",
+      "levels": {
+        "starter": "People in Budapest say szia. It means hi or bye!",
+        "early": "Hungarians speak Magyar. It is not like any language nearby! In Budapest, szia means hi or bye.",
+        "growing": "Hungarians speak Magyar, a language unlike any of its neighbors. In Budapest, szia is a friendly way to say hi or bye."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "In Budapest, people say their family name first and their given name second, so a boy named Peter Nagy would introduce himself as Nagy Peter.",
+      "levels": {
+        "starter": "In Budapest, the family name comes first! Peter Nagy is Nagy Peter.",
+        "early": "In Budapest, people say their family name first. A boy named Peter Nagy would say Nagy Peter!",
+        "growing": "In Budapest, people say their family name first and their given name second. So a boy named Peter Nagy would introduce himself as Nagy Peter."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Goulash is a hearty soup of beef, potatoes and red paprika that warms up families in Budapest on cold days.",
+      "levels": {
+        "starter": "Families in Budapest eat goulash. It is a warm beef soup!",
+        "early": "Goulash is a soup of beef, potatoes, and red paprika. It warms up families in Budapest on cold days!",
+        "growing": "Goulash is a hearty soup made of beef, potatoes, and red paprika. It warms up families in Budapest on cold days."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Chimney cake is a Budapest street treat, a long spiral of sweet dough baked on a spit until it is crunchy and golden, then rolled in sugar and cinnamon.",
+      "levels": {
+        "starter": "Budapest has chimney cake. It is sweet and crunchy!",
+        "early": "Chimney cake is a Budapest street treat. It is a long spiral of sweet dough! It is rolled in sugar and cinnamon.",
+        "growing": "Chimney cake is a Budapest street treat. A long spiral of sweet dough is baked on a spit until crunchy and golden. Then it is rolled in sugar and cinnamon!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Langos, a puffy fried dough topped with sour cream and grated cheese, is sold at markets and swimming baths all over Budapest.",
+      "levels": {
+        "starter": "Langos is fried dough with cheese. It is sold all over Budapest!",
+        "early": "Langos is puffy fried dough. It is topped with sour cream and cheese! It is sold at markets and pools in Budapest.",
+        "growing": "Langos is a puffy fried dough topped with sour cream and grated cheese. It is sold at markets and swimming baths all over Budapest."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Budapest are Christian, and Saint Stephen's Basilica is about 315 feet (96 meters) tall, exactly the same height as the Parliament building.",
+      "levels": {
+        "starter": "Budapest has a tall church. It is just as tall as Parliament!",
+        "early": "Most people in Budapest are Christian. Saint Stephen's Basilica is about 315 feet tall. That is just as tall as Parliament!",
+        "growing": "Most people in Budapest are Christian. Saint Stephen's Basilica is about 315 feet (96 meters) tall. That is exactly the same height as the Parliament building!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "The Dohany Street Synagogue in Budapest is the largest synagogue in Europe, with two onion-shaped towers and room for about 3,000 people.",
+      "levels": {
+        "starter": "Budapest has the biggest synagogue in Europe! Lots of people fit inside.",
+        "early": "Budapest has the largest synagogue in Europe. It has two onion-shaped towers! About 3,000 people fit inside.",
+        "growing": "The Dohany Street Synagogue in Budapest is the largest synagogue in Europe. It has two onion-shaped towers and room for about 3,000 people."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The number 96 is special in Budapest because the Magyar people arrived in Hungary in the year 896, and for a long time no building was allowed to be taller than 96 meters.",
+      "levels": {
+        "starter": "The number 96 is special in Budapest! Long ago, buildings could not be taller.",
+        "early": "In Budapest, the number 96 is special. Magyars came to Hungary in 896! For years, buildings had to be under 96 meters.",
+        "growing": "The number 96 is special in Budapest. That is because the Magyar people arrived in Hungary in 896. For a long time, no building could be taller than 96 meters."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Budapest's yellow Metro Line 1 opened in 1896 and is the oldest underground railway in mainland Europe, still carrying passengers under the city.",
+      "levels": {
+        "starter": "Budapest has a very old yellow subway. It still runs!",
+        "early": "Budapest's yellow Metro Line 1 opened in 1896. It is the oldest subway in mainland Europe!",
+        "growing": "Budapest's yellow Metro Line 1 opened in 1896. It is the oldest underground railway in mainland Europe. It still carries passengers under the city!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Vajdahunyad Castle in Budapest's City Park was built in 1896 to show off castle styles from all of Hungary's history, and the lake beside it is for boating in summer and skating in winter.",
+      "levels": {
+        "starter": "Budapest has a castle by a lake. You can skate there in winter!",
+        "early": "Vajdahunyad Castle is in Budapest's City Park. Its lake is for boats in summer. In winter, it is for skating!",
+        "growing": "Vajdahunyad Castle in Budapest's City Park was built in 1896. It shows off castle styles from all of Hungary's history. Its lake is for boating in summer and skating in winter!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Margaret Island is a long park island in the Danube between Buda and Pest, with a musical fountain, a tiny zoo and almost no cars.",
+      "levels": {
+        "starter": "Margaret Island is a park in Budapest. It has almost no cars!",
+        "early": "Margaret Island is a park in the Danube. It has a tiny zoo and almost no cars!",
+        "growing": "Margaret Island is a long park island in the Danube, between Buda and Pest. It has a musical fountain, a tiny zoo, and almost no cars."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "More than 200 caves wind beneath Budapest's Buda hills, carved out over ages by hot water bubbling up from below.",
+      "levels": {
+        "starter": "Lots of caves are under Budapest. Hot water made them!",
+        "early": "More than 200 caves wind under the hills of Budapest. Hot water bubbling up carved them out!",
+        "growing": "More than 200 caves wind beneath the Buda hills of Budapest. They were carved out over ages by hot water bubbling up from below."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Hungary has won more Olympic gold medals in water polo than any other country, and Budapest's pools are where many of its stars learned to play.",
+      "levels": {
+        "starter": "Hungary is great at water polo! Many stars learned in Budapest.",
+        "early": "Hungary has the most Olympic gold in water polo! Many of its stars learned in Budapest's pools.",
+        "growing": "Hungary has won more Olympic gold medals in water polo than any other country. Many of its stars learned to play in Budapest's pools!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Every August, Budapest hosts the Sziget Festival on an island in the Danube, one of the biggest music festivals in Europe.",
+      "levels": {
+        "starter": "Budapest has a big music festival. It is on an island!",
+        "early": "Every August, Budapest has the Sziget Festival on an island. It is one of the biggest music festivals in Europe!",
+        "growing": "Every August, Budapest hosts the Sziget Festival on an island in the Danube. It is one of the biggest music festivals in Europe."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Erno Rubik, the inventor of the Rubik's Cube puzzle, was born in Budapest and created his famous twisting cube there in 1974.",
+      "levels": {
+        "starter": "The Rubik's Cube came from Budapest! It is a fun twisty puzzle.",
+        "early": "Erno Rubik was born in Budapest. He made his famous twisting cube puzzle there in 1974!",
+        "growing": "Erno Rubik, who invented the Rubik's Cube puzzle, was born in Budapest. He created his famous twisting cube there in 1974."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "In the hills of Budapest there is a Children's Railway, where kids aged 10 to 14 wear uniforms and work as conductors and ticket sellers on a real train.",
+      "levels": {
+        "starter": "Kids work on a real train! It is in Budapest.",
+        "early": "Budapest has a Children's Railway in the hills. Kids aged 10 to 14 work on a real train!",
+        "growing": "In the hills of Budapest there is a Children's Railway. Kids aged 10 to 14 wear uniforms and work on a real train. They are the conductors and ticket sellers!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On August 20, Hungary's national day, Budapest lights up the sky with enormous fireworks over the Danube.",
+      "levels": {
+        "starter": "Hungary has a big day in August. Fireworks light up Budapest!",
+        "early": "August 20 is Hungary's national day. Budapest has huge fireworks over the Danube!",
+        "growing": "On August 20, Hungary celebrates its national day. Budapest lights up the sky with enormous fireworks over the Danube!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Hungary's Holy Crown, more than a thousand years old, is kept inside the Parliament building in Budapest under the great dome.",
+      "levels": {
+        "starter": "A very old crown is in Budapest. It is kept under a big dome!",
+        "early": "Hungary's Holy Crown is more than a thousand years old! It is kept in the Parliament in Budapest.",
+        "growing": "Hungary's Holy Crown is more than a thousand years old. It is kept inside the Parliament building in Budapest, under the great dome."
+      }
+    }
   ]
 }

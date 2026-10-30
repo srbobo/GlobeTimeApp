@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "New Hampshire is a small state in New England with tall mountains, deep forests, more than 900 lakes, and a short coastline on the Atlantic Ocean." },
-    { "topic": "geography", "text": "Mount Washington in New Hampshire is the tallest mountain in the northeastern United States, standing about 6,300 feet high." },
-    { "topic": "geography", "text": "New Hampshire has only about 18 miles of ocean coastline, the shortest of any state that touches the sea." },
-    { "topic": "landmarks", "text": "The Mount Washington Cog Railway in New Hampshire is a little train that climbs straight up a steep mountainside, and it was the first of its kind in the world." },
-    { "topic": "landmarks", "text": "The Flume Gorge in New Hampshire is a narrow canyon with granite walls up to 90 feet tall, with a wooden walkway running through it beside a rushing stream." },
-    { "topic": "landmarks", "text": "The Kancamagus Highway winds through the White Mountains of New Hampshire and is one of the most beautiful drives in America when the fall leaves turn red and gold." },
-    { "topic": "animals", "text": "Moose live in the forests of New Hampshire, and these giant deer can be taller than a grown man at the shoulder." },
-    { "topic": "animals", "text": "Black bears, beavers, loons, and white-tailed deer all live in New Hampshire, and the loon's haunting call echoes over lakes at night." },
-    { "topic": "population", "text": "About 1.4 million people live in New Hampshire, and its biggest city, Manchester, has only about 115,000 people." },
-    { "topic": "culture", "text": "New Hampshire is nicknamed the Granite State because of its many granite rocks and quarries, and the stone was used to build famous buildings." },
-    { "topic": "culture", "text": "People in New Hampshire love the outdoors, and many families spend weekends hiking, skiing, or boating on big Lake Winnipesaukee." },
-    { "topic": "food", "text": "New Hampshire makes maple syrup every spring, when farmers tap sugar maple trees and boil the sap into sweet golden syrup." },
-    { "topic": "food", "text": "Apple cider doughnuts and fresh apple cider are autumn treats in New Hampshire, where families pick apples at orchards in the hills." },
-    { "topic": "religion", "text": "Many people in New Hampshire are Christian, and white wooden churches with tall steeples stand in the center of almost every old town." },
-    { "topic": "language", "text": "English is the main language in New Hampshire, and some families with French Canadian roots still speak French at home." },
-    { "topic": "history", "text": "New Hampshire was one of the original 13 colonies, and it was the first colony to declare itself free from England with its own government." },
-    { "topic": "history", "text": "The Old Man of the Mountain was a famous rock formation in New Hampshire that looked like a face, and it is still the state's symbol even though it fell down." },
-    { "topic": "science", "text": "The weather station on top of Mount Washington in New Hampshire once measured a wind gust of 231 miles per hour, one of the strongest ever recorded on land." },
-    { "topic": "government", "text": "Concord is the capital of New Hampshire, and the state has one of the largest legislatures in the world, with about 400 representatives." },
-    { "topic": "government", "text": "New Hampshire's state motto is Live Free or Die, and it is printed on license plates all over the state." },
-    { "topic": "sports", "text": "Skiing is a huge sport in New Hampshire, with many ski mountains in the White Mountains, and the state had some of the first ski schools in America." },
-    { "topic": "people", "text": "Alan Shepard, the first American to fly into space, was born in Derry, New Hampshire." },
-    { "topic": "people", "text": "Christa McAuliffe, a teacher from Concord, New Hampshire, was chosen to be the first teacher in space, and a planetarium there is named in her honor." },
-    { "topic": "music", "text": "New Hampshire holds many summer music festivals, and the state's official songs include one called Old New Hampshire." },
-    { "topic": "fun", "text": "Did you know New Hampshire is one of only a few states where you do not pay sales tax when you buy things at a store?" }
+    {
+      "topic": "geography",
+      "text": "New Hampshire is a small state in New England with tall mountains, deep forests, more than 900 lakes, and a short coastline on the Atlantic Ocean.",
+      "levels": {
+        "starter": "So many lakes! New Hampshire has tall mountains too.",
+        "early": "New Hampshire is a small state in New England. It has tall mountains, deep forests, and over 900 lakes!",
+        "growing": "New Hampshire is a small state in New England. It has tall mountains, deep forests, and more than 900 lakes. It also has a short Atlantic coastline."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Mount Washington in New Hampshire is the tallest mountain in the northeastern United States, standing about 6,300 feet high.",
+      "levels": {
+        "starter": "Mount Washington is very tall. It is in New Hampshire!",
+        "early": "Mount Washington is in New Hampshire. It is the tallest mountain in the Northeast! It is about 6,300 feet high.",
+        "growing": "Mount Washington in New Hampshire stands about 6,300 feet high. It is the tallest mountain in the northeastern United States."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "New Hampshire has only about 18 miles of ocean coastline, the shortest of any state that touches the sea.",
+      "levels": {
+        "starter": "The New Hampshire coast is very short! No state by the sea has less.",
+        "early": "New Hampshire has only about 18 miles of ocean coast. No other state that touches the sea has less!",
+        "growing": "New Hampshire has only about 18 miles of ocean coastline. That is the shortest of any state that touches the sea!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Mount Washington Cog Railway in New Hampshire is a little train that climbs straight up a steep mountainside, and it was the first of its kind in the world.",
+      "levels": {
+        "starter": "A little train climbs up a mountain! It was the first of its kind.",
+        "early": "The Mount Washington Cog Railway is a little train. It climbs straight up a steep mountain! It was the world's first.",
+        "growing": "The Mount Washington Cog Railway is a little train that climbs a steep mountainside. It was the first of its kind in the world!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Flume Gorge in New Hampshire is a narrow canyon with granite walls up to 90 feet tall, with a wooden walkway running through it beside a rushing stream.",
+      "levels": {
+        "starter": "The Flume Gorge has tall rock walls. You can walk through it!",
+        "early": "The Flume Gorge in New Hampshire is a narrow canyon. A wooden walkway runs beside a rushing stream!",
+        "growing": "The Flume Gorge in New Hampshire is a narrow canyon. Its granite walls are up to 90 feet tall. A wooden walkway runs through it beside a rushing stream."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Kancamagus Highway winds through the White Mountains of New Hampshire and is one of the most beautiful drives in America when the fall leaves turn red and gold.",
+      "levels": {
+        "starter": "Fall leaves turn red and gold. The Kancamagus Highway is a pretty drive!",
+        "early": "The Kancamagus Highway winds through the White Mountains. In fall, the leaves turn red and gold. It is a beautiful drive!",
+        "growing": "The Kancamagus Highway winds through the White Mountains of New Hampshire. It is one of America's most beautiful drives when fall leaves turn red and gold."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Moose live in the forests of New Hampshire, and these giant deer can be taller than a grown man at the shoulder.",
+      "levels": {
+        "starter": "Moose live in New Hampshire. They can be taller than a man!",
+        "early": "Moose live in the forests of New Hampshire. These giant deer can be taller than a grown man!",
+        "growing": "Moose live in the forests of New Hampshire. These giant deer can stand taller than a grown man at the shoulder!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Black bears, beavers, loons, and white-tailed deer all live in New Hampshire, and the loon's haunting call echoes over lakes at night.",
+      "levels": {
+        "starter": "Bears and beavers live in New Hampshire. Loons call at night!",
+        "early": "Black bears, beavers, loons, and deer live in New Hampshire. At night, the loon's call echoes over lakes.",
+        "growing": "Black bears, beavers, loons, and white-tailed deer all live in New Hampshire. At night, the loon's call echoes across the lakes."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 1.4 million people live in New Hampshire, and its biggest city, Manchester, has only about 115,000 people.",
+      "levels": {
+        "starter": "Manchester is New Hampshire's biggest city. It is still pretty small!",
+        "early": "About 1.4 million people live in New Hampshire. Its biggest city, Manchester, has only about 115,000 people!",
+        "growing": "About 1.4 million people live in New Hampshire. Its biggest city is Manchester, and only about 115,000 people live there."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "New Hampshire is nicknamed the Granite State because of its many granite rocks and quarries, and the stone was used to build famous buildings.",
+      "levels": {
+        "starter": "New Hampshire is the Granite State. It has lots of granite rock!",
+        "early": "New Hampshire is called the Granite State. It has lots of granite rock. Famous buildings were made with it!",
+        "growing": "New Hampshire is nicknamed the Granite State because of its many granite rocks and quarries. The stone was used to build famous buildings."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "People in New Hampshire love the outdoors, and many families spend weekends hiking, skiing, or boating on big Lake Winnipesaukee.",
+      "levels": {
+        "starter": "Hike, ski, and boat! New Hampshire folks love the outdoors.",
+        "early": "People in New Hampshire love the outdoors. Many families hike, ski, or go boating on weekends!",
+        "growing": "People in New Hampshire love the outdoors. Many families spend weekends hiking, skiing, or boating on big Lake Winnipesaukee."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "New Hampshire makes maple syrup every spring, when farmers tap sugar maple trees and boil the sap into sweet golden syrup.",
+      "levels": {
+        "starter": "Yum, maple syrup! New Hampshire makes it every spring.",
+        "early": "Every spring, New Hampshire farmers tap sugar maple trees. They boil the sap into sweet syrup!",
+        "growing": "New Hampshire makes maple syrup every spring. Farmers tap sugar maple trees and boil the sap into sweet golden syrup."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Apple cider doughnuts and fresh apple cider are autumn treats in New Hampshire, where families pick apples at orchards in the hills.",
+      "levels": {
+        "starter": "Families pick apples in New Hampshire. They eat apple doughnuts!",
+        "early": "In fall, New Hampshire families pick apples in the hills. Apple cider doughnuts are a fall treat!",
+        "growing": "Apple cider doughnuts and fresh apple cider are autumn treats in New Hampshire. Families pick apples at orchards in the hills."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in New Hampshire are Christian, and white wooden churches with tall steeples stand in the center of almost every old town.",
+      "levels": {
+        "starter": "Many people in New Hampshire are Christian. Old towns have white churches.",
+        "early": "Many people in New Hampshire are Christian. Almost every old town has a white wooden church!",
+        "growing": "Many people in New Hampshire are Christian. White wooden churches with tall steeples stand in the center of almost every old town."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is the main language in New Hampshire, and some families with French Canadian roots still speak French at home.",
+      "levels": {
+        "starter": "People in New Hampshire speak English. Some speak French at home!",
+        "early": "English is the main language in New Hampshire. Some families with French Canadian roots speak French at home!",
+        "growing": "English is the main language in New Hampshire. Some families have French Canadian roots, and they still speak French at home."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "New Hampshire was one of the original 13 colonies, and it was the first colony to declare itself free from England with its own government.",
+      "levels": {
+        "starter": "New Hampshire was an early colony. It was first to rule itself!",
+        "early": "New Hampshire was one of the first 13 colonies. It was first to declare itself free from England!",
+        "growing": "New Hampshire was one of the original 13 colonies. It was the first colony to declare itself free from England. It formed its own government."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The Old Man of the Mountain was a famous rock formation in New Hampshire that looked like a face, and it is still the state's symbol even though it fell down.",
+      "levels": {
+        "starter": "A big rock looked like a face. It is still the state symbol!",
+        "early": "The Old Man of the Mountain was a famous rock. It looked like a face! It is still the state symbol.",
+        "growing": "The Old Man of the Mountain was a famous rock formation in New Hampshire. It looked like a face! It fell down, but it is still the state's symbol."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The weather station on top of Mount Washington in New Hampshire once measured a wind gust of 231 miles per hour, one of the strongest ever recorded on land.",
+      "levels": {
+        "starter": "It gets very windy on Mount Washington! One gust was super fast.",
+        "early": "A weather station sits on top of Mount Washington. It once measured wind at 231 miles per hour!",
+        "growing": "A weather station sits on top of Mount Washington. It once measured a wind gust of 231 miles per hour! That is one of the strongest ever recorded on land."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Concord is the capital of New Hampshire, and the state has one of the largest legislatures in the world, with about 400 representatives.",
+      "levels": {
+        "starter": "Concord is the capital of New Hampshire. The state has lots of lawmakers!",
+        "early": "Concord is New Hampshire's capital. The state has about 400 lawmakers. Few places in the world have more!",
+        "growing": "Concord is the capital of New Hampshire. The state has one of the largest legislatures in the world, with about 400 representatives."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "New Hampshire's state motto is Live Free or Die, and it is printed on license plates all over the state.",
+      "levels": {
+        "starter": "The motto is Live Free or Die. It is on license plates!",
+        "early": "New Hampshire's motto is Live Free or Die. You can see it on license plates all over!",
+        "growing": "New Hampshire's state motto is Live Free or Die. It is printed on license plates all over the state."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Skiing is a huge sport in New Hampshire, with many ski mountains in the White Mountains, and the state had some of the first ski schools in America.",
+      "levels": {
+        "starter": "Skiing is big in New Hampshire. It has lots of ski mountains!",
+        "early": "Skiing is a huge sport in New Hampshire. There are many ski mountains. It had some of America's first ski schools!",
+        "growing": "Skiing is a huge sport in New Hampshire. Many ski mountains are in the White Mountains. The state had some of the first ski schools in America."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Alan Shepard, the first American to fly into space, was born in Derry, New Hampshire.",
+      "levels": {
+        "starter": "Alan Shepard was born in New Hampshire. He flew into space!",
+        "early": "Alan Shepard was the first American to fly into space. He was born in Derry, New Hampshire!",
+        "growing": "Alan Shepard was born in Derry, New Hampshire. He grew up to be the first American to fly into space!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Christa McAuliffe, a teacher from Concord, New Hampshire, was chosen to be the first teacher in space, and a planetarium there is named in her honor.",
+      "levels": {
+        "starter": "Christa McAuliffe was a teacher. She was picked to go to space!",
+        "early": "Christa McAuliffe was a teacher from Concord, New Hampshire. She was chosen to be the first teacher in space!",
+        "growing": "Christa McAuliffe was a teacher from Concord, New Hampshire. She was chosen to be the first teacher in space. A planetarium there is named for her."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "New Hampshire holds many summer music festivals, and the state's official songs include one called Old New Hampshire.",
+      "levels": {
+        "starter": "In summer, New Hampshire has music festivals! One song is called Old New Hampshire.",
+        "early": "New Hampshire has many summer music festivals. One state song is called Old New Hampshire!",
+        "growing": "New Hampshire holds many summer music festivals. Its official state songs include one called Old New Hampshire."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Did you know New Hampshire is one of only a few states where you do not pay sales tax when you buy things at a store?",
+      "levels": {
+        "starter": "New Hampshire has no sales tax! Only a few states are like that.",
+        "early": "In New Hampshire, you pay no sales tax at stores! Only a few states are like that.",
+        "growing": "In New Hampshire, you pay no sales tax when you shop at a store. It is one of only a few states like that!"
+      }
+    }
   ]
 }

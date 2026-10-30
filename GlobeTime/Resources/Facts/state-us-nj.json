@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "New Jersey is one of the smallest states, but it has about 130 miles of sandy Atlantic Ocean beaches that people call the Jersey Shore." },
-    { "topic": "geography", "text": "New Jersey sits between two big cities, with New York City just across the Hudson River and Philadelphia just across the Delaware River." },
-    { "topic": "geography", "text": "The Pine Barrens in southern New Jersey is a huge forest of pine trees and sandy soil that covers more than a million acres." },
-    { "topic": "landmarks", "text": "Atlantic City, New Jersey, built the world's first boardwalk, a long wooden walkway along the beach where people stroll and eat saltwater taffy." },
-    { "topic": "landmarks", "text": "Lucy the Elephant is a six-story building shaped like an elephant that has stood on the beach in Margate, New Jersey, for more than 140 years." },
-    { "topic": "landmarks", "text": "The Statue of Liberty stands on an island in New York Harbor that is actually closer to the New Jersey shore than to New York." },
-    { "topic": "animals", "text": "Every spring, thousands of shorebirds stop at the beaches of Delaware Bay in New Jersey to feast on horseshoe crab eggs before flying north." },
-    { "topic": "animals", "text": "Cape May, New Jersey, is one of the best places in the world to watch migrating birds, and butterflies and dragonflies pass through by the thousands too." },
-    { "topic": "population", "text": "About 9 million people live in New Jersey, and it is the most crowded state in the country, with more people per square mile than any other." },
-    { "topic": "culture", "text": "New Jersey is famous for its diners, shiny restaurants open day and night that serve pancakes, burgers, and milkshakes, and it has more than almost any state." },
-    { "topic": "culture", "text": "New Jersey is nicknamed the Garden State because of its many farms that grow fruits and vegetables for the big cities nearby." },
-    { "topic": "food", "text": "Saltwater taffy, a soft chewy candy, was first sold on the boardwalk in Atlantic City, New Jersey, more than 100 years ago." },
-    { "topic": "food", "text": "Juicy summer tomatoes are a New Jersey specialty, and the state also grows lots of blueberries and cranberries in the sandy soil down south." },
-    { "topic": "food", "text": "People in New Jersey love a breakfast sandwich made with a special salty pork roll, eggs, and cheese on a soft roll." },
-    { "topic": "religion", "text": "New Jersey is home to people of many faiths, with Christian churches, Jewish synagogues, Hindu temples, Muslim mosques, and Sikh gurdwaras all across the state." },
-    { "topic": "language", "text": "English is the main language in New Jersey, but more than 150 languages are spoken there, and Spanish is the second most common." },
-    { "topic": "history", "text": "On a snowy Christmas night a long time ago, George Washington crossed the Delaware River into New Jersey and won an important battle at Trenton." },
-    { "topic": "history", "text": "Thomas Edison invented the light bulb and the record player at his laboratory in Menlo Park, New Jersey, which earned him the nickname the Wizard of Menlo Park." },
-    { "topic": "science", "text": "The very first drive-in movie theater in the world opened in Camden, New Jersey, so families could watch movies from their cars." },
-    { "topic": "science", "text": "The Bell Labs research center in New Jersey is where scientists invented the transistor, the tiny part that makes computers and phones work." },
-    { "topic": "government", "text": "Trenton is the capital of New Jersey, and the state was the third of the original 13 colonies to sign the United States Constitution." },
-    { "topic": "sports", "text": "The very first college football game in America was played in New Brunswick, New Jersey, between Rutgers and Princeton more than 150 years ago." },
-    { "topic": "sports", "text": "The first baseball game played with organized rules took place in Hoboken, New Jersey, at a field called Elysian Fields." },
-    { "topic": "music", "text": "Bruce Springsteen and Frank Sinatra, two of the most famous singers in America, both grew up in New Jersey." },
-    { "topic": "fun", "text": "Did you know New Jersey has a town called Ho-Ho-Kus, the only town in the United States with two hyphens in its name?" }
+    {
+      "topic": "geography",
+      "text": "New Jersey is one of the smallest states, but it has about 130 miles of sandy Atlantic Ocean beaches that people call the Jersey Shore.",
+      "levels": {
+        "starter": "New Jersey is a small state. It has lots of sandy beaches!",
+        "early": "New Jersey is one of the smallest states. It has about 130 miles of beaches! People call them the Jersey Shore.",
+        "growing": "New Jersey is one of the smallest states. But it has about 130 miles of sandy Atlantic Ocean beaches. People call them the Jersey Shore!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "New Jersey sits between two big cities, with New York City just across the Hudson River and Philadelphia just across the Delaware River.",
+      "levels": {
+        "starter": "New Jersey sits by two big cities! One is New York City.",
+        "early": "New Jersey sits between two big cities. New York City is across one river. Philadelphia is across another!",
+        "growing": "New Jersey sits between two big cities. New York City is just across the Hudson River. Philadelphia is just across the Delaware River."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Pine Barrens in southern New Jersey is a huge forest of pine trees and sandy soil that covers more than a million acres.",
+      "levels": {
+        "starter": "The Pine Barrens is a big forest. It has lots of pine trees!",
+        "early": "The Pine Barrens is a huge forest in New Jersey. It has pine trees and sandy soil.",
+        "growing": "The Pine Barrens is a huge forest in southern New Jersey. It has pine trees and sandy soil, and it covers more than a million acres!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Atlantic City, New Jersey, built the world's first boardwalk, a long wooden walkway along the beach where people stroll and eat saltwater taffy.",
+      "levels": {
+        "starter": "Atlantic City built the first boardwalk! It is a path made of wood.",
+        "early": "Atlantic City built the world's first boardwalk! It is a long wooden path by the beach.",
+        "growing": "Atlantic City, New Jersey, built the world's first boardwalk. It is a long wooden walkway along the beach. People stroll there and eat saltwater taffy!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Lucy the Elephant is a six-story building shaped like an elephant that has stood on the beach in Margate, New Jersey, for more than 140 years.",
+      "levels": {
+        "starter": "Lucy the Elephant is a building! She is very tall and very old.",
+        "early": "Lucy the Elephant is a building shaped like an elephant! She stands on the beach in Margate, New Jersey.",
+        "growing": "Lucy the Elephant is a six-story building shaped like an elephant. She has stood on the beach in Margate, New Jersey, for more than 140 years!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Statue of Liberty stands on an island in New York Harbor that is actually closer to the New Jersey shore than to New York.",
+      "levels": {
+        "starter": "See the Statue of Liberty? Its island is closer to New Jersey!",
+        "early": "The Statue of Liberty stands on an island. That island is closer to New Jersey than New York!",
+        "growing": "The Statue of Liberty stands on an island in New York Harbor. Surprisingly, that island is closer to the New Jersey shore than to New York!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Every spring, thousands of shorebirds stop at the beaches of Delaware Bay in New Jersey to feast on horseshoe crab eggs before flying north.",
+      "levels": {
+        "starter": "Lots of birds stop in New Jersey. They eat crab eggs!",
+        "early": "Every spring, many shorebirds stop in New Jersey. They feast on horseshoe crab eggs before flying north!",
+        "growing": "Every spring, thousands of shorebirds stop at the beaches of Delaware Bay in New Jersey. They feast on horseshoe crab eggs before flying north!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Cape May, New Jersey, is one of the best places in the world to watch migrating birds, and butterflies and dragonflies pass through by the thousands too.",
+      "levels": {
+        "starter": "Cape May is great for bird watching. Butterflies fly by too!",
+        "early": "Cape May, New Jersey, is a top bird watching spot! Thousands of butterflies and dragonflies pass through too.",
+        "growing": "Cape May, New Jersey, is one of the world's best places to watch migrating birds. Butterflies and dragonflies pass through by the thousands too!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 9 million people live in New Jersey, and it is the most crowded state in the country, with more people per square mile than any other.",
+      "levels": {
+        "starter": "New Jersey is packed with people! No state is more crowded.",
+        "early": "About 9 million people live in New Jersey. It is the most crowded state in the country!",
+        "growing": "About 9 million people live in New Jersey. It is the most crowded state, with more people per square mile than any other!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "New Jersey is famous for its diners, shiny restaurants open day and night that serve pancakes, burgers, and milkshakes, and it has more than almost any state.",
+      "levels": {
+        "starter": "New Jersey has lots of diners. You can get pancakes there!",
+        "early": "New Jersey is famous for its diners. They are open day and night! They serve pancakes, burgers, and milkshakes.",
+        "growing": "New Jersey is famous for its shiny diners, which are open day and night. They serve pancakes, burgers, and milkshakes. It has more diners than almost any state!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "New Jersey is nicknamed the Garden State because of its many farms that grow fruits and vegetables for the big cities nearby.",
+      "levels": {
+        "starter": "New Jersey is the Garden State. Its farms grow lots of food!",
+        "early": "New Jersey is called the Garden State. Its many farms grow fruits and vegetables for nearby cities!",
+        "growing": "New Jersey is nicknamed the Garden State. That is because of its many farms. They grow fruits and vegetables for the big cities nearby."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Saltwater taffy, a soft chewy candy, was first sold on the boardwalk in Atlantic City, New Jersey, more than 100 years ago.",
+      "levels": {
+        "starter": "Taffy is a soft and chewy candy. It was first sold in Atlantic City!",
+        "early": "Saltwater taffy is a soft, chewy candy. It was first sold on the Atlantic City boardwalk!",
+        "growing": "Saltwater taffy is a soft, chewy candy. It was first sold on the boardwalk in Atlantic City more than 100 years ago!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Juicy summer tomatoes are a New Jersey specialty, and the state also grows lots of blueberries and cranberries in the sandy soil down south.",
+      "levels": {
+        "starter": "New Jersey grows juicy tomatoes. It grows berries too!",
+        "early": "New Jersey is known for juicy summer tomatoes. The state also grows blueberries and cranberries!",
+        "growing": "Juicy summer tomatoes are a New Jersey specialty. The state also grows lots of blueberries and cranberries in the sandy soil down south."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "People in New Jersey love a breakfast sandwich made with a special salty pork roll, eggs, and cheese on a soft roll.",
+      "levels": {
+        "starter": "New Jersey loves pork roll! People eat it with egg and cheese.",
+        "early": "People in New Jersey love a breakfast sandwich. It has salty pork roll, eggs, and cheese!",
+        "growing": "People in New Jersey love a special breakfast sandwich. It is made with salty pork roll, eggs, and cheese on a soft roll."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "New Jersey is home to people of many faiths, with Christian churches, Jewish synagogues, Hindu temples, Muslim mosques, and Sikh gurdwaras all across the state.",
+      "levels": {
+        "starter": "New Jersey has people of many faiths! It has churches and mosques and temples.",
+        "early": "New Jersey is home to people of many faiths. It has churches, synagogues, temples, mosques, and gurdwaras!",
+        "growing": "New Jersey is home to people of many faiths. Across the state are Christian churches, Jewish synagogues, Hindu temples, Muslim mosques, and Sikh gurdwaras."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is the main language in New Jersey, but more than 150 languages are spoken there, and Spanish is the second most common.",
+      "levels": {
+        "starter": "New Jersey has so many languages! Lots of people speak Spanish too.",
+        "early": "English is the main language in New Jersey. But more than 150 languages are spoken there! Spanish is the second most common.",
+        "growing": "English is the main language in New Jersey. But more than 150 languages are spoken there, and Spanish is the second most common!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "On a snowy Christmas night a long time ago, George Washington crossed the Delaware River into New Jersey and won an important battle at Trenton.",
+      "levels": {
+        "starter": "Washington crossed a river on Christmas night. Then he won at Trenton!",
+        "early": "On a snowy Christmas night, Washington crossed the Delaware River. Then he won a big battle at Trenton!",
+        "growing": "On a snowy Christmas night long ago, George Washington crossed the Delaware River. He landed in New Jersey and won an important battle at Trenton."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Thomas Edison invented the light bulb and the record player at his laboratory in Menlo Park, New Jersey, which earned him the nickname the Wizard of Menlo Park.",
+      "levels": {
+        "starter": "Thomas Edison made the light bulb! He worked in New Jersey.",
+        "early": "Thomas Edison invented the light bulb and the record player. He was the Wizard of Menlo Park, New Jersey!",
+        "growing": "Thomas Edison invented the light bulb and the record player. He worked at his laboratory in Menlo Park, New Jersey. People nicknamed him the Wizard of Menlo Park!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The very first drive-in movie theater in the world opened in Camden, New Jersey, so families could watch movies from their cars.",
+      "levels": {
+        "starter": "The first drive-in movie was in Camden! You watch from your car.",
+        "early": "The first drive-in movie theater opened in Camden, New Jersey. Families could watch movies from their cars!",
+        "growing": "The very first drive-in movie theater in the world opened in Camden, New Jersey. Families could watch movies right from their cars!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Bell Labs research center in New Jersey is where scientists invented the transistor, the tiny part that makes computers and phones work.",
+      "levels": {
+        "starter": "Bell Labs made a tiny part. It makes phones work!",
+        "early": "Scientists at Bell Labs in New Jersey invented the transistor. This tiny part makes computers and phones work!",
+        "growing": "Scientists at the Bell Labs research center in New Jersey invented the transistor. It is the tiny part that makes computers and phones work!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Trenton is the capital of New Jersey, and the state was the third of the original 13 colonies to sign the United States Constitution.",
+      "levels": {
+        "starter": "Trenton is the capital of New Jersey! New Jersey signed the Constitution early.",
+        "early": "Trenton is the capital of New Jersey. New Jersey was the third state to sign the Constitution!",
+        "growing": "Trenton is the capital of New Jersey. The state was the third of the original 13 colonies to sign the Constitution."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The very first college football game in America was played in New Brunswick, New Jersey, between Rutgers and Princeton more than 150 years ago.",
+      "levels": {
+        "starter": "Rutgers played Princeton long ago. It was the first college football game!",
+        "early": "The first college football game was played in New Jersey! Rutgers played Princeton over 150 years ago.",
+        "growing": "The very first college football game in America was played in New Brunswick, New Jersey. Rutgers played Princeton more than 150 years ago!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The first baseball game played with organized rules took place in Hoboken, New Jersey, at a field called Elysian Fields.",
+      "levels": {
+        "starter": "Do you like baseball? Hoboken had the first game with rules!",
+        "early": "The first baseball game with set rules was in Hoboken! It was at a field called Elysian Fields.",
+        "growing": "The first baseball game played with organized rules took place in Hoboken, New Jersey. The field was called Elysian Fields."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Bruce Springsteen and Frank Sinatra, two of the most famous singers in America, both grew up in New Jersey.",
+      "levels": {
+        "starter": "Two famous singers come from New Jersey. Bruce Springsteen is one!",
+        "early": "Bruce Springsteen and Frank Sinatra grew up in New Jersey. They are very famous singers!",
+        "growing": "Bruce Springsteen and Frank Sinatra both grew up in New Jersey. They are two of the most famous singers in America!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Did you know New Jersey has a town called Ho-Ho-Kus, the only town in the United States with two hyphens in its name?",
+      "levels": {
+        "starter": "New Jersey has a town called Ho-Ho-Kus! Its name has two dashes.",
+        "early": "New Jersey has a town called Ho-Ho-Kus! It is the only American town with two hyphens.",
+        "growing": "Did you know New Jersey has a town called Ho-Ho-Kus? It is the only United States town with two hyphens in its name!"
+      }
+    }
   ]
 }

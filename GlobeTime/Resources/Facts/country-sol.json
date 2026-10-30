@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-africa",
   "facts": [
-    { "topic": "geography", "text": "Somaliland sits on the Horn of Africa, the pointy corner of the continent that sticks out toward Arabia. Its long northern coast faces the warm Gulf of Aden." },
-    { "topic": "geography", "text": "The capital city, Hargeisa, sits high in the hills about 4,300 feet above sea level, so its nights are cooler than the hot, dry coast far below." },
-    { "topic": "geography", "text": "Much of Somaliland is dry, rocky land where little rain falls. Camels, goats, and sheep graze across wide plains between scattered acacia trees." },
-    { "topic": "science", "text": "In the Cal Madow mountains, cool mist drifts in from the sea and waters a surprising green forest of juniper trees high above the desert." },
-    { "topic": "population", "text": "A few million people live in Somaliland. The biggest city is Hargeisa, where about a million people live, work, and shop in busy markets." },
-    { "topic": "language", "text": "People in Somaliland speak Somali, a language full of poetry and proverbs. Many people also learn Arabic and English at school." },
-    { "topic": "language", "text": "For most of history, Somali was a spoken language only. People memorized long poems and passed them down by heart, and the language got its official alphabet in 1972." },
-    { "topic": "religion", "text": "Almost everyone in Somaliland is Muslim. Five times a day, the call to prayer rings out from mosques in every town and village." },
-    { "topic": "landmarks", "text": "Near Hargeisa are the caves of Laas Geel, where people painted pictures of cows, dogs, and giraffes on the rock walls thousands of years ago. The colors are still bright after all this time." },
-    { "topic": "landmarks", "text": "Berbera is Somaliland's main port, where big ships load up camels, sheep, and goats to carry across the sea. It also has long, sandy beaches with warm water." },
-    { "topic": "food", "text": "A favorite breakfast in Somaliland is canjeero, a soft, spongy pancake with little holes. People tear it into pieces and dip it in sweet tea or eat it with honey." },
-    { "topic": "food", "text": "Camel milk is a special drink in Somaliland. Herders say it keeps them strong, and families drink it fresh or let it sour into a tangy treat." },
-    { "topic": "culture", "text": "Somalis are often called a nation of poets. For hundreds of years, people have made up long poems about camels, rain, love, and home, and recited them from memory." },
-    { "topic": "culture", "text": "Nomad families in Somaliland build a round hut called an aqal from bent branches and woven mats. When it is time to move, they take it apart and load it onto a camel." },
-    { "topic": "animals", "text": "Camels are everywhere in Somaliland. They carry heavy loads, give rich milk, and are so important that a family's wealth is often counted in camels." },
-    { "topic": "animals", "text": "A tiny antelope called the dik-dik lives in Somaliland's dry bushland. It is only about as tall as a house cat and makes a whistling sound when it is startled." },
-    { "topic": "animals", "text": "Cheetahs, the fastest land animals on Earth, still roam the wild lands of Somaliland. Some people there work hard to keep them safe." },
-    { "topic": "history", "text": "Long ago, traders from this coast sold frankincense and myrrh, sweet-smelling tree sap, to ancient Egyptians and Romans who burned it like incense." },
-    { "topic": "science", "text": "Frankincense comes from scraggly trees that grow on rocky hills in Somaliland. Harvesters make small cuts in the bark, and the sticky sap dries into golden drops." },
-    { "topic": "music", "text": "Somali music often features an instrument called the kaban, a round-bellied cousin of the guitar, along with hand drums and clapping." },
-    { "topic": "music", "text": "At celebrations, people dance the dhaanto, a bouncing folk dance that is said to copy the rolling walk of a camel." },
-    { "topic": "government", "text": "Somaliland runs its own government from the city of Hargeisa. Its flag has green, white, and red stripes with a black star in the middle." },
-    { "topic": "holidays", "text": "At the end of the fasting month of Ramadan, families in Somaliland celebrate Eid with new clothes, visits to relatives, and plates of sweets and spiced rice." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Somaliland. Kids kick balls around dusty fields in Hargeisa, and crowds gather to watch big matches." },
-    { "topic": "fun", "text": "In Hargeisa's camel market, buyers and sellers bargain over hundreds of camels. Buyers check a camel's teeth and hump carefully before deciding which one to take home." }
+    {
+      "topic": "geography",
+      "text": "Somaliland sits on the Horn of Africa, the pointy corner of the continent that sticks out toward Arabia. Its long northern coast faces the warm Gulf of Aden.",
+      "levels": {
+        "starter": "Somaliland is on the Horn of Africa. Its coast faces warm water!",
+        "early": "Somaliland sits on the Horn of Africa. Its long coast faces the warm Gulf of Aden!",
+        "growing": "Somaliland sits on the Horn of Africa, a pointy corner that sticks out toward Arabia. Its long northern coast faces the warm Gulf of Aden."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The capital city, Hargeisa, sits high in the hills about 4,300 feet above sea level, so its nights are cooler than the hot, dry coast far below.",
+      "levels": {
+        "starter": "Hargeisa is up high in the hills. Its nights are cool!",
+        "early": "Hargeisa, the capital, sits high in the hills. Its nights are cooler than the hot coast!",
+        "growing": "The capital, Hargeisa, sits high in the hills, about 4,300 feet above sea level. That makes its nights cooler than the hot, dry coast far below."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Much of Somaliland is dry, rocky land where little rain falls. Camels, goats, and sheep graze across wide plains between scattered acacia trees.",
+      "levels": {
+        "starter": "Much of Somaliland is dry. Camels and goats eat grass there!",
+        "early": "Much of Somaliland is dry, rocky land with little rain. Camels, goats, and sheep graze on wide plains!",
+        "growing": "Much of Somaliland is dry, rocky land where little rain falls. Camels, goats, and sheep graze on wide plains dotted with acacia trees."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "In the Cal Madow mountains, cool mist drifts in from the sea and waters a surprising green forest of juniper trees high above the desert.",
+      "levels": {
+        "starter": "Cool mist waters a green forest. It is high in the mountains!",
+        "early": "Sea mist drifts into the Cal Madow mountains. It waters a surprising green forest!",
+        "growing": "In the Cal Madow mountains, cool mist drifts in from the sea. It waters a surprising green forest of juniper trees, high above the desert."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "A few million people live in Somaliland. The biggest city is Hargeisa, where about a million people live, work, and shop in busy markets.",
+      "levels": {
+        "starter": "Lots of people live in Somaliland. Hargeisa is the biggest city!",
+        "early": "A few million people live in Somaliland. About a million of them live in Hargeisa!",
+        "growing": "A few million people live in Somaliland. About a million live in Hargeisa, the biggest city. People there work and shop in busy markets."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Somaliland speak Somali, a language full of poetry and proverbs. Many people also learn Arabic and English at school.",
+      "levels": {
+        "starter": "People in Somaliland speak Somali. It is full of poems!",
+        "early": "People in Somaliland speak Somali, a language full of poetry. Many also learn Arabic and English!",
+        "growing": "People in Somaliland speak Somali, a language full of poetry and proverbs. At school, many people also learn Arabic and English."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "For most of history, Somali was a spoken language only. People memorized long poems and passed them down by heart, and the language got its official alphabet in 1972.",
+      "levels": {
+        "starter": "Long ago, Somali was not written down! People learned poems by heart.",
+        "early": "For most of history, Somali was only spoken. People learned long poems by heart! Its alphabet came in 1972.",
+        "growing": "For most of history, Somali was only a spoken language. People memorized long poems and passed them down by heart. Somali got its official alphabet in 1972."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Almost everyone in Somaliland is Muslim. Five times a day, the call to prayer rings out from mosques in every town and village.",
+      "levels": {
+        "starter": "Almost everyone in Somaliland is Muslim! The call to prayer rings out.",
+        "early": "Almost everyone in Somaliland is Muslim. Five times a day, the call to prayer rings out!",
+        "growing": "Almost everyone in Somaliland is Muslim. In every town and village, mosques sound the call to prayer five times a day."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Near Hargeisa are the caves of Laas Geel, where people painted pictures of cows, dogs, and giraffes on the rock walls thousands of years ago. The colors are still bright after all this time.",
+      "levels": {
+        "starter": "Laas Geel has very old cave art! It shows cows and giraffes.",
+        "early": "Near Hargeisa are the caves of Laas Geel. Long ago, people painted cows and giraffes on the walls!",
+        "growing": "Near Hargeisa are the caves of Laas Geel. Thousands of years ago, people painted cows, dogs, and giraffes on the rock walls. The colors are still bright!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Berbera is Somaliland's main port, where big ships load up camels, sheep, and goats to carry across the sea. It also has long, sandy beaches with warm water.",
+      "levels": {
+        "starter": "Big ships at Berbera carry camels! It has sandy beaches too.",
+        "early": "Berbera is Somaliland's main port. Big ships load up camels, sheep, and goats there!",
+        "growing": "Berbera is Somaliland's main port. Big ships load up camels, sheep, and goats there to carry across the sea. It also has long, sandy beaches with warm water."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite breakfast in Somaliland is canjeero, a soft, spongy pancake with little holes. People tear it into pieces and dip it in sweet tea or eat it with honey.",
+      "levels": {
+        "starter": "Canjeero is a soft pancake! People dip it in tea.",
+        "early": "Canjeero is a favorite breakfast in Somaliland. It is a soft, spongy pancake with little holes!",
+        "growing": "A favorite breakfast in Somaliland is canjeero, a soft, spongy pancake with little holes. People tear it into pieces to dip in sweet tea, or eat it with honey."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Camel milk is a special drink in Somaliland. Herders say it keeps them strong, and families drink it fresh or let it sour into a tangy treat.",
+      "levels": {
+        "starter": "People in Somaliland drink camel milk! Herders say it makes them strong.",
+        "early": "Camel milk is a special drink in Somaliland. Herders say it keeps them strong!",
+        "growing": "Camel milk is a special drink in Somaliland. Herders say it keeps them strong. Families drink it fresh or let it sour into a tangy treat."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Somalis are often called a nation of poets. For hundreds of years, people have made up long poems about camels, rain, love, and home, and recited them from memory.",
+      "levels": {
+        "starter": "Somalis love poems! People say long poems from memory.",
+        "early": "Somalis are often called a nation of poets. People recite long poems by heart!",
+        "growing": "Somalis are often called a nation of poets. For centuries, people have made up long poems about camels, rain, love, and home. They recite them from memory."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Nomad families in Somaliland build a round hut called an aqal from bent branches and woven mats. When it is time to move, they take it apart and load it onto a camel.",
+      "levels": {
+        "starter": "Nomad families build a round hut! A camel carries it when they move.",
+        "early": "Nomad families build a round hut called an aqal. When they move, it goes onto a camel!",
+        "growing": "Nomad families in Somaliland build a round hut called an aqal. It is made from bent branches and woven mats. To move, they take it apart and load it onto a camel."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Camels are everywhere in Somaliland. They carry heavy loads, give rich milk, and are so important that a family's wealth is often counted in camels.",
+      "levels": {
+        "starter": "Camels are all over Somaliland! They give milk and carry loads.",
+        "early": "Camels are everywhere in Somaliland. They carry heavy loads and give rich milk!",
+        "growing": "Camels are everywhere in Somaliland. They carry heavy loads and give rich milk. They are so important that a family's wealth is often counted in camels!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "A tiny antelope called the dik-dik lives in Somaliland's dry bushland. It is only about as tall as a house cat and makes a whistling sound when it is startled.",
+      "levels": {
+        "starter": "The dik-dik is a tiny antelope. It is about cat size!",
+        "early": "The dik-dik is a tiny antelope in Somaliland. It is only about as tall as a house cat!",
+        "growing": "A tiny antelope called the dik-dik lives in Somaliland's dry bushland. It is only about as tall as a house cat. When startled, it makes a whistling sound!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Cheetahs, the fastest land animals on Earth, still roam the wild lands of Somaliland. Some people there work hard to keep them safe.",
+      "levels": {
+        "starter": "Cheetahs live in Somaliland! They are the fastest on land.",
+        "early": "Cheetahs are the fastest land animals on Earth. They still roam wild in Somaliland!",
+        "growing": "Cheetahs are the fastest land animals on Earth, and some still roam wild in Somaliland. Some people there work hard to keep them safe."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, traders from this coast sold frankincense and myrrh, sweet-smelling tree sap, to ancient Egyptians and Romans who burned it like incense.",
+      "levels": {
+        "starter": "Long ago, people here sold sweet-smelling sap! Egyptians bought it.",
+        "early": "Long ago, traders here sold frankincense and myrrh. These are sweet-smelling tree saps!",
+        "growing": "Long ago, traders from this coast sold frankincense and myrrh, which are sweet-smelling tree saps. Ancient Egyptians and Romans burned them like incense."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Frankincense comes from scraggly trees that grow on rocky hills in Somaliland. Harvesters make small cuts in the bark, and the sticky sap dries into golden drops.",
+      "levels": {
+        "starter": "Frankincense comes from trees! The sap dries into gold drops.",
+        "early": "Frankincense comes from scraggly trees in Somaliland. The sticky sap dries into golden drops!",
+        "growing": "Frankincense comes from scraggly trees on Somaliland's rocky hills. Harvesters make small cuts in the bark. Then the sticky sap dries into golden drops."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Somali music often features an instrument called the kaban, a round-bellied cousin of the guitar, along with hand drums and clapping.",
+      "levels": {
+        "starter": "Somali music uses the kaban. It is like a guitar!",
+        "early": "Somali music often uses the kaban. It is a cousin of the guitar! Drums and clapping join in.",
+        "growing": "Somali music often features the kaban, a round-bellied cousin of the guitar. Hand drums and clapping often join in!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "At celebrations, people dance the dhaanto, a bouncing folk dance that is said to copy the rolling walk of a camel.",
+      "levels": {
+        "starter": "People dance the dhaanto! It is said to copy camels.",
+        "early": "At parties, people dance the dhaanto. It is said to copy how a camel walks!",
+        "growing": "At celebrations, people dance the dhaanto, a bouncing folk dance. It is said to copy the rolling walk of a camel!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Somaliland runs its own government from the city of Hargeisa. Its flag has green, white, and red stripes with a black star in the middle.",
+      "levels": {
+        "starter": "Somaliland has a flag. It has a black star!",
+        "early": "Somaliland runs its own government from Hargeisa. Its flag has a black star in the middle!",
+        "growing": "From the city of Hargeisa, Somaliland runs its own government. Its flag has green, white, and red stripes and a black star in the middle."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "At the end of the fasting month of Ramadan, families in Somaliland celebrate Eid with new clothes, visits to relatives, and plates of sweets and spiced rice.",
+      "levels": {
+        "starter": "Eid comes after Ramadan! People wear new clothes and eat sweets.",
+        "early": "At the end of Ramadan, families in Somaliland celebrate Eid. They wear new clothes and eat sweets!",
+        "growing": "At the end of Ramadan, the month of fasting, families in Somaliland celebrate Eid. They wear new clothes, visit relatives, and share plates of sweets and spiced rice."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Somaliland. Kids kick balls around dusty fields in Hargeisa, and crowds gather to watch big matches.",
+      "levels": {
+        "starter": "Kids in Somaliland love soccer! They play on dusty fields.",
+        "early": "Soccer is the favorite sport in Somaliland. Kids kick balls around dusty fields in Hargeisa!",
+        "growing": "In Somaliland, soccer is the favorite sport. Kids kick balls around dusty fields in Hargeisa, and crowds gather to watch big matches."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "In Hargeisa's camel market, buyers and sellers bargain over hundreds of camels. Buyers check a camel's teeth and hump carefully before deciding which one to take home.",
+      "levels": {
+        "starter": "Hargeisa has a big camel market! Buyers check camel teeth.",
+        "early": "Hargeisa has a camel market with hundreds of camels. Buyers check each camel's teeth and hump!",
+        "growing": "In Hargeisa's camel market, buyers and sellers bargain over hundreds of camels. Before picking one to take home, buyers carefully check its teeth and hump."
+      }
+    }
   ]
 }

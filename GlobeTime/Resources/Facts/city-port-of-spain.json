@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-tto",
   "facts": [
-    { "topic": "government", "text": "Port of Spain is the capital of Trinidad and Tobago, a country made of two islands. The lawmakers meet in a big building downtown that is painted red and called the Red House." },
-    { "topic": "geography", "text": "Port of Spain sits on the northwest corner of Trinidad, facing a calm gulf. The coast of Venezuela in South America is just a short boat ride away across the water." },
-    { "topic": "geography", "text": "Steep green mountains called the Northern Range rise right behind Port of Spain. A twisty road over them leads to Maracas Bay, a beach with palm trees and crashing waves." },
-    { "topic": "geography", "text": "Trinidad was once connected to South America, so the animals near Port of Spain, like howler monkeys and ocelots, are more like those in the Amazon than on other islands." },
-    { "topic": "population", "text": "Only about 40,000 people live inside Port of Spain itself, but hundreds of thousands more live in the towns and suburbs stretching out from it along the coast." },
-    { "topic": "culture", "text": "People in Port of Spain come from many backgrounds, with roots in Africa, India, Europe, China, and the Middle East. Trinidadians say their country is a callaloo, a stew where everything mixes." },
-    { "topic": "music", "text": "The steelpan was invented in Port of Spain. People discovered they could hammer old oil drums into dents that each play a different note, creating a whole new instrument!" },
-    { "topic": "music", "text": "Calypso and soca music were born in Port of Spain. Calypso songs tell clever stories, and soca is fast dance music that keeps everyone jumping." },
-    { "topic": "holidays", "text": "Port of Spain hosts the biggest Carnival in the Caribbean. For two days, the streets fill with glittering feathered costumes, steel bands, and dancing from dawn until night." },
-    { "topic": "culture", "text": "During Carnival, tall figures called moko jumbies dance through Port of Spain on stilts, towering high above the crowd in bright costumes." },
-    { "topic": "landmarks", "text": "The Queen's Park Savannah is a huge grassy park in the heart of Port of Spain. The road around it is more than 2 miles long, and people say it is the biggest roundabout in the world." },
-    { "topic": "landmarks", "text": "Along one side of the Savannah stand seven fancy old mansions called the Magnificent Seven. One of them looks just like a Scottish castle with turrets." },
-    { "topic": "landmarks", "text": "Next to the Savannah are the Botanic Gardens, with giant trees and flowering plants from around the world, and a small zoo where kids can see ocelots and parrots." },
-    { "topic": "animals", "text": "At sunset, thousands of bright red scarlet ibises fly home to roost in the Caroni Swamp just south of Port of Spain. The trees look like they are covered in red flowers." },
-    { "topic": "animals", "text": "Trinidad's first people called the island the land of the hummingbird. More than a dozen kinds of hummingbirds buzz around the gardens of Port of Spain." },
-    { "topic": "food", "text": "The favorite street food in Port of Spain is doubles, two soft fried breads filled with curried chickpeas and topped with spicy or sweet sauces." },
-    { "topic": "food", "text": "At Maracas Bay near Port of Spain, people line up for bake and shark, a fried fish sandwich piled high with toppings like pineapple, garlic sauce, and salad." },
-    { "topic": "food", "text": "Families in Port of Spain cook roti, soft flatbread wrapped around curry, and callaloo, a creamy green soup made from leaves, okra, and coconut milk." },
-    { "topic": "language", "text": "English is the official language in Port of Spain, but people speak it with their own flavor. To lime means to hang out with friends and relax." },
-    { "topic": "religion", "text": "Port of Spain has churches, Hindu temples, and mosques side by side. Christians, Hindus, and Muslims all celebrate their holidays, and many are national holidays for everyone." },
-    { "topic": "holidays", "text": "For the Hindu festival of Divali, families around Port of Spain light hundreds of small clay lamps called deyas, so whole streets glow at night." },
-    { "topic": "sports", "text": "Cricket is the big sport in Port of Spain. The Queen's Park Oval is one of the oldest cricket grounds in the Caribbean, and crowds cheer and play music during matches." },
-    { "topic": "people", "text": "Brian Lara, one of the greatest cricket batsmen ever, comes from Trinidad. A wide walkway in downtown Port of Spain is named the Brian Lara Promenade in his honor." },
-    { "topic": "history", "text": "Spanish settlers started the town and called it Puerto de Espana, which is where the name Port of Spain comes from. Later, the British ruled the island for a long time." },
-    { "topic": "history", "text": "Christopher Columbus named the island Trinidad, which means trinity, when he saw three hills rising from the sea more than 500 years ago." }
+    {
+      "topic": "government",
+      "text": "Port of Spain is the capital of Trinidad and Tobago, a country made of two islands. The lawmakers meet in a big building downtown that is painted red and called the Red House.",
+      "levels": {
+        "starter": "Port of Spain is a capital city. Lawmakers meet in the Red House!",
+        "early": "Port of Spain is the capital of Trinidad and Tobago. Lawmakers meet in the big Red House!",
+        "growing": "Port of Spain is the capital of Trinidad and Tobago, a country of two islands. Its lawmakers meet downtown in a big red building called the Red House."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Port of Spain sits on the northwest corner of Trinidad, facing a calm gulf. The coast of Venezuela in South America is just a short boat ride away across the water.",
+      "levels": {
+        "starter": "Port of Spain faces a calm gulf. South America is close by!",
+        "early": "Port of Spain sits on a calm gulf. Venezuela is just a short boat ride away!",
+        "growing": "Port of Spain sits on the northwest corner of Trinidad, facing a calm gulf. Across the water, the coast of Venezuela is just a short boat ride away."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Steep green mountains called the Northern Range rise right behind Port of Spain. A twisty road over them leads to Maracas Bay, a beach with palm trees and crashing waves.",
+      "levels": {
+        "starter": "Green mountains rise behind Port of Spain. A twisty road goes to a beach!",
+        "early": "Steep green mountains rise behind Port of Spain. A twisty road leads to a beach called Maracas Bay!",
+        "growing": "Steep green mountains called the Northern Range rise right behind Port of Spain. A twisty road over them leads to Maracas Bay, with palm trees and crashing waves."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Trinidad was once connected to South America, so the animals near Port of Spain, like howler monkeys and ocelots, are more like those in the Amazon than on other islands.",
+      "levels": {
+        "starter": "Trinidad was once joined to South America. Its animals are like Amazon ones!",
+        "early": "Trinidad was once joined to South America. So its animals are a lot like Amazon animals!",
+        "growing": "Trinidad was once connected to South America. Animals near Port of Spain include howler monkeys and ocelots. They are more like Amazon animals than those on other islands!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Only about 40,000 people live inside Port of Spain itself, but hundreds of thousands more live in the towns and suburbs stretching out from it along the coast.",
+      "levels": {
+        "starter": "Port of Spain itself is small. Many more people live nearby!",
+        "early": "Only about 40,000 people live inside Port of Spain. Hundreds of thousands more live in nearby towns!",
+        "growing": "Only about 40,000 people live inside Port of Spain itself. Hundreds of thousands more live in the towns and suburbs stretching out along the coast."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "People in Port of Spain come from many backgrounds, with roots in Africa, India, Europe, China, and the Middle East. Trinidadians say their country is a callaloo, a stew where everything mixes.",
+      "levels": {
+        "starter": "People here come from many places. They say it is like a stew!",
+        "early": "People in Port of Spain come from many backgrounds. Trinidadians say their country is a callaloo, a mixed stew!",
+        "growing": "People in Port of Spain come from many backgrounds. Their roots are in Africa, India, Europe, China, and the Middle East. Trinidadians call their country a callaloo, a stew where everything mixes!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The steelpan was invented in Port of Spain. People discovered they could hammer old oil drums into dents that each play a different note, creating a whole new instrument!",
+      "levels": {
+        "starter": "The steelpan comes from Port of Spain! People made it from oil drums.",
+        "early": "The steelpan was invented in Port of Spain. Each dent in an old oil drum plays a note!",
+        "growing": "The steelpan was invented in Port of Spain. People found they could hammer old oil drums into dents. Each dent plays a different note, making a whole new instrument!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Calypso and soca music were born in Port of Spain. Calypso songs tell clever stories, and soca is fast dance music that keeps everyone jumping.",
+      "levels": {
+        "starter": "Port of Spain made calypso and soca! Soca keeps everyone jumping.",
+        "early": "Calypso and soca music were born in Port of Spain. Calypso tells stories, and soca makes you jump!",
+        "growing": "Calypso and soca music both began in Port of Spain. Calypso songs tell clever stories. Soca is fast dance music that keeps everyone jumping!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Port of Spain hosts the biggest Carnival in the Caribbean. For two days, the streets fill with glittering feathered costumes, steel bands, and dancing from dawn until night.",
+      "levels": {
+        "starter": "Port of Spain has a huge Carnival! People dance all day.",
+        "early": "Port of Spain has the biggest Carnival in the Caribbean. People dance in feathered costumes for two days!",
+        "growing": "Port of Spain hosts the biggest Carnival in the Caribbean. For two days, the streets fill with glittering feathered costumes and steel bands. People dance from dawn until night!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "During Carnival, tall figures called moko jumbies dance through Port of Spain on stilts, towering high above the crowd in bright costumes.",
+      "levels": {
+        "starter": "Moko jumbies dance on stilts! They are very tall.",
+        "early": "At Carnival, moko jumbies dance on tall stilts! They tower over the crowd in Port of Spain.",
+        "growing": "During Carnival, tall figures called moko jumbies dance through Port of Spain on stilts. In bright costumes, they tower high above the crowd!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Queen's Park Savannah is a huge grassy park in the heart of Port of Spain. The road around it is more than 2 miles long, and people say it is the biggest roundabout in the world.",
+      "levels": {
+        "starter": "Port of Spain has a huge park. Some call its road the biggest roundabout!",
+        "early": "Queen's Park Savannah is a huge park. Its loop road is over 2 miles long. Some call it the world's biggest roundabout!",
+        "growing": "Queen's Park Savannah is a huge park in Port of Spain. The road around it is more than 2 miles long. People say it is the world's biggest roundabout!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Along one side of the Savannah stand seven fancy old mansions called the Magnificent Seven. One of them looks just like a Scottish castle with turrets.",
+      "levels": {
+        "starter": "There are seven fancy old houses here. One looks like a castle!",
+        "early": "Seven fancy old mansions are called the Magnificent Seven. One looks just like a Scottish castle!",
+        "growing": "Along one side of the Savannah stand seven fancy old mansions called the Magnificent Seven. One of them looks just like a Scottish castle, with turrets!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Next to the Savannah are the Botanic Gardens, with giant trees and flowering plants from around the world, and a small zoo where kids can see ocelots and parrots.",
+      "levels": {
+        "starter": "Port of Spain has big gardens. A small zoo has parrots!",
+        "early": "The Botanic Gardens have plants from all over the world. A small zoo nearby has ocelots and parrots!",
+        "growing": "The Botanic Gardens sit next to the Savannah. They have giant trees and flowering plants from around the world. A small zoo there lets kids see ocelots and parrots!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "At sunset, thousands of bright red scarlet ibises fly home to roost in the Caroni Swamp just south of Port of Spain. The trees look like they are covered in red flowers.",
+      "levels": {
+        "starter": "Red birds fly home at sunset. The trees look like red flowers!",
+        "early": "At sunset, thousands of scarlet ibises fly home to roost. The trees look covered in red flowers!",
+        "growing": "At sunset, thousands of scarlet ibises fly home to roost in the Caroni Swamp. It is just south of Port of Spain. The trees look like they are covered in red flowers!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Trinidad's first people called the island the land of the hummingbird. More than a dozen kinds of hummingbirds buzz around the gardens of Port of Spain.",
+      "levels": {
+        "starter": "Trinidad was called land of the hummingbird! Many kinds buzz in Port of Spain.",
+        "early": "Trinidad's first people called it the land of the hummingbird. More than a dozen kinds live here!",
+        "growing": "The island's first people called Trinidad the land of the hummingbird. More than a dozen kinds of hummingbirds zip around the gardens of Port of Spain."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The favorite street food in Port of Spain is doubles, two soft fried breads filled with curried chickpeas and topped with spicy or sweet sauces.",
+      "levels": {
+        "starter": "Doubles are two soft fried breads. They have chickpeas inside!",
+        "early": "The favorite street food in Port of Spain is doubles. It is fried bread with curried chickpeas!",
+        "growing": "Doubles is the favorite street food in Port of Spain. It is two soft fried breads filled with curried chickpeas. Spicy or sweet sauces go on top!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "At Maracas Bay near Port of Spain, people line up for bake and shark, a fried fish sandwich piled high with toppings like pineapple, garlic sauce, and salad.",
+      "levels": {
+        "starter": "Bake and shark is a fish sandwich. People line up for it!",
+        "early": "At Maracas Bay, people line up for bake and shark. It is a fried fish sandwich!",
+        "growing": "At Maracas Bay near Port of Spain, people line up for bake and shark. This fried fish sandwich is piled high with toppings like pineapple, garlic sauce, and salad."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Families in Port of Spain cook roti, soft flatbread wrapped around curry, and callaloo, a creamy green soup made from leaves, okra, and coconut milk.",
+      "levels": {
+        "starter": "Families in Port of Spain cook roti. It is bread with curry inside!",
+        "early": "Families in Port of Spain cook roti. It is soft bread wrapped around curry! Callaloo is a creamy green soup.",
+        "growing": "Families in Port of Spain cook roti, soft flatbread wrapped around curry. They also make callaloo, a creamy green soup made from leaves, okra, and coconut milk."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is the official language in Port of Spain, but people speak it with their own flavor. To lime means to hang out with friends and relax.",
+      "levels": {
+        "starter": "People in Port of Spain speak English. To lime means to hang out!",
+        "early": "English is the official language in Port of Spain. To lime means to hang out with friends!",
+        "growing": "In Port of Spain, English is the official language. People speak it with their own flavor. To lime means to hang out with friends and relax!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Port of Spain has churches, Hindu temples, and mosques side by side. Christians, Hindus, and Muslims all celebrate their holidays, and many are national holidays for everyone.",
+      "levels": {
+        "starter": "Churches and mosques sit side by side! Many holidays are for all.",
+        "early": "Churches, temples, and mosques stand side by side here. Many of their holidays are national holidays!",
+        "growing": "In Port of Spain, churches, Hindu temples, and mosques stand side by side. Christians, Hindus, and Muslims all celebrate their holidays. Many are national holidays for everyone!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "For the Hindu festival of Divali, families around Port of Spain light hundreds of small clay lamps called deyas, so whole streets glow at night.",
+      "levels": {
+        "starter": "For Divali, families light little lamps. Whole streets glow!",
+        "early": "For Divali, families light hundreds of small clay lamps. Whole streets around Port of Spain glow at night!",
+        "growing": "Divali is a Hindu festival. Families around Port of Spain light hundreds of small clay lamps called deyas. Whole streets glow at night!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Cricket is the big sport in Port of Spain. The Queen's Park Oval is one of the oldest cricket grounds in the Caribbean, and crowds cheer and play music during matches.",
+      "levels": {
+        "starter": "Cricket is a big sport here. Fans play music at games!",
+        "early": "Cricket is the big sport in Port of Spain. Crowds cheer and play music at matches!",
+        "growing": "Cricket is the big sport in Port of Spain. The Queen's Park Oval is one of the oldest cricket grounds in the Caribbean. During matches, crowds cheer and play music!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Brian Lara, one of the greatest cricket batsmen ever, comes from Trinidad. A wide walkway in downtown Port of Spain is named the Brian Lara Promenade in his honor.",
+      "levels": {
+        "starter": "Brian Lara is a cricket star. A walkway is named for him!",
+        "early": "Brian Lara is one of the greatest cricket batsmen ever. A walkway in Port of Spain is named for him!",
+        "growing": "Brian Lara, one of the greatest cricket batsmen ever, comes from Trinidad. In his honor, a wide walkway downtown is called the Brian Lara Promenade."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Spanish settlers started the town and called it Puerto de Espana, which is where the name Port of Spain comes from. Later, the British ruled the island for a long time.",
+      "levels": {
+        "starter": "Spanish settlers started Port of Spain. Later, the British ruled!",
+        "early": "Spanish settlers named the town Puerto de Espana. That is where Port of Spain comes from!",
+        "growing": "Spanish settlers started the town and named it Puerto de Espana. That is how Port of Spain got its name. Later, the British ruled the island for a long time."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Christopher Columbus named the island Trinidad, which means trinity, when he saw three hills rising from the sea more than 500 years ago.",
+      "levels": {
+        "starter": "Trinidad means trinity. Columbus saw three hills there!",
+        "early": "Christopher Columbus named the island Trinidad, which means trinity. He saw three hills rising from the sea!",
+        "growing": "More than 500 years ago, Christopher Columbus saw three hills rising from the sea. He named the island Trinidad, which means trinity."
+      }
+    }
   ]
 }

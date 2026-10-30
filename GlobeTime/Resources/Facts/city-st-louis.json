@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-mo",
   "facts": [
-    { "topic": "landmarks", "text": "The Gateway Arch in Saint Louis is 630 feet tall, the tallest monument in the United States, and it is just as wide at the bottom as it is tall." },
-    { "topic": "landmarks", "text": "Visitors ride tiny egg-shaped tram cars up inside the legs of the Gateway Arch to peek out of little windows at the very top." },
-    { "topic": "landmarks", "text": "Forest Park in Saint Louis is bigger than New York's Central Park, and it holds a free zoo, a free art museum and a free science center." },
-    { "topic": "geography", "text": "Saint Louis sits on the western bank of the mighty Mississippi River, and just north of the city the Missouri River flows in to join it." },
-    { "topic": "history", "text": "Saint Louis was founded in 1764 by French fur traders, and it was named after King Louis the Ninth of France, who was later made a saint." },
-    { "topic": "history", "text": "Saint Louis is called the Gateway to the West because the explorers Lewis and Clark set off from near the city in 1804 to explore the lands all the way to the Pacific Ocean." },
-    { "topic": "history", "text": "In 1904 Saint Louis hosted a giant World's Fair in Forest Park, and that same year the city held the first Olympic Games ever in the United States." },
-    { "topic": "food", "text": "Many people say the ice cream cone became popular at the 1904 World's Fair in Saint Louis, when a waffle seller rolled his waffles into cones to hold ice cream." },
-    { "topic": "food", "text": "Toasted ravioli is a Saint Louis favorite, little pasta pockets that are breaded and fried until crunchy and then dipped in tomato sauce." },
-    { "topic": "food", "text": "Saint Louis-style pizza has a thin, crackery crust and is cut into little squares instead of triangles, and gooey butter cake is the city's famous sticky, sweet dessert." },
-    { "topic": "population", "text": "About 300,000 people live inside the city of Saint Louis, and nearly 3 million live in the towns and suburbs spread around it." },
-    { "topic": "language", "text": "People in Saint Louis speak English, but because French settlers founded the city, many streets and neighborhoods still have French names like Laclede, Chouteau and Soulard." },
-    { "topic": "religion", "text": "The Cathedral Basilica of Saint Louis is covered inside with more than 40 million tiny pieces of colored glass, one of the largest mosaic collections in the whole world." },
-    { "topic": "culture", "text": "The neighborhood called The Hill in Saint Louis was settled by Italian families, and it is still full of Italian bakeries and restaurants, with fire hydrants painted red, white and green." },
-    { "topic": "culture", "text": "Every winter, the Soulard neighborhood of Saint Louis throws one of the biggest Mardi Gras celebrations in the country, with parades, beads and even a parade for dogs in costumes." },
-    { "topic": "sports", "text": "Saint Louis loves its baseball team, the Cardinals, and on game days downtown turns into a sea of red shirts and caps near Busch Stadium." },
-    { "topic": "sports", "text": "Hockey fans in Saint Louis cheer for the Blues, a team named after a famous old song about the city called the Saint Louis Blues." },
-    { "topic": "music", "text": "Saint Louis is a city of music, where Scott Joplin wrote ragtime piano tunes and Chuck Berry, one of the fathers of rock and roll, grew up and played his guitar." },
-    { "topic": "science", "text": "Engineers in Saint Louis built the Mercury and Gemini space capsules that carried America's first astronauts into orbit around the Earth." },
-    { "topic": "science", "text": "The Missouri Botanical Garden in Saint Louis is one of the oldest in the country, and its Climatron is a giant glass dome where a warm rainforest grows all year long." },
-    { "topic": "animals", "text": "The Saint Louis Zoo is free to visit, and it is home to penguins, hippos, giraffes and a herd of elephants." },
-    { "topic": "fun", "text": "The City Museum in Saint Louis is a giant playground built from old airplanes, a school bus and scrap metal, with slides that twist down ten stories and caves to crawl through." },
-    { "topic": "holidays", "text": "On the Fourth of July, Saint Louis holds a big fair under the Gateway Arch with music and fireworks that light up the river." },
-    { "topic": "people", "text": "Charles Lindbergh named his airplane the Spirit of Saint Louis to thank the people of the city who paid for it, and in 1927 he flew it alone across the Atlantic Ocean." },
-    { "topic": "government", "text": "Saint Louis is unusual because it is not part of any county, so the city runs its own schools, parks and roads all by itself." }
+    {
+      "topic": "landmarks",
+      "text": "The Gateway Arch in Saint Louis is 630 feet tall, the tallest monument in the United States, and it is just as wide at the bottom as it is tall.",
+      "levels": {
+        "starter": "The Gateway Arch is so tall! It is just as wide too.",
+        "early": "The Gateway Arch in Saint Louis is 630 feet tall! It is just as wide at the bottom.",
+        "growing": "At 630 feet tall, the Gateway Arch is the tallest monument in the United States. It is just as wide at the bottom as it is tall!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Visitors ride tiny egg-shaped tram cars up inside the legs of the Gateway Arch to peek out of little windows at the very top.",
+      "levels": {
+        "starter": "Tiny cars go up inside the Arch! They look like eggs.",
+        "early": "Visitors ride tiny egg-shaped cars up inside the Gateway Arch. They peek out little windows at the top!",
+        "growing": "Visitors ride tiny egg-shaped tram cars up inside the legs of the Gateway Arch. At the very top, they peek out of little windows!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Forest Park in Saint Louis is bigger than New York's Central Park, and it holds a free zoo, a free art museum and a free science center.",
+      "levels": {
+        "starter": "Forest Park is bigger than Central Park! It has a free zoo.",
+        "early": "Forest Park in Saint Louis is bigger than Central Park! It has a free zoo, art museum, and science center.",
+        "growing": "Forest Park in Saint Louis is bigger than New York's Central Park. It holds a free zoo, a free art museum, and a free science center!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Saint Louis sits on the western bank of the mighty Mississippi River, and just north of the city the Missouri River flows in to join it.",
+      "levels": {
+        "starter": "Saint Louis is by a big river. It is the Mississippi River!",
+        "early": "Saint Louis sits on the mighty Mississippi River. The Missouri River joins it just north of the city!",
+        "growing": "Saint Louis sits on the western bank of the mighty Mississippi River. Just north of the city, the Missouri River flows in to join it."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Saint Louis was founded in 1764 by French fur traders, and it was named after King Louis the Ninth of France, who was later made a saint.",
+      "levels": {
+        "starter": "Saint Louis is named for a king! He was later made a saint.",
+        "early": "French fur traders started Saint Louis in 1764. It is named after King Louis the Ninth of France!",
+        "growing": "Saint Louis was founded in 1764 by French fur traders. It is named for France's King Louis the Ninth, who was later made a saint."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Saint Louis is called the Gateway to the West because the explorers Lewis and Clark set off from near the city in 1804 to explore the lands all the way to the Pacific Ocean.",
+      "levels": {
+        "starter": "Lewis and Clark started near Saint Louis. It is the Gateway to the West!",
+        "early": "Saint Louis is called the Gateway to the West. Lewis and Clark set off from near the city!",
+        "growing": "Saint Louis is called the Gateway to the West. In 1804, explorers Lewis and Clark set off from near the city. They explored all the way to the Pacific Ocean!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1904 Saint Louis hosted a giant World's Fair in Forest Park, and that same year the city held the first Olympic Games ever in the United States.",
+      "levels": {
+        "starter": "Saint Louis had a big World's Fair! It had the Olympic Games too.",
+        "early": "In 1904, Saint Louis had a giant World's Fair. It also held the first Olympics in America!",
+        "growing": "In 1904, Saint Louis hosted a giant World's Fair in Forest Park. That same year, the city held the first Olympic Games ever in the United States!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Many people say the ice cream cone became popular at the 1904 World's Fair in Saint Louis, when a waffle seller rolled his waffles into cones to hold ice cream.",
+      "levels": {
+        "starter": "Ice cream in a cone! Many say Saint Louis made it popular.",
+        "early": "Many say ice cream cones got popular in Saint Louis. A waffle seller rolled waffles into cones!",
+        "growing": "At the 1904 World's Fair in Saint Louis, a waffle seller rolled waffles into cones. The cones held ice cream! Many say that made ice cream cones popular!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Toasted ravioli is a Saint Louis favorite, little pasta pockets that are breaded and fried until crunchy and then dipped in tomato sauce.",
+      "levels": {
+        "starter": "Toasted ravioli is a Saint Louis food! You dip it in sauce.",
+        "early": "Toasted ravioli is a Saint Louis favorite. These pasta pockets are fried until crunchy! Then you dip them in sauce.",
+        "growing": "Toasted ravioli is a Saint Louis favorite. Little pasta pockets are breaded and fried until crunchy, then dipped in tomato sauce."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Saint Louis-style pizza has a thin, crackery crust and is cut into little squares instead of triangles, and gooey butter cake is the city's famous sticky, sweet dessert.",
+      "levels": {
+        "starter": "Saint Louis pizza is cut into squares! Gooey butter cake is sweet.",
+        "early": "Saint Louis pizza is thin and cut into squares! Gooey butter cake is a sticky, sweet dessert.",
+        "growing": "Saint Louis-style pizza has a thin, crackery crust. It is cut into little squares instead of triangles! Gooey butter cake is the city's famous sticky, sweet dessert."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 300,000 people live inside the city of Saint Louis, and nearly 3 million live in the towns and suburbs spread around it.",
+      "levels": {
+        "starter": "Lots of people live in Saint Louis. Even more live around it!",
+        "early": "About 300,000 people live in Saint Louis. Nearly 3 million live in the towns around it!",
+        "growing": "The city of Saint Louis has about 300,000 people. Nearly 3 million live in the towns and suburbs spread around it."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Saint Louis speak English, but because French settlers founded the city, many streets and neighborhoods still have French names like Laclede, Chouteau and Soulard.",
+      "levels": {
+        "starter": "People in Saint Louis speak English. Many streets have French names!",
+        "early": "People in Saint Louis speak English. French settlers started the city. So many streets have French names!",
+        "growing": "People in Saint Louis speak English. French settlers founded the city, so many streets and neighborhoods have French names. Some are Laclede, Chouteau, and Soulard."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "The Cathedral Basilica of Saint Louis is covered inside with more than 40 million tiny pieces of colored glass, one of the largest mosaic collections in the whole world.",
+      "levels": {
+        "starter": "Tiny glass bits cover a church! It is in Saint Louis.",
+        "early": "A Saint Louis cathedral is covered in tiny glass pieces. There are more than 40 million of them!",
+        "growing": "The Cathedral Basilica of Saint Louis is covered inside with tiny pieces of colored glass. There are more than 40 million of them! It is one of the world's largest mosaic collections."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The neighborhood called The Hill in Saint Louis was settled by Italian families, and it is still full of Italian bakeries and restaurants, with fire hydrants painted red, white and green.",
+      "levels": {
+        "starter": "Italians settled The Hill. The hydrants are red, white, and green!",
+        "early": "Italian families settled The Hill in Saint Louis. It is still full of Italian bakeries! Fire hydrants are red, white, and green.",
+        "growing": "The Hill neighborhood in Saint Louis was settled by Italian families. It is still full of Italian bakeries and restaurants. Even the fire hydrants are painted red, white, and green!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every winter, the Soulard neighborhood of Saint Louis throws one of the biggest Mardi Gras celebrations in the country, with parades, beads and even a parade for dogs in costumes.",
+      "levels": {
+        "starter": "Soulard has a big Mardi Gras party! Dogs get a parade too.",
+        "early": "Every winter, Soulard throws a huge Mardi Gras party. There are parades and beads. There is even a dog parade!",
+        "growing": "Every winter, Soulard in Saint Louis throws one of the country's biggest Mardi Gras celebrations. There are parades, beads, and even a parade for dogs in costumes!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Saint Louis loves its baseball team, the Cardinals, and on game days downtown turns into a sea of red shirts and caps near Busch Stadium.",
+      "levels": {
+        "starter": "Saint Louis loves the Cardinals! Fans wear lots of red.",
+        "early": "Saint Louis loves its baseball team, the Cardinals. On game days, downtown fills with red shirts and caps!",
+        "growing": "Saint Louis loves its baseball team, the Cardinals. On game days, downtown turns into a sea of red near Busch Stadium! Fans wear red shirts and caps."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Hockey fans in Saint Louis cheer for the Blues, a team named after a famous old song about the city called the Saint Louis Blues.",
+      "levels": {
+        "starter": "The hockey team is the Blues. It is named for a song!",
+        "early": "Hockey fans in Saint Louis cheer for the Blues. The team is named after an old song!",
+        "growing": "Hockey fans in Saint Louis cheer for the Blues. The team is named after a famous old song called the Saint Louis Blues."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Saint Louis is a city of music, where Scott Joplin wrote ragtime piano tunes and Chuck Berry, one of the fathers of rock and roll, grew up and played his guitar.",
+      "levels": {
+        "starter": "Saint Louis is a music city! Chuck Berry played guitar there.",
+        "early": "Scott Joplin wrote ragtime tunes in Saint Louis. Chuck Berry grew up there and played guitar! He helped start rock and roll.",
+        "growing": "Saint Louis is a city of music. Scott Joplin wrote ragtime piano tunes there. Chuck Berry, a father of rock and roll, grew up and played guitar there!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Engineers in Saint Louis built the Mercury and Gemini space capsules that carried America's first astronauts into orbit around the Earth.",
+      "levels": {
+        "starter": "Space capsules were built in Saint Louis! They took people to space.",
+        "early": "Saint Louis engineers built the Mercury and Gemini space capsules. They carried America's first astronauts into orbit!",
+        "growing": "Engineers in Saint Louis built the Mercury and Gemini space capsules. These capsules carried America's first astronauts into orbit around the Earth!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Missouri Botanical Garden in Saint Louis is one of the oldest in the country, and its Climatron is a giant glass dome where a warm rainforest grows all year long.",
+      "levels": {
+        "starter": "Saint Louis has a big garden. A glass dome holds a rain forest!",
+        "early": "The Missouri Botanical Garden is very old. Its Climatron is a giant glass dome. A rain forest grows inside all year!",
+        "growing": "The Missouri Botanical Garden in Saint Louis is one of the oldest in the country. Its Climatron is a giant glass dome where a warm rainforest grows all year long."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Saint Louis Zoo is free to visit, and it is home to penguins, hippos, giraffes and a herd of elephants.",
+      "levels": {
+        "starter": "The Saint Louis Zoo is free! Penguins and hippos live there.",
+        "early": "The Saint Louis Zoo is free to visit! Penguins, hippos, giraffes, and elephants live there.",
+        "growing": "Anyone can visit the Saint Louis Zoo for free. It is home to penguins, hippos, giraffes, and a herd of elephants!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The City Museum in Saint Louis is a giant playground built from old airplanes, a school bus and scrap metal, with slides that twist down ten stories and caves to crawl through.",
+      "levels": {
+        "starter": "The City Museum is a giant playground! It has a school bus.",
+        "early": "The City Museum in Saint Louis is a giant playground. It is built from old airplanes and a school bus!",
+        "growing": "Saint Louis's City Museum is a giant playground. It is built from old airplanes, a school bus, and scrap metal. Its slides twist down ten stories, and you can crawl through caves!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On the Fourth of July, Saint Louis holds a big fair under the Gateway Arch with music and fireworks that light up the river.",
+      "levels": {
+        "starter": "Saint Louis has a big July fair! Fireworks light up the river.",
+        "early": "Saint Louis has a big fair on July Fourth. It is under the Gateway Arch! Fireworks light up the river.",
+        "growing": "On the Fourth of July, Saint Louis holds a big fair under the Gateway Arch. There is music, and fireworks light up the river!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Charles Lindbergh named his airplane the Spirit of Saint Louis to thank the people of the city who paid for it, and in 1927 he flew it alone across the Atlantic Ocean.",
+      "levels": {
+        "starter": "Charles Lindbergh flew across the ocean alone! His plane was named for Saint Louis.",
+        "early": "Charles Lindbergh named his plane the Spirit of Saint Louis. In 1927, he flew it alone across the Atlantic Ocean!",
+        "growing": "Charles Lindbergh named his airplane the Spirit of Saint Louis. The name thanked the city's people, who paid for it. In 1927, he flew it alone across the Atlantic Ocean!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Saint Louis is unusual because it is not part of any county, so the city runs its own schools, parks and roads all by itself.",
+      "levels": {
+        "starter": "Saint Louis is not in a county. It runs itself!",
+        "early": "Saint Louis is not part of any county. So the city runs its own schools, parks, and roads!",
+        "growing": "Saint Louis is unusual because it is not part of any county. So the city runs its own schools, parks, and roads all by itself!"
+      }
+    }
   ]
 }

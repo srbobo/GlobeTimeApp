@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "West Virginia is called the Mountain State because the whole state lies within the Appalachian Mountains. It is bumpy from one end to the other!" },
-    { "topic": "geography", "text": "Spruce Knob is the highest point in West Virginia at about 4,860 feet. Strong winds there make the trees grow branches on only one side." },
-    { "topic": "geography", "text": "The New River is actually one of the oldest rivers in the world. It has carved a deep gorge with steep green walls through the mountains." },
-    { "topic": "geography", "text": "West Virginia has two panhandles, skinny strips of land that stick out to the north and to the east. The northern one is only about four miles wide in places." },
-    { "topic": "population", "text": "About 1.8 million people live in West Virginia. Charleston, on the Kanawha River, is both the capital and the biggest city." },
-    { "topic": "language", "text": "Most West Virginians speak English with a warm mountain accent. A small valley between hills is called a holler, and many families live up in the hollers." },
-    { "topic": "culture", "text": "Quilting, storytelling, and fiddle music are treasured traditions in West Virginia, passed from grandparents to grandchildren." },
-    { "topic": "culture", "text": "The song Take Me Home, Country Roads is one of West Virginia's official state songs, and crowds sing it together at football games." },
-    { "topic": "food", "text": "The pepperoni roll is West Virginia's most famous snack. It is soft bread baked around sticks of pepperoni, first made as a lunch for coal miners." },
-    { "topic": "food", "text": "Every spring, West Virginians hunt in the woods for ramps, a wild onion with a strong smell, and towns hold ramp dinners to celebrate." },
-    { "topic": "food", "text": "The Golden Delicious apple was discovered growing on a farm in Clay County, West Virginia. It is the official state fruit." },
-    { "topic": "religion", "text": "Many West Virginians are Christian, and small churches sit in nearly every hollow. Near Moundsville there is also a golden Hindu temple called the Palace of Gold." },
-    { "topic": "history", "text": "West Virginia used to be part of Virginia. It became its own state in 1863, the thirty-fifth state to join the country." },
-    { "topic": "history", "text": "The first Mother's Day celebration was held in Grafton, West Virginia, in 1908, after a woman named Anna Jarvis wanted to honor her mother." },
-    { "topic": "history", "text": "For more than a hundred years, miners in West Virginia dug coal from deep inside the mountains. In Beckley, you can ride a little train into a real old mine." },
-    { "topic": "landmarks", "text": "The New River Gorge Bridge is about 876 feet above the river, so high that the Washington Monument could stand underneath it with room to spare." },
-    { "topic": "landmarks", "text": "The State Capitol in Charleston has a shining gold dome that is even taller than the dome of the United States Capitol." },
-    { "topic": "landmarks", "text": "Seneca Rocks is a huge fin of pale rock that rises almost 900 feet above the valley. Rock climbers come from far away to scale it." },
-    { "topic": "science", "text": "The Green Bank Telescope is the largest radio telescope in the world that can turn to point anywhere in the sky. Cell phones are not allowed nearby so it can listen to space." },
-    { "topic": "animals", "text": "The black bear is the state animal of West Virginia. Bears roam the forests eating berries, acorns, and the occasional picnic lunch." },
-    { "topic": "animals", "text": "The forests of West Virginia are home to flying squirrels, brook trout, and the Cheat Mountain salamander, which lives nowhere else on Earth." },
-    { "topic": "sports", "text": "The Gauley and New rivers have some of the best whitewater rafting in the country, with big waves and rapids that splash everyone in the boat." },
-    { "topic": "people", "text": "Chuck Yeager, the first pilot to fly faster than the speed of sound, grew up in the tiny town of Hamlin, West Virginia." },
-    { "topic": "holidays", "text": "On Bridge Day each October, the New River Gorge Bridge closes to cars, and brave people leap off it with parachutes while thousands watch." },
-    { "topic": "fun", "text": "A factory in Paden City makes about a million glass marbles every day, in swirls of every color you can imagine." }
+    {
+      "topic": "geography",
+      "text": "West Virginia is called the Mountain State because the whole state lies within the Appalachian Mountains. It is bumpy from one end to the other!",
+      "levels": {
+        "starter": "West Virginia is the Mountain State. It is bumpy all over!",
+        "early": "West Virginia is called the Mountain State. The whole state is in the Appalachian Mountains! It is bumpy from end to end.",
+        "growing": "West Virginia is called the Mountain State. The whole state lies within the Appalachian Mountains. It is bumpy from one end to the other!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Spruce Knob is the highest point in West Virginia at about 4,860 feet. Strong winds there make the trees grow branches on only one side.",
+      "levels": {
+        "starter": "Spruce Knob is very high and windy. The trees have branches on one side!",
+        "early": "Spruce Knob is the highest point in West Virginia. Strong winds make its trees grow branches on one side!",
+        "growing": "Spruce Knob is the highest point in West Virginia, at about 4,860 feet. Strong winds there make the trees grow branches on only one side!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The New River is actually one of the oldest rivers in the world. It has carved a deep gorge with steep green walls through the mountains.",
+      "levels": {
+        "starter": "The New River is very, very old! It carved a deep gorge.",
+        "early": "The New River is one of the world's oldest rivers! It carved a deep gorge through the mountains.",
+        "growing": "Despite its name, the New River is one of the world's oldest rivers. It has carved a deep gorge with steep green walls through the mountains."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "West Virginia has two panhandles, skinny strips of land that stick out to the north and to the east. The northern one is only about four miles wide in places.",
+      "levels": {
+        "starter": "West Virginia has two skinny parts. One is very, very thin!",
+        "early": "West Virginia has two panhandles. These skinny strips of land stick out! One is about four miles wide in spots.",
+        "growing": "West Virginia has two panhandles. These skinny strips of land stick out to the north and to the east. The northern one is only about four miles wide in places!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 1.8 million people live in West Virginia. Charleston, on the Kanawha River, is both the capital and the biggest city.",
+      "levels": {
+        "starter": "Lots of people live in West Virginia. Charleston is the biggest city!",
+        "early": "Almost 2 million people live in West Virginia. Charleston is the capital and the biggest city!",
+        "growing": "About 1.8 million people live in West Virginia. Charleston, on the Kanawha River, is both its capital and its biggest city."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most West Virginians speak English with a warm mountain accent. A small valley between hills is called a holler, and many families live up in the hollers.",
+      "levels": {
+        "starter": "A small valley is called a holler! Many families live in hollers.",
+        "early": "Most West Virginians speak English with a warm mountain accent. A small valley between hills is called a holler!",
+        "growing": "Most West Virginians speak English with a warm mountain accent. A small valley between hills is called a holler. Many families live up in the hollers!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Quilting, storytelling, and fiddle music are treasured traditions in West Virginia, passed from grandparents to grandchildren.",
+      "levels": {
+        "starter": "Grandparents in West Virginia share old ways. They teach quilting and fiddle music!",
+        "early": "Quilting, storytelling, and fiddle music are treasured in West Virginia. Grandparents pass them down to kids!",
+        "growing": "Quilting, storytelling, and fiddle music are treasured traditions in West Virginia. Grandparents pass them down to their grandchildren!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The song Take Me Home, Country Roads is one of West Virginia's official state songs, and crowds sing it together at football games.",
+      "levels": {
+        "starter": "Country Roads is a West Virginia song. Crowds sing it at football games!",
+        "early": "Country Roads is one of West Virginia's state songs. Crowds sing it together at football games!",
+        "growing": "The song Take Me Home, Country Roads is one of West Virginia's official state songs. Crowds sing it together at football games!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The pepperoni roll is West Virginia's most famous snack. It is soft bread baked around sticks of pepperoni, first made as a lunch for coal miners.",
+      "levels": {
+        "starter": "Pepperoni rolls are a famous snack. Miners ate them for lunch!",
+        "early": "The pepperoni roll is West Virginia's most famous snack. It was first made as lunch for coal miners!",
+        "growing": "The pepperoni roll is West Virginia's most famous snack. It is soft bread baked around sticks of pepperoni. It was first made as a lunch for coal miners!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Every spring, West Virginians hunt in the woods for ramps, a wild onion with a strong smell, and towns hold ramp dinners to celebrate.",
+      "levels": {
+        "starter": "Ramps are wild onions. They smell very strong! People hunt for them in spring.",
+        "early": "Every spring, West Virginians hunt in the woods for ramps. Ramps are wild onions with a strong smell!",
+        "growing": "Every spring, West Virginians hunt in the woods for ramps. A ramp is a wild onion with a strong smell. Towns even hold ramp dinners to celebrate!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The Golden Delicious apple was discovered growing on a farm in Clay County, West Virginia. It is the official state fruit.",
+      "levels": {
+        "starter": "The Golden Delicious apple was found here! It is the state fruit.",
+        "early": "Golden Delicious apples were first found growing in Clay County! It is West Virginia's state fruit.",
+        "growing": "The Golden Delicious apple was discovered growing on a farm in Clay County, West Virginia. Now it is the official state fruit!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many West Virginians are Christian, and small churches sit in nearly every hollow. Near Moundsville there is also a golden Hindu temple called the Palace of Gold.",
+      "levels": {
+        "starter": "Many West Virginians are Christian. There is a golden Hindu temple too!",
+        "early": "Many West Virginians are Christian. Small churches sit in nearly every hollow. Near Moundsville, there is a golden Hindu temple!",
+        "growing": "Many West Virginians are Christian. Small churches sit in nearly every hollow. Near Moundsville, a golden Hindu temple called the Palace of Gold stands too."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "West Virginia used to be part of Virginia. It became its own state in 1863, the thirty-fifth state to join the country.",
+      "levels": {
+        "starter": "West Virginia was part of Virginia! Then it became its own state.",
+        "early": "West Virginia used to be part of Virginia. It became its own state in 1863!",
+        "growing": "West Virginia used to be part of Virginia. In 1863, it became its own state, the thirty-fifth state to join the country."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The first Mother's Day celebration was held in Grafton, West Virginia, in 1908, after a woman named Anna Jarvis wanted to honor her mother.",
+      "levels": {
+        "starter": "The first Mother's Day was here! Anna Jarvis wanted to honor her mom.",
+        "early": "The first Mother's Day was held in Grafton, West Virginia. Anna Jarvis wanted to honor her mother!",
+        "growing": "In 1908, the first Mother's Day celebration was held in Grafton, West Virginia. It happened because Anna Jarvis wanted to honor her mother."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "For more than a hundred years, miners in West Virginia dug coal from deep inside the mountains. In Beckley, you can ride a little train into a real old mine.",
+      "levels": {
+        "starter": "Miners dug coal in the mountains. Ride a train into an old mine!",
+        "early": "Miners dug coal from deep inside the mountains. In Beckley, you can ride a train into a mine!",
+        "growing": "For over a hundred years, miners dug coal from deep inside West Virginia's mountains. In Beckley, you can ride a little train into a real old mine!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The New River Gorge Bridge is about 876 feet above the river, so high that the Washington Monument could stand underneath it with room to spare.",
+      "levels": {
+        "starter": "This bridge is very, very high! A big monument could fit under it.",
+        "early": "The New River Gorge Bridge is so high up! The Washington Monument could fit under it.",
+        "growing": "The New River Gorge Bridge is about 876 feet above the river. The Washington Monument could stand under it with room to spare!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The State Capitol in Charleston has a shining gold dome that is even taller than the dome of the United States Capitol.",
+      "levels": {
+        "starter": "Charleston's capitol has a gold dome. It is taller than the US Capitol!",
+        "early": "The State Capitol in Charleston has a shiny gold dome. It is even taller than the United States Capitol dome!",
+        "growing": "The State Capitol in Charleston has a shining gold dome. It is even taller than the dome of the United States Capitol!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Seneca Rocks is a huge fin of pale rock that rises almost 900 feet above the valley. Rock climbers come from far away to scale it.",
+      "levels": {
+        "starter": "Seneca Rocks is a huge rock fin. Climbers come from far away!",
+        "early": "Seneca Rocks is a huge fin of pale rock. It rises almost 900 feet above the valley!",
+        "growing": "Seneca Rocks is a huge fin of pale rock. It rises almost 900 feet above the valley. Rock climbers come from far away to scale it!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Green Bank Telescope is the largest radio telescope in the world that can turn to point anywhere in the sky. Cell phones are not allowed nearby so it can listen to space.",
+      "levels": {
+        "starter": "A giant telescope listens to space! No cell phones are allowed near it.",
+        "early": "The Green Bank Telescope is a giant radio telescope. It listens to space, so phones are not allowed nearby!",
+        "growing": "The Green Bank Telescope can turn to point anywhere in the sky. No radio telescope like it is bigger! Cell phones are not allowed nearby so it can listen to space."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The black bear is the state animal of West Virginia. Bears roam the forests eating berries, acorns, and the occasional picnic lunch.",
+      "levels": {
+        "starter": "The black bear is the state animal. It eats berries and even picnic lunches!",
+        "early": "The black bear is West Virginia's state animal. Bears eat berries, acorns, and sometimes a picnic lunch!",
+        "growing": "The black bear is the state animal of West Virginia. Bears roam the forests eating berries, acorns, and once in a while a picnic lunch!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The forests of West Virginia are home to flying squirrels, brook trout, and the Cheat Mountain salamander, which lives nowhere else on Earth.",
+      "levels": {
+        "starter": "West Virginia has a special salamander. It lives nowhere else on Earth!",
+        "early": "Flying squirrels and brook trout live in West Virginia's forests. So does a salamander found nowhere else!",
+        "growing": "The forests of West Virginia are home to flying squirrels and brook trout. The Cheat Mountain salamander lives there too, and nowhere else on Earth!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The Gauley and New rivers have some of the best whitewater rafting in the country, with big waves and rapids that splash everyone in the boat.",
+      "levels": {
+        "starter": "People ride rafts on wild rivers. Big waves splash them!",
+        "early": "The Gauley and New rivers are great for rafting. Big waves splash everyone in the boat!",
+        "growing": "The Gauley and New rivers have some of the best whitewater rafting in the country. Big waves and rapids splash everyone in the boat!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Chuck Yeager, the first pilot to fly faster than the speed of sound, grew up in the tiny town of Hamlin, West Virginia.",
+      "levels": {
+        "starter": "Chuck Yeager flew faster than sound! He grew up in West Virginia.",
+        "early": "Chuck Yeager was the first to fly faster than sound! He grew up in Hamlin, West Virginia.",
+        "growing": "Chuck Yeager was the first pilot to fly faster than the speed of sound. He grew up in the tiny town of Hamlin, West Virginia!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Bridge Day each October, the New River Gorge Bridge closes to cars, and brave people leap off it with parachutes while thousands watch.",
+      "levels": {
+        "starter": "People jump off a big bridge! They use parachutes on Bridge Day.",
+        "early": "Every October, there is Bridge Day. Cars cannot use the bridge. Brave people jump off with parachutes!",
+        "growing": "On Bridge Day each October, the New River Gorge Bridge closes to cars. Brave people leap off it with parachutes while thousands of people watch!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "A factory in Paden City makes about a million glass marbles every day, in swirls of every color you can imagine.",
+      "levels": {
+        "starter": "A factory makes lots of marbles! They have swirls of every color.",
+        "early": "One factory makes about a million marbles each day! They come in swirls of every color.",
+        "growing": "A factory in Paden City makes about a million glass marbles every day. They come in swirls of every color you can imagine!"
+      }
+    }
   ]
 }

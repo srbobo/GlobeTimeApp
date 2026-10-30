@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-cog",
   "facts": [
-    { "topic": "geography", "text": "Brazzaville sits on the north bank of the mighty Congo River, directly across the water from Kinshasa, the capital of a different country, so the two capitals can see each other." },
-    { "topic": "geography", "text": "At Brazzaville the Congo River spreads out into a wide, calm stretch called Pool Malebo, which is so big it looks more like a lake than a river." },
-    { "topic": "history", "text": "Brazzaville was founded in 1880 by an explorer named Pierre Savorgnan de Brazza, and the city is named after him." },
-    { "topic": "population", "text": "About 2 million people live in Brazzaville, which is about one out of every three people in the whole Republic of the Congo." },
-    { "topic": "language", "text": "French is the official language in Brazzaville, but on the streets people also chat in Lingala and Kituba, and the Lingala word mbote means hello." },
-    { "topic": "culture", "text": "Brazzaville is famous for the sapeurs, men and women who dress up in dazzling, brightly colored suits and hats and stroll proudly through the neighborhoods." },
-    { "topic": "food", "text": "A favorite dish in Brazzaville is saka-saka, cassava leaves pounded and cooked with palm oil, often eaten with fish fresh from the river." },
-    { "topic": "food", "text": "Poulet moambe, chicken cooked in a rich sauce made from palm nuts, is one of the Congo's national dishes and a special meal in Brazzaville." },
-    { "topic": "food", "text": "In Brazzaville, people eat chikwangue, a chewy bread made from cassava that is wrapped in leaves and steamed." },
-    { "topic": "religion", "text": "Most people in Brazzaville are Christian, and the Basilica of Saint Anne has a tall roof covered in shiny green tiles that glow in the sunshine." },
-    { "topic": "landmarks", "text": "The Nabemba Tower is the tallest building in the Republic of the Congo, about 350 feet high, and it is named after the country's highest mountain." },
-    { "topic": "landmarks", "text": "A white marble memorial in Brazzaville honors Pierre Savorgnan de Brazza, the explorer who founded the city, and tells the story of its early days." },
-    { "topic": "culture", "text": "The Poto-Poto School of Painting in Brazzaville has taught artists since 1951, and its paintings of tall, thin dancing figures are known around the world." },
-    { "topic": "landmarks", "text": "On the edge of Brazzaville, the Congo River crashes over rocks in roaring rapids, and families come to watch the water foam and spray." },
-    { "topic": "animals", "text": "Gorillas live in the forests north of Brazzaville, and a reserve a few hours from the city cares for young gorillas and helps them learn to live in the wild again." },
-    { "topic": "science", "text": "The Congo River at Brazzaville is part of the deepest river in the world, with spots downstream more than 700 feet deep." },
-    { "topic": "science", "text": "The Congo River carries more water than any river on Earth except the Amazon, and more than 700 kinds of fish live in it." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Brazzaville, and in 1965 the city hosted the very first All-Africa Games, with athletes from all over the continent." },
-    { "topic": "music", "text": "Brazzaville is one of the homes of Congolese rumba, a joyful music with sweet guitars and dancing, and UNESCO has named it a City of Music." },
-    { "topic": "government", "text": "Brazzaville is the capital of the Republic of the Congo, where the president's palace stands near the river." },
-    { "topic": "fun", "text": "Boats shuttle back and forth all day between Brazzaville and Kinshasa, and the river crossing takes only about 20 minutes." },
-    { "topic": "holidays", "text": "On August 15, Brazzaville celebrates Independence Day with parades, music and dancing in the streets." },
-    { "topic": "people", "text": "People from Brazzaville call their city Brazza for short and nickname it Brazza the Green because of its many trees." },
-    { "topic": "geography", "text": "Brazzaville is just south of the equator, so it is warm all year, with a rainy season when thunderstorms roll in many afternoons." },
-    { "topic": "history", "text": "Long before it was a city, the spot where Brazzaville stands was home to a village called Mfoa, where people fished and traded along the river." }
+    {
+      "topic": "geography",
+      "text": "Brazzaville sits on the north bank of the mighty Congo River, directly across the water from Kinshasa, the capital of a different country, so the two capitals can see each other.",
+      "levels": {
+        "starter": "Brazzaville can see another capital! It is across the river.",
+        "early": "Brazzaville sits on the Congo River. Kinshasa is right across the water. The two capitals can see each other!",
+        "growing": "Brazzaville sits on the north bank of the mighty Congo River. Directly across the water is Kinshasa, the capital of a different country. The two capitals can see each other!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "At Brazzaville the Congo River spreads out into a wide, calm stretch called Pool Malebo, which is so big it looks more like a lake than a river.",
+      "levels": {
+        "starter": "By Brazzaville, the river gets very wide. It looks like a lake!",
+        "early": "At Brazzaville, the Congo River spreads out wide. This calm part looks like a lake!",
+        "growing": "At Brazzaville, the Congo River spreads into a wide, calm stretch called Pool Malebo. It is so big that it looks more like a lake than a river!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Brazzaville was founded in 1880 by an explorer named Pierre Savorgnan de Brazza, and the city is named after him.",
+      "levels": {
+        "starter": "Brazzaville is named for an explorer. He started the city!",
+        "early": "Explorer Pierre Savorgnan de Brazza founded the city in 1880. Brazzaville is named after him!",
+        "growing": "Brazzaville was founded in 1880 by an explorer. His name was Pierre Savorgnan de Brazza, and the city is named after him!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 2 million people live in Brazzaville, which is about one out of every three people in the whole Republic of the Congo.",
+      "levels": {
+        "starter": "Pick three people in the country. About one lives in Brazzaville!",
+        "early": "About 2 million people live in Brazzaville. That is about 1 in 3 people in the country!",
+        "growing": "About 2 million people live in Brazzaville. That is about one out of every three people in the Republic of the Congo!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "French is the official language in Brazzaville, but on the streets people also chat in Lingala and Kituba, and the Lingala word mbote means hello.",
+      "levels": {
+        "starter": "People in Brazzaville say mbote. It means hello!",
+        "early": "French is the official language in Brazzaville. People also chat in Lingala and Kituba. In Lingala, mbote means hello!",
+        "growing": "French is the official language in Brazzaville. On the streets, people also chat in Lingala and Kituba. The Lingala word mbote means hello!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Brazzaville is famous for the sapeurs, men and women who dress up in dazzling, brightly colored suits and hats and stroll proudly through the neighborhoods.",
+      "levels": {
+        "starter": "Brazzaville has sapeurs. They wear bright suits and hats! They walk with pride.",
+        "early": "Brazzaville is famous for the sapeurs. They dress up in bright suits and hats. They stroll proudly around town!",
+        "growing": "Brazzaville is famous for the sapeurs. These men and women dress up in dazzling, brightly colored suits and hats. They stroll proudly through the neighborhoods!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite dish in Brazzaville is saka-saka, cassava leaves pounded and cooked with palm oil, often eaten with fish fresh from the river.",
+      "levels": {
+        "starter": "Saka-saka is made of leaves. People eat it with fish!",
+        "early": "Saka-saka is a favorite dish in Brazzaville. It is cassava leaves cooked with palm oil!",
+        "growing": "A favorite dish in Brazzaville is saka-saka. It is made of cassava leaves, pounded and cooked with palm oil. It is often eaten with fresh river fish!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Poulet moambe, chicken cooked in a rich sauce made from palm nuts, is one of the Congo's national dishes and a special meal in Brazzaville.",
+      "levels": {
+        "starter": "Poulet moambe is chicken in sauce. It is a special meal in Brazzaville!",
+        "early": "Poulet moambe is chicken in a palm nut sauce. It is one of the Congo's national dishes!",
+        "growing": "Poulet moambe is chicken cooked in a rich sauce made from palm nuts. It is one of the Congo's national dishes and a special meal in Brazzaville."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "In Brazzaville, people eat chikwangue, a chewy bread made from cassava that is wrapped in leaves and steamed.",
+      "levels": {
+        "starter": "Chikwangue is a chewy bread. It is wrapped in leaves!",
+        "early": "People in Brazzaville eat chikwangue. It is a chewy bread made from cassava!",
+        "growing": "Chikwangue is a chewy cassava bread eaten in Brazzaville. Cooks wrap it in leaves and steam it!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Brazzaville are Christian, and the Basilica of Saint Anne has a tall roof covered in shiny green tiles that glow in the sunshine.",
+      "levels": {
+        "starter": "A church has a tall green roof. It glows in the sun!",
+        "early": "Most people in Brazzaville are Christian. One church has a roof of shiny green tiles!",
+        "growing": "Most people in Brazzaville are Christian. The Basilica of Saint Anne has a tall roof covered in shiny green tiles. They glow in the sunshine!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Nabemba Tower is the tallest building in the Republic of the Congo, about 350 feet high, and it is named after the country's highest mountain.",
+      "levels": {
+        "starter": "The Nabemba Tower is very tall. It is named for a mountain!",
+        "early": "The Nabemba Tower is the tallest building in the country. It is named after a mountain!",
+        "growing": "The Nabemba Tower is the tallest building in the Republic of the Congo. It is about 350 feet high and named after the country's highest mountain!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A white marble memorial in Brazzaville honors Pierre Savorgnan de Brazza, the explorer who founded the city, and tells the story of its early days.",
+      "levels": {
+        "starter": "A white marble memorial honors Brazza. He started the city!",
+        "early": "A white marble memorial honors Pierre Savorgnan de Brazza. He founded the city! It tells about its early days.",
+        "growing": "A white marble memorial in Brazzaville honors Pierre Savorgnan de Brazza. He was the explorer who founded the city. The memorial tells the story of its early days."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Poto-Poto School of Painting in Brazzaville has taught artists since 1951, and its paintings of tall, thin dancing figures are known around the world.",
+      "levels": {
+        "starter": "Brazzaville has a painting school. Its art shows tall, thin dancers!",
+        "early": "The Poto-Poto School of Painting is in Brazzaville. Its paintings show tall, thin dancing people. They are known around the world!",
+        "growing": "The Poto-Poto School of Painting in Brazzaville has taught artists since 1951. Its paintings of tall, thin dancing figures are known around the world!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "On the edge of Brazzaville, the Congo River crashes over rocks in roaring rapids, and families come to watch the water foam and spray.",
+      "levels": {
+        "starter": "The river crashes over rocks! Families come to watch.",
+        "early": "On the edge of Brazzaville, the river crashes over rocks. Families come to watch the water foam and spray!",
+        "growing": "On the edge of Brazzaville, the Congo River crashes over rocks in roaring rapids. Families come to watch the foaming, spraying water!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Gorillas live in the forests north of Brazzaville, and a reserve a few hours from the city cares for young gorillas and helps them learn to live in the wild again.",
+      "levels": {
+        "starter": "Gorillas live north of Brazzaville! A park cares for young ones.",
+        "early": "Gorillas live in forests north of Brazzaville. A reserve cares for young gorillas. It helps them go back to the wild!",
+        "growing": "Gorillas live in the forests north of Brazzaville. A reserve a few hours from the city cares for young gorillas. It helps them learn to live in the wild again!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Congo River at Brazzaville is part of the deepest river in the world, with spots downstream more than 700 feet deep.",
+      "levels": {
+        "starter": "No river is deeper than the Congo! It flows by Brazzaville.",
+        "early": "The Congo is the deepest river in the world! Some spots are more than 700 feet deep. It flows past Brazzaville.",
+        "growing": "The Congo River at Brazzaville is part of the deepest river in the world. Downstream, some spots are more than 700 feet deep!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Congo River carries more water than any river on Earth except the Amazon, and more than 700 kinds of fish live in it.",
+      "levels": {
+        "starter": "The Congo River is huge. Only the Amazon carries more water!",
+        "early": "Only the Amazon River carries more water than the Congo! More than 700 kinds of fish live in it.",
+        "growing": "Of all the rivers on Earth, only the Amazon carries more water than the Congo. More than 700 kinds of fish swim in it!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Brazzaville, and in 1965 the city hosted the very first All-Africa Games, with athletes from all over the continent.",
+      "levels": {
+        "starter": "People in Brazzaville love soccer! The first All-Africa Games were here.",
+        "early": "Soccer is the favorite sport in Brazzaville. The city hosted the very first All-Africa Games!",
+        "growing": "Soccer is the favorite sport in Brazzaville. In 1965, the city hosted the very first All-Africa Games. Athletes came from all over the continent!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Brazzaville is one of the homes of Congolese rumba, a joyful music with sweet guitars and dancing, and UNESCO has named it a City of Music.",
+      "levels": {
+        "starter": "Brazzaville is called a City of Music. People dance to rumba there!",
+        "early": "Brazzaville is one of the homes of Congolese rumba. This joyful music has sweet guitars! It is named a City of Music.",
+        "growing": "Brazzaville is one of the homes of Congolese rumba. It is joyful music with sweet guitars and dancing. UNESCO has named the city a City of Music!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Brazzaville is the capital of the Republic of the Congo, where the president's palace stands near the river.",
+      "levels": {
+        "starter": "Brazzaville is a capital. The president's palace is by the river!",
+        "early": "Brazzaville is the capital of the Republic of the Congo. The president's palace is near the river!",
+        "growing": "The Republic of the Congo has its capital in Brazzaville. The president's palace stands close to the river there."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Boats shuttle back and forth all day between Brazzaville and Kinshasa, and the river crossing takes only about 20 minutes.",
+      "levels": {
+        "starter": "Boats go to Kinshasa all day. The trip is short!",
+        "early": "Boats go between Brazzaville and Kinshasa all day long. The trip takes only about 20 minutes!",
+        "growing": "All day long, boats shuttle back and forth between Brazzaville and Kinshasa. Crossing the river takes only about 20 minutes!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On August 15, Brazzaville celebrates Independence Day with parades, music and dancing in the streets.",
+      "levels": {
+        "starter": "Brazzaville has parades on Independence Day! People dance in the streets.",
+        "early": "On August 15, Brazzaville has Independence Day. There are parades, music, and dancing in the streets!",
+        "growing": "Brazzaville celebrates Independence Day on August 15. Parades, music, and dancing fill the streets!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "People from Brazzaville call their city Brazza for short and nickname it Brazza the Green because of its many trees.",
+      "levels": {
+        "starter": "People call it Brazza the Green. It has lots of trees!",
+        "early": "People call the city Brazza for short. Its nickname is Brazza the Green, for its many trees!",
+        "growing": "People from Brazzaville call their city Brazza for short. They also nickname it Brazza the Green because it has so many trees!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Brazzaville is just south of the equator, so it is warm all year, with a rainy season when thunderstorms roll in many afternoons.",
+      "levels": {
+        "starter": "Brazzaville is warm all year. Storms come in the rainy season!",
+        "early": "Brazzaville is just south of the equator. It is warm all year, with a rainy season!",
+        "growing": "Brazzaville is just south of the equator, so it is warm all year. In the rainy season, thunderstorms roll in on many afternoons."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long before it was a city, the spot where Brazzaville stands was home to a village called Mfoa, where people fished and traded along the river.",
+      "levels": {
+        "starter": "Before Brazzaville, Mfoa was here. It was a village. People fished there!",
+        "early": "Long before Brazzaville, a village called Mfoa stood here. People fished and traded along the river!",
+        "growing": "Long before it was a city, Brazzaville's spot was home to a village called Mfoa. People there fished and traded along the river."
+      }
+    }
   ]
 }

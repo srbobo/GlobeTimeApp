@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-ind",
   "facts": [
-    { "topic": "geography", "text": "Kolkata lies in eastern India on the banks of the Hooghly River, a branch of the great Ganges, about 80 miles upstream from the Bay of Bengal." },
-    { "topic": "geography", "text": "The land around Kolkata is flat and low, part of the enormous delta where the Ganges spreads out into the sea. Every summer the monsoon brings months of heavy rain and flooded streets." },
-    { "topic": "population", "text": "Kolkata is one of India's biggest cities, with about 15 million people in the city and the towns around it. Its streets are famously packed with people, buses, and yellow taxis." },
-    { "topic": "history", "text": "Kolkata grew from three riverside villages into a great trading city starting in the 1690s, when sailing ships came up the river to load silk, cotton, and spices." },
-    { "topic": "history", "text": "For most of its history, the city was known to the world as Calcutta. Its name was changed to Kolkata, which is closer to the way it is said in Bengali." },
-    { "topic": "landmarks", "text": "The Victoria Memorial is a huge palace of white marble set in green gardens in the middle of Kolkata. On top stands a bronze angel that turns with the wind." },
-    { "topic": "landmarks", "text": "The Howrah Bridge over the Hooghly River is one of the busiest bridges on Earth, crossed by about 100,000 vehicles and more than 150,000 walkers a day. It is held together by rivets, without a single nut or bolt." },
-    { "topic": "landmarks", "text": "College Street in Kolkata is lined for blocks with tiny bookstalls stacked to the ceiling. People say it is the biggest second-hand book market in the world." },
-    { "topic": "culture", "text": "Kolkata is nicknamed the City of Joy. Bengalis love books, poetry, films, and long chatty conversations over tea, which they call adda." },
-    { "topic": "culture", "text": "In a neighborhood called Kumartuli, hundreds of artists spend months shaping clay and straw into giant, beautifully painted statues of gods and goddesses for the city's festivals." },
-    { "topic": "food", "text": "Kolkata is the sweetest city in India. Its most famous treat is the rosogolla, a soft, spongy ball of fresh cheese soaked in sugar syrup. Mishti doi, a sweet yogurt set in clay pots, is another favorite." },
-    { "topic": "food", "text": "Fish and rice is the heart of a Kolkata meal. The most loved fish is the hilsa, cooked in a tangy mustard sauce, and Bengalis joke that picking out its tiny bones is a test of true skill." },
-    { "topic": "food", "text": "The kathi roll was invented in Kolkata: a flaky paratha flatbread wrapped around spicy grilled meat or paneer, with onions and a squeeze of lime. It is the city's favorite street food." },
-    { "topic": "language", "text": "Most people in Kolkata speak Bengali, a musical language with its own curvy script that is spoken by more than 200 million people around the world. A friendly greeting is nomoshkar." },
-    { "topic": "religion", "text": "Most people in Kolkata are Hindu, and the goddess Kali is especially honored here. Some say the city's name comes from Kalikata, a village linked to her temple at Kalighat." },
-    { "topic": "religion", "text": "Mother Teresa lived in Kolkata for almost 50 years, caring for the poorest and sickest people. Her small headquarters, called Mother House, still welcomes visitors." },
-    { "topic": "religion", "text": "Kolkata has an old Chinatown with Chinese temples, a large mosque called Nakhoda with green domes, an Armenian church from 1724, and grand cathedrals, all in one city." },
-    { "topic": "animals", "text": "Kolkata's Alipore Zoo, the oldest zoo in India, was home to a giant tortoise named Adwaita who lived to be about 250 years old, one of the oldest animals ever known." },
-    { "topic": "sports", "text": "Kolkata is India's soccer capital. Two city clubs, Mohun Bagan and East Bengal, have a rivalry more than 100 years old, and their matches pack a stadium that holds 85,000 fans." },
-    { "topic": "music", "text": "During festivals in Kolkata, drummers called dhakis arrive from the villages and pound big barrel drums decorated with white feathers. The thunderous beat tells everyone the celebration has begun." },
-    { "topic": "science", "text": "Satyendra Nath Bose, a physicist born in Kolkata, did math so important that a whole family of tiny particles, the bosons, is named after him." },
-    { "topic": "holidays", "text": "Durga Puja is Kolkata's biggest celebration, five days every autumn when the whole city becomes a festival. Giant decorated pavilions hold statues of the goddess Durga, and on the last day they are carried to the river." },
-    { "topic": "holidays", "text": "On Saraswati Puja, the day honoring the goddess of learning, children in Kolkata place their schoolbooks before her statue and are not supposed to study at all. Many kids love that rule!" },
-    { "topic": "government", "text": "Kolkata is the capital of the state of West Bengal. Long ago, it was the capital of all of India under British rule, until the capital moved to Delhi in 1911." },
-    { "topic": "people", "text": "Rabindranath Tagore, born in Kolkata, was a poet and songwriter who in 1913 became the first Asian to win the Nobel Prize. He wrote the national anthems of both India and Bangladesh." }
+    {
+      "topic": "geography",
+      "text": "Kolkata lies in eastern India on the banks of the Hooghly River, a branch of the great Ganges, about 80 miles upstream from the Bay of Bengal.",
+      "levels": {
+        "starter": "Kolkata is in India. It is on the Hooghly River!",
+        "early": "Kolkata is in eastern India. It sits on the Hooghly River. The sea is about 80 miles away.",
+        "growing": "Kolkata lies in eastern India on the Hooghly River. This river is a branch of the great Ganges. The city is about 80 miles upstream from the Bay of Bengal."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The land around Kolkata is flat and low, part of the enormous delta where the Ganges spreads out into the sea. Every summer the monsoon brings months of heavy rain and flooded streets.",
+      "levels": {
+        "starter": "The land by Kolkata is flat. In summer, lots of rain falls!",
+        "early": "The land around Kolkata is flat and low. Every summer, the monsoon brings months of rain. Streets fill with water!",
+        "growing": "The land around Kolkata is flat and low. It is part of the huge delta where the Ganges spreads into the sea. The summer monsoon brings months of heavy rain!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Kolkata is one of India's biggest cities, with about 15 million people in the city and the towns around it. Its streets are famously packed with people, buses, and yellow taxis.",
+      "levels": {
+        "starter": "Kolkata is a very big city. Yellow taxis fill its busy streets!",
+        "early": "Kolkata is one of India's biggest cities. About 15 million people live in and near it! Yellow taxis pack its streets.",
+        "growing": "Kolkata is one of India's biggest cities. About 15 million people live in the city and the towns around it. Its streets are famously packed with people, buses, and yellow taxis!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Kolkata grew from three riverside villages into a great trading city starting in the 1690s, when sailing ships came up the river to load silk, cotton, and spices.",
+      "levels": {
+        "starter": "Kolkata was once three little towns. Ships came for silk and spices!",
+        "early": "Kolkata grew from three villages by the river. It became a great trading city! Ships came to load silk, cotton, and spices.",
+        "growing": "Kolkata grew from three riverside villages into a great trading city, starting in the 1690s. Sailing ships came up the river to load silk, cotton, and spices."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "For most of its history, the city was known to the world as Calcutta. Its name was changed to Kolkata, which is closer to the way it is said in Bengali.",
+      "levels": {
+        "starter": "Kolkata was once called Calcutta. The new name is closer to Bengali!",
+        "early": "For a long time, the city was called Calcutta. Its name changed to Kolkata. That is closer to the Bengali way!",
+        "growing": "For most of its history, the world knew the city as Calcutta. Its name was changed to Kolkata, closer to the way it is said in Bengali."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Victoria Memorial is a huge palace of white marble set in green gardens in the middle of Kolkata. On top stands a bronze angel that turns with the wind.",
+      "levels": {
+        "starter": "The Victoria Memorial is big and white! Its angel turns in the wind.",
+        "early": "The Victoria Memorial in Kolkata is made of white marble. A bronze angel on top turns in the wind!",
+        "growing": "In the middle of Kolkata, green gardens surround the Victoria Memorial. It is a huge palace of white marble. On top stands a bronze angel that turns with the wind!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Howrah Bridge over the Hooghly River is one of the busiest bridges on Earth, crossed by about 100,000 vehicles and more than 150,000 walkers a day. It is held together by rivets, without a single nut or bolt.",
+      "levels": {
+        "starter": "Lots of people cross the Howrah Bridge! It has no bolts at all.",
+        "early": "Howrah Bridge is one of the world's busiest bridges! Over 150,000 people walk on it daily. It has no nuts or bolts!",
+        "growing": "The Howrah Bridge is one of the busiest bridges on Earth. Every day, about 100,000 vehicles and more than 150,000 walkers cross it. Rivets hold it together, with no nuts or bolts!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "College Street in Kolkata is lined for blocks with tiny bookstalls stacked to the ceiling. People say it is the biggest second-hand book market in the world.",
+      "levels": {
+        "starter": "College Street is full of book stalls. Books are stacked up high!",
+        "early": "College Street in Kolkata is lined with tiny book stalls. Some say it is the world's biggest used book market!",
+        "growing": "College Street in Kolkata is lined for blocks with tiny bookstalls, stacked to the ceiling. People say it is the biggest second-hand book market in the world!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Kolkata is nicknamed the City of Joy. Bengalis love books, poetry, films, and long chatty conversations over tea, which they call adda.",
+      "levels": {
+        "starter": "Kolkata is called the City of Joy! People love to chat over tea.",
+        "early": "Kolkata is called the City of Joy. People there love books, poems, and films. They love long chats over tea too!",
+        "growing": "Kolkata is nicknamed the City of Joy. Bengalis love books, poetry, and films. They also love long, chatty talks over tea, which they call adda!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In a neighborhood called Kumartuli, hundreds of artists spend months shaping clay and straw into giant, beautifully painted statues of gods and goddesses for the city's festivals.",
+      "levels": {
+        "starter": "Artists in Kolkata make giant statues! They use clay and straw.",
+        "early": "In Kumartuli, artists shape clay and straw into giant statues. They show gods and goddesses for festivals. It takes them months!",
+        "growing": "In a Kolkata neighborhood called Kumartuli, hundreds of artists work for months. They shape clay and straw into giant, painted statues of gods and goddesses for festivals."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Kolkata is often called the sweetest city in India. Its most famous treat is the rosogolla, a soft, spongy ball of fresh cheese soaked in sugar syrup. Mishti doi, a sweet yogurt set in clay pots, is another favorite.",
+      "levels": {
+        "starter": "People call Kolkata India's sweetest city! It has sweet cheese balls.",
+        "early": "Kolkata is called India's sweetest city! Its most famous treat is the rosogolla. It is soft cheese in syrup!",
+        "growing": "Kolkata is often called the sweetest city in India. Its famous rosogolla is a soft, spongy ball of fresh cheese soaked in syrup. Sweet yogurt in clay pots is another favorite!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fish and rice is the heart of a Kolkata meal. The most loved fish is the hilsa, cooked in a tangy mustard sauce, and Bengalis joke that picking out its tiny bones is a test of true skill.",
+      "levels": {
+        "starter": "People in Kolkata love fish and rice! The fish has tiny bones.",
+        "early": "Fish and rice is the heart of a Kolkata meal. The favorite fish is hilsa. People joke its bones test your skill!",
+        "growing": "Fish and rice is the heart of a Kolkata meal. The most loved fish is hilsa in a tangy mustard sauce. People joke that its tiny bones test true skill!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The kathi roll was invented in Kolkata: a flaky paratha flatbread wrapped around spicy grilled meat or paneer, with onions and a squeeze of lime. It is the city's favorite street food.",
+      "levels": {
+        "starter": "The kathi roll is from Kolkata! It is spicy food rolled in bread.",
+        "early": "The kathi roll was invented in Kolkata. Flatbread is wrapped around spicy meat or cheese. It is the city's favorite street food!",
+        "growing": "The kathi roll was invented in Kolkata. A flaky paratha is wrapped around spicy grilled meat or paneer. With onions and lime, it is the city's favorite street food!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most people in Kolkata speak Bengali, a musical language with its own curvy script that is spoken by more than 200 million people around the world. A friendly greeting is nomoshkar.",
+      "levels": {
+        "starter": "People in Kolkata speak Bengali. Say nomoshkar to greet them!",
+        "early": "Most people in Kolkata speak Bengali. It has its own curvy letters. More than 200 million people speak it!",
+        "growing": "Most people in Kolkata speak Bengali, a musical language with its own curvy script. More than 200 million people around the world speak it. A friendly greeting is nomoshkar!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Kolkata are Hindu, and the goddess Kali is especially honored here. Some say the city's name comes from Kalikata, a village linked to her temple at Kalighat.",
+      "levels": {
+        "starter": "Most people in Kolkata are Hindu. They honor the goddess Kali.",
+        "early": "Most people in Kolkata are Hindu. The goddess Kali is honored there. Some say the name comes from a village called Kalikata.",
+        "growing": "Most people in Kolkata are Hindu, and the goddess Kali is especially honored here. Some say the city's name comes from Kalikata. That village was linked to her temple at Kalighat."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Mother Teresa lived in Kolkata for almost 50 years, caring for the poorest and sickest people. Her small headquarters, called Mother House, still welcomes visitors.",
+      "levels": {
+        "starter": "Mother Teresa lived in Kolkata. She cared for poor and sick people.",
+        "early": "Mother Teresa lived in Kolkata for almost 50 years. She cared for the poorest, sickest people. Her Mother House still welcomes visitors.",
+        "growing": "Mother Teresa lived in Kolkata for almost 50 years. She cared for the poorest and sickest people. Her small headquarters, called Mother House, still welcomes visitors."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Kolkata has an old Chinatown with Chinese temples, a large mosque called Nakhoda with green domes, an Armenian church from 1724, and grand cathedrals, all in one city.",
+      "levels": {
+        "starter": "Kolkata has many kinds of holy places! A mosque has green domes.",
+        "early": "Kolkata has an old Chinatown with Chinese temples. A big mosque there has green domes. It has churches and cathedrals too!",
+        "growing": "Kolkata has an old Chinatown with Chinese temples. A large mosque called Nakhoda has green domes. There is an Armenian church from 1724 and grand cathedrals too!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Kolkata's Alipore Zoo, the oldest zoo in India, was home to a giant tortoise named Adwaita, who is said to have lived to be about 250 years old, which would make it one of the oldest animals ever known.",
+      "levels": {
+        "starter": "Adwaita was a giant tortoise in Kolkata. It lived for a very long time!",
+        "early": "Alipore Zoo is the oldest zoo in India. A giant tortoise named Adwaita lived there. People say it lived about 250 years!",
+        "growing": "Alipore Zoo is India's oldest zoo. A giant tortoise named Adwaita lived there. People say it lived to be about 250 years old!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Kolkata is India's soccer capital. Two city clubs, Mohun Bagan and East Bengal, have a rivalry more than 100 years old, and their matches pack a stadium that holds 85,000 fans.",
+      "levels": {
+        "starter": "Kolkata is India's soccer capital! Two city teams are old rivals.",
+        "early": "Kolkata is India's soccer capital. Two city teams have been rivals for over 100 years! Their games fill a huge stadium.",
+        "growing": "Kolkata is India's soccer capital. Two city clubs, Mohun Bagan and East Bengal, have been rivals for over 100 years. Their matches pack a stadium that holds 85,000 fans!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "During festivals in Kolkata, drummers called dhakis arrive from the villages and pound big barrel drums decorated with white feathers. The thunderous beat tells everyone the celebration has begun.",
+      "levels": {
+        "starter": "Drummers come to Kolkata for festivals. The loud beat starts the fun!",
+        "early": "During festivals, drummers called dhakis come to Kolkata. Their big drums have white feathers. The loud beat means the fun has begun!",
+        "growing": "During festivals in Kolkata, drummers called dhakis arrive from the villages. They pound big barrel drums decorated with white feathers. The thunderous beat tells everyone the celebration has begun!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Satyendra Nath Bose, a physicist born in Kolkata, did math so important that a whole family of tiny particles, the bosons, is named after him.",
+      "levels": {
+        "starter": "A scientist from Kolkata did great math. Tiny bits are named for him!",
+        "early": "Satyendra Nath Bose was born in Kolkata. His math was very important. Tiny particles called bosons are named after him!",
+        "growing": "Satyendra Nath Bose was a physicist born in Kolkata. His math was so important that a family of tiny particles is named after him. They are called bosons!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Durga Puja is Kolkata's biggest celebration, five days every autumn when the whole city becomes a festival. Giant decorated pavilions hold statues of the goddess Durga, and on the last day they are carried to the river.",
+      "levels": {
+        "starter": "Durga Puja is Kolkata's biggest festival! It lasts five days each fall.",
+        "early": "Durga Puja is Kolkata's biggest celebration. It lasts five days every autumn! Statues of the goddess Durga are carried to the river.",
+        "growing": "Durga Puja is Kolkata's biggest celebration. For five days each autumn, the whole city becomes a festival! Giant pavilions hold statues of Durga, carried to the river on the last day."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Saraswati Puja, the day honoring the goddess of learning, children in Kolkata place their schoolbooks before her statue and are not supposed to study at all. Many kids love that rule!",
+      "levels": {
+        "starter": "On Saraswati Puja, kids do not study! They love that.",
+        "early": "Saraswati is the goddess of learning. On her day, kids put their books by her statue. They should not study at all!",
+        "growing": "Saraswati Puja honors the goddess of learning. Children in Kolkata place their schoolbooks before her statue. They are not supposed to study at all, and many kids love that rule!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Kolkata is the capital of the state of West Bengal. Long ago, it was the capital of all of India under British rule, until the capital moved to Delhi in 1911.",
+      "levels": {
+        "starter": "Kolkata is the capital of West Bengal. It was once India's capital!",
+        "early": "Kolkata is the capital of West Bengal. Long ago, it was India's capital! In 1911, the capital moved to Delhi.",
+        "growing": "Kolkata is the capital of the state of West Bengal. Long ago, under British rule, it was the capital of all of India. Then in 1911, the capital moved to Delhi."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Rabindranath Tagore, born in Kolkata, was a poet and songwriter who in 1913 became the first Asian to win the Nobel Prize. He wrote the national anthems of both India and Bangladesh.",
+      "levels": {
+        "starter": "Rabindranath Tagore was a poet from Kolkata. He wrote songs for two countries!",
+        "early": "Rabindranath Tagore was born in Kolkata. He was the first Asian to win the Nobel Prize! He wrote two national anthems.",
+        "growing": "Rabindranath Tagore was a poet and songwriter born in Kolkata. In 1913, he became the first Asian to win the Nobel Prize. He wrote the national anthems of India and Bangladesh!"
+      }
+    }
   ]
 }

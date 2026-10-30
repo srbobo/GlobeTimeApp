@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-kaz",
   "facts": [
-    { "topic": "geography", "text": "Astana sits on the Ishim River in the middle of a vast, flat grassland called the steppe, which stretches for hundreds of miles in every direction across northern Kazakhstan." },
-    { "topic": "geography", "text": "Astana is one of the coldest capital cities on Earth. In winter the temperature can drop below minus 20 degrees Fahrenheit, and the river freezes solid enough to walk on." },
-    { "topic": "geography", "text": "Summers in Astana are the opposite of its winters: hot and sunny, sometimes above 95 degrees. Few cities in the world swing from so cold to so hot." },
-    { "topic": "population", "text": "More than one million people live in Astana, and the city has grown very fast since it became the capital of Kazakhstan." },
-    { "topic": "landmarks", "text": "The Bayterek Tower is about 320 feet tall and holds a giant golden ball at the top. It was inspired by an old legend about a magic bird that laid a golden egg in the tree of life." },
-    { "topic": "landmarks", "text": "Khan Shatyr is a shopping center shaped like a giant tent, about 490 feet tall. Inside there is an indoor beach with real sand and warm water, even when it is snowing outside." },
-    { "topic": "landmarks", "text": "The Palace of Peace is a glass pyramid about 200 feet tall. Leaders of many different religions from around the world have gathered inside it to talk together." },
-    { "topic": "landmarks", "text": "Nur Alem is a huge glass ball about 260 feet across, one of the biggest sphere-shaped buildings in the world. Inside is a museum about energy from the sun, wind, and water." },
-    { "topic": "language", "text": "People in Astana speak Kazakh and Russian. The name Astana simply means capital city in the Kazakh language!" },
-    { "topic": "language", "text": "Kazakh has special sounds that English does not have, and a friendly way to say hello in Astana is salem." },
-    { "topic": "food", "text": "A favorite dish in Astana is beshbarmak, boiled meat served on wide flat noodles. Its name means five fingers, because people traditionally ate it with their hands." },
-    { "topic": "food", "text": "Baursak are puffy balls of fried dough, a little like doughnuts without the hole. Kazakh families pile them high on the table for guests and celebrations." },
-    { "topic": "food", "text": "A traditional drink in Astana is kumis, fizzy fermented milk from a horse. Camel milk, called shubat, is popular too." },
-    { "topic": "culture", "text": "Kazakhs were once nomads who moved across the steppe with herds of horses and sheep, living in round felt tents called yurts. At festivals in Astana, yurts still pop up in the city squares." },
-    { "topic": "culture", "text": "Horses are a big part of Kazakh culture. Many children in Kazakhstan learn to ride when they are very young, and horse games are played at holiday gatherings." },
-    { "topic": "religion", "text": "Most people in Astana are Muslim, and the Hazrat Sultan Mosque, with its gleaming white walls and blue domes, is one of the largest mosques in Central Asia. Many others are Orthodox Christians." },
-    { "topic": "history", "text": "Astana is a very young capital. Kazakhstan moved its capital here from the city of Almaty in 1997, and new buildings have been going up ever since." },
-    { "topic": "history", "text": "The city began almost 200 years ago as a small fort on the river. It has had several different names over the years before being called Astana." },
-    { "topic": "science", "text": "The steppe winds blow hard across Astana, so people planted a giant belt of forest around the city, millions of trees, to slow down the wind and catch the snow." },
-    { "topic": "animals", "text": "Not far from Astana, pink flamingos nest at a huge salty lake every summer. It is the farthest north that flamingos nest anywhere in the world." },
-    { "topic": "sports", "text": "Ice skating and hockey are popular in Astana because winters are long and cold. The city's hockey team is called Barys, which means snow leopard in Kazakh." },
-    { "topic": "music", "text": "The dombra is a Kazakh instrument with a long neck and just two strings. Players in Astana strum it very fast to play tunes about horses galloping across the steppe." },
-    { "topic": "holidays", "text": "Nauryz, the spring new year festival in March, is a big holiday in Astana. Families cook a special soup with seven ingredients, set up yurts, and watch wrestling and horse games." },
-    { "topic": "holidays", "text": "Astana celebrates its own birthday every July 6 with Capital City Day, a national holiday with concerts and fireworks." },
-    { "topic": "government", "text": "Astana is the capital of Kazakhstan. The president works in the Ak Orda palace, a white building with a sky-blue dome topped with a golden spire." }
+    {
+      "topic": "geography",
+      "text": "Astana sits on the Ishim River in the middle of a vast, flat grassland called the steppe, which stretches for hundreds of miles in every direction across northern Kazakhstan.",
+      "levels": {
+        "starter": "Astana is on a river. Grassy land goes on and on!",
+        "early": "Astana is on the Ishim River. All around is flat grassland called the steppe!",
+        "growing": "Astana sits on the Ishim River in northern Kazakhstan. Around it is the steppe, a vast, flat grassland. It stretches for hundreds of miles in every direction!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Astana is one of the coldest capital cities on Earth. In winter the temperature can drop below minus 20 degrees Fahrenheit, and the river freezes solid enough to walk on.",
+      "levels": {
+        "starter": "Winter in Astana is so cold! You can walk on the frozen river.",
+        "early": "Astana is one of the coldest capital cities on Earth. In winter, the river freezes hard enough to walk on!",
+        "growing": "Astana is one of the coldest capital cities on Earth. In winter the temperature can drop below minus 20 degrees Fahrenheit. The river freezes solid enough to walk on!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Summers in Astana are the opposite of its winters: hot and sunny, sometimes above 95 degrees. Few cities in the world swing from so cold to so hot.",
+      "levels": {
+        "starter": "Summer in Astana is hot and sunny. Winter is very cold!",
+        "early": "Summers in Astana are hot and sunny. Few cities go from so cold to so hot!",
+        "growing": "Summers in Astana are the opposite of its winters. They are hot and sunny, sometimes above 95 degrees! Few cities in the world swing from so cold to so hot."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than one million people live in Astana, and the city has grown very fast since it became the capital of Kazakhstan.",
+      "levels": {
+        "starter": "Lots of people live in Astana. The city grew fast!",
+        "early": "More than one million people live in Astana. The city grew fast once it became the capital!",
+        "growing": "More than one million people live in Astana. The city has grown very fast since it became the capital of Kazakhstan."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Bayterek Tower is about 320 feet tall and holds a giant golden ball at the top. It was inspired by an old legend about a magic bird that laid a golden egg in the tree of life.",
+      "levels": {
+        "starter": "The Bayterek Tower is tall. A golden ball sits on top!",
+        "early": "The Bayterek Tower has a giant golden ball on top. An old story about a magic bird inspired it!",
+        "growing": "The Bayterek Tower is about 320 feet tall, with a giant golden ball on top. An old legend inspired it. A magic bird laid a golden egg in the tree of life!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Khan Shatyr is a shopping center shaped like a giant tent, about 490 feet tall. Inside there is an indoor beach with real sand and warm water, even when it is snowing outside.",
+      "levels": {
+        "starter": "Khan Shatyr looks like a big tent. It has a beach inside!",
+        "early": "Khan Shatyr is a giant tent-shaped shopping center. It has a beach inside, even when it snows!",
+        "growing": "Khan Shatyr is a shopping center shaped like a giant tent, about 490 feet tall. Inside is a beach with real sand and warm water, even when it snows!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Palace of Peace is a glass pyramid about 200 feet tall. Leaders of many different religions from around the world have gathered inside it to talk together.",
+      "levels": {
+        "starter": "Astana has a glass pyramid. Leaders have met in it to talk!",
+        "early": "The Palace of Peace is a glass pyramid. Leaders of many religions have met inside to talk!",
+        "growing": "The Palace of Peace is a glass pyramid, about 200 feet tall. Inside, leaders of many religions from around the world have met to talk together."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Nur Alem is a huge glass ball about 260 feet across, one of the biggest sphere-shaped buildings in the world. Inside is a museum about energy from the sun, wind, and water.",
+      "levels": {
+        "starter": "Nur Alem is a huge glass ball. A museum is inside!",
+        "early": "Nur Alem is a huge glass ball. Its museum is about power from sun, wind, and water!",
+        "growing": "Nur Alem is a huge glass ball about 260 feet across. It is one of the world's biggest sphere-shaped buildings! Inside is a museum about energy from sun, wind, and water."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Astana speak Kazakh and Russian. The name Astana simply means capital city in the Kazakh language!",
+      "levels": {
+        "starter": "People here speak Kazakh and Russian. Astana means capital city!",
+        "early": "People in Astana speak Kazakh and Russian. In Kazakh, Astana means capital city!",
+        "growing": "In Astana, people speak both Kazakh and Russian. In the Kazakh language, the city's name simply means capital city!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Kazakh has special sounds that English does not have, and a friendly way to say hello in Astana is salem.",
+      "levels": {
+        "starter": "Want to say hi in Astana? Say salem!",
+        "early": "Kazakh has special sounds that English does not have. A friendly hello in Astana is salem!",
+        "growing": "The Kazakh language has special sounds that English does not have. In Astana, a friendly way to say hello is salem!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite dish in Astana is beshbarmak, boiled meat served on wide flat noodles. Its name means five fingers, because people traditionally ate it with their hands.",
+      "levels": {
+        "starter": "Beshbarmak is meat on noodles. Its name means five fingers!",
+        "early": "Beshbarmak is meat on wide, flat noodles. Its name means five fingers. The old way to eat it is with your hands!",
+        "growing": "A favorite dish in Astana is beshbarmak, boiled meat on wide flat noodles. Its name means five fingers. People traditionally ate it with their hands!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Baursak are puffy balls of fried dough, a little like doughnuts without the hole. Kazakh families pile them high on the table for guests and celebrations.",
+      "levels": {
+        "starter": "Baursak are puffy balls of dough. They look like doughnuts with no hole!",
+        "early": "Baursak are puffy balls of fried dough. Families pile them high for guests!",
+        "growing": "Baursak are puffy balls of fried dough, a bit like doughnuts without the hole. Kazakh families pile them high on the table for guests and parties!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A traditional drink in Astana is kumis, fizzy fermented milk from a horse. Camel milk, called shubat, is popular too.",
+      "levels": {
+        "starter": "Kumis is fizzy horse milk! People drink camel milk too.",
+        "early": "In Astana, people drink kumis. It is fizzy milk from a horse! Camel milk is popular too.",
+        "growing": "Kumis is a traditional drink in Astana. It is fizzy, fermented milk from a horse! Camel milk, called shubat, is popular too."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Kazakhs were once nomads who moved across the steppe with herds of horses and sheep, living in round felt tents called yurts. At festivals in Astana, yurts still pop up in the city squares.",
+      "levels": {
+        "starter": "Kazakhs once lived in round tents. Some pop up at festivals!",
+        "early": "Kazakhs once moved around with horses and sheep. They lived in round tents called yurts. Yurts still pop up at Astana festivals!",
+        "growing": "Kazakhs were once nomads who moved across the steppe with horses and sheep. They lived in round felt tents called yurts. At festivals in Astana, yurts still pop up!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Horses are a big part of Kazakh culture. Many children in Kazakhstan learn to ride when they are very young, and horse games are played at holiday gatherings.",
+      "levels": {
+        "starter": "Many Kazakh kids learn to ride horses. They start very young!",
+        "early": "Horses are a big part of Kazakh life. Many kids learn to ride when they are very young!",
+        "growing": "Horses are a big part of Kazakh culture. Many children in Kazakhstan learn to ride very young. Horse games are played at holiday gatherings!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Astana are Muslim, and the Hazrat Sultan Mosque, with its gleaming white walls and blue domes, is one of the largest mosques in Central Asia. Many others are Orthodox Christians.",
+      "levels": {
+        "starter": "The Hazrat Sultan Mosque is very big. It has blue domes!",
+        "early": "Most people in Astana are Muslim. The Hazrat Sultan Mosque has white walls and blue domes!",
+        "growing": "Most people in Astana are Muslim, and many others are Orthodox Christians. The Hazrat Sultan Mosque has white walls and blue domes. It is one of the largest mosques in Central Asia!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Astana is a very young capital. Kazakhstan moved its capital here from the city of Almaty in 1997, and new buildings have been going up ever since.",
+      "levels": {
+        "starter": "Astana is a young capital. New buildings keep going up!",
+        "early": "Kazakhstan moved its capital from Almaty to Astana. New buildings have gone up ever since!",
+        "growing": "Astana is a very young capital. In 1997, Kazakhstan moved its capital here from the city of Almaty. New buildings have been going up ever since!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The city began almost 200 years ago as a small fort on the river. It has had several different names over the years before being called Astana.",
+      "levels": {
+        "starter": "Astana began as a small fort. It had other names before!",
+        "early": "Astana began as a small fort by the river. It had several other names first!",
+        "growing": "Almost 200 years ago, Astana started as a small fort on the river. It has had several different names since then!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The steppe winds blow hard across Astana, so people planted a giant belt of forest around the city, millions of trees, to slow down the wind and catch the snow.",
+      "levels": {
+        "starter": "Astana is very windy. So people planted a ring of trees!",
+        "early": "Strong winds blow across Astana. So people planted millions of trees around the city!",
+        "growing": "Steppe winds blow hard across Astana. So people planted a giant belt of forest around the city, with millions of trees. It slows the wind and catches the snow!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Not far from Astana, pink flamingos nest at a huge salty lake every summer. It is the farthest north that flamingos nest anywhere in the world.",
+      "levels": {
+        "starter": "Flamingos nest near Astana in summer! No other flamingos nest so far north.",
+        "early": "Pink flamingos nest at a big salty lake near Astana. It is the farthest north they nest anywhere!",
+        "growing": "Every summer, pink flamingos nest at a huge salty lake not far from Astana. It is the farthest north that flamingos nest anywhere in the world!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Ice skating and hockey are popular in Astana because winters are long and cold. The city's hockey team is called Barys, which means snow leopard in Kazakh.",
+      "levels": {
+        "starter": "Hockey is big in Astana. The team name means snow leopard!",
+        "early": "Ice skating and hockey are popular in Astana. The hockey team is called Barys. That means snow leopard!",
+        "growing": "Winters in Astana are long and cold, so ice skating and hockey are popular. The city's hockey team is Barys, which means snow leopard in Kazakh!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The dombra is a Kazakh instrument with a long neck and just two strings. Players in Astana strum it very fast to play tunes about horses galloping across the steppe.",
+      "levels": {
+        "starter": "The dombra has two strings. Its songs are about horses!",
+        "early": "The dombra has a long neck and just two strings. Players strum fast to play horse songs!",
+        "growing": "The dombra is a Kazakh instrument with a long neck and just two strings. Players in Astana strum it very fast. Their tunes are about horses galloping across the steppe!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Nauryz, the spring new year festival in March, is a big holiday in Astana. Families cook a special soup with seven ingredients, set up yurts, and watch wrestling and horse games.",
+      "levels": {
+        "starter": "Nauryz is the spring new year. Families make a special soup!",
+        "early": "Nauryz is a big new year holiday in spring. Families cook a soup with seven things in it!",
+        "growing": "Nauryz is the spring new year festival in March, a big holiday in Astana. Families cook a special soup with seven ingredients. They set up yurts and watch wrestling and horse games!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Astana celebrates its own birthday every July 6 with Capital City Day, a national holiday with concerts and fireworks.",
+      "levels": {
+        "starter": "Astana has a birthday every July! Bright lights pop in the sky.",
+        "early": "Astana celebrates its birthday every July 6. There are concerts and fireworks!",
+        "growing": "Every July 6, Astana celebrates its own birthday with Capital City Day. It is a national holiday with concerts and fireworks!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Astana is the capital of Kazakhstan. The president works in the Ak Orda palace, a white building with a sky-blue dome topped with a golden spire.",
+      "levels": {
+        "starter": "Astana is the capital of Kazakhstan. The president works in a white palace!",
+        "early": "Astana is the capital of Kazakhstan. The president works in the Ak Orda palace. It has a blue dome!",
+        "growing": "Astana is the capital of Kazakhstan. The president works in the Ak Orda palace. It is a white building with a sky-blue dome and a golden spire!"
+      }
+    }
   ]
 }

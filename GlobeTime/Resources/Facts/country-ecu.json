@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-south-america",
   "facts": [
-    { "topic": "geography", "text": "Ecuador is named after the equator, the imaginary line around the middle of the Earth, which runs right through the country." },
-    { "topic": "geography", "text": "Ecuador has four very different regions: the Pacific coast, the high Andes mountains, the Amazon rainforest, and the Galapagos Islands far out in the ocean." },
-    { "topic": "geography", "text": "Chimborazo, a volcano in Ecuador, is the spot on Earth farthest from the center of the planet, because the Earth bulges at the equator. Its top sticks out farther than Mount Everest's!" },
-    { "topic": "geography", "text": "Quito, Ecuador's capital, sits about 9,350 feet up in the Andes, making it one of the highest capital cities in the world." },
-    { "topic": "language", "text": "Most people in Ecuador speak Spanish. Many also speak Kichwa, the language of the Inca, and in Kichwa the word for mountain is urku." },
-    { "topic": "population", "text": "About 18 million people live in Ecuador. Guayaquil, on the coast, is the biggest city, and Quito, in the mountains, is the capital." },
-    { "topic": "landmarks", "text": "Just north of Quito is a monument called the Middle of the World, where visitors stand with one foot in the Northern Hemisphere and one in the Southern Hemisphere." },
-    { "topic": "landmarks", "text": "Quito's old town is full of beautiful churches. The Church of the Society of Jesus is covered inside with so much gold leaf that the whole room seems to glow." },
-    { "topic": "landmarks", "text": "Cotopaxi is one of the tallest active volcanoes in the world, almost 19,350 feet high, with a snowy cone that can be seen from Quito on clear days." },
-    { "topic": "culture", "text": "Panama hats are actually made in Ecuador! Weavers in towns like Montecristi braid them from palm straw, and the finest ones take months to make." },
-    { "topic": "culture", "text": "In the Andes, many people wear bright woven ponchos and felt hats. The town of Otavalo has one of the biggest and most colorful craft markets in South America." },
-    { "topic": "holidays", "text": "Every June, people in the Ecuadorian Andes celebrate Inti Raymi, the festival of the sun, with music, dancing, and thanks for the harvest." },
-    { "topic": "food", "text": "Ecuador sends more bananas to other countries than any other nation in the world. Huge bunches are loaded onto ships every single day." },
-    { "topic": "food", "text": "A favorite snack is llapingachos, crispy potato patties stuffed with cheese, served with peanut sauce, avocado, and a fried egg." },
-    { "topic": "food", "text": "Ecuador grows some of the finest cocoa in the world. Its Arriba cocoa beans smell like flowers and are used to make fancy chocolate." },
-    { "topic": "food", "text": "On the coast, people love ceviche, fresh fish or shrimp soaked in lime juice, often served with popcorn and crunchy corn kernels on top." },
-    { "topic": "religion", "text": "Most Ecuadorians are Roman Catholic. Quito's old town has so many churches and monasteries that it was one of the first places ever named a World Heritage Site." },
-    { "topic": "history", "text": "Long before the Spanish arrived, Ecuador was the northern part of the Inca Empire, and a great Inca road ran through the mountains for thousands of miles." },
-    { "topic": "history", "text": "Ingapirca, the largest Inca ruin in Ecuador, has a round Temple of the Sun built from stones fitted together so perfectly that no mortar was needed." },
-    { "topic": "animals", "text": "The Galapagos Islands are home to giant tortoises that can weigh more than 500 pounds and live for more than 100 years." },
-    { "topic": "animals", "text": "In the Galapagos, there are iguanas that swim in the ocean, penguins that live near the equator, and birds called blue-footed boobies with bright blue feet." },
-    { "topic": "animals", "text": "Ecuador has more than 1,600 kinds of birds, including about 130 kinds of hummingbirds, more than almost any other country for its size." },
-    { "topic": "science", "text": "Charles Darwin visited the Galapagos Islands as a young man. The different animals he saw on each island helped him understand how living things change over time." },
-    { "topic": "sports", "text": "Soccer is Ecuador's favorite sport. Playing in Quito, so high up in the mountains, is so hard for visiting teams that they often run out of breath." },
-    { "topic": "music", "text": "Andean music in Ecuador is played on panpipes, wooden flutes, and a small guitar called a charango, which long ago was made from an armadillo shell." }
+    {
+      "topic": "geography",
+      "text": "Ecuador is named after the equator, the imaginary line around the middle of the Earth, which runs right through the country.",
+      "levels": {
+        "starter": "Ecuador is named after the equator. That line runs through it!",
+        "early": "Ecuador is named after the equator. That is a pretend line around Earth's middle. It runs right through Ecuador!",
+        "growing": "Ecuador is named after the equator, the imaginary line around the middle of the Earth. The equator runs right through the country!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Ecuador has four very different regions: the Pacific coast, the high Andes mountains, the Amazon rainforest, and the Galapagos Islands far out in the ocean.",
+      "levels": {
+        "starter": "Ecuador has a coast and tall peaks. It has a rainforest and islands too!",
+        "early": "Ecuador has a coast, high mountains, and a rainforest. It also has islands far out at sea!",
+        "growing": "Ecuador has four very different regions. There is the Pacific coast, the high Andes mountains, and the Amazon rainforest. The Galapagos Islands lie far out in the ocean!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Chimborazo, a volcano in Ecuador, is the spot on Earth farthest from the center of the planet, because the Earth bulges at the equator. Its top sticks out farther than Mount Everest's!",
+      "levels": {
+        "starter": "Chimborazo is a volcano in Ecuador. Its top pokes out farther than Everest!",
+        "early": "Chimborazo is a volcano in Ecuador. Its top is the farthest spot from Earth's center! It sticks out farther than Everest.",
+        "growing": "Chimborazo, a volcano in Ecuador, is the spot on Earth farthest from the planet's center. That is because Earth bulges at the equator. Its top sticks out farther than Mount Everest's!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Quito, Ecuador's capital, sits about 9,350 feet up in the Andes, making it one of the highest capital cities in the world.",
+      "levels": {
+        "starter": "Quito is way up in the mountains. It is a very high city!",
+        "early": "Quito sits about 9,350 feet up in the Andes. It is one of the world's highest capitals!",
+        "growing": "Quito, Ecuador's capital, sits about 9,350 feet up in the Andes mountains. That makes it one of the highest capital cities in the world!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most people in Ecuador speak Spanish. Many also speak Kichwa, the language of the Inca, and in Kichwa the word for mountain is urku.",
+      "levels": {
+        "starter": "Most people in Ecuador speak Spanish. Many speak Kichwa too!",
+        "early": "Most people in Ecuador speak Spanish. Many also speak Kichwa, the language of the Inca. In Kichwa, mountain is urku!",
+        "growing": "Most people in Ecuador speak Spanish. Many also speak Kichwa, the language of the Inca. In Kichwa, the word for mountain is urku!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 18 million people live in Ecuador. Guayaquil, on the coast, is the biggest city, and Quito, in the mountains, is the capital.",
+      "levels": {
+        "starter": "Lots of people live in Ecuador. Guayaquil is the biggest city!",
+        "early": "About 18 million people live in Ecuador. Guayaquil is the biggest city. Quito is the capital.",
+        "growing": "About 18 million people live in Ecuador. The biggest city is Guayaquil, on the coast. The capital is Quito, up in the mountains."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Just north of Quito is a monument called the Middle of the World, where visitors stand with one foot in the Northern Hemisphere and one in the Southern Hemisphere.",
+      "levels": {
+        "starter": "See the Middle of the World! Stand in both halves of Earth!",
+        "early": "The Middle of the World is a monument near Quito. Visitors stand with one foot in each half of Earth!",
+        "growing": "Just north of Quito is a monument called the Middle of the World. Visitors stand with one foot in the Northern Hemisphere and one in the Southern!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Quito's old town is full of beautiful churches. The Church of the Society of Jesus is covered inside with so much gold leaf that the whole room seems to glow.",
+      "levels": {
+        "starter": "Quito has lots of pretty churches. One glows with gold!",
+        "early": "Quito's old town has many beautiful churches. One church is covered inside with gold. The whole room seems to glow!",
+        "growing": "Quito's old town is full of beautiful churches. The Church of the Society of Jesus is covered inside with gold leaf. The whole room seems to glow!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Cotopaxi is one of the tallest active volcanoes in the world, almost 19,350 feet high, with a snowy cone that can be seen from Quito on clear days.",
+      "levels": {
+        "starter": "Cotopaxi is a very tall volcano. It has snow on top!",
+        "early": "Cotopaxi is one of the world's tallest active volcanoes. Its snowy cone can be seen from Quito!",
+        "growing": "Cotopaxi is one of the tallest active volcanoes in the world, almost 19,350 feet high. On clear days, you can see its snowy cone from Quito!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Panama hats are actually made in Ecuador! Weavers in towns like Montecristi braid them from palm straw, and the finest ones take months to make.",
+      "levels": {
+        "starter": "Panama hats come from Ecuador! People braid them from straw.",
+        "early": "Panama hats are really made in Ecuador! Weavers braid them from palm straw. The best ones take months!",
+        "growing": "Panama hats really come from Ecuador! In towns like Montecristi, weavers braid them from palm straw. The finest ones take months to make."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In the Andes, many people wear bright woven ponchos and felt hats. The town of Otavalo has one of the biggest and most colorful craft markets in South America.",
+      "levels": {
+        "starter": "In the Andes, people wear bright ponchos. Otavalo has a big market!",
+        "early": "Many people in the Andes wear bright ponchos. Otavalo has a big, colorful craft market!",
+        "growing": "In the Andes, many people wear bright woven ponchos and felt hats. Otavalo has one of the biggest and most colorful craft markets in South America!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every June, people in the Ecuadorian Andes celebrate Inti Raymi, the festival of the sun, with music, dancing, and thanks for the harvest.",
+      "levels": {
+        "starter": "Inti Raymi is a sun festival. People dance and play music!",
+        "early": "Every June, people in the Andes celebrate Inti Raymi. It is the festival of the sun! They give thanks for the harvest.",
+        "growing": "Every June, people in Ecuador's Andes celebrate Inti Raymi, the festival of the sun. They dance, play music, and give thanks for the harvest."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Ecuador sends more bananas to other countries than any other nation in the world. Huge bunches are loaded onto ships every single day.",
+      "levels": {
+        "starter": "Ecuador sends out lots of bananas. No country sends more!",
+        "early": "Ecuador ships out more bananas than any other country! Huge bunches go onto ships every day.",
+        "growing": "Ecuador sends more bananas to other countries than any other nation in the world. Every single day, huge bunches are loaded onto ships!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite snack is llapingachos, crispy potato patties stuffed with cheese, served with peanut sauce, avocado, and a fried egg.",
+      "levels": {
+        "starter": "Llapingachos are crispy potato patties. They have cheese inside!",
+        "early": "Llapingachos are crispy potato patties stuffed with cheese. They come with peanut sauce and a fried egg!",
+        "growing": "A favorite snack in Ecuador is llapingachos, crispy potato patties stuffed with cheese. They are served with peanut sauce, avocado, and a fried egg!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Ecuador grows some of the finest cocoa in the world. Its Arriba cocoa beans smell like flowers and are used to make fancy chocolate.",
+      "levels": {
+        "starter": "Ecuador grows very good cocoa. It smells like flowers!",
+        "early": "Ecuador grows some of the best cocoa in the world. Its Arriba beans smell like flowers!",
+        "growing": "Some of the finest cocoa in the world grows in Ecuador. Its Arriba beans smell like flowers. They are made into fancy chocolate!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "On the coast, people love ceviche, fresh fish or shrimp soaked in lime juice, often served with popcorn and crunchy corn kernels on top.",
+      "levels": {
+        "starter": "Ceviche is fish in lime juice. It can come with popcorn!",
+        "early": "On the coast, people love ceviche. It is fresh fish soaked in lime juice. It often comes with popcorn on top!",
+        "growing": "On the coast, people love ceviche, fresh fish or shrimp soaked in lime juice. It is often served with popcorn and crunchy corn on top!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most Ecuadorians are Roman Catholic. Quito's old town has so many churches and monasteries that it was one of the first places ever named a World Heritage Site.",
+      "levels": {
+        "starter": "Most people in Ecuador are Catholic. Quito has lots of churches!",
+        "early": "Most people in Ecuador are Roman Catholic. Quito's old town has so many churches!",
+        "growing": "Most Ecuadorians are Roman Catholic. Quito's old town has many churches and monasteries. It was one of the first places ever named a World Heritage Site!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long before the Spanish arrived, Ecuador was the northern part of the Inca Empire, and a great Inca road ran through the mountains for thousands of miles.",
+      "levels": {
+        "starter": "Ecuador was once Inca land. An Inca road ran through the mountains!",
+        "early": "Long ago, Ecuador was part of the Inca Empire. A great Inca road ran through its mountains!",
+        "growing": "Long before the Spanish arrived, Ecuador was the northern part of the Inca Empire. A great Inca road ran through the mountains for thousands of miles!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Ingapirca, the largest Inca ruin in Ecuador, has a round Temple of the Sun built from stones fitted together so perfectly that no mortar was needed.",
+      "levels": {
+        "starter": "Ingapirca is an old Inca place. Its stones fit just right!",
+        "early": "Ingapirca is the biggest Inca ruin in Ecuador. Its Temple of the Sun is round. The stones fit together perfectly!",
+        "growing": "Ingapirca is the largest Inca ruin in Ecuador. Its round Temple of the Sun has stones that fit perfectly. No mortar was needed!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Galapagos Islands are home to giant tortoises that can weigh more than 500 pounds and live for more than 100 years.",
+      "levels": {
+        "starter": "Giant tortoises live on the Galapagos. They can live very long!",
+        "early": "Giant tortoises live on the Galapagos Islands. They can weigh more than 500 pounds! They can live over 100 years.",
+        "growing": "The Galapagos Islands are home to giant tortoises. They can weigh more than 500 pounds and live for more than 100 years!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In the Galapagos, there are iguanas that swim in the ocean, penguins that live near the equator, and birds called blue-footed boobies with bright blue feet.",
+      "levels": {
+        "starter": "Some Galapagos birds have blue feet! Iguanas there swim in the sea.",
+        "early": "The Galapagos have iguanas that swim in the ocean. There are penguins near the equator, too! Some birds have bright blue feet.",
+        "growing": "In the Galapagos, iguanas swim in the ocean and penguins live near the equator. Birds called blue-footed boobies have bright blue feet!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Ecuador has more than 1,600 kinds of birds, including about 130 kinds of hummingbirds, more than almost any other country for its size.",
+      "levels": {
+        "starter": "Ecuador has lots of birds. Many kinds are hummingbirds!",
+        "early": "Ecuador has more than 1,600 kinds of birds! About 130 kinds are hummingbirds.",
+        "growing": "Ecuador has more than 1,600 kinds of birds, including about 130 kinds of hummingbirds. For its size, that is more than almost any other country!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Charles Darwin visited the Galapagos Islands as a young man. The different animals he saw on each island helped him understand how living things change over time.",
+      "levels": {
+        "starter": "Charles Darwin visited the Galapagos. The animals helped him learn!",
+        "early": "Charles Darwin visited the Galapagos Islands. Each island had different animals. They helped him learn how living things change.",
+        "growing": "As a young man, Charles Darwin visited the Galapagos Islands. He saw different animals on each island. They helped him understand how living things change over time."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is Ecuador's favorite sport. Playing in Quito, so high up in the mountains, is so hard for visiting teams that they often run out of breath.",
+      "levels": {
+        "starter": "Ecuador loves soccer! In Quito, visitors often lose their breath.",
+        "early": "Soccer is Ecuador's favorite sport. Quito is high up in the mountains. Visiting teams often run out of breath there!",
+        "growing": "Soccer is Ecuador's favorite sport. Quito is so high in the mountains that visiting teams find it hard to play. They often run out of breath!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Andean music in Ecuador is played on panpipes, wooden flutes, and a small guitar called a charango, which long ago was made from an armadillo shell.",
+      "levels": {
+        "starter": "Ecuador's music has a small guitar. Long ago, it had an armadillo shell!",
+        "early": "Ecuador's Andean music uses panpipes and a charango. A charango is a small guitar. Once, it was made from an armadillo shell!",
+        "growing": "Andean music in Ecuador uses panpipes and wooden flutes. It also uses a small guitar called a charango. Long ago, the charango was made from an armadillo shell!"
+      }
+    }
   ]
 }

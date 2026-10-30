@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-asia",
   "facts": [
-    { "topic": "geography", "text": "Bangladesh is in South Asia, almost completely surrounded by India, with a short border with Myanmar and a coast on the Bay of Bengal. Most of the land is flat and only a few feet above the sea." },
-    { "topic": "geography", "text": "Three mighty rivers, the Ganges, the Brahmaputra, and the Meghna, flow together in Bangladesh and spread out into the biggest river delta in the whole world." },
-    { "topic": "population", "text": "More than 160 million people live in Bangladesh, in a country about the size of the state of Iowa. It is one of the most crowded countries on Earth." },
-    { "topic": "language", "text": "People in Bangladesh speak Bengali, also called Bangla. They love their language so much that February 21, a day honoring it, is now celebrated around the world as International Mother Language Day." },
-    { "topic": "religion", "text": "Most people in Bangladesh are Muslim, and the country also has many Hindus as well as Buddhists and Christians. Beautiful mosques and temples can be found in towns across the land." },
-    { "topic": "landmarks", "text": "The Sixty Dome Mosque in Bagerhat was built more than 500 years ago. Even though it is called the Sixty Dome Mosque, it actually has more than seventy domes on its roof!" },
-    { "topic": "landmarks", "text": "Ahsan Manzil in Dhaka is called the Pink Palace because it is painted bright pink. It once belonged to a wealthy family and now is a museum beside the river." },
-    { "topic": "landmarks", "text": "At Paharpur, you can see the ruins of a huge Buddhist monastery built about 1,200 years ago. Monks from many lands once came there to study." },
-    { "topic": "geography", "text": "The Sundarbans is the largest mangrove forest in the world, where trees grow right out of salty water. It is shared by Bangladesh and India and is full of winding creeks." },
-    { "topic": "animals", "text": "The Bengal tiger is the national animal of Bangladesh. Tigers in the Sundarbans forest are strong swimmers and paddle across rivers from one island to another." },
-    { "topic": "animals", "text": "The magpie robin, a little black and white bird with a cheerful song, is the national bird of Bangladesh. People call it the doyel." },
-    { "topic": "food", "text": "Rice and fish are the heart of every meal in Bangladesh. There is even a saying that fish and rice make a Bengali. The favorite fish is the silvery hilsa." },
-    { "topic": "food", "text": "Bangladesh is famous for sweets. Mishti doi is a creamy sweet yogurt served in little clay pots, and roshogolla are soft, spongy cheese balls soaked in sugary syrup." },
-    { "topic": "food", "text": "The jackfruit is the national fruit of Bangladesh. It is the biggest fruit that grows on a tree, and a single one can weigh more than 80 pounds, heavier than most second graders!" },
-    { "topic": "culture", "text": "Dhaka is called the rickshaw capital of the world. Hundreds of thousands of bicycle rickshaws roll through its streets, each one painted with bright flowers, birds, and movie stars." },
-    { "topic": "culture", "text": "Weavers in Bangladesh make jamdani, a cloth so fine and light it almost floats. Patterns of flowers and vines are woven in by hand, thread by thread." },
-    { "topic": "holidays", "text": "Pohela Boishakh is the Bengali New Year in April. People wear red and white, eat sweets, and in Dhaka a huge parade marches with giant colorful masks of tigers, owls, and elephants." },
-    { "topic": "music", "text": "The national anthem of Bangladesh, Amar Shonar Bangla, was written by the poet Rabindranath Tagore. Folk singers called Bauls travel the countryside playing a one-stringed instrument called the ektara." },
-    { "topic": "sports", "text": "Cricket is the most popular sport in Bangladesh, and the national team is nicknamed the Tigers. Kabaddi, a fast tag game played in teams, is the national sport." },
-    { "topic": "history", "text": "Bangladesh became an independent country in 1971, so it is a young country. But people have farmed, fished, and built cities in this river land for thousands of years." },
-    { "topic": "geography", "text": "Cox's Bazar has one of the longest natural sandy beaches in the world. It stretches for about 75 miles along the Bay of Bengal." },
-    { "topic": "science", "text": "Bangladesh grows a plant called jute, known as the golden fiber. Its long, strong strands are spun into rope, sacks, and rugs, and the plant is good for the soil." },
-    { "topic": "people", "text": "Fazlur Rahman Khan, born in Dhaka, became one of the greatest skyscraper engineers ever. He designed the Willis Tower in Chicago, which was once the tallest building in the world." },
-    { "topic": "government", "text": "The capital, Dhaka, is one of the biggest cities in the world. Its parliament building, designed by an American architect, is a famous modern building of concrete and marble surrounded by water." },
-    { "topic": "fun", "text": "Bangladesh is called the land of rivers, with hundreds of rivers crisscrossing the country. Boats are everywhere, and some children even go to school on boats that float from village to village." }
+    {
+      "topic": "geography",
+      "text": "Bangladesh is in South Asia, almost completely surrounded by India, with a short border with Myanmar and a coast on the Bay of Bengal. Most of the land is flat and only a few feet above the sea.",
+      "levels": {
+        "starter": "Bangladesh is mostly flat. It sits low by the sea!",
+        "early": "Bangladesh is almost surrounded by India. Most of the land is flat and low!",
+        "growing": "Bangladesh is in South Asia, almost surrounded by India. It also touches Myanmar and the Bay of Bengal. Most of its land is flat and only a few feet above the sea."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Three mighty rivers, the Ganges, the Brahmaputra, and the Meghna, flow together in Bangladesh and spread out into the biggest river delta in the whole world.",
+      "levels": {
+        "starter": "Three big rivers meet in Bangladesh. They make a huge delta!",
+        "early": "Three mighty rivers flow together in Bangladesh. They make the biggest river delta in the world!",
+        "growing": "The Ganges, the Brahmaputra, and the Meghna flow together in Bangladesh. They spread out into the biggest river delta in the whole world!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 160 million people live in Bangladesh, in a country about the size of the state of Iowa. It is one of the most crowded countries on Earth.",
+      "levels": {
+        "starter": "So many people live in Bangladesh! It is very crowded.",
+        "early": "More than 160 million people live in Bangladesh. It is about as big as Iowa!",
+        "growing": "More than 160 million people live in Bangladesh, a country about the size of Iowa. It is one of the most crowded countries on Earth."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Bangladesh speak Bengali, also called Bangla. They love their language so much that February 21, a day honoring it, is now celebrated around the world as International Mother Language Day.",
+      "levels": {
+        "starter": "People in Bangladesh speak Bangla. They love their language so much!",
+        "early": "People in Bangladesh speak Bengali, also called Bangla. A day honoring it is now marked around the world!",
+        "growing": "People in Bangladesh speak Bangla. They honor it each February 21. The whole world now celebrates that day as International Mother Language Day."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Bangladesh are Muslim, and the country also has many Hindus as well as Buddhists and Christians. Beautiful mosques and temples can be found in towns across the land.",
+      "levels": {
+        "starter": "Most people in Bangladesh are Muslim. Many are Hindu too.",
+        "early": "Most people in Bangladesh are Muslim. There are also many Hindus, Buddhists, and Christians.",
+        "growing": "Most people in Bangladesh are Muslim, and many are Hindu. Buddhists and Christians live there too. Beautiful mosques and temples are found in towns across the land."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Sixty Dome Mosque in Bagerhat was built more than 500 years ago. Even though it is called the Sixty Dome Mosque, it actually has more than seventy domes on its roof!",
+      "levels": {
+        "starter": "The Sixty Dome Mosque is very old. It has more than seventy domes!",
+        "early": "The Sixty Dome Mosque was built over 500 years ago. But it really has more than 70 domes!",
+        "growing": "The Sixty Dome Mosque in Bagerhat was built more than 500 years ago. Even with its name, it actually has more than seventy domes on its roof!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Ahsan Manzil in Dhaka is called the Pink Palace because it is painted bright pink. It once belonged to a wealthy family and now is a museum beside the river.",
+      "levels": {
+        "starter": "The Pink Palace is in Dhaka. It is bright pink!",
+        "early": "Ahsan Manzil in Dhaka is called the Pink Palace. It is now a museum by the river!",
+        "growing": "Ahsan Manzil in Dhaka is called the Pink Palace because it is painted bright pink. A wealthy family once owned it. Now it is a museum beside the river."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "At Paharpur, you can see the ruins of a huge Buddhist monastery built about 1,200 years ago. Monks from many lands once came there to study.",
+      "levels": {
+        "starter": "Paharpur has a very old monastery. Monks came there to learn!",
+        "early": "Paharpur has the ruins of a huge Buddhist monastery. Monks came from many lands to study there!",
+        "growing": "At Paharpur, you can see the ruins of a huge Buddhist monastery. It was built about 1,200 years ago. Monks from many lands once came there to study."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Sundarbans is the largest mangrove forest in the world, where trees grow right out of salty water. It is shared by Bangladesh and India and is full of winding creeks.",
+      "levels": {
+        "starter": "The Sundarbans is a big forest. Its trees grow in salty water!",
+        "early": "The Sundarbans is the largest mangrove forest in the world. Its trees grow right out of salty water!",
+        "growing": "The Sundarbans is the largest mangrove forest in the world. Its trees grow right out of salty water. Bangladesh and India share it, and it is full of winding creeks."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Bengal tiger is the national animal of Bangladesh. Tigers in the Sundarbans forest are strong swimmers and paddle across rivers from one island to another.",
+      "levels": {
+        "starter": "The Bengal tiger lives in Bangladesh. It can swim across rivers!",
+        "early": "The Bengal tiger is the national animal of Bangladesh. Tigers in the Sundarbans swim across rivers!",
+        "growing": "The Bengal tiger is the national animal of Bangladesh. Tigers in the Sundarbans forest are strong swimmers. They paddle across rivers from island to island!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The magpie robin, a little black and white bird with a cheerful song, is the national bird of Bangladesh. People call it the doyel.",
+      "levels": {
+        "starter": "The doyel is a little bird. It sings a happy song!",
+        "early": "The magpie robin is a little black and white bird. People call it the doyel!",
+        "growing": "The national bird of Bangladesh is the magpie robin, a little black and white bird. It has a cheerful song, and people call it the doyel."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Rice and fish are the heart of every meal in Bangladesh. There is even a saying that fish and rice make a Bengali. The favorite fish is the silvery hilsa.",
+      "levels": {
+        "starter": "People in Bangladesh eat rice and fish. They love hilsa fish!",
+        "early": "Rice and fish are part of every meal in Bangladesh. The favorite fish is the silvery hilsa!",
+        "growing": "Rice and fish are the heart of every meal in Bangladesh. A saying even goes that fish and rice make a Bengali. The favorite fish is the silvery hilsa."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Bangladesh is famous for sweets. Mishti doi is a creamy sweet yogurt served in little clay pots, and roshogolla are soft, spongy cheese balls soaked in sugary syrup.",
+      "levels": {
+        "starter": "Bangladesh is famous for sweets. Some come in little clay pots!",
+        "early": "Bangladesh is famous for sweets. Mishti doi is sweet yogurt in little clay pots!",
+        "growing": "Bangladesh is famous for sweets. Mishti doi is a creamy sweet yogurt served in little clay pots. Roshogolla are soft, spongy cheese balls soaked in sugary syrup."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The jackfruit is the national fruit of Bangladesh. It is the biggest fruit that grows on a tree, and a single one can weigh more than 80 pounds, heavier than most second graders!",
+      "levels": {
+        "starter": "The jackfruit is a huge fruit. It can weigh more than you!",
+        "early": "The jackfruit is the national fruit of Bangladesh. It is the biggest fruit that grows on a tree!",
+        "growing": "The jackfruit is the national fruit of Bangladesh. It is the biggest fruit that grows on trees. One can weigh more than 80 pounds, heavier than most second graders!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Dhaka is called the rickshaw capital of the world. Hundreds of thousands of bicycle rickshaws roll through its streets, each one painted with bright flowers, birds, and movie stars.",
+      "levels": {
+        "starter": "Dhaka has lots of rickshaws. They are painted with flowers!",
+        "early": "Dhaka is called the rickshaw capital of the world. Its bike rickshaws have bright paintings!",
+        "growing": "Dhaka is called the rickshaw capital of the world. Hundreds of thousands of bicycle rickshaws roll through its streets. Each one is painted with flowers, birds, and movie stars."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Weavers in Bangladesh make jamdani, a cloth so fine and light it almost floats. Patterns of flowers and vines are woven in by hand, thread by thread.",
+      "levels": {
+        "starter": "Weavers in Bangladesh make very light cloth. It almost floats!",
+        "early": "Weavers in Bangladesh make jamdani cloth. It is so light it almost floats!",
+        "growing": "Weavers in Bangladesh make jamdani, a cloth so fine and light it almost floats. Its flower and vine patterns are woven by hand, one thread at a time."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Pohela Boishakh is the Bengali New Year in April. People wear red and white, eat sweets, and in Dhaka a huge parade marches with giant colorful masks of tigers, owls, and elephants.",
+      "levels": {
+        "starter": "Pohela Boishakh is the new year. People wear red and white!",
+        "early": "Pohela Boishakh is the Bengali New Year in April. People wear red and white and eat sweets!",
+        "growing": "Pohela Boishakh is the Bengali New Year in April. People wear red and white and eat sweets. In Dhaka, a huge parade has giant masks of tigers, owls, and elephants!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The national anthem of Bangladesh, Amar Shonar Bangla, was written by the poet Rabindranath Tagore. Folk singers called Bauls travel the countryside playing a one-stringed instrument called the ektara.",
+      "levels": {
+        "starter": "Bauls sing and travel. Their ektara has just one string!",
+        "early": "Rabindranath Tagore wrote the national anthem of Bangladesh. Folk singers called Bauls play a one-string ektara!",
+        "growing": "The poet Rabindranath Tagore wrote Amar Shonar Bangla, the national anthem of Bangladesh. Folk singers called Bauls travel the countryside. They play a one-stringed instrument called the ektara."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Cricket is the most popular sport in Bangladesh, and the national team is nicknamed the Tigers. Kabaddi, a fast tag game played in teams, is the national sport.",
+      "levels": {
+        "starter": "Bangladesh loves cricket. Its team is called the Tigers!",
+        "early": "Cricket is the top sport in Bangladesh. The team is called the Tigers! Kabaddi is a fast tag game.",
+        "growing": "Cricket is the most popular sport in Bangladesh, and its team is nicknamed the Tigers. The national sport is kabaddi, a fast team game of tag."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Bangladesh became an independent country in 1971, so it is a young country. But people have farmed, fished, and built cities in this river land for thousands of years.",
+      "levels": {
+        "starter": "Bangladesh is a young country. But people farmed there long ago!",
+        "early": "Bangladesh became its own country in 1971. It is young! But people have farmed there for thousands of years.",
+        "growing": "Bangladesh became an independent country in 1971, so it is a young country. But people have farmed, fished, and built cities there for thousands of years."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Cox's Bazar has one of the longest natural sandy beaches in the world. It stretches for about 75 miles along the Bay of Bengal.",
+      "levels": {
+        "starter": "Cox's Bazar has a very long beach. It is sandy!",
+        "early": "Cox's Bazar has a sandy beach. It is one of the longest in the world!",
+        "growing": "One of the longest natural sandy beaches in the world is at Cox's Bazar. It runs for about 75 miles along the Bay of Bengal!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Bangladesh grows a plant called jute, known as the golden fiber. Its long, strong strands are spun into rope, sacks, and rugs, and the plant is good for the soil.",
+      "levels": {
+        "starter": "Bangladesh grows jute. It is made into rope and rugs!",
+        "early": "Bangladesh grows jute, called the golden fiber. Its strong strands become rope, sacks, and rugs!",
+        "growing": "Bangladesh grows a plant called jute, known as the golden fiber. Its long, strong strands are spun into rope, sacks, and rugs. Jute is good for the soil too."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Fazlur Rahman Khan, born in Dhaka, became one of the greatest skyscraper engineers ever. He designed the Willis Tower in Chicago, which was once the tallest building in the world.",
+      "levels": {
+        "starter": "Fazlur Rahman Khan was born in Dhaka. He planned very tall towers!",
+        "early": "Fazlur Rahman Khan was born in Dhaka. He designed the Willis Tower in Chicago!",
+        "growing": "Fazlur Rahman Khan, born in Dhaka, became one of the greatest skyscraper engineers ever. He designed the Willis Tower in Chicago, once the tallest building in the world."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The capital, Dhaka, is one of the biggest cities in the world. Its parliament building, designed by an American architect, is a famous modern building of concrete and marble surrounded by water.",
+      "levels": {
+        "starter": "Dhaka is the capital. Water goes all around its parliament!",
+        "early": "Dhaka is one of the biggest cities in the world. Its parliament building is surrounded by water!",
+        "growing": "Dhaka, the capital, is one of the biggest cities in the world. An American architect designed its famous parliament building. It is made of concrete and marble, with water all around."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Bangladesh is called the land of rivers, with hundreds of rivers crisscrossing the country. Boats are everywhere, and some children even go to school on boats that float from village to village.",
+      "levels": {
+        "starter": "Bangladesh has lots of rivers. Some kids have school on boats!",
+        "early": "Bangladesh is called the land of rivers. Boats are everywhere! Some kids even go to school on boats.",
+        "growing": "Bangladesh is called the land of rivers, with hundreds of rivers crossing the country. Boats are everywhere. Some children even go to school on boats that float between villages!"
+      }
+    }
   ]
 }

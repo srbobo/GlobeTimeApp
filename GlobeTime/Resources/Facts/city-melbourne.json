@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-aus",
   "facts": [
-    { "topic": "geography", "text": "Melbourne is a big city on the southeast coast of Australia, wrapped around a huge, calm bay called Port Phillip Bay, with the Yarra River winding through its downtown." },
-    { "topic": "geography", "text": "Melbourne's weather is famous for changing fast. People joke that you can get four seasons in one day: sunshine, wind, rain, and then sunshine again!" },
-    { "topic": "population", "text": "About 5 million people live in Melbourne, making it one of the two biggest cities in Australia, neck and neck with Sydney." },
-    { "topic": "language", "text": "People in Melbourne speak English with an Australian accent, and they say the city's name as MEL-bun, not Mel-born." },
-    { "topic": "language", "text": "The Aboriginal people of the Kulin nation have lived around Melbourne for tens of thousands of years, and their name for the place is Naarm." },
-    { "topic": "history", "text": "Melbourne was founded in 1835 and grew rich very fast after gold was discovered nearby in the 1850s. For a while it was one of the wealthiest cities in the whole world." },
-    { "topic": "history", "text": "Melbourne was the capital of Australia from 1901 to 1927, before the new capital city of Canberra was built." },
-    { "topic": "landmarks", "text": "Flinders Street Station, with its yellow walls, green dome, and row of clocks over the entrance, is Melbourne's most famous meeting spot. People say, meet you under the clocks!" },
-    { "topic": "landmarks", "text": "The Royal Exhibition Building in Melbourne is a grand old hall built in 1880 with a huge dome, surrounded by gardens, and it is so special it is a World Heritage site." },
-    { "topic": "landmarks", "text": "Luna Park by the beach in Melbourne has been open since 1912, and you enter through a giant laughing face with a wide open mouth." },
-    { "topic": "food", "text": "Melbourne is Australia's coffee capital, with little cafes on almost every block, and many Australians say the flat white, a smooth milky coffee, was perfected there." },
-    { "topic": "food", "text": "Vegemite, the dark, salty spread that Australians love on buttered toast, was invented in Melbourne in the 1920s." },
-    { "topic": "food", "text": "At a footy game in Melbourne, the classic snack is a hot meat pie with a squirt of tomato sauce on top, eaten right out of your hand in the stands." },
-    { "topic": "culture", "text": "Melbourne has the largest tram network in the world, and old-fashioned wooden trams still rattle through the downtown streets alongside sleek modern ones." },
-    { "topic": "culture", "text": "Australian rules football, called footy, was invented in Melbourne, and on winter weekends the city goes wild for it, with fans wearing team scarves everywhere." },
-    { "topic": "religion", "text": "Melbourne is home to people of many faiths, with grand churches like Saint Patrick's Cathedral, whose spires are among the tallest in Australia, as well as Greek Orthodox churches, Buddhist temples, synagogues, and mosques." },
-    { "topic": "animals", "text": "A colony of little penguins, the smallest penguins in the world, lives among the rocks at Saint Kilda pier in Melbourne, waddling home from the sea after sunset." },
-    { "topic": "animals", "text": "Thousands of grey-headed flying foxes, big fruit bats with wings as wide as a kid's arms, hang in the trees along the Yarra River in Melbourne and fly out at dusk." },
-    { "topic": "sports", "text": "The Melbourne Cricket Ground, called the MCG or just the G, holds about 100,000 fans and is one of the biggest stadiums in the world." },
-    { "topic": "sports", "text": "Melbourne hosted the Olympic Games in 1956, the first time the Olympics were ever held in the Southern Hemisphere." },
-    { "topic": "music", "text": "The famous opera singer Dame Nellie Melba took her stage name from Melbourne, her hometown, and the desserts peach melba and melba toast are named after her." },
-    { "topic": "science", "text": "The black box flight recorder, the device that records what happens on an airplane to make flying safer, was invented in Melbourne by a scientist named David Warren." },
-    { "topic": "holidays", "text": "On Melbourne Cup Day, the first Tuesday in November, the city gets a holiday for a horse race, and people dress up in fancy hats to watch." },
-    { "topic": "government", "text": "Melbourne's Parliament House is a grand building with wide steps and tall columns, and for more than 25 years it was where Australia's national parliament met before moving to Canberra." },
-    { "topic": "fun", "text": "Melbourne drivers do a strange thing called a hook turn: to turn right at some downtown corners, they first pull to the far left so the trams can get through!" }
+    {
+      "topic": "geography",
+      "text": "Melbourne is a big city on the southeast coast of Australia, wrapped around a huge, calm bay called Port Phillip Bay, with the Yarra River winding through its downtown.",
+      "levels": {
+        "starter": "Melbourne is a big city in Australia. It wraps around a calm bay!",
+        "early": "Melbourne is a big city on the coast of Australia. It wraps around a huge, calm bay! A river winds through it.",
+        "growing": "Melbourne is a big city on the southeast coast of Australia. It wraps around a huge, calm bay called Port Phillip Bay. The Yarra River winds through its downtown."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Melbourne's weather is famous for changing fast. People joke that you can get four seasons in one day: sunshine, wind, rain, and then sunshine again!",
+      "levels": {
+        "starter": "Melbourne's weather changes fast! People joke about four seasons a day!",
+        "early": "Melbourne's weather is famous for changing fast. People joke you get four seasons in one day!",
+        "growing": "Melbourne's weather is famous for changing fast. People joke that you can get four seasons in one day. First sunshine, then wind, then rain, then sunshine again!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 5 million people live in Melbourne, making it one of the two biggest cities in Australia, neck and neck with Sydney.",
+      "levels": {
+        "starter": "Lots of people live in Melbourne! It is a very big city.",
+        "early": "About 5 million people live in Melbourne. It is one of Australia's two biggest cities, with Sydney!",
+        "growing": "About 5 million people live in Melbourne. It is one of Australia's two biggest cities, neck and neck with Sydney!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Melbourne speak English with an Australian accent, and they say the city's name as MEL-bun, not Mel-born.",
+      "levels": {
+        "starter": "People in Melbourne speak English. They say MEL-bun, not Mel-born!",
+        "early": "People in Melbourne speak English with an Australian accent. They say the name as MEL-bun, not Mel-born!",
+        "growing": "People in Melbourne have an Australian accent when they speak English. They don't say Mel-born. They say MEL-bun!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The Aboriginal people of the Kulin nation have lived around Melbourne for tens of thousands of years, and their name for the place is Naarm.",
+      "levels": {
+        "starter": "Aboriginal people have lived here for ages! Their name for it is Naarm.",
+        "early": "Aboriginal people have lived around Melbourne for thousands of years! They are the Kulin nation. They call the place Naarm.",
+        "growing": "Aboriginal people of the Kulin nation have lived here for tens of thousands of years. Their name for the Melbourne area is Naarm."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Melbourne was founded in 1835 and grew rich very fast after gold was discovered nearby in the 1850s. For a while it was one of the wealthiest cities in the whole world.",
+      "levels": {
+        "starter": "Gold was found near Melbourne! The city got rich fast.",
+        "early": "Melbourne grew rich fast after gold was found nearby. For a time, it was among the world's richest cities!",
+        "growing": "Melbourne was founded in 1835. After gold was discovered nearby in the 1850s, it grew rich very fast. For a while, it was among the world's wealthiest cities!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Melbourne was the capital of Australia from 1901 to 1927, before the new capital city of Canberra was built.",
+      "levels": {
+        "starter": "Melbourne was once the capital of Australia! Then Canberra was built.",
+        "early": "Melbourne was the capital of Australia from 1901 to 1927. Then the new capital, Canberra, was built!",
+        "growing": "From 1901 to 1927, Melbourne was the capital of Australia. That was before the new capital city of Canberra was built!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Flinders Street Station, with its yellow walls, green dome, and row of clocks over the entrance, is Melbourne's most famous meeting spot. People say, meet you under the clocks!",
+      "levels": {
+        "starter": "This Melbourne station has lots of clocks! People meet under them!",
+        "early": "Flinders Street Station has yellow walls and a green dome. It is Melbourne's most famous meeting spot! People meet under the clocks.",
+        "growing": "Flinders Street Station has yellow walls, a green dome, and a row of clocks. It is Melbourne's most famous meeting spot. People say, meet you under the clocks!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Royal Exhibition Building in Melbourne is a grand old hall built in 1880 with a huge dome, surrounded by gardens, and it is so special it is a World Heritage site.",
+      "levels": {
+        "starter": "Melbourne has a grand old hall! It has a huge dome.",
+        "early": "The Royal Exhibition Building in Melbourne has a huge dome. It was built in 1880. It is a World Heritage site!",
+        "growing": "The Royal Exhibition Building in Melbourne is a grand hall from 1880. It has a huge dome and gardens all around. It is so special, it is a World Heritage site!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Luna Park by the beach in Melbourne has been open since 1912, and you enter through a giant laughing face with a wide open mouth.",
+      "levels": {
+        "starter": "Luna Park is by the beach. You enter through a laughing face!",
+        "early": "Luna Park in Melbourne has been open since 1912. You enter through a giant laughing face!",
+        "growing": "Luna Park, by the beach in Melbourne, has been open since 1912. To get in, you walk through a giant laughing face with a wide open mouth!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Melbourne is Australia's coffee capital, with little cafes on almost every block, and many Australians say the flat white, a smooth milky coffee, was perfected there.",
+      "levels": {
+        "starter": "Melbourne is a coffee city! It has cafes on almost every block.",
+        "early": "Melbourne is Australia's coffee capital! It has little cafes on almost every block. Many Australians say the flat white was perfected there.",
+        "growing": "Melbourne is Australia's coffee capital. Little cafes sit on almost every block! Many Australians say the flat white, a smooth milky coffee, was perfected there."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Vegemite, the dark, salty spread that Australians love on buttered toast, was invented in Melbourne in the 1920s.",
+      "levels": {
+        "starter": "Vegemite was first made in Melbourne! It is a dark, salty spread.",
+        "early": "Australians love Vegemite on toast. It is a dark, salty spread. It was invented in Melbourne!",
+        "growing": "Vegemite is a dark, salty spread that Australians love on buttered toast. It was invented in Melbourne in the 1920s!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "At a footy game in Melbourne, the classic snack is a hot meat pie with a squirt of tomato sauce on top, eaten right out of your hand in the stands.",
+      "levels": {
+        "starter": "Footy fans in Melbourne eat meat pies! They add tomato sauce.",
+        "early": "At Melbourne footy games, fans eat hot meat pies! They put tomato sauce on top.",
+        "growing": "At a Melbourne footy game, the classic snack is a hot meat pie. It gets a squirt of tomato sauce, and you eat it in the stands!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Melbourne has the largest tram network in the world, and old-fashioned wooden trams still rattle through the downtown streets alongside sleek modern ones.",
+      "levels": {
+        "starter": "Melbourne has the world's biggest tram system! Some old wooden trams still run.",
+        "early": "Melbourne has the largest tram network in the world! Old wooden trams still rattle through downtown.",
+        "growing": "Melbourne has the largest tram network in the world. Old-fashioned wooden trams still rattle through downtown, right alongside sleek modern ones!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Australian rules football, called footy, was invented in Melbourne, and on winter weekends the city goes wild for it, with fans wearing team scarves everywhere.",
+      "levels": {
+        "starter": "Footy was invented in Melbourne! Fans go wild for it.",
+        "early": "Australian rules football, called footy, was invented in Melbourne! On winter weekends, the city goes wild for it.",
+        "growing": "Australian rules football, called footy, was invented in Melbourne. On winter weekends the city goes wild for it, and fans wear team scarves everywhere!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Melbourne is home to people of many faiths, with grand churches like Saint Patrick's Cathedral, whose spires are among the tallest in Australia, as well as Greek Orthodox churches, Buddhist temples, synagogues, and mosques.",
+      "levels": {
+        "starter": "People of many faiths live in Melbourne. It has churches and temples!",
+        "early": "Melbourne is home to many faiths. It has churches, temples, synagogues, and mosques! Saint Patrick's Cathedral has very tall spires.",
+        "growing": "Melbourne is home to people of many faiths. Saint Patrick's Cathedral has spires among the tallest in Australia. There are also Greek Orthodox churches, Buddhist temples, synagogues, and mosques."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "A colony of little penguins, the smallest penguins in the world, lives among the rocks at Saint Kilda pier in Melbourne, waddling home from the sea after sunset.",
+      "levels": {
+        "starter": "Tiny penguins live in Melbourne! They waddle home after sunset.",
+        "early": "Little penguins live at Saint Kilda pier in Melbourne. They are the world's smallest penguins! They waddle home after sunset.",
+        "growing": "The world's smallest penguins live among the rocks at Saint Kilda pier in Melbourne. After sunset, these little penguins waddle home from the sea!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Thousands of grey-headed flying foxes, big fruit bats with wings as wide as a kid's arms, hang in the trees along the Yarra River in Melbourne and fly out at dusk.",
+      "levels": {
+        "starter": "Big fruit bats hang in Melbourne trees! They fly out at dusk.",
+        "early": "Thousands of big fruit bats hang by Melbourne's river. Their wings are as wide as a kid's arms!",
+        "growing": "Thousands of grey-headed flying foxes hang in the trees along Melbourne's Yarra River. These big fruit bats have wings as wide as a kid's arms. They fly out at dusk!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The Melbourne Cricket Ground, called the MCG or just the G, holds about 100,000 fans and is one of the biggest stadiums in the world.",
+      "levels": {
+        "starter": "Melbourne has a huge stadium, the MCG! It holds so many fans!",
+        "early": "The Melbourne Cricket Ground is called the MCG. It holds about 100,000 fans! It is one of the world's biggest stadiums.",
+        "growing": "The Melbourne Cricket Ground, called the MCG or just the G, holds about 100,000 fans. That makes it one of the world's biggest stadiums!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Melbourne hosted the Olympic Games in 1956, the first time the Olympics were ever held in the Southern Hemisphere.",
+      "levels": {
+        "starter": "The Olympics came to Melbourne! They were never below the equator before!",
+        "early": "Melbourne hosted the Olympic Games in 1956. They had never been south of the equator before!",
+        "growing": "Melbourne hosted the Olympic Games in 1956. It was the first time the Olympics were ever held in the Southern Hemisphere!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The famous opera singer Dame Nellie Melba took her stage name from Melbourne, her hometown, and the desserts peach melba and melba toast are named after her.",
+      "levels": {
+        "starter": "Nellie Melba took her name from Melbourne! Foods are named for her!",
+        "early": "Singer Nellie Melba took her stage name from Melbourne! It was her hometown. Two foods are named after her!",
+        "growing": "The famous opera singer Dame Nellie Melba took her stage name from her hometown, Melbourne. Peach melba and melba toast are named after her!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The black box flight recorder, the device that records what happens on an airplane to make flying safer, was invented in Melbourne by a scientist named David Warren.",
+      "levels": {
+        "starter": "The black box was invented in Melbourne! It helps keep flying safe.",
+        "early": "The black box flight recorder was invented in Melbourne! It records what happens on an airplane. That makes flying safer.",
+        "growing": "The black box flight recorder was invented in Melbourne by a scientist named David Warren. It records what happens on an airplane to make flying safer!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Melbourne Cup Day, the first Tuesday in November, the city gets a holiday for a horse race, and people dress up in fancy hats to watch.",
+      "levels": {
+        "starter": "Melbourne has a horse race holiday! People wear fancy hats to watch.",
+        "early": "Melbourne gets a holiday for a horse race! It is Melbourne Cup Day. People wear fancy hats.",
+        "growing": "Melbourne Cup Day falls on the first Tuesday in November. The city gets a holiday for a horse race! People dress up in fancy hats to watch."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Melbourne's Parliament House is a grand building with wide steps and tall columns, and for more than 25 years it was where Australia's national parliament met before moving to Canberra.",
+      "levels": {
+        "starter": "Melbourne has a grand Parliament House. Australia's parliament once met there!",
+        "early": "Melbourne's Parliament House has wide steps and tall columns. Australia's parliament met there for over 25 years!",
+        "growing": "Melbourne's Parliament House is a grand building with wide steps and tall columns. For more than 25 years, Australia's national parliament met there before moving to Canberra."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Melbourne drivers do a strange thing called a hook turn: to turn right at some downtown corners, they first pull to the far left so the trams can get through!",
+      "levels": {
+        "starter": "Melbourne drivers do a hook turn! They go left to turn right.",
+        "early": "Melbourne drivers do a strange hook turn. To turn right, they first pull to the left! That lets the trams get through.",
+        "growing": "Melbourne drivers do a strange thing called a hook turn. To turn right at some downtown corners, they first pull to the far left. That way, the trams can get through!"
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "The Chesapeake Bay is the biggest bay of its kind in the United States. It is famous for blue crabs, oysters, and sailboats." },
-    { "topic": "geography", "text": "Skyline Drive winds for about 105 miles along the tops of the Blue Ridge Mountains in Shenandoah National Park, with views for miles." },
-    { "topic": "geography", "text": "Mount Rogers is the highest point in Virginia at about 5,700 feet. Wild ponies graze in the grassy meadows nearby." },
-    { "topic": "landmarks", "text": "Monticello was the hilltop home of Thomas Jefferson, near Charlottesville. You can see a picture of it on the back of a nickel." },
-    { "topic": "landmarks", "text": "Mount Vernon, the home of George Washington, sits on a green hill above the Potomac River. His farm had gardens, animals, and a big white house." },
-    { "topic": "landmarks", "text": "In Colonial Williamsburg, people dress in clothes from the 1700s and show visitors how to make candles, bake bread, and shoe horses." },
-    { "topic": "landmarks", "text": "The Chesapeake Bay Bridge-Tunnel is about 17 miles long. Cars drive over the water on bridges and then dive under it through tunnels!" },
-    { "topic": "population", "text": "About eight million people live in Virginia. Richmond is the capital, and Virginia Beach is the biggest city." },
-    { "topic": "language", "text": "Virginia was named after Queen Elizabeth the First of England, who was called the Virgin Queen. Most Virginians speak English, and many also speak Spanish, Korean, or Vietnamese." },
-    { "topic": "culture", "text": "Eight presidents were born in Virginia, more than in any other state. That is why it is nicknamed the Mother of Presidents." },
-    { "topic": "culture", "text": "Virginia is officially called a Commonwealth, a word that means the government belongs to all the people together." },
-    { "topic": "food", "text": "Virginia is famous for salty, smoky country ham from the town of Smithfield, often served in thin slices on biscuits." },
-    { "topic": "food", "text": "Virginia peanuts are extra big and crunchy. Farmers in the southeastern part of the state have grown them for hundreds of years." },
-    { "topic": "food", "text": "Oysters from the Chesapeake Bay are a Virginia treat, and apples from the Shenandoah Valley are pressed into sweet cider every fall." },
-    { "topic": "religion", "text": "Many Virginians are Christian. Bruton Parish Church in Williamsburg is more than 300 years old and still holds services every week." },
-    { "topic": "religion", "text": "Thomas Jefferson wrote a law in Virginia saying that people could follow any religion they wished. It helped inspire freedom of religion for the whole country." },
-    { "topic": "history", "text": "In 1607, English settlers built a fort called Jamestown on the James River. It became the first lasting English town in America." },
-    { "topic": "history", "text": "Virginia was the tenth state to join the United States, and four of the first five presidents came from here." },
-    { "topic": "people", "text": "Pocahontas was a Powhatan girl who met the English settlers at Jamestown and helped bring peace between her people and the newcomers." },
-    { "topic": "animals", "text": "Every July, wild ponies on Assateague Island swim across a channel to the town of Chincoteague while crowds cheer from the shore." },
-    { "topic": "animals", "text": "The cardinal is the state bird of Virginia. The bright red males are easy to spot against the snow in winter." },
-    { "topic": "sports", "text": "Arthur Ashe, a tennis champion from Richmond, was the first Black man to win the famous Wimbledon tournament." },
-    { "topic": "music", "text": "The Crooked Road is a winding trail through the mountains of southwest Virginia where you can hear old-time fiddle and banjo music in small towns." },
-    { "topic": "science", "text": "At the NASA center in Hampton, Katherine Johnson did the math that helped the first American astronauts fly safely into space and back." },
-    { "topic": "fun", "text": "Deep inside Luray Caverns is a giant organ that plays music by gently tapping stalactites, the rock icicles hanging from the cave ceiling." }
+    {
+      "topic": "geography",
+      "text": "The Chesapeake Bay is the biggest bay of its kind in the United States. It is famous for blue crabs, oysters, and sailboats.",
+      "levels": {
+        "starter": "The Chesapeake Bay is very big. Blue crabs live there!",
+        "early": "The Chesapeake Bay is huge. It is the biggest of its kind in America! It is famous for blue crabs.",
+        "growing": "In the United States, no bay of its kind is bigger than the Chesapeake Bay. It is famous for blue crabs, oysters, and sailboats!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Skyline Drive winds for about 105 miles along the tops of the Blue Ridge Mountains in Shenandoah National Park, with views for miles.",
+      "levels": {
+        "starter": "Skyline Drive goes along the mountain tops. You can see so far!",
+        "early": "Skyline Drive winds along the mountain tops. It is about 105 miles long, with views for miles!",
+        "growing": "Skyline Drive winds for about 105 miles along the tops of the Blue Ridge Mountains. It is in Shenandoah National Park, with views for miles!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Mount Rogers is the highest point in Virginia at about 5,700 feet. Wild ponies graze in the grassy meadows nearby.",
+      "levels": {
+        "starter": "Mount Rogers is the top of Virginia. Wild ponies eat grass nearby!",
+        "early": "Mount Rogers is the highest point in Virginia. Wild ponies eat grass in the meadows nearby!",
+        "growing": "At about 5,700 feet, Mount Rogers is the highest point in Virginia. Wild ponies graze in grassy meadows nearby!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Monticello was the hilltop home of Thomas Jefferson, near Charlottesville. You can see a picture of it on the back of a nickel.",
+      "levels": {
+        "starter": "Jefferson's home was on a hill. You can see it on a nickel!",
+        "early": "Monticello was Thomas Jefferson's home on a hill. You can see it on the back of a nickel!",
+        "growing": "Monticello was the hilltop home of Thomas Jefferson, near Charlottesville. There is a picture of it on the back of a nickel!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Mount Vernon, the home of George Washington, sits on a green hill above the Potomac River. His farm had gardens, animals, and a big white house.",
+      "levels": {
+        "starter": "George Washington lived on a green hill. His farm had lots of animals!",
+        "early": "Mount Vernon was George Washington's home. It sits on a green hill above the Potomac River!",
+        "growing": "Mount Vernon, George Washington's home, sits on a green hill above the Potomac River. His farm had gardens, animals, and a big white house."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In Colonial Williamsburg, people dress in clothes from the 1700s and show visitors how to make candles, bake bread, and shoe horses.",
+      "levels": {
+        "starter": "In Williamsburg, people dress like long ago. They bake bread and make candles!",
+        "early": "In Colonial Williamsburg, people dress in clothes from long ago. They show how to make candles and bake bread!",
+        "growing": "In Colonial Williamsburg, people dress in clothes from the 1700s. They show visitors how to make candles, bake bread, and shoe horses!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Chesapeake Bay Bridge-Tunnel is about 17 miles long. Cars drive over the water on bridges and then dive under it through tunnels!",
+      "levels": {
+        "starter": "Cars drive over the water! Then they go under it.",
+        "early": "The Chesapeake Bay Bridge-Tunnel is about 17 miles long. Cars drive over the water, then under it!",
+        "growing": "The Chesapeake Bay Bridge-Tunnel is about 17 miles long. Cars drive over the water on bridges. Then they dive under it through tunnels!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About eight million people live in Virginia. Richmond is the capital, and Virginia Beach is the biggest city.",
+      "levels": {
+        "starter": "Lots of people live in Virginia. Richmond is the capital!",
+        "early": "About eight million people live in Virginia. Richmond is the capital. Virginia Beach is the biggest city!",
+        "growing": "About eight million people live in Virginia. Its capital is Richmond, and its biggest city is Virginia Beach."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Virginia was named after Queen Elizabeth the First of England, who was called the Virgin Queen. Most Virginians speak English, and many also speak Spanish, Korean, or Vietnamese.",
+      "levels": {
+        "starter": "Virginia is named for a queen! She was from England.",
+        "early": "Virginia is named after Queen Elizabeth the First of England. Most people there speak English.",
+        "growing": "Virginia was named after Queen Elizabeth the First of England, called the Virgin Queen. Most Virginians speak English, and many also speak Spanish, Korean, or Vietnamese."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Eight presidents were born in Virginia, more than in any other state. That is why it is nicknamed the Mother of Presidents.",
+      "levels": {
+        "starter": "Eight presidents were born in Virginia. No state has more!",
+        "early": "Eight presidents were born in Virginia. That is more than any other state!",
+        "growing": "Eight presidents were born in Virginia, more than in any other state. That is why it is called the Mother of Presidents!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Virginia is officially called a Commonwealth, a word that means the government belongs to all the people together.",
+      "levels": {
+        "starter": "Virginia is called a Commonwealth. Its government belongs to all the people!",
+        "early": "Virginia is called a Commonwealth. That word means the government belongs to all the people!",
+        "growing": "Virginia is officially called a Commonwealth. That word means the government belongs to all the people together."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Virginia is famous for salty, smoky country ham from the town of Smithfield, often served in thin slices on biscuits.",
+      "levels": {
+        "starter": "Virginia has salty ham! People eat it on biscuits.",
+        "early": "Virginia is famous for salty, smoky ham from Smithfield. It is often served on biscuits!",
+        "growing": "Virginia is famous for salty, smoky country ham from the town of Smithfield. It is often served in thin slices on biscuits."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Virginia peanuts are extra big and crunchy. Farmers in the southeastern part of the state have grown them for hundreds of years.",
+      "levels": {
+        "starter": "Virginia peanuts are very big. They are crunchy too!",
+        "early": "Virginia peanuts are extra big and crunchy. Farmers have grown them for hundreds of years!",
+        "growing": "Virginia peanuts are extra big and crunchy. Farmers in the southeast part of the state have grown them for hundreds of years!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Oysters from the Chesapeake Bay are a Virginia treat, and apples from the Shenandoah Valley are pressed into sweet cider every fall.",
+      "levels": {
+        "starter": "Virginia apples make sweet cider! Oysters are a treat too.",
+        "early": "Oysters from the Chesapeake Bay are a Virginia treat. In the fall, apples are pressed into sweet cider!",
+        "growing": "Oysters from the Chesapeake Bay are a Virginia treat. Every fall, apples from the Shenandoah Valley are pressed into sweet cider!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many Virginians are Christian. Bruton Parish Church in Williamsburg is more than 300 years old and still holds services every week.",
+      "levels": {
+        "starter": "Many Virginians are Christian. One church there is very old!",
+        "early": "Many Virginians are Christian. Bruton Parish Church is more than 300 years old! It is in Williamsburg.",
+        "growing": "Many Virginians are Christian. Bruton Parish Church in Williamsburg is more than 300 years old. It still holds services every week!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Thomas Jefferson wrote a law in Virginia saying that people could follow any religion they wished. It helped inspire freedom of religion for the whole country.",
+      "levels": {
+        "starter": "Thomas Jefferson wrote a law. People could pick their own faith!",
+        "early": "Thomas Jefferson wrote a law in Virginia. It said people could follow any religion they wished!",
+        "growing": "Thomas Jefferson wrote a law in Virginia saying people could follow any religion they wished. It helped inspire freedom of religion for the whole country."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1607, English settlers built a fort called Jamestown on the James River. It became the first lasting English town in America.",
+      "levels": {
+        "starter": "People from England built a fort. It was named Jamestown!",
+        "early": "Long ago, English settlers built a fort called Jamestown. It became the first lasting English town in America!",
+        "growing": "In 1607, English settlers built a fort on the James River called Jamestown. It grew into the first lasting English town in America!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Virginia was the tenth state to join the United States, and four of the first five presidents came from here.",
+      "levels": {
+        "starter": "Virginia was the tenth state. Many early presidents came from Virginia!",
+        "early": "Virginia was the tenth state to join the United States. Four of the first five presidents came from there!",
+        "growing": "When it joined the United States, Virginia was the tenth state. Four of the first five presidents came from Virginia."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Pocahontas was a Powhatan girl who met the English settlers at Jamestown and helped bring peace between her people and the newcomers.",
+      "levels": {
+        "starter": "Pocahontas met the English settlers. She helped bring peace!",
+        "early": "Pocahontas was a Powhatan girl. She met English settlers at Jamestown and helped bring peace!",
+        "growing": "Pocahontas was a Powhatan girl who met the English settlers at Jamestown. She helped bring peace between her people and the newcomers."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Every July, wild ponies on Assateague Island swim across a channel to the town of Chincoteague while crowds cheer from the shore.",
+      "levels": {
+        "starter": "Wild ponies swim across the water! People cheer for them.",
+        "early": "Every July, wild ponies swim across the water to Chincoteague. Crowds cheer from the shore!",
+        "growing": "Every July, wild ponies on Assateague Island swim across a channel to Chincoteague. Crowds cheer from the shore!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The cardinal is the state bird of Virginia. The bright red males are easy to spot against the snow in winter.",
+      "levels": {
+        "starter": "The red cardinal is Virginia's bird. It is easy to see in snow!",
+        "early": "The cardinal is the state bird of Virginia. Bright red males are easy to spot in the snow!",
+        "growing": "The cardinal is the state bird of Virginia. In winter, the bright red males are easy to spot against the snow."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Arthur Ashe, a tennis champion from Richmond, was the first Black man to win the famous Wimbledon tournament.",
+      "levels": {
+        "starter": "Arthur Ashe was a tennis star. He won at Wimbledon!",
+        "early": "Arthur Ashe was a tennis champion from Richmond. He was the first Black man to win Wimbledon!",
+        "growing": "Arthur Ashe was a tennis champion from Richmond, Virginia. He was the first Black man to win the famous Wimbledon tournament!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The Crooked Road is a winding trail through the mountains of southwest Virginia where you can hear old-time fiddle and banjo music in small towns.",
+      "levels": {
+        "starter": "The Crooked Road goes through the mountains. You can hear fiddle music!",
+        "early": "The Crooked Road winds through the mountains of Virginia. You can hear fiddle and banjo music!",
+        "growing": "The Crooked Road is a winding trail through the mountains of southwest Virginia. In small towns, you can hear old-time fiddle and banjo music!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "At the NASA center in Hampton, Katherine Johnson did the math that helped the first American astronauts fly safely into space and back.",
+      "levels": {
+        "starter": "Katherine Johnson was great at math. She helped people fly to space!",
+        "early": "Katherine Johnson worked at NASA in Hampton. Her math helped astronauts fly safely to space and back!",
+        "growing": "At the NASA center in Hampton, Katherine Johnson did the math for space flights. It helped the first American astronauts fly safely into space and back!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Deep inside Luray Caverns is a giant organ that plays music by gently tapping stalactites, the rock icicles hanging from the cave ceiling.",
+      "levels": {
+        "starter": "Luray Caverns has a giant organ! It taps rocks to make music.",
+        "early": "Deep inside Luray Caverns is a giant organ. It plays music by gently tapping rock icicles!",
+        "growing": "Deep inside Luray Caverns is a giant organ. It plays music by gently tapping stalactites, the rock icicles hanging from the cave ceiling."
+      }
+    }
   ]
 }

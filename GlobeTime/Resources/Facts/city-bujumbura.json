@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-bdi",
   "facts": [
-    { "topic": "geography", "text": "Bujumbura sits on the northern shore of Lake Tanganyika, one of the longest lakes in the world, stretching about 410 miles from end to end." },
-    { "topic": "science", "text": "Lake Tanganyika at Bujumbura is the second deepest lake on Earth, about 4,800 feet deep, so deep you could stack more than three Empire State Buildings in it." },
-    { "topic": "government", "text": "Bujumbura is the largest city in Burundi and its center of business, while the smaller city of Gitega is the country's political capital." },
-    { "topic": "population", "text": "About a million people live in Bujumbura, far more than in any other city in Burundi." },
-    { "topic": "language", "text": "People in Bujumbura speak Kirundi, and many also speak French and Swahili, and the Kirundi greeting amahoro means peace." },
-    { "topic": "culture", "text": "Burundi is famous for its royal drummers, who balance huge drums on their heads, pound out thundering rhythms and leap high in the air, and they perform in Bujumbura on special days." },
-    { "topic": "food", "text": "Fish fresh from Lake Tanganyika is a favorite meal in Bujumbura, especially a tasty fish called mukeke and crispy fried little fish called ndagala." },
-    { "topic": "food", "text": "Brochettes, grilled meat on skewers served with fried plantains or fries, are a popular snack in Bujumbura." },
-    { "topic": "food", "text": "Bananas grow everywhere in Burundi, and in Bujumbura they are eaten fresh, cooked in stews and even made into juice." },
-    { "topic": "religion", "text": "Most people in Bujumbura are Christian, and the city has a large cathedral called Regina Mundi, while the Buyenzi neighborhood is home to many Muslim families and mosques." },
-    { "topic": "landmarks", "text": "A few miles south of Bujumbura, a stone marks the spot where the explorers David Livingstone and Henry Stanley camped together in 1871." },
-    { "topic": "landmarks", "text": "Rusizi National Park begins just north of Bujumbura, where the Rusizi River flows into the lake and hippos wallow in the shallows." },
-    { "topic": "animals", "text": "Hippos live along the lakeshore near Bujumbura, and sometimes at night they wander up onto the beaches to munch on grass." },
-    { "topic": "animals", "text": "About 250 kinds of colorful fish called cichlids live in Lake Tanganyika and nowhere else on Earth, and some can be spotted right off Bujumbura's beaches." },
-    { "topic": "landmarks", "text": "Bujumbura's Living Museum is a small park where visitors can see crocodiles, snakes and other animals and walk through traditional Burundian huts." },
-    { "topic": "landmarks", "text": "On a hill overlooking Bujumbura stands a monument to Prince Louis Rwagasore, a hero who helped Burundi become an independent country." },
-    { "topic": "history", "text": "Bujumbura began as a small fishing village, grew into a town called Usumbura, and was given the name Bujumbura when Burundi became independent in 1962." },
-    { "topic": "history", "text": "For hundreds of years Burundi was a kingdom ruled by a mwami, and the royal drums that boomed for the king still beat in Bujumbura." },
-    { "topic": "holidays", "text": "On July 1, Burundi's Independence Day, Bujumbura celebrates with parades, drumming and dancing in the streets." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Bujumbura, and on weekends families play on the sandy beaches and swim in the warm lake." },
-    { "topic": "geography", "text": "Bujumbura lies about 2,500 feet above sea level in a warm lowland, with green hills rising steeply behind the city and the mountains of Congo visible across the lake." },
-    { "topic": "geography", "text": "Lake Tanganyika sits in the Great Rift Valley, a huge crack in the Earth's crust, which is why the lake at Bujumbura is so long, narrow and deep." },
-    { "topic": "science", "text": "Lake Tanganyika is one of the oldest lakes in the world, about 10 million years old, so it has had a very long time to grow its own special kinds of fish." },
-    { "topic": "culture", "text": "Coffee and tea grown on Burundi's hills are shipped out through the port of Bujumbura, and the city is full of lively markets selling bright printed cloth." },
-    { "topic": "fun", "text": "People who live in Bujumbura often call their city Buja for short, and they love to watch the sun set over the lake and the far mountains." }
+    {
+      "topic": "geography",
+      "text": "Bujumbura sits on the northern shore of Lake Tanganyika, one of the longest lakes in the world, stretching about 410 miles from end to end.",
+      "levels": {
+        "starter": "Bujumbura sits by a very long lake. It is Lake Tanganyika!",
+        "early": "Bujumbura sits on the shore of Lake Tanganyika. It is one of the longest lakes in the world!",
+        "growing": "Bujumbura sits on the northern shore of Lake Tanganyika. It is one of the world's longest lakes, about 410 miles from end to end!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Lake Tanganyika at Bujumbura is the second deepest lake on Earth, about 4,800 feet deep, so deep you could stack more than three Empire State Buildings in it.",
+      "levels": {
+        "starter": "The lake by Bujumbura is so deep. Only one lake on Earth is deeper!",
+        "early": "Lake Tanganyika is by Bujumbura. It is the second deepest lake on Earth! It is about 4,800 feet deep.",
+        "growing": "Lake Tanganyika at Bujumbura is the second deepest lake on Earth, about 4,800 feet deep. You could stack more than three Empire State Buildings in it!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Bujumbura is the largest city in Burundi and its center of business, while the smaller city of Gitega is the country's political capital.",
+      "levels": {
+        "starter": "Bujumbura is the biggest city in Burundi. But Gitega is the capital!",
+        "early": "Bujumbura is the largest city in Burundi. It is the center of business. Gitega is the capital!",
+        "growing": "Bujumbura is the largest city in Burundi and its center of business. The smaller city of Gitega is the country's political capital."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About a million people live in Bujumbura, far more than in any other city in Burundi.",
+      "levels": {
+        "starter": "Lots of people live in Bujumbura. No city in Burundi has more people!",
+        "early": "About a million people live in Bujumbura. That is far more than any other city in Burundi!",
+        "growing": "About a million people live in Bujumbura. That is far more people than in any other city in Burundi!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Bujumbura speak Kirundi, and many also speak French and Swahili, and the Kirundi greeting amahoro means peace.",
+      "levels": {
+        "starter": "People in Bujumbura say amahoro. It means peace!",
+        "early": "People in Bujumbura speak Kirundi. Many also speak French and Swahili. Amahoro is a hello that means peace!",
+        "growing": "People in Bujumbura speak Kirundi, and many also speak French and Swahili. The Kirundi greeting amahoro means peace!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Burundi is famous for its royal drummers, who balance huge drums on their heads, pound out thundering rhythms and leap high in the air, and they perform in Bujumbura on special days.",
+      "levels": {
+        "starter": "Drummers play in Bujumbura. They carry drums on their heads. They leap high!",
+        "early": "Burundi's royal drummers balance huge drums on their heads! They leap high and play in Bujumbura on special days.",
+        "growing": "Burundi is famous for its royal drummers, who balance huge drums on their heads. They pound out thundering rhythms and leap high in the air. They perform in Bujumbura on special days!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fish fresh from Lake Tanganyika is a favorite meal in Bujumbura, especially a tasty fish called mukeke and crispy fried little fish called ndagala.",
+      "levels": {
+        "starter": "Bujumbura loves fish from the lake. Little fried fish are crispy!",
+        "early": "Fish from Lake Tanganyika is a favorite in Bujumbura. People love mukeke and crispy little ndagala!",
+        "growing": "Fresh fish from Lake Tanganyika is a favorite meal in Bujumbura. Two favorites are a tasty fish called mukeke and crispy fried little fish called ndagala!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Brochettes, grilled meat on skewers served with fried plantains or fries, are a popular snack in Bujumbura.",
+      "levels": {
+        "starter": "Bujumbura has a fun snack. It is meat on a stick!",
+        "early": "Brochettes are a popular snack in Bujumbura. They are grilled meat on sticks, with fries or plantains!",
+        "growing": "Brochettes are a popular snack in Bujumbura. They are grilled meat on skewers, served with fried plantains or fries!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Bananas grow everywhere in Burundi, and in Bujumbura they are eaten fresh, cooked in stews and even made into juice.",
+      "levels": {
+        "starter": "Bananas grow all over Burundi. People in Bujumbura make banana juice!",
+        "early": "Bananas grow everywhere in Burundi. In Bujumbura, people eat them fresh or in stews. They even make banana juice!",
+        "growing": "Bananas grow everywhere in Burundi. In Bujumbura, they are eaten fresh, cooked in stews, and even turned into juice!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Bujumbura are Christian, and the city has a large cathedral called Regina Mundi, while the Buyenzi neighborhood is home to many Muslim families and mosques.",
+      "levels": {
+        "starter": "Most people in Bujumbura are Christian. Muslim families live there too!",
+        "early": "Most people in Bujumbura are Christian. The city has a big cathedral. Many Muslim families live in Buyenzi.",
+        "growing": "Most people in Bujumbura are Christian. The city has a large cathedral called Regina Mundi. Many Muslim families and mosques are in the Buyenzi neighborhood."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A few miles south of Bujumbura, a stone marks the spot where the explorers David Livingstone and Henry Stanley camped together in 1871.",
+      "levels": {
+        "starter": "Two explorers camped near Bujumbura long ago. A stone marks the spot!",
+        "early": "A stone near Bujumbura marks an old camp spot. Explorers David Livingstone and Henry Stanley camped there in 1871!",
+        "growing": "A few miles south of Bujumbura, a stone marks a camping spot. In 1871, explorers David Livingstone and Henry Stanley camped there together!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Rusizi National Park begins just north of Bujumbura, where the Rusizi River flows into the lake and hippos wallow in the shallows.",
+      "levels": {
+        "starter": "A park starts near Bujumbura. Hippos wallow in the water!",
+        "early": "Rusizi National Park starts just north of Bujumbura. There, a river flows into the lake. Hippos wallow in the shallow water!",
+        "growing": "Rusizi National Park begins just north of Bujumbura. There, the Rusizi River flows into the lake, and hippos wallow in the shallows!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Hippos live along the lakeshore near Bujumbura, and sometimes at night they wander up onto the beaches to munch on grass.",
+      "levels": {
+        "starter": "Hippos live near Bujumbura. Some nights they eat beach grass!",
+        "early": "Hippos live by the lake near Bujumbura. Some nights, they walk onto the beaches to eat grass!",
+        "growing": "Hippos live along the lakeshore near Bujumbura. Sometimes at night, they wander up onto the beaches to munch on grass!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "About 250 kinds of colorful fish called cichlids live in Lake Tanganyika and nowhere else on Earth, and some can be spotted right off Bujumbura's beaches.",
+      "levels": {
+        "starter": "The lake has lots of bright fish. They live nowhere else!",
+        "early": "About 250 kinds of bright fish live only here. Some swim right off Bujumbura's beaches!",
+        "growing": "Lake Tanganyika is home to about 250 kinds of colorful fish called cichlids. They live nowhere else on Earth, and some swim right off Bujumbura's beaches!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Bujumbura's Living Museum is a small park where visitors can see crocodiles, snakes and other animals and walk through traditional Burundian huts.",
+      "levels": {
+        "starter": "Bujumbura has a Living Museum. You can see crocodiles there!",
+        "early": "Bujumbura's Living Museum is a small park. You can see crocodiles and snakes. There are also Burundian huts to walk through!",
+        "growing": "Bujumbura's Living Museum is a small park with crocodiles, snakes, and other animals. Visitors can also walk through traditional Burundian huts!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "On a hill overlooking Bujumbura stands a monument to Prince Louis Rwagasore, a hero who helped Burundi become an independent country.",
+      "levels": {
+        "starter": "A hill by Bujumbura honors a hero. He helped Burundi become its own country!",
+        "early": "A monument above Bujumbura honors Prince Louis Rwagasore. He helped Burundi become its own country!",
+        "growing": "On a hill overlooking Bujumbura stands a monument to Prince Louis Rwagasore. He was a hero who helped Burundi become an independent country."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Bujumbura began as a small fishing village, grew into a town called Usumbura, and was given the name Bujumbura when Burundi became independent in 1962.",
+      "levels": {
+        "starter": "Bujumbura was once a little fishing village. Then it grew!",
+        "early": "Bujumbura began as a small fishing village. It grew into a town called Usumbura. It got its new name in 1962!",
+        "growing": "Bujumbura began as a small fishing village and grew into a town called Usumbura. It was named Bujumbura when Burundi became independent in 1962."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "For hundreds of years Burundi was a kingdom ruled by a mwami, and the royal drums that boomed for the king still beat in Bujumbura.",
+      "levels": {
+        "starter": "Burundi once had a king. Royal drums still beat in Bujumbura!",
+        "early": "For hundreds of years, Burundi was a kingdom. A king called a mwami ruled it. His drums still beat in Bujumbura!",
+        "growing": "For hundreds of years, Burundi was a kingdom ruled by a king called a mwami. The royal drums that boomed for the king still beat in Bujumbura!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On July 1, Burundi's Independence Day, Bujumbura celebrates with parades, drumming and dancing in the streets.",
+      "levels": {
+        "starter": "On Independence Day, Bujumbura has a parade. People drum and dance!",
+        "early": "July 1 is Burundi's Independence Day. Bujumbura has parades, drums, and dancing in the streets!",
+        "growing": "On July 1, Burundi celebrates its Independence Day. Bujumbura fills with parades, drumming, and dancing in the streets!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Bujumbura, and on weekends families play on the sandy beaches and swim in the warm lake.",
+      "levels": {
+        "starter": "Soccer is the top sport in Bujumbura. Families swim in the lake!",
+        "early": "Soccer is the favorite sport in Bujumbura. On weekends, families play on the sand. They swim in the warm lake!",
+        "growing": "Soccer is the favorite sport in Bujumbura. On weekends, families play on the sandy beaches and swim in the warm lake."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Bujumbura lies about 2,500 feet above sea level in a warm lowland, with green hills rising steeply behind the city and the mountains of Congo visible across the lake.",
+      "levels": {
+        "starter": "Green hills rise behind Bujumbura. You can see mountains across the lake!",
+        "early": "Bujumbura is in a warm, low place. Green hills rise behind it. You can see Congo's mountains across the lake!",
+        "growing": "Bujumbura lies about 2,500 feet above sea level in a warm lowland. Green hills rise steeply behind the city. Across the lake, you can see the mountains of Congo!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Lake Tanganyika sits in the Great Rift Valley, a huge crack in the Earth's crust, which is why the lake at Bujumbura is so long, narrow and deep.",
+      "levels": {
+        "starter": "Lake Tanganyika sits in a big crack. So it is long and deep!",
+        "early": "Lake Tanganyika sits in a huge crack in the Earth. That is why the lake at Bujumbura is so deep!",
+        "growing": "Lake Tanganyika sits in the Great Rift Valley, a huge crack in the Earth's crust. That is why the lake at Bujumbura is so long, narrow, and deep!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Lake Tanganyika is one of the oldest lakes in the world, about 10 million years old, so it has had a very long time to grow its own special kinds of fish.",
+      "levels": {
+        "starter": "Lake Tanganyika is so very old. It has its own kinds of fish!",
+        "early": "Lake Tanganyika is about 10 million years old! It is one of the world's oldest lakes. It has its own special fish.",
+        "growing": "Lake Tanganyika is one of the oldest lakes in the world. It is about 10 million years old! So it has had a long time to grow its own kinds of fish."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Coffee and tea grown on Burundi's hills are shipped out through the port of Bujumbura, and the city is full of lively markets selling bright printed cloth.",
+      "levels": {
+        "starter": "Coffee and tea ship out of Bujumbura. Its markets sell bright cloth!",
+        "early": "Coffee and tea from Burundi's hills ship out from Bujumbura. The city has busy markets with bright cloth!",
+        "growing": "Coffee and tea grown on Burundi's hills are shipped out through Bujumbura's port. The city is full of lively markets that sell bright printed cloth!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "People who live in Bujumbura often call their city Buja for short, and they love to watch the sun set over the lake and the far mountains.",
+      "levels": {
+        "starter": "People call Bujumbura Buja for short. They love to watch the sunset!",
+        "early": "People in Bujumbura often call it Buja for short. They love to watch the sun set over the lake!",
+        "growing": "People who live in Bujumbura often call their city Buja for short. They love to watch the sun set over the lake and the far mountains!"
+      }
+    }
   ]
 }

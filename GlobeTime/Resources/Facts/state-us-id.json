@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "Idaho is in the northwestern United States. On a map it looks a bit like a tall boot, with a skinny top called the panhandle that reaches all the way up to Canada." },
-    { "topic": "food", "text": "Idaho grows more potatoes than any other state, about one third of all the potatoes in the country. Many of the french fries you eat started out in an Idaho field!" },
-    { "topic": "landmarks", "text": "Shoshone Falls on the Snake River drops about 212 feet, which is taller than Niagara Falls. People call it the Niagara of the West." },
-    { "topic": "landmarks", "text": "Hells Canyon, on Idaho's border with Oregon, is the deepest river canyon in North America. In some spots it is even deeper than the Grand Canyon." },
-    { "topic": "population", "text": "Nearly 2 million people live in Idaho. The biggest city is Boise, and most of the other towns are small, with lots of wide open space in between." },
-    { "topic": "culture", "text": "Idaho's nickname is the Gem State because more than 70 kinds of gemstones have been found there, including a rare sparkly stone called the star garnet." },
-    { "topic": "language", "text": "Most people in Idaho speak English, and Spanish is the second most common language heard in homes across the state." },
-    { "topic": "religion", "text": "Many people in Idaho belong to the Church of Jesus Christ of Latter-day Saints, and the state also has many Catholic and Protestant churches." },
-    { "topic": "animals", "text": "Idaho's state horse is the Appaloosa, a beautiful spotted horse first raised by the Nez Perce people who have lived in Idaho for thousands of years." },
-    { "topic": "animals", "text": "Salmon swim about 900 miles from the Pacific Ocean up the Columbia and Snake rivers to lay their eggs in Idaho's cold mountain streams. What a long trip!" },
-    { "topic": "history", "text": "The explorers Lewis and Clark crossed Idaho's rugged Bitterroot Mountains in 1805 on their famous journey to the Pacific Ocean." },
-    { "topic": "history", "text": "Idaho became the 43rd state in 1890. Before that, many people came to Idaho hoping to find gold and silver in its mountains." },
-    { "topic": "science", "text": "Craters of the Moon in Idaho is covered with black rock from old volcanoes. Astronauts once trained there because the ground looks so much like the moon." },
-    { "topic": "geography", "text": "The Snake River curves across southern Idaho in a giant arc, and farmers use its water to grow potatoes, sugar beets, and wheat." },
-    { "topic": "geography", "text": "More than half of Idaho is public land that belongs to everyone, with wild mountains like the Sawtooths full of jagged peaks and clear blue lakes." },
-    { "topic": "sports", "text": "Sun Valley, Idaho opened in 1936 as one of the first ski resorts in America, and it had the very first chairlifts in the whole world." },
-    { "topic": "fun", "text": "The football field at the college in Boise is bright blue instead of green. It was the first blue football field anywhere on Earth!" },
-    { "topic": "people", "text": "Sacagawea, the brave Shoshone woman who helped guide Lewis and Clark across the West, was born in the mountains of what is now Idaho." },
-    { "topic": "government", "text": "Boise is the capital of Idaho. Its name comes from a French word for wooded, because tired travelers long ago were so happy to see trees along the river." },
-    { "topic": "holidays", "text": "Every September the little town of Shelley holds Spud Day, with free baked potatoes and a tug of war where the losing team falls into a pit of mashed potatoes!" },
-    { "topic": "music", "text": "Idaho's state song is called Here We Have Idaho. It began as a school song at the University of Idaho more than a hundred years ago." },
-    { "topic": "food", "text": "Finger steaks, strips of beef dipped in batter and fried until crispy, were invented in Boise and are a favorite Idaho snack." },
-    { "topic": "landmarks", "text": "The Idaho State Capitol in Boise is heated by hot water from deep underground. It is the only state capitol in America warmed by the Earth's own heat." },
-    { "topic": "science", "text": "Idaho has more than 3,000 miles of rushing whitewater rivers, more than any state except Alaska, which makes it a wonderful place to go rafting." },
-    { "topic": "fun", "text": "Idaho's panhandle is so narrow that the state is only about 45 miles wide at the top, but near the bottom it is more than 300 miles wide." }
+    {
+      "topic": "geography",
+      "text": "Idaho is in the northwestern United States. On a map it looks a bit like a tall boot, with a skinny top called the panhandle that reaches all the way up to Canada.",
+      "levels": {
+        "starter": "Idaho looks like a tall boot. Its top goes up to Canada!",
+        "early": "Idaho is in the northwest of the United States. On a map, it looks like a tall boot!",
+        "growing": "Idaho is in the northwestern United States. On a map it looks like a tall boot. Its skinny top, the panhandle, reaches all the way to Canada!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Idaho grows more potatoes than any other state, about one third of all the potatoes in the country. Many of the french fries you eat started out in an Idaho field!",
+      "levels": {
+        "starter": "Idaho grows lots of potatoes. Many fries come from Idaho!",
+        "early": "Idaho grows more potatoes than any other state. Many french fries start out in Idaho fields!",
+        "growing": "Idaho grows more potatoes than any other state. That is about one third of all the potatoes in the country! Many french fries started out in an Idaho field."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Shoshone Falls on the Snake River drops about 212 feet, which is taller than Niagara Falls. People call it the Niagara of the West.",
+      "levels": {
+        "starter": "Shoshone Falls is a big waterfall. It is taller than Niagara Falls!",
+        "early": "Shoshone Falls drops about 212 feet. That is taller than Niagara Falls! People call it the Niagara of the West.",
+        "growing": "Shoshone Falls on the Snake River drops about 212 feet. That is taller than Niagara Falls! People call it the Niagara of the West."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Hells Canyon, on Idaho's border with Oregon, is the deepest river canyon in North America. In some spots it is even deeper than the Grand Canyon.",
+      "levels": {
+        "starter": "Hells Canyon is very deep. Parts are deeper than the Grand Canyon!",
+        "early": "Hells Canyon is on Idaho's border with Oregon. It is the deepest river canyon in North America!",
+        "growing": "Hells Canyon, on Idaho's border with Oregon, is the deepest river canyon in North America. Some spots are even deeper than the Grand Canyon!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Nearly 2 million people live in Idaho. The biggest city is Boise, and most of the other towns are small, with lots of wide open space in between.",
+      "levels": {
+        "starter": "Lots of people live in Idaho. Boise is the biggest city!",
+        "early": "Nearly 2 million people live in Idaho. The biggest city is Boise. Most towns are small!",
+        "growing": "Nearly 2 million people live in Idaho, and the biggest city is Boise. Most other towns are small, with lots of wide open space between them."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Idaho's nickname is the Gem State because more than 70 kinds of gemstones have been found there, including a rare sparkly stone called the star garnet.",
+      "levels": {
+        "starter": "Idaho is the Gem State. Lots of gems are found there!",
+        "early": "Idaho is called the Gem State. More than 70 kinds of gems have been found there!",
+        "growing": "Idaho's nickname is the Gem State. More than 70 kinds of gemstones have been found there. One rare, sparkly stone is the star garnet!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most people in Idaho speak English, and Spanish is the second most common language heard in homes across the state.",
+      "levels": {
+        "starter": "Most people in Idaho speak English. Some speak Spanish!",
+        "early": "Most people in Idaho speak English. Spanish is the next most common language at home.",
+        "growing": "Most people in Idaho speak English. Spanish is the second most common language heard in homes across the state."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Idaho belong to the Church of Jesus Christ of Latter-day Saints, and the state also has many Catholic and Protestant churches.",
+      "levels": {
+        "starter": "Idaho has lots of churches. There are many kinds!",
+        "early": "Many people in Idaho are Latter-day Saints. Idaho also has many Catholic and Protestant churches.",
+        "growing": "Many people in Idaho belong to the Church of Jesus Christ of Latter-day Saints. The state also has many Catholic and Protestant churches."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Idaho's state horse is the Appaloosa, a beautiful spotted horse first raised by the Nez Perce people who have lived in Idaho for thousands of years.",
+      "levels": {
+        "starter": "The Appaloosa is a horse with spots. It is Idaho's state horse!",
+        "early": "Idaho's state horse is the Appaloosa. It is a beautiful spotted horse! The Nez Perce people first raised it.",
+        "growing": "Idaho's state horse is the Appaloosa, a beautiful spotted horse. It was first raised by the Nez Perce people. They have lived in Idaho for thousands of years!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Salmon swim about 900 miles from the Pacific Ocean up the Columbia and Snake rivers to lay their eggs in Idaho's cold mountain streams. What a long trip!",
+      "levels": {
+        "starter": "Salmon swim a long, long way. They lay eggs in Idaho!",
+        "early": "Salmon swim about 900 miles from the Pacific Ocean. They lay their eggs in Idaho's cold streams. What a long trip!",
+        "growing": "Salmon swim about 900 miles from the Pacific Ocean, up the Columbia and Snake rivers. They lay their eggs in Idaho's cold mountain streams!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The explorers Lewis and Clark crossed Idaho's rugged Bitterroot Mountains in 1805 on their famous journey to the Pacific Ocean.",
+      "levels": {
+        "starter": "Lewis and Clark crossed Idaho's mountains! They were going to the ocean.",
+        "early": "Explorers Lewis and Clark crossed Idaho's Bitterroot Mountains. They were on their way to the Pacific Ocean!",
+        "growing": "In 1805, the explorers Lewis and Clark crossed Idaho's rugged Bitterroot Mountains. It was part of their famous journey to the Pacific Ocean!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Idaho became the 43rd state in 1890. Before that, many people came to Idaho hoping to find gold and silver in its mountains.",
+      "levels": {
+        "starter": "Long ago, people came to Idaho. They hoped to find gold!",
+        "early": "Idaho became the 43rd state in 1890. Before that, people came looking for gold and silver!",
+        "growing": "Idaho became the 43rd state in 1890. Before that, many people came hoping to find gold and silver in its mountains."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Craters of the Moon in Idaho is covered with black rock from old volcanoes. Astronauts once trained there because the ground looks so much like the moon.",
+      "levels": {
+        "starter": "Craters of the Moon has black rock. It looks like the moon!",
+        "early": "Craters of the Moon in Idaho has black volcano rock. The ground looks like the moon. Astronauts once trained there!",
+        "growing": "Craters of the Moon in Idaho is covered with black rock from old volcanoes. Astronauts once trained there because the ground looks so much like the moon!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Snake River curves across southern Idaho in a giant arc, and farmers use its water to grow potatoes, sugar beets, and wheat.",
+      "levels": {
+        "starter": "The Snake River bends across Idaho. Farmers use its water!",
+        "early": "The Snake River curves across southern Idaho. Farmers use its water to grow potatoes and wheat!",
+        "growing": "The Snake River curves across southern Idaho in a giant arc. Farmers use its water to grow potatoes, sugar beets, and wheat."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "More than half of Idaho is public land that belongs to everyone, with wild mountains like the Sawtooths full of jagged peaks and clear blue lakes.",
+      "levels": {
+        "starter": "Much of Idaho belongs to everyone! It has wild peaks and lakes.",
+        "early": "More than half of Idaho is public land. It belongs to everyone! The Sawtooths have jagged peaks and clear lakes.",
+        "growing": "More than half of Idaho is public land that belongs to everyone. It has wild mountains like the Sawtooths, full of jagged peaks and clear blue lakes."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Sun Valley, Idaho opened in 1936 as one of the first ski resorts in America, and it had the very first chairlifts in the whole world.",
+      "levels": {
+        "starter": "Sun Valley in Idaho is for skiing. It had the very first chairlifts!",
+        "early": "Sun Valley, Idaho, was one of America's first ski resorts. It had the very first chairlifts in the world!",
+        "growing": "Sun Valley, Idaho opened in 1936 as one of the first ski resorts in America. It had the very first chairlifts in the whole world!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The football field at the college in Boise is bright blue instead of green. It was the first blue football field anywhere on Earth!",
+      "levels": {
+        "starter": "A football field in Boise is blue! It is not green.",
+        "early": "A college football field in Boise is bright blue! It was the first blue football field on Earth.",
+        "growing": "The football field at the college in Boise is bright blue, not green. It was the very first blue football field anywhere on Earth!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Sacagawea, the brave Shoshone woman who helped guide Lewis and Clark across the West, was born in the mountains of what is now Idaho.",
+      "levels": {
+        "starter": "Sacagawea was a brave Shoshone woman. She was born where Idaho is now!",
+        "early": "Sacagawea helped guide Lewis and Clark across the West. She was born in what is now Idaho!",
+        "growing": "Sacagawea was the brave Shoshone woman who helped guide Lewis and Clark across the West. She was born in the mountains of what is now Idaho."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Boise is the capital of Idaho. Its name comes from a French word for wooded, because tired travelers long ago were so happy to see trees along the river.",
+      "levels": {
+        "starter": "Boise is Idaho's capital. Its name means wooded. Travelers were happy to see trees!",
+        "early": "Boise is the capital of Idaho. Its name comes from a French word for wooded. Travelers were so happy to see trees!",
+        "growing": "Boise is the capital of Idaho. Its name comes from a French word for wooded. Long ago, tired travelers were so happy to see trees along the river!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every September the little town of Shelley holds Spud Day, with free baked potatoes and a tug of war where the losing team falls into a pit of mashed potatoes!",
+      "levels": {
+        "starter": "Shelley has Spud Day. The losing team falls in mashed potatoes!",
+        "early": "Every September, Shelley holds Spud Day. There are free baked potatoes! The losing tug of war team falls into mashed potatoes.",
+        "growing": "Every September, the little town of Shelley holds Spud Day with free baked potatoes. In a tug of war, the losing team falls into a pit of mashed potatoes!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Idaho's state song is called Here We Have Idaho. It began as a school song at the University of Idaho more than a hundred years ago.",
+      "levels": {
+        "starter": "Idaho has a song! It is Here We Have Idaho.",
+        "early": "Idaho's state song is Here We Have Idaho. It began as a school song long ago!",
+        "growing": "Idaho's state song is called Here We Have Idaho. It began as a school song at the University of Idaho. That was more than a hundred years ago!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Finger steaks, strips of beef dipped in batter and fried until crispy, were invented in Boise and are a favorite Idaho snack.",
+      "levels": {
+        "starter": "Finger steaks are crispy fried beef. They came from Boise!",
+        "early": "Finger steaks are fried strips of beef. They were invented in Boise! They are a favorite Idaho snack.",
+        "growing": "Finger steaks are strips of beef dipped in batter and fried until crispy. They were invented in Boise and are a favorite Idaho snack!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Idaho State Capitol in Boise is heated by hot water from deep underground. It is the only state capitol in America warmed by the Earth's own heat.",
+      "levels": {
+        "starter": "Idaho's capitol is warm. Hot water from the ground heats it!",
+        "early": "Hot water from deep underground heats the Idaho capitol. It is the only capitol in America warmed this way!",
+        "growing": "The Idaho State Capitol in Boise is warmed by hot water from deep underground. No other state capitol in America is heated by the Earth's own heat!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Idaho has more than 3,000 miles of rushing whitewater rivers, more than any state except Alaska, which makes it a wonderful place to go rafting.",
+      "levels": {
+        "starter": "Idaho has lots of fast rivers. It is fun to go rafting!",
+        "early": "Idaho has more than 3,000 miles of whitewater rivers. Only Alaska has more! It is a great place for rafting.",
+        "growing": "Idaho has more than 3,000 miles of rushing whitewater rivers. Only Alaska has more! That makes Idaho a wonderful place to go rafting."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Idaho's panhandle is so narrow that the state is only about 45 miles wide at the top, but near the bottom it is more than 300 miles wide.",
+      "levels": {
+        "starter": "The top of Idaho is thin. The bottom is very wide!",
+        "early": "At the top, Idaho is only about 45 miles wide. Near the bottom, it is over 300 miles wide!",
+        "growing": "Idaho's panhandle is very narrow. At the top, the state is only about 45 miles wide. Near the bottom, it is more than 300 miles wide!"
+      }
+    }
   ]
 }

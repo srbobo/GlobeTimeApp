@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "Mississippi is in the Deep South of the United States. The great Mississippi River forms its western edge, and the warm Gulf of Mexico laps at its southern shore." },
-    { "topic": "geography", "text": "The Mississippi Delta is a wide, flat stretch of land in the northwest part of the state. Rivers flooding over thousands of years left it with some of the richest soil in the world." },
-    { "topic": "population", "text": "About 3 million people live in Mississippi. The biggest city is Jackson, which is also the capital." },
-    { "topic": "culture", "text": "Mississippi is called the Magnolia State. The magnolia tree has big, creamy white flowers that smell sweet, and it is both the state flower and the state tree." },
-    { "topic": "food", "text": "Mississippi raises more farm catfish than any other state. The little town of Belzoni calls itself the Catfish Capital of the World." },
-    { "topic": "food", "text": "Mississippi mud pie is a rich, gooey chocolate dessert. It got its name because it looks like the thick mud along the banks of the Mississippi River." },
-    { "topic": "fun", "text": "Kids learn to spell Mississippi with a rhyme: M, I, crooked letter, crooked letter, I, crooked letter, crooked letter, I, humpback, humpback, I!" },
-    { "topic": "language", "text": "Most people in Mississippi speak English. The state's name comes from an Ojibwe word that means great river." },
-    { "topic": "religion", "text": "Most people in Mississippi are Christian, and many are Baptist. Sunday church is a big part of life, and singing gospel music together is a beloved tradition." },
-    { "topic": "landmarks", "text": "The Natchez Trace Parkway is a quiet, winding road more than 400 miles long. It follows an ancient trail that Native Americans walked for thousands of years." },
-    { "topic": "landmarks", "text": "The Biloxi Lighthouse stands right in the middle of a busy highway! Cars drive past on both sides of the tall white tower." },
-    { "topic": "landmarks", "text": "Emerald Mound near Natchez is a giant flat-topped hill built by Native Americans about 700 years ago. It covers about eight acres, as big as six football fields." },
-    { "topic": "history", "text": "Long ago, big paddle-wheel steamboats carried cotton and passengers up and down the Mississippi River, stopping at river towns like Natchez and Vicksburg." },
-    { "topic": "history", "text": "The teddy bear got its name in Mississippi! In 1902, President Theodore Roosevelt refused to harm a bear on a trip there, and a toymaker named a stuffed bear after him." },
-    { "topic": "animals", "text": "The bottlenose dolphin is Mississippi's state water mammal. Dolphins leap and play in the waves along the Gulf Coast beaches." },
-    { "topic": "animals", "text": "Mississippi's state bird is the mockingbird. It can copy the songs of dozens of other birds, and it sometimes sings all night long." },
-    { "topic": "science", "text": "At NASA's Stennis Space Center in Mississippi, engineers test giant rocket engines. The roar is so loud that the ground shakes for miles around." },
-    { "topic": "science", "text": "Near the town of Flora, Mississippi is a petrified forest, where ancient logs slowly turned to stone over about 36 million years." },
-    { "topic": "sports", "text": "Many of football's greatest players grew up in Mississippi, including Jerry Rice, Walter Payton, and Brett Favre." },
-    { "topic": "music", "text": "Blues music was born in the Mississippi Delta. Musicians like B.B. King and Muddy Waters grew up there, singing and playing guitar on porches and in juke joints." },
-    { "topic": "music", "text": "Elvis Presley, the King of Rock and Roll, was born in a tiny two-room house in Tupelo, Mississippi. Visitors can still see the little house where he was born." },
-    { "topic": "people", "text": "Jim Henson, who created Kermit the Frog and the Muppets, was born in Mississippi and spent his childhood playing along Deer Creek in the town of Leland." },
-    { "topic": "government", "text": "On top of the Mississippi State Capitol in Jackson sits a golden eagle covered in real gold, with its wings spread 15 feet wide." },
-    { "topic": "holidays", "text": "Every summer, families at the Neshoba County Fair stay for a whole week in rows of colorful wooden cabins. People call it Mississippi's Giant House Party." },
-    { "topic": "culture", "text": "In the fall, cotton fields across the Mississippi Delta turn white with fluffy cotton bolls, and big machines roll through the rows to pick them." }
+    {
+      "topic": "geography",
+      "text": "Mississippi is in the Deep South of the United States. The great Mississippi River forms its western edge, and the warm Gulf of Mexico laps at its southern shore.",
+      "levels": {
+        "starter": "Mississippi is in the South. A big river is on its side!",
+        "early": "Mississippi is in the Deep South. The big Mississippi River forms its west edge!",
+        "growing": "Mississippi is in the Deep South of the United States. The great Mississippi River forms its western edge. The warm Gulf of Mexico laps at its southern shore."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Mississippi Delta is a wide, flat stretch of land in the northwest part of the state. Rivers flooding over thousands of years left it with some of the richest soil in the world.",
+      "levels": {
+        "starter": "The Delta is wide and flat. Its soil is very rich!",
+        "early": "The Mississippi Delta is wide, flat land. Rivers flooded it for thousands of years. Now it has very rich soil!",
+        "growing": "The Mississippi Delta is a wide, flat stretch of land in the northwest. Rivers flooded it for thousands of years. That left some of the richest soil in the world!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 3 million people live in Mississippi. The biggest city is Jackson, which is also the capital.",
+      "levels": {
+        "starter": "Lots of people live in Mississippi. Jackson is the biggest city!",
+        "early": "About 3 million people live in Mississippi. Jackson is the biggest city and the capital!",
+        "growing": "About 3 million people live in Mississippi. Its biggest city is Jackson, which is also the state capital."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Mississippi is called the Magnolia State. The magnolia tree has big, creamy white flowers that smell sweet, and it is both the state flower and the state tree.",
+      "levels": {
+        "starter": "Mississippi is the Magnolia State. Its white flowers smell sweet!",
+        "early": "Mississippi is called the Magnolia State. Magnolia trees have big white flowers that smell sweet!",
+        "growing": "Mississippi is called the Magnolia State. The magnolia tree has big, creamy white flowers that smell sweet. It is the state flower and the state tree!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Mississippi raises more farm catfish than any other state. The little town of Belzoni calls itself the Catfish Capital of the World.",
+      "levels": {
+        "starter": "Mississippi has lots of catfish farms. No state has more!",
+        "early": "Mississippi raises more farm catfish than any other state. Belzoni calls itself the Catfish Capital of the World!",
+        "growing": "No state raises more farm catfish than Mississippi. The little town of Belzoni even calls itself the Catfish Capital of the World!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Mississippi mud pie is a rich, gooey chocolate dessert. It got its name because it looks like the thick mud along the banks of the Mississippi River.",
+      "levels": {
+        "starter": "Mississippi mud pie is gooey chocolate! It looks like river mud.",
+        "early": "Mississippi mud pie is a gooey chocolate dessert. It looks like the thick mud by the river!",
+        "growing": "Mississippi mud pie is a rich, gooey chocolate dessert. It got its name because it looks like the thick mud along the Mississippi River."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Kids learn to spell Mississippi with a rhyme: M, I, crooked letter, crooked letter, I, crooked letter, crooked letter, I, humpback, humpback, I!",
+      "levels": {
+        "starter": "Can you spell Mississippi? Kids say a fun rhyme!",
+        "early": "Kids learn to spell Mississippi with a rhyme. It says crooked letter, crooked letter, and humpback!",
+        "growing": "Kids spell Mississippi with a rhyme: M, I, crooked letter, crooked letter, I! It ends with humpback, humpback, I!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most people in Mississippi speak English. The state's name comes from an Ojibwe word that means great river.",
+      "levels": {
+        "starter": "Mississippi means great river! It comes from an Ojibwe word.",
+        "early": "Most people in Mississippi speak English. The state's name means great river in Ojibwe!",
+        "growing": "Most people in Mississippi speak English. Its name comes from an Ojibwe word meaning great river."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Mississippi are Christian, and many are Baptist. Sunday church is a big part of life, and singing gospel music together is a beloved tradition.",
+      "levels": {
+        "starter": "Most people in Mississippi are Christian. Many love to sing gospel songs!",
+        "early": "Most people in Mississippi are Christian. Sunday church is a big part of life. People love singing gospel music together!",
+        "growing": "Most people in Mississippi are Christian, and many are Baptist. Sunday church is a big part of life. Singing gospel music together is a beloved tradition."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Natchez Trace Parkway is a quiet, winding road more than 400 miles long. It follows an ancient trail that Native Americans walked for thousands of years.",
+      "levels": {
+        "starter": "The Natchez Trace is a long road. People walked there long ago!",
+        "early": "The Natchez Trace Parkway is a quiet road. It is more than 400 miles long! It follows an old Native American trail.",
+        "growing": "The Natchez Trace Parkway is a quiet, winding road. It is more than 400 miles long! It follows an ancient trail Native Americans walked for thousands of years."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Biloxi Lighthouse stands right in the middle of a busy highway! Cars drive past on both sides of the tall white tower.",
+      "levels": {
+        "starter": "The Biloxi Lighthouse is in a road! Cars go by on both sides!",
+        "early": "The Biloxi Lighthouse is in the middle of a highway! Cars drive past on both sides.",
+        "growing": "The Biloxi Lighthouse stands right in the middle of a busy highway! Cars drive by on both sides of its tall white tower."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Emerald Mound near Natchez is a giant flat-topped hill built by Native Americans about 700 years ago. It covers about eight acres, as big as six football fields.",
+      "levels": {
+        "starter": "Emerald Mound is a giant hill. People made it long ago!",
+        "early": "Emerald Mound is a giant hill near Natchez. Native Americans built it about 700 years ago!",
+        "growing": "Emerald Mound near Natchez is a giant flat-topped hill. Native Americans built it about 700 years ago. It is as big as six football fields!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, big paddle-wheel steamboats carried cotton and passengers up and down the Mississippi River, stopping at river towns like Natchez and Vicksburg.",
+      "levels": {
+        "starter": "Long ago, big steamboats sailed the river. They had paddle wheels!",
+        "early": "Long ago, paddle-wheel steamboats sailed the Mississippi River. They carried cotton and people to river towns!",
+        "growing": "Long ago, big paddle-wheel steamboats traveled up and down the Mississippi River. They carried cotton and passengers to river towns like Natchez and Vicksburg."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The teddy bear got its name in Mississippi! In 1902, President Theodore Roosevelt refused to harm a bear on a trip there, and a toymaker named a stuffed bear after him.",
+      "levels": {
+        "starter": "Teddy bears got their name in Mississippi! They are named for a president.",
+        "early": "Teddy bears got their name in Mississippi! President Roosevelt would not harm a bear there. A toy bear was named for him.",
+        "growing": "The teddy bear got its name in Mississippi! On a trip there in 1902, President Theodore Roosevelt refused to harm a bear. A toymaker named a stuffed bear after him."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The bottlenose dolphin is Mississippi's state water mammal. Dolphins leap and play in the waves along the Gulf Coast beaches.",
+      "levels": {
+        "starter": "Dolphins play by Mississippi beaches. They jump in the waves!",
+        "early": "The bottlenose dolphin is Mississippi's state water mammal. Dolphins leap and play in the waves!",
+        "growing": "In Mississippi, the bottlenose dolphin is the state water mammal. You can see dolphins leap and play in the waves along the Gulf Coast!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Mississippi's state bird is the mockingbird. It can copy the songs of dozens of other birds, and it sometimes sings all night long.",
+      "levels": {
+        "starter": "Mockingbirds copy other birds. Some sing all night!",
+        "early": "Mississippi's state bird is the mockingbird. It can copy the songs of many other birds!",
+        "growing": "Mississippi's state bird is the mockingbird. It can copy the songs of dozens of other birds. Sometimes it sings all night long!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "At NASA's Stennis Space Center in Mississippi, engineers test giant rocket engines. The roar is so loud that the ground shakes for miles around.",
+      "levels": {
+        "starter": "Mississippi tests big rocket engines. They make the ground shake!",
+        "early": "At Stennis Space Center, engineers test giant rocket engines. They are so loud the ground shakes for miles!",
+        "growing": "At NASA's Stennis Space Center in Mississippi, engineers test giant rocket engines. The roar is so loud that the ground shakes for miles!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Near the town of Flora, Mississippi is a petrified forest, where ancient logs slowly turned to stone over about 36 million years.",
+      "levels": {
+        "starter": "Near Flora, old logs turned to stone! It took a long, long time.",
+        "early": "Near Flora, Mississippi is a forest of stone. Ancient logs slowly turned to stone over millions of years!",
+        "growing": "Near the town of Flora, Mississippi is a petrified forest. Ancient logs there slowly turned to stone over about 36 million years!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Many of football's greatest players grew up in Mississippi, including Jerry Rice, Walter Payton, and Brett Favre.",
+      "levels": {
+        "starter": "Many football stars are from Mississippi! Jerry Rice is one!",
+        "early": "Many of football's greatest players grew up in Mississippi. Jerry Rice and Brett Favre did!",
+        "growing": "Many of football's greatest players grew up in Mississippi. Jerry Rice, Walter Payton, and Brett Favre all came from there!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Blues music was born in the Mississippi Delta. Musicians like B.B. King and Muddy Waters grew up there, singing and playing guitar on porches and in juke joints.",
+      "levels": {
+        "starter": "Blues music was born in Mississippi! People sang on porches.",
+        "early": "Blues music was born in the Mississippi Delta. Muddy Waters grew up there, singing and playing guitar!",
+        "growing": "Blues music was born in the Mississippi Delta. Muddy Waters and other musicians grew up there. They sang and played guitar on porches and in juke joints!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Elvis Presley, the King of Rock and Roll, was born in a tiny two-room house in Tupelo, Mississippi. Visitors can still see the little house where he was born.",
+      "levels": {
+        "starter": "Elvis was born in a tiny house! You can still see it.",
+        "early": "Elvis Presley was born in Tupelo, Mississippi. His tiny two-room house is still there to visit!",
+        "growing": "Elvis Presley, the King of Rock and Roll, was born in Tupelo, Mississippi. Visitors can still see the tiny two-room house where he was born."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Jim Henson, who created Kermit the Frog and the Muppets, was born in Mississippi and spent his childhood playing along Deer Creek in the town of Leland.",
+      "levels": {
+        "starter": "Jim Henson made Kermit the Frog! He grew up in Mississippi.",
+        "early": "Jim Henson made Kermit the Frog and the Muppets. He was born in Mississippi!",
+        "growing": "Jim Henson, who created Kermit the Frog and the Muppets, was born in Mississippi. As a kid, he played along Deer Creek in Leland."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "On top of the Mississippi State Capitol in Jackson sits a golden eagle covered in real gold, with its wings spread 15 feet wide.",
+      "levels": {
+        "starter": "A gold eagle sits on the Capitol! Its wings are spread wide.",
+        "early": "A golden eagle sits on the Capitol in Jackson. It is covered in real gold!",
+        "growing": "On top of the Mississippi State Capitol in Jackson sits a golden eagle. It is covered in real gold, and its wings spread 15 feet wide!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every summer, families at the Neshoba County Fair stay for a whole week in rows of colorful wooden cabins. People call it Mississippi's Giant House Party.",
+      "levels": {
+        "starter": "Families stay in cabins for a week. It is a giant party!",
+        "early": "Every summer, families stay in colorful cabins for a week. People call it Mississippi's Giant House Party!",
+        "growing": "Every summer, families stay at the Neshoba County Fair for a whole week. They stay in rows of colorful wooden cabins. People call it Mississippi's Giant House Party!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In the fall, cotton fields across the Mississippi Delta turn white with fluffy cotton bolls, and big machines roll through the rows to pick them.",
+      "levels": {
+        "starter": "In fall, cotton fields turn white! Big machines pick the cotton.",
+        "early": "In the fall, Delta cotton fields turn white and fluffy. Big machines roll through to pick the cotton!",
+        "growing": "In the fall, cotton fields across the Mississippi Delta turn white with fluffy cotton bolls. Big machines roll through the rows to pick them."
+      }
+    }
   ]
 }

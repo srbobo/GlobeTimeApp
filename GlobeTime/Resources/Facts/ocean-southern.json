@@ -4,30 +4,230 @@
   "level": "ocean",
   "parentId": null,
   "facts": [
-    { "topic": "geography", "text": "The Southern Ocean wraps all the way around Antarctica like a cold blue ring. It is the only ocean that circles the whole Earth without any land getting in its way." },
-    { "topic": "geography", "text": "The Southern Ocean is the stormiest ocean on the planet. Strong winds blow around and around the bottom of the world with nothing to slow them down." },
-    { "topic": "geography", "text": "Waves in the Southern Ocean can tower higher than a five-story building. Ships that cross it rock and roll so much that sailors strap themselves into their bunks to sleep." },
-    { "topic": "geography", "text": "Enormous icebergs break off Antarctica and drift into the Southern Ocean. The biggest ones are larger than some small countries, and they can float around for years before melting." },
-    { "topic": "science", "text": "The Southern Ocean has the biggest ocean current in the world, which flows around Antarctica without stopping. It carries more than 100 times as much water as all the rivers on Earth combined." },
-    { "topic": "science", "text": "Water in the Southern Ocean gets so cold and heavy that it sinks to the bottom and creeps slowly along the sea floor into every other ocean. It can take hundreds of years to come back up." },
-    { "topic": "science", "text": "The sea water around Antarctica can be colder than 32 degrees Fahrenheit without freezing, because salt keeps it liquid. Fresh water would turn to ice at that temperature." },
-    { "topic": "science", "text": "Each winter, the sea around Antarctica freezes outward for hundreds of miles. The frozen ocean nearly doubles the size of the white continent, and then most of it melts again in summer." },
-    { "topic": "animals", "text": "Emperor penguins are the deepest diving birds on Earth. In the Southern Ocean they can plunge more than 1,500 feet down and hold their breath for more than 20 minutes while hunting fish." },
-    { "topic": "animals", "text": "Krill are tiny pink creatures no longer than your finger, but there are so many of them in the Southern Ocean that all together they may weigh as much as every person on Earth." },
-    { "topic": "animals", "text": "The wandering albatross has the widest wings of any bird, about 11 feet from tip to tip. It can glide over the Southern Ocean for hours without flapping, and it may circle the globe." },
-    { "topic": "animals", "text": "In summer, blue whales travel to the Southern Ocean to feast on krill. A single blue whale can gulp down about four tons of krill in one day, the weight of a pickup truck." },
-    { "topic": "animals", "text": "The colossal squid lives deep in the Southern Ocean and has the biggest eyes of any animal, each one as big as a dinner plate. The giant eyes help it see in the dark water." },
-    { "topic": "history", "text": "In 1773, Captain James Cook and his crew became the first people known to sail south of the Antarctic Circle. Icebergs and fog turned them back before they could see land." },
-    { "topic": "history", "text": "Sailors first laid eyes on Antarctica about 200 years ago, after crossing the stormy Southern Ocean. Until then, nobody knew for sure that a continent was hiding at the bottom of the world." },
-    { "topic": "fun", "text": "The stretch of Southern Ocean between South America and Antarctica is called the Drake Passage. Travelers joke that on a rough day it is the Drake Shake, and on a calm day the Drake Lake." },
-    { "topic": "fun", "text": "Not all icebergs are white. In the Southern Ocean you can see icebergs that are deep blue, green like jade, and even striped like candy, depending on how the ice formed." },
-    { "topic": "people", "text": "In 1916, explorer Ernest Shackleton and five men sailed a small open lifeboat 800 miles across the wild Southern Ocean to get help for their stranded crew. Everyone was saved." },
-    { "topic": "landmarks", "text": "Deception Island, in the Southern Ocean near Antarctica, is a volcano shaped like a ring. Ships can sail through a narrow gap right into the middle of it, where warm water bubbles up from the black sand." },
-    { "topic": "culture", "text": "Sailors have a tradition when a ship crosses the Antarctic Circle into the Southern Ocean. The crew holds a little ceremony on deck, and everyone aboard gets a certificate to remember the day." },
-    { "topic": "food", "text": "The Southern Ocean is like a giant dinner table. Its cold water is full of food, and whales, seals, penguins and seabirds travel thousands of miles every year to eat there." },
-    { "topic": "language", "text": "Long ago, sailors gave nicknames to the windiest parts of the Southern Ocean. They called them the Roaring Forties, the Furious Fifties and the Screaming Sixties, after how far south they were." },
-    { "topic": "population", "text": "Nobody lives in the Southern Ocean all year round. The only people there are sailors, scientists on research ships, and visitors who come on special cruise ships to see the penguins and ice." },
-    { "topic": "sports", "text": "The toughest sailing races in the world send sailors all the way around the globe, and the Southern Ocean is the hardest part. Some sailors race alone for months without stopping." },
-    { "topic": "government", "text": "Many countries agreed to protect a part of the Southern Ocean called the Ross Sea. It is one of the biggest protected areas on Earth, a safe place for penguins, whales and fish." }
+    {
+      "topic": "geography",
+      "text": "The Southern Ocean wraps all the way around Antarctica like a cold blue ring. It is the only ocean that circles the whole Earth without any land getting in its way.",
+      "levels": {
+        "starter": "The Southern Ocean goes all around Antarctica! It is like a cold ring.",
+        "early": "The Southern Ocean wraps around Antarctica. It circles the Earth with no land in its way!",
+        "growing": "The Southern Ocean wraps all the way around Antarctica like a cold blue ring. It is the only ocean that circles the whole Earth without land in the way."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Southern Ocean is the stormiest ocean on the planet. Strong winds blow around and around the bottom of the world with nothing to slow them down.",
+      "levels": {
+        "starter": "The Southern Ocean is very stormy! Strong winds blow and blow.",
+        "early": "The Southern Ocean is the stormiest ocean on the planet. Strong winds blow around and around!",
+        "growing": "The Southern Ocean is the stormiest ocean on the planet. Strong winds blow around the bottom of the world, with nothing to slow them down."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Waves in the Southern Ocean can tower higher than a five-story building. Ships that cross it rock and roll so much that sailors strap themselves into their bunks to sleep.",
+      "levels": {
+        "starter": "The waves here are so big! Ships rock and roll.",
+        "early": "Southern Ocean waves can tower over a five-story building! Sailors strap in to sleep.",
+        "growing": "Waves in the Southern Ocean can tower higher than a five-story building. Ships rock so much that sailors strap themselves into their bunks to sleep!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Enormous icebergs break off Antarctica and drift into the Southern Ocean. The biggest ones are larger than some small countries, and they can float around for years before melting.",
+      "levels": {
+        "starter": "Huge icebergs float in the Southern Ocean! Some float for years.",
+        "early": "Enormous icebergs break off Antarctica. The biggest are larger than some small countries!",
+        "growing": "Enormous icebergs break off Antarctica and drift into the Southern Ocean. The biggest are larger than some small countries and can float for years before melting."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Southern Ocean has the biggest ocean current in the world, which flows around Antarctica without stopping. It carries more than 100 times as much water as all the rivers on Earth combined.",
+      "levels": {
+        "starter": "A huge current flows around Antarctica. It never stops!",
+        "early": "The world's biggest ocean current flows around Antarctica. It never stops flowing!",
+        "growing": "The biggest ocean current in the world flows around Antarctica without stopping. It carries more than 100 times as much water as all Earth's rivers combined!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Water in the Southern Ocean gets so cold and heavy that it sinks to the bottom and creeps slowly along the sea floor into every other ocean. It can take hundreds of years to come back up.",
+      "levels": {
+        "starter": "Cold water sinks to the sea floor. It creeps into other oceans!",
+        "early": "Water here gets so cold and heavy that it sinks! It creeps into every other ocean.",
+        "growing": "Southern Ocean water gets so cold and heavy that it sinks. It creeps slowly along the sea floor into every other ocean. It can take hundreds of years to rise again!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The sea water around Antarctica can be colder than 32 degrees Fahrenheit without freezing, because salt keeps it liquid. Fresh water would turn to ice at that temperature.",
+      "levels": {
+        "starter": "The sea here is icy cold. Salt keeps it from freezing!",
+        "early": "The sea near Antarctica can be colder than 32 degrees! Salt keeps it from turning to ice.",
+        "growing": "Sea water around Antarctica can be colder than 32 degrees Fahrenheit without freezing. Salt keeps it liquid, but fresh water would turn to ice!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Each winter, the sea around Antarctica freezes outward for hundreds of miles. The frozen ocean nearly doubles the size of the white continent, and then most of it melts again in summer.",
+      "levels": {
+        "starter": "Each winter, the sea freezes! Most of it melts in summer.",
+        "early": "Each winter, the sea around Antarctica freezes far out. The frozen sea nearly doubles the continent's size!",
+        "growing": "Each winter, the sea around Antarctica freezes outward for hundreds of miles. That nearly doubles the size of the white continent! Then most of it melts again in summer."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Emperor penguins are the deepest diving birds on Earth. In the Southern Ocean they can plunge more than 1,500 feet down and hold their breath for more than 20 minutes while hunting fish.",
+      "levels": {
+        "starter": "Emperor penguins dive so deep! They can hold their breath so long.",
+        "early": "Emperor penguins are the deepest diving birds on Earth. They hold their breath for over 20 minutes!",
+        "growing": "Emperor penguins are the deepest diving birds on Earth. In the Southern Ocean, they can dive more than 1,500 feet while hunting fish!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Krill are tiny pink creatures no longer than your finger, but there are so many of them in the Southern Ocean that all together they may weigh as much as every person on Earth.",
+      "levels": {
+        "starter": "Krill are tiny and pink. There are so many of them!",
+        "early": "Krill are tiny pink creatures, no longer than your finger. There are so many in the Southern Ocean!",
+        "growing": "Krill are tiny pink creatures no longer than your finger. There are so many in the Southern Ocean! All together, they may weigh as much as every person on Earth."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The wandering albatross has the widest wings of any bird, about 11 feet from tip to tip. It can glide over the Southern Ocean for hours without flapping, and it may circle the globe.",
+      "levels": {
+        "starter": "The albatross has very wide wings! It glides for hours.",
+        "early": "The wandering albatross has the widest wings of any bird. It glides for hours without flapping!",
+        "growing": "The wandering albatross has the widest wings of any bird, about 11 feet across. It can glide for hours without flapping, and it may circle the globe!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In summer, blue whales travel to the Southern Ocean to feast on krill. A single blue whale can gulp down about four tons of krill in one day, the weight of a pickup truck.",
+      "levels": {
+        "starter": "Blue whales eat lots of krill! They eat so much in a day.",
+        "early": "Blue whales come to the Southern Ocean in summer. They feast on tiny krill!",
+        "growing": "In summer, blue whales come to the Southern Ocean to eat krill. One blue whale can gulp about four tons of krill a day. That is the weight of a pickup truck!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The colossal squid lives deep in the Southern Ocean and has the biggest eyes of any animal, each one as big as a dinner plate. The giant eyes help it see in the dark water.",
+      "levels": {
+        "starter": "The colossal squid has huge eyes! They are as big as plates.",
+        "early": "The colossal squid has the biggest eyes of any animal. Each one is as big as a plate!",
+        "growing": "The colossal squid lives deep in the Southern Ocean. It has the biggest eyes of any animal, each as big as a dinner plate!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1773, Captain James Cook and his crew became the first people known to sail south of the Antarctic Circle. Icebergs and fog turned them back before they could see land.",
+      "levels": {
+        "starter": "Captain Cook sailed very far south! Ice and fog turned him back.",
+        "early": "In 1773, Captain Cook sailed south of the Antarctic Circle. He and his crew were first known to do it!",
+        "growing": "In 1773, Captain James Cook and his crew sailed south of the Antarctic Circle. They were the first known to do it! Icebergs and fog turned them back before they saw land."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Sailors first laid eyes on Antarctica about 200 years ago, after crossing the stormy Southern Ocean. Until then, nobody knew for sure that a continent was hiding at the bottom of the world.",
+      "levels": {
+        "starter": "Sailors first saw Antarctica long ago. No one was sure it was there!",
+        "early": "Sailors first saw Antarctica about 200 years ago. Before that, no one knew for sure it was there!",
+        "growing": "Sailors first saw Antarctica about 200 years ago, after crossing the stormy Southern Ocean. Nobody knew for sure a continent hid at the bottom of the world!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The stretch of Southern Ocean between South America and Antarctica is called the Drake Passage. Travelers joke that on a rough day it is the Drake Shake, and on a calm day the Drake Lake.",
+      "levels": {
+        "starter": "The Drake Passage can be rough! Some call it the Drake Shake.",
+        "early": "The Drake Passage is between South America and Antarctica. On rough days, it is the Drake Shake!",
+        "growing": "The Drake Passage lies between South America and Antarctica. Travelers joke that on rough days it is the Drake Shake. On calm days, it is the Drake Lake!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Not all icebergs are white. In the Southern Ocean you can see icebergs that are deep blue, green like jade, and even striped like candy, depending on how the ice formed.",
+      "levels": {
+        "starter": "Not all icebergs are white! Some are blue or green.",
+        "early": "Not all icebergs are white. Some are deep blue, green, or even striped!",
+        "growing": "Not all icebergs are white! In the Southern Ocean, some are deep blue, jade green, or striped like candy. It depends on how the ice formed."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "In 1916, explorer Ernest Shackleton and five men sailed a small open lifeboat 800 miles across the wild Southern Ocean to get help for their stranded crew. Everyone was saved.",
+      "levels": {
+        "starter": "Shackleton sailed a tiny boat for help! Everyone was saved.",
+        "early": "Ernest Shackleton sailed a small lifeboat 800 miles for help. Everyone was saved!",
+        "growing": "In 1916, Ernest Shackleton and five men sailed a small open lifeboat 800 miles. They crossed the wild Southern Ocean to get help for their stranded crew. Everyone was saved!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Deception Island, in the Southern Ocean near Antarctica, is a volcano shaped like a ring. Ships can sail through a narrow gap right into the middle of it, where warm water bubbles up from the black sand.",
+      "levels": {
+        "starter": "Deception Island is a ring volcano! Ships sail into the middle.",
+        "early": "Deception Island is a volcano shaped like a ring. Ships can sail right into the middle!",
+        "growing": "Deception Island, near Antarctica, is a volcano shaped like a ring. Ships can sail through a narrow gap right into the middle. There, warm water bubbles up from the black sand!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Sailors have a tradition when a ship crosses the Antarctic Circle into the Southern Ocean. The crew holds a little ceremony on deck, and everyone aboard gets a certificate to remember the day.",
+      "levels": {
+        "starter": "Sailors cross the Antarctic Circle. Then they hold a little ceremony!",
+        "early": "Ships crossing the Antarctic Circle hold a little ceremony. Everyone aboard gets a certificate!",
+        "growing": "When a ship crosses the Antarctic Circle, sailors keep a special tradition. The crew holds a little ceremony on deck, and everyone aboard gets a certificate!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The Southern Ocean is like a giant dinner table. Its cold water is full of food, and whales, seals, penguins and seabirds travel thousands of miles every year to eat there.",
+      "levels": {
+        "starter": "The Southern Ocean is full of food! Whales come to eat.",
+        "early": "The Southern Ocean is like a giant dinner table. Whales, seals, and penguins come to eat!",
+        "growing": "The Southern Ocean is like a giant dinner table, with cold water full of food. Whales, seals, penguins and seabirds travel thousands of miles every year to eat there."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Long ago, sailors gave nicknames to the windiest parts of the Southern Ocean. They called them the Roaring Forties, the Furious Fifties and the Screaming Sixties, after how far south they were.",
+      "levels": {
+        "starter": "Sailors named windy parts of the sea! One is the Roaring Forties.",
+        "early": "Long ago, sailors named the windiest parts of this ocean. One is the Roaring Forties!",
+        "growing": "Long ago, sailors gave nicknames to the windiest parts of the Southern Ocean. They called them the Roaring Forties, the Furious Fifties and the Screaming Sixties!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Nobody lives in the Southern Ocean all year round. The only people there are sailors, scientists on research ships, and visitors who come on special cruise ships to see the penguins and ice.",
+      "levels": {
+        "starter": "Nobody lives on this ocean all year! Some people visit by ship.",
+        "early": "Nobody lives in the Southern Ocean all year round. Scientists and visitors come by ship!",
+        "growing": "Nobody lives in the Southern Ocean all year round. Only sailors, scientists on research ships, and visitors come there. Visitors ride special cruise ships to see the penguins and ice!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The toughest sailing races in the world send sailors all the way around the globe, and the Southern Ocean is the hardest part. Some sailors race alone for months without stopping.",
+      "levels": {
+        "starter": "Some boat races go around the world! The Southern Ocean is the hardest part.",
+        "early": "Some sailing races go all the way around the globe. The Southern Ocean is the hardest part!",
+        "growing": "The toughest sailing races in the world go all the way around the globe. The Southern Ocean is the hardest part, and some sailors race alone for months!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Many countries agreed to protect a part of the Southern Ocean called the Ross Sea. It is one of the biggest protected areas on Earth, a safe place for penguins, whales and fish.",
+      "levels": {
+        "starter": "The Ross Sea is kept safe! Penguins and whales live there.",
+        "early": "Many countries agreed to protect the Ross Sea. It is a safe place for penguins and whales!",
+        "growing": "Many countries agreed to protect the Ross Sea, part of the Southern Ocean. It is one of the biggest protected areas on Earth. Penguins, whales and fish are safe there!"
+      }
+    }
   ]
 }

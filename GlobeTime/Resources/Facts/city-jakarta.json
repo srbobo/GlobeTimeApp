@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-idn",
   "facts": [
-    { "topic": "geography", "text": "Jakarta sits on the northwest coast of Java, on the shore of the Java Sea. Java is the island where more than half of all Indonesians live." },
-    { "topic": "geography", "text": "Thirteen rivers flow through Jakarta on their way to the sea. Much of the city is barely above sea level, so engineers have built canals and a long seawall." },
-    { "topic": "geography", "text": "Just off Jakarta's coast are the Thousand Islands, a chain of small, sandy islands with coral reefs where families go to swim and snorkel." },
-    { "topic": "population", "text": "About 10 million people live in Jakarta, and more than 30 million live in the city and the towns around it. It is one of the biggest urban areas on Earth." },
-    { "topic": "landmarks", "text": "The National Monument in Jakarta is a tower about 430 feet tall topped with a flame covered in gold. Kids can ride an elevator up to look out over the city." },
-    { "topic": "landmarks", "text": "Istiqlal Mosque in Jakarta is the largest mosque in Southeast Asia. It stands right across the street from the city's Catholic cathedral, and the two share parking on each other's holidays." },
-    { "topic": "landmarks", "text": "Jakarta's Old Town has cobblestone squares and buildings from the days when Dutch traders ran the city. Visitors rent bright pink and green bicycles to ride around them." },
-    { "topic": "landmarks", "text": "At the old harbor of Sunda Kelapa, wooden sailing ships called pinisi still tie up to load cargo, just as ships have done there for hundreds of years." },
-    { "topic": "culture", "text": "Giant puppets called ondel-ondel, taller than a grown-up, dance through Jakarta's streets at festivals. They have painted faces and wild hair made of palm fibers." },
-    { "topic": "culture", "text": "On Fridays, many office workers in Jakarta wear batik, cloth decorated with patterns drawn in wax and dye. Batik is a proud tradition all over Indonesia." },
-    { "topic": "food", "text": "Kerak telor is a Jakarta street snack. A cook fries an egg with sticky rice and coconut over hot coals, then flips the pan upside down to toast the top." },
-    { "topic": "food", "text": "Nasi goreng, fried rice topped with a fried egg, is eaten all over Jakarta. Carts sell it on street corners late into the night." },
-    { "topic": "food", "text": "Soto Betawi is Jakarta's own soup, made with beef and creamy coconut milk, and topped with tomatoes, fried shallots, and a squeeze of lime." },
-    { "topic": "religion", "text": "Most people in Jakarta are Muslim, and Indonesia has more Muslims than any other country. The city also has Christian churches, Buddhist temples, and Hindu shrines." },
-    { "topic": "language", "text": "People in Jakarta speak Indonesian. Good morning is selamat pagi, and thank you is terima kasih." },
-    { "topic": "history", "text": "For about 300 years, Dutch traders ruled Jakarta and called it Batavia. When Indonesia became independent, the city took back the name Jakarta." },
-    { "topic": "history", "text": "The name Jakarta comes from Jayakarta, which means complete victory. The city was given that name after a battle about 500 years ago." },
-    { "topic": "animals", "text": "At Ragunan Zoo in Jakarta, kids can see Komodo dragons, the biggest lizards in the world, which live wild on islands far to the east of the city." },
-    { "topic": "sports", "text": "Badminton is Indonesia's favorite sport. Huge crowds pack an arena in Jakarta for big tournaments, cheering every smash and dive." },
-    { "topic": "music", "text": "Dangdut is a bouncy pop music with drums and flutes that blares from radios all over Jakarta, and almost everyone knows how to dance to it." },
-    { "topic": "people", "text": "Jakarta's original people are the Betawi, but families from across Indonesia's thousands of islands live in the city, bringing their own foods and languages." },
-    { "topic": "science", "text": "Jakarta is hot and humid all year, with afternoons around 88 degrees. Instead of winter and summer, it has a rainy season and a dry season." },
-    { "topic": "holidays", "text": "On Indonesia's Independence Day in August, kids in Jakarta race to eat crackers hanging from strings and try to climb slippery greased poles to grab prizes at the top." },
-    { "topic": "government", "text": "Jakarta has long been the capital of Indonesia, a country made up of more than 17,000 islands. The president's palace stands near the city's big central square." },
-    { "topic": "fun", "text": "Jakarta is nicknamed the Big Durian, after a spiky fruit that smells very strong but tastes sweet, just like New York is called the Big Apple." }
+    {
+      "topic": "geography",
+      "text": "Jakarta sits on the northwest coast of Java, on the shore of the Java Sea. Java is the island where more than half of all Indonesians live.",
+      "levels": {
+        "starter": "Jakarta is on the island of Java. Most people in Indonesia live there!",
+        "early": "Jakarta sits on the coast of Java. More than half of all Indonesians live on Java!",
+        "growing": "Jakarta sits on the northwest coast of Java, along the Java Sea. More than half of all Indonesians live on this island!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Thirteen rivers flow through Jakarta on their way to the sea. Much of the city is barely above sea level, so engineers have built canals and a long seawall.",
+      "levels": {
+        "starter": "Thirteen rivers flow through Jakarta! The city is very low.",
+        "early": "Thirteen rivers flow through Jakarta. Much of the city is barely above the sea. So people built canals and a seawall.",
+        "growing": "Thirteen rivers flow through Jakarta on their way to the sea. Much of the city is barely above sea level. So engineers have built canals and a long seawall."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Just off Jakarta's coast are the Thousand Islands, a chain of small, sandy islands with coral reefs where families go to swim and snorkel.",
+      "levels": {
+        "starter": "The Thousand Islands are near Jakarta. Families swim there!",
+        "early": "The Thousand Islands are just off Jakarta's coast. Families swim and snorkel by the coral reefs!",
+        "growing": "Just off Jakarta's coast are the Thousand Islands, a chain of small, sandy islands. They have coral reefs where families go to swim and snorkel."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 10 million people live in Jakarta, and more than 30 million live in the city and the towns around it. It is one of the biggest urban areas on Earth.",
+      "levels": {
+        "starter": "So many people live in Jakarta! It is one of Earth's biggest.",
+        "early": "More than 30 million people live in and around Jakarta. It is one of the biggest city areas on Earth!",
+        "growing": "About 10 million people live in Jakarta. More than 30 million live in the city and the towns around it. It is one of the largest urban areas on Earth."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The National Monument in Jakarta is a tower about 430 feet tall topped with a flame covered in gold. Kids can ride an elevator up to look out over the city.",
+      "levels": {
+        "starter": "Jakarta has a tall tower. A gold flame is on top!",
+        "early": "The National Monument in Jakarta is about 430 feet tall. A gold flame sits on top!",
+        "growing": "The National Monument in Jakarta is a tower about 430 feet tall. On top is a flame covered in gold! Kids can ride an elevator up to look over the city."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Istiqlal Mosque in Jakarta is the largest mosque in Southeast Asia. It stands right across the street from the city's Catholic cathedral, and the two share parking on each other's holidays.",
+      "levels": {
+        "starter": "A big mosque and church are neighbors! They share parking.",
+        "early": "Istiqlal Mosque in Jakarta is the biggest in Southeast Asia. A cathedral is right across the street. They share parking on holidays!",
+        "growing": "The largest mosque in Southeast Asia is Istiqlal Mosque in Jakarta. Right across the street is the city's Catholic cathedral. The two share parking on each other's holidays!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Jakarta's Old Town has cobblestone squares and buildings from the days when Dutch traders ran the city. Visitors rent bright pink and green bicycles to ride around them.",
+      "levels": {
+        "starter": "Jakarta has an Old Town. You can ride a pink bike there!",
+        "early": "Jakarta's Old Town has cobblestone squares. Visitors rent bright pink and green bikes to ride!",
+        "growing": "Jakarta's Old Town has cobblestone squares and buildings from when Dutch traders ran the city. Visitors rent bright pink and green bicycles to ride around them."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "At the old harbor of Sunda Kelapa, wooden sailing ships called pinisi still tie up to load cargo, just as ships have done there for hundreds of years.",
+      "levels": {
+        "starter": "Wooden ships still sail into Jakarta! They load up at the old harbor.",
+        "early": "Wooden ships called pinisi still dock at Jakarta's old harbor. Ships have loaded there for hundreds of years!",
+        "growing": "Wooden sailing ships called pinisi still visit Sunda Kelapa, Jakarta's old harbor. They tie up to load cargo there. Ships have done the same for hundreds of years!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Giant puppets called ondel-ondel, taller than a grown-up, dance through Jakarta's streets at festivals. They have painted faces and wild hair made of palm fibers.",
+      "levels": {
+        "starter": "Giant puppets dance in Jakarta! They are taller than grown-ups.",
+        "early": "Giant puppets called ondel-ondel dance in Jakarta at festivals. They are taller than a grown-up!",
+        "growing": "At festivals, giant puppets called ondel-ondel dance through Jakarta's streets. They are taller than a grown-up, with painted faces and wild hair of palm fibers."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "On Fridays, many office workers in Jakarta wear batik, cloth decorated with patterns drawn in wax and dye. Batik is a proud tradition all over Indonesia.",
+      "levels": {
+        "starter": "On Fridays in Jakarta, many wear batik. It is cloth with pretty patterns!",
+        "early": "On Fridays, many office workers in Jakarta wear batik. Batik patterns are drawn with wax and dye!",
+        "growing": "On Fridays, many office workers in Jakarta wear batik. This cloth is decorated with patterns drawn in wax and dye. Batik is a proud tradition across Indonesia."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Kerak telor is a Jakarta street snack. A cook fries an egg with sticky rice and coconut over hot coals, then flips the pan upside down to toast the top.",
+      "levels": {
+        "starter": "Kerak telor is egg and sticky rice. The cook flips the pan over!",
+        "early": "Kerak telor is a Jakarta snack. It is egg cooked with sticky rice and coconut. Then the cook flips the pan over!",
+        "growing": "Kerak telor is a Jakarta street snack. A cook fries an egg with sticky rice and coconut over hot coals. Then the pan is flipped upside down to toast the top!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Nasi goreng, fried rice topped with a fried egg, is eaten all over Jakarta. Carts sell it on street corners late into the night.",
+      "levels": {
+        "starter": "Jakarta loves fried rice with an egg! Carts sell it late at night.",
+        "early": "Nasi goreng is fried rice topped with an egg. Carts in Jakarta sell it late at night!",
+        "growing": "People all over Jakarta eat nasi goreng, fried rice topped with a fried egg. Carts sell it on street corners late into the night."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Soto Betawi is Jakarta's own soup, made with beef and creamy coconut milk, and topped with tomatoes, fried shallots, and a squeeze of lime.",
+      "levels": {
+        "starter": "Soto Betawi is a soup from Jakarta. It has beef and coconut milk!",
+        "early": "Soto Betawi is Jakarta's own soup. It is made with beef and creamy coconut milk!",
+        "growing": "Soto Betawi is a soup that comes from Jakarta. It has beef and creamy coconut milk, topped with tomatoes, fried shallots, and lime."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Jakarta are Muslim, and Indonesia has more Muslims than any other country. The city also has Christian churches, Buddhist temples, and Hindu shrines.",
+      "levels": {
+        "starter": "Most people in Jakarta are Muslim. There are churches and temples too!",
+        "early": "Most people in Jakarta are Muslim. Indonesia has more Muslims than any other country!",
+        "growing": "Most people in Jakarta are Muslim. Indonesia has more Muslims than any other country. The city also has Christian churches, Buddhist temples, and Hindu shrines."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Jakarta speak Indonesian. Good morning is selamat pagi, and thank you is terima kasih.",
+      "levels": {
+        "starter": "People in Jakarta speak Indonesian. Thank you is terima kasih!",
+        "early": "People in Jakarta speak Indonesian. Good morning is selamat pagi!",
+        "growing": "In Jakarta, people speak Indonesian. To say good morning, you say selamat pagi. To say thank you, you say terima kasih."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "For about 300 years, Dutch traders ruled Jakarta and called it Batavia. When Indonesia became independent, the city took back the name Jakarta.",
+      "levels": {
+        "starter": "Jakarta was once called Batavia. Then it got its old name back!",
+        "early": "Dutch traders ruled Jakarta for about 300 years. They called it Batavia. After Indonesia became independent, the name Jakarta came back!",
+        "growing": "For about 300 years, Dutch traders ruled Jakarta and called it Batavia. When Indonesia became independent, the city took back its name, Jakarta."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The name Jakarta comes from Jayakarta, which means complete victory. The city was given that name after a battle about 500 years ago.",
+      "levels": {
+        "starter": "Jakarta comes from the name Jayakarta. It means complete victory!",
+        "early": "The name Jakarta comes from Jayakarta. That means complete victory! The name was given about 500 years ago.",
+        "growing": "The name Jakarta comes from Jayakarta, which means complete victory. The city got that name after a battle about 500 years ago."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "At Ragunan Zoo in Jakarta, kids can see Komodo dragons, the biggest lizards in the world, which live wild on islands far to the east of the city.",
+      "levels": {
+        "starter": "Jakarta's zoo has Komodo dragons! They are the world's biggest lizards!",
+        "early": "At Ragunan Zoo in Jakarta, kids can see Komodo dragons. They are the biggest lizards in the world!",
+        "growing": "At Ragunan Zoo in Jakarta, kids can see Komodo dragons. They are the biggest lizards in the world! In the wild, they live on islands far to the east."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Badminton is Indonesia's favorite sport. Huge crowds pack an arena in Jakarta for big tournaments, cheering every smash and dive.",
+      "levels": {
+        "starter": "Indonesia loves badminton! Big crowds cheer in Jakarta.",
+        "early": "Badminton is Indonesia's favorite sport. Huge crowds pack an arena in Jakarta to cheer!",
+        "growing": "Badminton is the favorite sport in Indonesia. For big tournaments, huge crowds pack an arena in Jakarta, cheering every smash and dive!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Dangdut is a bouncy pop music with drums and flutes that blares from radios all over Jakarta, and almost everyone knows how to dance to it.",
+      "levels": {
+        "starter": "Jakarta loves bouncy dangdut music! Almost everyone can dance to it.",
+        "early": "Dangdut is bouncy pop music with drums and flutes. It plays on radios all over Jakarta!",
+        "growing": "Dangdut is a bouncy pop music with drums and flutes. It blares from radios all over Jakarta. Almost everyone knows how to dance to it!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Jakarta's original people are the Betawi, but families from across Indonesia's thousands of islands live in the city, bringing their own foods and languages.",
+      "levels": {
+        "starter": "The Betawi are Jakarta's first people. Families from many islands live there too!",
+        "early": "Jakarta's original people are the Betawi. Families from Indonesia's many islands live there too!",
+        "growing": "The Betawi are the original people of Jakarta. Families from across Indonesia's thousands of islands also live in the city. They bring their own foods and languages."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Jakarta is hot and humid all year, with afternoons around 88 degrees. Instead of winter and summer, it has a rainy season and a dry season.",
+      "levels": {
+        "starter": "Jakarta is hot all year. It has rainy and dry seasons!",
+        "early": "Jakarta is hot and sticky all year. It has a rainy season and a dry season!",
+        "growing": "Jakarta is hot and humid all year, with afternoons around 88 degrees. It does not have winter and summer. Instead, it has a rainy season and a dry season."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Indonesia's Independence Day in August, kids in Jakarta race to eat crackers hanging from strings and try to climb slippery greased poles to grab prizes at the top.",
+      "levels": {
+        "starter": "On Independence Day, kids eat crackers! They hang from strings.",
+        "early": "On Independence Day, kids in Jakarta race to eat crackers! They also climb slippery poles to grab prizes!",
+        "growing": "On Indonesia's Independence Day, kids in Jakarta race to eat crackers hanging from strings. They also try to climb slippery greased poles to grab prizes at the top!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Jakarta has long been the capital of Indonesia, a country made up of more than 17,000 islands. The president's palace stands near the city's big central square.",
+      "levels": {
+        "starter": "Jakarta has long been the capital. Indonesia has lots and lots of islands!",
+        "early": "Jakarta has long been the capital of Indonesia. Indonesia is made of more than 17,000 islands!",
+        "growing": "Jakarta has long been the capital of Indonesia. This country is made up of more than 17,000 islands! Near the city's big central square stands the president's palace."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Jakarta is nicknamed the Big Durian, after a spiky fruit that smells very strong but tastes sweet, just like New York is called the Big Apple.",
+      "levels": {
+        "starter": "Jakarta is called the Big Durian! A durian is a spiky, smelly fruit.",
+        "early": "Jakarta's nickname is the Big Durian. A durian is a spiky fruit with a strong smell. New York is the Big Apple!",
+        "growing": "Jakarta is nicknamed the Big Durian, just like New York is called the Big Apple. A durian is a spiky fruit that smells very strong but tastes sweet."
+      }
+    }
   ]
 }

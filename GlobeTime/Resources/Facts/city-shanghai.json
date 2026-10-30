@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-chn",
   "facts": [
-    { "topic": "population", "text": "About 25 million people live in Shanghai, making it the biggest city in China and one of the biggest cities on the whole planet." },
-    { "topic": "language", "text": "The name Shanghai means on the sea in Chinese, and besides Mandarin, many locals speak Shanghainese, a dialect so different that other Chinese people cannot understand it." },
-    { "topic": "geography", "text": "Shanghai sits on flat land where the mighty Yangtze River, the longest river in Asia, finally pours into the East China Sea." },
-    { "topic": "geography", "text": "The Huangpu River cuts Shanghai in two, with old European-style buildings on the west bank and a forest of glittering skyscrapers on the east bank." },
-    { "topic": "geography", "text": "Shanghai is so flat that its highest natural hill is only about 300 feet tall, lower than many of the city's buildings." },
-    { "topic": "landmarks", "text": "Shanghai Tower twists like a giant ribbon as it rises more than 2,000 feet into the sky, and it is one of the tallest buildings in the world." },
-    { "topic": "landmarks", "text": "The Oriental Pearl Tower in Shanghai looks like a string of giant pink pearls stacked on a rocket, and it glows in changing colors every night." },
-    { "topic": "landmarks", "text": "The Bund is a famous riverside walkway in Shanghai lined with grand old stone buildings, and across the water the skyscrapers light up like a science fiction movie." },
-    { "topic": "landmarks", "text": "Yu Garden in Shanghai is more than 400 years old, with goldfish ponds, rock caves, dragon-topped walls and a zigzag bridge that turns nine times." },
-    { "topic": "culture", "text": "Early each morning in Shanghai's parks, groups of grandparents practice slow, graceful tai chi movements while others dance, fly kites or play cards." },
-    { "topic": "culture", "text": "Shanghai's acrobats are world famous, spinning plates, balancing on towers of chairs and leaping through hoops in dazzling shows." },
-    { "topic": "culture", "text": "Old Shanghai neighborhoods have narrow lanes lined with stone-gate houses called shikumen, where laundry hangs from bamboo poles between the brick walls." },
-    { "topic": "food", "text": "Shanghai's most famous food is xiaolongbao, little steamed dumplings filled with hot soup and meat, which you must nibble carefully so the soup does not squirt out." },
-    { "topic": "food", "text": "Shanghai cooks love sweet flavors, and their red-braised pork is simmered in soy sauce and sugar until it is sticky, shiny and melts in your mouth." },
-    { "topic": "food", "text": "In autumn, people in Shanghai feast on hairy crabs, small crabs with fuzzy claws that are steamed and dipped in vinegar and ginger." },
-    { "topic": "religion", "text": "Many people in Shanghai follow Buddhist and Taoist traditions, and the Jade Buddha Temple holds a sitting Buddha carved from a single block of white jade." },
-    { "topic": "history", "text": "Shanghai started as a small fishing village, but about 180 years ago it opened as a trading port, and traders from around the world built it into a huge city." },
-    { "topic": "history", "text": "In the 1920s and 1930s, Shanghai was so glamorous that people called it the Paris of the East, and the elegant qipao dress became famous there." },
-    { "topic": "science", "text": "Shanghai's magnetic levitation train floats above its track on magnets and zooms to the airport at about 270 miles per hour, faster than any other passenger train." },
-    { "topic": "animals", "text": "Chongming Island, part of Shanghai at the mouth of the Yangtze, is a wetland where thousands of migrating birds stop to rest and eat on their long journeys." },
-    { "topic": "sports", "text": "The basketball giant Yao Ming, who stands 7 feet 6 inches tall, was born in Shanghai and played for the city's team, the Shanghai Sharks, before going to the NBA." },
-    { "topic": "sports", "text": "Shanghai's race car track was designed in the shape of the Chinese character shang, the first part of the city's name, and Formula One cars race on it." },
-    { "topic": "fun", "text": "Shanghai Disneyland has the tallest and biggest Disney castle in the world, the Enchanted Storybook Castle, which belongs to all the Disney princesses at once." },
-    { "topic": "holidays", "text": "For the Lantern Festival at the end of Chinese New Year, Yu Garden in Shanghai fills with giant glowing lanterns shaped like dragons, rabbits and fish." },
-    { "topic": "government", "text": "Shanghai is not China's capital, but it is so big and important that it is run directly by the national government, like a province all of its own." }
+    {
+      "topic": "population",
+      "text": "About 25 million people live in Shanghai, making it the biggest city in China and one of the biggest cities on the whole planet.",
+      "levels": {
+        "starter": "So many people live in Shanghai! No city in China is bigger.",
+        "early": "About 25 million people live in Shanghai. It is the biggest city in China!",
+        "growing": "About 25 million people live in Shanghai. It is the biggest city in China. It is also one of the biggest on the whole planet!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Shanghai means on the sea in Chinese, and besides Mandarin, many locals speak Shanghainese, a dialect so different that other Chinese people cannot understand it.",
+      "levels": {
+        "starter": "Shanghai means on the sea! Many people there speak Shanghainese.",
+        "early": "In Chinese, Shanghai means on the sea. Many locals speak Shanghainese. Other Chinese people cannot understand it!",
+        "growing": "The name Shanghai means on the sea in Chinese. Besides Mandarin, many locals speak Shanghainese. This dialect is so different that other Chinese people cannot understand it!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Shanghai sits on flat land where the mighty Yangtze River, the longest river in Asia, finally pours into the East China Sea.",
+      "levels": {
+        "starter": "Asia's longest river ends at Shanghai! It flows into the sea.",
+        "early": "Shanghai sits where the Yangtze River pours into the sea. It is the longest river in Asia!",
+        "growing": "Shanghai sits on flat land by the East China Sea. There, the mighty Yangtze, the longest river in Asia, finally pours into the sea."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Huangpu River cuts Shanghai in two, with old European-style buildings on the west bank and a forest of glittering skyscrapers on the east bank.",
+      "levels": {
+        "starter": "A river splits Shanghai in two! One side has tall towers.",
+        "early": "The Huangpu River cuts Shanghai in two. Old buildings are on one side. Shiny skyscrapers are on the other!",
+        "growing": "The Huangpu River cuts Shanghai in two. Old European-style buildings line the west bank. On the east bank stands a forest of glittering skyscrapers."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Shanghai is so flat that its highest natural hill is only about 300 feet tall, lower than many of the city's buildings.",
+      "levels": {
+        "starter": "Shanghai is very flat! Many buildings are taller than its hills.",
+        "early": "Shanghai is very flat. Its highest natural hill is only about 300 feet tall! Many buildings are taller.",
+        "growing": "Shanghai is so flat that its highest natural hill is only about 300 feet tall. Many of the city's buildings are taller than that!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Shanghai Tower twists like a giant ribbon as it rises more than 2,000 feet into the sky, and it is one of the tallest buildings in the world.",
+      "levels": {
+        "starter": "Shanghai Tower twists like a ribbon! It is very, very tall.",
+        "early": "Shanghai Tower twists like a giant ribbon. It is one of the tallest buildings in the world!",
+        "growing": "Shanghai Tower rises more than 2,000 feet, twisting like a giant ribbon. It is one of the world's tallest buildings."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Oriental Pearl Tower in Shanghai looks like a string of giant pink pearls stacked on a rocket, and it glows in changing colors every night.",
+      "levels": {
+        "starter": "A Shanghai tower looks like pink pearls! It glows at night.",
+        "early": "The Oriental Pearl Tower looks like pearls on a rocket! It glows in changing colors every night.",
+        "growing": "In Shanghai, the Oriental Pearl Tower looks like giant pink pearls stacked on a rocket. Every night, it glows in changing colors."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Bund is a famous riverside walkway in Shanghai lined with grand old stone buildings, and across the water the skyscrapers light up like a science fiction movie.",
+      "levels": {
+        "starter": "The Bund is a river walk. Towers glow across the water!",
+        "early": "The Bund is a famous riverside walk in Shanghai. Across the water, skyscrapers light up like a movie!",
+        "growing": "The Bund is a famous riverside walkway in Shanghai, lined with grand old stone buildings. Across the water, skyscrapers light up like a science fiction movie!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Yu Garden in Shanghai is more than 400 years old, with goldfish ponds, rock caves, dragon-topped walls and a zigzag bridge that turns nine times.",
+      "levels": {
+        "starter": "Yu Garden in Shanghai is very old! Its bridge zigzags nine times.",
+        "early": "Yu Garden in Shanghai is more than 400 years old. It has goldfish ponds and a zigzag bridge!",
+        "growing": "Yu Garden in Shanghai is more than 400 years old. It has goldfish ponds, rock caves, and walls topped with dragons. Its zigzag bridge turns nine times!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Early each morning in Shanghai's parks, groups of grandparents practice slow, graceful tai chi movements while others dance, fly kites or play cards.",
+      "levels": {
+        "starter": "Grandparents in Shanghai do tai chi! Others dance or fly kites.",
+        "early": "Early each morning, grandparents do tai chi in Shanghai's parks. Others dance, fly kites, or play cards!",
+        "growing": "Early each morning in Shanghai's parks, groups of grandparents practice slow, graceful tai chi. Others dance, fly kites, or play cards."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Shanghai's acrobats are world famous, spinning plates, balancing on towers of chairs and leaping through hoops in dazzling shows.",
+      "levels": {
+        "starter": "Shanghai acrobats spin plates! They jump through hoops.",
+        "early": "Shanghai's acrobats are world famous. They spin plates and leap through hoops! They balance on towers of chairs.",
+        "growing": "Shanghai's acrobats are famous all over the world. In dazzling shows, they spin plates, balance on towers of chairs, and leap through hoops!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Old Shanghai neighborhoods have narrow lanes lined with stone-gate houses called shikumen, where laundry hangs from bamboo poles between the brick walls.",
+      "levels": {
+        "starter": "Old lanes in Shanghai are narrow. Laundry hangs on poles!",
+        "early": "Old Shanghai lanes are lined with stone-gate houses. Laundry hangs from bamboo poles between the walls!",
+        "growing": "In old Shanghai neighborhoods, narrow lanes are lined with stone-gate houses called shikumen. Between the brick walls, laundry hangs from bamboo poles."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Shanghai's most famous food is xiaolongbao, little steamed dumplings filled with hot soup and meat, which you must nibble carefully so the soup does not squirt out.",
+      "levels": {
+        "starter": "Shanghai dumplings have hot soup inside! Bite them slowly.",
+        "early": "Shanghai's most famous food is xiaolongbao. These little dumplings are full of hot soup! Take small bites.",
+        "growing": "Shanghai's most famous food is xiaolongbao, little steamed dumplings filled with hot soup and meat. Nibble carefully, or the soup will squirt out!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Shanghai cooks love sweet flavors, and their red-braised pork is simmered in soy sauce and sugar until it is sticky, shiny and melts in your mouth.",
+      "levels": {
+        "starter": "Shanghai cooks love sweet food! Their pork is sticky and shiny.",
+        "early": "Shanghai cooks love sweet flavors. Their red-braised pork is cooked in soy sauce and sugar!",
+        "growing": "Shanghai cooks love sweet flavors. Their red-braised pork simmers in soy sauce and sugar until it is sticky and shiny. It melts in your mouth!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "In autumn, people in Shanghai feast on hairy crabs, small crabs with fuzzy claws that are steamed and dipped in vinegar and ginger.",
+      "levels": {
+        "starter": "In fall, people in Shanghai eat crabs! The crabs have fuzzy claws.",
+        "early": "In autumn, people in Shanghai feast on hairy crabs. These small crabs have fuzzy claws!",
+        "growing": "In autumn, people in Shanghai feast on hairy crabs, small crabs with fuzzy claws. Cooks steam them, and people dip them in vinegar and ginger."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Shanghai follow Buddhist and Taoist traditions, and the Jade Buddha Temple holds a sitting Buddha carved from a single block of white jade.",
+      "levels": {
+        "starter": "Shanghai has a Jade Buddha Temple. Its Buddha is carved from jade!",
+        "early": "Many people in Shanghai follow Buddhist and Taoist ways. One temple has a Buddha carved from white jade!",
+        "growing": "Many people in Shanghai follow Buddhist and Taoist traditions. The Jade Buddha Temple holds a sitting Buddha carved from one block of white jade."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Shanghai started as a small fishing village, but about 180 years ago it opened as a trading port, and traders from around the world built it into a huge city.",
+      "levels": {
+        "starter": "Shanghai was once a small fishing village! Now it is huge.",
+        "early": "Shanghai started as a small fishing village. About 180 years ago, it became a trading port!",
+        "growing": "Shanghai started as a small fishing village. About 180 years ago, it opened as a trading port. Traders from around the world helped build it into a huge city."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In the 1920s and 1930s, Shanghai was so glamorous that people called it the Paris of the East, and the elegant qipao dress became famous there.",
+      "levels": {
+        "starter": "Long ago, Shanghai was very fancy! People said it was like Paris.",
+        "early": "In the 1920s and 1930s, Shanghai was very glamorous. People called it the Paris of the East!",
+        "growing": "During the 1920s and 1930s, Shanghai was full of glamour. People called it the Paris of the East. The elegant qipao dress became famous there too."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Shanghai's magnetic levitation train floats above its track on magnets and zooms to the airport at about 270 miles per hour, faster than any other passenger train.",
+      "levels": {
+        "starter": "A train in Shanghai floats on magnets! It is super fast.",
+        "early": "Shanghai has a train that floats on magnets! It zooms at about 270 miles per hour.",
+        "growing": "Shanghai's magnetic levitation train floats above its track on magnets. It zooms to the airport at about 270 miles per hour. No other passenger train is faster!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Chongming Island, part of Shanghai at the mouth of the Yangtze, is a wetland where thousands of migrating birds stop to rest and eat on their long journeys.",
+      "levels": {
+        "starter": "Birds stop at Chongming Island to rest! They eat there too.",
+        "early": "Chongming Island is a wetland in Shanghai. Thousands of birds stop there to rest and eat!",
+        "growing": "Chongming Island is part of Shanghai, at the mouth of the Yangtze. It is a wetland. On their long journeys, thousands of migrating birds stop there to rest and eat."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The basketball giant Yao Ming, who stands 7 feet 6 inches tall, was born in Shanghai and played for the city's team, the Shanghai Sharks, before going to the NBA.",
+      "levels": {
+        "starter": "Yao Ming was born in Shanghai. He is very, very tall!",
+        "early": "Basketball star Yao Ming was born in Shanghai. He is 7 feet 6 inches tall!",
+        "growing": "Basketball giant Yao Ming, who is 7 feet 6 inches tall, was born in Shanghai. He played for the Shanghai Sharks before going to the NBA."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Shanghai's race car track was designed in the shape of the Chinese character shang, the first part of the city's name, and Formula One cars race on it.",
+      "levels": {
+        "starter": "Shanghai has a race track. Its shape is a Chinese character!",
+        "early": "Shanghai's race track is shaped like the Chinese character shang. That is the first part of the city's name!",
+        "growing": "Shanghai's race track was designed in the shape of the Chinese character shang. That is the first part of the city's name. Formula One cars race on it!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Shanghai Disneyland has the tallest and biggest Disney castle in the world, the Enchanted Storybook Castle, which belongs to all the Disney princesses at once.",
+      "levels": {
+        "starter": "Shanghai has the biggest Disney castle! It is for all the princesses.",
+        "early": "Shanghai Disneyland has the world's biggest Disney castle! It belongs to all the Disney princesses.",
+        "growing": "Shanghai Disneyland has the tallest and biggest Disney castle in the world. The Enchanted Storybook Castle belongs to all the Disney princesses at once!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "For the Lantern Festival at the end of Chinese New Year, Yu Garden in Shanghai fills with giant glowing lanterns shaped like dragons, rabbits and fish.",
+      "levels": {
+        "starter": "Yu Garden glows with big lanterns! Some look like dragons.",
+        "early": "Yu Garden in Shanghai glows for the Lantern Festival. Giant lanterns look like dragons, rabbits, and fish!",
+        "growing": "The Lantern Festival comes at the end of Chinese New Year. Yu Garden in Shanghai fills with giant glowing lanterns for it. They are shaped like dragons, rabbits, and fish!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Shanghai is not China's capital, but it is so big and important that it is run directly by the national government, like a province all of its own.",
+      "levels": {
+        "starter": "Shanghai is not the capital of China. But it is very important!",
+        "early": "Shanghai is not China's capital. But it is big and important! The national government runs it.",
+        "growing": "Shanghai is not China's capital, but it is very big and important. So the national government runs it directly, like a province all of its own."
+      }
+    }
   ]
 }

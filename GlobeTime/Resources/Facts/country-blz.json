@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-north-america",
   "facts": [
-    { "topic": "geography", "text": "Belize is a small country in Central America, about the size of Massachusetts. It has Mexico to the north, Guatemala to the west, and the warm Caribbean Sea along its whole eastern coast." },
-    { "topic": "population", "text": "Only about 400,000 people live in Belize, fewer than in many American cities. It has the smallest population of any country in Central America." },
-    { "topic": "language", "text": "Belize is the only country in Central America where English is the official language. Many people also speak Kriol, Spanish, Maya languages, and Garifuna." },
-    { "topic": "religion", "text": "Most people in Belize are Christians, both Roman Catholic and Protestant. There are also Mennonite farming communities whose families travel by horse and buggy." },
-    { "topic": "landmarks", "text": "The Belize Barrier Reef is the second largest coral reef in the world, after Australia's Great Barrier Reef. It runs for about 190 miles along the coast and is a World Heritage Site." },
-    { "topic": "landmarks", "text": "The Great Blue Hole is a giant round pit in the sea floor, almost 1,000 feet across and about 400 feet deep. From an airplane it looks like a dark blue eye staring up out of the turquoise water." },
-    { "topic": "landmarks", "text": "Caracol was once a huge Maya city hidden in the jungle. Its biggest pyramid, called Sky Palace, is about 140 feet tall and is still the tallest building in all of Belize!" },
-    { "topic": "landmarks", "text": "Xunantunich is a Maya ruin whose name means Stone Woman. To reach it, visitors cross a river on a little ferry that a man pulls across by turning a hand crank." },
-    { "topic": "history", "text": "More than 1,000 years ago, the Maya built great cities with pyramids, plazas, and ball courts across Belize. They studied the stars and drank chocolate made from cacao beans." },
-    { "topic": "history", "text": "Belize used to be called British Honduras. It changed its name to Belize in 1973 and became an independent country on September 21, 1981." },
-    { "topic": "government", "text": "Belmopan, the capital of Belize, is one of the smallest capital cities in the world. It was built inland after a big storm, and some of its buildings are shaped like Maya temples." },
-    { "topic": "animals", "text": "Belize created the world's first jaguar reserve, the Cockscomb Basin Wildlife Sanctuary. Jaguars, pumas, and ocelots prowl its rainforest, mostly at night." },
-    { "topic": "animals", "text": "The keel-billed toucan, with its huge rainbow-colored beak, is the national bird of Belize. The national animal is the Baird's tapir, which locals call the mountain cow." },
-    { "topic": "animals", "text": "Black howler monkeys live in the trees of Belize, where people call them baboons. Their deep roaring howl is so loud it can be heard up to 3 miles away." },
-    { "topic": "animals", "text": "Gentle manatees graze on sea grass in the lagoons of Belize, and in springtime enormous whale sharks, the biggest fish in the world, visit the reef to feed." },
-    { "topic": "food", "text": "The everyday meal of Belize is rice and beans cooked together in coconut milk, served with stewed chicken and a slice of fried plantain." },
-    { "topic": "food", "text": "Belizean children love fry jacks for breakfast. These puffy triangles of fried dough are eaten with honey, jam, beans, or eggs." },
-    { "topic": "food", "text": "Cacao trees grow in southern Belize, and Maya families there still make chocolate by hand, roasting and grinding the beans just as their ancestors did centuries ago." },
-    { "topic": "culture", "text": "The Garifuna people of Belize have their own language, music, and food. On November 19, Garifuna Settlement Day, they arrive by boat at dawn to celebrate the day their ancestors came to Belize." },
-    { "topic": "culture", "text": "People from many backgrounds live together in Belize: Maya, Kriol, Mestizo, Garifuna, Mennonite, East Indian, and Chinese. Many Belizeans speak two or three languages." },
-    { "topic": "music", "text": "Punta is the fast, drum-driven dance music of the Garifuna people. Another Belizean style, brukdown, uses an accordion, a banjo, and even the jawbone of a donkey as a rattle." },
-    { "topic": "geography", "text": "Belize has hundreds of small islands called cayes, a word that sounds just like keys. On Caye Caulker the island motto is Go Slow, and people get around on bicycles and golf carts instead of cars." },
-    { "topic": "geography", "text": "The Maya Mountains rise in the south of Belize. In the Mountain Pine Ridge, a waterfall called Thousand Foot Falls drops about 1,600 feet, the highest waterfall in Central America." },
-    { "topic": "sports", "text": "Every March, teams of paddlers race canoes for four days down the Belize River in the La Ruta Maya race, covering about 170 miles. Soccer and bicycle racing are also popular." },
-    { "topic": "fun", "text": "The flag of Belize is one of the only national flags in the world with people on it. It shows two woodcutters standing beside a mahogany tree, the national tree." }
+    {
+      "topic": "geography",
+      "text": "Belize is a small country in Central America, about the size of Massachusetts. It has Mexico to the north, Guatemala to the west, and the warm Caribbean Sea along its whole eastern coast.",
+      "levels": {
+        "starter": "Belize is a small country. Its east coast has a warm sea!",
+        "early": "Belize is a small country in Central America. The warm Caribbean Sea runs along its east coast!",
+        "growing": "Belize is a small Central American country, about the size of Massachusetts. It has Mexico to the north and Guatemala to the west. The warm Caribbean Sea is on its east coast."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Only about 400,000 people live in Belize, fewer than in many American cities. It has the smallest population of any country in Central America.",
+      "levels": {
+        "starter": "Not many people live in Belize. It has the fewest in Central America!",
+        "early": "Only about 400,000 people live in Belize. No other Central American country has so few!",
+        "growing": "Only about 400,000 people live in Belize, fewer than in many American cities. It has the smallest population of any Central American country."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Belize is the only country in Central America where English is the official language. Many people also speak Kriol, Spanish, Maya languages, and Garifuna.",
+      "levels": {
+        "starter": "English is official in Belize. No other Central American land does that!",
+        "early": "English is the official language of Belize. No other Central American country has that! Many people also speak Kriol and Spanish.",
+        "growing": "In Central America, only Belize has English as its official language. Many people there also speak Kriol, Spanish, Maya languages, and Garifuna."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Belize are Christians, both Roman Catholic and Protestant. There are also Mennonite farming communities whose families travel by horse and buggy.",
+      "levels": {
+        "starter": "Most people in Belize are Christian. Some families ride a horse and buggy!",
+        "early": "Most people in Belize are Christians. Some Mennonite farm families travel by horse and buggy!",
+        "growing": "Most people in Belize are Christians, both Roman Catholic and Protestant. There are also Mennonite farming communities, where families travel by horse and buggy."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Belize Barrier Reef is the second largest coral reef in the world, after Australia's Great Barrier Reef. It runs for about 190 miles along the coast and is a World Heritage Site.",
+      "levels": {
+        "starter": "Belize has a giant coral reef. Only one in the world is bigger!",
+        "early": "The Belize Barrier Reef is a huge coral reef. Only Australia's Great Barrier Reef is bigger!",
+        "growing": "The Belize Barrier Reef runs about 190 miles along the coast. It is the second largest coral reef in the world, after Australia's! It is a World Heritage Site."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Great Blue Hole is a giant round pit in the sea floor, almost 1,000 feet across and about 400 feet deep. From an airplane it looks like a dark blue eye staring up out of the turquoise water.",
+      "levels": {
+        "starter": "The Great Blue Hole is very deep. It looks like a big blue eye!",
+        "early": "The Great Blue Hole is a huge pit underwater. From a plane, it looks like a dark blue eye!",
+        "growing": "The Great Blue Hole is a round pit in the sea floor. It is about 400 feet deep. From an airplane, it looks like a dark blue eye in the water!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Caracol was once a huge Maya city hidden in the jungle. Its biggest pyramid, called Sky Palace, is about 140 feet tall and is still the tallest building in all of Belize!",
+      "levels": {
+        "starter": "Caracol was a big Maya city. Its pyramid is the tallest in Belize!",
+        "early": "Caracol was once a huge Maya city in the jungle. Its Sky Palace is still the tallest building in Belize!",
+        "growing": "Caracol was once a huge Maya city hidden in the jungle. Its biggest pyramid, Sky Palace, is about 140 feet tall. It is still the tallest building in all of Belize!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Xunantunich is a Maya ruin whose name means Stone Woman. To reach it, visitors cross a river on a little ferry that a man pulls across by turning a hand crank.",
+      "levels": {
+        "starter": "Xunantunich means Stone Woman. You ride a ferry to get there!",
+        "early": "Xunantunich is a Maya ruin. Its name means Stone Woman! Visitors cross a river on a little ferry.",
+        "growing": "Xunantunich is a Maya ruin whose name means Stone Woman. To reach it, visitors cross a river on a little ferry. A man pulls it across by turning a hand crank!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "More than 1,000 years ago, the Maya built great cities with pyramids, plazas, and ball courts across Belize. They studied the stars and drank chocolate made from cacao beans.",
+      "levels": {
+        "starter": "The Maya built big cities long ago. They drank chocolate!",
+        "early": "Long ago, the Maya built great cities in Belize. They studied the stars and drank chocolate!",
+        "growing": "More than 1,000 years ago, the Maya built great cities across Belize. They had pyramids, plazas, and ball courts. The Maya studied the stars and drank chocolate made from cacao beans!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Belize used to be called British Honduras. It changed its name to Belize in 1973 and became an independent country on September 21, 1981.",
+      "levels": {
+        "starter": "Belize used to have a different name. It was British Honduras!",
+        "early": "Belize used to be called British Honduras. It became its own country in 1981!",
+        "growing": "Belize was once called British Honduras. It changed its name to Belize in 1973. Then, on September 21, 1981, it became an independent country!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Belmopan, the capital of Belize, is one of the smallest capital cities in the world. It was built inland after a big storm, and some of its buildings are shaped like Maya temples.",
+      "levels": {
+        "starter": "Belmopan is a very small capital. Some buildings look like Maya temples!",
+        "early": "Belmopan, the capital of Belize, is very small. Some buildings are shaped like Maya temples!",
+        "growing": "Belmopan is one of the smallest capital cities in the world. It was built inland after a big storm. Some buildings are shaped like Maya temples!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Belize created the world's first jaguar reserve, the Cockscomb Basin Wildlife Sanctuary. Jaguars, pumas, and ocelots prowl its rainforest, mostly at night.",
+      "levels": {
+        "starter": "Belize made the world's first jaguar park. Jaguars there prowl mostly at night!",
+        "early": "Belize made the world's first jaguar reserve. Jaguars, pumas, and ocelots prowl there, mostly at night!",
+        "growing": "Belize made the first jaguar reserve in the world, the Cockscomb Basin Wildlife Sanctuary. In its rainforest, jaguars, pumas, and ocelots prowl mostly at night."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The keel-billed toucan, with its huge rainbow-colored beak, is the national bird of Belize. The national animal is the Baird's tapir, which locals call the mountain cow.",
+      "levels": {
+        "starter": "The toucan is the bird of Belize. It has a huge rainbow beak!",
+        "early": "The keel-billed toucan is the national bird of Belize. The tapir is called the mountain cow!",
+        "growing": "The keel-billed toucan, with its huge rainbow beak, is the national bird of Belize. The national animal is the Baird's tapir, nicknamed the mountain cow!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Black howler monkeys live in the trees of Belize, where people call them baboons. Their deep roaring howl is so loud it can be heard up to 3 miles away.",
+      "levels": {
+        "starter": "Howler monkeys live in Belize. Their howl is so loud!",
+        "early": "Black howler monkeys live in the trees of Belize. Their howl can be heard up to 3 miles away!",
+        "growing": "Black howler monkeys live in the trees of Belize, where people call them baboons. Their deep, roaring howl can be heard up to 3 miles away!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Gentle manatees graze on sea grass in the lagoons of Belize, and in springtime enormous whale sharks, the biggest fish in the world, visit the reef to feed.",
+      "levels": {
+        "starter": "Manatees munch sea grass in Belize. The biggest fish of all visit too!",
+        "early": "Gentle manatees eat sea grass in Belize. In spring, whale sharks come to feed. They are the biggest fish!",
+        "growing": "Gentle manatees graze on sea grass in the lagoons of Belize. In spring, whale sharks visit the reef to feed. They are the biggest fish in the world!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The everyday meal of Belize is rice and beans cooked together in coconut milk, served with stewed chicken and a slice of fried plantain.",
+      "levels": {
+        "starter": "In Belize, people eat rice and beans! It is cooked in coconut milk.",
+        "early": "The everyday meal in Belize is rice and beans. They are cooked in coconut milk! Stewed chicken goes on the side.",
+        "growing": "The everyday meal of Belize is rice and beans cooked together in coconut milk. It is served with stewed chicken and a slice of fried plantain."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Belizean children love fry jacks for breakfast. These puffy triangles of fried dough are eaten with honey, jam, beans, or eggs.",
+      "levels": {
+        "starter": "Kids in Belize eat fry jacks! They are puffy fried dough.",
+        "early": "Kids in Belize love fry jacks for breakfast. They are puffy triangles of fried dough. Kids eat them with honey or jam!",
+        "growing": "Fry jacks are a favorite breakfast for kids in Belize. They are puffy triangles of fried dough, eaten with honey, jam, beans, or eggs!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Cacao trees grow in southern Belize, and Maya families there still make chocolate by hand, roasting and grinding the beans just as their ancestors did centuries ago.",
+      "levels": {
+        "starter": "Cacao trees grow in Belize. Some Maya make chocolate by hand!",
+        "early": "Cacao trees grow in southern Belize. Maya families there still make chocolate by hand!",
+        "growing": "Cacao trees grow in southern Belize. Maya families there still make chocolate by hand. They roast and grind the beans, just like their ancestors did centuries ago!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Garifuna people of Belize have their own language, music, and food. On November 19, Garifuna Settlement Day, they arrive by boat at dawn to celebrate the day their ancestors came to Belize.",
+      "levels": {
+        "starter": "The Garifuna have their own music. On their day, they arrive by boat!",
+        "early": "The Garifuna people have their own language, music, and food. On Garifuna Settlement Day, they arrive by boat at dawn!",
+        "growing": "The Garifuna people of Belize have their own language, music, and food. Each November 19, they arrive by boat at dawn. It celebrates the day their ancestors came to Belize!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "People from many backgrounds live together in Belize: Maya, Kriol, Mestizo, Garifuna, Mennonite, East Indian, and Chinese. Many Belizeans speak two or three languages.",
+      "levels": {
+        "starter": "All kinds of people live in Belize! Many speak two or three languages.",
+        "early": "People from many backgrounds live together in Belize. Many Belizeans speak two or three languages!",
+        "growing": "Belize is home to Maya, Kriol, Mestizo, Garifuna, Mennonite, East Indian, and Chinese people. They all live together. Many Belizeans speak two or three languages!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Punta is the fast, drum-driven dance music of the Garifuna people. Another Belizean style, brukdown, uses an accordion, a banjo, and even the jawbone of a donkey as a rattle.",
+      "levels": {
+        "starter": "Punta is fast drum music. Brukdown music uses a donkey jawbone!",
+        "early": "Punta is fast Garifuna dance music with drums. Brukdown uses an accordion, a banjo, and a donkey jawbone!",
+        "growing": "Punta is the fast, drum-driven dance music of the Garifuna people. Another style, brukdown, uses an accordion, a banjo, and a donkey's jawbone as a rattle!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Belize has hundreds of small islands called cayes, a word that sounds just like keys. On Caye Caulker the island motto is Go Slow, and people get around on bicycles and golf carts instead of cars.",
+      "levels": {
+        "starter": "Belize has tiny islands. Caye Caulker's motto is Go Slow!",
+        "early": "Belize has hundreds of small islands called cayes. On Caye Caulker, people ride bikes instead of cars!",
+        "growing": "Belize has hundreds of small islands called cayes, which sounds like keys. On Caye Caulker, the motto is Go Slow. People get around on bikes and golf carts, not cars!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Maya Mountains rise in the south of Belize. In the Mountain Pine Ridge, a waterfall called Thousand Foot Falls drops about 1,600 feet, the highest waterfall in Central America.",
+      "levels": {
+        "starter": "Belize has a very tall waterfall! It is the highest in Central America.",
+        "early": "Thousand Foot Falls is in the south of Belize. It is the highest waterfall in Central America!",
+        "growing": "In the Mountain Pine Ridge of Belize, Thousand Foot Falls drops about 1,600 feet. It is the highest waterfall in Central America!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Every March, teams of paddlers race canoes for four days down the Belize River in the La Ruta Maya race, covering about 170 miles. Soccer and bicycle racing are also popular.",
+      "levels": {
+        "starter": "Teams race canoes on the Belize River! It takes four days.",
+        "early": "Every March, teams race canoes down the Belize River. The race lasts four days and covers about 170 miles!",
+        "growing": "Every March, paddlers race canoes for four days down the Belize River. The La Ruta Maya race covers about 170 miles! Soccer and bicycle racing are also popular."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The flag of Belize is one of the only national flags in the world with people on it. It shows two woodcutters standing beside a mahogany tree, the national tree.",
+      "levels": {
+        "starter": "Few flags show people. Belize's flag does! Two woodcutters stand by a tree.",
+        "early": "Very few flags have people on them. The Belize flag does! It shows two woodcutters by a mahogany tree.",
+        "growing": "Belize has one of the only national flags in the world with people on it. It shows two woodcutters beside a mahogany tree, the national tree."
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-prt",
   "facts": [
-    { "topic": "geography", "text": "Lisbon is built on seven steep hills beside the Tagus River, close to where the river flows into the Atlantic Ocean. It is the westernmost capital city on the mainland of Europe." },
-    { "topic": "geography", "text": "The Tagus River grows so wide at Lisbon that locals call that part the Sea of Straw, because the water glows golden in the sunset like a field of straw." },
-    { "topic": "population", "text": "About 550,000 people live in the city of Lisbon, and close to 3 million live in the whole area around it, making it by far the biggest city in Portugal." },
-    { "topic": "history", "text": "Lisbon is one of the oldest cities in Europe. People have lived here for about 3,000 years, since long before the ancient Romans arrived and built roads and baths." },
-    { "topic": "history", "text": "In 1497, the explorer Vasco da Gama sailed from Lisbon and found a sea route all the way around Africa to India. His ships left from the riverside district of Belem." },
-    { "topic": "history", "text": "A huge earthquake in 1755 knocked down much of Lisbon. The city was rebuilt with wide, straight streets and some of the first buildings ever designed to stand up to earthquakes." },
-    { "topic": "landmarks", "text": "The Belem Tower is a small stone castle that stands right in the river. It was built in the 1500s to guard the harbor, and it looks like something from a fairy tale." },
-    { "topic": "landmarks", "text": "Saint George's Castle sits on the highest hill in Lisbon. From its old stone walls you can see the whole city, and peacocks strut through its gardens!" },
-    { "topic": "landmarks", "text": "The Vasco da Gama Bridge stretches more than 10 miles across the Tagus River, making it one of the longest bridges in all of Europe." },
-    { "topic": "landmarks", "text": "Lisbon's red 25th of April Bridge looks almost exactly like the Golden Gate Bridge in San Francisco. When cars drive over its metal roadway, the whole bridge hums!" },
-    { "topic": "landmarks", "text": "The Lisbon Oceanarium is one of the largest aquariums in Europe. Its giant central tank holds more than a million gallons of seawater, with sharks, rays, and sunfish gliding past." },
-    { "topic": "culture", "text": "Little yellow trams have rattled up and down Lisbon's narrow, hilly streets for more than 100 years. Riding tram number 28 is one of the most popular things to do in the city." },
-    { "topic": "culture", "text": "Many buildings in Lisbon are covered in painted ceramic tiles called azulejos, often blue and white, showing flowers, ships, and scenes from history." },
-    { "topic": "culture", "text": "Lisbon's sidewalks are works of art. They are made of tiny black and white stones laid by hand in patterns of waves, stars, and ships." },
-    { "topic": "music", "text": "Fado is Lisbon's special kind of music. A singer pours out feelings of love and longing while a round Portuguese guitar plays along in tiny restaurants in old neighborhoods." },
-    { "topic": "food", "text": "The pastel de nata is a little custard tart with a crunchy pastry shell and a creamy filling. One bakery in Lisbon has been making them from a secret recipe since 1837." },
-    { "topic": "food", "text": "People in Lisbon love bacalhau, which is salted codfish. There are said to be more than 365 ways to cook it, one for every day of the year!" },
-    { "topic": "food", "text": "In June, the smell of grilled sardines fills the streets of Lisbon, as neighbors cook the little silver fish outdoors and eat them on slices of bread." },
-    { "topic": "language", "text": "People in Lisbon speak Portuguese. Natives of the city are nicknamed alfacinhas, which means little lettuces, a funny name that goes back hundreds of years." },
-    { "topic": "religion", "text": "Most people in Lisbon are Roman Catholic. The city's cathedral is more than 800 years old, and Saint Anthony, one of the most beloved saints in the world, was born in Lisbon." },
-    { "topic": "holidays", "text": "Every June, Lisbon throws a huge street party for Saint Anthony. Paper streamers hang across the streets, neighborhoods parade in costumes, and people give each other small basil plants." },
-    { "topic": "sports", "text": "Lisbon has two famous soccer teams, Benfica and Sporting. Before Benfica's home games, a trained eagle flies in circles over the stadium and lands on the team's badge." },
-    { "topic": "animals", "text": "The symbol of Lisbon is a ship with two ravens. An old legend says two ravens kept watch over the boat that brought Saint Vincent to the city long, long ago." },
-    { "topic": "fun", "text": "Lisbon is so hilly that it has elevators and little cable railways just to help people climb the streets. The iron Santa Justa Elevator has carried riders up seven stories since 1902." },
-    { "topic": "government", "text": "Lisbon is the capital of Portugal. The president works in a pink palace in Belem, and the country's lawmakers meet in a grand white building with a long staircase." }
+    {
+      "topic": "geography",
+      "text": "Lisbon is built on seven steep hills beside the Tagus River, close to where the river flows into the Atlantic Ocean. It is the westernmost capital city on the mainland of Europe.",
+      "levels": {
+        "starter": "Lisbon is on seven steep hills. It is by a big river!",
+        "early": "Lisbon sits on seven steep hills by the Tagus River. It is the capital farthest west in mainland Europe!",
+        "growing": "Lisbon is built on seven steep hills beside the Tagus River. The river flows into the Atlantic Ocean close by. It is the westernmost capital on mainland Europe!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Tagus River grows so wide at Lisbon that locals call that part the Sea of Straw, because the water glows golden in the sunset like a field of straw.",
+      "levels": {
+        "starter": "Lisbon's river is very wide. People call it the Sea of Straw!",
+        "early": "The Tagus River is very wide at Lisbon. People call it the Sea of Straw. It glows gold at sunset!",
+        "growing": "The Tagus River grows very wide at Lisbon. Locals call that part the Sea of Straw. At sunset, the water glows golden like a field of straw!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 550,000 people live in the city of Lisbon, and close to 3 million live in the whole area around it, making it by far the biggest city in Portugal.",
+      "levels": {
+        "starter": "Lisbon is the biggest city in Portugal! Lots of people live there.",
+        "early": "About 550,000 people live in Lisbon. Close to 3 million live in the whole area! It is by far Portugal's biggest city.",
+        "growing": "About 550,000 people live in the city of Lisbon. Close to 3 million live in the whole area around it. That makes it Portugal's biggest city by far!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Lisbon is one of the oldest cities in Europe. People have lived here for about 3,000 years, since long before the ancient Romans arrived and built roads and baths.",
+      "levels": {
+        "starter": "Lisbon is very old! People lived there before the Romans.",
+        "early": "Lisbon is one of Europe's oldest cities. People have lived there for about 3,000 years!",
+        "growing": "Lisbon is one of the oldest cities in Europe. People have lived there for about 3,000 years. That is long before the ancient Romans arrived and built roads and baths!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1497, the explorer Vasco da Gama sailed from Lisbon and found a sea route all the way around Africa to India. His ships left from the riverside district of Belem.",
+      "levels": {
+        "starter": "Vasco da Gama sailed from Lisbon. He went all the way to India!",
+        "early": "In 1497, Vasco da Gama sailed from Lisbon. He found a sea route around Africa to India!",
+        "growing": "In 1497, the explorer Vasco da Gama sailed from Lisbon's riverside district of Belem. He found a sea route all the way around Africa to India!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "A huge earthquake in 1755 knocked down much of Lisbon. The city was rebuilt with wide, straight streets and some of the first buildings ever designed to stand up to earthquakes.",
+      "levels": {
+        "starter": "Long ago, a big earthquake hit Lisbon. It was built back strong!",
+        "early": "In 1755, a huge earthquake knocked down much of Lisbon. The city was rebuilt with wide, straight streets!",
+        "growing": "A huge earthquake in 1755 knocked down much of Lisbon. The city was rebuilt with wide, straight streets. It got some of the first buildings ever designed to stand up to earthquakes!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Belem Tower is a small stone castle that stands right in the river. It was built in the 1500s to guard the harbor, and it looks like something from a fairy tale.",
+      "levels": {
+        "starter": "Belem Tower is a small castle. It stands in the river!",
+        "early": "The Belem Tower is a stone castle in the river. It looks like a fairy tale!",
+        "growing": "The Belem Tower is a small stone castle right in the river. It was built in the 1500s to guard the harbor. It looks like something from a fairy tale!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Saint George's Castle sits on the highest hill in Lisbon. From its old stone walls you can see the whole city, and peacocks strut through its gardens!",
+      "levels": {
+        "starter": "A castle sits on Lisbon's top hill. Peacocks walk in its gardens!",
+        "early": "Saint George's Castle is on Lisbon's highest hill. You can see the whole city! Peacocks strut in its gardens.",
+        "growing": "Saint George's Castle sits on the highest hill in Lisbon. From its old stone walls, you can see the whole city. Peacocks even strut through its gardens!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Vasco da Gama Bridge stretches more than 10 miles across the Tagus River, making it one of the longest bridges in all of Europe.",
+      "levels": {
+        "starter": "Lisbon has a very long bridge! It goes over a river.",
+        "early": "The Vasco da Gama Bridge stretches over 10 miles! It is one of Europe's longest bridges.",
+        "growing": "The Vasco da Gama Bridge stretches more than 10 miles across the Tagus River. It is one of the longest bridges in all of Europe!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Lisbon's red 25th of April Bridge looks almost exactly like the Golden Gate Bridge in San Francisco. When cars drive over its metal roadway, the whole bridge hums!",
+      "levels": {
+        "starter": "Lisbon has a big red bridge. It hums when cars go over!",
+        "early": "Lisbon's red bridge looks a lot like the Golden Gate! When cars drive over it, the whole bridge hums!",
+        "growing": "Lisbon's red 25th of April Bridge looks almost exactly like San Francisco's Golden Gate Bridge. When cars drive over its metal roadway, the whole bridge hums!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Lisbon Oceanarium is one of the largest aquariums in Europe. Its giant central tank holds more than a million gallons of seawater, with sharks, rays, and sunfish gliding past.",
+      "levels": {
+        "starter": "Lisbon has a huge fish tank! Sharks swim in it.",
+        "early": "The Lisbon Oceanarium is one of Europe's largest aquariums. Sharks and rays glide past in its giant tank!",
+        "growing": "The Lisbon Oceanarium is one of the largest aquariums in Europe. Its giant central tank holds over a million gallons of seawater. Sharks, rays, and sunfish glide past!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Little yellow trams have rattled up and down Lisbon's narrow, hilly streets for more than 100 years. Riding tram number 28 is one of the most popular things to do in the city.",
+      "levels": {
+        "starter": "Little yellow trams go up Lisbon's hills. They have run for a long time!",
+        "early": "For over 100 years, yellow trams have climbed Lisbon's hills. Riding tram 28 is very popular!",
+        "growing": "Little yellow trams have rattled through Lisbon's narrow, hilly streets for over 100 years. Riding tram number 28 is one of the most popular things to do there!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Many buildings in Lisbon are covered in painted ceramic tiles called azulejos, often blue and white, showing flowers, ships, and scenes from history.",
+      "levels": {
+        "starter": "Lisbon has lots of painted tiles! Many are blue and white.",
+        "early": "Many buildings in Lisbon are covered in painted tiles. They are often blue and white!",
+        "growing": "Many buildings in Lisbon are covered in painted tiles called azulejos. They are often blue and white, showing flowers, ships, and scenes from history."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Lisbon's sidewalks are works of art. They are made of tiny black and white stones laid by hand in patterns of waves, stars, and ships.",
+      "levels": {
+        "starter": "Lisbon's sidewalks are art! They have black and white stones.",
+        "early": "Lisbon's sidewalks are made of tiny black and white stones. They form patterns like waves, stars, and ships!",
+        "growing": "Lisbon's sidewalks are works of art! They are made of tiny black and white stones laid by hand. The stones make patterns of waves, stars, and ships!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Fado is Lisbon's special kind of music. A singer pours out feelings of love and longing while a round Portuguese guitar plays along in tiny restaurants in old neighborhoods.",
+      "levels": {
+        "starter": "Fado is Lisbon's special music. A singer sings about love!",
+        "early": "Fado is Lisbon's special kind of music. A singer sings of love and longing. A round guitar plays along!",
+        "growing": "Fado is Lisbon's special kind of music. A singer pours out feelings of love and longing. A round Portuguese guitar plays along in tiny restaurants in old neighborhoods."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The pastel de nata is a little custard tart with a crunchy pastry shell and a creamy filling. One bakery in Lisbon has been making them from a secret recipe since 1837.",
+      "levels": {
+        "starter": "Lisbon has little custard tarts! They are crunchy and creamy.",
+        "early": "The pastel de nata is a little custard tart. One bakery in Lisbon makes them from a secret recipe!",
+        "growing": "A pastel de nata is a little custard tart. It has a crunchy pastry shell and a creamy filling. One Lisbon bakery has made them from a secret recipe since 1837!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "People in Lisbon love bacalhau, which is salted codfish. There are said to be more than 365 ways to cook it, one for every day of the year!",
+      "levels": {
+        "starter": "People in Lisbon love bacalhau! They cook it in so many ways.",
+        "early": "People in Lisbon love bacalhau, or salted codfish. Some say there are over 365 ways to cook it!",
+        "growing": "People in Lisbon love bacalhau, which is salted codfish. There are said to be more than 365 ways to cook it. That is one for every day of the year!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "In June, the smell of grilled sardines fills the streets of Lisbon, as neighbors cook the little silver fish outdoors and eat them on slices of bread.",
+      "levels": {
+        "starter": "In June, Lisbon smells like grilled fish! People eat it on bread.",
+        "early": "In June, the smell of grilled sardines fills Lisbon. Neighbors cook them outside and eat them on bread!",
+        "growing": "In June, Lisbon's streets fill with the smell of grilled sardines. Neighbors cook the little silver fish outside and eat them on slices of bread!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Lisbon speak Portuguese. Natives of the city are nicknamed alfacinhas, which means little lettuces, a funny name that goes back hundreds of years.",
+      "levels": {
+        "starter": "People from Lisbon have a funny name. It means little lettuces!",
+        "early": "People in Lisbon speak Portuguese. People born there are called alfacinhas. That means little lettuces!",
+        "growing": "People in Lisbon speak Portuguese. Those born in the city are nicknamed alfacinhas, which means little lettuces. This funny name goes back hundreds of years!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Lisbon are Roman Catholic. The city's cathedral is more than 800 years old, and Saint Anthony, one of the most beloved saints in the world, was born in Lisbon.",
+      "levels": {
+        "starter": "Lisbon has a very old church! Saint Anthony was born there.",
+        "early": "Most people in Lisbon are Roman Catholic. The city's cathedral is over 800 years old! Saint Anthony was born in Lisbon.",
+        "growing": "Most people in Lisbon are Roman Catholic. The city's cathedral is more than 800 years old! Saint Anthony, one of the world's most beloved saints, was born there."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every June, Lisbon throws a huge street party for Saint Anthony. Paper streamers hang across the streets, neighborhoods parade in costumes, and people give each other small basil plants.",
+      "levels": {
+        "starter": "In June, Lisbon has a huge party! People give little basil plants.",
+        "early": "Each June, Lisbon throws a big party for Saint Anthony. People give each other little basil plants!",
+        "growing": "Every June, Lisbon throws a huge street party for Saint Anthony. Paper streamers hang over the streets, and neighborhoods parade in costumes. People give each other small basil plants!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Lisbon has two famous soccer teams, Benfica and Sporting. Before Benfica's home games, a trained eagle flies in circles over the stadium and lands on the team's badge.",
+      "levels": {
+        "starter": "Lisbon has two big soccer teams! An eagle flies at one team's games.",
+        "early": "Lisbon has two famous soccer teams, Benfica and Sporting. Before Benfica home games, an eagle circles the stadium!",
+        "growing": "Lisbon has two famous soccer teams, Benfica and Sporting. Before Benfica's home games, a trained eagle circles over the stadium. Then it lands on the team's badge!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The symbol of Lisbon is a ship with two ravens. An old legend says two ravens kept watch over the boat that brought Saint Vincent to the city long, long ago.",
+      "levels": {
+        "starter": "Lisbon's symbol shows a ship. Two ravens are on it!",
+        "early": "The symbol of Lisbon is a ship with two ravens. A legend says two ravens guarded a saint's boat!",
+        "growing": "The symbol of Lisbon is a ship with two ravens. An old legend says two ravens kept watch over a boat long, long ago. It brought Saint Vincent to the city!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Lisbon is so hilly that it has elevators and little cable railways just to help people climb the streets. The iron Santa Justa Elevator has carried riders up seven stories since 1902.",
+      "levels": {
+        "starter": "Lisbon is so hilly! It has elevators to help you up.",
+        "early": "Lisbon is so hilly! It has elevators to help people up the streets. One is the iron Santa Justa Elevator.",
+        "growing": "Lisbon is very hilly. It even has elevators and little cable railways to help people climb the streets! The iron Santa Justa Elevator has carried riders up seven stories since 1902."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Lisbon is the capital of Portugal. The president works in a pink palace in Belem, and the country's lawmakers meet in a grand white building with a long staircase.",
+      "levels": {
+        "starter": "Lisbon is the capital of Portugal! The president works in a pink palace.",
+        "early": "Lisbon is the capital of Portugal. The president works in a pink palace in Belem!",
+        "growing": "Lisbon is the capital of Portugal. The president works in a pink palace in Belem. Lawmakers meet in a grand white building with a long staircase!"
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-mys",
   "facts": [
-    { "topic": "government", "text": "Putrajaya is where Malaysia's government does its work. The prime minister's office and most ministries moved here from Kuala Lumpur, which is still the official capital." },
-    { "topic": "history", "text": "Putrajaya is a brand-new city. In the 1990s, this land was covered with palm oil and rubber tree farms, and then planners drew up a whole city and built it from scratch." },
-    { "topic": "language", "text": "Putrajaya is named after Tunku Abdul Rahman Putra, Malaysia's first prime minister. The word jaya means success in Malay, so the name means Putra's success." },
-    { "topic": "language", "text": "People in Putrajaya speak Malay, and most also speak English. Good morning is selamat pagi, and thank you is terima kasih." },
-    { "topic": "population", "text": "About 100,000 people live in Putrajaya. Many more drive in every morning to work in the government buildings and drive home at night, so the city is busiest by day." },
-    { "topic": "geography", "text": "Putrajaya is about 15 miles south of Kuala Lumpur and close to Malaysia's main airport. It sits near the equator, so it is warm and humid all year long." },
-    { "topic": "geography", "text": "A big man-made lake winds through the middle of Putrajaya. It covers about 1,600 acres, and the city's most famous buildings are lined up along its shores." },
-    { "topic": "geography", "text": "Putrajaya was planned as a garden city. Almost 40 percent of its land is parks, lawns, gardens, and wetlands, so there is green space everywhere you look." },
-    { "topic": "landmarks", "text": "The Putra Mosque is pink! It is built from rose-colored granite with a pink dome, and it sits right at the edge of the lake, where it glows at sunset." },
-    { "topic": "landmarks", "text": "Putrajaya has a mosque made mostly of steel. People call it the Iron Mosque, and its silvery walls and glass let in light and breezes." },
-    { "topic": "landmarks", "text": "The prime minister's office building in Putrajaya has shiny green domes. It stands on a hill above a huge plaza shaped like a star." },
-    { "topic": "landmarks", "text": "Putrajaya is famous for its bridges. One looks like a sailing ship with tall white masts, and another was designed to look like an ancient bridge in Iran." },
-    { "topic": "landmarks", "text": "The Millennium Monument in Putrajaya is a tall tower shaped like a hibiscus bud, Malaysia's national flower. Its walls tell the story of the country." },
-    { "topic": "religion", "text": "Islam is the official religion of Malaysia, and Putrajaya's beautiful mosques welcome visitors. People of other faiths live here too, including Buddhists, Hindus, and Christians." },
-    { "topic": "culture", "text": "Malaysia is a mix of Malay, Chinese, and Indian cultures, and people in Putrajaya celebrate all three. Festivals from each culture fill the calendar with colors and treats." },
-    { "topic": "culture", "text": "Malaysians love batik, cloth painted with wax and dyes in flower and leaf patterns. Government workers in Putrajaya often wear colorful batik shirts to the office." },
-    { "topic": "food", "text": "A favorite breakfast in Putrajaya is nasi lemak, rice cooked in coconut milk with spicy sauce, crunchy anchovies, peanuts, cucumber, and a boiled egg." },
-    { "topic": "food", "text": "Street stalls here sell satay, little skewers of grilled chicken dipped in peanut sauce, and roti canai, a flaky flatbread torn and dipped in curry." },
-    { "topic": "food", "text": "Malaysians drink teh tarik, which means pulled tea. The tea maker pours it back and forth between two cups from high up to make it frothy, like a little show." },
-    { "topic": "animals", "text": "Putrajaya built Malaysia's first man-made wetland. Herons, egrets, and kingfishers hunt among its reeds, and otters sometimes splash in its ponds." },
-    { "topic": "animals", "text": "Big water monitor lizards, some longer than a grown-up is tall, swim in Putrajaya's lake and sun themselves on the banks." },
-    { "topic": "sports", "text": "Putrajaya's lake is a giant playground for water sports. Rowers, kayakers, and dragon boat teams race across it, and the lakeside paths are full of cyclists." },
-    { "topic": "fun", "text": "Every year, colorful hot air balloons float over Putrajaya during a balloon festival. Kids lie on the grass and watch balloons shaped like animals drift above the mosques." },
-    { "topic": "holidays", "text": "On Malaysia's Independence Day at the end of August, Putrajaya often hosts the big national parade, with marching bands, flags, and planes flying overhead." },
-    { "topic": "science", "text": "Right next to Putrajaya is a twin city called Cyberjaya, built for computer companies. Together they were planned as smart cities with high-speed wiring under every street." }
+    {
+      "topic": "government",
+      "text": "Putrajaya is where Malaysia's government does its work. The prime minister's office and most ministries moved here from Kuala Lumpur, which is still the official capital.",
+      "levels": {
+        "starter": "Malaysia's leaders work in Putrajaya! Kuala Lumpur is still the official capital.",
+        "early": "Putrajaya is where Malaysia's government does its work. The prime minister's office moved here! Kuala Lumpur is still the official capital.",
+        "growing": "Putrajaya is where Malaysia's government does its work. The prime minister's office and most ministries moved here from Kuala Lumpur. Kuala Lumpur is still the official capital, though."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Putrajaya is a brand-new city. In the 1990s, this land was covered with palm oil and rubber tree farms, and then planners drew up a whole city and built it from scratch.",
+      "levels": {
+        "starter": "Putrajaya is a brand-new city! It was once farm land.",
+        "early": "Putrajaya is a brand-new city. In the 1990s, the land was covered with farms. Then planners built a whole new city!",
+        "growing": "Putrajaya is a brand-new city. In the 1990s, this land was covered with palm oil and rubber tree farms. Then planners drew up a whole city and built it from scratch."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Putrajaya is named after Tunku Abdul Rahman Putra, Malaysia's first prime minister. The word jaya means success in Malay, so the name means Putra's success.",
+      "levels": {
+        "starter": "Putrajaya is named after a leader. Its name means Putra's success!",
+        "early": "Putrajaya is named after Malaysia's first prime minister. Jaya means success in Malay. So the name means Putra's success!",
+        "growing": "Putrajaya is named after Tunku Abdul Rahman Putra, Malaysia's first prime minister. In Malay, the word jaya means success. So the name means Putra's success!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Putrajaya speak Malay, and most also speak English. Good morning is selamat pagi, and thank you is terima kasih.",
+      "levels": {
+        "starter": "People in Putrajaya speak Malay. Most speak English too!",
+        "early": "People in Putrajaya speak Malay, and most speak English. Thank you is terima kasih!",
+        "growing": "Most people in Putrajaya speak both Malay and English. In Malay, good morning is selamat pagi, and thank you is terima kasih."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 100,000 people live in Putrajaya. Many more drive in every morning to work in the government buildings and drive home at night, so the city is busiest by day.",
+      "levels": {
+        "starter": "Many people drive to Putrajaya to work. It is busy by day!",
+        "early": "About 100,000 people live in Putrajaya. Many more drive in each morning to work. So the city is busiest by day!",
+        "growing": "About 100,000 people live in Putrajaya. Many more drive in every morning to work in government buildings. They drive home at night, so the city is busiest by day."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Putrajaya is about 15 miles south of Kuala Lumpur and close to Malaysia's main airport. It sits near the equator, so it is warm and humid all year long.",
+      "levels": {
+        "starter": "Putrajaya is near the equator. It is warm all year!",
+        "early": "Putrajaya is about 15 miles south of Kuala Lumpur. It is near the equator. It is warm and humid all year!",
+        "growing": "Putrajaya is about 15 miles south of Kuala Lumpur, close to Malaysia's main airport. Because it sits near the equator, the city stays warm and humid all year."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "A big man-made lake winds through the middle of Putrajaya. It covers about 1,600 acres, and the city's most famous buildings are lined up along its shores.",
+      "levels": {
+        "starter": "People made a big lake in Putrajaya! It winds through the city.",
+        "early": "A big man-made lake winds through Putrajaya. The city's most famous buildings line its shores!",
+        "growing": "A big man-made lake winds through the middle of Putrajaya. It covers about 1,600 acres, and the city's most famous buildings line its shores."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Putrajaya was planned as a garden city. Almost 40 percent of its land is parks, lawns, gardens, and wetlands, so there is green space everywhere you look.",
+      "levels": {
+        "starter": "Putrajaya is a garden city! Green parks are everywhere.",
+        "early": "Putrajaya was planned as a garden city. Almost 40 percent of its land is green space!",
+        "growing": "Putrajaya was planned as a garden city. Almost 40 percent of its land is parks, lawns, gardens, and wetlands. There is green space everywhere you look!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Putra Mosque is pink! It is built from rose-colored granite with a pink dome, and it sits right at the edge of the lake, where it glows at sunset.",
+      "levels": {
+        "starter": "The Putra Mosque is pink! It glows at sunset.",
+        "early": "The Putra Mosque is pink! It is made of rose-colored stone. It sits by the lake and glows at sunset.",
+        "growing": "The Putra Mosque is pink! It is built from rose-colored granite and has a pink dome. Standing at the edge of the lake, it glows at sunset."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Putrajaya has a mosque made mostly of steel. People call it the Iron Mosque, and its silvery walls and glass let in light and breezes.",
+      "levels": {
+        "starter": "Putrajaya has the Iron Mosque! It is made mostly of steel.",
+        "early": "Putrajaya has a mosque made mostly of steel. People call it the Iron Mosque! Its walls let in light and breezes.",
+        "growing": "Putrajaya has a mosque made mostly of steel. People call it the Iron Mosque. Light and breezes come in through its silvery walls and glass."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The prime minister's office building in Putrajaya has shiny green domes. It stands on a hill above a huge plaza shaped like a star.",
+      "levels": {
+        "starter": "The prime minister's office has green domes! It sits on a hill.",
+        "early": "The prime minister's office in Putrajaya has shiny green domes. It stands on a hill above a star-shaped plaza!",
+        "growing": "In Putrajaya, the prime minister's office building has shiny green domes. The building stands on a hill. Below it is a huge plaza shaped like a star!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Putrajaya is famous for its bridges. One looks like a sailing ship with tall white masts, and another was designed to look like an ancient bridge in Iran.",
+      "levels": {
+        "starter": "Putrajaya has fun bridges! One looks like a ship.",
+        "early": "Putrajaya is famous for its bridges. One looks like a sailing ship! Another looks like an old bridge in Iran.",
+        "growing": "Putrajaya's bridges are famous. One of them looks like a sailing ship with tall white masts. Another copies the look of an ancient bridge in Iran."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Millennium Monument in Putrajaya is a tall tower shaped like a hibiscus bud, Malaysia's national flower. Its walls tell the story of the country.",
+      "levels": {
+        "starter": "The Millennium Monument is tall. It looks like a flower bud!",
+        "early": "The Millennium Monument is a tall tower in Putrajaya. It is shaped like a hibiscus bud, Malaysia's national flower!",
+        "growing": "The Millennium Monument in Putrajaya is a tall tower shaped like a hibiscus bud. The hibiscus is Malaysia's national flower. The tower's walls tell the story of the country."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Islam is the official religion of Malaysia, and Putrajaya's beautiful mosques welcome visitors. People of other faiths live here too, including Buddhists, Hindus, and Christians.",
+      "levels": {
+        "starter": "Putrajaya has beautiful mosques! People of other faiths live here too.",
+        "early": "Islam is the official religion of Malaysia. Putrajaya's mosques welcome visitors! Buddhists, Hindus, and Christians live here too.",
+        "growing": "Malaysia's official religion is Islam. Putrajaya has beautiful mosques that welcome visitors. Buddhists, Hindus, and Christians live here too."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Malaysia is a mix of Malay, Chinese, and Indian cultures, and people in Putrajaya celebrate all three. Festivals from each culture fill the calendar with colors and treats.",
+      "levels": {
+        "starter": "Three cultures mix in Putrajaya! People enjoy all three.",
+        "early": "Malaysia mixes Malay, Chinese, and Indian cultures. People in Putrajaya celebrate all three! Each brings festivals and treats.",
+        "growing": "Malaysia is a mix of Malay, Chinese, and Indian cultures, and Putrajaya celebrates all three. Festivals from each culture fill the year with colors and treats."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Malaysians love batik, cloth painted with wax and dyes in flower and leaf patterns. Government workers in Putrajaya often wear colorful batik shirts to the office.",
+      "levels": {
+        "starter": "Batik is cloth with flower patterns! Many workers in Putrajaya wear it.",
+        "early": "Malaysians love batik, cloth painted with wax and dye. Government workers in Putrajaya often wear batik shirts!",
+        "growing": "Malaysians love batik. This cloth is painted with wax and dyes in flower and leaf patterns. In Putrajaya, government workers often wear colorful batik shirts to the office."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite breakfast in Putrajaya is nasi lemak, rice cooked in coconut milk with spicy sauce, crunchy anchovies, peanuts, cucumber, and a boiled egg.",
+      "levels": {
+        "starter": "Nasi lemak is a Putrajaya breakfast. It is rice cooked in coconut milk!",
+        "early": "A favorite breakfast in Putrajaya is nasi lemak. It is rice cooked in coconut milk. It has spicy sauce and an egg!",
+        "growing": "A favorite breakfast in Putrajaya is nasi lemak, rice cooked in coconut milk. It comes with spicy sauce, crunchy anchovies, peanuts, cucumber, and a boiled egg."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Street stalls here sell satay, little skewers of grilled chicken dipped in peanut sauce, and roti canai, a flaky flatbread torn and dipped in curry.",
+      "levels": {
+        "starter": "Street stalls in Putrajaya sell satay! It is chicken on sticks.",
+        "early": "Street stalls in Putrajaya sell satay. It is grilled chicken on sticks with peanut sauce! They also sell flaky roti canai.",
+        "growing": "Street stalls in Putrajaya sell satay, little skewers of grilled chicken dipped in peanut sauce. They also sell roti canai, a flaky flatbread you tear and dip in curry."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Malaysians drink teh tarik, which means pulled tea. The tea maker pours it back and forth between two cups from high up to make it frothy, like a little show.",
+      "levels": {
+        "starter": "Teh tarik means pulled tea! It is poured from up high.",
+        "early": "Malaysians drink teh tarik, which means pulled tea. It is poured back and forth from high up. That makes it frothy!",
+        "growing": "Malaysians drink teh tarik, which means pulled tea. The tea maker pours it between two cups from high up. The pouring makes it frothy and is like a little show!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Putrajaya built Malaysia's first man-made wetland. Herons, egrets, and kingfishers hunt among its reeds, and otters sometimes splash in its ponds.",
+      "levels": {
+        "starter": "Putrajaya built a wetland! Birds hunt in its reeds. Otters sometimes splash there!",
+        "early": "Putrajaya built Malaysia's first man-made wetland. Herons and kingfishers hunt in its reeds. Otters sometimes splash in its ponds!",
+        "growing": "Putrajaya built Malaysia's first man-made wetland. Herons, egrets, and kingfishers hunt among its reeds. Now and then, otters splash in its ponds!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Big water monitor lizards, some longer than a grown-up is tall, swim in Putrajaya's lake and sun themselves on the banks.",
+      "levels": {
+        "starter": "Big lizards swim in Putrajaya's lake! Some are longer than a grown-up.",
+        "early": "Water monitor lizards swim in Putrajaya's lake. Some are longer than a grown-up is tall! They sun on the banks.",
+        "growing": "Big water monitor lizards swim in Putrajaya's lake. Some of them are longer than a grown-up is tall! They also sun themselves on the banks."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Putrajaya's lake is a giant playground for water sports. Rowers, kayakers, and dragon boat teams race across it, and the lakeside paths are full of cyclists.",
+      "levels": {
+        "starter": "Putrajaya's lake is a big playground! Boats race across it.",
+        "early": "Putrajaya's lake is a giant playground for water sports. Rowers and dragon boat teams race across it!",
+        "growing": "Putrajaya's lake is a giant playground for water sports. Rowers, kayakers, and dragon boat teams race across it. Cyclists fill the paths along the lake."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Every year, colorful hot air balloons float over Putrajaya during a balloon festival. Kids lie on the grass and watch balloons shaped like animals drift above the mosques.",
+      "levels": {
+        "starter": "Hot air balloons float over Putrajaya! Some look like animals.",
+        "early": "Every year, hot air balloons float over Putrajaya. Kids lie on the grass to watch! Some balloons look like animals.",
+        "growing": "Every year, Putrajaya holds a balloon festival with colorful hot air balloons. Kids lie on the grass and watch balloons shaped like animals drift above the mosques."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Malaysia's Independence Day at the end of August, Putrajaya often hosts the big national parade, with marching bands, flags, and planes flying overhead.",
+      "levels": {
+        "starter": "Putrajaya often has a big parade! Planes fly over. It is on Independence Day.",
+        "early": "Malaysia's Independence Day is at the end of August. Putrajaya often hosts the big parade! Planes fly overhead.",
+        "growing": "Malaysia's Independence Day comes at the end of August. Putrajaya often hosts the big national parade, with marching bands, flags, and planes flying overhead."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Right next to Putrajaya is a twin city called Cyberjaya, built for computer companies. Together they were planned as smart cities with high-speed wiring under every street.",
+      "levels": {
+        "starter": "Putrajaya has a twin city called Cyberjaya! Both are smart cities.",
+        "early": "Cyberjaya is a twin city right next to Putrajaya. It was built for computer companies. Fast wires run under every street!",
+        "growing": "Cyberjaya is Putrajaya's twin city, right next door. It was built for computer companies. The two were planned as smart cities, with high-speed wiring under every street."
+      }
+    }
   ]
 }

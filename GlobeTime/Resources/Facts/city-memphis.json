@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-tn",
   "facts": [
-    { "topic": "geography", "text": "Memphis sits on a high bluff above the mighty Mississippi River, in the far southwest corner of Tennessee. From the riverbank you can look straight across the water into Arkansas." },
-    { "topic": "history", "text": "Memphis is named after an ancient city in Egypt that stood beside the Nile River. The people who founded the Tennessee city thought their great river deserved a grand old name too." },
-    { "topic": "music", "text": "Memphis is called the Home of the Blues and the Birthplace of Rock and Roll. On Beale Street, music pours out of the clubs and onto the sidewalk almost every night." },
-    { "topic": "music", "text": "In a tiny recording studio in Memphis called Sun Studio, a young Elvis Presley made some of his very first records. Johnny Cash and B.B. King recorded there too." },
-    { "topic": "landmarks", "text": "Graceland is the big white mansion where Elvis Presley lived. It is one of the most visited homes in the whole United States, and fans come from around the world to see it." },
-    { "topic": "food", "text": "Memphis is famous for barbecue, especially pork ribs rubbed with spices and slow cooked for hours. Many people here pile coleslaw right on top of their pulled pork sandwiches!" },
-    { "topic": "food", "text": "The very first self-service grocery store, where shoppers picked items off the shelves themselves, opened in Memphis a long time ago. Before that, a clerk fetched everything for you." },
-    { "topic": "landmarks", "text": "A giant shiny pyramid stands on the Memphis riverfront, about 32 stories tall. Inside it is a huge outdoor store, and an elevator carries visitors to a lookout at the very top." },
-    { "topic": "landmarks", "text": "The Hernando de Soto Bridge carries cars across the Mississippi River from Memphis to Arkansas. Its two big arches make it look like a giant letter M, and it glows with lights at night." },
-    { "topic": "animals", "text": "Every day at the Peabody Hotel in Memphis, a line of ducks rides the elevator down to the lobby and waddles along a red carpet to splash in the marble fountain." },
-    { "topic": "animals", "text": "Shelby Farms Park in Memphis is one of the biggest city parks in America. A herd of bison, the big shaggy buffalo of the prairie, lives right there inside the park." },
-    { "topic": "population", "text": "About 630,000 people live in Memphis, making it one of the two biggest cities in Tennessee. More than a million people live in the Memphis area when you count the nearby towns." },
-    { "topic": "culture", "text": "The National Civil Rights Museum in Memphis tells the story of brave people, including Doctor Martin Luther King Junior, who worked so that everyone would be treated fairly." },
-    { "topic": "culture", "text": "A record company in Memphis called Stax made soul music famous, with singers like Otis Redding. Now the old studio is a museum full of shiny instruments and sparkly stage outfits." },
-    { "topic": "people", "text": "Aretha Franklin, known as the Queen of Soul, was born in Memphis. Her powerful singing voice made her one of the most beloved musicians of all time." },
-    { "topic": "people", "text": "A songwriter named W. C. Handy is called the Father of the Blues. He lived in Memphis and wrote a song about the city that helped make blues music popular everywhere." },
-    { "topic": "sports", "text": "Memphis has a professional basketball team called the Grizzlies, named after the big powerful bears. The whole city turns blue and gold when the team plays at home." },
-    { "topic": "language", "text": "People in Memphis speak English with a warm Southern accent. You might hear folks say y'all, which is a friendly short way to say you all." },
-    { "topic": "religion", "text": "Memphis has hundreds of churches of many kinds. Gospel music sung in Memphis churches helped shape the soul music the city is famous for." },
-    { "topic": "science", "text": "At Saint Jude Children's Research Hospital in Memphis, doctors and scientists work to find better ways to help sick children, and the families never have to pay for the care." },
-    { "topic": "fun", "text": "Memphis has one of the busiest cargo airports in the world. Every night, hundreds of planes land full of packages, which get sorted and flown back out before breakfast." },
-    { "topic": "holidays", "text": "Each spring, the Memphis in May festival fills the city with music by the river and a giant barbecue cooking contest where teams compete to make the tastiest ribs." },
-    { "topic": "history", "text": "Long ago, a Spanish explorer named Hernando de Soto reached the Mississippi River near the spot where Memphis now stands. He was one of the first Europeans to ever see the great river." },
-    { "topic": "government", "text": "Memphis is run by a mayor and a city council whom the people choose in elections. The city is also the main town of Shelby County in Tennessee." },
-    { "topic": "geography", "text": "On Mud Island in Memphis, there is a model of the lower Mississippi River so large that you can walk alongside it, following the river's twists and turns all the way to the Gulf." }
+    {
+      "topic": "geography",
+      "text": "Memphis sits on a high bluff above the mighty Mississippi River, in the far southwest corner of Tennessee. From the riverbank you can look straight across the water into Arkansas.",
+      "levels": {
+        "starter": "Memphis sits high above a big river. You can see Arkansas across it!",
+        "early": "Memphis sits on a high bluff above the Mississippi River. You can look across the water into Arkansas!",
+        "growing": "Memphis sits on a high bluff above the mighty Mississippi River. It is in the far southwest corner of Tennessee. From the riverbank, you can see into Arkansas!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Memphis is named after an ancient city in Egypt that stood beside the Nile River. The people who founded the Tennessee city thought their great river deserved a grand old name too.",
+      "levels": {
+        "starter": "Memphis was a city in Egypt first! It sat by a big river too.",
+        "early": "Memphis is named after an old city in Egypt. That city stood beside the Nile River!",
+        "growing": "Memphis is named after an ancient city in Egypt that stood beside the Nile River. Its founders felt their great river deserved a grand old name too!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Memphis is called the Home of the Blues and the Birthplace of Rock and Roll. On Beale Street, music pours out of the clubs and onto the sidewalk almost every night.",
+      "levels": {
+        "starter": "Memphis is the home of the blues! Music plays on Beale Street.",
+        "early": "Memphis is called the Home of the Blues. Rock and roll was born there too!",
+        "growing": "Memphis is called the Home of the Blues and the Birthplace of Rock and Roll. On Beale Street, music pours out of the clubs almost every night!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "In a tiny recording studio in Memphis called Sun Studio, a young Elvis Presley made some of his very first records. Johnny Cash and B.B. King recorded there too.",
+      "levels": {
+        "starter": "Elvis made his first records in Memphis! The studio was tiny.",
+        "early": "Young Elvis Presley made early records at Sun Studio! Johnny Cash recorded there too.",
+        "growing": "Sun Studio is a tiny recording studio in Memphis. A young Elvis Presley made some of his very first records there. Johnny Cash recorded there too!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Graceland is the big white mansion where Elvis Presley lived. It is one of the most visited homes in the whole United States, and fans come from around the world to see it.",
+      "levels": {
+        "starter": "Elvis lived in a big white house. It is called Graceland!",
+        "early": "Graceland is the big white mansion where Elvis Presley lived. Fans come from all over the world to see it!",
+        "growing": "Graceland is the big white mansion where Elvis Presley lived. It is one of the most visited homes in the United States. Fans come from around the world!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Memphis is famous for barbecue, especially pork ribs rubbed with spices and slow cooked for hours. Many people here pile coleslaw right on top of their pulled pork sandwiches!",
+      "levels": {
+        "starter": "In Memphis, ribs cook for hours! Some people put coleslaw on top.",
+        "early": "Memphis is famous for barbecue ribs cooked slowly for hours! Many people pile coleslaw on their pork sandwiches.",
+        "growing": "Memphis is famous for pork ribs rubbed with spices and slow cooked for hours. Many people pile coleslaw right on top of their pulled pork sandwiches!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The very first self-service grocery store, where shoppers picked items off the shelves themselves, opened in Memphis a long time ago. Before that, a clerk fetched everything for you.",
+      "levels": {
+        "starter": "Shoppers first picked their own food here! Before, a clerk got it.",
+        "early": "The first self-service grocery store opened in Memphis! Before that, a clerk fetched everything for you.",
+        "growing": "The very first self-service grocery store opened in Memphis a long time ago. Shoppers picked items off the shelves themselves. Before that, a clerk fetched everything for you!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A giant shiny pyramid stands on the Memphis riverfront, about 32 stories tall. Inside it is a huge outdoor store, and an elevator carries visitors to a lookout at the very top.",
+      "levels": {
+        "starter": "A giant shiny pyramid is in Memphis! It has a store inside.",
+        "early": "A giant shiny pyramid stands by the river in Memphis. An elevator takes you to the very top!",
+        "growing": "A giant shiny pyramid about 32 stories tall stands on the Memphis riverfront. Inside is a huge outdoor store. An elevator carries visitors to a lookout at the very top!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Hernando de Soto Bridge carries cars across the Mississippi River from Memphis to Arkansas. Its two big arches make it look like a giant letter M, and it glows with lights at night.",
+      "levels": {
+        "starter": "This bridge looks like a big M! It glows with lights at night.",
+        "early": "A bridge carries cars from Memphis to Arkansas. Its two big arches look like a giant M!",
+        "growing": "The Hernando de Soto Bridge carries cars across the Mississippi River from Memphis to Arkansas. Its two big arches look like a giant letter M, and it glows at night!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Every day at the Peabody Hotel in Memphis, a line of ducks rides the elevator down to the lobby and waddles along a red carpet to splash in the marble fountain.",
+      "levels": {
+        "starter": "Ducks ride an elevator in Memphis! Then they waddle and splash.",
+        "early": "Every day, ducks ride the elevator at the Peabody Hotel. They waddle on a red carpet to a fountain!",
+        "growing": "Every day at the Peabody Hotel in Memphis, ducks ride the elevator to the lobby. They waddle along a red carpet to splash in the marble fountain!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Shelby Farms Park in Memphis is one of the biggest city parks in America. A herd of bison, the big shaggy buffalo of the prairie, lives right there inside the park.",
+      "levels": {
+        "starter": "A big park in Memphis has buffalo! They are big and shaggy.",
+        "early": "Shelby Farms Park in Memphis is huge! A herd of big, shaggy bison lives right inside it.",
+        "growing": "Shelby Farms Park in Memphis is one of the biggest city parks in America. A herd of bison, the big shaggy buffalo of the prairie, lives right inside!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 630,000 people live in Memphis, making it one of the two biggest cities in Tennessee. More than a million people live in the Memphis area when you count the nearby towns.",
+      "levels": {
+        "starter": "Lots of people live in Memphis. It is a very big city!",
+        "early": "About 630,000 people live in Memphis. Over a million live in the Memphis area!",
+        "growing": "About 630,000 people live in Memphis, one of the two biggest cities in Tennessee. More than a million people live in the Memphis area!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The National Civil Rights Museum in Memphis tells the story of brave people, including Doctor Martin Luther King Junior, who worked so that everyone would be treated fairly.",
+      "levels": {
+        "starter": "A Memphis museum tells about brave people. They worked so everyone is treated fairly!",
+        "early": "A Memphis museum honors Doctor King and other brave people. They worked so everyone would be treated fairly!",
+        "growing": "The National Civil Rights Museum is in Memphis. It tells the story of brave people, like Doctor Martin Luther King Junior. They worked so that everyone would be treated fairly."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "A record company in Memphis called Stax made soul music famous, with singers like Otis Redding. Now the old studio is a museum full of shiny instruments and sparkly stage outfits.",
+      "levels": {
+        "starter": "Stax helped make soul music famous! Now it is a museum.",
+        "early": "A Memphis record company called Stax made soul music famous. Its old studio is now a museum!",
+        "growing": "Stax, a record company in Memphis, made soul music famous with singers like Otis Redding. Its old studio is now a museum full of shiny instruments and sparkly stage outfits!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Aretha Franklin, known as the Queen of Soul, was born in Memphis. Her powerful singing voice made her one of the most beloved musicians of all time.",
+      "levels": {
+        "starter": "Aretha Franklin was born in Memphis. She was the Queen of Soul!",
+        "early": "Aretha Franklin, the Queen of Soul, was born in Memphis. Her singing voice was so powerful!",
+        "growing": "Aretha Franklin, known as the Queen of Soul, was born in Memphis. Her powerful voice made her one of the most beloved singers of all time!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "A songwriter named W. C. Handy is called the Father of the Blues. He lived in Memphis and wrote a song about the city that helped make blues music popular everywhere.",
+      "levels": {
+        "starter": "A famous songwriter lived in Memphis. He is the Father of the Blues!",
+        "early": "The Father of the Blues lived in Memphis. He wrote a song about the city. It helped make blues popular everywhere!",
+        "growing": "A songwriter named W.C. Handy is called the Father of the Blues. He wrote a song about his home city, Memphis, that made blues popular everywhere!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Memphis has a professional basketball team called the Grizzlies, named after the big powerful bears. The whole city turns blue and gold when the team plays at home.",
+      "levels": {
+        "starter": "The Memphis team is the Grizzlies! They are named for big bears.",
+        "early": "Memphis has a basketball team called the Grizzlies. The city turns blue and gold for home games!",
+        "growing": "Memphis has a professional basketball team called the Grizzlies, named after the big powerful bears. The whole city turns blue and gold when the team plays at home!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Memphis speak English with a warm Southern accent. You might hear folks say y'all, which is a friendly short way to say you all.",
+      "levels": {
+        "starter": "People in Memphis may say y'all. It means you all!",
+        "early": "People in Memphis speak with a warm Southern accent. You might hear y'all. It is short for you all!",
+        "growing": "People in Memphis speak English with a warm Southern accent. You might hear folks say y'all, a friendly short way to say you all!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Memphis has hundreds of churches of many kinds. Gospel music sung in Memphis churches helped shape the soul music the city is famous for.",
+      "levels": {
+        "starter": "Memphis has lots of churches. People sing gospel music there!",
+        "early": "Memphis has hundreds of churches! Gospel music sung there helped shape the city's soul music.",
+        "growing": "Memphis has hundreds of churches of many kinds. The gospel music sung there helped shape the city's famous soul music."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "At Saint Jude Children's Research Hospital in Memphis, doctors and scientists work to find better ways to help sick children, and the families never have to pay for the care.",
+      "levels": {
+        "starter": "A hospital in Memphis helps sick kids. Families do not have to pay!",
+        "early": "At Saint Jude in Memphis, doctors help sick children. Families never have to pay for the care!",
+        "growing": "Saint Jude Children's Research Hospital is in Memphis. There, doctors and scientists work to find better ways to help sick children. Families never have to pay for the care!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Memphis has one of the busiest cargo airports in the world. Every night, hundreds of planes land full of packages, which get sorted and flown back out before breakfast.",
+      "levels": {
+        "starter": "At night, lots of planes land here. They are full of boxes!",
+        "early": "Every night, hundreds of planes bring packages to Memphis! They are sorted and sent out before breakfast.",
+        "growing": "Memphis has one of the busiest cargo airports in the world. Every night, hundreds of planes land full of packages. They get sorted and flown back out before breakfast!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Each spring, the Memphis in May festival fills the city with music by the river and a giant barbecue cooking contest where teams compete to make the tastiest ribs.",
+      "levels": {
+        "starter": "Each spring, Memphis has a big party. Teams try to cook the best ribs!",
+        "early": "Each spring, Memphis in May fills the city with music. Teams also cook ribs in a big contest!",
+        "growing": "Each spring, the Memphis in May festival fills the city with music by the river. In a giant barbecue contest, teams compete to make the tastiest ribs!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, a Spanish explorer named Hernando de Soto reached the Mississippi River near the spot where Memphis now stands. He was one of the first Europeans to ever see the great river.",
+      "levels": {
+        "starter": "An explorer from Spain came long ago. He saw the big river!",
+        "early": "Hernando de Soto reached the Mississippi near Memphis long ago. He was one of the first Europeans to see it!",
+        "growing": "Long ago, a Spanish explorer named Hernando de Soto reached the Mississippi River. He came near the spot where Memphis now stands. He was one of the first Europeans to see it!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Memphis is run by a mayor and a city council whom the people choose in elections. The city is also the main town of Shelby County in Tennessee.",
+      "levels": {
+        "starter": "Memphis has a mayor. People vote to pick the mayor!",
+        "early": "Memphis is run by a mayor and a city council. The people choose them by voting!",
+        "growing": "The people of Memphis choose a mayor and a city council in elections. Memphis is also the main town of Shelby County in Tennessee."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "On Mud Island in Memphis, there is a model of the lower Mississippi River so large that you can walk alongside it, following the river's twists and turns all the way to the Gulf.",
+      "levels": {
+        "starter": "Mud Island has a model river! You can walk along it.",
+        "early": "Mud Island has a huge model of the Mississippi River. You can walk along it to the Gulf!",
+        "growing": "Mud Island in Memphis has a model of the lower Mississippi River. It is so large that you can walk alongside it. You follow its twists and turns to the Gulf!"
+      }
+    }
   ]
 }

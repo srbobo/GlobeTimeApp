@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-oceania",
   "facts": [
-    { "topic": "geography", "text": "New Zealand is made up of two big islands, the North Island and the South Island, plus hundreds of smaller ones, far out in the southwestern Pacific Ocean." },
-    { "topic": "geography", "text": "Its closest big neighbor is Australia, but that is still about 1,200 miles away across the Tasman Sea, roughly a three-hour airplane ride." },
-    { "topic": "landmarks", "text": "Aoraki, also called Mount Cook, is New Zealand's tallest mountain. It rises about 12,200 feet (3,700 meters) above the sea and is covered in snow and glaciers." },
-    { "topic": "landmarks", "text": "Milford Sound is a deep fjord where cliffs rise straight out of the sea. After it rains, hundreds of waterfalls pour down the cliff walls at once." },
-    { "topic": "language", "text": "People in New Zealand speak English, and the country also has two other official languages: Maori, the language of the first settlers, and New Zealand Sign Language." },
-    { "topic": "language", "text": "Many place names come from the Maori language. The Maori name for New Zealand is Aotearoa, which is often translated as the land of the long white cloud." },
-    { "topic": "culture", "text": "The Maori people were the first to settle New Zealand. They arrived in big ocean-going canoes from other Pacific islands about 700 years ago." },
-    { "topic": "culture", "text": "The haka is a traditional Maori dance with stomping feet, slapping hands, and fierce faces. New Zealand's rugby team performs a haka before every match." },
-    { "topic": "animals", "text": "The kiwi is a fuzzy brown bird that cannot fly. It has nostrils at the tip of its long beak, and for its size it lays one of the biggest eggs of any bird." },
-    { "topic": "animals", "text": "Before people arrived, New Zealand had no land mammals except bats, so birds did all the jobs. Some, like the chubby kakapo parrot, still live on the ground." },
-    { "topic": "animals", "text": "There are far more sheep than people in New Zealand. For every person, there are about five sheep!" },
-    { "topic": "food", "text": "A pavlova is a big meringue dessert, crunchy on the outside and soft inside, topped with whipped cream and fruit. It is a favorite at birthdays and holidays." },
-    { "topic": "food", "text": "Maori cooks make a hangi by heating stones in a pit, laying baskets of meat and vegetables on top, covering everything with earth, and letting it steam for hours." },
-    { "topic": "food", "text": "New Zealand grows lots of kiwifruit, the fuzzy brown fruit with bright green inside. The fruit was named after the kiwi bird!" },
-    { "topic": "religion", "text": "Many New Zealanders are Christian, and many others follow no religion at all. Maori traditions include stories about gods of the sea, the forest, and the sky." },
-    { "topic": "population", "text": "About 5 million people live in New Zealand. More than one million of them live in the biggest city, Auckland, which is built around two harbors." },
-    { "topic": "government", "text": "Wellington is the capital city. The building where government leaders work is round and shaped like a beehive, so everyone calls it the Beehive!" },
-    { "topic": "geography", "text": "Rotorua has bubbling mud pools, steaming hot springs, and geysers that shoot hot water as high as a ten-story building." },
-    { "topic": "science", "text": "New Zealand sits where two giant pieces of Earth's crust push against each other, so it has many volcanoes and earthquakes. Some people call it the Shaky Isles." },
-    { "topic": "science", "text": "In the Waitomo caves, thousands of glowworms hang from the ceiling and shine with a soft blue-green light, like a sky full of stars underground." },
-    { "topic": "sports", "text": "Rugby is the most loved sport in New Zealand. The national team is called the All Blacks because of its black uniforms." },
-    { "topic": "history", "text": "Sir Edmund Hillary from New Zealand was one of the first two people to stand on top of Mount Everest, along with Tenzing Norgay from Nepal." },
-    { "topic": "people", "text": "Ernest Rutherford, who grew up on a farm in New Zealand, discovered the tiny nucleus at the center of every atom." },
-    { "topic": "fun", "text": "The Lord of the Rings movies were filmed in New Zealand. The little hobbit village built for the films still stands on a sheep farm, and visitors can walk through it." },
-    { "topic": "holidays", "text": "Waitangi Day in February remembers the treaty signed between Maori chiefs and the British in 1840. Families enjoy festivals, music, and canoe races." }
+    {
+      "topic": "geography",
+      "text": "New Zealand is made up of two big islands, the North Island and the South Island, plus hundreds of smaller ones, far out in the southwestern Pacific Ocean.",
+      "levels": {
+        "starter": "New Zealand has two big islands. It has lots of small ones too!",
+        "early": "New Zealand has a North Island and a South Island. It has hundreds of small ones too!",
+        "growing": "New Zealand has two big islands, called the North Island and the South Island. It also has hundreds of smaller ones, far out in the southwestern Pacific."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Its closest big neighbor is Australia, but that is still about 1,200 miles away across the Tasman Sea, roughly a three-hour airplane ride.",
+      "levels": {
+        "starter": "Australia is its closest big neighbor. But it is far away!",
+        "early": "New Zealand's closest big neighbor is Australia. It is still about 1,200 miles away!",
+        "growing": "New Zealand's closest big neighbor is Australia, but it is still about 1,200 miles away. That is roughly a three-hour plane ride across the Tasman Sea."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Aoraki, also called Mount Cook, is New Zealand's tallest mountain. It rises about 12,200 feet (3,700 meters) above the sea and is covered in snow and glaciers.",
+      "levels": {
+        "starter": "Aoraki is New Zealand's tallest mountain! It is covered in snow.",
+        "early": "Aoraki, also called Mount Cook, is New Zealand's tallest mountain. It is covered in snow!",
+        "growing": "Aoraki, also called Mount Cook, is New Zealand's tallest mountain. It rises about 12,200 feet and is covered in snow and glaciers."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Milford Sound is a deep fjord where cliffs rise straight out of the sea. After it rains, hundreds of waterfalls pour down the cliff walls at once.",
+      "levels": {
+        "starter": "Milford Sound has tall cliffs. After rain, lots of waterfalls pour down!",
+        "early": "At Milford Sound, cliffs rise straight out of the sea. After rain, hundreds of waterfalls pour down!",
+        "growing": "Milford Sound is a deep fjord, with cliffs rising straight out of the sea. After it rains, hundreds of waterfalls pour down the cliffs at once!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in New Zealand speak English, and the country also has two other official languages: Maori, the language of the first settlers, and New Zealand Sign Language.",
+      "levels": {
+        "starter": "People in New Zealand speak English. Maori is a language there too!",
+        "early": "People in New Zealand speak English. Maori and Sign Language are official languages too!",
+        "growing": "People in New Zealand speak English. Its two other official languages are Maori and New Zealand Sign Language. Maori was the language of the first settlers."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Many place names come from the Maori language. The Maori name for New Zealand is Aotearoa, which is often translated as the land of the long white cloud.",
+      "levels": {
+        "starter": "New Zealand has a Maori name. It is Aotearoa!",
+        "early": "The Maori name for New Zealand is Aotearoa. Many place names there are Maori too!",
+        "growing": "Many place names in New Zealand come from Maori. The Maori name for the country is Aotearoa. It is often translated as the land of the long white cloud."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Maori people were the first to settle New Zealand. They arrived in big ocean-going canoes from other Pacific islands about 700 years ago.",
+      "levels": {
+        "starter": "The Maori came first. They came in big canoes!",
+        "early": "The Maori people were the first to settle New Zealand. They came in big canoes!",
+        "growing": "The Maori people were the first to settle New Zealand. About 700 years ago, they came from other Pacific islands in big ocean-going canoes."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The haka is a traditional Maori dance with stomping feet, slapping hands, and fierce faces. New Zealand's rugby team performs a haka before every match.",
+      "levels": {
+        "starter": "The haka is a Maori dance. Dancers stomp and slap!",
+        "early": "In the haka, Maori dancers stomp and make fierce faces. New Zealand's rugby team does a haka before every match!",
+        "growing": "The haka is a traditional Maori dance with stomping feet, slapping hands, and fierce faces. New Zealand's rugby team performs one before every match."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The kiwi is a fuzzy brown bird that cannot fly. It has nostrils at the tip of its long beak, and for its size it lays one of the biggest eggs of any bird.",
+      "levels": {
+        "starter": "The kiwi bird can not fly! Its egg is big for its size.",
+        "early": "The kiwi is a fuzzy brown bird that cannot fly. Its nostrils are at the tip of its beak!",
+        "growing": "The kiwi is a fuzzy, flightless bird with nostrils at the tip of its beak. For its size, it lays one of the biggest eggs of any bird!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Before people arrived, New Zealand had no land mammals except bats, so birds did all the jobs. Some, like the chubby kakapo parrot, still live on the ground.",
+      "levels": {
+        "starter": "Some birds here live on the ground! The kakapo is one.",
+        "early": "New Zealand once had no land mammals except bats. So birds did all the jobs!",
+        "growing": "Before people came, New Zealand's only land mammals were bats. Birds did all the jobs! Some, like the chubby kakapo parrot, still live on the ground."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "There are far more sheep than people in New Zealand. For every person, there are about five sheep!",
+      "levels": {
+        "starter": "New Zealand has lots of sheep! There are more sheep than people.",
+        "early": "New Zealand has far more sheep than people. There are about five sheep per person!",
+        "growing": "New Zealand has many more sheep than people. In fact, there are about five sheep for every person!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A pavlova is a big meringue dessert, crunchy on the outside and soft inside, topped with whipped cream and fruit. It is a favorite at birthdays and holidays.",
+      "levels": {
+        "starter": "A pavlova is a sweet treat. It has cream and fruit on top!",
+        "early": "A pavlova is a big meringue dessert. It is topped with whipped cream and fruit!",
+        "growing": "A pavlova is a big meringue dessert that is crunchy outside and soft inside. It is topped with cream and fruit, a favorite at birthdays and holidays."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Maori cooks make a hangi by heating stones in a pit, laying baskets of meat and vegetables on top, covering everything with earth, and letting it steam for hours.",
+      "levels": {
+        "starter": "Maori cooks heat stones in a pit. Food steams for hours!",
+        "early": "For a hangi, Maori cooks heat stones in a pit. The food steams for hours!",
+        "growing": "To make a hangi, Maori cooks heat stones in a pit. They lay baskets of meat and vegetables on top and cover it with earth. Then it steams for hours!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "New Zealand grows lots of kiwifruit, the fuzzy brown fruit with bright green inside. The fruit was named after the kiwi bird!",
+      "levels": {
+        "starter": "Kiwifruit is fuzzy and green inside! It is named after a bird.",
+        "early": "New Zealand grows lots of kiwifruit. The fruit was named after the kiwi bird!",
+        "growing": "New Zealand grows lots of kiwifruit, which is fuzzy and brown with bright green inside. The fruit got its name from the kiwi bird!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many New Zealanders are Christian, and many others follow no religion at all. Maori traditions include stories about gods of the sea, the forest, and the sky.",
+      "levels": {
+        "starter": "Maori stories tell of sea gods! There are sky gods too.",
+        "early": "Many New Zealanders are Christian, and many follow no religion. Maori stories tell of sea and sky gods!",
+        "growing": "Many New Zealanders are Christian, and many others follow no religion at all. Maori traditions include stories about gods of the sea, forest, and sky."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 5 million people live in New Zealand. More than one million of them live in the biggest city, Auckland, which is built around two harbors.",
+      "levels": {
+        "starter": "Auckland is the biggest city here. It has two harbors!",
+        "early": "About 5 million people live in New Zealand. Auckland is the biggest city!",
+        "growing": "About 5 million people live in New Zealand. More than one million live in Auckland, the biggest city, built around two harbors."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Wellington is the capital city. The building where government leaders work is round and shaped like a beehive, so everyone calls it the Beehive!",
+      "levels": {
+        "starter": "Wellington is the capital. Its leaders work in the Beehive!",
+        "early": "Wellington is the capital. Government leaders work in a round building called the Beehive!",
+        "growing": "Wellington is the capital city. The building where leaders work is round and shaped like a beehive. Everyone calls it the Beehive!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Rotorua has bubbling mud pools, steaming hot springs, and geysers that shoot hot water as high as a ten-story building.",
+      "levels": {
+        "starter": "Rotorua has hot mud that bubbles! Hot water shoots up high.",
+        "early": "Rotorua has bubbling mud and steaming hot springs. Its geysers shoot hot water very high!",
+        "growing": "Rotorua has bubbling mud pools and steaming hot springs. Its geysers shoot hot water as high as a ten-story building!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "New Zealand sits where two giant pieces of Earth's crust push against each other, so it has many volcanoes and earthquakes. Some people call it the Shaky Isles.",
+      "levels": {
+        "starter": "New Zealand has lots of volcanoes. The ground can shake!",
+        "early": "New Zealand has many volcanoes and earthquakes. Some call it the Shaky Isles!",
+        "growing": "New Zealand sits where two giant pieces of Earth's crust push together. So it has many volcanoes and earthquakes, and some call it the Shaky Isles!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "In the Waitomo caves, thousands of glowworms hang from the ceiling and shine with a soft blue-green light, like a sky full of stars underground.",
+      "levels": {
+        "starter": "Glowworms shine in the Waitomo caves. They look like stars!",
+        "early": "In the Waitomo caves, glowworms hang from the ceiling. They glow like stars underground!",
+        "growing": "In the Waitomo caves, thousands of glowworms hang from the ceiling. They shine a soft blue-green light, like a sky full of stars underground!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Rugby is the most loved sport in New Zealand. The national team is called the All Blacks because of its black uniforms.",
+      "levels": {
+        "starter": "Rugby is the top sport here! The team wears black.",
+        "early": "Rugby is the most loved sport in New Zealand. The team is called the All Blacks!",
+        "growing": "In New Zealand, rugby is the most loved sport. The national team is called the All Blacks because it wears black uniforms."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Sir Edmund Hillary from New Zealand was one of the first two people to stand on top of Mount Everest, along with Tenzing Norgay from Nepal.",
+      "levels": {
+        "starter": "Edmund Hillary was from New Zealand. He was among the first on Everest!",
+        "early": "Sir Edmund Hillary was from New Zealand. He and Tenzing Norgay were first to top Mount Everest!",
+        "growing": "Sir Edmund Hillary came from New Zealand. He and Tenzing Norgay from Nepal were the first two people on top of Everest!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Ernest Rutherford, who grew up on a farm in New Zealand, discovered the tiny nucleus at the center of every atom.",
+      "levels": {
+        "starter": "Ernest Rutherford grew up on a farm. He found the tiny center of atoms!",
+        "early": "Ernest Rutherford grew up on a farm in New Zealand. He found the tiny center of every atom!",
+        "growing": "Ernest Rutherford grew up on a farm in New Zealand. He discovered the tiny nucleus at the center of every atom."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The Lord of the Rings movies were filmed in New Zealand. The little hobbit village built for the films still stands on a sheep farm, and visitors can walk through it.",
+      "levels": {
+        "starter": "A hobbit village sits on a farm! You can walk through it.",
+        "early": "The Lord of the Rings was filmed in New Zealand. Its hobbit village still stands on a sheep farm!",
+        "growing": "The Lord of the Rings movies were filmed in New Zealand. The hobbit village built for the films still stands on a sheep farm. Visitors can walk through it!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Waitangi Day in February remembers the treaty signed between Maori chiefs and the British in 1840. Families enjoy festivals, music, and canoe races.",
+      "levels": {
+        "starter": "Waitangi Day is in February. There are canoe races!",
+        "early": "Waitangi Day is in February. It remembers a treaty from 1840!",
+        "growing": "Waitangi Day in February remembers the 1840 treaty between Maori chiefs and the British. Families enjoy festivals, music, and canoe races."
+      }
+    }
   ]
 }

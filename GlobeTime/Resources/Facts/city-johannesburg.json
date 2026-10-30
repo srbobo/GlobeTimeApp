@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-zaf",
   "facts": [
-    { "topic": "geography", "text": "Johannesburg sits on a high, grassy plateau about 5,700 feet above sea level, higher than Denver, Colorado. The air is thin and dry, and the sun shines most days." },
-    { "topic": "geography", "text": "Unlike most big cities, Johannesburg is not on a river, a lake, or the sea. It grew where it did for one reason: gold was found in the ground." },
-    { "topic": "geography", "text": "Johannesburg has one of the largest urban forests in the world. Millions of trees were planted in its streets and gardens, so from above it looks like a city in a woodland." },
-    { "topic": "population", "text": "More than 5 million people live in Johannesburg, which makes it the biggest city in South Africa." },
-    { "topic": "landmarks", "text": "At Gold Reef City in Johannesburg, visitors ride a cage down an old mine shaft hundreds of feet underground to see where miners once dug for gold. Above ground is a theme park." },
-    { "topic": "landmarks", "text": "Vilakazi Street in Soweto, part of Johannesburg, is the only street in the world where two winners of the Nobel Peace Prize once lived: Nelson Mandela and Desmond Tutu." },
-    { "topic": "landmarks", "text": "Two giant cooling towers in Soweto are painted top to bottom with colorful murals. Brave visitors can bungee jump from a bridge between them." },
-    { "topic": "landmarks", "text": "Johannesburg's biggest stadium is shaped like a calabash, a round African cooking pot, and holds more than 90,000 cheering fans." },
-    { "topic": "culture", "text": "A braai is a South African barbecue, and families in Johannesburg gather around the fire on weekends to grill meat and coiled sausage called boerewors." },
-    { "topic": "culture", "text": "Johannesburg has a museum that tells the story of a time when people in South Africa were separated by the color of their skin, and how South Africans worked together to end it." },
-    { "topic": "food", "text": "A favorite Soweto street food is the kota, a quarter loaf of bread hollowed out and stuffed with french fries, sausage, cheese, and sauce." },
-    { "topic": "food", "text": "Pap is a thick porridge made from corn that is eaten in Johannesburg almost every day. It is often served with chakalaka, a spicy relish of beans, peppers, and carrots." },
-    { "topic": "food", "text": "Biltong is a chewy dried meat snack that people in Johannesburg munch while watching sports. It is a little like jerky but cut in thick, soft strips." },
-    { "topic": "religion", "text": "Most people in Johannesburg are Christian, and Sunday mornings fill with singing. The city also has mosques, synagogues, and Hindu temples for its many communities." },
-    { "topic": "language", "text": "South Africa has more than ten official languages, and you can hear many of them in Johannesburg, including Zulu, Sotho, English, and Afrikaans." },
-    { "topic": "language", "text": "In Zulu, Johannesburg is called Egoli, which means place of gold. Locals also call the city Jozi or Joburg for short." },
-    { "topic": "history", "text": "Johannesburg was born in 1886 when gold was discovered in the hills there. Within a few years, a camp of tents had grown into a bustling city." },
-    { "topic": "history", "text": "The hills around Johannesburg have given up more gold than anywhere else on Earth. About 40 percent of all the gold ever mined in the world came from there." },
-    { "topic": "science", "text": "Just outside Johannesburg are caves where scientists found bones of human relatives who lived more than 2 million years ago. The area is called the Cradle of Humankind." },
-    { "topic": "animals", "text": "Loud gray birds called hadedas wake up Johannesburg every morning with their honking cry. The city also has a zoo and a nearby park where lions roam." },
-    { "topic": "sports", "text": "Soccer is huge in Johannesburg. When the Soweto teams Kaizer Chiefs and Orlando Pirates play each other, the whole city stops to watch." },
-    { "topic": "music", "text": "Miriam Makeba, a singer known as Mama Africa, was born in Johannesburg. Later, a dance music called kwaito was born in the city's townships." },
-    { "topic": "people", "text": "Nelson Mandela lived for years in a small red brick house in Soweto, Johannesburg. It is now a museum where visitors can see his family photos and old shoes." },
-    { "topic": "holidays", "text": "In Johannesburg, Christmas comes in the middle of summer, so families celebrate with a braai in the sunshine and a swim instead of snow." },
-    { "topic": "government", "text": "Johannesburg is South Africa's biggest city but not its capital. It is home to the Constitutional Court, the country's highest court, built on the site of an old prison." }
+    {
+      "topic": "geography",
+      "text": "Johannesburg sits on a high, grassy plateau about 5,700 feet above sea level, higher than Denver, Colorado. The air is thin and dry, and the sun shines most days.",
+      "levels": {
+        "starter": "Johannesburg is up very high. The sun shines most days!",
+        "early": "Johannesburg sits on a high, grassy plateau. It is higher than Denver! The sun shines most days.",
+        "growing": "Johannesburg sits on a high, grassy plateau about 5,700 feet above sea level. That is higher than Denver, Colorado! The air is thin and dry, and the sun shines most days."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Unlike most big cities, Johannesburg is not on a river, a lake, or the sea. It grew where it did for one reason: gold was found in the ground.",
+      "levels": {
+        "starter": "Johannesburg is not by the sea. It grew because of gold!",
+        "early": "Most big cities are by water. Johannesburg is not! It grew because gold was found there.",
+        "growing": "Unlike most big cities, Johannesburg is not on a river, a lake, or the sea. It grew where it did for just one reason. Gold was found in the ground!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Johannesburg has one of the largest urban forests in the world. Millions of trees were planted in its streets and gardens, so from above it looks like a city in a woodland.",
+      "levels": {
+        "starter": "Johannesburg has so many trees! It looks like a forest from above.",
+        "early": "Johannesburg has one of the world's biggest city forests. Millions of trees were planted there! From above, it looks like a woodland.",
+        "growing": "Johannesburg has one of the largest urban forests in the world. Millions of trees were planted in its streets and gardens. From above, it looks like a city in a woodland!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 5 million people live in Johannesburg, which makes it the biggest city in South Africa.",
+      "levels": {
+        "starter": "Lots of people live in Johannesburg. No city in South Africa is bigger!",
+        "early": "More than 5 million people live in Johannesburg. It is the biggest city in South Africa!",
+        "growing": "More than 5 million people live in Johannesburg. That makes it the biggest city in all of South Africa!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "At Gold Reef City in Johannesburg, visitors ride a cage down an old mine shaft hundreds of feet underground to see where miners once dug for gold. Above ground is a theme park.",
+      "levels": {
+        "starter": "Gold Reef City has an old mine. You ride down deep in a cage!",
+        "early": "Gold Reef City has an old gold mine. Visitors ride a cage deep underground! Up top is a theme park.",
+        "growing": "At Gold Reef City, visitors ride a cage down an old mine shaft. It goes hundreds of feet underground, where miners once dug for gold. Above ground is a theme park!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Vilakazi Street in Soweto, part of Johannesburg, is the only street in the world where two winners of the Nobel Peace Prize once lived: Nelson Mandela and Desmond Tutu.",
+      "levels": {
+        "starter": "Nelson Mandela lived on Vilakazi Street. So did Desmond Tutu!",
+        "early": "Nelson Mandela and Desmond Tutu both lived on Vilakazi Street. Both won the Nobel Peace Prize!",
+        "growing": "Vilakazi Street is in Soweto, part of Johannesburg. Two winners of the Nobel Peace Prize once lived there, Nelson Mandela and Desmond Tutu. No other street in the world has that!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Two giant cooling towers in Soweto are painted top to bottom with colorful murals. Brave visitors can bungee jump from a bridge between them.",
+      "levels": {
+        "starter": "Two big towers in Soweto are painted! People bungee jump between them.",
+        "early": "Two giant towers in Soweto are covered in colorful murals. Brave visitors bungee jump between them!",
+        "growing": "In Soweto, two giant cooling towers are painted with colorful murals from top to bottom. A bridge runs between them, and brave visitors bungee jump from it!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Johannesburg's biggest stadium is shaped like a calabash, a round African cooking pot, and holds more than 90,000 cheering fans.",
+      "levels": {
+        "starter": "The big stadium looks like a pot! Lots of fans fit inside.",
+        "early": "Johannesburg's biggest stadium is shaped like a cooking pot. It holds more than 90,000 fans!",
+        "growing": "Johannesburg's biggest stadium is shaped like a calabash, a round African cooking pot. More than 90,000 cheering fans fit inside!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "A braai is a South African barbecue, and families in Johannesburg gather around the fire on weekends to grill meat and coiled sausage called boerewors.",
+      "levels": {
+        "starter": "A braai is a barbecue! People grill meat by the fire.",
+        "early": "A braai is a South African barbecue. On weekends, families grill meat and sausage!",
+        "growing": "A braai is a South African barbecue. On weekends, families in Johannesburg gather around the fire. They grill meat and a coiled sausage called boerewors!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Johannesburg has a museum that tells the story of a time when people in South Africa were separated by the color of their skin, and how South Africans worked together to end it.",
+      "levels": {
+        "starter": "Skin color once kept people apart here. People worked together to end it!",
+        "early": "In South Africa, skin color once kept people apart. South Africans worked together to end it. A Johannesburg museum tells the story.",
+        "growing": "A museum in Johannesburg tells a true story. People in South Africa were once separated by the color of their skin. The museum shows how South Africans worked together to end it."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite Soweto street food is the kota, a quarter loaf of bread hollowed out and stuffed with french fries, sausage, cheese, and sauce.",
+      "levels": {
+        "starter": "A kota is bread stuffed with fries! It is a Soweto treat.",
+        "early": "The kota is a favorite street food in Soweto. It is bread stuffed with fries, sausage, and cheese!",
+        "growing": "A favorite street food in Soweto is the kota. A quarter loaf of bread is hollowed out. Then it is stuffed with french fries, sausage, cheese, and sauce!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Pap is a thick porridge made from corn that is eaten in Johannesburg almost every day. It is often served with chakalaka, a spicy relish of beans, peppers, and carrots.",
+      "levels": {
+        "starter": "Pap is a thick corn porridge. People eat it almost every day!",
+        "early": "Pap is a thick porridge made from corn. It is eaten in Johannesburg almost every day!",
+        "growing": "Pap is a thick corn porridge that people in Johannesburg eat almost every day. It often comes with chakalaka, a spicy relish of beans, peppers, and carrots!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Biltong is a chewy dried meat snack that people in Johannesburg munch while watching sports. It is a little like jerky but cut in thick, soft strips.",
+      "levels": {
+        "starter": "Biltong is a dried meat snack. People munch it while watching sports!",
+        "early": "Biltong is a chewy dried meat snack. It is a little like jerky, but in thick strips!",
+        "growing": "Biltong is a chewy dried meat snack. People in Johannesburg munch it while watching sports. It is a little like jerky but cut in thick, soft strips!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Johannesburg are Christian, and Sunday mornings fill with singing. The city also has mosques, synagogues, and Hindu temples for its many communities.",
+      "levels": {
+        "starter": "Sunday mornings are full of singing! There are temples and mosques too.",
+        "early": "Most people in Johannesburg are Christian. Sunday mornings fill with singing! There are also mosques and temples.",
+        "growing": "Most people in Johannesburg are Christian. On Sunday mornings, the city fills with singing! There are also mosques, synagogues, and Hindu temples for its many communities."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "South Africa has more than ten official languages, and you can hear many of them in Johannesburg, including Zulu, Sotho, English, and Afrikaans.",
+      "levels": {
+        "starter": "South Africa has lots of languages! You hear many in Johannesburg.",
+        "early": "South Africa has more than ten official languages. You can hear Zulu and English in Johannesburg!",
+        "growing": "South Africa has more than ten official languages. In Johannesburg, you can hear many of them, including Zulu, Sotho, English, and Afrikaans!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "In Zulu, Johannesburg is called Egoli, which means place of gold. Locals also call the city Jozi or Joburg for short.",
+      "levels": {
+        "starter": "In Zulu, the city is called Egoli. It means place of gold!",
+        "early": "In Zulu, Johannesburg is called Egoli. That means place of gold! People also call it Jozi.",
+        "growing": "Johannesburg's Zulu name is Egoli, meaning place of gold. For short, locals also call the city Jozi or Joburg!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Johannesburg was born in 1886 when gold was discovered in the hills there. Within a few years, a camp of tents had grown into a bustling city.",
+      "levels": {
+        "starter": "Gold was found in the hills. Then a city grew fast!",
+        "early": "Johannesburg began in 1886, when gold was found. A camp of tents quickly grew into a city!",
+        "growing": "Johannesburg was born in 1886, when gold was discovered in its hills. Within a few years, a camp of tents had grown into a busy city!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The hills around Johannesburg have given up more gold than anywhere else on Earth. About 40 percent of all the gold ever mined in the world came from there.",
+      "levels": {
+        "starter": "No place on Earth gave more gold! It came from hills by Johannesburg.",
+        "early": "Lots of gold came from the hills near Johannesburg. No place on Earth has given more!",
+        "growing": "No place on Earth has given up more gold than the hills around Johannesburg. In fact, about 40 percent of all the gold ever mined came from there!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Just outside Johannesburg are caves where scientists found bones of human relatives who lived more than 2 million years ago. The area is called the Cradle of Humankind.",
+      "levels": {
+        "starter": "Caves near Johannesburg hold very old bones! They are from our long-ago relatives.",
+        "early": "Scientists found very old bones in caves near Johannesburg. They are from human relatives. They lived more than 2 million years ago!",
+        "growing": "Just outside Johannesburg are caves where scientists found bones of human relatives. They lived more than 2 million years ago! The area is called the Cradle of Humankind."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Loud gray birds called hadedas wake up Johannesburg every morning with their honking cry. The city also has a zoo and a nearby park where lions roam.",
+      "levels": {
+        "starter": "Loud gray birds wake up Johannesburg! They honk each morning.",
+        "early": "Loud gray birds called hadedas honk every morning in Johannesburg. They wake up the whole city!",
+        "growing": "Every morning, loud gray birds called hadedas wake up Johannesburg with their honking cry. The city also has a zoo and a nearby park where lions roam!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is huge in Johannesburg. When the Soweto teams Kaizer Chiefs and Orlando Pirates play each other, the whole city stops to watch.",
+      "levels": {
+        "starter": "Soccer is huge in Johannesburg! One big game stops the whole city.",
+        "early": "Soccer is huge in Johannesburg. When Kaizer Chiefs play Orlando Pirates, the city stops!",
+        "growing": "Soccer is huge in Johannesburg. Kaizer Chiefs and Orlando Pirates are two Soweto teams. When they play each other, the whole city stops to watch!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Miriam Makeba, a singer known as Mama Africa, was born in Johannesburg. Later, a dance music called kwaito was born in the city's townships.",
+      "levels": {
+        "starter": "Miriam Makeba was born in Johannesburg. People called her Mama Africa!",
+        "early": "The singer Miriam Makeba was born in Johannesburg. She was known as Mama Africa! Later, kwaito dance music began there.",
+        "growing": "The singer Miriam Makeba was born in Johannesburg, and people knew her as Mama Africa. Later, a dance music called kwaito began in the city's townships!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Nelson Mandela lived for years in a small red brick house in Soweto, Johannesburg. It is now a museum where visitors can see his family photos and old shoes.",
+      "levels": {
+        "starter": "Mandela once lived in a red house. Now it is a museum!",
+        "early": "Nelson Mandela lived in a small brick house in Soweto. Now it is a museum with his old shoes!",
+        "growing": "For years, Nelson Mandela lived in a small red brick house in Soweto, Johannesburg. It is now a museum. Visitors can see his family photos and old shoes!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "In Johannesburg, Christmas comes in the middle of summer, so families celebrate with a braai in the sunshine and a swim instead of snow.",
+      "levels": {
+        "starter": "Christmas in Johannesburg is in summer! Families swim and grill.",
+        "early": "In Johannesburg, Christmas comes in summer. Families have a braai and a swim, not snow!",
+        "growing": "In Johannesburg, Christmas comes in the middle of summer. So families celebrate with a braai in the sunshine. They have a swim instead of snow!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Johannesburg is South Africa's biggest city but not its capital. It is home to the Constitutional Court, the country's highest court, built on the site of an old prison.",
+      "levels": {
+        "starter": "Johannesburg is very big. But it is not the capital!",
+        "early": "Johannesburg is South Africa's biggest city. But it is not the capital! The highest court is there.",
+        "growing": "Johannesburg is South Africa's biggest city, but it is not the capital. It is home to the Constitutional Court, the country's highest court. It was built where an old prison once stood!"
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-flk",
   "facts": [
-    { "topic": "geography", "text": "Stanley is the capital of the Falkland Islands, a group of windy islands in the South Atlantic Ocean about 300 miles east of the southern tip of South America." },
-    { "topic": "geography", "text": "Stanley sits on the island of East Falkland, wrapped around a sheltered harbor where ships can drop anchor out of the wind." },
-    { "topic": "science", "text": "Because the Falkland Islands are in the Southern Hemisphere, the seasons in Stanley are flipped, so July is the middle of winter and Christmas comes in the middle of summer." },
-    { "topic": "population", "text": "Only about 2,500 people live in Stanley, but that is most of the people in the whole Falkland Islands, which makes it one of the smallest capital cities in the world." },
-    { "topic": "culture", "text": "Houses in Stanley have metal roofs painted bright red, green and blue, so the little town looks cheerful even on gray, blustery days." },
-    { "topic": "landmarks", "text": "Christ Church Cathedral in Stanley is the southernmost Anglican cathedral in the world, and right beside it stands an arch made from the giant jawbones of two blue whales." },
-    { "topic": "landmarks", "text": "Old wooden sailing ships that limped into Stanley for repairs long ago were left behind, and their worn hulls still rest in the harbor, including a tall ship called the Lady Elizabeth." },
-    { "topic": "landmarks", "text": "At Gypsy Cove, a short drive from Stanley, you can walk along a white sand beach and watch penguins waddle in and out of their burrows." },
-    { "topic": "animals", "text": "Magellanic penguins nest in burrows dug into the grassy hills near Stanley, and they bray so loudly that people call them jackass penguins." },
-    { "topic": "animals", "text": "The Falkland Islands are home to five kinds of penguins, including king penguins and rockhoppers that hop up steep rocky cliffs with both feet together." },
-    { "topic": "animals", "text": "Dolphins often swim right into Stanley Harbour, and sea lions and elephant seals rest on beaches not far from town." },
-    { "topic": "language", "text": "People in Stanley speak English with an accent that sounds a bit British, and islanders sometimes call themselves Kelpers after the seaweed called kelp that grows thick along the shore." },
-    { "topic": "food", "text": "A favorite tradition in Stanley is smoko, a mid-morning break for tea and homemade cakes, and families also love lamb and mutton from the islands' many sheep farms." },
-    { "topic": "food", "text": "Islanders in Stanley pick tiny red berries called diddle-dee from low bushes on the hills and cook them into sweet jam." },
-    { "topic": "religion", "text": "Most people in Stanley are Christian, and the town has both an Anglican cathedral and a small Catholic church, where the community gathers for Christmas services in the summer sunshine." },
-    { "topic": "history", "text": "Stanley was founded in the 1840s and named after Lord Stanley, a British official, when the capital was moved from an older town to this better harbor." },
-    { "topic": "history", "text": "In the days of sailing ships, boats battered by storms near Cape Horn often stopped in Stanley to be fixed, and the town grew up around the repair yards." },
-    { "topic": "government", "text": "The Falkland Islands belong to the United Kingdom, and in Stanley the governor lives in a big white house called Government House with a lovely garden behind glass." },
-    { "topic": "culture", "text": "Outside Stanley, Falkland Islanders call the countryside the Camp, and more than half a million sheep graze there, far more sheep than people." },
-    { "topic": "holidays", "text": "Just after Christmas, families in Stanley gather for the Stanley Sports, two days of horse races, foot races and games on the edge of town." },
-    { "topic": "sports", "text": "The Falkland Islands send athletes from Stanley to the Island Games, a friendly competition between small islands from all around the world." },
-    { "topic": "fun", "text": "Stanley has red British telephone boxes and red post boxes, and almost everyone drives a sturdy four-wheel-drive truck because the roads outside town are made of gravel." },
-    { "topic": "science", "text": "There are almost no native trees on the Falkland Islands, so the trees you see in Stanley's gardens were planted by people and lean sideways from the constant wind." },
-    { "topic": "people", "text": "Charles Darwin visited the Falkland Islands twice in the 1830s aboard a ship called the Beagle, collecting plants, animals and fossils to study." },
-    { "topic": "culture", "text": "For many years, families in Stanley heated their homes by burning peat, a soft, dark soil cut from the boggy hills and dried in the wind." }
+    {
+      "topic": "geography",
+      "text": "Stanley is the capital of the Falkland Islands, a group of windy islands in the South Atlantic Ocean about 300 miles east of the southern tip of South America.",
+      "levels": {
+        "starter": "Stanley is on windy islands. They are far out in the ocean!",
+        "early": "Stanley is the capital of the Falkland Islands. These windy islands are in the South Atlantic Ocean!",
+        "growing": "Stanley is the capital of the Falkland Islands. These windy islands lie in the South Atlantic Ocean. They are about 300 miles east of the southern tip of South America."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Stanley sits on the island of East Falkland, wrapped around a sheltered harbor where ships can drop anchor out of the wind.",
+      "levels": {
+        "starter": "Stanley wraps around a harbor. Ships stay out of the wind there!",
+        "early": "Stanley sits on the island of East Falkland. It wraps around a harbor. Ships hide from the wind there!",
+        "growing": "Stanley sits on the island of East Falkland. It wraps around a sheltered harbor where ships drop anchor out of the wind."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Because the Falkland Islands are in the Southern Hemisphere, the seasons in Stanley are flipped, so July is the middle of winter and Christmas comes in the middle of summer.",
+      "levels": {
+        "starter": "In Stanley, Christmas comes in summer! July is in winter.",
+        "early": "In Stanley, the seasons are flipped. July is the middle of winter! Christmas comes in summer.",
+        "growing": "The Falkland Islands are in the Southern Hemisphere, so the seasons in Stanley are flipped. July is the middle of winter, and Christmas comes in the middle of summer!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Only about 2,500 people live in Stanley, but that is most of the people in the whole Falkland Islands, which makes it one of the smallest capital cities in the world.",
+      "levels": {
+        "starter": "Stanley is a tiny capital! Not many people live there.",
+        "early": "Stanley is one of the world's smallest capitals! Only about 2,500 people live there. That is most of the islanders!",
+        "growing": "Only about 2,500 people live in Stanley. Still, that is most of the people in the whole Falkland Islands! It is one of the smallest capital cities in the world."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Houses in Stanley have metal roofs painted bright red, green and blue, so the little town looks cheerful even on gray, blustery days.",
+      "levels": {
+        "starter": "Stanley has red, green, and blue roofs! The town looks cheerful.",
+        "early": "Houses in Stanley have metal roofs painted bright colors. They are red, green, and blue! The town looks cheerful on gray days.",
+        "growing": "Houses in Stanley have metal roofs painted bright red, green, and blue. The little town looks cheerful, even on gray, blustery days!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Christ Church Cathedral in Stanley is the southernmost Anglican cathedral in the world, and right beside it stands an arch made from the giant jawbones of two blue whales.",
+      "levels": {
+        "starter": "Whale bones make an arch in Stanley! It stands by a church.",
+        "early": "Christ Church Cathedral is in Stanley. No Anglican cathedral is farther south! Beside it is an arch of whale jawbones.",
+        "growing": "Christ Church Cathedral in Stanley is the southernmost Anglican cathedral in the world. Right beside it stands an arch made from the jawbones of two blue whales!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Old wooden sailing ships that limped into Stanley for repairs long ago were left behind, and their worn hulls still rest in the harbor, including a tall ship called the Lady Elizabeth.",
+      "levels": {
+        "starter": "Old ships still sit in Stanley's harbor! They came long ago.",
+        "early": "Long ago, old sailing ships came to Stanley for repairs. Some were left behind! Their hulls still rest in the harbor.",
+        "growing": "Long ago, old wooden ships limped into Stanley for repairs. They were left behind, and their worn hulls still rest in the harbor. One is a tall ship called the Lady Elizabeth!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "At Gypsy Cove, a short drive from Stanley, you can walk along a white sand beach and watch penguins waddle in and out of their burrows.",
+      "levels": {
+        "starter": "Gypsy Cove is near Stanley. Penguins waddle in and out of holes!",
+        "early": "Gypsy Cove is a short drive from Stanley. Walk on its white sand beach! Watch penguins waddle in and out of burrows.",
+        "growing": "At Gypsy Cove, near Stanley, you can walk along a white sand beach. Watch the penguins waddle in and out of their burrows!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Magellanic penguins nest in burrows dug into the grassy hills near Stanley, and they bray so loudly that people call them jackass penguins.",
+      "levels": {
+        "starter": "Penguins near Stanley live in holes. They bray so loudly!",
+        "early": "Magellanic penguins nest in burrows in the hills near Stanley. They bray so loudly! People call them jackass penguins.",
+        "growing": "Magellanic penguins nest in burrows dug into the grassy hills near Stanley. They bray so loudly that people call them jackass penguins!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Falkland Islands are home to five kinds of penguins, including king penguins and rockhoppers that hop up steep rocky cliffs with both feet together.",
+      "levels": {
+        "starter": "The islands have five kinds of penguins! Some hop up rocks.",
+        "early": "Five kinds of penguins live on the Falkland Islands. Rockhoppers hop up steep cliffs with both feet together!",
+        "growing": "The Falkland Islands are home to five kinds of penguins, including king penguins. Rockhoppers hop up steep, rocky cliffs with both feet together!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Dolphins often swim right into Stanley Harbour, and sea lions and elephant seals rest on beaches not far from town.",
+      "levels": {
+        "starter": "Dolphins swim into Stanley's harbor! Seals rest on the beach.",
+        "early": "Dolphins often swim right into Stanley Harbour. Sea lions and elephant seals rest on beaches nearby!",
+        "growing": "Dolphins often swim right into Stanley Harbour. Not far from town, sea lions and elephant seals rest on the beaches."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Stanley speak English with an accent that sounds a bit British, and islanders sometimes call themselves Kelpers after the seaweed called kelp that grows thick along the shore.",
+      "levels": {
+        "starter": "People in Stanley speak English! Some call themselves Kelpers.",
+        "early": "People in Stanley speak English. It sounds a bit British! Some call themselves Kelpers, after seaweed called kelp.",
+        "growing": "People in Stanley speak English with an accent that sounds a bit British. Islanders sometimes call themselves Kelpers. The name comes from kelp, a seaweed that grows thick along the shore."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite tradition in Stanley is smoko, a mid-morning break for tea and homemade cakes, and families also love lamb and mutton from the islands' many sheep farms.",
+      "levels": {
+        "starter": "Smoko is tea and cake time! It comes in the morning.",
+        "early": "Smoko is a favorite tradition in Stanley. It is a mid-morning break for tea and homemade cakes! Families also love lamb.",
+        "growing": "A favorite tradition in Stanley is smoko, a mid-morning break for tea and homemade cakes. Families also love lamb and mutton from the islands' many sheep farms."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Islanders in Stanley pick tiny red berries called diddle-dee from low bushes on the hills and cook them into sweet jam.",
+      "levels": {
+        "starter": "People in Stanley pick tiny red berries. They make sweet jam!",
+        "early": "Islanders in Stanley pick tiny red berries called diddle-dee. They cook them into sweet jam!",
+        "growing": "Islanders in Stanley pick tiny red berries called diddle-dee from low bushes on the hills. Then they cook them into sweet jam!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Stanley are Christian, and the town has both an Anglican cathedral and a small Catholic church, where the community gathers for Christmas services in the summer sunshine.",
+      "levels": {
+        "starter": "Most people in Stanley are Christian. Christmas church is in the summer sun!",
+        "early": "Most people in Stanley are Christian. The town has an Anglican cathedral and a Catholic church. Christmas services are in summer!",
+        "growing": "Most people in Stanley are Christian. The town has both an Anglican cathedral and a small Catholic church. People gather there for Christmas services in the summer sunshine!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Stanley was founded in the 1840s and named after Lord Stanley, a British official, when the capital was moved from an older town to this better harbor.",
+      "levels": {
+        "starter": "Stanley is named after Lord Stanley! The capital moved here for its harbor.",
+        "early": "Stanley was founded in the 1840s. It is named after Lord Stanley. The capital moved there for its better harbor.",
+        "growing": "Stanley was founded in the 1840s. The capital was moved there from an older town because of its better harbor. It was named after Lord Stanley, a British official."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In the days of sailing ships, boats battered by storms near Cape Horn often stopped in Stanley to be fixed, and the town grew up around the repair yards.",
+      "levels": {
+        "starter": "Ships hit by storms came to Stanley. They got fixed there!",
+        "early": "Storms near Cape Horn battered sailing ships. Many stopped in Stanley to be fixed! The town grew around the repair yards.",
+        "growing": "In the days of sailing ships, storms near Cape Horn battered many boats. They often stopped in Stanley to be fixed. The town grew up around the repair yards."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The Falkland Islands belong to the United Kingdom, and in Stanley the governor lives in a big white house called Government House with a lovely garden behind glass.",
+      "levels": {
+        "starter": "The islands belong to the UK. The governor has a big white house!",
+        "early": "The Falkland Islands belong to the United Kingdom. In Stanley, the governor lives in Government House. It is big and white!",
+        "growing": "The Falkland Islands belong to the United Kingdom. In Stanley, the governor lives in a big white house called Government House. It has a lovely garden behind glass!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Outside Stanley, Falkland Islanders call the countryside the Camp, and more than half a million sheep graze there, far more sheep than people.",
+      "levels": {
+        "starter": "There are far more sheep than people! They live out in the Camp.",
+        "early": "Outside Stanley, the countryside is called the Camp. More than half a million sheep live there. Sheep far outnumber people!",
+        "growing": "Falkland Islanders call the countryside outside Stanley the Camp. More than half a million sheep graze there, far more sheep than people!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Just after Christmas, families in Stanley gather for the Stanley Sports, two days of horse races, foot races and games on the edge of town.",
+      "levels": {
+        "starter": "After Christmas, Stanley has horse races! People run races too.",
+        "early": "Just after Christmas, families gather for the Stanley Sports. There are two days of horse races and foot races!",
+        "growing": "Just after Christmas, families in Stanley gather for the Stanley Sports. It has two days of horse races, foot races, and games at the town's edge!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The Falkland Islands send athletes from Stanley to the Island Games, a friendly competition between small islands from all around the world.",
+      "levels": {
+        "starter": "Stanley athletes go to the Island Games! Small islands from all over compete.",
+        "early": "Athletes from Stanley go to the Island Games. Small islands from around the world take part!",
+        "growing": "The Falkland Islands send athletes from Stanley to the Island Games. It is a friendly competition between small islands from all around the world."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Stanley has red British telephone boxes and red post boxes, and almost everyone drives a sturdy four-wheel-drive truck because the roads outside town are made of gravel.",
+      "levels": {
+        "starter": "Stanley has red phone boxes! Most people drive big trucks.",
+        "early": "Stanley has red British phone boxes and post boxes. Almost everyone drives a sturdy truck. Roads outside town are gravel!",
+        "growing": "Stanley has red British telephone boxes and red post boxes. Almost everyone drives a sturdy four-wheel-drive truck, because the roads outside town are gravel."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "There are almost no native trees on the Falkland Islands, so the trees you see in Stanley's gardens were planted by people and lean sideways from the constant wind.",
+      "levels": {
+        "starter": "The wind in Stanley never stops. Trees there lean to the side!",
+        "early": "The Falkland Islands have almost no native trees. People planted the trees in Stanley's gardens. The wind makes them lean sideways!",
+        "growing": "There are almost no native trees on the Falkland Islands. The trees in Stanley's gardens were planted by people. They lean sideways from the constant wind!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Charles Darwin visited the Falkland Islands twice in the 1830s aboard a ship called the Beagle, collecting plants, animals and fossils to study.",
+      "levels": {
+        "starter": "Charles Darwin came to the islands twice! He collected plants and animals.",
+        "early": "Charles Darwin visited the Falkland Islands twice. He sailed on a ship called the Beagle! He collected plants, animals, and fossils.",
+        "growing": "Charles Darwin visited the Falkland Islands twice in the 1830s. He sailed aboard a ship called the Beagle. He collected plants, animals, and fossils to study."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "For many years, families in Stanley heated their homes by burning peat, a soft, dark soil cut from the boggy hills and dried in the wind.",
+      "levels": {
+        "starter": "Stanley families once burned peat for heat. Peat is soft, dark soil!",
+        "early": "For many years, families in Stanley burned peat for heat. Peat is soft, dark soil from boggy hills.",
+        "growing": "For many years, families in Stanley heated their homes by burning peat. Peat is a soft, dark soil cut from boggy hills and dried in the wind."
+      }
+    }
   ]
 }

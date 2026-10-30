@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-ga",
   "facts": [
-    { "topic": "geography", "text": "Atlanta sits about 1,000 feet above sea level in the rolling hills of northern Georgia, higher than most big cities in the eastern United States." },
-    { "topic": "geography", "text": "A line called the Eastern Continental Divide runs right through Atlanta. Rain that falls on one side flows to the Atlantic Ocean, and rain on the other side flows to the Gulf of Mexico!" },
-    { "topic": "geography", "text": "Atlanta is called the City in a Forest because so many trees shade its streets and neighborhoods. From an airplane, much of the city looks like a green woodland." },
-    { "topic": "geography", "text": "Just east of Atlanta rises Stone Mountain, a giant dome of gray granite more than 800 feet high. You can hike up its bare rock or ride a cable car to the top." },
-    { "topic": "population", "text": "About half a million people live inside Atlanta's city limits, and about six million live in the whole metro area, making it one of the biggest city regions in the South." },
-    { "topic": "landmarks", "text": "The Georgia Aquarium in Atlanta is one of the largest aquariums in the world. Its biggest tank holds more than six million gallons of water and is home to enormous whale sharks." },
-    { "topic": "landmarks", "text": "Centennial Olympic Park was built for the 1996 Summer Olympics. Its Fountain of Rings shoots water in the shape of the five Olympic rings, and kids run through the jets on hot days." },
-    { "topic": "landmarks", "text": "The Fox Theatre in Atlanta has a ceiling painted like a night sky, with twinkling stars and clouds that slowly drift across it during shows." },
-    { "topic": "landmarks", "text": "Doctor Martin Luther King Junior was born in Atlanta. Visitors can see the house where he grew up and the Ebenezer Baptist Church where he preached about peace and fairness for all." },
-    { "topic": "language", "text": "People in Atlanta speak English with a warm Southern sound, and many say y'all when they mean all of you. More than 100 other languages are spoken in homes around the city." },
-    { "topic": "food", "text": "Atlanta loves Southern food like fried chicken, peach cobbler, and sweet iced tea. Grits, a creamy dish made from ground corn, are a breakfast favorite." },
-    { "topic": "food", "text": "Coca-Cola was invented in Atlanta in 1886 by a pharmacist named John Pemberton. The company still has its home there, and a museum lets visitors taste sodas from around the world." },
-    { "topic": "culture", "text": "So many movies and television shows are filmed in Atlanta that people call it the Hollywood of the South." },
-    { "topic": "culture", "text": "Atlanta is home to the largest group of historically Black colleges and universities in the country, and their marching bands and homecoming parades are famous for their energy." },
-    { "topic": "religion", "text": "Atlanta has hundreds of churches, including the Ebenezer Baptist Church. In the suburbs stands one of the largest Hindu temples outside of India, carved from marble and limestone." },
-    { "topic": "history", "text": "Atlanta began in 1837 as the end of a railroad line and was first called Terminus, which means the end. Trains still rumble through the city every day." },
-    { "topic": "history", "text": "Long ago, much of Atlanta burned during a war, but the people rebuilt it. That is why the city's symbol is the phoenix, a mythical bird that rises again from the ashes." },
-    { "topic": "animals", "text": "Zoo Atlanta is famous for its gorillas. For many years its most famous resident was a gorilla named Willie B., and the zoo has one of the largest gorilla families in the country." },
-    { "topic": "sports", "text": "Every Fourth of July, about 60,000 runners pound down Peachtree Street in the Peachtree Road Race, a run of about six miles that is one of the biggest races of its kind in the world." },
-    { "topic": "music", "text": "Atlanta is one of the most important cities in the world for hip-hop music, and many famous rappers and singers got their start performing there." },
-    { "topic": "holidays", "text": "Every January, Atlanta celebrates Martin Luther King Junior Day with special services at Ebenezer Baptist Church, parades, and days of helping others." },
-    { "topic": "government", "text": "Atlanta is the capital of Georgia. The State Capitol's dome is covered in real gold that was mined in the north Georgia mountains near a town called Dahlonega." },
-    { "topic": "science", "text": "Atlanta's airport is one of the busiest in the world, with more than 2,000 flights taking off and landing every day. The city is also home to the Centers for Disease Control, where scientists study germs and keep people healthy." },
-    { "topic": "fun", "text": "More than 70 streets in Atlanta have Peachtree in their name, so visitors get confused all the time. Peachtree Street, Peachtree Road, Peachtree Circle, Peachtree Lane, and more!" },
-    { "topic": "people", "text": "Hank Aaron hit his record-breaking 715th home run in Atlanta in 1974, and the author Margaret Mitchell wrote her famous book Gone with the Wind in a small apartment in the city." }
+    {
+      "topic": "geography",
+      "text": "Atlanta sits about 1,000 feet above sea level in the rolling hills of northern Georgia, higher than most big cities in the eastern United States.",
+      "levels": {
+        "starter": "Atlanta sits high up in the hills. It is in Georgia!",
+        "early": "Atlanta sits about 1,000 feet above the sea. It is higher than most big eastern cities!",
+        "growing": "Atlanta sits about 1,000 feet above sea level in the rolling hills of northern Georgia. That is higher than most big cities in the eastern United States!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "A line called the Eastern Continental Divide runs right through Atlanta. Rain that falls on one side flows to the Atlantic Ocean, and rain on the other side flows to the Gulf of Mexico!",
+      "levels": {
+        "starter": "A line runs through Atlanta. Rain flows two ways from it!",
+        "early": "A line runs right through Atlanta. Rain on one side flows to the Atlantic. The rest flows to the Gulf of Mexico!",
+        "growing": "A line called the Eastern Continental Divide runs right through Atlanta. Rain on one side flows to the Atlantic Ocean. Rain on the other side flows to the Gulf of Mexico!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Atlanta is called the City in a Forest because so many trees shade its streets and neighborhoods. From an airplane, much of the city looks like a green woodland.",
+      "levels": {
+        "starter": "Atlanta has lots and lots of trees. It is a City in a Forest!",
+        "early": "Atlanta is called the City in a Forest. So many trees shade its streets! From a plane, it looks green.",
+        "growing": "Atlanta is called the City in a Forest because so many trees shade its streets. From an airplane, much of the city looks like a green woodland."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Just east of Atlanta rises Stone Mountain, a giant dome of gray granite more than 800 feet high. You can hike up its bare rock or ride a cable car to the top.",
+      "levels": {
+        "starter": "Stone Mountain is a giant gray rock. You can ride to the top!",
+        "early": "Stone Mountain is a giant gray rock dome. It is more than 800 feet high! You can ride a cable car up.",
+        "growing": "Stone Mountain rises just east of Atlanta. It is a giant dome of gray granite more than 800 feet high! You can hike up or ride a cable car to the top."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About half a million people live inside Atlanta's city limits, and about six million live in the whole metro area, making it one of the biggest city regions in the South.",
+      "levels": {
+        "starter": "Lots of people live in Atlanta. Even more live nearby!",
+        "early": "About half a million people live in Atlanta. About six million live in the whole area!",
+        "growing": "About half a million people live inside Atlanta's city limits. About six million live in the whole metro area. That makes it one of the biggest city regions in the South!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Georgia Aquarium in Atlanta is one of the largest aquariums in the world. Its biggest tank holds more than six million gallons of water and is home to enormous whale sharks.",
+      "levels": {
+        "starter": "Atlanta has a huge fish tank. Whale sharks swim in it!",
+        "early": "The Georgia Aquarium is one of the world's biggest aquariums. Its biggest tank is home to huge whale sharks!",
+        "growing": "The Georgia Aquarium in Atlanta is one of the largest aquariums in the world. Its biggest tank holds more than six million gallons of water. Enormous whale sharks live there!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Centennial Olympic Park was built for the 1996 Summer Olympics. Its Fountain of Rings shoots water in the shape of the five Olympic rings, and kids run through the jets on hot days.",
+      "levels": {
+        "starter": "A big fountain makes Olympic rings. Kids run through the water!",
+        "early": "Centennial Olympic Park has the Fountain of Rings. It shoots water shaped like the Olympic rings! Kids run through on hot days.",
+        "growing": "Centennial Olympic Park was built for the 1996 Summer Olympics. Its Fountain of Rings shoots water in the shape of the five Olympic rings. Kids run through the jets on hot days!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Fox Theatre in Atlanta has a ceiling painted like a night sky, with twinkling stars and clouds that slowly drift across it during shows.",
+      "levels": {
+        "starter": "The Fox Theatre has a painted sky. It has twinkling stars!",
+        "early": "The Fox Theatre in Atlanta has a night sky ceiling. Stars twinkle and clouds drift across it during shows!",
+        "growing": "The Fox Theatre in Atlanta has a ceiling painted like a night sky. During shows, stars twinkle and clouds slowly drift across it!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Doctor Martin Luther King Junior was born in Atlanta. Visitors can see the house where he grew up and the Ebenezer Baptist Church where he preached about peace and fairness for all.",
+      "levels": {
+        "starter": "Doctor King was born in Atlanta. He spoke about peace and fairness!",
+        "early": "Doctor Martin Luther King Junior was born in Atlanta. Visitors can see his home and church. He preached about peace there!",
+        "growing": "Doctor Martin Luther King Junior was born in Atlanta. Visitors can see the house where he grew up. They can also visit Ebenezer Baptist Church, where he preached about peace and fairness."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Atlanta speak English with a warm Southern sound, and many say y'all when they mean all of you. More than 100 other languages are spoken in homes around the city.",
+      "levels": {
+        "starter": "People in Atlanta say y'all. It means all of you!",
+        "early": "People in Atlanta speak English with a warm Southern sound. Many say y'all for all of you!",
+        "growing": "People in Atlanta speak English with a warm Southern sound. Many say y'all when they mean all of you! More than 100 other languages are spoken in city homes."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Atlanta loves Southern food like fried chicken, peach cobbler, and sweet iced tea. Grits, a creamy dish made from ground corn, are a breakfast favorite.",
+      "levels": {
+        "starter": "Atlanta loves fried chicken and sweet tea. Yum!",
+        "early": "Atlanta loves fried chicken, peach cobbler, and sweet iced tea. Grits made from corn are a breakfast favorite!",
+        "growing": "Atlanta loves Southern food like fried chicken, peach cobbler, and sweet iced tea. Grits, a creamy dish made from ground corn, are a favorite breakfast!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Coca-Cola was invented in Atlanta in 1886 by a pharmacist named John Pemberton. The company still has its home there, and a museum lets visitors taste sodas from around the world.",
+      "levels": {
+        "starter": "Coca-Cola was first made in Atlanta! Its home is still there.",
+        "early": "Coca-Cola was invented in Atlanta by John Pemberton. Its museum lets you taste sodas from around the world!",
+        "growing": "Coca-Cola was invented in Atlanta in 1886 by a pharmacist named John Pemberton. The company still has its home there. A museum lets visitors taste sodas from around the world!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "So many movies and television shows are filmed in Atlanta that people call it the Hollywood of the South.",
+      "levels": {
+        "starter": "Lots of movies are made in Atlanta. It is the Hollywood of the South!",
+        "early": "So many movies and TV shows are filmed in Atlanta! People call it the Hollywood of the South.",
+        "growing": "So many movies and television shows are filmed in Atlanta. That is why people call it the Hollywood of the South!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Atlanta is home to the largest group of historically Black colleges and universities in the country, and their marching bands and homecoming parades are famous for their energy.",
+      "levels": {
+        "starter": "Atlanta has many Black colleges. Their bands have lots of energy!",
+        "early": "Atlanta has the most historically Black colleges in the country. Their marching bands and parades are full of energy!",
+        "growing": "Atlanta has the country's largest group of historically Black colleges and universities. Their marching bands and homecoming parades are famous for their energy!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Atlanta has hundreds of churches, including the Ebenezer Baptist Church. In the suburbs stands one of the largest Hindu temples outside of India, carved from marble and limestone.",
+      "levels": {
+        "starter": "Atlanta has lots of churches. It has a big Hindu temple too!",
+        "early": "Atlanta has hundreds of churches. Nearby is a huge Hindu temple made of marble!",
+        "growing": "Atlanta has hundreds of churches, including Ebenezer Baptist Church. In the suburbs stands one of the largest Hindu temples outside of India. It is carved from marble and limestone."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Atlanta began in 1837 as the end of a railroad line and was first called Terminus, which means the end. Trains still rumble through the city every day.",
+      "levels": {
+        "starter": "Atlanta began where train tracks ended. Its first name meant the end!",
+        "early": "Atlanta began at the end of a railroad line. It was first called Terminus, which means the end!",
+        "growing": "Atlanta began in 1837 at the end of a railroad line. It was first called Terminus, which means the end. Trains still rumble through the city every day!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, much of Atlanta burned during a war, but the people rebuilt it. That is why the city's symbol is the phoenix, a mythical bird that rises again from the ashes.",
+      "levels": {
+        "starter": "Long ago, much of Atlanta burned. The people built it again!",
+        "early": "Long ago, much of Atlanta burned, but people rebuilt it. Its symbol is the phoenix, a bird that rises again!",
+        "growing": "Long ago, much of Atlanta burned during a war, but the people rebuilt it. That is why the city's symbol is the phoenix. This mythical bird rises again from the ashes!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Zoo Atlanta is famous for its gorillas. For many years its most famous resident was a gorilla named Willie B., and the zoo has one of the largest gorilla families in the country.",
+      "levels": {
+        "starter": "Zoo Atlanta has lots of gorillas! One was named Willie B.",
+        "early": "Zoo Atlanta is famous for its gorillas. It has a very big gorilla family! One famous gorilla was Willie B.",
+        "growing": "Zoo Atlanta is famous for its gorillas. It has one of the largest gorilla families in the country! For many years, its most famous resident was a gorilla named Willie B."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Every Fourth of July, about 60,000 runners pound down Peachtree Street in the Peachtree Road Race, a run of about six miles that is one of the biggest races of its kind in the world.",
+      "levels": {
+        "starter": "Lots of people run down Peachtree Street! It is on the Fourth of July.",
+        "early": "About 60,000 runners race down Peachtree Street! It happens every Fourth of July. The race is about six miles long.",
+        "growing": "Every Fourth of July, about 60,000 runners pound down Peachtree Street. The Peachtree Road Race is about six miles long. It is among the world's biggest races of its kind!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Atlanta is one of the most important cities in the world for hip-hop music, and many famous rappers and singers got their start performing there.",
+      "levels": {
+        "starter": "Hip-hop music is big in Atlanta! Many famous rappers started there.",
+        "early": "Atlanta is very important for hip-hop music. Many famous rappers and singers got their start there!",
+        "growing": "Atlanta is one of the most important cities in the world for hip-hop music. Many famous rappers and singers got their start performing there!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every January, Atlanta celebrates Martin Luther King Junior Day with special services at Ebenezer Baptist Church, parades, and days of helping others.",
+      "levels": {
+        "starter": "Atlanta celebrates Martin Luther King Junior Day! People help others.",
+        "early": "Every January, Atlanta celebrates Martin Luther King Junior Day. There are parades and days of helping others!",
+        "growing": "Every January, Atlanta celebrates Martin Luther King Junior Day. There are special services at Ebenezer Baptist Church, parades, and days of helping others."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Atlanta is the capital of Georgia. The State Capitol's dome is covered in real gold that was mined in the north Georgia mountains near a town called Dahlonega.",
+      "levels": {
+        "starter": "Atlanta is the capital of Georgia. Its dome has real gold!",
+        "early": "Atlanta is the capital of Georgia. The State Capitol's dome is covered in real gold! It came from Georgia mountains.",
+        "growing": "Atlanta is the capital of Georgia. The State Capitol's dome is covered in real gold. It was mined in the north Georgia mountains near a town called Dahlonega!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Atlanta's airport is one of the busiest in the world, with more than 2,000 flights taking off and landing every day. The city is also home to the Centers for Disease Control, where scientists study germs and keep people healthy.",
+      "levels": {
+        "starter": "Atlanta has a very busy airport. Lots of planes fly every day!",
+        "early": "Atlanta's airport is one of the busiest in the world! Scientists in Atlanta also study germs to keep people healthy.",
+        "growing": "Atlanta's airport is one of the busiest in the world. More than 2,000 flights come and go each day! The city also has the Centers for Disease Control, where scientists study germs."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "More than 70 streets in Atlanta have Peachtree in their name, so visitors get confused all the time. Peachtree Street, Peachtree Road, Peachtree Circle, Peachtree Lane, and more!",
+      "levels": {
+        "starter": "Many Atlanta streets are called Peachtree! Visitors get mixed up.",
+        "early": "More than 70 Atlanta streets have Peachtree in their names! Visitors get confused all the time.",
+        "growing": "More than 70 streets in Atlanta have Peachtree in their name. Visitors get confused all the time! There is Peachtree Street, Peachtree Road, Peachtree Lane, and more."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Hank Aaron hit his record-breaking 715th home run in Atlanta in 1974, and the author Margaret Mitchell wrote her famous book Gone with the Wind in a small apartment in the city.",
+      "levels": {
+        "starter": "Hank Aaron hit a record home run. It was in Atlanta!",
+        "early": "Hank Aaron hit his record-breaking 715th home run in Atlanta. Margaret Mitchell wrote a famous book there too!",
+        "growing": "Hank Aaron hit his record-breaking 715th home run in Atlanta in 1974. Margaret Mitchell wrote her famous book Gone with the Wind in a small apartment there."
+      }
+    }
   ]
 }

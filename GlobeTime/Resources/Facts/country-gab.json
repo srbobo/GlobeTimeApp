@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-africa",
   "facts": [
-    { "topic": "geography", "text": "Gabon is a country on the west coast of Central Africa, and the equator, the imaginary line around the middle of the Earth, runs right through it." },
-    { "topic": "geography", "text": "Almost 90 percent of Gabon is covered in thick green rainforest, one of the largest rainforests left anywhere on Earth." },
-    { "topic": "geography", "text": "The Ogooue River winds through the middle of Gabon, and for a long time boats on the river were the main way to travel inland." },
-    { "topic": "geography", "text": "The capital, Libreville, sits right on the Atlantic coast, where the ocean breeze helps cool the warm, steamy air." },
-    { "topic": "landmarks", "text": "Loango National Park is one of the only places on Earth where elephants and hippos stroll along sandy ocean beaches." },
-    { "topic": "landmarks", "text": "Deep in Gabon's Ivindo National Park, the Kongou Falls crash over wide rock steps in the middle of the jungle." },
-    { "topic": "landmarks", "text": "In Lope National Park, people carved pictures into rocks thousands of years ago, and some of those drawings can still be seen." },
-    { "topic": "food", "text": "A favorite dish in Gabon is nyembwe chicken, cooked in a rich red sauce made from palm nuts." },
-    { "topic": "food", "text": "Gabonese families eat cassava in many ways, including baton de manioc, a chewy stick wrapped and steamed in leaves." },
-    { "topic": "food", "text": "Plantains, which look like big bananas, are fried, boiled, or mashed for meals in Gabon almost every day." },
-    { "topic": "language", "text": "French is the official language of Gabon, and most children learn it at school along with their family's own language." },
-    { "topic": "language", "text": "People in Gabon speak about 40 different local languages, and the most common one is called Fang." },
-    { "topic": "culture", "text": "Gabon is famous for carved wooden masks with long faces and calm expressions, and some even inspired the painter Pablo Picasso." },
-    { "topic": "culture", "text": "Gabon set aside about a tenth of its land as 13 national parks so that its forests and animals would stay safe." },
-    { "topic": "religion", "text": "Most people in Gabon are Christian, and many families also honor the traditions and beliefs passed down from their ancestors." },
-    { "topic": "population", "text": "Only about 2 million people live in Gabon, and most of them live in just a few cities near the coast, leaving the forest quiet." },
-    { "topic": "history", "text": "The name Libreville means Free Town in French, because the city began as a home for people who had been set free long ago." },
-    { "topic": "history", "text": "More than 100 years ago, a doctor named Albert Schweitzer built a hospital in the riverside town of Lambarene and cared for people there for decades." },
-    { "topic": "animals", "text": "Gabon's forests are home to more forest elephants than any other country, and these elephants are smaller than the ones on the open plains." },
-    { "topic": "animals", "text": "Mandrills, monkeys with bright red and blue faces, live in Gabon in groups so large there can be hundreds in one troop!" },
-    { "topic": "animals", "text": "Humpback whales swim along Gabon's coast every year, and giant leatherback sea turtles crawl onto its beaches to lay their eggs." },
-    { "topic": "animals", "text": "Gorillas and chimpanzees both live in Gabon's rainforest, and scientists go there to watch how they play and care for their babies." },
-    { "topic": "science", "text": "At a place called Oklo in Gabon, scientists found rocks where nature made its own nuclear reactor about 2 billion years ago." },
-    { "topic": "music", "text": "Storytellers from the Fang people play a stringed instrument called the mvet, singing long tales of heroes late into the night." },
-    { "topic": "government", "text": "Gabon's flag has three stripes: green for its forests, yellow for the sun and the equator, and blue for the ocean." }
+    {
+      "topic": "geography",
+      "text": "Gabon is a country on the west coast of Central Africa, and the equator, the imaginary line around the middle of the Earth, runs right through it.",
+      "levels": {
+        "starter": "Gabon is in Africa. The equator runs right through it!",
+        "early": "Gabon is on the west coast of Central Africa. The equator runs right through it!",
+        "growing": "Gabon is a country on the west coast of Central Africa. The equator, an imaginary line around the middle of Earth, runs right through it!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Almost 90 percent of Gabon is covered in thick green rainforest, one of the largest rainforests left anywhere on Earth.",
+      "levels": {
+        "starter": "Almost all of Gabon is rainforest. It is thick and green!",
+        "early": "Almost 90 percent of Gabon is covered in rainforest. It is one of the largest left on Earth!",
+        "growing": "Almost 90 percent of Gabon is covered in thick green rainforest. It is one of the largest rainforests left anywhere on Earth!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Ogooue River winds through the middle of Gabon, and for a long time boats on the river were the main way to travel inland.",
+      "levels": {
+        "starter": "The Ogooue River runs through Gabon. People used boats to get around!",
+        "early": "The Ogooue River winds through the middle of Gabon. Long ago, boats were the main way to go inland.",
+        "growing": "The Ogooue River winds through the middle of Gabon. For a long time, boats on the river were the main way to travel inland."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The capital, Libreville, sits right on the Atlantic coast, where the ocean breeze helps cool the warm, steamy air.",
+      "levels": {
+        "starter": "Libreville sits by the ocean. A sea breeze cools the warm air!",
+        "early": "The capital, Libreville, sits on the Atlantic coast. The ocean breeze helps cool the warm, steamy air!",
+        "growing": "Gabon's capital, Libreville, sits right on the Atlantic coast. There, the ocean breeze helps cool the warm, steamy air."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Loango National Park is one of the only places on Earth where elephants and hippos stroll along sandy ocean beaches.",
+      "levels": {
+        "starter": "Elephants walk on beaches in Loango! So do hippos.",
+        "early": "At Loango National Park, elephants and hippos walk on beaches! Few other places on Earth have that.",
+        "growing": "At Loango National Park, elephants and hippos stroll along sandy ocean beaches. Very few other places on Earth have this!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Deep in Gabon's Ivindo National Park, the Kongou Falls crash over wide rock steps in the middle of the jungle.",
+      "levels": {
+        "starter": "Kongou Falls is in the jungle. Water crashes over big rock steps!",
+        "early": "Kongou Falls is deep in Gabon's jungle. The water crashes over wide rock steps!",
+        "growing": "The Kongou Falls are deep in Gabon's Ivindo National Park. In the middle of the jungle, the water crashes over wide rock steps!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In Lope National Park, people carved pictures into rocks thousands of years ago, and some of those drawings can still be seen.",
+      "levels": {
+        "starter": "People carved rock pictures long ago. You can still see some!",
+        "early": "In Lope National Park, people carved pictures into rocks. That was thousands of years ago! Some can still be seen.",
+        "growing": "Thousands of years ago, people carved pictures into rocks in Lope National Park. Some of those drawings can still be seen!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite dish in Gabon is nyembwe chicken, cooked in a rich red sauce made from palm nuts.",
+      "levels": {
+        "starter": "A favorite dish in Gabon is chicken. It has a red palm nut sauce!",
+        "early": "A favorite dish in Gabon is nyembwe chicken. It cooks in a red sauce made from palm nuts!",
+        "growing": "Nyembwe chicken is a favorite dish in Gabon. It is cooked in a rich red sauce made from palm nuts."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Gabonese families eat cassava in many ways, including baton de manioc, a chewy stick wrapped and steamed in leaves.",
+      "levels": {
+        "starter": "People in Gabon cook cassava many ways. One is a chewy stick!",
+        "early": "Gabonese families eat cassava in many ways. One is a chewy stick steamed in leaves!",
+        "growing": "Gabonese families eat cassava in many ways. One is baton de manioc, a chewy stick that is wrapped and steamed in leaves."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Plantains, which look like big bananas, are fried, boiled, or mashed for meals in Gabon almost every day.",
+      "levels": {
+        "starter": "Plantains look like big bananas. Gabon has them almost every day!",
+        "early": "Plantains look like big bananas. In Gabon, people eat them almost every day! They can be fried, boiled, or mashed.",
+        "growing": "Plantains look like big bananas. In Gabon, they are fried, boiled, or mashed for meals almost every day!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "French is the official language of Gabon, and most children learn it at school along with their family's own language.",
+      "levels": {
+        "starter": "Kids in Gabon learn French at school! They also speak a family language.",
+        "early": "French is the official language of Gabon. Most kids learn it at school. They also speak their family's language.",
+        "growing": "French is the official language of Gabon. Most children learn it at school, along with their own family's language."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Gabon speak about 40 different local languages, and the most common one is called Fang.",
+      "levels": {
+        "starter": "People in Gabon speak lots of languages! The top one is Fang.",
+        "early": "People in Gabon speak about 40 local languages. The most common one is called Fang!",
+        "growing": "People in Gabon speak about 40 different local languages. The most common of them is called Fang."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Gabon is famous for carved wooden masks with long faces and calm expressions, and some even inspired the painter Pablo Picasso.",
+      "levels": {
+        "starter": "Gabon is famous for wooden masks. They have long faces!",
+        "early": "Gabon is famous for carved wooden masks with long faces. Some even inspired the painter Pablo Picasso!",
+        "growing": "Gabon is famous for carved wooden masks with long faces and calm expressions. Some of them even inspired the painter Pablo Picasso!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Gabon set aside about a tenth of its land as 13 national parks so that its forests and animals would stay safe.",
+      "levels": {
+        "starter": "Gabon made lots of national parks. They keep animals safe!",
+        "early": "Gabon made 13 national parks. They keep its forests and animals safe!",
+        "growing": "Gabon set aside about a tenth of its land as 13 national parks. That way, its forests and animals would stay safe!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Gabon are Christian, and many families also honor the traditions and beliefs passed down from their ancestors.",
+      "levels": {
+        "starter": "Most people in Gabon are Christian. Many honor old family ways too.",
+        "early": "Most people in Gabon are Christian. Many families also honor beliefs passed down from long ago.",
+        "growing": "Most people in Gabon are Christian. Many families also honor the traditions and beliefs of their ancestors."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Only about 2 million people live in Gabon, and most of them live in just a few cities near the coast, leaving the forest quiet.",
+      "levels": {
+        "starter": "Not many people live in Gabon. Most live near the coast!",
+        "early": "Only about 2 million people live in Gabon. Most live in a few cities near the coast!",
+        "growing": "Only about 2 million people live in Gabon. Most of them live in just a few cities near the coast. That leaves the forest quiet!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The name Libreville means Free Town in French, because the city began as a home for people who had been set free long ago.",
+      "levels": {
+        "starter": "Libreville means Free Town in French! Freed people first lived there.",
+        "early": "Libreville means Free Town in French. It began as a home for people set free.",
+        "growing": "The name Libreville means Free Town in French. The city began as a home for people who had been set free long ago."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "More than 100 years ago, a doctor named Albert Schweitzer built a hospital in the riverside town of Lambarene and cared for people there for decades.",
+      "levels": {
+        "starter": "A doctor built a hospital in Gabon. He helped people there for years!",
+        "early": "A doctor named Albert Schweitzer built a hospital in Lambarene. He cared for people there for many years!",
+        "growing": "More than 100 years ago, Albert Schweitzer built a hospital in Lambarene, a riverside town. The doctor cared for people there for decades."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Gabon's forests are home to more forest elephants than any other country, and these elephants are smaller than the ones on the open plains.",
+      "levels": {
+        "starter": "Gabon has the most forest elephants. They are not as big as others!",
+        "early": "Gabon has more forest elephants than any other country! They are smaller than elephants on open plains.",
+        "growing": "Gabon's forests are home to more forest elephants than any other country. These elephants are smaller than the ones on the open plains!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Mandrills, monkeys with bright red and blue faces, live in Gabon in groups so large there can be hundreds in one troop!",
+      "levels": {
+        "starter": "Mandrills have red and blue faces! Lots of them live in one group.",
+        "early": "Mandrills are monkeys with bright red and blue faces. In Gabon, hundreds can live in one group!",
+        "growing": "Mandrills are monkeys with bright red and blue faces. They live in Gabon in groups so large that one troop can have hundreds!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Humpback whales swim along Gabon's coast every year, and giant leatherback sea turtles crawl onto its beaches to lay their eggs.",
+      "levels": {
+        "starter": "Whales swim by Gabon. Big turtles lay eggs on its beaches!",
+        "early": "Humpback whales swim along Gabon's coast every year. Giant sea turtles lay their eggs on its beaches!",
+        "growing": "Every year, humpback whales swim along Gabon's coast. Giant leatherback sea turtles crawl onto its beaches to lay their eggs!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Gorillas and chimpanzees both live in Gabon's rainforest, and scientists go there to watch how they play and care for their babies.",
+      "levels": {
+        "starter": "Gorillas and chimps live in Gabon! They play and care for babies.",
+        "early": "Gorillas and chimpanzees live in Gabon's rainforest. Scientists watch them play and care for their babies!",
+        "growing": "Both gorillas and chimpanzees live in Gabon's rainforest. Scientists go there to watch how they play and care for their babies."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "At a place called Oklo in Gabon, scientists found rocks where nature made its own nuclear reactor about 2 billion years ago.",
+      "levels": {
+        "starter": "Scientists found special rocks in Gabon. Long ago nature made a reactor there!",
+        "early": "At Oklo in Gabon, scientists found very old rocks. Nature made its own nuclear reactor there!",
+        "growing": "At a place called Oklo in Gabon, scientists found some special rocks. About 2 billion years ago, nature made its own nuclear reactor there!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Storytellers from the Fang people play a stringed instrument called the mvet, singing long tales of heroes late into the night.",
+      "levels": {
+        "starter": "Fang storytellers play the mvet. They sing long tales late at night!",
+        "early": "Fang storytellers play a stringed instrument called the mvet. They sing long tales of heroes late into the night!",
+        "growing": "Storytellers from the Fang people play the mvet, a stringed instrument. They sing long tales of heroes late into the night."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Gabon's flag has three stripes: green for its forests, yellow for the sun and the equator, and blue for the ocean.",
+      "levels": {
+        "starter": "Gabon's flag is green, yellow, and blue. Green is for its forests!",
+        "early": "Gabon's flag has three stripes. Green is for forests and yellow is for the sun. Blue is for the ocean!",
+        "growing": "Gabon's flag has three stripes. Green stands for its forests and blue for the ocean. Yellow is for the sun and the equator!"
+      }
+    }
   ]
 }

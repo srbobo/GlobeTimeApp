@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-al",
   "facts": [
-    { "topic": "geography", "text": "Montgomery sits on the banks of the Alabama River in the middle of Alabama. Just north of the city, two rivers, the Coosa and the Tallapoosa, join together to form it." },
-    { "topic": "geography", "text": "Montgomery lies in a region called the Black Belt, named for its rich, dark soil. The land around the city is gently rolling and good for growing cotton and raising cattle." },
-    { "topic": "government", "text": "Montgomery is the capital of Alabama. The State Capitol building, with its white dome and tall columns, sits at the top of a hill at the end of Dexter Avenue." },
-    { "topic": "history", "text": "A woman named Rosa Parks bravely stayed in her seat on a Montgomery bus when she was told to move because of her skin color. Her courage sparked a protest that helped change unfair laws." },
-    { "topic": "history", "text": "Montgomery was one of the first cities in the world to have electric streetcars. More than a hundred years ago, the trolleys zipped along so fast that people called them the Lightning Route." },
-    { "topic": "landmarks", "text": "The Civil Rights Memorial in Montgomery is a round black stone table with water flowing gently over it. Visitors run their fingers through the water as they read the names carved there." },
-    { "topic": "landmarks", "text": "On a quiet street in Montgomery stands the house where the writers F. Scott and Zelda Fitzgerald once lived. It is now a museum, and Zelda grew up in the city." },
-    { "topic": "landmarks", "text": "A statue of country singer Hank Williams, wearing his cowboy hat and holding his guitar, stands in downtown Montgomery. There is a museum nearby with his sparkly stage suits." },
-    { "topic": "religion", "text": "Montgomery has many churches, and Sunday morning services are an important part of life. Doctor Martin Luther King Junior was the pastor of a red brick Baptist church on Dexter Avenue." },
-    { "topic": "population", "text": "About 200,000 people live in Montgomery, making it one of the biggest cities in Alabama. Even so, it is not the biggest, as Huntsville and Birmingham have more people." },
-    { "topic": "food", "text": "A little diner in Montgomery has served hot dogs with a secret spicy sauce for more than a hundred years. Presidents and movie stars have stopped by to taste one." },
-    { "topic": "food", "text": "Southern cooking is the pride of Montgomery, with crispy fried chicken, fluffy biscuits, buttery grits, and pecan pie. Nearly everyone washes it down with a glass of sweet iced tea." },
-    { "topic": "language", "text": "People in Montgomery speak English with a soft Southern accent. If someone says they are fixing to do something, it means they are about to do it." },
-    { "topic": "culture", "text": "Montgomery is home to the Alabama Shakespeare Festival, one of the largest theaters in the world devoted to Shakespeare. It sits in a big park with a lake and swans." },
-    { "topic": "culture", "text": "In Old Alabama Town, more than 50 old buildings from the 1800s have been saved and moved together, so visitors can step inside a one-room schoolhouse or a blacksmith shop." },
-    { "topic": "science", "text": "Orville and Wilbur Wright, the brothers who invented the airplane, opened the first school for civilian pilots in Montgomery. The field where they taught is now an Air Force base." },
-    { "topic": "science", "text": "A giant factory on the edge of Montgomery builds hundreds of thousands of cars every year. Robots and workers put the cars together on long moving lines." },
-    { "topic": "sports", "text": "Montgomery's minor league baseball team is called the Biscuits, named after the fluffy Southern bread. Fans sometimes catch flying biscuits launched into the stands!" },
-    { "topic": "sports", "text": "The marching band of Alabama State University in Montgomery is called the Mighty Marching Hornets. They dance and high-step while playing their horns at halftime shows." },
-    { "topic": "music", "text": "Nat King Cole, the singer with the smooth velvety voice, was born in Montgomery. His recording of a famous Christmas song is still played every holiday season." },
-    { "topic": "music", "text": "Hank Williams, one of the most famous country music singers ever, grew up in Montgomery and sang on the city's radio station as a teenager." },
-    { "topic": "animals", "text": "The Montgomery Zoo has animals from five continents, including giraffes, elephants, and tigers. A little train chugs all the way around the zoo so visitors can see everything." },
-    { "topic": "holidays", "text": "Every autumn, the Alabama National Fair comes to Montgomery with a Ferris wheel, cotton candy, music, and barns full of prize-winning cows, pigs, and rabbits." },
-    { "topic": "fun", "text": "A riverboat with big paddle wheels gives rides on the Alabama River in Montgomery. From the deck, you can watch the city float by just like travelers did long ago." },
-    { "topic": "people", "text": "Montgomery is named after Richard Montgomery, a general who fought in the American Revolution. He never visited Alabama, but the city carries his name." }
+    {
+      "topic": "geography",
+      "text": "Montgomery sits on the banks of the Alabama River in the middle of Alabama. Just north of the city, two rivers, the Coosa and the Tallapoosa, join together to form it.",
+      "levels": {
+        "starter": "Montgomery sits by a river. Two rivers join to make it!",
+        "early": "Montgomery sits on the Alabama River. Two rivers join north of the city to make it!",
+        "growing": "Montgomery sits on the Alabama River in the middle of Alabama. Just north of the city, the Coosa and Tallapoosa Rivers join to form it."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Montgomery lies in a region called the Black Belt, named for its rich, dark soil. The land around the city is gently rolling and good for growing cotton and raising cattle.",
+      "levels": {
+        "starter": "The dirt here is dark and rich! Cotton grows well.",
+        "early": "Montgomery is in the Black Belt. It is named for its dark, rich soil!",
+        "growing": "Montgomery lies in the Black Belt, named for its rich, dark soil. The rolling land is good for growing cotton and raising cattle."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Montgomery is the capital of Alabama. The State Capitol building, with its white dome and tall columns, sits at the top of a hill at the end of Dexter Avenue.",
+      "levels": {
+        "starter": "Montgomery is the capital of Alabama! The capitol has a white dome.",
+        "early": "Montgomery is the capital of Alabama. The capitol sits on a hill. It has a white dome!",
+        "growing": "Montgomery is the capital of Alabama. The State Capitol has a white dome and tall columns. It sits on a hill at the end of Dexter Avenue."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "A woman named Rosa Parks bravely stayed in her seat on a Montgomery bus when she was told to move because of her skin color. Her courage sparked a protest that helped change unfair laws.",
+      "levels": {
+        "starter": "Rosa Parks was brave. She kept her bus seat. That helped change unfair laws.",
+        "early": "Rosa Parks kept her bus seat. She was told to move because of her skin color. Her courage helped change unfair laws.",
+        "growing": "On a Montgomery bus, Rosa Parks was told to move because of her skin color. She bravely stayed in her seat. Her courage sparked a protest that helped change unfair laws."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Montgomery was one of the first cities in the world to have electric streetcars. More than a hundred years ago, the trolleys zipped along so fast that people called them the Lightning Route.",
+      "levels": {
+        "starter": "Long ago, fast trolleys zipped around Montgomery! They were called the Lightning Route.",
+        "early": "Montgomery was one of the first cities with electric streetcars. They were so fast, people called them the Lightning Route!",
+        "growing": "Montgomery was one of the first cities in the world to have electric streetcars. Over a hundred years ago, the trolleys zipped along fast. People called them the Lightning Route!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Civil Rights Memorial in Montgomery is a round black stone table with water flowing gently over it. Visitors run their fingers through the water as they read the names carved there.",
+      "levels": {
+        "starter": "Water flows over a round black stone. People touch the water.",
+        "early": "The Civil Rights Memorial is a round black stone table. Water flows over it. People touch the water and read the names.",
+        "growing": "The Civil Rights Memorial in Montgomery is a round black stone table. Water flows gently over it. Visitors run their fingers through the water as they read the carved names."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "On a quiet street in Montgomery stands the house where the writers F. Scott and Zelda Fitzgerald once lived. It is now a museum, and Zelda grew up in the city.",
+      "levels": {
+        "starter": "Two writers lived in this house. Now it is a museum!",
+        "early": "The writers Scott and Zelda Fitzgerald once lived in Montgomery. Their house is now a museum!",
+        "growing": "The writers Scott and Zelda Fitzgerald once lived on a quiet street in Montgomery. Their house is now a museum. Zelda grew up in the city."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A statue of country singer Hank Williams, wearing his cowboy hat and holding his guitar, stands in downtown Montgomery. There is a museum nearby with his sparkly stage suits.",
+      "levels": {
+        "starter": "A statue of a singer stands here. He has a cowboy hat!",
+        "early": "A statue of Hank Williams stands in Montgomery. He wears a cowboy hat and holds a guitar!",
+        "growing": "A statue of country singer Hank Williams stands in downtown Montgomery. He wears his cowboy hat and holds his guitar. A museum nearby has his sparkly stage suits."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Montgomery has many churches, and Sunday morning services are an important part of life. Doctor Martin Luther King Junior was the pastor of a red brick Baptist church on Dexter Avenue.",
+      "levels": {
+        "starter": "Montgomery has lots of churches. Martin Luther King Junior led one!",
+        "early": "Montgomery has many churches. Martin Luther King Junior led a church on Dexter Avenue!",
+        "growing": "Montgomery has many churches, and Sunday services are an important part of life. Martin Luther King Junior was pastor of a red brick Baptist church on Dexter Avenue."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 200,000 people live in Montgomery, making it one of the biggest cities in Alabama. Even so, it is not the biggest, as Huntsville and Birmingham have more people.",
+      "levels": {
+        "starter": "Lots of people live in Montgomery. Two cities have more!",
+        "early": "About 200,000 people live in Montgomery. But Huntsville and Birmingham have more people!",
+        "growing": "About 200,000 people live in Montgomery, one of the biggest cities in Alabama. But Huntsville and Birmingham have even more people!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A little diner in Montgomery has served hot dogs with a secret spicy sauce for more than a hundred years. Presidents and movie stars have stopped by to taste one.",
+      "levels": {
+        "starter": "A little diner makes hot dogs. The sauce is a secret!",
+        "early": "A little diner in Montgomery sells hot dogs. Its spicy sauce is a secret! Presidents have stopped by to try one.",
+        "growing": "For over a hundred years, a little Montgomery diner has served hot dogs. They come with a secret spicy sauce. Presidents and movie stars have stopped by to taste one!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Southern cooking is the pride of Montgomery, with crispy fried chicken, fluffy biscuits, buttery grits, and pecan pie. Nearly everyone washes it down with a glass of sweet iced tea.",
+      "levels": {
+        "starter": "People here love fried chicken and pie. They drink sweet tea!",
+        "early": "Montgomery loves fried chicken, biscuits, grits, and pecan pie! Nearly everyone drinks sweet iced tea with it.",
+        "growing": "Southern cooking is the pride of Montgomery. There is crispy fried chicken, fluffy biscuits, buttery grits, and pecan pie. Nearly everyone drinks sweet iced tea with it."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Montgomery speak English with a soft Southern accent. If someone says they are fixing to do something, it means they are about to do it.",
+      "levels": {
+        "starter": "Fixing to means about to. People say it here!",
+        "early": "People in Montgomery speak with a soft Southern accent. Fixing to do something means about to do it!",
+        "growing": "People in Montgomery speak English with a soft Southern accent. If someone says they are fixing to do something, they are about to do it."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Montgomery is home to the Alabama Shakespeare Festival, one of the largest theaters in the world devoted to Shakespeare. It sits in a big park with a lake and swans.",
+      "levels": {
+        "starter": "Montgomery has a big theater for plays. Swans swim nearby!",
+        "early": "The Alabama Shakespeare Festival is in Montgomery. Its big park has a lake and swans!",
+        "growing": "Montgomery is home to the Alabama Shakespeare Festival. It is one of the largest Shakespeare theaters in the world. It sits in a big park with a lake and swans."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Old Alabama Town, more than 50 old buildings from the 1800s have been saved and moved together, so visitors can step inside a one-room schoolhouse or a blacksmith shop.",
+      "levels": {
+        "starter": "Old buildings were moved here. You can go in a school!",
+        "early": "Old Alabama Town has more than 50 old buildings. You can step inside a one-room school!",
+        "growing": "In Old Alabama Town, more than 50 buildings from the 1800s were saved and moved. Visitors can step inside a one-room schoolhouse or a blacksmith shop."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Orville and Wilbur Wright, the brothers who invented the airplane, opened the first school for civilian pilots in Montgomery. The field where they taught is now an Air Force base.",
+      "levels": {
+        "starter": "The Wright brothers taught flying here!",
+        "early": "The Wright brothers invented the airplane. They opened a flying school in Montgomery!",
+        "growing": "Orville and Wilbur Wright invented the airplane. They opened the first school for civilian pilots in Montgomery. The field is now an Air Force base."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A giant factory on the edge of Montgomery builds hundreds of thousands of cars every year. Robots and workers put the cars together on long moving lines.",
+      "levels": {
+        "starter": "A big factory makes lots of cars. Robots help!",
+        "early": "A giant factory near Montgomery builds lots of cars. Robots and workers put them together!",
+        "growing": "A giant factory near Montgomery builds hundreds of thousands of cars every year. Robots and workers put them together on long moving lines."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Montgomery's minor league baseball team is called the Biscuits, named after the fluffy Southern bread. Fans sometimes catch flying biscuits launched into the stands!",
+      "levels": {
+        "starter": "The team is the Biscuits! Fans catch biscuits too!",
+        "early": "The Montgomery baseball team is called the Biscuits. Sometimes fans catch flying biscuits!",
+        "growing": "The Montgomery minor league baseball team is called the Biscuits, after the fluffy Southern bread. Fans sometimes catch flying biscuits launched into the stands!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The marching band of Alabama State University in Montgomery is called the Mighty Marching Hornets. They dance and high-step while playing their horns at halftime shows.",
+      "levels": {
+        "starter": "A big band marches and dances! They are the Hornets.",
+        "early": "The Alabama State University band is the Mighty Marching Hornets. They dance while they play!",
+        "growing": "The marching band of Alabama State University is the Mighty Marching Hornets. They dance and high-step while playing their horns at halftime shows."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Nat King Cole, the singer with the smooth velvety voice, was born in Montgomery. His recording of a famous Christmas song is still played every holiday season.",
+      "levels": {
+        "starter": "Nat King Cole was born here. He had a soft voice!",
+        "early": "Nat King Cole was born in Montgomery. His Christmas song is still played every year!",
+        "growing": "Nat King Cole, the singer with the smooth velvety voice, was born in Montgomery. His famous Christmas song is still played every holiday season."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Hank Williams, one of the most famous country music singers ever, grew up in Montgomery and sang on the city's radio station as a teenager.",
+      "levels": {
+        "starter": "Hank Williams grew up here. He sang on the radio!",
+        "early": "Hank Williams was a famous country singer. He sang on the radio here as a teenager!",
+        "growing": "Hank Williams, one of the most famous country singers ever, grew up in Montgomery. As a teenager, he sang on the city's radio station."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Montgomery Zoo has animals from five continents, including giraffes, elephants, and tigers. A little train chugs all the way around the zoo so visitors can see everything.",
+      "levels": {
+        "starter": "The zoo has elephants and tigers! A little train goes around.",
+        "early": "The Montgomery Zoo has giraffes, elephants, and tigers. A little train chugs all around it!",
+        "growing": "The Montgomery Zoo has animals from five continents, like giraffes, elephants, and tigers. A little train chugs all the way around the zoo."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every autumn, the Alabama National Fair comes to Montgomery with a Ferris wheel, cotton candy, music, and barns full of prize-winning cows, pigs, and rabbits.",
+      "levels": {
+        "starter": "The fair comes each fall! It has a big wheel.",
+        "early": "Every fall, the Alabama National Fair comes to Montgomery. It has rides, cotton candy, and farm animals!",
+        "growing": "Every autumn, the Alabama National Fair comes to Montgomery. It has a Ferris wheel, cotton candy, and music. Barns are full of prize-winning cows, pigs, and rabbits!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "A riverboat with big paddle wheels gives rides on the Alabama River in Montgomery. From the deck, you can watch the city float by just like travelers did long ago.",
+      "levels": {
+        "starter": "Ride a paddle boat on the river!",
+        "early": "A riverboat with big paddle wheels gives rides in Montgomery. You can watch the city float by!",
+        "growing": "A riverboat with big paddle wheels gives rides on the Alabama River in Montgomery. From the deck, you watch the city float by like travelers long ago."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Montgomery is named after Richard Montgomery, a general who fought in the American Revolution. He never visited Alabama, but the city carries his name.",
+      "levels": {
+        "starter": "Montgomery is named for a general. He never came here!",
+        "early": "Montgomery is named after Richard Montgomery, a general. He never even visited Alabama!",
+        "growing": "Montgomery is named after Richard Montgomery, a general in the American Revolution. He never visited Alabama, but the city carries his name."
+      }
+    }
   ]
 }

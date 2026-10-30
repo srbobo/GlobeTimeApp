@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "Oregon is in the Pacific Northwest, with a rocky ocean coast, a rainy green valley, snowy volcanoes, and a dry high desert all in one state." },
-    { "topic": "geography", "text": "Crater Lake in Oregon is the deepest lake in the United States, almost 2,000 feet deep, and it sits inside a volcano that collapsed long ago." },
-    { "topic": "geography", "text": "Mount Hood, a snow-covered volcano about 11,000 feet tall, is the highest point in Oregon and can be seen from the city of Portland." },
-    { "topic": "geography", "text": "The Columbia River Gorge in Oregon is a huge canyon with more than 90 waterfalls, including Multnomah Falls, which drops about 620 feet." },
-    { "topic": "landmarks", "text": "Haystack Rock on Cannon Beach, Oregon, is a giant rock standing in the ocean that is about 235 feet tall, and tufted puffins nest on it." },
-    { "topic": "landmarks", "text": "Powell's City of Books in Portland, Oregon, is one of the biggest bookstores in the world and fills a whole city block." },
-    { "topic": "landmarks", "text": "The Oregon Dunes along the coast are huge hills of sand, some as tall as 500 feet, stretching for about 40 miles beside the Pacific Ocean." },
-    { "topic": "animals", "text": "Oregon's state animal is the beaver, which is why Oregon is nicknamed the Beaver State." },
-    { "topic": "animals", "text": "Gray whales swim past the Oregon coast every winter and spring, and sea lions bark and sunbathe on the rocks and docks." },
-    { "topic": "population", "text": "About 4 million people live in Oregon, and most of them live in the green Willamette Valley, including the biggest city, Portland." },
-    { "topic": "culture", "text": "Portland, Oregon, is famous for food carts, bicycles, roses, and a motto that asks everyone to keep the city weird." },
-    { "topic": "culture", "text": "In Oregon, every beach along the whole coast belongs to the public, so anyone can walk on the sand, and there is no sales tax when you shop." },
-    { "topic": "food", "text": "Oregon grows almost all of the hazelnuts in the United States, and the hazelnut is the official state nut." },
-    { "topic": "food", "text": "Marionberries are a special kind of blackberry that was created in Oregon, and people there bake them into pies and jam." },
-    { "topic": "food", "text": "Oregon is famous for its sweet cherries, pears, and the giant chinook salmon that swim up its rivers." },
-    { "topic": "religion", "text": "Oregon has Christian churches, Buddhist temples, Jewish synagogues, and many other places of worship, and many people there do not belong to any religion." },
-    { "topic": "language", "text": "English is the main language in Oregon, and Spanish is widely spoken, along with Native American languages like Chinook Wawa, which was once a trading language." },
-    { "topic": "history", "text": "Long ago, thousands of pioneer families traveled 2,000 miles in covered wagons on the Oregon Trail to start new lives in Oregon's green valleys." },
-    { "topic": "history", "text": "Lewis and Clark reached the Pacific Ocean in Oregon after their long journey west, and they spent a rainy winter at a fort nearby." },
-    { "topic": "science", "text": "The Thunder Egg, Oregon's state rock, looks like a plain ball of stone on the outside but is filled with sparkling colored crystals inside." },
-    { "topic": "government", "text": "Salem is the capital of Oregon, and a golden statue of a pioneer stands on top of its state capitol building." },
-    { "topic": "sports", "text": "Nike, the famous shoe company, started in Oregon, and the state is a favorite place for runners, with the University of Oregon known as Track Town." },
-    { "topic": "people", "text": "Beverly Cleary, who wrote the Ramona Quimby books, grew up in Portland, Oregon, and set her stories on real streets in the city." },
-    { "topic": "music", "text": "Oregon hosts many outdoor music festivals, and the Oregon Shakespeare Festival in Ashland brings plays and music to a small mountain town." },
-    { "topic": "fun", "text": "Did you know Oregon has a tiny park in Portland that is only two feet across, called Mill Ends Park, the smallest park in the world?" }
+    {
+      "topic": "geography",
+      "text": "Oregon is in the Pacific Northwest, with a rocky ocean coast, a rainy green valley, snowy volcanoes, and a dry high desert all in one state.",
+      "levels": {
+        "starter": "Oregon has a rocky coast. It has snowy volcanoes too!",
+        "early": "Oregon has a rocky coast and a rainy green valley. It also has snowy volcanoes and a dry desert!",
+        "growing": "Oregon is in the Pacific Northwest. It has a rocky ocean coast and a rainy green valley. It also has snowy volcanoes and a dry high desert!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Crater Lake in Oregon is the deepest lake in the United States, almost 2,000 feet deep, and it sits inside a volcano that collapsed long ago.",
+      "levels": {
+        "starter": "Crater Lake is so deep! It is inside an old volcano.",
+        "early": "Crater Lake is the deepest lake in the United States. It is almost 2,000 feet deep! It sits inside an old volcano.",
+        "growing": "Crater Lake in Oregon is the deepest lake in the United States. It is almost 2,000 feet deep! It sits inside a volcano that collapsed long ago."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Mount Hood, a snow-covered volcano about 11,000 feet tall, is the highest point in Oregon and can be seen from the city of Portland.",
+      "levels": {
+        "starter": "Mount Hood is a snowy volcano. You can see it from Portland!",
+        "early": "Mount Hood is the highest point in Oregon. This snowy volcano is about 11,000 feet tall!",
+        "growing": "Mount Hood, a snow-covered volcano about 11,000 feet tall, is the highest point in Oregon. You can see it from the city of Portland!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Columbia River Gorge in Oregon is a huge canyon with more than 90 waterfalls, including Multnomah Falls, which drops about 620 feet.",
+      "levels": {
+        "starter": "The Columbia River Gorge is huge. It has lots of waterfalls!",
+        "early": "The Columbia River Gorge is a huge canyon. It has more than 90 waterfalls! Multnomah Falls drops about 620 feet.",
+        "growing": "The Columbia River Gorge in Oregon is a huge canyon with more than 90 waterfalls. One of them, Multnomah Falls, drops about 620 feet!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Haystack Rock on Cannon Beach, Oregon, is a giant rock standing in the ocean that is about 235 feet tall, and tufted puffins nest on it.",
+      "levels": {
+        "starter": "Haystack Rock stands in the sea. Puffins make nests on it!",
+        "early": "Haystack Rock is a giant rock in the ocean. It is about 235 feet tall! Tufted puffins nest on it.",
+        "growing": "Haystack Rock on Cannon Beach, Oregon, is a giant rock standing in the ocean. It is about 235 feet tall, and tufted puffins nest on it!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Powell's City of Books in Portland, Oregon, is one of the biggest bookstores in the world and fills a whole city block.",
+      "levels": {
+        "starter": "Powell's is a huge bookstore. It fills a whole city block!",
+        "early": "Powell's City of Books is in Portland, Oregon. It is one of the biggest bookstores in the world!",
+        "growing": "Powell's City of Books in Portland is one of the biggest bookstores in the world. It fills a whole city block!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Oregon Dunes along the coast are huge hills of sand, some as tall as 500 feet, stretching for about 40 miles beside the Pacific Ocean.",
+      "levels": {
+        "starter": "The Oregon Dunes are sand hills. Some are very tall!",
+        "early": "The Oregon Dunes are huge hills of sand. Some are as tall as 500 feet! They go on for about 40 miles.",
+        "growing": "The Oregon Dunes are huge hills of sand along the coast. Some are as tall as 500 feet! They stretch for about 40 miles beside the Pacific Ocean."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Oregon's state animal is the beaver, which is why Oregon is nicknamed the Beaver State.",
+      "levels": {
+        "starter": "Oregon's state animal is the beaver! It is the Beaver State.",
+        "early": "The beaver is Oregon's state animal. That is why Oregon is called the Beaver State!",
+        "growing": "Oregon's state animal is the beaver. That is why its nickname is the Beaver State!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Gray whales swim past the Oregon coast every winter and spring, and sea lions bark and sunbathe on the rocks and docks.",
+      "levels": {
+        "starter": "Gray whales swim past Oregon. Sea lions bark on the rocks!",
+        "early": "Every winter and spring, gray whales swim past Oregon. Sea lions bark and sunbathe on rocks and docks!",
+        "growing": "Gray whales swim past the Oregon coast every winter and spring. Sea lions bark and sunbathe on the rocks and docks!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 4 million people live in Oregon, and most of them live in the green Willamette Valley, including the biggest city, Portland.",
+      "levels": {
+        "starter": "Lots of people live in Oregon. Most live in a green valley!",
+        "early": "About 4 million people live in Oregon. Most live in the green Willamette Valley. The biggest city, Portland, is there too!",
+        "growing": "About 4 million people live in Oregon. Most of them live in the green Willamette Valley, which includes Portland, the biggest city."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Portland, Oregon, is famous for food carts, bicycles, roses, and a motto that asks everyone to keep the city weird.",
+      "levels": {
+        "starter": "Portland is famous for food carts. It is known for roses too!",
+        "early": "Portland, Oregon, is famous for food carts, bikes, and roses. Its motto says keep the city weird!",
+        "growing": "Portland, Oregon, is famous for food carts, bicycles, and roses. It also has a motto that asks everyone to keep the city weird!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Oregon, every beach along the whole coast belongs to the public, so anyone can walk on the sand, and there is no sales tax when you shop.",
+      "levels": {
+        "starter": "Every beach in Oregon is for everyone! Anyone can walk on the sand.",
+        "early": "In Oregon, every beach belongs to the public. Anyone can walk on the sand! There is no sales tax when you shop.",
+        "growing": "Every beach along Oregon's whole coast belongs to the public. Anyone can walk on the sand! And there is no sales tax when you shop."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Oregon grows almost all of the hazelnuts in the United States, and the hazelnut is the official state nut.",
+      "levels": {
+        "starter": "Oregon grows lots of hazelnuts! It is the state nut.",
+        "early": "Oregon grows almost all the hazelnuts in the United States. The hazelnut is the state nut!",
+        "growing": "Oregon grows almost all of the hazelnuts in the United States. The hazelnut is even the official state nut!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Marionberries are a special kind of blackberry that was created in Oregon, and people there bake them into pies and jam.",
+      "levels": {
+        "starter": "Marionberries come from Oregon. People bake them into pies!",
+        "early": "Marionberries are a special kind of blackberry from Oregon. People bake them into pies and jam!",
+        "growing": "Marionberries are a special kind of blackberry that was created in Oregon. People there bake them into pies and jam."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Oregon is famous for its sweet cherries, pears, and the giant chinook salmon that swim up its rivers.",
+      "levels": {
+        "starter": "Oregon has sweet cherries and pears. Big salmon swim up its rivers!",
+        "early": "Oregon is famous for sweet cherries and pears. Giant chinook salmon swim up its rivers!",
+        "growing": "Oregon is famous for its sweet cherries and pears. It is also known for the giant chinook salmon that swim up its rivers."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Oregon has Christian churches, Buddhist temples, Jewish synagogues, and many other places of worship, and many people there do not belong to any religion.",
+      "levels": {
+        "starter": "Oregon has lots of places to pray. Many people there are not religious.",
+        "early": "Oregon has churches, temples, synagogues, and other places of worship. Many people there do not belong to a religion.",
+        "growing": "Oregon has Christian churches, Buddhist temples, Jewish synagogues, and many other places of worship. Many people there do not belong to any religion."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is the main language in Oregon, and Spanish is widely spoken, along with Native American languages like Chinook Wawa, which was once a trading language.",
+      "levels": {
+        "starter": "Most people in Oregon speak English. Lots speak Spanish too!",
+        "early": "English is the main language in Oregon. Many people speak Spanish. Some speak Native American languages too!",
+        "growing": "English is the main language in Oregon, and Spanish is widely spoken. Native American languages are spoken too, like Chinook Wawa, once a trading language."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, thousands of pioneer families traveled 2,000 miles in covered wagons on the Oregon Trail to start new lives in Oregon's green valleys.",
+      "levels": {
+        "starter": "Long ago, families rode wagons to Oregon. It was a very long trip!",
+        "early": "Long ago, pioneer families rode covered wagons to Oregon. They went 2,000 miles on the Oregon Trail!",
+        "growing": "Long ago, thousands of pioneer families traveled the Oregon Trail in covered wagons. They went 2,000 miles to start new lives in Oregon's green valleys."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Lewis and Clark reached the Pacific Ocean in Oregon after their long journey west, and they spent a rainy winter at a fort nearby.",
+      "levels": {
+        "starter": "Lewis and Clark went far west. They reached the sea in Oregon!",
+        "early": "Lewis and Clark traveled far west. They reached the Pacific Ocean in Oregon! They spent a rainy winter at a fort.",
+        "growing": "After a long journey west, Lewis and Clark reached the Pacific Ocean in Oregon. They spent a rainy winter at a fort nearby."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Thunder Egg, Oregon's state rock, looks like a plain ball of stone on the outside but is filled with sparkling colored crystals inside.",
+      "levels": {
+        "starter": "The Thunder Egg is a rock. It has crystals inside!",
+        "early": "The Thunder Egg is Oregon's state rock. It looks plain outside. Inside, it is full of sparkly crystals!",
+        "growing": "The Thunder Egg, Oregon's state rock, looks like a plain ball of stone outside. But inside, it is filled with sparkling colored crystals!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Salem is the capital of Oregon, and a golden statue of a pioneer stands on top of its state capitol building.",
+      "levels": {
+        "starter": "Salem is Oregon's capital. A gold statue stands on the capitol!",
+        "early": "Salem is the capital of Oregon. A golden statue of a pioneer stands on the capitol!",
+        "growing": "Salem is the capital of Oregon. A golden statue of a pioneer stands on top of its state capitol building."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Nike, the famous shoe company, started in Oregon, and the state is a favorite place for runners, with the University of Oregon known as Track Town.",
+      "levels": {
+        "starter": "Nike started in Oregon! Runners love it there.",
+        "early": "Nike, the famous shoe company, started in Oregon. Runners love the state! The University of Oregon is called Track Town.",
+        "growing": "Nike, the famous shoe company, started in Oregon. Oregon is a favorite place for runners. The University of Oregon is even known as Track Town!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Beverly Cleary, who wrote the Ramona Quimby books, grew up in Portland, Oregon, and set her stories on real streets in the city.",
+      "levels": {
+        "starter": "Beverly Cleary wrote the Ramona books. She grew up in Portland!",
+        "early": "Beverly Cleary wrote the Ramona Quimby books. She grew up in Portland. Her stories are set on real streets there!",
+        "growing": "Beverly Cleary, who wrote the Ramona Quimby books, grew up in Portland, Oregon. She set her stories on real streets in the city!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Oregon hosts many outdoor music festivals, and the Oregon Shakespeare Festival in Ashland brings plays and music to a small mountain town.",
+      "levels": {
+        "starter": "Oregon has many music festivals outside. Ashland has plays too!",
+        "early": "Oregon has many outdoor music festivals. The Oregon Shakespeare Festival brings plays to Ashland. Ashland is a small mountain town.",
+        "growing": "Oregon hosts many outdoor music festivals. The Oregon Shakespeare Festival brings plays and music to Ashland, a small mountain town."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Did you know Oregon has a tiny park in Portland that is only two feet across, called Mill Ends Park, the smallest park in the world?",
+      "levels": {
+        "starter": "Portland has a very tiny park! No park in the world is smaller.",
+        "early": "Mill Ends Park in Portland is only two feet across! It is the smallest park in the world.",
+        "growing": "Did you know Portland, Oregon has a park only two feet across? It is called Mill Ends Park, the smallest park in the world!"
+      }
+    }
   ]
 }

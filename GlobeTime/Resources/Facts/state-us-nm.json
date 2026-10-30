@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "New Mexico is a high desert state in the southwest with red rock mesas, snowy mountains, and the Rio Grande river flowing right down the middle." },
-    { "topic": "geography", "text": "Most of New Mexico sits more than 4,000 feet above sea level, so even the desert there can get snow in winter." },
-    { "topic": "geography", "text": "New Mexico is one of the Four Corners states, where you can stand in one spot and touch Arizona, Utah, and Colorado at the same time." },
-    { "topic": "landmarks", "text": "White Sands National Park in New Mexico has glittering white dunes made of gypsum, and kids slide down them on sleds like snow." },
-    { "topic": "landmarks", "text": "Carlsbad Caverns in New Mexico is a giant cave with a room so big you could fit several football fields inside it." },
-    { "topic": "landmarks", "text": "Taos Pueblo in New Mexico has mud brick homes stacked like steps that people have lived in for about 1,000 years." },
-    { "topic": "animals", "text": "Every evening in summer, hundreds of thousands of bats fly out of the mouth of Carlsbad Caverns in New Mexico in a swirling cloud." },
-    { "topic": "animals", "text": "Roadrunners, the fast birds from cartoons, really live in New Mexico, and the roadrunner is the official state bird." },
-    { "topic": "population", "text": "About 2 million people live in New Mexico, and about half of them live in or near Albuquerque, the biggest city." },
-    { "topic": "culture", "text": "New Mexico blends Native American, Spanish, and Mexican traditions, and many homes are built in the adobe style with rounded earth-colored walls." },
-    { "topic": "culture", "text": "Santa Fe, New Mexico, is famous for its artists, and the city has more art galleries than almost any other city its size in America." },
-    { "topic": "food", "text": "In New Mexico, waiters ask if you want red or green chile sauce on your food, and if you want both, you say Christmas!" },
-    { "topic": "food", "text": "Hatch, New Mexico, is called the Chile Capital of the World, and every fall the smell of roasting green chiles fills the air across the state." },
-    { "topic": "food", "text": "Sopaipillas are puffy fried breads from New Mexico that people drizzle with honey for a sweet treat." },
-    { "topic": "religion", "text": "Many people in New Mexico are Catholic, and the state has old Spanish mission churches made of adobe that are hundreds of years old." },
-    { "topic": "language", "text": "English and Spanish are both widely spoken in New Mexico, along with Native American languages like Navajo, Zuni, and Keres." },
-    { "topic": "history", "text": "Santa Fe, New Mexico, is the oldest capital city in the United States, founded by Spanish settlers more than 400 years ago." },
-    { "topic": "history", "text": "Long ago, the Ancestral Pueblo people built homes high in the cliffs of New Mexico, and you can still climb ladders to see them at Bandelier." },
-    { "topic": "science", "text": "The Very Large Array in New Mexico is a group of 27 giant radio dish antennas that work together to listen to signals from deep space." },
-    { "topic": "science", "text": "Spaceport America in New Mexico is a launch site built for rockets that carry people to the edge of space." },
-    { "topic": "government", "text": "New Mexico's state capitol in Santa Fe is round and nicknamed the Roundhouse, and its shape is based on a Zia sun symbol." },
-    { "topic": "sports", "text": "Skiing is popular in the mountains of New Mexico, and Taos Ski Valley gets deep powder snow even though it is in a desert state." },
-    { "topic": "people", "text": "The famous painter Georgia O'Keeffe lived in New Mexico and painted its red hills, blue skies, and desert flowers." },
-    { "topic": "holidays", "text": "Every October, Albuquerque, New Mexico, holds the biggest hot air balloon festival in the world, with hundreds of balloons filling the sky at sunrise." },
-    { "topic": "fun", "text": "Did you know the flag of New Mexico is bright yellow with a red sun symbol from the Zia people in the middle?" }
+    {
+      "topic": "geography",
+      "text": "New Mexico is a high desert state in the southwest with red rock mesas, snowy mountains, and the Rio Grande river flowing right down the middle.",
+      "levels": {
+        "starter": "New Mexico is a high desert. It has red rocks and snowy peaks!",
+        "early": "New Mexico is a high desert state. It has red rock mesas and snowy mountains. The Rio Grande flows down the middle!",
+        "growing": "New Mexico is a high desert state in the southwest. It has red rock mesas and snowy mountains. The Rio Grande river flows right down the middle!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Most of New Mexico sits more than 4,000 feet above sea level, so even the desert there can get snow in winter.",
+      "levels": {
+        "starter": "New Mexico is very high up. Even the desert can get snow!",
+        "early": "Most of New Mexico is more than 4,000 feet up. So even the desert can get snow in winter!",
+        "growing": "Most of New Mexico sits more than 4,000 feet above sea level. That is so high that even the desert there can get snow in winter!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "New Mexico is one of the Four Corners states, where you can stand in one spot and touch Arizona, Utah, and Colorado at the same time.",
+      "levels": {
+        "starter": "Four states meet at one spot! New Mexico is one of them.",
+        "early": "New Mexico is one of the Four Corners states. You can stand in one spot and touch four states!",
+        "growing": "New Mexico is one of the Four Corners states. At one spot, four states meet. You can stand there and touch Arizona, Utah, and Colorado at the same time!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "White Sands National Park in New Mexico has glittering white dunes made of gypsum, and kids slide down them on sleds like snow.",
+      "levels": {
+        "starter": "White Sands has white dunes. Kids slide down on sleds!",
+        "early": "White Sands National Park has glittering white dunes. Kids slide down them on sleds, like snow!",
+        "growing": "White Sands National Park in New Mexico has glittering white dunes made of gypsum. Kids slide down them on sleds, just like snow!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Carlsbad Caverns in New Mexico is a giant cave with a room so big you could fit several football fields inside it.",
+      "levels": {
+        "starter": "Carlsbad Caverns is a giant cave. One room could fit football fields!",
+        "early": "Carlsbad Caverns in New Mexico is a giant cave. One room could fit several football fields!",
+        "growing": "Carlsbad Caverns in New Mexico is a giant cave. It has a room so big that you could fit several football fields inside it!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Taos Pueblo in New Mexico has mud brick homes stacked like steps that people have lived in for about 1,000 years.",
+      "levels": {
+        "starter": "Taos Pueblo has old mud homes. They stack up like steps!",
+        "early": "Taos Pueblo has mud brick homes stacked like steps. People have lived in them for about 1,000 years!",
+        "growing": "Taos Pueblo in New Mexico has mud brick homes stacked like steps. People have lived in these homes for about 1,000 years!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Every evening in summer, hundreds of thousands of bats fly out of the mouth of Carlsbad Caverns in New Mexico in a swirling cloud.",
+      "levels": {
+        "starter": "Bats fly out of a big cave. They swirl like a cloud!",
+        "early": "On summer evenings, bats fly out of Carlsbad Caverns. Hundreds of thousands come out in a swirling cloud!",
+        "growing": "Every evening in summer, bats fly out of Carlsbad Caverns in New Mexico. Hundreds of thousands of them come out in a swirling cloud!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Roadrunners, the fast birds from cartoons, really live in New Mexico, and the roadrunner is the official state bird.",
+      "levels": {
+        "starter": "Roadrunners are fast birds. They really live in New Mexico!",
+        "early": "Roadrunners are the fast birds from cartoons. They really live in New Mexico! It is the state bird.",
+        "growing": "Roadrunners, the fast birds from cartoons, really live in New Mexico. The roadrunner is even the official state bird!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 2 million people live in New Mexico, and about half of them live in or near Albuquerque, the biggest city.",
+      "levels": {
+        "starter": "Lots of people live in New Mexico. Many live near Albuquerque!",
+        "early": "About 2 million people live in New Mexico. About half live in or near Albuquerque! It is the biggest city.",
+        "growing": "About 2 million people live in New Mexico. About half of them live in or near Albuquerque, the biggest city."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "New Mexico blends Native American, Spanish, and Mexican traditions, and many homes are built in the adobe style with rounded earth-colored walls.",
+      "levels": {
+        "starter": "Many New Mexico homes have rounded walls. They are the color of earth!",
+        "early": "New Mexico mixes Native American, Spanish, and Mexican ways. Many homes are adobe, with rounded, earth-colored walls.",
+        "growing": "New Mexico blends Native American, Spanish, and Mexican traditions. Many homes are built in the adobe style, with rounded earth-colored walls."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Santa Fe, New Mexico, is famous for its artists, and the city has more art galleries than almost any other city its size in America.",
+      "levels": {
+        "starter": "Santa Fe is famous for its artists. It has lots of art galleries!",
+        "early": "Santa Fe, New Mexico, is famous for its artists. It has more art galleries than most cities its size!",
+        "growing": "Santa Fe, New Mexico, is famous for its artists. The city has more art galleries than almost any other American city its size!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "In New Mexico, waiters ask if you want red or green chile sauce on your food, and if you want both, you say Christmas!",
+      "levels": {
+        "starter": "New Mexico chile is red or green. Want both? Say Christmas!",
+        "early": "In New Mexico, waiters ask about chile sauce. Red or green? If you want both, say Christmas!",
+        "growing": "In New Mexico, waiters ask if you want red or green chile sauce. If you want both, you say Christmas!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Hatch, New Mexico, is called the Chile Capital of the World, and every fall the smell of roasting green chiles fills the air across the state.",
+      "levels": {
+        "starter": "Hatch is famous for chiles. In fall, you can smell them roast!",
+        "early": "Hatch, New Mexico, is the Chile Capital of the World. Every fall, the air smells like roasting green chiles!",
+        "growing": "Hatch, New Mexico, is called the Chile Capital of the World. Every fall, the smell of roasting green chiles fills the air across the state!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Sopaipillas are puffy fried breads from New Mexico that people drizzle with honey for a sweet treat.",
+      "levels": {
+        "starter": "Sopaipillas are puffy fried bread. People drip honey on them!",
+        "early": "Sopaipillas are puffy fried breads from New Mexico. People drizzle them with honey for a sweet treat!",
+        "growing": "Sopaipillas are puffy fried breads that come from New Mexico. People drizzle honey on them to make a sweet treat!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in New Mexico are Catholic, and the state has old Spanish mission churches made of adobe that are hundreds of years old.",
+      "levels": {
+        "starter": "Many people in New Mexico are Catholic. Some churches are very old!",
+        "early": "Many people in New Mexico are Catholic. Some old churches are made of adobe. They are hundreds of years old!",
+        "growing": "Many people in New Mexico are Catholic. The state has old Spanish mission churches made of adobe. They are hundreds of years old!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English and Spanish are both widely spoken in New Mexico, along with Native American languages like Navajo, Zuni, and Keres.",
+      "levels": {
+        "starter": "New Mexico has many languages! People speak English, Spanish, and Navajo.",
+        "early": "In New Mexico, many people speak English or Spanish. Native American languages like Navajo are spoken too!",
+        "growing": "English and Spanish are both widely spoken in New Mexico. So are Native American languages like Navajo, Zuni, and Keres."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Santa Fe, New Mexico, is the oldest capital city in the United States, founded by Spanish settlers more than 400 years ago.",
+      "levels": {
+        "starter": "Santa Fe is a very old capital. No capital in the country is older!",
+        "early": "Santa Fe is the oldest capital city in the country! Spanish settlers founded it over 400 years ago.",
+        "growing": "Santa Fe, New Mexico, is the oldest capital city in the United States. Spanish settlers founded it more than 400 years ago."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, the Ancestral Pueblo people built homes high in the cliffs of New Mexico, and you can still climb ladders to see them at Bandelier.",
+      "levels": {
+        "starter": "Long ago, people built homes in cliffs. You can climb ladders to see them!",
+        "early": "Long ago, people built homes high in New Mexico's cliffs. At Bandelier, you can climb ladders to see them!",
+        "growing": "Long ago, the Ancestral Pueblo people built homes high in the cliffs of New Mexico. You can still climb ladders to see them at Bandelier!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Very Large Array in New Mexico is a group of 27 giant radio dish antennas that work together to listen to signals from deep space.",
+      "levels": {
+        "starter": "New Mexico has big radio dishes. They listen to space!",
+        "early": "The Very Large Array has 27 giant radio dishes. They work together to listen to signals from space!",
+        "growing": "The Very Large Array in New Mexico has 27 giant radio dish antennas. They work together to listen to signals from deep space!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Spaceport America in New Mexico is a launch site built for rockets that carry people to the edge of space.",
+      "levels": {
+        "starter": "New Mexico has a spaceport! People ride rockets almost to space.",
+        "early": "Spaceport America is in New Mexico. Its rockets carry people to the edge of space!",
+        "growing": "Spaceport America in New Mexico is a launch site built for rockets. These rockets carry people to the edge of space!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "New Mexico's state capitol in Santa Fe is round and nicknamed the Roundhouse, and its shape is based on a Zia sun symbol.",
+      "levels": {
+        "starter": "New Mexico's capitol is round! People call it the Roundhouse.",
+        "early": "New Mexico's state capitol in Santa Fe is round. It is nicknamed the Roundhouse! Its shape comes from a Zia sun symbol.",
+        "growing": "The state capitol in Santa Fe, New Mexico, is round. People call it the Roundhouse! Its shape is based on a Zia sun symbol."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Skiing is popular in the mountains of New Mexico, and Taos Ski Valley gets deep powder snow even though it is in a desert state.",
+      "levels": {
+        "starter": "People ski in New Mexico's mountains! Taos gets deep, soft snow.",
+        "early": "Skiing is popular in New Mexico's mountains. Taos Ski Valley gets deep powder snow! Yet New Mexico is a desert state.",
+        "growing": "Skiing is popular in the mountains of New Mexico. Taos Ski Valley gets deep powder snow, even in a desert state!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "The famous painter Georgia O'Keeffe lived in New Mexico and painted its red hills, blue skies, and desert flowers.",
+      "levels": {
+        "starter": "Georgia O'Keeffe lived in New Mexico. She painted its red hills!",
+        "early": "The famous painter Georgia O'Keeffe lived in New Mexico. She painted its red hills and blue skies!",
+        "growing": "The famous painter Georgia O'Keeffe lived in New Mexico. She painted its red hills, blue skies, and desert flowers."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every October, Albuquerque, New Mexico, holds the biggest hot air balloon festival in the world, with hundreds of balloons filling the sky at sunrise.",
+      "levels": {
+        "starter": "Albuquerque has a big balloon party! Lots of balloons fill the sky.",
+        "early": "Every October, Albuquerque has a hot air balloon festival. It is the biggest in the world! Hundreds of balloons fill the sky.",
+        "growing": "Every October, Albuquerque, New Mexico, holds the biggest hot air balloon festival in the world. Hundreds of balloons fill the sky at sunrise!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Did you know the flag of New Mexico is bright yellow with a red sun symbol from the Zia people in the middle?",
+      "levels": {
+        "starter": "The New Mexico flag is bright yellow! It has a red sun.",
+        "early": "The flag of New Mexico is bright yellow. It has a red Zia sun symbol in the middle!",
+        "growing": "Did you know the flag of New Mexico is bright yellow? In the middle is a red sun symbol from the Zia people!"
+      }
+    }
   ]
 }

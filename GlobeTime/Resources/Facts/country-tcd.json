@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-africa",
   "facts": [
-    { "topic": "geography", "text": "Chad is a big country in the middle of Africa with no coastline. It is nearly twice the size of Texas, but it does not touch the ocean anywhere." },
-    { "topic": "geography", "text": "The north of Chad is part of the Sahara Desert, with sand dunes and rocky mountains. The south is green with rivers and grasslands where crops grow. In between is a dry grassy land called the Sahel." },
-    { "topic": "geography", "text": "The country is named after Lake Chad, a shallow lake in the west shared with three other countries. Long ago the lake was as big as some seas, and it still gives water to fishermen and farmers." },
-    { "topic": "geography", "text": "The Tibesti Mountains in northern Chad are the tallest in the Sahara. The highest peak, Emi Koussi, is an old volcano rising more than 11,000 feet above the desert." },
-    { "topic": "landmarks", "text": "The Ennedi Plateau in Chad is a wonderland of sandstone arches, towers, and mushrooms shaped by wind. The Aloba Arch is one of the tallest natural arches in the world, about 400 feet high." },
-    { "topic": "landmarks", "text": "In the middle of the Sahara in Chad, the Lakes of Ounianga shimmer blue and green among sand dunes. They are fed by water hidden deep underground." },
-    { "topic": "animals", "text": "The Guelta d'Archei is a narrow canyon pool in the desert of Chad where camels come to drink. Amazingly, crocodiles live in its dark water, far from any river." },
-    { "topic": "population", "text": "About 18 million people live in Chad. The capital, N'Djamena, sits where the Chari and Logone rivers meet, right across the river from the country of Cameroon." },
-    { "topic": "language", "text": "French and Arabic are the official languages of Chad, but more than 100 other languages are spoken there too. Many people grow up speaking two or three languages." },
-    { "topic": "food", "text": "The everyday meal in Chad is boule, a thick ball of porridge made from millet or sorghum grain. People pull off pieces and dip them in sauces made with okra, peanuts, or fish." },
-    { "topic": "food", "text": "A favorite drink in Chad is karkanji, a sweet red drink made by steeping dried hibiscus flowers in water with sugar and spices. It is served cold on hot days." },
-    { "topic": "religion", "text": "In Chad, most people in the north are Muslim and many people in the south are Christian. Some families also follow older traditions that honor nature and ancestors." },
-    { "topic": "culture", "text": "The Wodaabe people of Chad hold a festival called Gerewol, where young men paint their faces, wear tall feathers, and dance in a line, rolling their eyes and showing their teeth." },
-    { "topic": "animals", "text": "Zakouma National Park in Chad is home to huge herds of elephants, giraffes, lions, and buffalo. At the end of the dry season, thousands of animals crowd around the last pools of water." },
-    { "topic": "animals", "text": "Black crowned cranes with golden feather crowns on their heads gather by the thousands in Chad's wetlands at Zakouma, filling the air with trumpeting calls." },
-    { "topic": "animals", "text": "The scimitar-horned oryx, an antelope with long curved horns like swords, once vanished from the wild. People have brought them back to live free again in the deserts of Chad." },
-    { "topic": "history", "text": "On the rock walls of the Ennedi Plateau, people painted and carved pictures of cows, camels, and dancers thousands of years ago, when the Sahara was greener and wetter." },
-    { "topic": "history", "text": "About 1,000 years ago, a rich kingdom called Kanem grew up near Lake Chad. Camel caravans carried salt and goods across the desert between its cities and North Africa." },
-    { "topic": "science", "text": "A dried-up lake bed in Chad called the Bodele Depression is the dustiest place on Earth. Winds lift its dust high into the sky and carry it across the Atlantic Ocean to feed the Amazon rainforest." },
-    { "topic": "science", "text": "In the desert of Chad, scientists found a very old skull they nicknamed Toumai. It belonged to an ancient relative of humans who lived about 7 million years ago." },
-    { "topic": "music", "text": "In Chad, musicians play long metal trumpets called kakaki that can be longer than a person is tall. They are blown at ceremonies to honor important leaders." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Chad, played on sandy fields in every town. Traditional wrestling matches and horse races are also big events that draw cheering crowds." },
-    { "topic": "government", "text": "N'Djamena is the capital of Chad. The country's flag has three tall stripes of blue, yellow, and red, and it looks almost exactly like the flag of Romania!" },
-    { "topic": "holidays", "text": "Chad celebrates both Muslim and Christian holidays. On Eid, families share roasted meat and sweets, and at Christmas, church choirs sing late into the warm night." },
-    { "topic": "fun", "text": "The word Chad comes from a local word meaning large body of water. So the name Lake Chad means something like Lake Lake!" }
+    {
+      "topic": "geography",
+      "text": "Chad is a big country in the middle of Africa with no coastline. It is nearly twice the size of Texas, but it does not touch the ocean anywhere.",
+      "levels": {
+        "starter": "Chad is a big land in Africa. It does not touch the sea!",
+        "early": "Chad is almost twice as big as Texas! But it does not touch the ocean.",
+        "growing": "Chad is a big country in the middle of Africa. It is nearly twice the size of Texas, yet it has no coastline at all. It does not touch the ocean anywhere!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The north of Chad is part of the Sahara Desert, with sand dunes and rocky mountains. The south is green with rivers and grasslands where crops grow. In between is a dry grassy land called the Sahel.",
+      "levels": {
+        "starter": "The north of Chad is desert. The south is green!",
+        "early": "The north of Chad is in the Sahara Desert. The south is green, with rivers and crops. The Sahel is in between!",
+        "growing": "Northern Chad is part of the Sahara, with sand dunes and rocky mountains. The south is green with rivers, grasslands, and crops. In between lies the Sahel, a dry grassy land."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The country is named after Lake Chad, a shallow lake in the west shared with three other countries. Long ago the lake was as big as some seas, and it still gives water to fishermen and farmers.",
+      "levels": {
+        "starter": "Chad is named after a lake! Long ago the lake was huge.",
+        "early": "The country is named after Lake Chad. Long ago, it was as big as some seas! It still helps fishermen and farmers.",
+        "growing": "The country is named after Lake Chad, a shallow lake shared with three other countries. Long ago, it was as big as some seas. It still gives water to fishermen and farmers!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Tibesti Mountains in northern Chad are the tallest in the Sahara. The highest peak, Emi Koussi, is an old volcano rising more than 11,000 feet above the desert.",
+      "levels": {
+        "starter": "The Tibesti Mountains are very tall! The top is an old volcano.",
+        "early": "The Tibesti Mountains are the tallest in the Sahara. The highest peak is an old volcano!",
+        "growing": "The Tibesti Mountains in northern Chad are the tallest in the Sahara. Their highest peak, Emi Koussi, is an old volcano more than 11,000 feet high!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Ennedi Plateau in Chad is a wonderland of sandstone arches, towers, and mushrooms shaped by wind. The Aloba Arch is one of the tallest natural arches in the world, about 400 feet high.",
+      "levels": {
+        "starter": "The wind made rock arches in Chad! Some look like mushrooms.",
+        "early": "In the Ennedi Plateau, wind shaped rock arches and towers. The Aloba Arch is about 400 feet high!",
+        "growing": "Wind has shaped the Ennedi Plateau into sandstone arches, towers, and mushrooms. The Aloba Arch is about 400 feet high. It is one of the tallest natural arches in the world!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the middle of the Sahara in Chad, the Lakes of Ounianga shimmer blue and green among sand dunes. They are fed by water hidden deep underground.",
+      "levels": {
+        "starter": "Blue lakes sit in the desert! Water comes from deep below.",
+        "early": "Blue and green lakes shine in the desert. They are the Lakes of Ounianga. Their water comes from deep underground!",
+        "growing": "The Lakes of Ounianga shimmer blue and green among the sand dunes of the Sahara. They are fed by water hidden deep underground!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Guelta d'Archei is a narrow canyon pool in the desert of Chad where camels come to drink. Amazingly, crocodiles live in its dark water, far from any river.",
+      "levels": {
+        "starter": "Camels drink at a desert pool. Crocodiles live in it!",
+        "early": "The Guelta d'Archei is a desert pool where camels drink. Amazingly, crocodiles live in its water!",
+        "growing": "In Chad's desert, camels drink from a narrow canyon pool called the Guelta d'Archei. Amazingly, crocodiles live in its dark water, far from any river!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 18 million people live in Chad. The capital, N'Djamena, sits where the Chari and Logone rivers meet, right across the river from the country of Cameroon.",
+      "levels": {
+        "starter": "Lots of people live in Chad. N'Djamena sits where two rivers meet!",
+        "early": "About 18 million people live in Chad. The capital, N'Djamena, sits where two rivers meet! Cameroon is just across the river.",
+        "growing": "About 18 million people live in Chad. The capital, N'Djamena, sits where the Chari and Logone rivers meet. The country of Cameroon is right across the river!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "French and Arabic are the official languages of Chad, but more than 100 other languages are spoken there too. Many people grow up speaking two or three languages.",
+      "levels": {
+        "starter": "People in Chad speak lots of languages! Many kids speak two or three.",
+        "early": "French and Arabic are Chad's official languages. More than 100 other languages are spoken too!",
+        "growing": "Chad's official languages are French and Arabic, but more than 100 other languages are spoken. Many people grow up speaking two or three of them."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The everyday meal in Chad is boule, a thick ball of porridge made from millet or sorghum grain. People pull off pieces and dip them in sauces made with okra, peanuts, or fish.",
+      "levels": {
+        "starter": "Boule is a thick ball of porridge. People dip it in sauce!",
+        "early": "Boule is a thick ball of porridge made from grain. People dip pieces of it in sauce!",
+        "growing": "The everyday meal in Chad is boule, a thick ball of millet or sorghum porridge. Pieces are pulled off and dipped in okra, peanut, or fish sauces."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite drink in Chad is karkanji, a sweet red drink made by steeping dried hibiscus flowers in water with sugar and spices. It is served cold on hot days.",
+      "levels": {
+        "starter": "Karkanji is a sweet red drink. It is made from flowers!",
+        "early": "Karkanji is a sweet red drink made from hibiscus flowers. People drink it cold on hot days!",
+        "growing": "A favorite drink in Chad is karkanji, which is sweet and red. Dried hibiscus flowers soak in water with sugar and spices to make it. It is served cold on hot days!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "In Chad, most people in the north are Muslim and many people in the south are Christian. Some families also follow older traditions that honor nature and ancestors.",
+      "levels": {
+        "starter": "Many people in the north are Muslim. Many in the south are Christian.",
+        "early": "Most people in northern Chad are Muslim. Many people in the south are Christian. Some families honor nature too!",
+        "growing": "Most people in northern Chad are Muslim, while many in the south are Christian. Some families also keep older traditions of honoring nature and their ancestors."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Wodaabe people of Chad hold a festival called Gerewol, where young men paint their faces, wear tall feathers, and dance in a line, rolling their eyes and showing their teeth.",
+      "levels": {
+        "starter": "At Gerewol young men paint their faces! They dance in a line.",
+        "early": "The Wodaabe people hold a festival called Gerewol. Young men paint their faces and wear tall feathers!",
+        "growing": "The Wodaabe people of Chad hold a festival called Gerewol. Young men paint their faces, wear tall feathers, and dance in a line. They roll their eyes and show their teeth!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Zakouma National Park in Chad is home to huge herds of elephants, giraffes, lions, and buffalo. At the end of the dry season, thousands of animals crowd around the last pools of water.",
+      "levels": {
+        "starter": "Elephants and giraffes live in Zakouma! They crowd around pools.",
+        "early": "Zakouma National Park has elephants, giraffes, lions, and buffalo. When it is dry, thousands of animals crowd around pools!",
+        "growing": "Huge herds of elephants, giraffes, lions, and buffalo live in Zakouma National Park. Near the end of the dry season, thousands of animals crowd around the last pools!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Black crowned cranes with golden feather crowns on their heads gather by the thousands in Chad's wetlands at Zakouma, filling the air with trumpeting calls.",
+      "levels": {
+        "starter": "These cranes have gold feather crowns! Lots gather at Zakouma.",
+        "early": "Black crowned cranes have golden crowns of feathers. Thousands gather in the wetlands at Zakouma!",
+        "growing": "Black crowned cranes wear golden crowns of feathers on their heads. Thousands of them gather in Chad's wetlands at Zakouma. They fill the air with trumpeting calls!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The scimitar-horned oryx, an antelope with long curved horns like swords, once vanished from the wild. People have brought them back to live free again in the deserts of Chad.",
+      "levels": {
+        "starter": "This oryx was gone from the wild. Now it lives free in Chad!",
+        "early": "The scimitar-horned oryx has long, curved horns. It once vanished from the wild! People brought it back to Chad.",
+        "growing": "The scimitar-horned oryx is an antelope with long horns curved like swords. It once vanished from the wild. People have brought it back to live free in Chad's deserts!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "On the rock walls of the Ennedi Plateau, people painted and carved pictures of cows, camels, and dancers thousands of years ago, when the Sahara was greener and wetter.",
+      "levels": {
+        "starter": "Long ago people painted cows on rocks! The desert was greener then.",
+        "early": "Long ago, people painted cows, camels, and dancers on rocks. The Sahara was greener and wetter then!",
+        "growing": "Thousands of years ago, people painted and carved pictures on the Ennedi Plateau's rock walls. They showed cows, camels, and dancers. Back then, the Sahara was greener and wetter!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "About 1,000 years ago, a rich kingdom called Kanem grew up near Lake Chad. Camel caravans carried salt and goods across the desert between its cities and North Africa.",
+      "levels": {
+        "starter": "Kanem was a rich kingdom long ago. Camels carried salt across the sand!",
+        "early": "Kanem was a rich kingdom about 1,000 years ago. It was near Lake Chad. Camel caravans carried salt across the desert!",
+        "growing": "About 1,000 years ago, a rich kingdom called Kanem grew up near Lake Chad. Camel caravans carried salt and goods across the desert. They traveled between its cities and North Africa."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A dried-up lake bed in Chad called the Bodele Depression is the dustiest place on Earth. Winds lift its dust high into the sky and carry it across the Atlantic Ocean to feed the Amazon rainforest.",
+      "levels": {
+        "starter": "Bodele is the dustiest place on Earth! Its dust flies to the Amazon.",
+        "early": "The Bodele Depression is the dustiest place on Earth. Wind carries its dust across the ocean to the Amazon!",
+        "growing": "A dried-up lake bed in Chad, the Bodele Depression, is the dustiest place on Earth. Winds carry its dust across the Atlantic Ocean. The dust helps feed the Amazon rainforest!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "In the desert of Chad, scientists found a very old skull they nicknamed Toumai. It belonged to an ancient relative of humans who lived about 7 million years ago.",
+      "levels": {
+        "starter": "Scientists found a very old skull! They named it Toumai.",
+        "early": "Scientists found a very old skull in Chad's desert. They named it Toumai. It is about 7 million years old!",
+        "growing": "In the desert of Chad, scientists found a very old skull nicknamed Toumai. It came from an ancient relative of humans who lived about 7 million years ago!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "In Chad, musicians play long metal trumpets called kakaki that can be longer than a person is tall. They are blown at ceremonies to honor important leaders.",
+      "levels": {
+        "starter": "The kakaki is a very long horn! It can be longer than a person.",
+        "early": "In Chad, musicians play long metal trumpets called kakaki. Some are longer than a person is tall!",
+        "growing": "Musicians in Chad play long metal trumpets called kakaki. They can be longer than a person is tall! People blow them at special ceremonies for important leaders."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Chad, played on sandy fields in every town. Traditional wrestling matches and horse races are also big events that draw cheering crowds.",
+      "levels": {
+        "starter": "Soccer is the top sport in Chad! Horse races are big too.",
+        "early": "Soccer is the favorite sport in Chad. Wrestling and horse races draw cheering crowds too!",
+        "growing": "Soccer is Chad's favorite sport, and it is played on sandy fields in every town. Traditional wrestling and horse races are big events too, with cheering crowds!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "N'Djamena is the capital of Chad. The country's flag has three tall stripes of blue, yellow, and red, and it looks almost exactly like the flag of Romania!",
+      "levels": {
+        "starter": "Chad's flag is blue, yellow, and red. It looks almost like Romania's flag!",
+        "early": "N'Djamena is the capital of Chad. Its flag has blue, yellow, and red stripes. It looks almost exactly like Romania's flag!",
+        "growing": "The capital of Chad is N'Djamena. The flag has three tall stripes of blue, yellow, and red. It looks almost exactly like the flag of Romania!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Chad celebrates both Muslim and Christian holidays. On Eid, families share roasted meat and sweets, and at Christmas, church choirs sing late into the warm night.",
+      "levels": {
+        "starter": "Chad has Muslim and Christian holidays! Families share sweets on Eid.",
+        "early": "Chad celebrates both Muslim and Christian holidays. On Eid, families share meat and sweets. At Christmas, choirs sing late!",
+        "growing": "Chad celebrates both Muslim and Christian holidays. For Eid, families share roasted meat and sweets together. At Christmas, church choirs sing late into the warm night!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The word Chad comes from a local word meaning large body of water. So the name Lake Chad means something like Lake Lake!",
+      "levels": {
+        "starter": "Chad means big water. Lake Chad is like saying Lake Lake!",
+        "early": "The name Chad means a large body of water. So Lake Chad means something like Lake Lake!",
+        "growing": "The name Chad comes from a local word that means large body of water. That makes Lake Chad mean something like Lake Lake!"
+      }
+    }
   ]
 }

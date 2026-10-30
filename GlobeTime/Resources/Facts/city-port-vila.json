@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-vut",
   "facts": [
-    { "topic": "government", "text": "Port Vila is the capital of Vanuatu, a country of about 80 islands in the South Pacific Ocean. The country's parliament meets in a building near the harbor." },
-    { "topic": "geography", "text": "Port Vila sits on the island of Efate, curled around a bay so calm and blue that big cruise ships and tiny canoes share the same water." },
-    { "topic": "geography", "text": "Vanuatu floats in the Pacific about 1,000 miles east of Australia. From Port Vila, the islands stretch north and south in a long chain shaped like the letter Y." },
-    { "topic": "geography", "text": "Little islands dot the harbor at Port Vila. One of them, Iririki, is so close to downtown that a tiny ferry zips back and forth every few minutes." },
-    { "topic": "population", "text": "About 50,000 people live in Port Vila, which makes it the biggest town in Vanuatu. The people of Vanuatu call themselves ni-Vanuatu." },
-    { "topic": "language", "text": "Vanuatu has more than 100 languages, more for its size than any other country on Earth. In Port Vila, people from every island talk to each other in Bislama." },
-    { "topic": "language", "text": "In Bislama, hello is halo and thank you very much is tangkyu tumas. English and French are also official languages, so many kids in Port Vila learn three languages." },
-    { "topic": "history", "text": "Did you know Port Vila was once run by two countries at the same time? Britain and France shared it, so there were two kinds of police, two kinds of schools, and two kinds of money." },
-    { "topic": "history", "text": "When Vanuatu became its own country, people chose the name Vanuatu, which means our land forever. The flag was raised for the first time in Port Vila." },
-    { "topic": "holidays", "text": "Every July, Port Vila celebrates Independence Day with parades, canoe races, string band music, and feasts in Independence Park." },
-    { "topic": "fun", "text": "Just outside Port Vila there is a real post office underwater, one of very few on Earth. Snorkelers swim down to a mailbox on the sea floor and drop in special waterproof postcards!" },
-    { "topic": "landmarks", "text": "The big market in the middle of Port Vila stays open day and night from Monday to Saturday. Women called mamas sell mangoes, coconuts, and hot cooked meals." },
-    { "topic": "landmarks", "text": "A short drive from Port Vila, the Mele Cascades tumble down the hillside in a chain of waterfalls and turquoise pools where people can climb and swim." },
-    { "topic": "landmarks", "text": "Vanuatu's National Museum in Port Vila shows huge carved drums, shell money, and old canoes. Guides there draw amazing pictures in sand while telling stories." },
-    { "topic": "culture", "text": "Sand drawing is a special art in Vanuatu. The artist draws a complicated pattern with one finger in one continuous line, never lifting it, and each drawing tells a story." },
-    { "topic": "culture", "text": "Village life in Vanuatu is guided by kastom, the old traditions. Chiefs from all the islands meet in a special thatched house in Port Vila to talk things over." },
-    { "topic": "music", "text": "String bands are the sound of Port Vila. Musicians play guitars and ukuleles, and the bass is a wooden box with one string that the player plucks with a stick." },
-    { "topic": "food", "text": "Vanuatu's national dish is laplap. Grated yams or bananas are mixed with coconut cream, wrapped in leaves, and baked under hot stones in the ground." },
-    { "topic": "food", "text": "At the Port Vila market, you can buy fresh papaya, pineapple, and coconuts for pennies, and fishermen sell tuna and lobsters caught that morning." },
-    { "topic": "religion", "text": "Most people in Port Vila are Christians. On Sundays the town gets very quiet, and you can hear beautiful singing drifting out of the churches." },
-    { "topic": "animals", "text": "Gentle dugongs, sea mammals that look like chubby manatees, graze on the sea grass in the waters around Efate near Port Vila." },
-    { "topic": "animals", "text": "Vanuatu is home to the coconut crab, the largest crab that lives on land. It can grow as wide as a trash can lid and crack open coconuts with its claws!" },
-    { "topic": "science", "text": "Vanuatu sits on the Pacific Ring of Fire. From Port Vila, people can fly to the nearby island of Tanna to peek into Mount Yasur, a volcano that glows and rumbles." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Port Vila, and the national team plays at a stadium in town. Beach volleyball is popular too, right on the sand by the harbor." },
-    { "topic": "fun", "text": "Vanuatu's money is called the vatu. Before coins, people on these islands traded with shells, woven mats, and even pigs with curly tusks." }
+    {
+      "topic": "government",
+      "text": "Port Vila is the capital of Vanuatu, a country of about 80 islands in the South Pacific Ocean. The country's parliament meets in a building near the harbor.",
+      "levels": {
+        "starter": "Port Vila is the capital of Vanuatu. Vanuatu has lots of islands!",
+        "early": "Port Vila is the capital of Vanuatu. Vanuatu has about 80 islands in the South Pacific!",
+        "growing": "Port Vila is the capital of Vanuatu, a South Pacific country of about 80 islands. The country's parliament meets near the harbor."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Port Vila sits on the island of Efate, curled around a bay so calm and blue that big cruise ships and tiny canoes share the same water.",
+      "levels": {
+        "starter": "Port Vila curls around a blue bay. Big ships and tiny canoes share it!",
+        "early": "Port Vila is on the island of Efate. Its calm bay holds big ships and tiny canoes!",
+        "growing": "Port Vila sits on the island of Efate, curled around a calm blue bay. Big cruise ships and tiny canoes share the same water!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Vanuatu floats in the Pacific about 1,000 miles east of Australia. From Port Vila, the islands stretch north and south in a long chain shaped like the letter Y.",
+      "levels": {
+        "starter": "Vanuatu is far east of Australia. The islands form a big Y!",
+        "early": "Vanuatu is about 1,000 miles east of Australia. Its islands make a long chain shaped like a Y!",
+        "growing": "Vanuatu floats in the Pacific about 1,000 miles east of Australia. From Port Vila, its islands stretch north and south in a long Y-shaped chain."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Little islands dot the harbor at Port Vila. One of them, Iririki, is so close to downtown that a tiny ferry zips back and forth every few minutes.",
+      "levels": {
+        "starter": "Little islands sit in Port Vila's harbor. A tiny boat zips back and forth!",
+        "early": "Little islands dot the harbor in Port Vila. A tiny ferry zips to Iririki every few minutes!",
+        "growing": "Little islands dot the harbor at Port Vila. Iririki is one of them, very close to downtown. A tiny ferry zips back and forth every few minutes!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 50,000 people live in Port Vila, which makes it the biggest town in Vanuatu. The people of Vanuatu call themselves ni-Vanuatu.",
+      "levels": {
+        "starter": "Port Vila is Vanuatu's biggest town! People of Vanuatu are ni-Vanuatu.",
+        "early": "About 50,000 people live in Port Vila. It is the biggest town in Vanuatu!",
+        "growing": "About 50,000 people live in Port Vila, the biggest town in Vanuatu. The people of Vanuatu call themselves ni-Vanuatu."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Vanuatu has more than 100 languages, more for its size than any other country on Earth. In Port Vila, people from every island talk to each other in Bislama.",
+      "levels": {
+        "starter": "Vanuatu has lots and lots of languages! In Port Vila, people speak Bislama.",
+        "early": "Vanuatu has more than 100 languages! In Port Vila, people from every island use Bislama.",
+        "growing": "Vanuatu has more than 100 languages. That is more for its size than any other country on Earth! In Port Vila, people from every island talk in Bislama."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "In Bislama, hello is halo and thank you very much is tangkyu tumas. English and French are also official languages, so many kids in Port Vila learn three languages.",
+      "levels": {
+        "starter": "In Bislama, hello is halo! Many kids learn three languages.",
+        "early": "In Bislama, hello is halo. Thank you very much is tangkyu tumas! Many kids in Port Vila learn three languages.",
+        "growing": "In Bislama, hello is halo, and thank you very much is tangkyu tumas. English and French are official too, so many kids in Port Vila learn three languages!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Did you know Port Vila was once run by two countries at the same time? Britain and France shared it, so there were two kinds of police, two kinds of schools, and two kinds of money.",
+      "levels": {
+        "starter": "Two countries once ran Port Vila! There were two kinds of money.",
+        "early": "Britain and France once ran Port Vila together! There were two kinds of police and money.",
+        "growing": "Did you know Port Vila was once run by two countries at the same time? Britain and France shared it. There were two kinds of police, schools, and money!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "When Vanuatu became its own country, people chose the name Vanuatu, which means our land forever. The flag was raised for the first time in Port Vila.",
+      "levels": {
+        "starter": "Vanuatu means our land forever! Its flag first flew in Port Vila.",
+        "early": "Vanuatu means our land forever. People chose that name for their new country. Its flag first flew in Port Vila!",
+        "growing": "When Vanuatu became its own country, people chose that name. It means our land forever! The new flag was first raised in Port Vila."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every July, Port Vila celebrates Independence Day with parades, canoe races, string band music, and feasts in Independence Park.",
+      "levels": {
+        "starter": "Port Vila has parades in July! There are canoe races too.",
+        "early": "Every July, Port Vila celebrates Independence Day. There are parades, canoe races, music, and feasts!",
+        "growing": "Every July, Port Vila celebrates Independence Day. There are parades, canoe races, string band music, and feasts in Independence Park!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Just outside Port Vila there is a real post office underwater, one of very few on Earth. Snorkelers swim down to a mailbox on the sea floor and drop in special waterproof postcards!",
+      "levels": {
+        "starter": "A mailbox near Port Vila is underwater! Swimmers drop cards in it.",
+        "early": "Just outside Port Vila, there is a post office underwater! Snorkelers drop special postcards in its mailbox.",
+        "growing": "Just outside Port Vila is a real underwater post office, one of few on Earth. Snorkelers swim down to its mailbox on the sea floor with waterproof postcards!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The big market in the middle of Port Vila stays open day and night from Monday to Saturday. Women called mamas sell mangoes, coconuts, and hot cooked meals.",
+      "levels": {
+        "starter": "Port Vila's market stays open all night! Mamas sell mangoes and hot food.",
+        "early": "From Monday to Saturday, Port Vila's market never closes! Women called mamas sell mangoes, coconuts, and hot meals.",
+        "growing": "From Monday to Saturday, the big market in the middle of Port Vila never closes. Women called mamas sell mangoes, coconuts, and hot cooked meals."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A short drive from Port Vila, the Mele Cascades tumble down the hillside in a chain of waterfalls and turquoise pools where people can climb and swim.",
+      "levels": {
+        "starter": "Waterfalls tumble down near Port Vila. You can swim there!",
+        "early": "The Mele Cascades are near Port Vila. Waterfalls tumble into blue pools where people swim!",
+        "growing": "A short drive from Port Vila, the Mele Cascades tumble down a hillside. This chain of waterfalls and turquoise pools is a place to climb and swim!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Vanuatu's National Museum in Port Vila shows huge carved drums, shell money, and old canoes. Guides there draw amazing pictures in sand while telling stories.",
+      "levels": {
+        "starter": "Port Vila's museum has huge drums! Guides draw pictures in the sand.",
+        "early": "Vanuatu's National Museum in Port Vila has huge carved drums. Guides draw pictures in sand as they tell stories!",
+        "growing": "Vanuatu's National Museum in Port Vila shows huge carved drums, shell money, and old canoes. Its guides draw amazing sand pictures while telling stories!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Sand drawing is a special art in Vanuatu. The artist draws a complicated pattern with one finger in one continuous line, never lifting it, and each drawing tells a story.",
+      "levels": {
+        "starter": "In Vanuatu, people draw in the sand. They never lift their finger!",
+        "early": "Sand drawing is a special art in Vanuatu. The artist uses one finger and never lifts it!",
+        "growing": "Sand drawing is a special art in Vanuatu. The artist draws a tricky pattern in one line with one finger, never lifting it. Each drawing tells a story!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Village life in Vanuatu is guided by kastom, the old traditions. Chiefs from all the islands meet in a special thatched house in Port Vila to talk things over.",
+      "levels": {
+        "starter": "Island chiefs meet in Port Vila! They talk in a special house.",
+        "early": "In Vanuatu, village life follows kastom, the old ways. Chiefs from all the islands meet in Port Vila!",
+        "growing": "Village life in Vanuatu is guided by kastom, the old traditions. Chiefs from all the islands meet in Port Vila to talk things over. They gather in a special thatched house."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "String bands are the sound of Port Vila. Musicians play guitars and ukuleles, and the bass is a wooden box with one string that the player plucks with a stick.",
+      "levels": {
+        "starter": "String bands play in Port Vila! The bass is a one-string box.",
+        "early": "String bands are the sound of Port Vila. They play guitars, ukuleles, and a one-string box!",
+        "growing": "String bands are the sound of Port Vila. Musicians play guitars and ukuleles. The bass is a wooden box with one string, plucked with a stick!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Vanuatu's national dish is laplap. Grated yams or bananas are mixed with coconut cream, wrapped in leaves, and baked under hot stones in the ground.",
+      "levels": {
+        "starter": "Laplap is Vanuatu's national dish! It bakes under hot stones.",
+        "early": "Laplap is Vanuatu's national dish. Yams or bananas are mixed with coconut cream. It bakes under hot stones!",
+        "growing": "Laplap is Vanuatu's national dish. Grated yams or bananas are mixed with coconut cream and wrapped in leaves. Then it is baked under hot stones in the ground!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "At the Port Vila market, you can buy fresh papaya, pineapple, and coconuts for pennies, and fishermen sell tuna and lobsters caught that morning.",
+      "levels": {
+        "starter": "At Port Vila's market, fruit is cheap! Fishermen sell fresh lobsters too.",
+        "early": "At the Port Vila market, fruit costs just pennies! Fishermen sell tuna and lobsters caught that morning.",
+        "growing": "At the Port Vila market, you can buy fresh papaya, pineapple, and coconuts for pennies. Fishermen sell tuna and lobsters caught that very morning!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Port Vila are Christians. On Sundays the town gets very quiet, and you can hear beautiful singing drifting out of the churches.",
+      "levels": {
+        "starter": "Most people in Port Vila are Christian. On Sundays, singing floats from churches!",
+        "early": "Most people in Port Vila are Christian. On Sundays, the town is very quiet. You can hear singing from the churches!",
+        "growing": "Most people in Port Vila are Christians. On Sundays, the town gets very quiet, and beautiful singing drifts out of the churches."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Gentle dugongs, sea mammals that look like chubby manatees, graze on the sea grass in the waters around Efate near Port Vila.",
+      "levels": {
+        "starter": "Dugongs eat sea grass near Port Vila! They look like chubby manatees.",
+        "early": "Gentle dugongs graze on sea grass near Port Vila. They look like chubby manatees!",
+        "growing": "Gentle dugongs graze on sea grass in the waters around Efate, near Port Vila. These sea mammals look like chubby manatees!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Vanuatu is home to the coconut crab, the largest crab that lives on land. It can grow as wide as a trash can lid and crack open coconuts with its claws!",
+      "levels": {
+        "starter": "Vanuatu has huge coconut crabs! They crack coconuts with their claws.",
+        "early": "Coconut crabs are the biggest land crabs! They live in Vanuatu and crack coconuts with their claws.",
+        "growing": "Vanuatu is home to the coconut crab, the largest crab that lives on land. It can grow as wide as a trash can lid! Its claws can crack open coconuts."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Vanuatu sits on the Pacific Ring of Fire. From Port Vila, people can fly to the nearby island of Tanna to peek into Mount Yasur, a volcano that glows and rumbles.",
+      "levels": {
+        "starter": "Mount Yasur is a volcano. It glows and rumbles! Fly there from Port Vila.",
+        "early": "Vanuatu sits on the Ring of Fire. From Port Vila, people fly to see Mount Yasur. This volcano glows and rumbles!",
+        "growing": "Vanuatu sits on the Pacific Ring of Fire. From Port Vila, people can fly to the nearby island of Tanna. There they peek into Mount Yasur, a volcano that glows and rumbles!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Port Vila, and the national team plays at a stadium in town. Beach volleyball is popular too, right on the sand by the harbor.",
+      "levels": {
+        "starter": "Port Vila loves soccer! People play volleyball on the beach too.",
+        "early": "Soccer is the favorite sport in Port Vila. Beach volleyball is popular too, right by the harbor!",
+        "growing": "Soccer is the favorite sport in Port Vila. The national team plays at a stadium in town. Beach volleyball is popular too, right on the sand by the harbor."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Vanuatu's money is called the vatu. Before coins, people on these islands traded with shells, woven mats, and even pigs with curly tusks.",
+      "levels": {
+        "starter": "Vanuatu's money is the vatu. Long ago, people traded pigs!",
+        "early": "Vanuatu's money is called the vatu. Before coins, people traded with shells, mats, and even pigs!",
+        "growing": "Vanuatu's money is called the vatu. Before coins, islanders traded with shells, woven mats, and even pigs with curly tusks!"
+      }
+    }
   ]
 }

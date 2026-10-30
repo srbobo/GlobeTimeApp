@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-phl",
   "facts": [
-    { "topic": "geography", "text": "Manila is the capital of the Philippines, a country made of more than 7,000 islands, and the city sits on the biggest island, called Luzon, beside a wide bay." },
-    { "topic": "geography", "text": "Manila Bay is famous for its sunsets. Every evening people gather along the waterfront to watch the sky over the water turn orange, pink, and purple." },
-    { "topic": "population", "text": "Manila is one of the most crowded cities on Earth. Nearly 2 million people live packed into the city itself, and about 13 million live in the giant metro area around it." },
-    { "topic": "language", "text": "People in Manila speak Filipino, which is based on the Tagalog language, and most also speak English, so street signs and school lessons are often in both." },
-    { "topic": "language", "text": "A warm greeting you will hear in Manila is Mabuhay, which means may you live long, and it is used to welcome visitors." },
-    { "topic": "history", "text": "In 1571, Spanish settlers built a walled city called Intramuros beside the bay, and for more than 300 years Spain ruled the Philippines from inside those walls." },
-    { "topic": "history", "text": "For about 250 years, giant sailing ships called galleons sailed between Manila and Mexico, carrying silk, spices, and silver across the whole Pacific Ocean." },
-    { "topic": "landmarks", "text": "Intramuros, which means within the walls, is Manila's old Spanish city, with thick stone walls, cobblestone streets, horse-drawn carriages, and old churches." },
-    { "topic": "landmarks", "text": "Rizal Park is Manila's biggest park, with fountains, gardens, and a tall monument to Jose Rizal, the national hero, guarded by soldiers day and night." },
-    { "topic": "landmarks", "text": "Binondo in Manila is the oldest Chinatown in the world, started in 1594, and it is packed with noodle shops, bakeries, and red lanterns." },
-    { "topic": "food", "text": "Adobo is a favorite dish in Manila homes: chicken or pork simmered in soy sauce, vinegar, and garlic until it is tender and tangy, served over rice." },
-    { "topic": "food", "text": "On hot days in Manila, people cool off with halo-halo, a tall glass of shaved ice, sweet milk, beans, jellies, fruit, and purple yam ice cream all mixed together." },
-    { "topic": "food", "text": "In the mornings, vendors walk Manila's streets calling out Taho! They sell warm cups of soft tofu with brown sugar syrup and chewy tapioca pearls." },
-    { "topic": "culture", "text": "Manila's most famous way to get around is the jeepney, a long, open-sided bus painted in wild colors and decorated with chrome, lights, and names." },
-    { "topic": "culture", "text": "People in Manila love to sing! Karaoke machines are found in homes, restaurants, and street corners, and a Filipino inventor created one of the first sing-along machines." },
-    { "topic": "religion", "text": "Most people in Manila are Catholic, and the Philippines has more Catholics than almost any other country, so the city is full of churches old and new." },
-    { "topic": "religion", "text": "Every January 9th, millions of people crowd the streets of Manila for the Feast of the Black Nazarene, walking alongside a dark wooden statue of Jesus carried from Quiapo Church." },
-    { "topic": "animals", "text": "At Manila Ocean Park, right beside Manila Bay, kids can walk through a glass tunnel while sharks, stingrays, and schools of fish swim over their heads." },
-    { "topic": "sports", "text": "Basketball is the most loved sport in Manila. Hoops hang on street corners and in alleys all over the city, and games go on late into the warm evenings." },
-    { "topic": "music", "text": "Rondalla bands, with little guitars called bandurrias, play lively Filipino tunes in Manila, and gentle love songs called kundiman have been sung in the city for generations." },
-    { "topic": "science", "text": "Manila sits in a part of the world that gets many typhoons, big spinning storms with heavy rain, so the city's people are experts at preparing for the rainy season." },
-    { "topic": "holidays", "text": "Christmas in Manila starts earlier than almost anywhere. As soon as September begins, star-shaped lanterns called parols light up windows and streets, and carols play for months." },
-    { "topic": "government", "text": "The president of the Philippines lives and works at Malacanang Palace, a white mansion on the banks of the Pasig River in Manila." },
-    { "topic": "people", "text": "Jose Rizal, the Philippines' national hero, was a doctor, writer, and artist who spoke many languages, and his monument stands in Manila's biggest park." },
-    { "topic": "fun", "text": "Manila envelopes and manila folders are named after this city! They were once made from a strong fiber called Manila hemp that comes from a Philippine plant." }
+    {
+      "topic": "geography",
+      "text": "Manila is the capital of the Philippines, a country made of more than 7,000 islands, and the city sits on the biggest island, called Luzon, beside a wide bay.",
+      "levels": {
+        "starter": "Manila is the capital of the Philippines. The country has lots of islands!",
+        "early": "Manila is the capital of the Philippines. The country has more than 7,000 islands! Manila is on the biggest one.",
+        "growing": "Manila is the capital of the Philippines, a country of more than 7,000 islands. The city sits beside a wide bay on Luzon, the biggest island."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Manila Bay is famous for its sunsets. Every evening people gather along the waterfront to watch the sky over the water turn orange, pink, and purple.",
+      "levels": {
+        "starter": "Manila Bay is famous for sunsets. The sky turns orange and pink!",
+        "early": "Manila Bay is famous for its sunsets. Each evening, people watch the sky turn pink and purple!",
+        "growing": "Manila Bay is famous for its sunsets. Every evening, people gather along the waterfront. They watch the sky over the water turn orange, pink, and purple!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Manila is one of the most crowded cities on Earth. Nearly 2 million people live packed into the city itself, and about 13 million live in the giant metro area around it.",
+      "levels": {
+        "starter": "Manila is very crowded! Lots of people live there.",
+        "early": "Manila is one of the most crowded cities on Earth. Nearly 2 million people live in the city itself!",
+        "growing": "Manila is one of the most crowded cities on Earth. Nearly 2 million people are packed into the city itself. About 13 million live in the giant metro area around it."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Manila speak Filipino, which is based on the Tagalog language, and most also speak English, so street signs and school lessons are often in both.",
+      "levels": {
+        "starter": "People in Manila speak Filipino. Most speak English too!",
+        "early": "People in Manila speak Filipino. Most also speak English! Signs and lessons are often in both.",
+        "growing": "People in Manila speak Filipino, which is based on Tagalog. Most also speak English, so street signs and school lessons are often in both."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "A warm greeting you will hear in Manila is Mabuhay, which means may you live long, and it is used to welcome visitors.",
+      "levels": {
+        "starter": "People in Manila say Mabuhay! It means may you live long.",
+        "early": "Mabuhay is a warm greeting in Manila. It means may you live long! It welcomes visitors.",
+        "growing": "In Manila, you will hear the warm greeting Mabuhay. It means may you live long, and people use it to welcome visitors."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1571, Spanish settlers built a walled city called Intramuros beside the bay, and for more than 300 years Spain ruled the Philippines from inside those walls.",
+      "levels": {
+        "starter": "Spanish settlers built a city with walls. It is called Intramuros!",
+        "early": "In 1571, Spanish settlers built a walled city called Intramuros. Spain ruled the Philippines from there for over 300 years.",
+        "growing": "In 1571, Spanish settlers built a walled city called Intramuros beside the bay. For more than 300 years, Spain ruled the Philippines from inside those walls."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "For about 250 years, giant sailing ships called galleons sailed between Manila and Mexico, carrying silk, spices, and silver across the whole Pacific Ocean.",
+      "levels": {
+        "starter": "Big ships sailed from Manila to Mexico. They had silk and spices!",
+        "early": "Giant ships called galleons sailed between Manila and Mexico. They did this for about 250 years! They carried silk and silver.",
+        "growing": "For about 250 years, giant sailing ships called galleons sailed between Manila and Mexico. They carried silk, spices, and silver across the whole Pacific Ocean."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Intramuros, which means within the walls, is Manila's old Spanish city, with thick stone walls, cobblestone streets, horse-drawn carriages, and old churches.",
+      "levels": {
+        "starter": "Intramuros means within the walls. It has horse carts!",
+        "early": "Intramuros means within the walls. It is Manila's old Spanish city. It has stone walls and horse-drawn carriages!",
+        "growing": "Intramuros, which means within the walls, is Manila's old Spanish city. It has thick stone walls, cobblestone streets, horse-drawn carriages, and old churches."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Rizal Park is Manila's biggest park, with fountains, gardens, and a tall monument to Jose Rizal, the national hero, guarded by soldiers day and night.",
+      "levels": {
+        "starter": "Rizal Park is Manila's biggest park. It has fountains!",
+        "early": "Rizal Park is the biggest park in Manila. It has fountains, gardens, and a tall monument!",
+        "growing": "Rizal Park is Manila's biggest park, with fountains and gardens. Its tall monument honors Jose Rizal, the national hero. Soldiers guard it day and night."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Binondo in Manila is the oldest Chinatown in the world, started in 1594, and it is packed with noodle shops, bakeries, and red lanterns.",
+      "levels": {
+        "starter": "Binondo is the oldest Chinatown of all! It has noodle shops.",
+        "early": "Binondo in Manila is the oldest Chinatown in the world! It is full of noodle shops and red lanterns.",
+        "growing": "Binondo in Manila is the oldest Chinatown in the world. It was started in 1594 and is packed with noodle shops, bakeries, and red lanterns."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Adobo is a favorite dish in Manila homes: chicken or pork simmered in soy sauce, vinegar, and garlic until it is tender and tangy, served over rice.",
+      "levels": {
+        "starter": "Adobo is tangy chicken or pork. It is served on rice!",
+        "early": "Adobo is a favorite dish in Manila homes. Chicken or pork cooks in soy sauce, vinegar, and garlic!",
+        "growing": "Adobo is a favorite dish in Manila homes. Chicken or pork simmers in soy sauce, vinegar, and garlic until tender and tangy. It is served over rice."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "On hot days in Manila, people cool off with halo-halo, a tall glass of shaved ice, sweet milk, beans, jellies, fruit, and purple yam ice cream all mixed together.",
+      "levels": {
+        "starter": "Halo-halo is a cold treat. It has ice, fruit, and ice cream!",
+        "early": "On hot days in Manila, people eat halo-halo. It mixes shaved ice, milk, fruit, and ice cream!",
+        "growing": "On hot days in Manila, people cool off with halo-halo. This tall glass mixes shaved ice, sweet milk, beans, jellies, and fruit. Purple yam ice cream goes in too!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "In the mornings, vendors walk Manila's streets calling out Taho! They sell warm cups of soft tofu with brown sugar syrup and chewy tapioca pearls.",
+      "levels": {
+        "starter": "Sellers walk the streets calling out Taho! It is soft, sweet tofu.",
+        "early": "In the mornings, sellers in Manila call out Taho! They sell warm, soft tofu with sweet syrup.",
+        "growing": "Each morning, vendors walk Manila's streets calling out Taho! They sell warm cups of soft tofu with brown sugar syrup and chewy tapioca pearls."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Manila's most famous way to get around is the jeepney, a long, open-sided bus painted in wild colors and decorated with chrome, lights, and names.",
+      "levels": {
+        "starter": "People in Manila ride jeepneys! They are painted in wild colors.",
+        "early": "Manila's most famous ride is the jeepney. It is a long, open bus painted in wild colors!",
+        "growing": "Manila's most famous way to get around is the jeepney. This long, open-sided bus is painted in wild colors. It is decorated with chrome, lights, and names!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "People in Manila love to sing! Karaoke machines are found in homes, restaurants, and street corners, and a Filipino inventor created one of the first sing-along machines.",
+      "levels": {
+        "starter": "People in Manila love to sing! Karaoke is in lots of homes.",
+        "early": "People in Manila love to sing! Karaoke machines are in homes and restaurants. A Filipino inventor made one of the first!",
+        "growing": "People in Manila love to sing! Karaoke machines are found in homes, restaurants, and on street corners. A Filipino inventor created one of the first sing-along machines."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Manila are Catholic, and the Philippines has more Catholics than almost any other country, so the city is full of churches old and new.",
+      "levels": {
+        "starter": "Most people in Manila are Catholic. The city has lots of churches!",
+        "early": "Most people in Manila are Catholic. The Philippines has more Catholics than almost any other country!",
+        "growing": "Most people in Manila are Catholic. The Philippines has more Catholics than almost any other country. So Manila is full of churches, both old and new."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Every January 9th, millions of people crowd the streets of Manila for the Feast of the Black Nazarene, walking alongside a dark wooden statue of Jesus carried from Quiapo Church.",
+      "levels": {
+        "starter": "Huge crowds fill Manila's streets! They walk with a statue of Jesus.",
+        "early": "Every January 9th, millions of people crowd Manila's streets. They walk beside a dark wooden statue of Jesus!",
+        "growing": "Every January 9th, millions crowd Manila's streets for the Feast of the Black Nazarene. They walk beside a dark wooden statue of Jesus carried from Quiapo Church."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "At Manila Ocean Park, right beside Manila Bay, kids can walk through a glass tunnel while sharks, stingrays, and schools of fish swim over their heads.",
+      "levels": {
+        "starter": "Kids walk in a glass tunnel. Sharks swim over their heads!",
+        "early": "At Manila Ocean Park, kids walk through a glass tunnel. Sharks and stingrays swim right over their heads!",
+        "growing": "At Manila Ocean Park, right beside Manila Bay, kids can walk through a glass tunnel. Sharks, stingrays, and schools of fish swim over their heads!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Basketball is the most loved sport in Manila. Hoops hang on street corners and in alleys all over the city, and games go on late into the warm evenings.",
+      "levels": {
+        "starter": "Manila loves basketball the most! Hoops hang all over the city.",
+        "early": "Basketball is the most loved sport in Manila. Hoops hang on street corners and in alleys!",
+        "growing": "Basketball is the most loved sport in Manila. Hoops hang on street corners and in alleys all over the city. Games go on late into the warm evenings!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Rondalla bands, with little guitars called bandurrias, play lively Filipino tunes in Manila, and gentle love songs called kundiman have been sung in the city for generations.",
+      "levels": {
+        "starter": "Rondalla bands play little guitars. They play lively tunes!",
+        "early": "Rondalla bands in Manila play little guitars called bandurrias. People also sing gentle love songs called kundiman.",
+        "growing": "Rondalla bands in Manila play lively Filipino tunes on little guitars called bandurrias. Gentle love songs called kundiman have been sung in the city for generations."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Manila sits in a part of the world that gets many typhoons, big spinning storms with heavy rain, so the city's people are experts at preparing for the rainy season.",
+      "levels": {
+        "starter": "Manila gets big storms called typhoons. People know how to get ready!",
+        "early": "Manila gets many typhoons. These are big spinning storms with heavy rain. People there are experts at getting ready!",
+        "growing": "Manila is in a part of the world that gets many typhoons. These are big spinning storms with heavy rain. The city's people are experts at preparing for the rainy season."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Christmas in Manila starts earlier than almost anywhere. As soon as September begins, star-shaped lanterns called parols light up windows and streets, and carols play for months.",
+      "levels": {
+        "starter": "Christmas starts early in Manila! Star lanterns go up in September.",
+        "early": "Christmas in Manila starts earlier than almost anywhere! In September, star lanterns called parols light up the streets.",
+        "growing": "Christmas in Manila starts earlier than almost anywhere. As soon as September begins, star-shaped lanterns called parols light up windows and streets. Carols play for months!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The president of the Philippines lives and works at Malacanang Palace, a white mansion on the banks of the Pasig River in Manila.",
+      "levels": {
+        "starter": "The president lives in a white palace. It is in Manila!",
+        "early": "The president of the Philippines lives at Malacanang Palace. It is a white mansion by a river in Manila!",
+        "growing": "The president of the Philippines lives and works at Malacanang Palace. This white mansion sits on the banks of the Pasig River in Manila."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Jose Rizal, the Philippines' national hero, was a doctor, writer, and artist who spoke many languages, and his monument stands in Manila's biggest park.",
+      "levels": {
+        "starter": "Jose Rizal is a Philippine hero! He spoke lots of languages.",
+        "early": "Jose Rizal is the national hero of the Philippines. He was a doctor, writer, and artist! He spoke many languages.",
+        "growing": "Jose Rizal is the national hero of the Philippines. He was a doctor, a writer, and an artist who spoke many languages. His monument stands in Manila's biggest park."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Manila envelopes and manila folders are named after this city! They were once made from a strong fiber called Manila hemp that comes from a Philippine plant.",
+      "levels": {
+        "starter": "Manila folders are named after Manila! They were once made from a plant.",
+        "early": "Manila envelopes and folders are named after this city! They were once made from a strong plant fiber.",
+        "growing": "Manila envelopes and manila folders are named after this city! They were once made from Manila hemp, a strong fiber from a Philippine plant."
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-eth",
   "facts": [
-    { "topic": "geography", "text": "Addis Ababa sits high in the mountains of Ethiopia, about 7,700 feet above sea level, which makes it one of the highest capital cities in the world." },
-    { "topic": "geography", "text": "Even though Addis Ababa is close to the equator, its high mountain air keeps the weather mild, like a cool spring day for most of the year." },
-    { "topic": "geography", "text": "The Entoto Mountains rise just north of Addis Ababa, covered in sweet smelling eucalyptus trees, and from the top you can see the whole city spread below." },
-    { "topic": "population", "text": "More than 4 million people live in Addis Ababa, and it is by far the largest city in Ethiopia." },
-    { "topic": "government", "text": "Addis Ababa is the capital of Ethiopia and also the home of the African Union, where leaders from all over Africa meet, so some people call it the capital of Africa." },
-    { "topic": "landmarks", "text": "The National Museum in Addis Ababa holds the famous fossil called Lucy, the bones of a small human ancestor who lived more than 3 million years ago." },
-    { "topic": "landmarks", "text": "Holy Trinity Cathedral in Addis Ababa has tall domes and stained glass windows, and Emperor Haile Selassie is buried inside." },
-    { "topic": "landmarks", "text": "Merkato in Addis Ababa is one of the largest open air markets in Africa, where you can buy spices, coffee, baskets, and almost anything else you can imagine." },
-    { "topic": "language", "text": "People in Addis Ababa speak Amharic, which is written in its own alphabet with more than 200 letters, each one standing for a whole syllable." },
-    { "topic": "language", "text": "The name Addis Ababa means New Flower in Amharic. Empress Taytu chose it when she picked the spot for the city in the 1880s." },
-    { "topic": "food", "text": "Meals in Addis Ababa are served on injera, a big, spongy, sour flatbread, and everyone tears off pieces to scoop up spicy stews with their hands." },
-    { "topic": "food", "text": "Coffee was first discovered in Ethiopia, and in Addis Ababa families roast the beans at home in a special ceremony that fills the room with a wonderful smell." },
-    { "topic": "food", "text": "Doro wat, a spicy chicken stew with hard boiled eggs, is a favorite holiday dish in Addis Ababa, and it takes hours of stirring onions to make it right." },
-    { "topic": "religion", "text": "Many people in Addis Ababa belong to the Ethiopian Orthodox Church, one of the oldest Christian churches in the world, and wear white shawls to services." },
-    { "topic": "religion", "text": "Addis Ababa is home to Christians and Muslims, and the sounds of church bells and the call to prayer both drift across its hills." },
-    { "topic": "culture", "text": "In Addis Ababa, people tell time starting from sunrise, so what we call seven in the morning is called one o'clock there." },
-    { "topic": "culture", "text": "The Ethiopian calendar used in Addis Ababa has 13 months, twelve with 30 days and one tiny month with only 5 or 6 days." },
-    { "topic": "history", "text": "Addis Ababa was founded in 1886 by Emperor Menelik the Second and Empress Taytu, who loved the hot springs that bubble up in the valley." },
-    { "topic": "history", "text": "Eucalyptus trees were brought to Addis Ababa from Australia more than a hundred years ago to give the growing city firewood, and now they grow everywhere." },
-    { "topic": "animals", "text": "At night, spotted hyenas wander in from the hills to the edges of Addis Ababa, cleaning up scraps while the city sleeps." },
-    { "topic": "sports", "text": "Addis Ababa is a city of runners. Ethiopia's famous long distance champions train in the thin mountain air, and thousands join a giant race through the streets each year." },
-    { "topic": "music", "text": "Dancers in Addis Ababa perform eskista, a traditional dance where the shoulders shake, roll, and pop so fast they seem to move on their own." },
-    { "topic": "holidays", "text": "On the night before the Meskel holiday, a huge bonfire topped with yellow daisies is lit in Meskel Square in Addis Ababa while crowds sing and carry candles." },
-    { "topic": "holidays", "text": "For the Ethiopian New Year in September, girls in Addis Ababa go door to door singing and handing out bright yellow daisies called adey abeba." },
-    { "topic": "science", "text": "Addis Ababa built the first electric light rail trains in East Africa, which glide above and through the city on tracks and bridges." }
+    {
+      "topic": "geography",
+      "text": "Addis Ababa sits high in the mountains of Ethiopia, about 7,700 feet above sea level, which makes it one of the highest capital cities in the world.",
+      "levels": {
+        "starter": "Addis Ababa is a city up high. It is one of the highest capitals!",
+        "early": "Addis Ababa is about 7,700 feet up in the mountains. It is one of the world's highest capital cities!",
+        "growing": "Addis Ababa sits high in the mountains of Ethiopia, about 7,700 feet above sea level. That makes it one of the highest capital cities in the world!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Even though Addis Ababa is close to the equator, its high mountain air keeps the weather mild, like a cool spring day for most of the year.",
+      "levels": {
+        "starter": "Addis Ababa is near the equator. But it often feels like spring!",
+        "early": "Addis Ababa is close to the equator. But the high mountain air keeps it mild. Most days feel like spring!",
+        "growing": "Addis Ababa is close to the equator. Even so, its high mountain air keeps the weather mild. Most of the year feels like a cool spring day!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Entoto Mountains rise just north of Addis Ababa, covered in sweet smelling eucalyptus trees, and from the top you can see the whole city spread below.",
+      "levels": {
+        "starter": "The Entoto Mountains are near Addis Ababa. See the whole city from the top!",
+        "early": "The Entoto Mountains rise north of Addis Ababa. They are covered in sweet-smelling trees. From the top, you see the whole city!",
+        "growing": "The Entoto Mountains rise just north of Addis Ababa, covered in sweet-smelling eucalyptus trees. From the top, you can see the whole city spread out below!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 4 million people live in Addis Ababa, and it is by far the largest city in Ethiopia.",
+      "levels": {
+        "starter": "Lots of people live in Addis Ababa. It is the biggest city in Ethiopia!",
+        "early": "More than 4 million people live in Addis Ababa. It is the biggest city in Ethiopia by far!",
+        "growing": "More than 4 million people live in Addis Ababa. By far, it is the largest city in Ethiopia."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Addis Ababa is the capital of Ethiopia and also the home of the African Union, where leaders from all over Africa meet, so some people call it the capital of Africa.",
+      "levels": {
+        "starter": "Addis Ababa is a capital. Some call it the capital of Africa!",
+        "early": "Addis Ababa is the capital of Ethiopia. Leaders from all over Africa meet there. Some call it the capital of Africa!",
+        "growing": "Addis Ababa is the capital of Ethiopia and the home of the African Union. Leaders from all over Africa meet there. Some people call it the capital of Africa!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The National Museum in Addis Ababa holds the famous fossil called Lucy, the bones of a small human ancestor who lived more than 3 million years ago.",
+      "levels": {
+        "starter": "Lucy's bones are in Addis Ababa. She lived long, long ago!",
+        "early": "A museum in Addis Ababa holds Lucy, a famous fossil. Lucy lived more than 3 million years ago!",
+        "growing": "The National Museum in Addis Ababa holds a famous fossil called Lucy. Lucy's bones belong to a small human ancestor. She lived more than 3 million years ago!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Holy Trinity Cathedral in Addis Ababa has tall domes and stained glass windows, and Emperor Haile Selassie is buried inside.",
+      "levels": {
+        "starter": "Holy Trinity Cathedral is in Addis Ababa. It has tall domes and colored windows!",
+        "early": "Holy Trinity Cathedral is in Addis Ababa. It has tall domes and stained glass windows. Emperor Haile Selassie is buried inside.",
+        "growing": "Holy Trinity Cathedral in Addis Ababa has tall domes and stained glass windows. Emperor Haile Selassie is buried inside the church."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Merkato in Addis Ababa is one of the largest open air markets in Africa, where you can buy spices, coffee, baskets, and almost anything else you can imagine.",
+      "levels": {
+        "starter": "Merkato is a very big market. You can buy almost anything there!",
+        "early": "Merkato is one of the biggest outdoor markets in Africa! You can buy spices, coffee, and baskets there.",
+        "growing": "Merkato in Addis Ababa is one of the largest open air markets in Africa. Shoppers can find spices, coffee, baskets, and almost anything else they can imagine!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Addis Ababa speak Amharic, which is written in its own alphabet with more than 200 letters, each one standing for a whole syllable.",
+      "levels": {
+        "starter": "People in Addis Ababa speak Amharic. It has lots and lots of letters!",
+        "early": "People in Addis Ababa speak Amharic. Its alphabet has more than 200 letters! Each letter stands for a whole syllable.",
+        "growing": "People in Addis Ababa speak Amharic. It has its own alphabet with more than 200 letters. Each one stands for a whole syllable!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Addis Ababa means New Flower in Amharic. Empress Taytu chose it when she picked the spot for the city in the 1880s.",
+      "levels": {
+        "starter": "Addis Ababa means New Flower! An empress picked the name.",
+        "early": "The name Addis Ababa means New Flower in Amharic. Empress Taytu chose the name! She picked the spot for the city too.",
+        "growing": "In Amharic, the name Addis Ababa means New Flower. Empress Taytu chose it in the 1880s, when she picked the spot for the city."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Meals in Addis Ababa are served on injera, a big, spongy, sour flatbread, and everyone tears off pieces to scoop up spicy stews with their hands.",
+      "levels": {
+        "starter": "Meals sit on big soft bread. Tear some off to scoop stew!",
+        "early": "Meals in Addis Ababa are served on injera. It is a big, spongy, sour bread. Tear off pieces to scoop spicy stew!",
+        "growing": "In Addis Ababa, meals are served on injera, a big, spongy, sour flatbread. Everyone tears off pieces and uses them to scoop up spicy stews with their hands!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Coffee was first discovered in Ethiopia, and in Addis Ababa families roast the beans at home in a special ceremony that fills the room with a wonderful smell.",
+      "levels": {
+        "starter": "Coffee was first found in Ethiopia! Families roast the beans at home.",
+        "early": "Coffee was first discovered in Ethiopia. In Addis Ababa, families roast coffee beans at home. The room fills with a wonderful smell!",
+        "growing": "Coffee was first discovered in Ethiopia. In Addis Ababa, families roast the beans at home in a special ceremony. It fills the room with a wonderful smell!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Doro wat, a spicy chicken stew with hard boiled eggs, is a favorite holiday dish in Addis Ababa, and it takes hours of stirring onions to make it right.",
+      "levels": {
+        "starter": "Doro wat is a spicy chicken stew. It has eggs in it!",
+        "early": "Doro wat is a spicy chicken stew with eggs. People in Addis Ababa love it on holidays. It takes hours to make!",
+        "growing": "Doro wat is a spicy chicken stew with hard-boiled eggs. It is a favorite holiday dish in Addis Ababa. It takes hours of stirring onions to make it right!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Addis Ababa belong to the Ethiopian Orthodox Church, one of the oldest Christian churches in the world, and wear white shawls to services.",
+      "levels": {
+        "starter": "Many people wear white shawls to church. Their church is very old!",
+        "early": "Many people in Addis Ababa wear white shawls to church. Their church is one of the oldest in the world!",
+        "growing": "Many people in Addis Ababa belong to the Ethiopian Orthodox Church. It is one of the oldest Christian churches in the world. People wear white shawls to its services."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Addis Ababa is home to Christians and Muslims, and the sounds of church bells and the call to prayer both drift across its hills.",
+      "levels": {
+        "starter": "Christians and Muslims live in Addis Ababa. You can hear bells and prayer calls!",
+        "early": "Addis Ababa is home to Christians and Muslims. Church bells ring across its hills. So does the call to prayer!",
+        "growing": "Both Christians and Muslims live in Addis Ababa. The sounds of church bells and the call to prayer drift across its hills."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Addis Ababa, people tell time starting from sunrise, so what we call seven in the morning is called one o'clock there.",
+      "levels": {
+        "starter": "In Addis Ababa, time starts at sunrise. Our seven o'clock is their one!",
+        "early": "In Addis Ababa, people count time from sunrise. So seven in the morning is called one o'clock there!",
+        "growing": "In Addis Ababa, people tell time starting from sunrise. That means what we call seven in the morning is called one o'clock there!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Ethiopian calendar used in Addis Ababa has 13 months, twelve with 30 days and one tiny month with only 5 or 6 days.",
+      "levels": {
+        "starter": "Addis Ababa has a thirteen-month year! One month is very tiny.",
+        "early": "The calendar in Addis Ababa has 13 months! Twelve have 30 days. One tiny month has only 5 or 6 days.",
+        "growing": "The Ethiopian calendar used in Addis Ababa has 13 months. Twelve have 30 days each. One tiny month has only 5 or 6 days!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Addis Ababa was founded in 1886 by Emperor Menelik the Second and Empress Taytu, who loved the hot springs that bubble up in the valley.",
+      "levels": {
+        "starter": "An emperor and empress began Addis Ababa. Hot springs bubble up there!",
+        "early": "An emperor and empress founded Addis Ababa in 1886. They loved its hot springs!",
+        "growing": "Emperor Menelik the Second and Empress Taytu founded Addis Ababa in 1886. They loved the hot springs that bubble up in the valley."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Eucalyptus trees were brought to Addis Ababa from Australia more than a hundred years ago to give the growing city firewood, and now they grow everywhere.",
+      "levels": {
+        "starter": "Trees came to Addis Ababa from Australia. Now they grow all over!",
+        "early": "Long ago, eucalyptus trees came to Addis Ababa from Australia. They gave the city firewood. Now they grow everywhere!",
+        "growing": "More than a hundred years ago, eucalyptus trees were brought to Addis Ababa from Australia. They gave the growing city firewood, and now they grow everywhere!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "At night, spotted hyenas wander in from the hills to the edges of Addis Ababa, cleaning up scraps while the city sleeps.",
+      "levels": {
+        "starter": "At night, hyenas come near Addis Ababa. They clean up scraps!",
+        "early": "At night, spotted hyenas wander in from the hills. They clean up scraps at the edges of Addis Ababa!",
+        "growing": "At night, spotted hyenas wander in from the hills to the edges of Addis Ababa. They clean up scraps while the city sleeps!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Addis Ababa is a city of runners. Ethiopia's famous long distance champions train in the thin mountain air, and thousands join a giant race through the streets each year.",
+      "levels": {
+        "starter": "Addis Ababa is a city of runners! Lots of people run a big race.",
+        "early": "Addis Ababa is a city of runners. Famous champions train in its thin mountain air. Thousands run a giant race each year!",
+        "growing": "Addis Ababa is a city of runners. Ethiopia's famous long-distance champions train in its thin mountain air. Each year, thousands join a giant race through the streets!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Dancers in Addis Ababa perform eskista, a traditional dance where the shoulders shake, roll, and pop so fast they seem to move on their own.",
+      "levels": {
+        "starter": "Eskista is a dance in Addis Ababa. Shoulders shake so fast!",
+        "early": "Dancers in Addis Ababa do a dance called eskista. Their shoulders shake, roll, and pop so fast!",
+        "growing": "Dancers in Addis Ababa perform a traditional dance called eskista. Their shoulders shake, roll, and pop so fast they seem to move on their own!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On the night before the Meskel holiday, a huge bonfire topped with yellow daisies is lit in Meskel Square in Addis Ababa while crowds sing and carry candles.",
+      "levels": {
+        "starter": "A big bonfire is lit for Meskel. People sing and hold candles!",
+        "early": "The night before Meskel, Addis Ababa lights a huge bonfire. It is topped with yellow daisies. Crowds sing and carry candles!",
+        "growing": "The night before Meskel, a huge bonfire burns in Meskel Square in Addis Ababa. It is topped with yellow daisies, while crowds sing and carry candles."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "For the Ethiopian New Year in September, girls in Addis Ababa go door to door singing and handing out bright yellow daisies called adey abeba.",
+      "levels": {
+        "starter": "At New Year, girls sing at doors. They hand out yellow daisies!",
+        "early": "The Ethiopian New Year is in September. Girls in Addis Ababa go door to door singing. They hand out yellow daisies!",
+        "growing": "For the Ethiopian New Year in September, girls in Addis Ababa sing door to door. They hand out bright yellow daisies called adey abeba!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Addis Ababa built the first electric light rail trains in East Africa, which glide above and through the city on tracks and bridges.",
+      "levels": {
+        "starter": "Addis Ababa has light rail trains. They were the first in East Africa!",
+        "early": "Addis Ababa built East Africa's first electric light rail! The trains glide above and through the city.",
+        "growing": "Addis Ababa built the first electric light rail trains in East Africa. They glide above and through the city on tracks and bridges!"
+      }
+    }
   ]
 }

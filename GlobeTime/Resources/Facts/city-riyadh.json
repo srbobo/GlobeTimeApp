@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-sau",
   "facts": [
-    { "topic": "geography", "text": "Riyadh sits in the middle of the Arabian Peninsula on a high, flat desert plateau about 2,000 feet above sea level, far from any ocean." },
-    { "topic": "geography", "text": "The name Riyadh means the gardens in Arabic, because the city grew up where dry riverbeds made the desert ground green with date palms." },
-    { "topic": "geography", "text": "Riyadh is one of the hottest big cities on Earth, with summer days that often climb above 110 degrees, yet winter nights can be chilly enough for a jacket." },
-    { "topic": "geography", "text": "About 60 miles outside Riyadh, a long line of cliffs called the Edge of the World drops away so steeply that the desert below looks like the bottom of the sky." },
-    { "topic": "population", "text": "About 7 million people live in Riyadh, making it one of the biggest cities in the whole Middle East." },
-    { "topic": "landmarks", "text": "The Kingdom Centre in Riyadh is a skyscraper about 990 feet tall with a huge opening near the top, so some people say it looks like a giant bottle opener." },
-    { "topic": "landmarks", "text": "The Al Faisaliyah Tower in Riyadh is shaped like a tall point with a big golden glass ball near the top, and inside the ball is a restaurant." },
-    { "topic": "landmarks", "text": "Masmak Fortress in the heart of Riyadh is a castle built from mud bricks and clay more than 150 years ago, with thick walls and towers to keep the inside cool." },
-    { "topic": "landmarks", "text": "On the edge of Riyadh stand the mud-brick ruins of Diriyah, a town about 300 years old that was the first home of the Saudi royal family." },
-    { "topic": "landmarks", "text": "The National Museum in Riyadh shows everything from dinosaur bones found in the desert to spacesuits worn by Saudi astronauts." },
-    { "topic": "culture", "text": "In Riyadh, guests are welcomed into a sitting room called a majlis, where they are offered sweet dates and tiny cups of coffee flavored with cardamom." },
-    { "topic": "culture", "text": "Outside Riyadh is one of the biggest camel markets in the world, where thousands of camels are bought and sold every day." },
-    { "topic": "food", "text": "The favorite meal in Riyadh is kabsa, a huge platter of spiced rice topped with chicken or lamb that the whole family shares together." },
-    { "topic": "food", "text": "Riyadh is surrounded by date palm farms, and sweet, golden sukkari dates are a snack that kids there eat the way others eat candy." },
-    { "topic": "language", "text": "People in Riyadh speak Arabic, which is written from right to left, and a friendly hello sounds like marhaba." },
-    { "topic": "religion", "text": "Nearly everyone in Riyadh is Muslim, and the city has thousands of mosques whose tall minarets light up beautifully after dark." },
-    { "topic": "history", "text": "Riyadh started out as a small walled oasis town, and it became the capital of Saudi Arabia when the kingdom was founded more than 90 years ago." },
-    { "topic": "history", "text": "Long ago, traders crossed the desert to Riyadh on camel caravans, stopping at its wells for water and shade under the palm trees." },
-    { "topic": "animals", "text": "The Arabian oryx, a white antelope with long straight horns, nearly disappeared from the wild, but it was saved and now lives in reserves near Riyadh." },
-    { "topic": "sports", "text": "Soccer is the biggest sport in Riyadh, and the city's main stadium has a giant white roof shaped like a desert tent." },
-    { "topic": "music", "text": "Musicians in Riyadh play the oud, a pear-shaped wooden instrument with a short neck that is a bit like a guitar without frets." },
-    { "topic": "science", "text": "The first Arab astronaut was born in Riyadh, and he flew into space aboard an American space shuttle to help launch a satellite." },
-    { "topic": "government", "text": "Riyadh is the capital of Saudi Arabia, and the king's palaces and all the main government offices are found there." },
-    { "topic": "holidays", "text": "During the Eid holidays in Riyadh, children wear brand new clothes, visit their grandparents, and receive little gifts of money from their relatives." },
-    { "topic": "fun", "text": "At camel races near Riyadh, the jockeys are sometimes small robots, while the owners drive alongside in cars shouting encouragement to their camels." }
+    {
+      "topic": "geography",
+      "text": "Riyadh sits in the middle of the Arabian Peninsula on a high, flat desert plateau about 2,000 feet above sea level, far from any ocean.",
+      "levels": {
+        "starter": "Riyadh is in a high, flat desert. It is far from the sea!",
+        "early": "Riyadh sits in the middle of the Arabian Peninsula. It is on a high, flat desert. It is far from any ocean!",
+        "growing": "Riyadh sits in the middle of the Arabian Peninsula, far from any ocean. It is on a high, flat desert plateau about 2,000 feet above sea level."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The name Riyadh means the gardens in Arabic, because the city grew up where dry riverbeds made the desert ground green with date palms.",
+      "levels": {
+        "starter": "Riyadh means the gardens! Date palms grew there.",
+        "early": "The name Riyadh means the gardens in Arabic. Date palms made the desert green there!",
+        "growing": "In Arabic, the name Riyadh means the gardens. The city grew up where dry riverbeds made the desert ground green with date palms."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Riyadh is one of the hottest big cities on Earth, with summer days that often climb above 110 degrees, yet winter nights can be chilly enough for a jacket.",
+      "levels": {
+        "starter": "Riyadh is very hot in summer. But winter nights are chilly!",
+        "early": "Riyadh is one of the hottest big cities on Earth! Summer days often go above 110 degrees. Winter nights can be chilly!",
+        "growing": "Riyadh is one of the hottest big cities on Earth. Summer days often climb above 110 degrees. Yet winter nights can be chilly enough for a jacket!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "About 60 miles outside Riyadh, a long line of cliffs called the Edge of the World drops away so steeply that the desert below looks like the bottom of the sky.",
+      "levels": {
+        "starter": "Riyadh has cliffs nearby. They are the Edge of the World!",
+        "early": "Cliffs called the Edge of the World are near Riyadh. The desert below looks like the bottom of the sky!",
+        "growing": "About 60 miles from Riyadh are cliffs called the Edge of the World. They drop away very steeply. The desert below looks like the bottom of the sky!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 7 million people live in Riyadh, making it one of the biggest cities in the whole Middle East.",
+      "levels": {
+        "starter": "So many people live in Riyadh! It is a very big city.",
+        "early": "About 7 million people live in Riyadh. It is one of the Middle East's biggest cities!",
+        "growing": "About 7 million people live in Riyadh. That makes it one of the biggest cities in the whole Middle East."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Kingdom Centre in Riyadh is a skyscraper about 990 feet tall with a huge opening near the top, so some people say it looks like a giant bottle opener.",
+      "levels": {
+        "starter": "Riyadh has a very tall tower. Some call it a bottle opener!",
+        "early": "Riyadh's Kingdom Centre has a huge hole near the top! Some people say it looks like a giant bottle opener.",
+        "growing": "The Kingdom Centre in Riyadh is a skyscraper about 990 feet tall. It has a huge opening near the top. Some people say it looks like a giant bottle opener!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Al Faisaliyah Tower in Riyadh is shaped like a tall point with a big golden glass ball near the top, and inside the ball is a restaurant.",
+      "levels": {
+        "starter": "A Riyadh tower has a gold ball! You can eat inside it.",
+        "early": "The Al Faisaliyah Tower is in Riyadh. It has a golden glass ball near the top! Inside the ball is a restaurant.",
+        "growing": "The Al Faisaliyah Tower in Riyadh is shaped like a tall point. It has a big golden glass ball near the top, with a restaurant inside!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Masmak Fortress in the heart of Riyadh is a castle built from mud bricks and clay more than 150 years ago, with thick walls and towers to keep the inside cool.",
+      "levels": {
+        "starter": "Riyadh has a castle made of mud! It stays cool inside.",
+        "early": "Masmak Fortress is a mud brick castle in Riyadh. It is more than 150 years old! Its thick walls keep it cool.",
+        "growing": "Masmak Fortress in the heart of Riyadh is a castle of mud bricks and clay. It was built more than 150 years ago. Its thick walls and towers keep the inside cool."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "On the edge of Riyadh stand the mud-brick ruins of Diriyah, a town about 300 years old that was the first home of the Saudi royal family.",
+      "levels": {
+        "starter": "Old mud ruins stand near Riyadh. The Saudi royal family first lived there!",
+        "early": "Diriyah is an old mud-brick town by Riyadh. It was the first home of the Saudi royal family!",
+        "growing": "The mud-brick ruins of Diriyah stand on the edge of Riyadh. This town is about 300 years old. It was the first home of the Saudi royal family!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The National Museum in Riyadh shows everything from dinosaur bones found in the desert to spacesuits worn by Saudi astronauts.",
+      "levels": {
+        "starter": "A museum in Riyadh has dinosaur bones! It has space suits too.",
+        "early": "The museum in Riyadh has dinosaur bones from the desert! It also has spacesuits worn by Saudi astronauts.",
+        "growing": "The National Museum in Riyadh shows dinosaur bones found in the desert. It also has spacesuits worn by Saudi astronauts!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Riyadh, guests are welcomed into a sitting room called a majlis, where they are offered sweet dates and tiny cups of coffee flavored with cardamom.",
+      "levels": {
+        "starter": "Guests in Riyadh get dates and coffee! They sit in a majlis.",
+        "early": "In Riyadh, guests sit in a room called a majlis. They get sweet dates and tiny cups of coffee!",
+        "growing": "In Riyadh, guests are welcomed into a sitting room called a majlis. They are offered sweet dates and tiny cups of coffee flavored with cardamom."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Outside Riyadh is one of the biggest camel markets in the world, where thousands of camels are bought and sold every day.",
+      "levels": {
+        "starter": "Lots of camels are sold near Riyadh! It is a huge market.",
+        "early": "Riyadh has one of the world's biggest camel markets nearby! Thousands of camels are bought and sold each day.",
+        "growing": "Outside Riyadh is one of the biggest camel markets in the world. Thousands of camels are bought and sold there every day!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The favorite meal in Riyadh is kabsa, a huge platter of spiced rice topped with chicken or lamb that the whole family shares together.",
+      "levels": {
+        "starter": "Families in Riyadh love kabsa! It is rice with chicken or lamb.",
+        "early": "Kabsa is the favorite meal in Riyadh. It is spiced rice with chicken or lamb! The whole family shares it.",
+        "growing": "Riyadh's favorite meal is kabsa. It is a huge platter of spiced rice topped with chicken or lamb. The whole family shares it!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Riyadh is surrounded by date palm farms, and sweet, golden sukkari dates are a snack that kids there eat the way others eat candy.",
+      "levels": {
+        "starter": "Kids in Riyadh eat dates like candy! The dates are sweet and gold.",
+        "early": "Date palm farms surround Riyadh. Kids there eat sweet, golden sukkari dates like candy!",
+        "growing": "Riyadh is surrounded by date palm farms. Kids there snack on sweet, golden sukkari dates the way other kids eat candy!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Riyadh speak Arabic, which is written from right to left, and a friendly hello sounds like marhaba.",
+      "levels": {
+        "starter": "People in Riyadh speak Arabic. It is written right to left!",
+        "early": "People in Riyadh speak Arabic. It is written from right to left! Marhaba is a friendly hello.",
+        "growing": "People in Riyadh speak Arabic, which is written from right to left. A friendly hello sounds like marhaba."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Nearly everyone in Riyadh is Muslim, and the city has thousands of mosques whose tall minarets light up beautifully after dark.",
+      "levels": {
+        "starter": "Riyadh has lots of mosques. They light up at night!",
+        "early": "Nearly everyone in Riyadh is Muslim. The city has thousands of mosques! Their tall towers light up at night.",
+        "growing": "Nearly everyone in Riyadh is Muslim. The city has thousands of mosques, and their tall minarets light up beautifully after dark."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Riyadh started out as a small walled oasis town, and it became the capital of Saudi Arabia when the kingdom was founded more than 90 years ago.",
+      "levels": {
+        "starter": "Riyadh was once a small town. Now it is the capital!",
+        "early": "Riyadh began as a small oasis town with walls. It became Saudi Arabia's capital over 90 years ago!",
+        "growing": "Riyadh started out as a small walled oasis town. It became the capital when the kingdom of Saudi Arabia was founded. That was more than 90 years ago."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, traders crossed the desert to Riyadh on camel caravans, stopping at its wells for water and shade under the palm trees.",
+      "levels": {
+        "starter": "Long ago, camels came to Riyadh. Traders stopped for water!",
+        "early": "Long ago, traders rode camels across the desert to Riyadh. They stopped at its wells for water and shade!",
+        "growing": "Long ago, camel caravans crossed the desert to Riyadh. Traders stopped at its wells for water and shade under the palm trees."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Arabian oryx, a white antelope with long straight horns, nearly disappeared from the wild, but it was saved and now lives in reserves near Riyadh.",
+      "levels": {
+        "starter": "The oryx almost went away. It was saved! Now it lives near Riyadh.",
+        "early": "The Arabian oryx is a white antelope. It nearly vanished, but it was saved! Now it lives in reserves near Riyadh.",
+        "growing": "The Arabian oryx is a white antelope with long straight horns. It nearly disappeared from the wild, but it was saved. Now it lives in reserves near Riyadh."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the biggest sport in Riyadh, and the city's main stadium has a giant white roof shaped like a desert tent.",
+      "levels": {
+        "starter": "Soccer is the top sport in Riyadh. Its stadium roof looks like a tent!",
+        "early": "Soccer is the biggest sport in Riyadh. Its main stadium has a roof like a desert tent!",
+        "growing": "Soccer is the biggest sport in Riyadh. The city's main stadium has a giant white roof shaped like a desert tent."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Musicians in Riyadh play the oud, a pear-shaped wooden instrument with a short neck that is a bit like a guitar without frets.",
+      "levels": {
+        "starter": "People in Riyadh play the oud. It is a bit like a guitar!",
+        "early": "Musicians in Riyadh play the oud. It is a wooden instrument shaped like a pear! It is a bit like a guitar.",
+        "growing": "Musicians in Riyadh play the oud, a pear-shaped wooden instrument with a short neck. It is a bit like a guitar without frets."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The first Arab astronaut was born in Riyadh, and he flew into space aboard an American space shuttle to help launch a satellite.",
+      "levels": {
+        "starter": "The first Arab astronaut was from Riyadh! He flew into space.",
+        "early": "The first Arab astronaut was born in Riyadh. He flew into space on an American space shuttle!",
+        "growing": "The first Arab astronaut was born in Riyadh. He flew into space aboard an American space shuttle and helped launch a satellite."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Riyadh is the capital of Saudi Arabia, and the king's palaces and all the main government offices are found there.",
+      "levels": {
+        "starter": "Riyadh is the capital of Saudi Arabia. The king has palaces there!",
+        "early": "Riyadh is the capital of Saudi Arabia. The king's palaces are there! So are the main government offices.",
+        "growing": "Riyadh is the capital of Saudi Arabia. The king's palaces and all the main government offices are found in the city."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "During the Eid holidays in Riyadh, children wear brand new clothes, visit their grandparents, and receive little gifts of money from their relatives.",
+      "levels": {
+        "starter": "Eid in Riyadh means new clothes! Kids get gifts of money too.",
+        "early": "During Eid in Riyadh, children wear brand new clothes. They visit grandparents and get gifts of money!",
+        "growing": "During the Eid holidays in Riyadh, children wear brand new clothes and visit their grandparents. Their relatives give them little gifts of money!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "At camel races near Riyadh, the jockeys are sometimes small robots, while the owners drive alongside in cars shouting encouragement to their camels.",
+      "levels": {
+        "starter": "Sometimes robots ride camels near Riyadh! Owners drive along and cheer.",
+        "early": "Near Riyadh, camel jockeys are sometimes small robots! Owners drive alongside in cars, cheering on their camels.",
+        "growing": "At camel races near Riyadh, the jockeys are sometimes small robots. The owners drive alongside in cars, shouting encouragement to their camels!"
+      }
+    }
   ]
 }

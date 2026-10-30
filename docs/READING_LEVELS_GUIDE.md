@@ -45,7 +45,8 @@ The original `text` stays as it is (it is the Storyteller level). Each fact gain
    same safety rules as the original facts (no URLs, markup, double spaces, violent
    words, "today", "currently", or years 2020 and later).
 5. The three versions of one fact are different from each other, and no two facts of the
-   same place share the same text at the same level.
+   same place share the same text at the same level. The Growing version must not be word-for-word the
+   same as the original; split or reword it.
 6. Write numbers as digits only when the level allows it (see below). Never use symbols
    like % or &.
 
@@ -53,7 +54,7 @@ The original `text` stays as it is (it is the Storyteller level). Each fact gain
 
 For a child reading their very first books.
 
-- 1 to 3 very short sentences, **at most 7 words each** and **at most 14 words** in all.
+- 1 to 3 very short sentences, **at most 7 words each** and **at most 14 words** in all, 10 to 90 characters long.
 - Mostly sight words (the, is, a, big, can, see, have, live, eat, play, go, they, it,
   you, like, many, lots) and short words a child can sound out (cat, hot, sun, fish).
 - **At most one** lowercase word of 8 or more letters (names do not count).
@@ -65,7 +66,7 @@ For a child reading their very first books.
 
 For a first grader who reads simple books alone.
 
-- 1 to 3 short sentences, **at most 10 words each** and **at most 22 words** in all.
+- 1 to 3 short sentences, **at most 10 words each** and **at most 22 words** in all, 20 to 140 characters long.
 - Common one- and two-syllable words. **At most two** lowercase words of 9 or more letters.
 - Small, round numbers are fine ("about 1,000 feet tall", "5 million people").
 - Example: "The Eiffel Tower is in Paris. It is about 1,000 feet tall!"
@@ -74,14 +75,16 @@ For a first grader who reads simple books alone.
 
 For a second or third grader.
 
-- 1 to 3 sentences, **at most 15 words each** and **at most 32 words** in all.
+- 1 to 3 sentences, **at most 15 words each** and **at most 32 words** in all, 30 to 200 characters long.
 - Everyday words plus one or two interesting new words when the fact needs them
   ("lagoon", "volcano", "cathedral").
 - Example: "The Eiffel Tower in Paris is about 1,000 feet tall. That is as tall as an 81-story building!"
 
 ## How words and sentences are counted
 
-- A sentence ends at `.`, `!`, or `?` followed by a space or the end of the text.
+- A sentence ends at `.`, `!`, or `?` followed by a space or the end of the text, except after a
+  title ("Mr. Potato Head") or before a lowercase word ("T. rex"). Other initials ("B.B. King")
+  count as a sentence end, so write around them or keep them in a short sentence.
 - A word is any run of characters between spaces. Hyphenated words count as one word.
 - "Lowercase word" means a word whose first letter is lowercase, so names like
   "Abidjan" or "Mediterranean" never count as long words.

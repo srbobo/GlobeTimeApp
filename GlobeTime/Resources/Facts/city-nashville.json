@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-tn",
   "facts": [
-    { "topic": "geography", "text": "Nashville is the capital of Tennessee. It sits along the winding Cumberland River in the middle of the state, in a wide, low area surrounded by rolling green hills." },
-    { "topic": "culture", "text": "Nashville's nickname is Music City. More songs are written and recorded here than almost anywhere else in the world, and you can hear live music on its streets all day long." },
-    { "topic": "landmarks", "text": "The Grand Ole Opry is a famous country music show that has been broadcast on the radio every week since 1925. That makes it the longest-running radio show in the United States!" },
-    { "topic": "landmarks", "text": "The Ryman Auditorium in Nashville is called the Mother Church of Country Music. It was built as a church more than 130 years ago, and now its old wooden pews fill with concert fans." },
-    { "topic": "landmarks", "text": "Nashville has a full-size copy of the Parthenon, the famous ancient temple in Athens, Greece. Inside stands a golden statue of the goddess Athena about 42 feet tall, as tall as a four-story building." },
-    { "topic": "history", "text": "Nashville's Parthenon was built for a giant fair in 1897 celebrating Tennessee's 100th birthday. People loved it so much that the city decided to keep it forever." },
-    { "topic": "population", "text": "About 700,000 people live in the city of Nashville, and about 2 million live in the whole area of towns and suburbs around it." },
-    { "topic": "language", "text": "Almost everyone in Nashville speaks English, but you will also hear Spanish, Arabic, and Kurdish. Nashville has the largest Kurdish community in the United States, in a neighborhood called Little Kurdistan." },
-    { "topic": "religion", "text": "Many people in Nashville are Christian, and the city is home to so many churches and Bible publishers that people sometimes call it the Buckle of the Bible Belt." },
-    { "topic": "food", "text": "Nashville hot chicken is the city's most famous food. The fried chicken is coated in a fiery red spice paste and served on white bread with pickles on top." },
-    { "topic": "food", "text": "The Goo Goo Cluster, a round candy made of marshmallow, caramel, peanuts, and chocolate, was invented in Nashville in 1912. It was the first candy bar to mix several different treats together." },
-    { "topic": "music", "text": "Lower Broadway in downtown Nashville is lined with music halls called honky-tonks, where bands play country songs from morning until late at night." },
-    { "topic": "music", "text": "Elvis Presley recorded many of his hit songs at a Nashville studio called RCA Studio B. Visitors can still stand in the very room where he sang." },
-    { "topic": "music", "text": "The Fisk Jubilee Singers, a choir from Nashville's Fisk University, began traveling the world more than 150 years ago to share spirituals, a kind of song first sung by African Americans long ago." },
-    { "topic": "people", "text": "Andrew Jackson, the seventh president of the United States, lived on a farm called the Hermitage just outside Nashville. Visitors can still tour his big white house." },
-    { "topic": "government", "text": "Tennessee's state capitol building stands on a hill in downtown Nashville. It is one of the oldest state capitols in the country still in use, and its architect loved it so much that he asked to be laid to rest inside it." },
-    { "topic": "sports", "text": "Nashville's hockey team is the Predators, and their fans have a funny tradition of tossing a catfish onto the ice during big games." },
-    { "topic": "sports", "text": "Football fans in Nashville cheer for the Tennessee Titans, whose stadium sits right across the Cumberland River from downtown." },
-    { "topic": "animals", "text": "A small yellow and gray songbird called the Nashville warbler got its name because a scientist first spotted one near the city more than 200 years ago." },
-    { "topic": "animals", "text": "At the Nashville Zoo, kids can walk right into an open yard where kangaroos hop around freely, and the meerkats pop up to peek at visitors." },
-    { "topic": "fun", "text": "One tall skyscraper in downtown Nashville has two pointy spires on top that look like the ears of a bat, so people all over the city call it the Batman Building." },
-    { "topic": "holidays", "text": "On New Year's Eve, instead of dropping a ball, Nashville drops a giant glowing music note at midnight while bands play for the crowd." },
-    { "topic": "holidays", "text": "Nashville's Fourth of July fireworks show over the Cumberland River is one of the biggest in the whole country, with music from a full orchestra." },
-    { "topic": "history", "text": "Nashville began on Christmas Day in 1779, when a group of settlers arrived at the river and built a wooden fort called Fort Nashborough." },
-    { "topic": "science", "text": "The ground under Nashville is made of limestone, a soft rock that water slowly dissolves. That is why the land around the city is full of caves and bubbling springs." }
+    {
+      "topic": "geography",
+      "text": "Nashville is the capital of Tennessee. It sits along the winding Cumberland River in the middle of the state, in a wide, low area surrounded by rolling green hills.",
+      "levels": {
+        "starter": "Nashville is the capital of Tennessee. It sits by a winding river!",
+        "early": "Nashville is the capital of Tennessee. It sits along the winding Cumberland River! Green hills surround it.",
+        "growing": "Nashville is the capital of Tennessee. It sits along the winding Cumberland River in the middle of the state. Rolling green hills surround the wide, low area where it sits."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Nashville's nickname is Music City. More songs are written and recorded here than almost anywhere else in the world, and you can hear live music on its streets all day long.",
+      "levels": {
+        "starter": "Nashville is Music City! You can hear music all day.",
+        "early": "Nashville is called Music City. So many songs are written and recorded here! You can hear live music all day.",
+        "growing": "Nashville's nickname is Music City. More songs are written and recorded here than almost anywhere else in the world! You can hear live music on its streets all day long."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Grand Ole Opry is a famous country music show that has been broadcast on the radio every week since 1925. That makes it the longest-running radio show in the United States!",
+      "levels": {
+        "starter": "The Grand Ole Opry is country music. It is on the radio every week!",
+        "early": "The Grand Ole Opry is a famous country music show. It has been on the radio every week since 1925!",
+        "growing": "The Grand Ole Opry is a famous country music show on the radio. It has been on every week since 1925! No other radio show in America has run so long."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Ryman Auditorium in Nashville is called the Mother Church of Country Music. It was built as a church more than 130 years ago, and now its old wooden pews fill with concert fans.",
+      "levels": {
+        "starter": "The Ryman was built as a church. Now it has concerts!",
+        "early": "People call the Ryman the Mother Church of Country Music. It was built as a church long ago!",
+        "growing": "The Ryman Auditorium in Nashville is called the Mother Church of Country Music. It was built as a church more than 130 years ago. Now concert fans fill its old wooden pews!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Nashville has a full-size copy of the Parthenon, the famous ancient temple in Athens, Greece. Inside stands a golden statue of the goddess Athena about 42 feet tall, as tall as a four-story building.",
+      "levels": {
+        "starter": "Nashville copied a temple from Greece! A tall gold statue stands inside.",
+        "early": "Nashville has a full-size copy of the Parthenon from Greece. Inside is a golden statue about 42 feet tall!",
+        "growing": "Nashville has a full-size copy of the Parthenon, the famous ancient temple in Athens, Greece. Inside stands a golden statue of the goddess Athena, as tall as a four-story building!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Nashville's Parthenon was built for a giant fair in 1897 celebrating Tennessee's 100th birthday. People loved it so much that the city decided to keep it forever.",
+      "levels": {
+        "starter": "The Parthenon was made for a fair. People loved it. So it stayed!",
+        "early": "Nashville's Parthenon was built for a giant fair in 1897. People loved it so much, the city kept it!",
+        "growing": "Nashville's Parthenon was built for a giant fair in 1897 that celebrated Tennessee's 100th birthday. People loved it so much that the city decided to keep it forever!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 700,000 people live in the city of Nashville, and about 2 million live in the whole area of towns and suburbs around it.",
+      "levels": {
+        "starter": "Lots of people live in Nashville. Even more live in nearby towns!",
+        "early": "About 700,000 people live in Nashville. About 2 million live in the whole area!",
+        "growing": "About 700,000 people live in the city of Nashville. About 2 million live in the whole area, counting the towns and suburbs around it."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Almost everyone in Nashville speaks English, but you will also hear Spanish, Arabic, and Kurdish. Nashville has the largest Kurdish community in the United States, in a neighborhood called Little Kurdistan.",
+      "levels": {
+        "starter": "People in Nashville speak English. Some speak Kurdish too!",
+        "early": "Most people in Nashville speak English. It has the biggest Kurdish community in America! One neighborhood is Little Kurdistan.",
+        "growing": "Almost everyone in Nashville speaks English, but you will also hear Spanish and Arabic. Nashville has the largest Kurdish community in the United States. It has a neighborhood called Little Kurdistan."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Nashville are Christian, and the city is home to so many churches and Bible publishers that people sometimes call it the Buckle of the Bible Belt.",
+      "levels": {
+        "starter": "Nashville has lots of churches! Many people there are Christian.",
+        "early": "Many people in Nashville are Christian. It has so many churches! Some call it the Buckle of the Bible Belt.",
+        "growing": "Many people in Nashville are Christian. The city is home to so many churches and Bible publishers! People sometimes call it the Buckle of the Bible Belt."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Nashville hot chicken is the city's most famous food. The fried chicken is coated in a fiery red spice paste and served on white bread with pickles on top.",
+      "levels": {
+        "starter": "Nashville hot chicken is very spicy! It comes with pickles.",
+        "early": "Nashville hot chicken is the city's most famous food. It is fried chicken coated in fiery red spice!",
+        "growing": "Nashville hot chicken is the city's most famous food. The fried chicken is coated in a fiery red spice paste. It is served on white bread with pickles on top!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The Goo Goo Cluster, a round candy made of marshmallow, caramel, peanuts, and chocolate, was invented in Nashville in 1912. It was the first candy bar to mix several different treats together.",
+      "levels": {
+        "starter": "Goo Goo Clusters came from Nashville! They have peanuts and caramel.",
+        "early": "The Goo Goo Cluster is a candy invented in Nashville. It has marshmallow, caramel, peanuts, and chocolate!",
+        "growing": "The Goo Goo Cluster is a round candy of marshmallow, caramel, peanuts, and chocolate. It was invented in Nashville in 1912. It was the first candy bar to mix several treats!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Lower Broadway in downtown Nashville is lined with music halls called honky-tonks, where bands play country songs from morning until late at night.",
+      "levels": {
+        "starter": "Lower Broadway has lots of music halls! Bands play all day.",
+        "early": "Lower Broadway in Nashville has music halls called honky-tonks. Bands play country songs from morning to night!",
+        "growing": "Lower Broadway in downtown Nashville is lined with music halls called honky-tonks. Bands play country songs there from morning until late at night!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Elvis Presley recorded many of his hit songs at a Nashville studio called RCA Studio B. Visitors can still stand in the very room where he sang.",
+      "levels": {
+        "starter": "Elvis sang in a Nashville studio. You can stand in that room!",
+        "early": "Elvis Presley recorded many hits at a Nashville studio. Visitors can still stand in the room where he sang!",
+        "growing": "Elvis Presley recorded many of his hit songs at RCA Studio B in Nashville. Visitors can still stand in the very room where he sang!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The Fisk Jubilee Singers, a choir from Nashville's Fisk University, began traveling the world more than 150 years ago to share spirituals, a kind of song first sung by African Americans long ago.",
+      "levels": {
+        "starter": "A Nashville choir began long ago. It traveled the world singing!",
+        "early": "The Fisk Jubilee Singers are a choir from Nashville. They began traveling the world over 150 years ago!",
+        "growing": "The Fisk Jubilee Singers are a Nashville choir. Over 150 years ago, they began traveling the world to share spirituals. These songs were first sung by African Americans."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Andrew Jackson, the seventh president of the United States, lived on a farm called the Hermitage just outside Nashville. Visitors can still tour his big white house.",
+      "levels": {
+        "starter": "Andrew Jackson lived near Nashville. He was a president! You can visit his house.",
+        "early": "Andrew Jackson was the seventh president. He lived on a farm called the Hermitage near Nashville!",
+        "growing": "Andrew Jackson was the seventh president of the United States. He lived on a farm called the Hermitage, just outside Nashville. Visitors can still tour his big white house."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Tennessee's state capitol building stands on a hill in downtown Nashville. It is one of the oldest state capitols in the country still in use, and its architect loved it so much that he asked to be laid to rest inside it.",
+      "levels": {
+        "starter": "Tennessee's capitol sits on a hill. It is very old!",
+        "early": "Tennessee's capitol stands on a hill in Nashville. It is one of the oldest capitols still in use!",
+        "growing": "Tennessee's capitol stands on a hill in Nashville. It is one of the oldest capitols still in use. Its architect loved it so much, he asked to be laid to rest inside!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Nashville's hockey team is the Predators, and their fans have a funny tradition of tossing a catfish onto the ice during big games.",
+      "levels": {
+        "starter": "Nashville's hockey team is the Predators. Fans toss a catfish onto the ice!",
+        "early": "Nashville's hockey team is the Predators. During big games, fans toss a catfish on the ice!",
+        "growing": "Nashville's hockey team is the Predators. Their fans have a funny tradition. During big games, they toss a catfish onto the ice!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Football fans in Nashville cheer for the Tennessee Titans, whose stadium sits right across the Cumberland River from downtown.",
+      "levels": {
+        "starter": "Nashville loves the Tennessee Titans! They play football by the river.",
+        "early": "Football fans in Nashville cheer for the Tennessee Titans. Their stadium is right across the river!",
+        "growing": "Football fans in Nashville cheer for the Tennessee Titans. The team's stadium sits right across the Cumberland River from downtown."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "A small yellow and gray songbird called the Nashville warbler got its name because a scientist first spotted one near the city more than 200 years ago.",
+      "levels": {
+        "starter": "One yellow bird is named after Nashville! It is called a warbler.",
+        "early": "The Nashville warbler is a small yellow and gray songbird. A scientist first spotted one near the city!",
+        "growing": "The Nashville warbler is a small yellow and gray songbird. It got its name because a scientist first spotted one near the city. That was more than 200 years ago!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "At the Nashville Zoo, kids can walk right into an open yard where kangaroos hop around freely, and the meerkats pop up to peek at visitors.",
+      "levels": {
+        "starter": "Kangaroos hop around at the Nashville Zoo! Meerkats pop up to peek.",
+        "early": "At the Nashville Zoo, kids walk among hopping kangaroos! Meerkats pop up to peek at visitors.",
+        "growing": "At the Nashville Zoo, kids can walk right into an open kangaroo yard. The kangaroos hop around freely, and meerkats pop up to peek at visitors!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "One tall skyscraper in downtown Nashville has two pointy spires on top that look like the ears of a bat, so people all over the city call it the Batman Building.",
+      "levels": {
+        "starter": "One tall building has two pointy tops. People call it the Batman Building!",
+        "early": "A tall building in Nashville has two pointy spires. They look like bat ears! People call it the Batman Building.",
+        "growing": "One tall skyscraper in downtown Nashville has two pointy spires on top. They look like the ears of a bat, so people call it the Batman Building!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On New Year's Eve, instead of dropping a ball, Nashville drops a giant glowing music note at midnight while bands play for the crowd.",
+      "levels": {
+        "starter": "Nashville drops a giant music note! It happens on New Year's Eve.",
+        "early": "Nashville drops a glowing music note on New Year's Eve! Bands play for the crowd at midnight.",
+        "growing": "On New Year's Eve, Nashville does not drop a ball. Instead, it drops a giant glowing music note at midnight! Bands play for the crowd."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Nashville's Fourth of July fireworks show over the Cumberland River is one of the biggest in the whole country, with music from a full orchestra.",
+      "levels": {
+        "starter": "Nashville has huge Fourth of July fireworks! Music plays too.",
+        "early": "Nashville's Fourth of July fireworks are huge! They are some of the biggest in the country. An orchestra plays along.",
+        "growing": "On the Fourth of July, Nashville sets off fireworks over the Cumberland River. It is one of the biggest shows in the whole country! A full orchestra plays the music."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Nashville began on Christmas Day in 1779, when a group of settlers arrived at the river and built a wooden fort called Fort Nashborough.",
+      "levels": {
+        "starter": "Nashville began on Christmas Day! Settlers built a wooden fort.",
+        "early": "Nashville began on Christmas Day in 1779. Settlers came to the river and built a wooden fort!",
+        "growing": "Nashville began on Christmas Day in 1779. Settlers arrived at the river and built a wooden fort called Fort Nashborough."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The ground under Nashville is made of limestone, a soft rock that water slowly dissolves. That is why the land around the city is full of caves and bubbling springs.",
+      "levels": {
+        "starter": "Nashville sits on soft rock. Water wears it away. So there are caves!",
+        "early": "The ground under Nashville is soft limestone. Water slowly dissolves it! That is why there are caves and springs.",
+        "growing": "Nashville sits on limestone, a soft rock that water slowly dissolves. So the land around the city is full of caves and bubbling springs!"
+      }
+    }
   ]
 }

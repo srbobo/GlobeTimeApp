@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-mar",
   "facts": [
-    { "topic": "geography", "text": "Casablanca sits on the Atlantic Ocean coast of Morocco, in the northwest corner of Africa. Ocean breezes keep the city cooler than the desert farther inland." },
-    { "topic": "geography", "text": "A long seaside road called the Corniche runs along the edge of Casablanca. Families stroll there in the evening, and the beaches below fill with swimmers and soccer games." },
-    { "topic": "population", "text": "Casablanca is the biggest city in Morocco. More than 3 million people live there, far more than in Rabat, the country's capital." },
-    { "topic": "landmarks", "text": "The Hassan II Mosque in Casablanca is one of the largest mosques in the world. Its tower is about 690 feet tall, taller than a 60-story building." },
-    { "topic": "landmarks", "text": "Part of the Hassan II Mosque was built out over the ocean. Inside, some of the floor is made of glass, so people can look down and see the waves below their feet." },
-    { "topic": "landmarks", "text": "The old walled part of Casablanca is called the medina. Its narrow lanes twist between whitewashed houses and tiny shops selling olives, slippers, and spices." },
-    { "topic": "landmarks", "text": "Casablanca is full of fancy buildings from about 100 years ago, decorated with curvy ironwork, colorful tiles, and carved stone, in a style called Art Deco." },
-    { "topic": "language", "text": "People in Casablanca speak Moroccan Arabic, called Darija, and many also speak French. Street signs often show both languages side by side." },
-    { "topic": "language", "text": "The name Casablanca means white house in Spanish. In Arabic the city is called Dar al-Baida, which means exactly the same thing, and many of its buildings really are white." },
-    { "topic": "culture", "text": "People from Casablanca call themselves Bidaoui, a nickname that comes from the city's Arabic name. They are proud of their busy, modern, fast-moving city." },
-    { "topic": "culture", "text": "Moroccans in Casablanca love sweet mint tea. The pourer holds the teapot high in the air so the tea makes a long stream and gets a little foam on top." },
-    { "topic": "food", "text": "Because Casablanca is a port, fresh fish is everywhere. Grilled sardines are a favorite, and Morocco catches more sardines than almost any country in the world." },
-    { "topic": "food", "text": "A Casablanca favorite is tagine, a stew of meat, vegetables, and fruit cooked slowly in a clay pot with a tall cone-shaped lid that traps the steam." },
-    { "topic": "food", "text": "On Fridays, many families in Casablanca sit down together for a big plate of couscous, tiny steamed grains of wheat piled high with vegetables and meat." },
-    { "topic": "religion", "text": "Most people in Casablanca are Muslim. Five times a day, the call to prayer rings out from mosques all over the city, and on Fridays families go to the mosque together." },
-    { "topic": "religion", "text": "Casablanca is home to a museum about the long history of Jewish families in Morocco. It is the only museum of its kind in the Arab world." },
-    { "topic": "history", "text": "Hundreds of years ago, Casablanca was a small fishing village called Anfa. Portuguese sailors later built a town there and gave it a name that meant white house." },
-    { "topic": "history", "text": "In 1943, President Franklin Roosevelt flew to Casablanca to meet with Winston Churchill. It was the first time an American president had ever flown on an airplane while in office." },
-    { "topic": "fun", "text": "There is a famous old black and white movie named Casablanca, but not a single scene of it was filmed in the city. It was all made far away in Hollywood." },
-    { "topic": "science", "text": "At night, a laser beam shines from the top of the Hassan II Mosque's tower. It points the way toward the holy city of Mecca and can be seen for miles." },
-    { "topic": "government", "text": "Casablanca is not the capital of Morocco, but it is the country's business capital. Its giant harbor is one of the biggest man-made ports in the world." },
-    { "topic": "animals", "text": "Seagulls follow the fishing boats into Casablanca's harbor, hoping for a snack. In the old medina, cats nap on doorsteps and shopkeepers share bits of fish with them." },
-    { "topic": "sports", "text": "Casablanca has two famous soccer teams, Raja and Wydad. When they play each other, the stadium shakes with drums, songs, and a sea of green and red flags." },
-    { "topic": "music", "text": "Casablanca hosts big music festivals every year where young Moroccan bands play rock, hip hop, and traditional music on outdoor stages by the sea." },
-    { "topic": "holidays", "text": "During Ramadan, families in Casablanca break their fast each evening with harira, a warm tomato and lentil soup, along with dates and sweet, sticky sesame cookies." }
+    {
+      "topic": "geography",
+      "text": "Casablanca sits on the Atlantic Ocean coast of Morocco, in the northwest corner of Africa. Ocean breezes keep the city cooler than the desert farther inland.",
+      "levels": {
+        "starter": "Casablanca is by the ocean. Ocean winds keep it cooler!",
+        "early": "Casablanca sits on the coast of Morocco, in Africa. Ocean breezes keep it cooler than the desert!",
+        "growing": "Casablanca sits on Morocco's Atlantic Ocean coast, in the northwest corner of Africa. Ocean breezes keep it cooler than the desert farther inland."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "A long seaside road called the Corniche runs along the edge of Casablanca. Families stroll there in the evening, and the beaches below fill with swimmers and soccer games.",
+      "levels": {
+        "starter": "Casablanca has a long seaside road. Families walk there in the evening!",
+        "early": "The Corniche is a long seaside road in Casablanca. Families walk there in the evening. Swimmers fill the beaches below!",
+        "growing": "A long seaside road called the Corniche runs along Casablanca. Families stroll there in the evening. The beaches below fill with swimmers and soccer games!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Casablanca is the biggest city in Morocco. More than 3 million people live there, far more than in Rabat, the country's capital.",
+      "levels": {
+        "starter": "Casablanca is the biggest city in Morocco! Lots of people live there.",
+        "early": "Casablanca is the biggest city in Morocco. More than 3 million people live there! That is far more than the capital.",
+        "growing": "Casablanca is the biggest city in Morocco. Over 3 million people live there, far more than in Rabat, the capital!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Hassan II Mosque in Casablanca is one of the largest mosques in the world. Its tower is about 690 feet tall, taller than a 60-story building.",
+      "levels": {
+        "starter": "Casablanca has a very big mosque. Its tower is very tall!",
+        "early": "Casablanca's Hassan II Mosque is one of the world's largest. Its tower is taller than a 60-story building!",
+        "growing": "Casablanca's Hassan II Mosque is one of the world's largest mosques. Its tower rises about 690 feet, higher than a 60-story building!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Part of the Hassan II Mosque was built out over the ocean. Inside, some of the floor is made of glass, so people can look down and see the waves below their feet.",
+      "levels": {
+        "starter": "The mosque is partly over the sea! Glass floors show the waves below.",
+        "early": "Part of the Hassan II Mosque sits over the ocean. Some of its floor is glass! You can see the waves below.",
+        "growing": "Part of the Hassan II Mosque reaches out over the ocean. Inside, some of the floor is glass. People can see the waves below their feet!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The old walled part of Casablanca is called the medina. Its narrow lanes twist between whitewashed houses and tiny shops selling olives, slippers, and spices.",
+      "levels": {
+        "starter": "Casablanca has an old walled town. Tiny shops sell olives there!",
+        "early": "The old walled part of Casablanca is called the medina. Its narrow lanes twist and turn. Tiny shops sell olives and spices!",
+        "growing": "The old walled part of Casablanca is called the medina. Its narrow lanes twist between white houses and tiny shops selling olives, slippers, and spices."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Casablanca is full of fancy buildings from about 100 years ago, decorated with curvy ironwork, colorful tiles, and carved stone, in a style called Art Deco.",
+      "levels": {
+        "starter": "Casablanca has lots of fancy old buildings. They have tiles and curvy iron!",
+        "early": "Many fancy buildings in Casablanca are about 100 years old. They have curvy ironwork and colorful tiles! This style is Art Deco.",
+        "growing": "Casablanca is full of fancy buildings from about 100 years ago. They have curvy ironwork, colorful tiles, and carved stone. This style is called Art Deco!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Casablanca speak Moroccan Arabic, called Darija, and many also speak French. Street signs often show both languages side by side.",
+      "levels": {
+        "starter": "People in Casablanca speak Arabic. Many speak French too!",
+        "early": "People in Casablanca speak Moroccan Arabic, called Darija. Many also speak French. Signs often show both!",
+        "growing": "People in Casablanca speak Moroccan Arabic, which is called Darija. Many also speak French, and street signs often show both languages side by side."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Casablanca means white house in Spanish. In Arabic the city is called Dar al-Baida, which means exactly the same thing, and many of its buildings really are white.",
+      "levels": {
+        "starter": "Casablanca means white house! Many buildings there are white.",
+        "early": "Casablanca means white house in Spanish. Its Arabic name means the same thing! Many buildings there really are white.",
+        "growing": "The name Casablanca means white house in Spanish. Its Arabic name, Dar al-Baida, means exactly the same thing. Many of its buildings really are white!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "People from Casablanca call themselves Bidaoui, a nickname that comes from the city's Arabic name. They are proud of their busy, modern, fast-moving city.",
+      "levels": {
+        "starter": "People from Casablanca have a nickname. They are called Bidaoui!",
+        "early": "People from Casablanca call themselves Bidaoui. They are proud of their busy, modern city!",
+        "growing": "People from Casablanca call themselves Bidaoui, a nickname from the city's Arabic name. They are proud of their busy, modern, fast-moving city!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Moroccans in Casablanca love sweet mint tea. The pourer holds the teapot high in the air so the tea makes a long stream and gets a little foam on top.",
+      "levels": {
+        "starter": "People in Casablanca love mint tea! It is poured from up high.",
+        "early": "People in Casablanca love sweet mint tea. They pour it from high up. That makes foam on top!",
+        "growing": "Moroccans in Casablanca love sweet mint tea. The pourer holds the teapot high in the air. The long stream of tea gets a little foam on top!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Because Casablanca is a port, fresh fish is everywhere. Grilled sardines are a favorite, and Morocco catches more sardines than almost any country in the world.",
+      "levels": {
+        "starter": "Casablanca has lots of fresh fish. People love grilled sardines!",
+        "early": "Casablanca is a port, so fresh fish is everywhere. Grilled sardines are a favorite! Morocco catches more sardines than almost any country!",
+        "growing": "Because Casablanca is a port, fresh fish is everywhere. Grilled sardines are a favorite. Morocco catches more sardines than almost any other country in the world!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A Casablanca favorite is tagine, a stew of meat, vegetables, and fruit cooked slowly in a clay pot with a tall cone-shaped lid that traps the steam.",
+      "levels": {
+        "starter": "Casablanca loves tagine stew! It cooks slowly in a clay pot.",
+        "early": "Tagine is a Casablanca favorite. It is a stew cooked slowly in a clay pot. The pot has a tall, pointy lid!",
+        "growing": "A Casablanca favorite is tagine, a stew of meat, vegetables, and fruit. It cooks slowly in a clay pot. Its tall, cone-shaped lid traps the steam!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "On Fridays, many families in Casablanca sit down together for a big plate of couscous, tiny steamed grains of wheat piled high with vegetables and meat.",
+      "levels": {
+        "starter": "Families in Casablanca eat couscous on Fridays! It is piled high!",
+        "early": "On Fridays, many families in Casablanca eat couscous together. It has tiny wheat grains, vegetables, and meat!",
+        "growing": "On Fridays, many families in Casablanca share a big plate of couscous. It is tiny steamed grains of wheat, piled high with vegetables and meat!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Casablanca are Muslim. Five times a day, the call to prayer rings out from mosques all over the city, and on Fridays families go to the mosque together.",
+      "levels": {
+        "starter": "Most people in Casablanca are Muslim. On Fridays, families go to the mosque.",
+        "early": "Most people in Casablanca are Muslim. Five times a day, the prayer call rings out. On Fridays, families go to the mosque.",
+        "growing": "Most people in Casablanca are Muslim. Five times a day, the call to prayer rings out across the city. On Fridays, families go to the mosque together."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Casablanca is home to a museum about the long history of Jewish families in Morocco. It is the only museum of its kind in the Arab world.",
+      "levels": {
+        "starter": "Casablanca has a museum about Jewish families. The Arab world has no other!",
+        "early": "Casablanca has a museum about Jewish families in Morocco. No other museum in the Arab world is like it!",
+        "growing": "A museum in Casablanca tells the long history of Jewish families in Morocco. It is the only museum of its kind in the Arab world!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Hundreds of years ago, Casablanca was a small fishing village called Anfa. Portuguese sailors later built a town there and gave it a name that meant white house.",
+      "levels": {
+        "starter": "Long ago, Casablanca was a fishing village. It was called Anfa.",
+        "early": "Long ago, Casablanca was a fishing village called Anfa. Later, Portuguese sailors built a town there! Its new name meant white house.",
+        "growing": "Hundreds of years ago, Casablanca was a small fishing village called Anfa. Later, Portuguese sailors built a town there. They gave it a name meaning white house."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1943, President Franklin Roosevelt flew to Casablanca to meet with Winston Churchill. It was the first time an American president had ever flown on an airplane while in office.",
+      "levels": {
+        "starter": "President Roosevelt flew to Casablanca. No president in office had flown before!",
+        "early": "In 1943, President Franklin Roosevelt flew to Casablanca. He met Winston Churchill there. No president in office had flown before!",
+        "growing": "In 1943, President Franklin Roosevelt flew to Casablanca to meet Winston Churchill. No American president had ever flown on an airplane while in office before!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "There is a famous old black and white movie named Casablanca, but not a single scene of it was filmed in the city. It was all made far away in Hollywood.",
+      "levels": {
+        "starter": "A famous movie is called Casablanca. But it was not made there!",
+        "early": "There is a famous old movie named Casablanca. But not one scene was filmed in the city! It was made in Hollywood.",
+        "growing": "A famous old black and white movie is named Casablanca. Yet not a single scene was filmed in the city. It was all made far away in Hollywood!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "At night, a laser beam shines from the top of the Hassan II Mosque's tower. It points the way toward the holy city of Mecca and can be seen for miles.",
+      "levels": {
+        "starter": "A laser shines from the mosque tower! It points to Mecca.",
+        "early": "At night, a laser beam shines from the mosque's tower. It points toward the holy city of Mecca!",
+        "growing": "At night, a laser beam shines from the tower of the Hassan II Mosque. You can see it for miles! It points toward the holy city of Mecca."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Casablanca is not the capital of Morocco, but it is the country's business capital. Its giant harbor is one of the biggest man-made ports in the world.",
+      "levels": {
+        "starter": "Casablanca is not the capital. But it is a big business city!",
+        "early": "Casablanca is not the capital. But it is Morocco's business capital! Its harbor is one of the world's biggest man-made ports.",
+        "growing": "Casablanca is not Morocco's capital, but it is the country's business capital. Its giant harbor is one of the world's biggest man-made ports!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Seagulls follow the fishing boats into Casablanca's harbor, hoping for a snack. In the old medina, cats nap on doorsteps and shopkeepers share bits of fish with them.",
+      "levels": {
+        "starter": "Seagulls follow the boats into Casablanca! Cats nap in the old town.",
+        "early": "Seagulls follow fishing boats into Casablanca's harbor. They hope for a snack! In the medina, cats nap on doorsteps.",
+        "growing": "Seagulls follow the fishing boats into Casablanca's harbor, hoping for a snack. In the old medina, cats nap on doorsteps. Shopkeepers share bits of fish with them!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Casablanca has two famous soccer teams, Raja and Wydad. When they play each other, the stadium shakes with drums, songs, and a sea of green and red flags.",
+      "levels": {
+        "starter": "Casablanca has two big soccer teams. When they play, the stadium shakes!",
+        "early": "Casablanca has two famous soccer teams, Raja and Wydad. When they play each other, the stadium shakes! Fans wave flags.",
+        "growing": "Casablanca has two famous soccer teams, Raja and Wydad. When they play each other, the stadium shakes with drums and songs. Green and red flags fill the stands!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Casablanca hosts big music festivals every year where young Moroccan bands play rock, hip hop, and traditional music on outdoor stages by the sea.",
+      "levels": {
+        "starter": "Casablanca has big music festivals! Bands play by the sea.",
+        "early": "Casablanca has big music festivals every year. Young bands play rock and hip hop by the sea!",
+        "growing": "Every year, Casablanca hosts big music festivals. Young Moroccan bands play rock, hip hop, and traditional music on stages by the sea!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "During Ramadan, families in Casablanca break their fast each evening with harira, a warm tomato and lentil soup, along with dates and sweet, sticky sesame cookies.",
+      "levels": {
+        "starter": "In Ramadan, families eat soup each evening. They have sweet cookies too!",
+        "early": "During Ramadan, families in Casablanca break their fast each evening. They eat harira, a warm soup, with dates and cookies!",
+        "growing": "During Ramadan, families in Casablanca break their fast each evening with harira. It is a warm tomato and lentil soup, served with dates and sweet sesame cookies!"
+      }
+    }
   ]
 }

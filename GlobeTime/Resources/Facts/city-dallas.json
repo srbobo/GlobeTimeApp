@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-tx",
   "facts": [
-    { "topic": "geography", "text": "Dallas is in the northern part of Texas on flat, grassy prairie land. The Trinity River winds right through the middle of the city." },
-    { "topic": "geography", "text": "Summers in Dallas are very hot, with many days over 100 degrees. Winters are mild, but once in a while an ice storm covers the city." },
-    { "topic": "population", "text": "About 1.3 million people live in Dallas, and together with Fort Worth and the towns around them, the area is home to about 8 million people." },
-    { "topic": "language", "text": "English is spoken in Dallas, but more than one third of families speak Spanish at home. Everyone says y'all when they mean all of you." },
-    { "topic": "religion", "text": "Dallas has many large churches, some with thousands of members, as well as a Catholic cathedral, synagogues, mosques, and Hindu and Buddhist temples." },
-    { "topic": "landmarks", "text": "Reunion Tower in Dallas is a tall concrete pole topped with a giant glowing ball. Inside the ball, you can look out over the whole city." },
-    { "topic": "landmarks", "text": "A red neon flying horse named Pegasus has shone over downtown Dallas since 1934. It is the city's beloved symbol." },
-    { "topic": "landmarks", "text": "Dallas City Hall looks like an upside-down pyramid. The building leans outward as it goes up, so the top is much wider than the bottom." },
-    { "topic": "landmarks", "text": "Klyde Warren Park in Dallas was built right on top of a busy highway. Cars zoom by underneath while kids play on the grass above." },
-    { "topic": "landmarks", "text": "The Margaret Hunt Hill Bridge in Dallas has a graceful white arch 400 feet high, with cables fanning out like the strings of a harp." },
-    { "topic": "culture", "text": "Every fall, the State Fair of Texas comes to Dallas. A talking cowboy statue named Big Tex, 55 feet tall, greets visitors with a booming Howdy, folks!" },
-    { "topic": "culture", "text": "The Dallas Arts District is one of the largest in the country, with an opera house, a symphony hall, and museums all within a few blocks." },
-    { "topic": "food", "text": "The corny dog, a hot dog dipped in cornmeal batter and fried on a stick, was made famous at the State Fair in Dallas more than 80 years ago." },
-    { "topic": "food", "text": "Dallas is famous for Tex-Mex food like sizzling fajitas and cheesy enchiladas, and for smoky barbecue brisket cooked for hours over wood." },
-    { "topic": "food", "text": "The convenience store chain 7-Eleven started in Dallas in 1927, selling ice and groceries. Its frozen Slurpee drink came many years later." },
-    { "topic": "science", "text": "In 1958, an engineer named Jack Kilby invented the microchip at Texas Instruments in Dallas. Those tiny chips now run every computer and phone." },
-    { "topic": "science", "text": "The Perot Museum in Dallas is a big cube with a glass escalator on the outside. Inside are dinosaur skeletons and a room where you can race a T. rex." },
-    { "topic": "sports", "text": "The Dallas Cowboys are one of the most famous football teams in the world, and Dallas also has the Mavericks in basketball and the Stars in hockey." },
-    { "topic": "sports", "text": "Every October, the Texas Longhorns and Oklahoma Sooners play a huge college football game in Dallas at the Cotton Bowl, right in the middle of the state fair." },
-    { "topic": "animals", "text": "The Dallas Zoo has a giraffe statue outside that stands about 67 feet tall. Inside, you can feed real giraffes from a tall platform." },
-    { "topic": "animals", "text": "Noisy black birds called great-tailed grackles gather by the thousands in Dallas parking lots at sunset, squawking and whistling." },
-    { "topic": "music", "text": "Deep Ellum is a neighborhood in Dallas full of music clubs and wall murals. Blues singers played there 100 years ago, and bands still play every night." },
-    { "topic": "history", "text": "Dallas began in 1841 when a man named John Neely Bryan built a log cabin by the Trinity River to trade with travelers. A copy of his cabin stands downtown." },
-    { "topic": "holidays", "text": "Each December, the Dallas Arboretum fills with hundreds of thousands of lights and twelve little glass houses showing the Twelve Days of Christmas." },
-    { "topic": "fun", "text": "Did you know there is a giant eyeball sculpture in downtown Dallas? It is 30 feet tall and stares at everyone walking down Main Street!" }
+    {
+      "topic": "geography",
+      "text": "Dallas is in the northern part of Texas on flat, grassy prairie land. The Trinity River winds right through the middle of the city.",
+      "levels": {
+        "starter": "Dallas is in Texas. A river winds through the city!",
+        "early": "Dallas is in north Texas on flat, grassy land. The Trinity River winds through the middle of the city!",
+        "growing": "Dallas sits on flat, grassy prairie land in northern Texas. The Trinity River winds right through the middle of the city!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Summers in Dallas are very hot, with many days over 100 degrees. Winters are mild, but once in a while an ice storm covers the city.",
+      "levels": {
+        "starter": "Dallas is very hot in summer! Winter is not so cold.",
+        "early": "Many summer days in Dallas are over 100 degrees! Winters are mild, but sometimes an ice storm comes.",
+        "growing": "In Dallas, many summer days are hotter than 100 degrees! Winters are mild. Once in a while, though, an ice storm covers the city."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 1.3 million people live in Dallas, and together with Fort Worth and the towns around them, the area is home to about 8 million people.",
+      "levels": {
+        "starter": "Lots of people live in Dallas. Even more live nearby!",
+        "early": "About 1.3 million people live in Dallas. About 8 million live in the area with Fort Worth!",
+        "growing": "About 1.3 million people live in Dallas. With Fort Worth and nearby towns, the area is home to about 8 million people."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is spoken in Dallas, but more than one third of families speak Spanish at home. Everyone says y'all when they mean all of you.",
+      "levels": {
+        "starter": "People in Dallas say y'all! It means all of you.",
+        "early": "Many families in Dallas speak Spanish at home. Everyone says y'all to mean all of you!",
+        "growing": "English is spoken in Dallas. But more than one third of families speak Spanish at home! Everyone says y'all when they mean all of you."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Dallas has many large churches, some with thousands of members, as well as a Catholic cathedral, synagogues, mosques, and Hindu and Buddhist temples.",
+      "levels": {
+        "starter": "Dallas has lots of big churches! It has temples and mosques too.",
+        "early": "Dallas has many large churches. It also has a cathedral, synagogues, mosques, and temples!",
+        "growing": "Dallas has many large churches, and some have thousands of members. There is also a Catholic cathedral, plus synagogues, mosques, and Hindu and Buddhist temples."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Reunion Tower in Dallas is a tall concrete pole topped with a giant glowing ball. Inside the ball, you can look out over the whole city.",
+      "levels": {
+        "starter": "Reunion Tower has a glowing ball! From inside, you see the city.",
+        "early": "Reunion Tower has a giant glowing ball on top. From inside, you can look over the whole city!",
+        "growing": "Reunion Tower in Dallas is a tall concrete pole. On top sits a giant glowing ball. From inside it, you can look out over the whole city!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A red neon flying horse named Pegasus has shone over downtown Dallas since 1934. It is the city's beloved symbol.",
+      "levels": {
+        "starter": "A red flying horse glows over Dallas! It is very old.",
+        "early": "A red neon flying horse shines over Dallas. It is named Pegasus! It has shone there since 1934.",
+        "growing": "Since 1934, a red neon flying horse named Pegasus has shone over downtown Dallas. The glowing horse is the city's beloved symbol."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Dallas City Hall looks like an upside-down pyramid. The building leans outward as it goes up, so the top is much wider than the bottom.",
+      "levels": {
+        "starter": "Dallas City Hall looks upside down! The top is wider than the bottom.",
+        "early": "Dallas City Hall looks like an upside-down pyramid! The top is much wider than the bottom.",
+        "growing": "Dallas City Hall looks like an upside-down pyramid. The building leans outward as it goes up. That makes the top much wider than the bottom!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Klyde Warren Park in Dallas was built right on top of a busy highway. Cars zoom by underneath while kids play on the grass above.",
+      "levels": {
+        "starter": "Klyde Warren Park sits on a highway! Cars zoom under it while kids play.",
+        "early": "Klyde Warren Park was built on top of a highway! Cars zoom underneath while kids play on the grass.",
+        "growing": "In Dallas, Klyde Warren Park sits right on top of a busy highway. While kids play on the grass above, cars zoom by underneath!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Margaret Hunt Hill Bridge in Dallas has a graceful white arch 400 feet high, with cables fanning out like the strings of a harp.",
+      "levels": {
+        "starter": "This Dallas bridge has a white arch. Its cables look like harp strings!",
+        "early": "The Margaret Hunt Hill Bridge has a tall white arch. Its cables fan out like harp strings!",
+        "growing": "The Margaret Hunt Hill Bridge in Dallas has a graceful white arch 400 feet high. Its cables fan out like the strings of a harp!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every fall, the State Fair of Texas comes to Dallas. A talking cowboy statue named Big Tex, 55 feet tall, greets visitors with a booming Howdy, folks!",
+      "levels": {
+        "starter": "Big Tex is a giant talking cowboy! He says Howdy, folks!",
+        "early": "Every fall, the State Fair comes to Dallas. Big Tex, a talking cowboy statue, greets visitors! He is 55 feet tall.",
+        "growing": "Every fall, the State Fair of Texas comes to Dallas. Big Tex, a 55-foot talking cowboy statue, greets visitors with a booming Howdy, folks!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Dallas Arts District is one of the largest in the country, with an opera house, a symphony hall, and museums all within a few blocks.",
+      "levels": {
+        "starter": "Dallas has a big arts area. It has music halls and museums!",
+        "early": "The Dallas Arts District is very large! It has an opera house, a symphony hall, and museums.",
+        "growing": "The Dallas Arts District is one of the largest in the country. An opera house, a symphony hall, and museums are all within a few blocks!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The corny dog, a hot dog dipped in cornmeal batter and fried on a stick, was made famous at the State Fair in Dallas more than 80 years ago.",
+      "levels": {
+        "starter": "Corny dogs are hot dogs on sticks! They got famous in Dallas.",
+        "early": "Corny dogs are hot dogs fried on a stick. The State Fair in Dallas made them famous!",
+        "growing": "A corny dog is a hot dog in cornmeal batter, fried on a stick. It was made famous at the State Fair in Dallas more than 80 years ago!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Dallas is famous for Tex-Mex food like sizzling fajitas and cheesy enchiladas, and for smoky barbecue brisket cooked for hours over wood.",
+      "levels": {
+        "starter": "Dallas is famous for Tex-Mex food! It has smoky barbecue too.",
+        "early": "Dallas is famous for Tex-Mex food like fajitas and enchiladas. It also has smoky barbecue brisket!",
+        "growing": "Dallas is famous for Tex-Mex food like sizzling fajitas and cheesy enchiladas. It is also known for smoky barbecue brisket cooked for hours over wood!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The convenience store chain 7-Eleven started in Dallas in 1927, selling ice and groceries. Its frozen Slurpee drink came many years later.",
+      "levels": {
+        "starter": "7-Eleven started in Dallas! It sold ice long ago.",
+        "early": "The store 7-Eleven started in Dallas in 1927. At first, it sold ice and groceries! Slurpees came much later.",
+        "growing": "The convenience store chain 7-Eleven started in Dallas in 1927. It sold ice and groceries. Its frozen Slurpee drink came many years later!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "In 1958, an engineer named Jack Kilby invented the microchip at Texas Instruments in Dallas. Those tiny chips now run every computer and phone.",
+      "levels": {
+        "starter": "The microchip was first made in Dallas! Tiny chips run our phones.",
+        "early": "Jack Kilby invented the microchip in Dallas in 1958. Tiny chips now run every computer and phone!",
+        "growing": "In 1958, engineer Jack Kilby invented the microchip at Texas Instruments in Dallas. Every computer and phone runs on those tiny chips!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Perot Museum in Dallas is a big cube with a glass escalator on the outside. Inside are dinosaur skeletons and a room where you can race a T. rex.",
+      "levels": {
+        "starter": "The Perot Museum is a big cube! It has dinosaur bones.",
+        "early": "The Perot Museum in Dallas is a big cube. Inside are dinosaur skeletons! You can even race a T-rex.",
+        "growing": "The Perot Museum in Dallas is a big cube with a glass escalator outside. Inside are dinosaur skeletons and a room where you can race a T-rex!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The Dallas Cowboys are one of the most famous football teams in the world, and Dallas also has the Mavericks in basketball and the Stars in hockey.",
+      "levels": {
+        "starter": "The Dallas Cowboys play football! They are very famous.",
+        "early": "The Dallas Cowboys are a very famous football team! Dallas also has the Mavericks and the Stars.",
+        "growing": "The Dallas Cowboys are one of the most famous football teams in the world. Dallas also has the Mavericks in basketball and the Stars in hockey."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Every October, the Texas Longhorns and Oklahoma Sooners play a huge college football game in Dallas at the Cotton Bowl, right in the middle of the state fair.",
+      "levels": {
+        "starter": "Two big teams play football in Dallas! It is during the fair.",
+        "early": "Every October, the Longhorns play the Sooners in Dallas! This huge football game is at the state fair.",
+        "growing": "The Texas Longhorns and Oklahoma Sooners play a huge college football game in Dallas. It is every October at the Cotton Bowl, in the middle of the state fair!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Dallas Zoo has a giraffe statue outside that stands about 67 feet tall. Inside, you can feed real giraffes from a tall platform.",
+      "levels": {
+        "starter": "Dallas Zoo has a giant giraffe statue! You can feed real giraffes too.",
+        "early": "The Dallas Zoo has a giraffe statue outside. It is about 67 feet tall! Inside, you can feed real giraffes.",
+        "growing": "Outside the Dallas Zoo stands a giraffe statue about 67 feet tall. Inside the zoo, you can feed real giraffes from a tall platform!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Noisy black birds called great-tailed grackles gather by the thousands in Dallas parking lots at sunset, squawking and whistling.",
+      "levels": {
+        "starter": "Noisy birds fill Dallas parking lots! They squawk and whistle at sunset.",
+        "early": "Noisy black birds called grackles gather in Dallas parking lots. Thousands squawk and whistle at sunset!",
+        "growing": "Noisy black birds called great-tailed grackles gather in Dallas parking lots at sunset. Thousands of them squawk and whistle together!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Deep Ellum is a neighborhood in Dallas full of music clubs and wall murals. Blues singers played there 100 years ago, and bands still play every night.",
+      "levels": {
+        "starter": "Deep Ellum is full of music! Bands play every night.",
+        "early": "Deep Ellum in Dallas has music clubs and murals. Bands still play there every night!",
+        "growing": "Deep Ellum is a Dallas neighborhood full of music clubs and wall murals. Blues singers played there 100 years ago, and bands still play every night!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Dallas began in 1841 when a man named John Neely Bryan built a log cabin by the Trinity River to trade with travelers. A copy of his cabin stands downtown.",
+      "levels": {
+        "starter": "Dallas began with a log cabin! A copy of it is downtown.",
+        "early": "Dallas began with John Neely Bryan's log cabin. He built it to trade with travelers. A copy stands downtown!",
+        "growing": "Dallas began in 1841 with John Neely Bryan's log cabin by the Trinity River. He built it to trade with travelers. A copy of his cabin stands downtown!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Each December, the Dallas Arboretum fills with hundreds of thousands of lights and twelve little glass houses showing the Twelve Days of Christmas.",
+      "levels": {
+        "starter": "The Dallas Arboretum fills with lights! It has little glass houses too.",
+        "early": "Each December, the Dallas Arboretum fills with lights! Twelve little glass houses show the Twelve Days of Christmas.",
+        "growing": "Each December, the Dallas Arboretum fills with hundreds of thousands of lights. Twelve little glass houses show the Twelve Days of Christmas!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Did you know there is a giant eyeball sculpture in downtown Dallas? It is 30 feet tall and stares at everyone walking down Main Street!",
+      "levels": {
+        "starter": "Dallas has a giant eyeball! It looks at people on the street.",
+        "early": "There is a giant eyeball sculpture in downtown Dallas! It is 30 feet tall. It stares at everyone on Main Street!",
+        "growing": "Did you know downtown Dallas has a giant eyeball sculpture? It is 30 feet tall and stares at everyone walking down Main Street!"
+      }
+    }
   ]
 }

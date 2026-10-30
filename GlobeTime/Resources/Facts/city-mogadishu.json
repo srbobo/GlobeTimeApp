@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-som",
   "facts": [
-    { "topic": "geography", "text": "Mogadishu stretches along the shore of the Indian Ocean in southern Somalia. Long white beaches run beside the city, and the warm water is a beautiful turquoise blue." },
-    { "topic": "geography", "text": "Mogadishu is very close to the equator, so it is warm all year long. Instead of winter and summer, the city has rainy seasons and dry seasons." },
-    { "topic": "geography", "text": "The Shabelle River flows behind Mogadishu, running close to the ocean for many miles without ever reaching it. Most of its water soaks into the sand and marshes instead." },
-    { "topic": "population", "text": "More than 2 million people live in Mogadishu, which makes it by far the biggest city in Somalia. Many families there have relatives living all around the world." },
-    { "topic": "history", "text": "Mogadishu is more than a thousand years old. Long ago it was a rich trading port where wooden sailing ships arrived from Arabia, Persia, India, and even faraway China." },
-    { "topic": "history", "text": "About 700 years ago, a famous traveler named Ibn Battuta visited Mogadishu and wrote that it was a huge city whose people were kind and fed every visitor well." },
-    { "topic": "history", "text": "A great fleet of Chinese treasure ships led by the explorer Zheng He sailed all the way to Mogadishu about 600 years ago, trading silk and porcelain for goods from Africa." },
-    { "topic": "landmarks", "text": "The Fakr ad-Din Mosque in Mogadishu was built in the 1200s and is one of the oldest mosques in all of East Africa. People have prayed inside it for about 800 years." },
-    { "topic": "landmarks", "text": "Hamarweyne is the old heart of Mogadishu, with narrow winding lanes and houses built of white coral stone. It is one of the oldest neighborhoods in the city." },
-    { "topic": "landmarks", "text": "Lido Beach is Mogadishu's favorite place to relax. On Fridays, families fill the sand, kids splash in the waves, and friends play soccer by the water until sunset." },
-    { "topic": "culture", "text": "Mogadishu is nicknamed the White Pearl of the Indian Ocean because so many of its old buildings are painted white and shine brightly in the tropical sun." },
-    { "topic": "culture", "text": "Somalis love poetry so much that Somalia is called a nation of poets. In Mogadishu, people memorize long poems and recite them at gatherings, often from memory." },
-    { "topic": "culture", "text": "For weddings and holidays in Mogadishu, women paint delicate swirling designs on their hands with henna, a reddish-brown dye made from plant leaves." },
-    { "topic": "language", "text": "People in Mogadishu speak Somali, a language that is written with the same letters as English. Many people also know Arabic, and some older folks speak Italian." },
-    { "topic": "religion", "text": "Almost everyone in Mogadishu is Muslim. Five times a day, the call to prayer rings out from the city's many mosques, and during the month of Ramadan, families share special meals after dark." },
-    { "topic": "food", "text": "Breakfast in Mogadishu often means canjeero, a soft, spongy pancake with little holes. It is torn into pieces and eaten with honey, butter, or a spiced stew." },
-    { "topic": "food", "text": "People in Mogadishu often eat a banana alongside their rice or pasta, taking a bite of fruit with each spoonful. Spaghetti became popular there because of Italian visitors long ago." },
-    { "topic": "food", "text": "Somali tea, called shaah, is sweet and milky and spiced with cardamom, cinnamon, and cloves. In Mogadishu, friends gather over steaming cups of it every afternoon." },
-    { "topic": "animals", "text": "Somalia has more camels than any other country on Earth. In Mogadishu, people drink camel milk, which is a little salty, and some herders bring camels to markets near the city." },
-    { "topic": "animals", "text": "Fishermen in Mogadishu paddle out early each morning and come back with tuna, lobster, and sometimes giant swordfish, which they sell at the busy fish market by the old town." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Mogadishu. Children play barefoot on the beach, using sticks or sandals for goalposts, and cheer wildly whenever someone scores." },
-    { "topic": "music", "text": "Somali songs in Mogadishu are often played on the kaban, a round-bellied stringed instrument a bit like a guitar, while singers tell stories of love, camels, and the sea." },
-    { "topic": "holidays", "text": "On the holiday of Eid, children in Mogadishu wear brand new clothes, visit relatives, and are given sweets and small gifts of money. The whole city feels like one big party." },
-    { "topic": "science", "text": "Sailors coming to Mogadishu long ago used the monsoon winds like a clock. The winds blow toward Africa for half the year and away for the other half, so ships waited for the right season." },
-    { "topic": "government", "text": "Mogadishu is the capital of Somalia. The country's president works from a hilltop compound called Villa Somalia, and the Somali flag there is sky blue with a single white star." }
+    {
+      "topic": "geography",
+      "text": "Mogadishu stretches along the shore of the Indian Ocean in southern Somalia. Long white beaches run beside the city, and the warm water is a beautiful turquoise blue.",
+      "levels": {
+        "starter": "Mogadishu is by the ocean. Its water is bright blue!",
+        "early": "Mogadishu sits on the Indian Ocean in Somalia. Long white beaches run by the city. The water is warm and blue!",
+        "growing": "Mogadishu stretches along the Indian Ocean in southern Somalia. Long white beaches run beside the city. The warm water is a beautiful turquoise blue."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Mogadishu is very close to the equator, so it is warm all year long. Instead of winter and summer, the city has rainy seasons and dry seasons.",
+      "levels": {
+        "starter": "Mogadishu is warm all year! It has rainy times and dry times.",
+        "early": "Mogadishu is very close to the equator. It is warm all year! It has rainy and dry seasons, not winter.",
+        "growing": "Mogadishu is very close to the equator, so it stays warm all year long. The city has rainy seasons and dry seasons instead of winter and summer."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Shabelle River flows behind Mogadishu, running close to the ocean for many miles without ever reaching it. Most of its water soaks into the sand and marshes instead.",
+      "levels": {
+        "starter": "A river flows by Mogadishu. It never gets to the sea!",
+        "early": "The Shabelle River flows near Mogadishu. It runs by the ocean but never reaches it! Its water soaks into the sand.",
+        "growing": "The Shabelle River flows behind Mogadishu. It runs close to the ocean for many miles but never reaches it. Most of its water soaks into the sand and marshes."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 2 million people live in Mogadishu, which makes it by far the biggest city in Somalia. Many families there have relatives living all around the world.",
+      "levels": {
+        "starter": "Lots of people live in Mogadishu. It is the biggest city in Somalia!",
+        "early": "More than 2 million people live in Mogadishu. It is by far Somalia's biggest city!",
+        "growing": "More than 2 million people live in Mogadishu, by far the biggest city in Somalia. Many families there have relatives all around the world."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Mogadishu is more than a thousand years old. Long ago it was a rich trading port where wooden sailing ships arrived from Arabia, Persia, India, and even faraway China.",
+      "levels": {
+        "starter": "Mogadishu is very old! Ships came from far away to trade.",
+        "early": "Mogadishu is more than 1,000 years old. Long ago, sailing ships came there to trade. Some came from faraway China!",
+        "growing": "Mogadishu is more than a thousand years old. Long ago, it was a rich trading port. Wooden sailing ships arrived from Arabia, Persia, India, and even faraway China."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "About 700 years ago, a famous traveler named Ibn Battuta visited Mogadishu and wrote that it was a huge city whose people were kind and fed every visitor well.",
+      "levels": {
+        "starter": "A famous traveler came to Mogadishu. He wrote that the people were kind!",
+        "early": "About 700 years ago, Ibn Battuta visited Mogadishu. He wrote that it was huge. Its kind people fed every visitor well!",
+        "growing": "About 700 years ago, a famous traveler named Ibn Battuta visited Mogadishu. He wrote that it was a huge city. Its people were kind and fed every visitor well."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "A great fleet of Chinese treasure ships led by the explorer Zheng He sailed all the way to Mogadishu about 600 years ago, trading silk and porcelain for goods from Africa.",
+      "levels": {
+        "starter": "Big ships from China came to Mogadishu! They traded silk.",
+        "early": "About 600 years ago, Chinese treasure ships sailed to Mogadishu. They traded silk for goods from Africa!",
+        "growing": "About 600 years ago, Chinese treasure ships sailed all the way to Mogadishu. The explorer Zheng He led the great fleet. They traded silk and porcelain for goods from Africa."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Fakr ad-Din Mosque in Mogadishu was built in the 1200s and is one of the oldest mosques in all of East Africa. People have prayed inside it for about 800 years.",
+      "levels": {
+        "starter": "Mogadishu has a very old mosque! People have prayed there a long time.",
+        "early": "The Fakr ad-Din Mosque is in Mogadishu. It is one of the oldest mosques in East Africa!",
+        "growing": "The Fakr ad-Din Mosque in Mogadishu dates back to the 1200s. It is one of the oldest mosques in all of East Africa. For about 800 years, people have prayed inside it."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Hamarweyne is the old heart of Mogadishu, with narrow winding lanes and houses built of white coral stone. It is one of the oldest neighborhoods in the city.",
+      "levels": {
+        "starter": "Hamarweyne is the old heart of Mogadishu! Its houses are made of white stone.",
+        "early": "Hamarweyne is the old heart of Mogadishu. It has narrow, winding lanes. Its houses are built of white coral stone!",
+        "growing": "Hamarweyne is the old heart of Mogadishu and one of its oldest neighborhoods. Its narrow, winding lanes are lined with houses of white coral stone."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Lido Beach is Mogadishu's favorite place to relax. On Fridays, families fill the sand, kids splash in the waves, and friends play soccer by the water until sunset.",
+      "levels": {
+        "starter": "Families love Lido Beach in Mogadishu! Kids splash in the waves.",
+        "early": "Lido Beach is Mogadishu's favorite place to relax. On Fridays, kids splash in the waves. Friends play soccer by the water!",
+        "growing": "Lido Beach is Mogadishu's favorite place to relax. On Fridays, families fill the sand and kids splash in the waves. Friends play soccer by the water until sunset."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Mogadishu is nicknamed the White Pearl of the Indian Ocean because so many of its old buildings are painted white and shine brightly in the tropical sun.",
+      "levels": {
+        "starter": "Mogadishu is called the White Pearl! Many old buildings there are white.",
+        "early": "Mogadishu is nicknamed the White Pearl of the Indian Ocean. So many of its old buildings are painted white!",
+        "growing": "Mogadishu's nickname is the White Pearl of the Indian Ocean. Many of its old buildings are painted white. They shine brightly in the tropical sun!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Somalis love poetry so much that Somalia is called a nation of poets. In Mogadishu, people memorize long poems and recite them at gatherings, often from memory.",
+      "levels": {
+        "starter": "Somalis love poems! In Mogadishu, people learn long poems.",
+        "early": "Somalia is called a nation of poets. In Mogadishu, people learn long poems by heart. They say them at gatherings!",
+        "growing": "Somalia is called a nation of poets because Somalis love poetry so much. In Mogadishu, people memorize long poems and recite them at gatherings."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "For weddings and holidays in Mogadishu, women paint delicate swirling designs on their hands with henna, a reddish-brown dye made from plant leaves.",
+      "levels": {
+        "starter": "Women in Mogadishu paint their hands! They use a plant dye called henna.",
+        "early": "For weddings in Mogadishu, women paint their hands with henna. Henna is a dye made from leaves!",
+        "growing": "For weddings and holidays in Mogadishu, women paint swirling designs on their hands. They use henna, a reddish-brown dye made from plant leaves."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Mogadishu speak Somali, a language that is written with the same letters as English. Many people also know Arabic, and some older folks speak Italian.",
+      "levels": {
+        "starter": "People in Mogadishu speak Somali. It uses the same letters as English!",
+        "early": "People in Mogadishu speak Somali. It is written with the same letters as English! Many people also know Arabic.",
+        "growing": "People in Mogadishu speak Somali, which uses the same letters as English. Many also know Arabic, and some older folks speak Italian."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Almost everyone in Mogadishu is Muslim. Five times a day, the call to prayer rings out from the city's many mosques, and during the month of Ramadan, families share special meals after dark.",
+      "levels": {
+        "starter": "Almost everyone in Mogadishu is Muslim. Families share meals after dark in Ramadan.",
+        "early": "Almost everyone in Mogadishu is Muslim. The call to prayer rings five times a day. In Ramadan, families share meals after dark!",
+        "growing": "Almost everyone in Mogadishu is Muslim. Five times a day, the call to prayer rings out from the city's many mosques. During Ramadan, families share special meals after dark."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Breakfast in Mogadishu often means canjeero, a soft, spongy pancake with little holes. It is torn into pieces and eaten with honey, butter, or a spiced stew.",
+      "levels": {
+        "starter": "Canjeero is a soft pancake! People in Mogadishu eat it.",
+        "early": "Breakfast in Mogadishu is often canjeero. It is a soft, spongy pancake with little holes. People eat it with honey or butter!",
+        "growing": "Breakfast in Mogadishu often means canjeero, a soft, spongy pancake with little holes. People tear it into pieces and eat it with honey, butter, or a spiced stew."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "People in Mogadishu often eat a banana alongside their rice or pasta, taking a bite of fruit with each spoonful. Spaghetti became popular there because of Italian visitors long ago.",
+      "levels": {
+        "starter": "Mogadishu folks often eat rice with bananas! Yum!",
+        "early": "In Mogadishu, people often eat banana with rice. They take a bite with each spoonful!",
+        "growing": "In Mogadishu, a banana often goes with a plate of rice or pasta. People take a bite of fruit with each spoonful. Spaghetti became popular there because of Italian visitors."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Somali tea, called shaah, is sweet and milky and spiced with cardamom, cinnamon, and cloves. In Mogadishu, friends gather over steaming cups of it every afternoon.",
+      "levels": {
+        "starter": "In Mogadishu, friends drink sweet tea! It is milky and spiced.",
+        "early": "Somali tea is called shaah. It is sweet, milky, and spiced! In Mogadishu, friends drink it every afternoon.",
+        "growing": "Shaah is Somali tea. It is sweet and milky, with cardamom, cinnamon, and cloves. In Mogadishu, friends gather over steaming cups of it every afternoon."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Somalia has more camels than any other country on Earth. In Mogadishu, people drink camel milk, which is a little salty, and some herders bring camels to markets near the city.",
+      "levels": {
+        "starter": "Somalia has the most camels! People in Mogadishu drink camel milk.",
+        "early": "Somalia has more camels than any other country! People in Mogadishu drink camel milk. It is a little salty.",
+        "growing": "Somalia has more camels than any other country on Earth. In Mogadishu, people drink camel milk, which tastes a little salty. Some herders bring camels to markets near the city."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Fishermen in Mogadishu paddle out early each morning and come back with tuna, lobster, and sometimes giant swordfish, which they sell at the busy fish market by the old town.",
+      "levels": {
+        "starter": "Fishermen in Mogadishu go out early. Sometimes they catch giant swordfish!",
+        "early": "Fishermen in Mogadishu paddle out early each morning. They catch tuna, lobster, and sometimes giant swordfish!",
+        "growing": "Each morning, fishermen in Mogadishu paddle out early. They come back with tuna, lobster, and sometimes giant swordfish. They sell them at the busy fish market by the old town."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Mogadishu. Children play barefoot on the beach, using sticks or sandals for goalposts, and cheer wildly whenever someone scores.",
+      "levels": {
+        "starter": "Soccer is the top sport in Mogadishu! Kids play on the beach.",
+        "early": "Soccer is the favorite sport in Mogadishu. Kids play barefoot on the beach. They use sandals for goalposts!",
+        "growing": "Soccer is the favorite sport in Mogadishu. Children play barefoot on the beach, using sticks or sandals for goalposts. They cheer wildly whenever someone scores!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Somali songs in Mogadishu are often played on the kaban, a round-bellied stringed instrument a bit like a guitar, while singers tell stories of love, camels, and the sea.",
+      "levels": {
+        "starter": "Mogadishu songs use the kaban. It is like a guitar!",
+        "early": "Mogadishu songs are often played on the kaban. It is like a guitar! Singers tell stories of camels and the sea.",
+        "growing": "In Mogadishu, Somali songs are often played on the kaban. This round-bellied stringed instrument is a bit like a guitar. Singers tell stories of love, camels, and the sea."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On the holiday of Eid, children in Mogadishu wear brand new clothes, visit relatives, and are given sweets and small gifts of money. The whole city feels like one big party.",
+      "levels": {
+        "starter": "On Eid, kids wear new clothes! Mogadishu feels like a big party.",
+        "early": "On Eid, kids in Mogadishu wear new clothes. They get sweets and a little money! The whole city feels like a party.",
+        "growing": "On Eid, children in Mogadishu wear brand new clothes and visit relatives. They are given sweets and small gifts of money. The whole city feels like one big party!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Sailors coming to Mogadishu long ago used the monsoon winds like a clock. The winds blow toward Africa for half the year and away for the other half, so ships waited for the right season.",
+      "levels": {
+        "starter": "Sailors used winds like a clock! They waited for the right wind.",
+        "early": "Sailors coming to Mogadishu used winds like a clock. The winds blow toward Africa half the year. Then they blow away!",
+        "growing": "Long ago, sailors coming to Mogadishu used the monsoon winds like a clock. The winds blow toward Africa for half the year, then away. Ships waited for the right season."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Mogadishu is the capital of Somalia. The country's president works from a hilltop compound called Villa Somalia, and the Somali flag there is sky blue with a single white star.",
+      "levels": {
+        "starter": "Mogadishu is the capital of Somalia! Its flag is blue with a star.",
+        "early": "Mogadishu is the capital of Somalia. The president works at Villa Somalia. The flag is sky blue with a white star!",
+        "growing": "Mogadishu is the capital of Somalia. The president works from a hilltop compound called Villa Somalia. The Somali flag flying there is sky blue with a single white star."
+      }
+    }
   ]
 }

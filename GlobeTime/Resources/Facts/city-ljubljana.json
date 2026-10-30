@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-svn",
   "facts": [
-    { "topic": "language", "text": "Ljubljana is pronounced lyoo-BLYAH-nah. People like to say the name sounds like the Slovenian word for beloved, and many who live there think it fits perfectly." },
-    { "topic": "language", "text": "People in Ljubljana speak Slovenian, a language with a rare trick: it has special word endings for exactly two of something, so you can tell two cats from three or more." },
-    { "topic": "population", "text": "Only about 300,000 people live in Ljubljana, which makes it one of the smallest capital cities in Europe. You can walk across the whole old town in a few minutes." },
-    { "topic": "fun", "text": "The symbol of Ljubljana is a dragon! Dragons appear on the city's flag, on bridges, and on manhole covers, and the local soccer team's fans call themselves the Green Dragons." },
-    { "topic": "landmarks", "text": "The Dragon Bridge has four big green dragon statues guarding its corners. Built in 1901, it was one of the first bridges in Europe made from reinforced concrete." },
-    { "topic": "history", "text": "An old legend says the hero Jason, from the Greek story of the Argonauts, sailed up the river to this spot and defeated a dragon that lived in the marsh. That is why the city loves dragons." },
-    { "topic": "geography", "text": "The Ljubljanica River curves gently through the middle of the city, with cafes, willow trees, and more than a dozen bridges lining its banks." },
-    { "topic": "science", "text": "The Ljubljanica is called the river of seven names. It disappears underground into caves and pops back up again several times, and each time it comes out, it gets a new name!" },
-    { "topic": "landmarks", "text": "Ljubljana Castle stands on a hill right above the old town. You can ride a glass funicular railway up to its walls and climb the tower to see the Alps on a clear day." },
-    { "topic": "landmarks", "text": "The Triple Bridge is three bridges standing side by side across the river. An architect named Joze Plecnik designed it, and he shaped much of the city with his bridges, markets, and parks." },
-    { "topic": "people", "text": "Joze Plecnik, Ljubljana's most famous architect, loved his city so much that he designed its market, its riverbanks, its library, and many of its bridges, all in his own special style." },
-    { "topic": "people", "text": "A statue of the poet France Preseren stands in the main square. Across the square, a small carving of the woman he loved peeks out from a window, so the two can gaze at each other forever." },
-    { "topic": "culture", "text": "The center of Ljubljana is closed to cars. People walk and bike through the old streets, and little electric carts give free rides to anyone who needs help getting around." },
-    { "topic": "culture", "text": "Ljubljana has won an award as the greenest capital in Europe. The city recycles more of its trash than almost any other in Europe and has a huge park called Tivoli right next to downtown." },
-    { "topic": "food", "text": "A favorite treat is potica, a rolled cake with swirls of walnuts, poppy seeds, or tarragon inside. It is baked for holidays and special family gatherings." },
-    { "topic": "food", "text": "Kranjska klobasa is a plump, smoky sausage that is a Slovenian specialty, often eaten with mustard, horseradish, and a slice of bread. Struklji are soft rolled dumplings with sweet or savory fillings." },
-    { "topic": "religion", "text": "Most people in Ljubljana are Roman Catholic. The cathedral has a bright green dome and huge bronze doors carved with scenes from Slovenian history." },
-    { "topic": "history", "text": "About 2,000 years ago, the ancient Romans built a town here called Emona. You can still see pieces of its stone walls in the middle of modern Ljubljana." },
-    { "topic": "science", "text": "The oldest wooden wheel ever found in the world was dug up in the marshes just south of Ljubljana. It is more than 5,000 years old and is on display in the city museum." },
-    { "topic": "animals", "text": "In the Ljubljana Marshes south of the city, herons, kingfishers, and rare birds nest among the grasses, and the city zoo on a nearby hill is home to bears, lynx, and other animals of the Slovenian forests." },
-    { "topic": "fun", "text": "About an hour's drive from Ljubljana is the Postojna Cave, home to pale, blind salamanders called olms. Long ago, people thought they were baby dragons!" },
-    { "topic": "holidays", "text": "Children in Ljubljana can get presents from three different gift-bringers in December: Saint Nicholas, Santa Claus, and Grandfather Frost, who parades through the city at the end of the year." },
-    { "topic": "music", "text": "Ljubljana's philharmonic society was founded in 1701, making it one of the oldest in the world. Famous composers like Beethoven and Brahms were once named honorary members." },
-    { "topic": "sports", "text": "Basketball star Luka Doncic grew up in Ljubljana and learned to play there as a boy. The city also loves hockey, and many families head to the nearby Alps to ski in winter." },
-    { "topic": "government", "text": "Ljubljana is the capital of Slovenia. The country's lawmakers meet in a building in the center of the city whose doorway is framed by large bronze statues." }
+    {
+      "topic": "language",
+      "text": "Ljubljana is pronounced lyoo-BLYAH-nah. People like to say the name sounds like the Slovenian word for beloved, and many who live there think it fits perfectly.",
+      "levels": {
+        "starter": "People say Ljubljana sounds like beloved! Many say it fits.",
+        "early": "Ljubljana is said lyoo-BLYAH-nah. Some say it sounds like a word for beloved! Many who live there think it fits.",
+        "growing": "You say Ljubljana like this: lyoo-BLYAH-nah. Many people say it sounds like the Slovenian word for beloved. Many who live there think it fits perfectly!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Ljubljana speak Slovenian, a language with a rare trick: it has special word endings for exactly two of something, so you can tell two cats from three or more.",
+      "levels": {
+        "starter": "People in Ljubljana speak Slovenian. Its words change for just two things!",
+        "early": "People in Ljubljana speak Slovenian. It has special word endings for just two things! So two cats sound different from three.",
+        "growing": "People in Ljubljana speak Slovenian, which has a rare trick. It has special word endings for exactly two of something. That way, you can tell two cats from three or more!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Only about 300,000 people live in Ljubljana, which makes it one of the smallest capital cities in Europe. You can walk across the whole old town in a few minutes.",
+      "levels": {
+        "starter": "Ljubljana is a small capital. You can walk the old town fast!",
+        "early": "About 300,000 people live in Ljubljana. It is one of Europe's smallest capitals! You can walk across the old town in minutes.",
+        "growing": "Ljubljana has only about 300,000 people, so it is one of Europe's smallest capital cities. The whole old town takes just a few minutes to walk across!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The symbol of Ljubljana is a dragon! Dragons appear on the city's flag, on bridges, and on manhole covers, and the local soccer team's fans call themselves the Green Dragons.",
+      "levels": {
+        "starter": "The dragon is Ljubljana's symbol! Dragons are on its flag.",
+        "early": "The symbol of Ljubljana is a dragon! Dragons are on its flag, bridges, and manhole covers.",
+        "growing": "Ljubljana's symbol is a dragon! You can find dragons on the city's flag, bridges, and manhole covers. Local soccer fans even call themselves the Green Dragons."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Dragon Bridge has four big green dragon statues guarding its corners. Built in 1901, it was one of the first bridges in Europe made from reinforced concrete.",
+      "levels": {
+        "starter": "The Dragon Bridge has four green dragons! They guard it.",
+        "early": "The Dragon Bridge has four big green dragons. They guard its corners! It was one of the first concrete bridges in Europe.",
+        "growing": "Four big green dragon statues guard the corners of the Dragon Bridge. It was built in 1901. It was one of Europe's first bridges made of reinforced concrete."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "An old legend says the hero Jason, from the Greek story of the Argonauts, sailed up the river to this spot and defeated a dragon that lived in the marsh. That is why the city loves dragons.",
+      "levels": {
+        "starter": "Ljubljana loves dragons! An old story says why. A hero beat one here.",
+        "early": "A legend says the hero Jason beat a dragon here. That is why Ljubljana loves dragons!",
+        "growing": "An old legend says the Greek hero Jason sailed up the river to this spot. He defeated a dragon that lived in the marsh. That is why Ljubljana loves dragons!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Ljubljanica River curves gently through the middle of the city, with cafes, willow trees, and more than a dozen bridges lining its banks.",
+      "levels": {
+        "starter": "A river curves through Ljubljana. It has lots of bridges!",
+        "early": "The Ljubljanica River curves through the middle of the city. More than a dozen bridges cross it!",
+        "growing": "The Ljubljanica River curves gently through the middle of Ljubljana. Cafes, willow trees, and more than a dozen bridges line its banks."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Ljubljanica is called the river of seven names. It disappears underground into caves and pops back up again several times, and each time it comes out, it gets a new name!",
+      "levels": {
+        "starter": "The Ljubljanica hides under the ground! It gets a new name each time.",
+        "early": "The Ljubljanica is the river of seven names. It goes underground and pops up. Each time, it gets a new name!",
+        "growing": "The Ljubljanica is called the river of seven names. It disappears into caves underground and pops back up several times. Each time it comes out, it gets a new name!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Ljubljana Castle stands on a hill right above the old town. You can ride a glass funicular railway up to its walls and climb the tower to see the Alps on a clear day.",
+      "levels": {
+        "starter": "Ljubljana Castle sits on a hill. A glass train goes up!",
+        "early": "Ljubljana Castle stands on a hill above the old town. You can ride a glass train up to it!",
+        "growing": "Ljubljana Castle stands on a hill above the old town. A glass funicular railway carries you up to its walls. On a clear day, you can see the Alps from its tower!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Triple Bridge is three bridges standing side by side across the river. An architect named Joze Plecnik designed it, and he shaped much of the city with his bridges, markets, and parks.",
+      "levels": {
+        "starter": "Ljubljana has three bridges side by side! It is the Triple Bridge.",
+        "early": "The Triple Bridge is three bridges side by side. Joze Plecnik designed it. He shaped much of the city!",
+        "growing": "The Triple Bridge is really three bridges standing side by side across the river. An architect named Joze Plecnik designed it. His bridges, markets, and parks shaped much of the city."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Joze Plecnik, Ljubljana's most famous architect, loved his city so much that he designed its market, its riverbanks, its library, and many of its bridges, all in his own special style.",
+      "levels": {
+        "starter": "Joze Plecnik loved Ljubljana! He designed its market and many bridges.",
+        "early": "Joze Plecnik is Ljubljana's most famous architect. He loved his city! He designed its market, library, and many bridges.",
+        "growing": "Joze Plecnik, Ljubljana's most famous architect, loved his city very much. He designed its market, riverbanks, library, and many bridges, all in his own special style."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "A statue of the poet France Preseren stands in the main square. Across the square, a small carving of the woman he loved peeks out from a window, so the two can gaze at each other forever.",
+      "levels": {
+        "starter": "A poet's statue stands in Ljubljana. He looks at the woman he loved!",
+        "early": "The poet France Preseren has a statue in Ljubljana. His love is carved in a window nearby. They gaze at each other!",
+        "growing": "A statue of the poet France Preseren stands in Ljubljana's main square. Across the square, the woman he loved is carved in a window. The two gaze at each other forever!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The center of Ljubljana is closed to cars. People walk and bike through the old streets, and little electric carts give free rides to anyone who needs help getting around.",
+      "levels": {
+        "starter": "No cars can go in Ljubljana's center! People walk and bike.",
+        "early": "Cars cannot drive in the center of Ljubljana. People walk and bike instead. Little electric carts give free rides!",
+        "growing": "Cars are not allowed in the center of Ljubljana. People walk and bike through the old streets. Little electric carts give free rides to anyone who needs help."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Ljubljana has won an award as the greenest capital in Europe. The city recycles more of its trash than almost any other in Europe and has a huge park called Tivoli right next to downtown.",
+      "levels": {
+        "starter": "Ljubljana won a prize for being green! It has a huge park.",
+        "early": "Ljubljana won an award as Europe's greenest capital! It recycles lots of trash. It has a huge park called Tivoli.",
+        "growing": "Ljubljana won an award as the greenest capital in Europe. It recycles more of its trash than almost any other city in Europe. Its huge Tivoli park sits right next to downtown."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite treat is potica, a rolled cake with swirls of walnuts, poppy seeds, or tarragon inside. It is baked for holidays and special family gatherings.",
+      "levels": {
+        "starter": "Potica is a rolled cake. It has swirls inside! Families bake it for holidays.",
+        "early": "Potica is a favorite rolled cake. It has swirls of walnuts or poppy seeds inside. It is baked for holidays!",
+        "growing": "A favorite treat is potica, a rolled cake with swirls inside. The swirls can be walnuts, poppy seeds, or tarragon. It is baked for holidays and special family gatherings."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Kranjska klobasa is a plump, smoky sausage that is a Slovenian specialty, often eaten with mustard, horseradish, and a slice of bread. Struklji are soft rolled dumplings with sweet or savory fillings.",
+      "levels": {
+        "starter": "Kranjska klobasa is a smoky sausage. It is a Slovenian treat!",
+        "early": "Kranjska klobasa is a plump, smoky sausage. People often eat it with mustard and bread. Struklji are soft dumplings!",
+        "growing": "Kranjska klobasa is a plump, smoky sausage that is a Slovenian specialty. It is often eaten with mustard, horseradish, and bread. Struklji are soft dumplings with sweet or savory fillings."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Ljubljana are Roman Catholic. The cathedral has a bright green dome and huge bronze doors carved with scenes from Slovenian history.",
+      "levels": {
+        "starter": "Most people in Ljubljana are Catholic. The church has a green dome!",
+        "early": "Most people in Ljubljana are Roman Catholic. The cathedral has a bright green dome! Its doors are huge and made of bronze.",
+        "growing": "Most people in Ljubljana are Roman Catholic. The city's cathedral has a bright green dome. Its huge bronze doors are carved with scenes from Slovenian history."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "About 2,000 years ago, the ancient Romans built a town here called Emona. You can still see pieces of its stone walls in the middle of modern Ljubljana.",
+      "levels": {
+        "starter": "Romans built a town where Ljubljana is! You can still see its walls.",
+        "early": "About 2,000 years ago, Romans built a town here. It was called Emona. You can still see its stone walls in Ljubljana!",
+        "growing": "About 2,000 years ago, the ancient Romans built a town here called Emona. Pieces of its stone walls can still be seen in the middle of modern Ljubljana."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The oldest wooden wheel ever found in the world was dug up in the marshes just south of Ljubljana. It is more than 5,000 years old and is on display in the city museum.",
+      "levels": {
+        "starter": "People found a wooden wheel near Ljubljana. No older wooden wheel was ever found!",
+        "early": "The oldest wooden wheel ever found came from near Ljubljana. It is more than 5,000 years old!",
+        "growing": "In the marshes just south of Ljubljana, people dug up a very old wooden wheel. It is the oldest one ever found in the world. It is over 5,000 years old!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In the Ljubljana Marshes south of the city, herons, kingfishers, and rare birds nest among the grasses, and the city zoo on a nearby hill is home to bears, lynx, and other animals of the Slovenian forests.",
+      "levels": {
+        "starter": "Birds nest in the marshes near Ljubljana! The zoo has bears.",
+        "early": "Herons and rare birds nest in the Ljubljana Marshes. The city zoo has bears and lynx!",
+        "growing": "Herons, kingfishers, and rare birds nest among the grasses of the Ljubljana Marshes. The city zoo on a nearby hill has bears, lynx, and other Slovenian forest animals."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "About an hour's drive from Ljubljana is the Postojna Cave, home to pale, blind salamanders called olms. Long ago, people thought they were baby dragons!",
+      "levels": {
+        "starter": "A cave near Ljubljana has olms. People once thought they were baby dragons!",
+        "early": "The Postojna Cave is about an hour from Ljubljana. Pale, blind olms live there. Long ago, people thought they were baby dragons!",
+        "growing": "About an hour's drive from Ljubljana is the Postojna Cave. It is home to pale, blind salamanders called olms. Long ago, people thought they were baby dragons!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Children in Ljubljana can get presents from three different gift-bringers in December: Saint Nicholas, Santa Claus, and Grandfather Frost, who parades through the city at the end of the year.",
+      "levels": {
+        "starter": "Ljubljana has three gift-bringers in December! Kids can get gifts from all three.",
+        "early": "Kids in Ljubljana can get gifts from three gift-bringers! They are Saint Nicholas, Santa Claus, and Grandfather Frost.",
+        "growing": "In December, children in Ljubljana can get presents from three gift-bringers. They are Saint Nicholas, Santa Claus, and Grandfather Frost. Grandfather Frost parades through the city at year's end!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Ljubljana's philharmonic society was founded in 1701, making it one of the oldest in the world. Famous composers like Beethoven and Brahms were once named honorary members.",
+      "levels": {
+        "starter": "Ljubljana has a very old music group! Beethoven was named a member.",
+        "early": "Ljubljana's music society began in 1701. It is one of the oldest in the world! Beethoven and Brahms were named honorary members.",
+        "growing": "Ljubljana's philharmonic society was founded in 1701. It is one of the oldest in the world! Famous composers like Beethoven and Brahms were once named honorary members."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Basketball star Luka Doncic grew up in Ljubljana and learned to play there as a boy. The city also loves hockey, and many families head to the nearby Alps to ski in winter.",
+      "levels": {
+        "starter": "Luka Doncic grew up in Ljubljana! He is a basketball star.",
+        "early": "Basketball star Luka Doncic grew up in Ljubljana. The city also loves hockey. Many families ski in the Alps!",
+        "growing": "Basketball star Luka Doncic grew up in Ljubljana. He learned to play there as a boy. The city also loves hockey, and many families ski in the nearby Alps in winter."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Ljubljana is the capital of Slovenia. The country's lawmakers meet in a building in the center of the city whose doorway is framed by large bronze statues.",
+      "levels": {
+        "starter": "Ljubljana is the capital of Slovenia! Big statues stand by a door.",
+        "early": "Ljubljana is the capital of Slovenia. Lawmakers meet in the center of the city. Big bronze statues frame the door!",
+        "growing": "Ljubljana is the capital of Slovenia. The country's lawmakers meet in a building in the city center. Its doorway is framed by large bronze statues."
+      }
+    }
   ]
 }

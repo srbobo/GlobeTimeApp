@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-mys",
   "facts": [
-    { "topic": "geography", "text": "Kuala Lumpur, the capital of Malaysia, sits where two rivers, the Klang and the Gombak, flow together. Its name means muddy meeting of rivers in the Malay language." },
-    { "topic": "geography", "text": "Kuala Lumpur is close to the equator, so it is hot and steamy every day of the year. Big thunderstorms rumble over the city most afternoons, then the sun comes right back out." },
-    { "topic": "geography", "text": "Even in the middle of downtown Kuala Lumpur there is a patch of real rainforest. Bukit Nanas is a forest reserve older than the city, with monkeys swinging between trees right beside the skyscrapers." },
-    { "topic": "population", "text": "About 2 million people live inside Kuala Lumpur, and about 8 million live in the city and the towns around it, an area called the Klang Valley." },
-    { "topic": "history", "text": "Kuala Lumpur began in 1857 as a muddy camp for tin miners. Within a few decades it grew into a bustling town and became the capital of the whole region." },
-    { "topic": "history", "text": "On August 31, 1957, a huge crowd in a Kuala Lumpur stadium watched Malaysia's first prime minister, Tunku Abdul Rahman, shout the word Merdeka, which means freedom, seven times. The country had become independent." },
-    { "topic": "landmarks", "text": "The Petronas Twin Towers in Kuala Lumpur are the tallest twin towers in the world, each about 1,480 feet (450 meters) high with 88 floors. A bridge connects them 41 floors up in the sky." },
-    { "topic": "landmarks", "text": "Merdeka 118 in Kuala Lumpur is one of the tallest buildings on Earth, rising more than 2,200 feet (670 meters). Its spire pokes above the clouds on misty mornings." },
-    { "topic": "landmarks", "text": "Batu Caves, on the edge of Kuala Lumpur, is a giant limestone cave reached by 272 rainbow-colored steps. A golden statue of the Hindu god Murugan, 140 feet tall, stands at the bottom." },
-    { "topic": "culture", "text": "Kuala Lumpur is a city of three big cultures living side by side: Malay, Chinese, and Indian. Mosques, Chinese temples, and Hindu temples often stand within a short walk of each other." },
-    { "topic": "culture", "text": "In Kuala Lumpur, open-air food stalls called mamak stalls stay open all night long. Friends gather there at any hour to eat, sip tea, and watch soccer on big screens." },
-    { "topic": "food", "text": "Nasi lemak is Malaysia's national dish and Kuala Lumpur's favorite breakfast: coconut rice with crispy anchovies, peanuts, cucumber, egg, and spicy sambal sauce, wrapped in a banana leaf." },
-    { "topic": "food", "text": "Teh tarik, which means pulled tea, is made by pouring hot milky tea back and forth between two cups from high in the air until it is frothy. Kuala Lumpur tea makers put on a real show." },
-    { "topic": "food", "text": "Durian, a spiky fruit with a very strong smell, is called the king of fruits in Kuala Lumpur. People either love it or run from it, and it is not allowed on the city's trains!" },
-    { "topic": "language", "text": "Malay is the national language in Kuala Lumpur, but most people also speak English, and many speak Chinese languages or Tamil too. Terima kasih means thank you." },
-    { "topic": "religion", "text": "Islam is the main religion in Kuala Lumpur. The National Mosque has a roof shaped like a folded 16-pointed star, like an open umbrella, and room for 15,000 people to pray." },
-    { "topic": "religion", "text": "Batu Caves is one of the most important Hindu shrines outside India. Downtown, the Sri Mahamariamman Temple, with its tower covered in colorful carved figures, is Kuala Lumpur's oldest Hindu temple." },
-    { "topic": "animals", "text": "The Kuala Lumpur Bird Park is one of the largest walk-in aviaries in the world. About 3,000 birds, including hornbills and peacocks, fly freely under a giant net covering 20 acres." },
-    { "topic": "animals", "text": "Cheeky long-tailed macaque monkeys live on the steps of Batu Caves. They are famous for snatching snacks, water bottles, and even sunglasses from surprised visitors." },
-    { "topic": "sports", "text": "Badminton is the most loved sport in Kuala Lumpur, played in nearly every neighborhood. The city's Bukit Jalil Stadium is one of the biggest stadiums in the world, with seats for about 87,000." },
-    { "topic": "music", "text": "The Petronas Twin Towers hold a surprise: a grand concert hall at their base where Malaysia's orchestra plays. In the streets, Chinese lion dances with booming drums and clashing cymbals mark the Lunar New Year." },
-    { "topic": "science", "text": "Kuala Lumpur has a tunnel that does two jobs. On normal days, cars drive through the SMART Tunnel, but when heavy storms hit, it closes to traffic and fills with floodwater to keep the city from flooding." },
-    { "topic": "holidays", "text": "Thaipusam at Batu Caves brings more than a million people to Kuala Lumpur each year. Hindu pilgrims climb the 272 steps carrying decorated frames and pots of milk as offerings." },
-    { "topic": "government", "text": "Malaysia's king lives in a golden-domed palace in Kuala Lumpur, and the job rotates! Every five years, a different one of the country's nine royal sultans takes a turn as king." },
-    { "topic": "fun", "text": "People in Kuala Lumpur sprinkle the little word lah onto the ends of sentences to sound friendly, as in okay lah or no problem lah." }
+    {
+      "topic": "geography",
+      "text": "Kuala Lumpur, the capital of Malaysia, sits where two rivers, the Klang and the Gombak, flow together. Its name means muddy meeting of rivers in the Malay language.",
+      "levels": {
+        "starter": "Kuala Lumpur sits where two rivers meet! Its name means muddy meeting of rivers.",
+        "early": "Kuala Lumpur is the capital of Malaysia. Its name means muddy meeting of rivers!",
+        "growing": "Kuala Lumpur, the capital of Malaysia, sits where the Klang and Gombak rivers flow together. In Malay, its name means muddy meeting of rivers."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Kuala Lumpur is close to the equator, so it is hot and steamy every day of the year. Big thunderstorms rumble over the city most afternoons, then the sun comes right back out.",
+      "levels": {
+        "starter": "Kuala Lumpur is hot every day. Big storms come and go!",
+        "early": "Kuala Lumpur is hot and steamy every day. Big storms rumble most afternoons! Then the sun comes out.",
+        "growing": "Kuala Lumpur is close to the equator, so it is hot and steamy all year. Big thunderstorms rumble over the city most afternoons. Then the sun comes right back out!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Even in the middle of downtown Kuala Lumpur there is a patch of real rainforest. Bukit Nanas is a forest reserve older than the city, with monkeys swinging between trees right beside the skyscrapers.",
+      "levels": {
+        "starter": "A real forest sits in Kuala Lumpur! Monkeys swing by tall buildings.",
+        "early": "Downtown Kuala Lumpur has a patch of real rainforest! Monkeys swing near the skyscrapers.",
+        "growing": "Even in downtown Kuala Lumpur there is a patch of real rainforest. Bukit Nanas is a forest reserve older than the city. Monkeys swing between trees right beside the skyscrapers!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 2 million people live inside Kuala Lumpur, and about 8 million live in the city and the towns around it, an area called the Klang Valley.",
+      "levels": {
+        "starter": "Lots of people live in Kuala Lumpur. Even more live close by!",
+        "early": "About 2 million people live in Kuala Lumpur. About 8 million live in and around it!",
+        "growing": "About 2 million people live inside Kuala Lumpur. About 8 million live in the city and nearby towns. This area is called the Klang Valley."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Kuala Lumpur began in 1857 as a muddy camp for tin miners. Within a few decades it grew into a bustling town and became the capital of the whole region.",
+      "levels": {
+        "starter": "Kuala Lumpur began as a muddy camp. Tin miners lived there!",
+        "early": "Kuala Lumpur began as a muddy camp for tin miners. In a few decades, it became a busy town!",
+        "growing": "Kuala Lumpur began in 1857 as a muddy camp for tin miners. Within a few decades, it grew into a bustling town. It became the capital of the whole region."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "On August 31, 1957, a huge crowd in a Kuala Lumpur stadium watched Malaysia's first prime minister, Tunku Abdul Rahman, shout the word Merdeka, which means freedom, seven times. The country had become independent.",
+      "levels": {
+        "starter": "A leader shouted Merdeka in Kuala Lumpur! It means freedom.",
+        "early": "In 1957, a huge crowd watched Malaysia's first prime minister. In Kuala Lumpur, he shouted Merdeka seven times! It means freedom.",
+        "growing": "On August 31, 1957, a crowd gathered in a Kuala Lumpur stadium. Malaysia's first prime minister, Tunku Abdul Rahman, shouted Merdeka seven times. It means freedom, and the country was independent!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Petronas Twin Towers in Kuala Lumpur are the tallest twin towers in the world, each about 1,480 feet (450 meters) high with 88 floors. A bridge connects them 41 floors up in the sky.",
+      "levels": {
+        "starter": "The Petronas Twin Towers are so tall! A bridge joins them up high.",
+        "early": "The Petronas Twin Towers are the world's tallest twin towers! They are in Kuala Lumpur. A bridge joins them high up.",
+        "growing": "The Petronas Twin Towers in Kuala Lumpur are the tallest twin towers in the world. Each one is about 1,480 feet high with 88 floors. A bridge connects them 41 floors up!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Merdeka 118 in Kuala Lumpur is one of the tallest buildings on Earth, rising more than 2,200 feet (670 meters). Its spire pokes above the clouds on misty mornings.",
+      "levels": {
+        "starter": "Kuala Lumpur has a super tall tower! Its tip can poke above clouds.",
+        "early": "Kuala Lumpur's Merdeka 118 is one of Earth's tallest buildings! On misty mornings, its tip pokes above the clouds.",
+        "growing": "Merdeka 118 in Kuala Lumpur is one of the tallest buildings on Earth. It rises more than 2,200 feet! Its spire pokes above the clouds on misty mornings."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Batu Caves, on the edge of Kuala Lumpur, is a giant limestone cave reached by 272 rainbow-colored steps. A golden statue of the Hindu god Murugan, 140 feet tall, stands at the bottom.",
+      "levels": {
+        "starter": "Batu Caves is a giant cave! You climb lots of rainbow steps.",
+        "early": "Batu Caves is a giant cave near Kuala Lumpur. You climb 272 rainbow steps to reach it!",
+        "growing": "Batu Caves is a limestone cave on the edge of Kuala Lumpur. You reach it by 272 rainbow-colored steps. A 140-foot golden statue of the Hindu god Murugan stands at the bottom."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Kuala Lumpur is a city of three big cultures living side by side: Malay, Chinese, and Indian. Mosques, Chinese temples, and Hindu temples often stand within a short walk of each other.",
+      "levels": {
+        "starter": "Kuala Lumpur has three big cultures. They live side by side!",
+        "early": "Kuala Lumpur has three big cultures: Malay, Chinese, and Indian. Their temples and mosques stand close together!",
+        "growing": "Kuala Lumpur is a city of three big cultures: Malay, Chinese, and Indian. Mosques, Chinese temples, and Hindu temples often stand a short walk apart."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Kuala Lumpur, open-air food stalls called mamak stalls stay open all night long. Friends gather there at any hour to eat, sip tea, and watch soccer on big screens.",
+      "levels": {
+        "starter": "Kuala Lumpur has all-night food stalls! Friends eat and watch soccer.",
+        "early": "In Kuala Lumpur, mamak stalls serve food all night long. Friends eat, sip tea, and watch soccer!",
+        "growing": "In Kuala Lumpur, open-air food stalls called mamak stalls stay open all night. Friends gather at any hour to eat, sip tea, and watch soccer on big screens."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Nasi lemak is Malaysia's national dish and Kuala Lumpur's favorite breakfast: coconut rice with crispy anchovies, peanuts, cucumber, egg, and spicy sambal sauce, wrapped in a banana leaf.",
+      "levels": {
+        "starter": "Nasi lemak is rice with coconut. It comes in a leaf!",
+        "early": "Nasi lemak is a favorite breakfast in Kuala Lumpur. It is coconut rice wrapped in a banana leaf!",
+        "growing": "Nasi lemak is Malaysia's national dish and Kuala Lumpur's favorite breakfast. It is coconut rice with crispy anchovies, peanuts, egg, and spicy sambal sauce. It comes wrapped in a banana leaf!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Teh tarik, which means pulled tea, is made by pouring hot milky tea back and forth between two cups from high in the air until it is frothy. Kuala Lumpur tea makers put on a real show.",
+      "levels": {
+        "starter": "Teh tarik means pulled tea! Tea is poured from up high.",
+        "early": "Teh tarik means pulled tea. They pour it back and forth from high up! It gets frothy.",
+        "growing": "Teh tarik means pulled tea. Hot milky tea is poured back and forth from high up until frothy. Kuala Lumpur tea makers put on a real show!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Durian, a spiky fruit with a very strong smell, is called the king of fruits in Kuala Lumpur. People either love it or run from it, and it is not allowed on the city's trains!",
+      "levels": {
+        "starter": "Durian is a spiky, smelly fruit. It cannot go on city trains!",
+        "early": "Durian is a spiky fruit with a very strong smell. It is not allowed on Kuala Lumpur's trains!",
+        "growing": "Durian is a spiky fruit with a very strong smell. In Kuala Lumpur, it is called the king of fruits! Some love it, some run from it, and city trains ban it."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Malay is the national language in Kuala Lumpur, but most people also speak English, and many speak Chinese languages or Tamil too. Terima kasih means thank you.",
+      "levels": {
+        "starter": "In Kuala Lumpur, people speak Malay. Most speak English too!",
+        "early": "Malay is the national language in Kuala Lumpur. Most people speak English too! Terima kasih means thank you.",
+        "growing": "Malay is the national language in Kuala Lumpur, but most people also speak English. Many speak Chinese languages or Tamil too. Terima kasih means thank you!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Islam is the main religion in Kuala Lumpur. The National Mosque has a roof shaped like a folded 16-pointed star, like an open umbrella, and room for 15,000 people to pray.",
+      "levels": {
+        "starter": "The National Mosque has a star roof! Lots of people pray there.",
+        "early": "Islam is the main religion in Kuala Lumpur. The National Mosque has room for 15,000 people to pray!",
+        "growing": "Islam is the main religion in Kuala Lumpur. The National Mosque's roof looks like a folded 16-pointed star, like an open umbrella. It has room for 15,000 people to pray."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Batu Caves is one of the most important Hindu shrines outside India. Downtown, the Sri Mahamariamman Temple, with its tower covered in colorful carved figures, is Kuala Lumpur's oldest Hindu temple.",
+      "levels": {
+        "starter": "Kuala Lumpur has an old Hindu temple. Its tower is full of bright figures!",
+        "early": "Batu Caves is a very important Hindu shrine. Downtown, Kuala Lumpur's oldest Hindu temple has a colorful tower!",
+        "growing": "Batu Caves is one of the most important Hindu shrines outside India. Downtown, the Sri Mahamariamman Temple is Kuala Lumpur's oldest Hindu temple. Its tower is covered in colorful carved figures!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Kuala Lumpur Bird Park is one of the largest walk-in aviaries in the world. About 3,000 birds, including hornbills and peacocks, fly freely under a giant net covering 20 acres.",
+      "levels": {
+        "starter": "Kuala Lumpur has a huge bird park! Birds fly under a big net.",
+        "early": "The Kuala Lumpur Bird Park has about 3,000 birds. They fly free under a giant net!",
+        "growing": "The Kuala Lumpur Bird Park is one of the largest walk-in aviaries in the world. About 3,000 birds, like hornbills and peacocks, fly freely under a giant net."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Cheeky long-tailed macaque monkeys live on the steps of Batu Caves. They are famous for snatching snacks, water bottles, and even sunglasses from surprised visitors.",
+      "levels": {
+        "starter": "Monkeys live on the Batu Caves steps. They grab snacks!",
+        "early": "Cheeky monkeys live on the steps of Batu Caves. They snatch snacks and even sunglasses!",
+        "growing": "Cheeky long-tailed macaque monkeys live on the steps of Batu Caves. They are famous for snatching snacks, water bottles, and even sunglasses from visitors!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Badminton is the most loved sport in Kuala Lumpur, played in nearly every neighborhood. The city's Bukit Jalil Stadium is one of the biggest stadiums in the world, with seats for about 87,000.",
+      "levels": {
+        "starter": "People in Kuala Lumpur love badminton! A huge stadium is there too.",
+        "early": "Badminton is the most loved sport in Kuala Lumpur. It is played in nearly every neighborhood!",
+        "growing": "Badminton is Kuala Lumpur's most loved sport, played in nearly every neighborhood. Bukit Jalil Stadium is one of the biggest stadiums in the world. It has about 87,000 seats!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The Petronas Twin Towers hold a surprise: a grand concert hall at their base where Malaysia's orchestra plays. In the streets, Chinese lion dances with booming drums and clashing cymbals mark the Lunar New Year.",
+      "levels": {
+        "starter": "An orchestra plays at the Twin Towers! Lion dances mark Lunar New Year.",
+        "early": "The Twin Towers have a concert hall at their base! On Lunar New Year, lion dances fill the streets.",
+        "growing": "The Petronas Twin Towers hold a surprise: a grand concert hall where Malaysia's orchestra plays. In the streets, Chinese lion dances with booming drums mark the Lunar New Year."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Kuala Lumpur has a tunnel that does two jobs. On normal days, cars drive through the SMART Tunnel, but when heavy storms hit, it closes to traffic and fills with floodwater to keep the city from flooding.",
+      "levels": {
+        "starter": "This tunnel has two jobs! Cars drive in it. In storms, water fills it!",
+        "early": "Kuala Lumpur has a tunnel with two jobs. Cars drive in it most days. In big storms, it fills with floodwater!",
+        "growing": "Kuala Lumpur's SMART Tunnel does two jobs. On normal days, cars drive through it, but in heavy storms it fills with floodwater. That keeps the city from flooding!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Thaipusam at Batu Caves brings more than a million people to Kuala Lumpur each year. Hindu pilgrims climb the 272 steps carrying decorated frames and pots of milk as offerings.",
+      "levels": {
+        "starter": "Thaipusam brings huge crowds to Batu Caves! People climb the steps with milk.",
+        "early": "Thaipusam brings over a million people to Kuala Lumpur! Hindu pilgrims climb the steps of Batu Caves.",
+        "growing": "Each year, Thaipusam at Batu Caves brings more than a million people to Kuala Lumpur. Hindu pilgrims climb the 272 steps carrying decorated frames and pots of milk as offerings."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Malaysia's king lives in a golden-domed palace in Kuala Lumpur, and the job rotates! Every five years, a different one of the country's nine royal sultans takes a turn as king.",
+      "levels": {
+        "starter": "Malaysia's king lives in Kuala Lumpur! A new one comes every five years.",
+        "early": "Malaysia's king lives in a golden-domed palace in Kuala Lumpur. Every five years, a new sultan becomes king!",
+        "growing": "Malaysia's king lives in a golden-domed palace in Kuala Lumpur, and the job rotates! Every five years, a different royal sultan takes a turn as king. There are nine sultans in all."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "People in Kuala Lumpur sprinkle the little word lah onto the ends of sentences to sound friendly, as in okay lah or no problem lah.",
+      "levels": {
+        "starter": "In Kuala Lumpur, people say lah! It sounds friendly.",
+        "early": "In Kuala Lumpur, people end sentences with lah. It sounds friendly, like okay lah!",
+        "growing": "People in Kuala Lumpur sprinkle the little word lah onto the ends of sentences. It makes them sound friendly, as in okay lah or no problem lah!"
+      }
+    }
   ]
 }

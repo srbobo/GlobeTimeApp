@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-ak",
   "facts": [
-    { "topic": "geography", "text": "Juneau is the capital of Alaska, tucked between tall mountains and the sea in the far southeast part of the state, a skinny strip of land called the Panhandle." },
-    { "topic": "geography", "text": "No road connects Juneau to the rest of the world! To get there, you have to come by boat or by airplane, even if you live in another part of Alaska." },
-    { "topic": "geography", "text": "Juneau is the only state capital in the United States that touches another country. Its eastern edge runs right along the border with Canada." },
-    { "topic": "geography", "text": "Juneau sits inside the Tongass National Forest, the biggest national forest in the United States. It is a cool, misty rainforest full of giant spruce and hemlock trees." },
-    { "topic": "landmarks", "text": "Mendenhall Glacier is a river of ice about 13 miles long that ends just a short drive from downtown Juneau. The ice glows a beautiful shade of blue." },
-    { "topic": "landmarks", "text": "Nugget Falls tumbles down a cliff right beside Mendenhall Glacier. The waterfall is taller than a 30-story building, and you can walk right up to its misty bottom." },
-    { "topic": "landmarks", "text": "Alaska's State Capitol in Juneau looks different from most capitols. It has no dome at all, and it was first built as an office building for the government." },
-    { "topic": "population", "text": "About 32,000 people live in Juneau. That makes it one of the smallest state capitals in the country, and the city of Anchorage is much bigger." },
-    { "topic": "history", "text": "Gold was found in a creek near Juneau in 1880 by two prospectors, Joe Juneau and Richard Harris, with help from a Tlingit leader named Kowee. The new town was named after Joe." },
-    { "topic": "history", "text": "For many years, one of the biggest gold mines in the world ran on the mountainside right above Juneau, with tunnels drilled deep into the rock." },
-    { "topic": "culture", "text": "The Tlingit people have lived around Juneau for thousands of years. Their carved totem poles, button blankets, and clan houses are an important part of city life." },
-    { "topic": "culture", "text": "Every other summer, Juneau hosts a huge gathering called Celebration, where thousands of Tlingit, Haida, and Tsimshian dancers fill the streets with drumming and song." },
-    { "topic": "language", "text": "English is spoken in Juneau, and the Tlingit language is spoken and taught here too. The Tlingit name for the Juneau area means the base of the flounder river." },
-    { "topic": "religion", "text": "Saint Nicholas Russian Orthodox Church in downtown Juneau is a small eight-sided wooden church built in the 1890s. It is one of the oldest churches in southeast Alaska." },
-    { "topic": "religion", "text": "The Shrine of Saint Therese sits on a tiny island north of Juneau, reached by a stone path. People come to the quiet stone chapel to think, pray, and watch for whales." },
-    { "topic": "food", "text": "Salmon is the star food in Juneau. Five kinds of wild salmon swim up the creeks here, and people grill it, smoke it, and even make it into jerky." },
-    { "topic": "food", "text": "Giant Alaskan king crab legs are a famous treat along the Juneau waterfront. One crab leg can be longer than your whole arm!" },
-    { "topic": "animals", "text": "Humpback whales spend their summers in the waters around Juneau, slapping their tails and leaping out of the sea. Boats take visitors out to watch them." },
-    { "topic": "animals", "text": "Black bears sometimes wander right into Juneau neighborhoods, and in late summer you can watch them catch salmon in the creek near Mendenhall Glacier." },
-    { "topic": "science", "text": "Glacier ice looks blue because it is squeezed so tightly that it soaks up red light and bounces back only blue. You can see this for yourself at Mendenhall Glacier." },
-    { "topic": "sports", "text": "Juneau has its own ski area called Eaglecrest on Douglas Island, just across the water from downtown. Kids can ski there and look down at the ocean." },
-    { "topic": "government", "text": "The leaders of Alaska meet in Juneau every winter to make the state's laws. Many of them fly in from far away, since no road reaches the city." },
-    { "topic": "holidays", "text": "Juneau celebrates the Fourth of July with fireworks that begin at midnight, just as July third turns into July fourth, lighting up the sky over the water." },
-    { "topic": "music", "text": "Every April, musicians from all over come to the Alaska Folk Festival in Juneau, a whole week of free concerts with fiddles, banjos, and guitars." },
-    { "topic": "people", "text": "Elizabeth Peratrovich, a Tlingit woman, gave a famous speech in Juneau in 1945 that helped Alaska pass a law saying all people must be treated fairly. Alaska honors her every February." }
+    {
+      "topic": "geography",
+      "text": "Juneau is the capital of Alaska, tucked between tall mountains and the sea in the far southeast part of the state, a skinny strip of land called the Panhandle.",
+      "levels": {
+        "starter": "Juneau is the capital of Alaska. It sits by mountains and the sea!",
+        "early": "Juneau is the capital of Alaska. It is tucked between tall mountains and the sea!",
+        "growing": "Juneau is the capital of Alaska. It is tucked between tall mountains and the sea. This far southeast part of Alaska is a skinny strip called the Panhandle."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "No road connects Juneau to the rest of the world! To get there, you have to come by boat or by airplane, even if you live in another part of Alaska.",
+      "levels": {
+        "starter": "No road goes to Juneau! People come by boat or plane.",
+        "early": "No road connects Juneau to the rest of the world! You have to come by boat or airplane.",
+        "growing": "No road connects Juneau to the rest of the world! You must come by boat or airplane, even from another part of Alaska."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Juneau is the only state capital in the United States that touches another country. Its eastern edge runs right along the border with Canada.",
+      "levels": {
+        "starter": "Juneau touches Canada! No other state capital does that.",
+        "early": "Juneau is the only state capital that touches another country. Its east edge runs along Canada!",
+        "growing": "No other state capital in the United States touches another country, but Juneau does! Its eastern edge runs right along the Canadian border."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Juneau sits inside the Tongass National Forest, the biggest national forest in the United States. It is a cool, misty rainforest full of giant spruce and hemlock trees.",
+      "levels": {
+        "starter": "Juneau sits in a huge forest. It is a misty rainforest!",
+        "early": "Juneau sits inside the Tongass National Forest. It is the biggest national forest in the country! It is a cool, misty rainforest.",
+        "growing": "Juneau sits inside the Tongass, the biggest national forest in the United States. It is a cool, misty rainforest full of giant spruce and hemlock trees."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Mendenhall Glacier is a river of ice about 13 miles long that ends just a short drive from downtown Juneau. The ice glows a beautiful shade of blue.",
+      "levels": {
+        "starter": "Mendenhall Glacier is a river of ice! The ice glows blue.",
+        "early": "Mendenhall Glacier is a long river of ice near Juneau. Its ice glows a beautiful blue!",
+        "growing": "Mendenhall Glacier is a river of ice about 13 miles long. It ends just a short drive from downtown Juneau. The ice glows a beautiful shade of blue!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Nugget Falls tumbles down a cliff right beside Mendenhall Glacier. The waterfall is taller than a 30-story building, and you can walk right up to its misty bottom.",
+      "levels": {
+        "starter": "Nugget Falls is a very tall waterfall! You can walk right up to it.",
+        "early": "Nugget Falls tumbles down a cliff beside Mendenhall Glacier. It is taller than a 30-story building! You can walk up to it.",
+        "growing": "Nugget Falls tumbles down a cliff right beside Mendenhall Glacier. The waterfall is taller than a 30-story building. You can walk right up to its misty bottom!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Alaska's State Capitol in Juneau looks different from most capitols. It has no dome at all, and it was first built as an office building for the government.",
+      "levels": {
+        "starter": "The Capitol in Juneau has no dome! It was built as an office.",
+        "early": "Alaska's State Capitol in Juneau has no dome at all! It was first built as an office building.",
+        "growing": "Alaska's State Capitol in Juneau looks different from most capitols. It has no dome at all. It was first built as an office building for the government."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 32,000 people live in Juneau. That makes it one of the smallest state capitals in the country, and the city of Anchorage is much bigger.",
+      "levels": {
+        "starter": "Juneau is a small capital! Anchorage is much bigger.",
+        "early": "About 32,000 people live in Juneau. It is one of the smallest state capitals! Anchorage is much bigger.",
+        "growing": "About 32,000 people live in Juneau. That makes it one of the smallest state capitals in the country. The city of Anchorage is much bigger!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Gold was found in a creek near Juneau in 1880 by two prospectors, Joe Juneau and Richard Harris, with help from a Tlingit leader named Kowee. The new town was named after Joe.",
+      "levels": {
+        "starter": "Gold was found near Juneau! The town is named for Joe Juneau.",
+        "early": "Joe Juneau and Richard Harris found gold in a creek. A Tlingit leader named Kowee helped them. The town got Joe's name!",
+        "growing": "In 1880, two prospectors named Joe Juneau and Richard Harris found gold in a creek. A Tlingit leader named Kowee helped them. The new town was named after Joe!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "For many years, one of the biggest gold mines in the world ran on the mountainside right above Juneau, with tunnels drilled deep into the rock.",
+      "levels": {
+        "starter": "A big gold mine was by Juneau. It had deep tunnels!",
+        "early": "For many years, a huge gold mine ran above Juneau. Its tunnels went deep into the rock!",
+        "growing": "For many years, one of the world's biggest gold mines ran above Juneau. It sat on the mountainside, with tunnels drilled deep into the rock!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Tlingit people have lived around Juneau for thousands of years. Their carved totem poles, button blankets, and clan houses are an important part of city life.",
+      "levels": {
+        "starter": "Tlingit people carve totem poles. They have lived near Juneau for ages!",
+        "early": "Tlingit people have lived near Juneau for thousands of years. Their carved totem poles are part of city life!",
+        "growing": "For thousands of years, the Tlingit people have lived around Juneau. Their totem poles, button blankets, and clan houses are an important part of city life!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every other summer, Juneau hosts a huge gathering called Celebration, where thousands of Tlingit, Haida, and Tsimshian dancers fill the streets with drumming and song.",
+      "levels": {
+        "starter": "Juneau has a big party called Celebration! Dancers fill the streets.",
+        "early": "Every other summer, Juneau hosts a huge gathering called Celebration. Thousands of dancers fill the streets!",
+        "growing": "Every other summer, Juneau hosts a huge gathering called Celebration. Thousands of Tlingit, Haida, and Tsimshian dancers fill the streets with drumming and song!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is spoken in Juneau, and the Tlingit language is spoken and taught here too. The Tlingit name for the Juneau area means the base of the flounder river.",
+      "levels": {
+        "starter": "People in Juneau speak English. Some speak Tlingit too!",
+        "early": "In Juneau, people speak English and Tlingit. Its Tlingit name means the base of the flounder river!",
+        "growing": "English is spoken in Juneau, and the Tlingit language is spoken and taught here too. The Tlingit name for the area means the base of the flounder river."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Saint Nicholas Russian Orthodox Church in downtown Juneau is a small eight-sided wooden church built in the 1890s. It is one of the oldest churches in southeast Alaska.",
+      "levels": {
+        "starter": "This little wood church has eight sides! It is in Juneau.",
+        "early": "Saint Nicholas Church in Juneau is small, wooden, and eight-sided. It was built in the 1890s!",
+        "growing": "Saint Nicholas Russian Orthodox Church in downtown Juneau is a small, eight-sided wooden church. It was built in the 1890s. It is one of the oldest churches in southeast Alaska."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "The Shrine of Saint Therese sits on a tiny island north of Juneau, reached by a stone path. People come to the quiet stone chapel to think, pray, and watch for whales.",
+      "levels": {
+        "starter": "A tiny island has a quiet chapel. People pray and watch for whales there!",
+        "early": "A stone path leads to a tiny island near Juneau. People go there to pray and watch for whales!",
+        "growing": "The Shrine of Saint Therese sits on a tiny island north of Juneau. A stone path leads there. People come to its quiet chapel to think, pray, and watch for whales."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Salmon is the star food in Juneau. Five kinds of wild salmon swim up the creeks here, and people grill it, smoke it, and even make it into jerky.",
+      "levels": {
+        "starter": "Salmon is the star food in Juneau! People even make it into jerky.",
+        "early": "Salmon is the star food in Juneau. Five kinds of wild salmon swim up the creeks! People even make salmon jerky.",
+        "growing": "Salmon is the star food in Juneau. Five kinds of wild salmon swim up the creeks here. People grill it, smoke it, and even make it into jerky!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Giant Alaskan king crab legs are a famous treat along the Juneau waterfront. One crab leg can be longer than your whole arm!",
+      "levels": {
+        "starter": "King crab legs are a Juneau treat. Some legs are longer than your arm!",
+        "early": "Giant king crab legs are a famous Juneau treat. One leg can be longer than your arm!",
+        "growing": "Giant Alaskan king crab legs are a famous treat along the Juneau waterfront. Just one crab leg can be longer than your whole arm!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Humpback whales spend their summers in the waters around Juneau, slapping their tails and leaping out of the sea. Boats take visitors out to watch them.",
+      "levels": {
+        "starter": "Whales swim near Juneau in summer. They slap their tails!",
+        "early": "Humpback whales spend summers near Juneau. They slap their tails and leap out of the sea!",
+        "growing": "Humpback whales spend their summers in the waters around Juneau. They slap their tails and leap out of the sea. Boats take visitors out to watch them!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Black bears sometimes wander right into Juneau neighborhoods, and in late summer you can watch them catch salmon in the creek near Mendenhall Glacier.",
+      "levels": {
+        "starter": "Sometimes black bears wander into Juneau! They catch fish in a creek.",
+        "early": "Black bears sometimes wander into Juneau neighborhoods! In late summer, they catch salmon in a creek.",
+        "growing": "Black bears sometimes wander right into Juneau neighborhoods. In late summer, you can watch them catch salmon in the creek near Mendenhall Glacier!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Glacier ice looks blue because it is squeezed so tightly that it soaks up red light and bounces back only blue. You can see this for yourself at Mendenhall Glacier.",
+      "levels": {
+        "starter": "Glacier ice looks blue! It is packed very tight.",
+        "early": "Glacier ice is squeezed very tight, so it looks blue! You can see it at Mendenhall Glacier.",
+        "growing": "Glacier ice is squeezed so tightly that it soaks up red light. It bounces back only blue, so the ice looks blue! You can see this at Mendenhall Glacier."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Juneau has its own ski area called Eaglecrest on Douglas Island, just across the water from downtown. Kids can ski there and look down at the ocean.",
+      "levels": {
+        "starter": "Juneau has a ski hill! Kids can see the ocean from it.",
+        "early": "Juneau has its own ski area called Eaglecrest. Kids can ski there and look down at the ocean!",
+        "growing": "Juneau has its own ski area called Eaglecrest. It is on Douglas Island, just across the water from downtown. Kids can ski there and look down at the ocean!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The leaders of Alaska meet in Juneau every winter to make the state's laws. Many of them fly in from far away, since no road reaches the city.",
+      "levels": {
+        "starter": "Alaska's leaders meet in Juneau each winter. They make the laws!",
+        "early": "Alaska's leaders meet in Juneau every winter to make laws. Many fly in, since no road reaches the city!",
+        "growing": "Every winter, Alaska's leaders meet in Juneau to make the state's laws. Since no road reaches the city, many of them fly in from far away!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Juneau celebrates the Fourth of July with fireworks that begin at midnight, just as July third turns into July fourth, lighting up the sky over the water.",
+      "levels": {
+        "starter": "Fireworks start at midnight in Juneau! They are for the Fourth of July.",
+        "early": "Juneau's Fourth of July fireworks begin at midnight! They light up the sky over the water.",
+        "growing": "Juneau celebrates the Fourth of July with fireworks that begin at midnight. They start just as July third turns into July fourth. They light up the sky over the water!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Every April, musicians from all over come to the Alaska Folk Festival in Juneau, a whole week of free concerts with fiddles, banjos, and guitars.",
+      "levels": {
+        "starter": "Every April, Juneau has a music festival! The shows are free.",
+        "early": "Every April, Juneau holds the Alaska Folk Festival. It is a week of free concerts! Fiddles, banjos, and guitars play.",
+        "growing": "Every April, musicians from all over come to the Alaska Folk Festival in Juneau. It is a whole week of free concerts with fiddles, banjos, and guitars!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Elizabeth Peratrovich, a Tlingit woman, gave a famous speech in Juneau in 1945 that helped Alaska pass a law saying all people must be treated fairly. Alaska honors her every February.",
+      "levels": {
+        "starter": "Elizabeth Peratrovich gave a famous speech. It helped make a fair law!",
+        "early": "Elizabeth Peratrovich was a Tlingit woman. Her speech in Juneau helped pass a fairness law! Alaska honors her every February.",
+        "growing": "Elizabeth Peratrovich, a Tlingit woman, gave a famous speech in Juneau in 1945. It helped Alaska pass a law saying all people must be treated fairly. Alaska honors her every February."
+      }
+    }
   ]
 }

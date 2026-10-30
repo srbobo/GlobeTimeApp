@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-bih",
   "facts": [
-    { "topic": "geography", "text": "Sarajevo is the capital of Bosnia and Herzegovina, and it lies in a long, narrow valley along the Miljacka River with green mountains rising on every side." },
-    { "topic": "geography", "text": "Mountains named Trebevic, Jahorina, Bjelasnica and Igman surround Sarajevo, and in winter they are covered in deep snow perfect for skiing." },
-    { "topic": "geography", "text": "At the edge of Sarajevo, the Bosna River bubbles up out of the ground at a spring called Vrelo Bosne, where families ride horse-drawn carriages through a shady park." },
-    { "topic": "landmarks", "text": "In the middle of Sarajevo's old bazaar stands the Sebilj, a wooden fountain shaped like a little pavilion, where pigeons gather in huge flocks." },
-    { "topic": "landmarks", "text": "Sarajevo's old City Hall is a striped orange and yellow building with Moorish arches, and it is one of the most beautiful buildings in the Balkans." },
-    { "topic": "landmarks", "text": "The clock tower next to Sarajevo's biggest mosque shows a special lunar time, where the day ends at sunset, so a clockmaker must reset it as the seasons change." },
-    { "topic": "culture", "text": "Sarajevo is called the Jerusalem of Europe because a mosque, a Catholic church, an Orthodox church and a synagogue all stand within a few minutes' walk of each other." },
-    { "topic": "culture", "text": "On one street in Sarajevo, a line painted on the ground marks where east meets west, with Turkish-style shops on one side and Austrian-style buildings on the other." },
-    { "topic": "culture", "text": "In Sarajevo's coppersmith street, craftsmen hammer shiny copper into coffee pots, trays and plates, and the tapping sound rings through the old bazaar all day." },
-    { "topic": "food", "text": "The favorite food in Sarajevo is cevapi, little grilled sausages tucked into a soft, puffy flatbread with chopped onions and a thick cream called kajmak." },
-    { "topic": "food", "text": "Bosnian coffee in Sarajevo is served in a small copper pot with a tiny cup, a sugar cube and a sweet jelly candy, and people sip it slowly while they chat." },
-    { "topic": "food", "text": "A beloved dessert in Sarajevo is tufahija, a whole apple cooked in sugar water, stuffed with walnuts and topped with a swirl of whipped cream." },
-    { "topic": "population", "text": "About 300,000 people live in Sarajevo, and it is the largest city in Bosnia and Herzegovina." },
-    { "topic": "language", "text": "People in Sarajevo speak Bosnian, which is so close to Serbian and Croatian that neighbors from all three countries understand each other easily." },
-    { "topic": "language", "text": "Many words in Sarajevo come from Turkish, and people often greet each other with merhaba, a friendly hello that traveled from Turkey hundreds of years ago." },
-    { "topic": "religion", "text": "Most people in Sarajevo are Muslim, and there are also many Orthodox Christians, Catholics and Jews, so the call to prayer and church bells can be heard in the same hour." },
-    { "topic": "religion", "text": "The Gazi Husrev-beg Mosque in Sarajevo was built in the 1500s, and it has a tall minaret, a peaceful courtyard and a fountain where people wash before praying." },
-    { "topic": "history", "text": "Sarajevo was founded by the Ottoman Turks in the 1400s, and its old bazaar, with its covered market and stone inns for traders, dates back to that time." },
-    { "topic": "history", "text": "In 1885, Sarajevo became one of the first cities in Europe to have an electric streetcar, which was tested there before being used in the big city of Vienna." },
-    { "topic": "sports", "text": "Sarajevo hosted the Winter Olympics in 1984, with a cheerful wolf named Vucko as its mascot, and the old bobsled track still snakes down Mount Trebevic." },
-    { "topic": "sports", "text": "Skiing is a favorite sport in Sarajevo, and the slopes of Jahorina and Bjelasnica, where Olympic races were held, are less than an hour from downtown." },
-    { "topic": "music", "text": "Sarajevo is famous for sevdalinka, slow and dreamy love songs played on the accordion, which are sung late into the night in the city's cafes." },
-    { "topic": "fun", "text": "Sarajevo has a house called the Spite House, moved brick by brick across the river because its stubborn owner refused to let anyone tear it down." },
-    { "topic": "animals", "text": "Brown bears, wolves and shy lynx roam the thick forests in the mountains around Sarajevo, while flocks of pigeons rule the fountain in the old bazaar below." },
-    { "topic": "holidays", "text": "In Sarajevo, neighbors celebrate many holidays together, from the Muslim festival of Eid to Catholic Christmas in December and Orthodox Christmas in January." }
+    {
+      "topic": "geography",
+      "text": "Sarajevo is the capital of Bosnia and Herzegovina, and it lies in a long, narrow valley along the Miljacka River with green mountains rising on every side.",
+      "levels": {
+        "starter": "Sarajevo is in a long valley. Green mountains are all around!",
+        "early": "Sarajevo is the capital of Bosnia and Herzegovina. It lies in a valley with mountains all around!",
+        "growing": "Sarajevo is the capital of Bosnia and Herzegovina. It lies in a long, narrow valley along the Miljacka River. Green mountains rise on every side!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Mountains named Trebevic, Jahorina, Bjelasnica and Igman surround Sarajevo, and in winter they are covered in deep snow perfect for skiing.",
+      "levels": {
+        "starter": "Sarajevo's mountains get deep snow in winter. It is great for skiing!",
+        "early": "Four mountains surround Sarajevo, like Trebevic and Igman. In winter, deep snow covers them. It is great for skiing!",
+        "growing": "Sarajevo is surrounded by mountains named Trebevic, Jahorina, Bjelasnica, and Igman. Each winter, deep snow covers them, perfect for skiing!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "At the edge of Sarajevo, the Bosna River bubbles up out of the ground at a spring called Vrelo Bosne, where families ride horse-drawn carriages through a shady park.",
+      "levels": {
+        "starter": "A river bubbles up near Sarajevo! It comes right out of the ground.",
+        "early": "The Bosna River bubbles up from the ground near Sarajevo! Families ride horse carriages in a shady park there.",
+        "growing": "At the edge of Sarajevo, the Bosna River bubbles up out of the ground. The spring is called Vrelo Bosne. Families ride horse-drawn carriages through its shady park!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the middle of Sarajevo's old bazaar stands the Sebilj, a wooden fountain shaped like a little pavilion, where pigeons gather in huge flocks.",
+      "levels": {
+        "starter": "Sarajevo has a wooden fountain. Lots of pigeons come to it!",
+        "early": "The Sebilj is a wooden fountain in Sarajevo's old bazaar. Huge flocks of pigeons gather there!",
+        "growing": "In the middle of Sarajevo's old bazaar stands the Sebilj. This wooden fountain is shaped like a little pavilion. Huge flocks of pigeons gather around it!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Sarajevo's old City Hall is a striped orange and yellow building with Moorish arches, and it is one of the most beautiful buildings in the Balkans.",
+      "levels": {
+        "starter": "Sarajevo's City Hall has stripes! They are orange and yellow.",
+        "early": "Sarajevo's old City Hall has orange and yellow stripes. It is one of the Balkans' most beautiful buildings!",
+        "growing": "Sarajevo's old City Hall has orange and yellow stripes and Moorish arches. It is one of the most beautiful buildings in the Balkans!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The clock tower next to Sarajevo's biggest mosque shows a special lunar time, where the day ends at sunset, so a clockmaker must reset it as the seasons change.",
+      "levels": {
+        "starter": "A clock in Sarajevo is very special! Its day ends at sunset.",
+        "early": "A clock tower in Sarajevo shows lunar time. On this clock, the day ends at sunset!",
+        "growing": "The clock tower next to Sarajevo's biggest mosque shows a lunar time. On this clock, the day ends at sunset. So a clockmaker must reset it as the seasons change!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Sarajevo is called the Jerusalem of Europe because a mosque, a Catholic church, an Orthodox church and a synagogue all stand within a few minutes' walk of each other.",
+      "levels": {
+        "starter": "Sarajevo is called the Jerusalem of Europe! Places to pray are close together.",
+        "early": "Sarajevo is called the Jerusalem of Europe. A mosque, churches, and a synagogue stand close together!",
+        "growing": "Sarajevo is called the Jerusalem of Europe. A mosque, a Catholic church, an Orthodox church, and a synagogue all stand close by. You can walk between them in a few minutes!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "On one street in Sarajevo, a line painted on the ground marks where east meets west, with Turkish-style shops on one side and Austrian-style buildings on the other.",
+      "levels": {
+        "starter": "A Sarajevo street has a painted line. East meets west there!",
+        "early": "One street in Sarajevo has a painted line. It marks where east meets west! The buildings on each side look different.",
+        "growing": "A line painted on one Sarajevo street marks where east meets west. Turkish-style shops stand on one side, and Austrian-style buildings on the other!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Sarajevo's coppersmith street, craftsmen hammer shiny copper into coffee pots, trays and plates, and the tapping sound rings through the old bazaar all day.",
+      "levels": {
+        "starter": "In Sarajevo, people hammer copper into pots! You can hear the tapping all day!",
+        "early": "Craftsmen in Sarajevo hammer copper into pots and trays. The tapping sound rings through the old bazaar!",
+        "growing": "In Sarajevo's coppersmith street, craftsmen hammer shiny copper into coffee pots, trays, and plates. All day, the tapping sound rings through the old bazaar!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The favorite food in Sarajevo is cevapi, little grilled sausages tucked into a soft, puffy flatbread with chopped onions and a thick cream called kajmak.",
+      "levels": {
+        "starter": "Sarajevo loves cevapi! They are little grilled sausages.",
+        "early": "The favorite food in Sarajevo is cevapi. Little grilled sausages go in soft, puffy bread!",
+        "growing": "The favorite food in Sarajevo is cevapi, little grilled sausages. They are tucked into puffy flatbread with chopped onions and a thick cream called kajmak!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Bosnian coffee in Sarajevo is served in a small copper pot with a tiny cup, a sugar cube and a sweet jelly candy, and people sip it slowly while they chat.",
+      "levels": {
+        "starter": "Sarajevo coffee comes in a copper pot! People sip it slowly and chat.",
+        "early": "Bosnian coffee in Sarajevo comes in a small copper pot. It is served with a tiny cup and candy!",
+        "growing": "In Sarajevo, Bosnian coffee comes in a small copper pot with a tiny cup. A sugar cube and a sweet jelly candy come too. People sip it slowly while they chat!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A beloved dessert in Sarajevo is tufahija, a whole apple cooked in sugar water, stuffed with walnuts and topped with a swirl of whipped cream.",
+      "levels": {
+        "starter": "Tufahija is a sweet apple treat! It has cream on top.",
+        "early": "Tufahija is a beloved dessert in Sarajevo. It is a whole apple cooked in sugar water!",
+        "growing": "A beloved dessert in Sarajevo is tufahija, a whole apple cooked in sugar water. It is stuffed with walnuts and topped with a swirl of whipped cream!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 300,000 people live in Sarajevo, and it is the largest city in Bosnia and Herzegovina.",
+      "levels": {
+        "starter": "Sarajevo is Bosnia and Herzegovina's biggest city! Lots of people live there.",
+        "early": "About 300,000 people live in Sarajevo. It is the largest city in Bosnia and Herzegovina!",
+        "growing": "Sarajevo is the largest city in Bosnia and Herzegovina. About 300,000 people live there!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Sarajevo speak Bosnian, which is so close to Serbian and Croatian that neighbors from all three countries understand each other easily.",
+      "levels": {
+        "starter": "People in Sarajevo speak Bosnian. Neighbors near Bosnia understand it too!",
+        "early": "People in Sarajevo speak Bosnian. It is very close to Serbian and Croatian. Neighbors understand each other easily!",
+        "growing": "People in Sarajevo speak Bosnian, which is very close to Serbian and Croatian. Neighbors from all three countries understand each other easily!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Many words in Sarajevo come from Turkish, and people often greet each other with merhaba, a friendly hello that traveled from Turkey hundreds of years ago.",
+      "levels": {
+        "starter": "Many words in Sarajevo come from Turkish! People say merhaba for hi.",
+        "early": "Many words in Sarajevo come from Turkish. People often say merhaba, a friendly hello!",
+        "growing": "Many words used in Sarajevo come from Turkish. People often greet each other with merhaba, a friendly hello. It traveled from Turkey hundreds of years ago!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Sarajevo are Muslim, and there are also many Orthodox Christians, Catholics and Jews, so the call to prayer and church bells can be heard in the same hour.",
+      "levels": {
+        "starter": "Most people in Sarajevo are Muslim. You can hear church bells too!",
+        "early": "Most people in Sarajevo are Muslim. Many others are Christian or Jewish. You can hear the call to prayer and church bells!",
+        "growing": "Most people in Sarajevo are Muslim, and many others are Orthodox Christians, Catholics, or Jews. You may hear the call to prayer and church bells in the same hour!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "The Gazi Husrev-beg Mosque in Sarajevo was built in the 1500s, and it has a tall minaret, a peaceful courtyard and a fountain where people wash before praying.",
+      "levels": {
+        "starter": "Sarajevo has a mosque from long ago! It has a tall tower.",
+        "early": "Sarajevo's Gazi Husrev-beg Mosque was built in the 1500s. It has a tall minaret and a fountain!",
+        "growing": "The Gazi Husrev-beg Mosque in Sarajevo was built in the 1500s. It has a tall minaret and a peaceful courtyard. People wash at its fountain before praying."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Sarajevo was founded by the Ottoman Turks in the 1400s, and its old bazaar, with its covered market and stone inns for traders, dates back to that time.",
+      "levels": {
+        "starter": "Sarajevo was started long ago! Its old market is from then.",
+        "early": "The Ottoman Turks founded Sarajevo in the 1400s. Its old bazaar dates back to that time!",
+        "growing": "Sarajevo was founded by the Ottoman Turks in the 1400s. Its old bazaar dates back to that time. It has a covered market and stone inns for traders!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Sarajevo was one of the first cities in Europe to have electric streetcars, and they were tested there before being used in the big city of Vienna.",
+      "levels": {
+        "starter": "Sarajevo had an electric tram long ago! Vienna got it later.",
+        "early": "Sarajevo got electric streetcars long ago. It was one of Europe's first! They were tested there before Vienna.",
+        "growing": "Sarajevo was one of the first cities in Europe to have electric streetcars. They were tested there before being used in the big city of Vienna!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Sarajevo hosted the Winter Olympics in 1984, with a cheerful wolf named Vucko as its mascot, and the old bobsled track still snakes down Mount Trebevic.",
+      "levels": {
+        "starter": "Sarajevo had the Winter Olympics! A happy wolf was the mascot.",
+        "early": "Sarajevo hosted the Winter Olympics in 1984. The mascot was a cheerful wolf named Vucko!",
+        "growing": "Sarajevo hosted the 1984 Winter Olympics, with a cheerful wolf named Vucko as its mascot. The old bobsled track still snakes down Mount Trebevic!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Skiing is a favorite sport in Sarajevo, and the slopes of Jahorina and Bjelasnica, where Olympic races were held, are less than an hour from downtown.",
+      "levels": {
+        "starter": "People in Sarajevo love to ski! The slopes are close by.",
+        "early": "Skiing is a favorite sport in Sarajevo. Olympic slopes are less than an hour away!",
+        "growing": "Skiing is a favorite sport in Sarajevo. Olympic races were held on the slopes of Jahorina and Bjelasnica. They are less than an hour from downtown!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Sarajevo is famous for sevdalinka, slow and dreamy love songs played on the accordion, which are sung late into the night in the city's cafes.",
+      "levels": {
+        "starter": "Sarajevo has slow, dreamy love songs! People sing them late at night.",
+        "early": "Sarajevo is famous for sevdalinka. These are slow, dreamy love songs played on the accordion!",
+        "growing": "Sarajevo is famous for sevdalinka, slow and dreamy love songs played on the accordion. In the city's cafes, they are sung late into the night!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Sarajevo has a house called the Spite House, moved brick by brick across the river because its stubborn owner refused to let anyone tear it down.",
+      "levels": {
+        "starter": "Sarajevo has a Spite House! It was moved brick by brick.",
+        "early": "Sarajevo's Spite House was moved brick by brick! Its owner would not let it be torn down.",
+        "growing": "Sarajevo has a house called the Spite House. It was moved brick by brick across the river. Its stubborn owner refused to let anyone tear it down!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Brown bears, wolves and shy lynx roam the thick forests in the mountains around Sarajevo, while flocks of pigeons rule the fountain in the old bazaar below.",
+      "levels": {
+        "starter": "Bears live in the woods near Sarajevo! Pigeons rule the old fountain.",
+        "early": "Bears, wolves, and shy lynx roam the forests near Sarajevo. Pigeons rule the old fountain!",
+        "growing": "Brown bears, wolves, and shy lynx roam the thick mountain forests around Sarajevo. Down below, flocks of pigeons rule the fountain in the old bazaar!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "In Sarajevo, neighbors celebrate many holidays together, from the Muslim festival of Eid to Catholic Christmas in December and Orthodox Christmas in January.",
+      "levels": {
+        "starter": "In Sarajevo, people share lots of holidays! They share Eid and Christmas.",
+        "early": "In Sarajevo, neighbors share many holidays. They have Eid and two kinds of Christmas!",
+        "growing": "In Sarajevo, neighbors celebrate many holidays together. They share the Muslim festival of Eid. They also share Catholic Christmas in December and Orthodox Christmas in January!"
+      }
+    }
   ]
 }

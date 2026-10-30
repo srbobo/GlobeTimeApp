@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-nc",
   "facts": [
-    { "topic": "geography", "text": "Raleigh is the capital of North Carolina and sits near the middle of the state, with mountains far to the west and ocean beaches a couple of hours to the east." },
-    { "topic": "geography", "text": "Raleigh is nicknamed the City of Oaks because so many big oak trees shade its streets and neighborhoods." },
-    { "topic": "geography", "text": "The Neuse River flows along the eastern side of Raleigh, and a big lake called Falls Lake just north of town supplies the city's drinking water." },
-    { "topic": "geography", "text": "Raleigh, Durham, and Chapel Hill form a triangle on the map, so people call the whole area the Research Triangle." },
-    { "topic": "population", "text": "About 470,000 people live in Raleigh, making it the second biggest city in North Carolina after Charlotte." },
-    { "topic": "landmarks", "text": "The North Carolina State Capitol in Raleigh is built from granite, and inside stands a statue of George Washington dressed up like an ancient Roman general." },
-    { "topic": "landmarks", "text": "The Museum of Natural Sciences in Raleigh has a real dinosaur skeleton nicknamed the Terror of the South and a giant glowing globe three stories tall." },
-    { "topic": "landmarks", "text": "The North Carolina Museum of Art in Raleigh is free to visit and has a huge park outside full of sculptures and walking trails." },
-    { "topic": "landmarks", "text": "Marbles Kids Museum in downtown Raleigh is a whole museum made for children, where you can climb, build, and pretend to run a grocery store." },
-    { "topic": "landmarks", "text": "Pullen Park in Raleigh is one of the oldest amusement parks in the country, and kids still ride its hand-carved carousel from more than a hundred years ago." },
-    { "topic": "culture", "text": "Every October, Raleigh hosts the North Carolina State Fair, with prize-winning giant pumpkins, farm animals, rides, and all kinds of fried treats." },
-    { "topic": "culture", "text": "Each summer a field at Dorothea Dix Park in Raleigh bursts with thousands of tall sunflowers, and families come to take pictures among them." },
-    { "topic": "food", "text": "Barbecue is a big deal in Raleigh, where slow-cooked pork is chopped up and splashed with a tangy vinegar sauce, then served with hush puppies." },
-    { "topic": "food", "text": "The State Farmers Market in Raleigh is piled with North Carolina sweet potatoes, since the state grows more sweet potatoes than any other." },
-    { "topic": "language", "text": "People in Raleigh speak English with a friendly Southern touch, and you will hear folks say y'all when they mean all of you." },
-    { "topic": "religion", "text": "Raleigh has many Christian churches, including a historic stone church right across from the Capitol, as well as synagogues, mosques, and Hindu temples." },
-    { "topic": "history", "text": "Raleigh is one of the few American cities planned from the very start to be a capital, and it was laid out in a neat grid more than 200 years ago." },
-    { "topic": "history", "text": "The city is named for Sir Walter Raleigh, an English explorer who sent settlers to the North Carolina coast but never visited the place himself." },
-    { "topic": "people", "text": "Andrew Johnson, who became the seventeenth president of the United States, was born in a tiny house in Raleigh that you can still visit." },
-    { "topic": "animals", "text": "Bald eagles nest around Falls Lake just outside Raleigh, and white-tailed deer wander the trails of the big forest park on the city's edge." },
-    { "topic": "sports", "text": "Raleigh has a professional hockey team called the Hurricanes, and college fans cheer loudly for the North Carolina State Wolfpack." },
-    { "topic": "music", "text": "The North Carolina Symphony is based in Raleigh and plays special concerts just for schoolchildren every year." },
-    { "topic": "science", "text": "Thousands of scientists work near Raleigh in the Research Triangle, inventing new medicines, computer chips, and better ways to grow food." },
-    { "topic": "government", "text": "North Carolina's lawmakers meet in Raleigh, and the governor lives downtown in a fancy red brick mansion with towers and porches." },
-    { "topic": "fun", "text": "On New Year's Eve, Raleigh does not drop a ball at midnight. It lowers a giant copper acorn weighing more than 1,000 pounds, in honor of the City of Oaks." }
+    {
+      "topic": "geography",
+      "text": "Raleigh is the capital of North Carolina and sits near the middle of the state, with mountains far to the west and ocean beaches a couple of hours to the east.",
+      "levels": {
+        "starter": "Raleigh is the capital of North Carolina. It is near the middle!",
+        "early": "Raleigh is the capital of North Carolina. Mountains are far to the west. Beaches are to the east!",
+        "growing": "Raleigh is the capital of North Carolina and sits near the middle of the state. Mountains are far to the west, and ocean beaches are a couple of hours east."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Raleigh is nicknamed the City of Oaks because so many big oak trees shade its streets and neighborhoods.",
+      "levels": {
+        "starter": "Raleigh is the City of Oaks! Big oak trees shade its streets.",
+        "early": "Raleigh is nicknamed the City of Oaks. So many big oak trees shade its streets!",
+        "growing": "Raleigh is nicknamed the City of Oaks. That is because so many big oak trees shade its streets and neighborhoods."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Neuse River flows along the eastern side of Raleigh, and a big lake called Falls Lake just north of town supplies the city's drinking water.",
+      "levels": {
+        "starter": "A river flows by Raleigh. A lake gives the city water!",
+        "early": "The Neuse River flows along Raleigh's east side. Falls Lake gives the city its drinking water!",
+        "growing": "The Neuse River flows along the eastern side of Raleigh. Falls Lake, a big lake just north of town, supplies the city's drinking water."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Raleigh, Durham, and Chapel Hill form a triangle on the map, so people call the whole area the Research Triangle.",
+      "levels": {
+        "starter": "Three cities make a triangle! Raleigh is one of them.",
+        "early": "Raleigh, Durham, and Chapel Hill form a triangle! People call the area the Research Triangle.",
+        "growing": "On the map, Raleigh, Durham, and Chapel Hill form a triangle. So people call the whole area the Research Triangle!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 470,000 people live in Raleigh, making it the second biggest city in North Carolina after Charlotte.",
+      "levels": {
+        "starter": "Lots of people live in Raleigh. Only Charlotte is bigger!",
+        "early": "About 470,000 people live in Raleigh. Only Charlotte is bigger in North Carolina!",
+        "growing": "About 470,000 people live in Raleigh. It is the second biggest city in North Carolina, after Charlotte."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The North Carolina State Capitol in Raleigh is built from granite, and inside stands a statue of George Washington dressed up like an ancient Roman general.",
+      "levels": {
+        "starter": "The capitol is made of stone. A Washington statue wears Roman clothes!",
+        "early": "The State Capitol in Raleigh is made of granite. Inside, George Washington's statue is dressed like a Roman general!",
+        "growing": "The North Carolina State Capitol in Raleigh is built from granite. Inside stands a statue of George Washington dressed up like an ancient Roman general!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Museum of Natural Sciences in Raleigh has a real dinosaur skeleton nicknamed the Terror of the South and a giant glowing globe three stories tall.",
+      "levels": {
+        "starter": "A museum here has real dinosaur bones! It has a giant glowing globe.",
+        "early": "Raleigh's science museum has a real dinosaur skeleton. Its nickname is the Terror of the South! A giant globe glows there too.",
+        "growing": "The Museum of Natural Sciences in Raleigh has a real dinosaur skeleton. It is nicknamed the Terror of the South! There is also a glowing globe three stories tall."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The North Carolina Museum of Art in Raleigh is free to visit and has a huge park outside full of sculptures and walking trails.",
+      "levels": {
+        "starter": "The art museum in Raleigh is free! Its big park has trails.",
+        "early": "The North Carolina Museum of Art in Raleigh is free! Outside, a huge park has sculptures and trails.",
+        "growing": "The North Carolina Museum of Art in Raleigh is free to visit. Outside, it has a huge park full of sculptures and walking trails."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Marbles Kids Museum in downtown Raleigh is a whole museum made for children, where you can climb, build, and pretend to run a grocery store.",
+      "levels": {
+        "starter": "Marbles is a museum just for kids! You can climb and build.",
+        "early": "Marbles Kids Museum is made just for children. You can climb and build. You can even pretend to run a grocery store!",
+        "growing": "Marbles Kids Museum in downtown Raleigh is a whole museum made for children. You can climb, build, and pretend to run a grocery store!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Pullen Park in Raleigh is one of the oldest amusement parks in the country, and kids still ride its hand-carved carousel from more than a hundred years ago.",
+      "levels": {
+        "starter": "Pullen Park is very old! Kids ride its old carousel.",
+        "early": "Pullen Park is one of America's oldest fun parks. Kids still ride its carousel from over 100 years ago!",
+        "growing": "Pullen Park in Raleigh is one of the oldest amusement parks in the country. Kids still ride its hand-carved carousel from more than a hundred years ago!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every October, Raleigh hosts the North Carolina State Fair, with prize-winning giant pumpkins, farm animals, rides, and all kinds of fried treats.",
+      "levels": {
+        "starter": "Raleigh has a big fair in fall! See giant pumpkins and farm animals.",
+        "early": "Every October, Raleigh hosts the North Carolina State Fair. There are giant pumpkins, farm animals, rides, and fried treats!",
+        "growing": "Every October, Raleigh hosts the North Carolina State Fair. There are prize-winning giant pumpkins, farm animals, rides, and all kinds of fried treats!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Each summer a field at Dorothea Dix Park in Raleigh bursts with thousands of tall sunflowers, and families come to take pictures among them.",
+      "levels": {
+        "starter": "Tall sunflowers fill a park each summer! Families take photos there.",
+        "early": "Each summer, thousands of sunflowers bloom in Dorothea Dix Park. Families come to take pictures!",
+        "growing": "Each summer, a field at Dorothea Dix Park bursts with thousands of tall sunflowers. Families come to take pictures among them!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Barbecue is a big deal in Raleigh, where slow-cooked pork is chopped up and splashed with a tangy vinegar sauce, then served with hush puppies.",
+      "levels": {
+        "starter": "Raleigh loves barbecue! The pork gets a tangy sauce.",
+        "early": "Barbecue is a big deal in Raleigh. Slow-cooked pork gets a tangy vinegar sauce. It comes with hush puppies!",
+        "growing": "Barbecue is a big deal in Raleigh. Slow-cooked pork is chopped up and splashed with a tangy vinegar sauce. Then it is served with hush puppies!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The State Farmers Market in Raleigh is piled with North Carolina sweet potatoes, since the state grows more sweet potatoes than any other.",
+      "levels": {
+        "starter": "North Carolina grows the most sweet potatoes! You can buy them in Raleigh.",
+        "early": "North Carolina grows more sweet potatoes than any other state. Raleigh's farmers market is piled with them!",
+        "growing": "The State Farmers Market in Raleigh is piled with North Carolina sweet potatoes. That is because the state grows more sweet potatoes than any other!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Raleigh speak English with a friendly Southern touch, and you will hear folks say y'all when they mean all of you.",
+      "levels": {
+        "starter": "People in Raleigh say y'all. It means all of you!",
+        "early": "People in Raleigh speak English with a friendly Southern touch. Folks say y'all when they mean all of you!",
+        "growing": "In Raleigh, people speak English with a friendly Southern touch. When folks mean all of you, they say y'all!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Raleigh has many Christian churches, including a historic stone church right across from the Capitol, as well as synagogues, mosques, and Hindu temples.",
+      "levels": {
+        "starter": "Raleigh has many churches. One old stone church faces the Capitol!",
+        "early": "Raleigh has many churches, synagogues, mosques, and Hindu temples. One old stone church sits across from the Capitol!",
+        "growing": "Raleigh has many Christian churches, including a historic stone church right across from the Capitol. It also has synagogues, mosques, and Hindu temples."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Raleigh is one of the few American cities planned from the very start to be a capital, and it was laid out in a neat grid more than 200 years ago.",
+      "levels": {
+        "starter": "Raleigh was planned to be a capital! Its streets make a neat grid.",
+        "early": "Raleigh was planned from the start to be a capital. It was laid out in a neat grid long ago!",
+        "growing": "Few American cities were planned from the start to be a capital. Raleigh was one of them! It was laid out in a neat grid more than 200 years ago."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The city is named for Sir Walter Raleigh, an English explorer who sent settlers to the North Carolina coast but never visited the place himself.",
+      "levels": {
+        "starter": "Raleigh is named for an explorer. He never came here!",
+        "early": "Raleigh is named for Sir Walter Raleigh, an English explorer. He sent settlers to North Carolina. But he never went there himself!",
+        "growing": "The city is named for Sir Walter Raleigh, an English explorer. He sent settlers to the North Carolina coast but never visited the place himself!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Andrew Johnson, who became the seventeenth president of the United States, was born in a tiny house in Raleigh that you can still visit.",
+      "levels": {
+        "starter": "A president was born in Raleigh! You can see his tiny house.",
+        "early": "Andrew Johnson was the seventeenth president. He was born in a tiny house in Raleigh. You can still visit it!",
+        "growing": "Andrew Johnson, who became the seventeenth president of the United States, was born in Raleigh. You can still visit the tiny house where he was born!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Bald eagles nest around Falls Lake just outside Raleigh, and white-tailed deer wander the trails of the big forest park on the city's edge.",
+      "levels": {
+        "starter": "Bald eagles nest near Raleigh! Deer walk on the park trails.",
+        "early": "Bald eagles nest around Falls Lake near Raleigh. White-tailed deer wander the trails of a big forest park!",
+        "growing": "Bald eagles nest around Falls Lake just outside Raleigh. White-tailed deer wander the trails of the big forest park on the city's edge."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Raleigh has a professional hockey team called the Hurricanes, and college fans cheer loudly for the North Carolina State Wolfpack.",
+      "levels": {
+        "starter": "Raleigh's hockey team is the Hurricanes! Fans cheer loudly.",
+        "early": "Raleigh has a hockey team called the Hurricanes. College fans cheer for the Wolfpack!",
+        "growing": "Raleigh has a professional hockey team called the Hurricanes. College fans there cheer loudly for the North Carolina State Wolfpack."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The North Carolina Symphony is based in Raleigh and plays special concerts just for schoolchildren every year.",
+      "levels": {
+        "starter": "The North Carolina Symphony is in Raleigh! It plays special shows for kids.",
+        "early": "The North Carolina Symphony is based in Raleigh. Every year, it plays special concerts just for kids!",
+        "growing": "Raleigh is home to the North Carolina Symphony. Every year, the orchestra plays special concerts just for schoolchildren!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Thousands of scientists work near Raleigh in the Research Triangle, inventing new medicines, computer chips, and better ways to grow food.",
+      "levels": {
+        "starter": "Lots of scientists work near Raleigh. They find better ways to grow food!",
+        "early": "Thousands of scientists work near Raleigh. They invent new medicines and computer chips! They find better ways to grow food.",
+        "growing": "Thousands of scientists work near Raleigh in the Research Triangle. They invent new medicines, computer chips, and better ways to grow food!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "North Carolina's lawmakers meet in Raleigh, and the governor lives downtown in a fancy red brick mansion with towers and porches.",
+      "levels": {
+        "starter": "The governor's house is red brick! It has towers and porches.",
+        "early": "Lawmakers meet in Raleigh. The governor lives in a fancy red brick house. It has towers and porches!",
+        "growing": "North Carolina's lawmakers meet in Raleigh. The governor lives downtown in a fancy red brick mansion with towers and porches."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "On New Year's Eve, Raleigh does not drop a ball at midnight. It lowers a giant copper acorn weighing more than 1,000 pounds, in honor of the City of Oaks.",
+      "levels": {
+        "starter": "Raleigh has a giant acorn! It comes down on New Year's Eve.",
+        "early": "On New Year's Eve, Raleigh does not drop a ball. It lowers a giant copper acorn instead! It weighs over 1,000 pounds.",
+        "growing": "On New Year's Eve, Raleigh does not drop a ball at midnight. Instead, it lowers a giant copper acorn weighing more than 1,000 pounds. It honors the City of Oaks!"
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-asia",
   "facts": [
-    { "topic": "geography", "text": "North Korea sits on the northern half of the Korean Peninsula in East Asia, with China to the north and South Korea to the south." },
-    { "topic": "geography", "text": "Mount Paektu, on the border with China, is the highest mountain on the Korean Peninsula at about 9,000 feet. A deep blue lake called Heaven Lake fills its crater." },
-    { "topic": "geography", "text": "About 80 percent of North Korea is covered by mountains and hills, so most people live in the valleys and along the coasts." },
-    { "topic": "landmarks", "text": "Pyongyang, the capital, has an Arch of Triumph that is even taller than the famous one in Paris." },
-    { "topic": "landmarks", "text": "The Ryugyong Hotel in Pyongyang is a pyramid-shaped skyscraper 105 stories tall, one of the tallest buildings in the world shaped like a pyramid." },
-    { "topic": "landmarks", "text": "The Pyongyang Metro is one of the deepest subway systems in the world, more than 300 feet underground, with stations decorated with chandeliers and murals." },
-    { "topic": "culture", "text": "Koreans in the north and the south share a long history. The traditional dress, called hanbok or joseon-ot, has a long flowing skirt and a short jacket." },
-    { "topic": "culture", "text": "North Korea is known for huge stadium shows where tens of thousands of performers flip colored cards in perfect timing to make giant pictures." },
-    { "topic": "culture", "text": "The city of Kaesong is famous for growing ginseng, a knobby root that people have prized as medicine for thousands of years." },
-    { "topic": "food", "text": "Pyongyang is famous for naengmyeon, cold noodles made from buckwheat and served in an icy broth, perfect for a hot summer day." },
-    { "topic": "food", "text": "Kimchi, spicy pickled cabbage, is eaten at almost every meal in Korea. In autumn, families make big batches to last through the winter." },
-    { "topic": "religion", "text": "Long ago, most Koreans followed Buddhism and the teachings of Confucius. Some old Buddhist temples still stand in North Korea's mountains, like at Mount Myohyang." },
-    { "topic": "language", "text": "People in North Korea speak Korean and write it with Hangul, an alphabet invented about 600 years ago that is so simple a child can learn the letters in a day." },
-    { "topic": "population", "text": "About 26 million people live in North Korea. Pyongyang, the capital, is by far the biggest city, with about 3 million people." },
-    { "topic": "history", "text": "For more than a thousand years, Korea was one kingdom. In 1945 it was divided into two countries, North Korea and South Korea." },
-    { "topic": "history", "text": "Goguryeo, an ancient Korean kingdom, built tombs near Pyongyang with colorful wall paintings more than 1,500 years ago. They are now a World Heritage site." },
-    { "topic": "animals", "text": "Red-crowned cranes, tall white birds with a bright red cap on their heads, spend their winters in North Korea's marshes and fields." },
-    { "topic": "animals", "text": "Magpies are loved across Korea as birds that bring good news, and the northern goshawk, a fierce gray hawk, is North Korea's national bird." },
-    { "topic": "sports", "text": "Soccer is the most popular sport in North Korea, and its women's and youth teams have won championships in Asia and around the world." },
-    { "topic": "sports", "text": "Taekwondo, the Korean martial art of fast, high kicks, is practiced across Korea, north and south." },
-    { "topic": "music", "text": "Arirang is a beloved folk song that Koreans in both the North and the South sing, with a gentle melody about longing for home." },
-    { "topic": "holidays", "text": "Chuseok, the harvest festival in autumn, is a time for families to honor their ancestors and share half-moon rice cakes called songpyeon." },
-    { "topic": "science", "text": "Mount Paektu is a volcano. Its last giant eruption, about 1,000 years ago, was one of the biggest in recorded history and spread ash all the way to Japan." },
-    { "topic": "fun", "text": "The name Pyongyang means flat land, which fits, because the city sits on a wide plain beside the Taedong River." },
-    { "topic": "government", "text": "North Korea's official name is the Democratic People's Republic of Korea." }
+    {
+      "topic": "geography",
+      "text": "North Korea sits on the northern half of the Korean Peninsula in East Asia, with China to the north and South Korea to the south.",
+      "levels": {
+        "starter": "North Korea is in Asia. South Korea is to the south!",
+        "early": "North Korea is in East Asia. China is to its north. South Korea is to its south.",
+        "growing": "North Korea sits on the northern half of the Korean Peninsula in East Asia. China lies to the north, and South Korea lies to the south."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Mount Paektu, on the border with China, is the highest mountain on the Korean Peninsula at about 9,000 feet. A deep blue lake called Heaven Lake fills its crater.",
+      "levels": {
+        "starter": "Mount Paektu is very tall. Blue Heaven Lake fills its crater!",
+        "early": "Mount Paektu is the highest mountain on the Korean Peninsula. A deep blue lake called Heaven Lake fills its crater!",
+        "growing": "Mount Paektu sits on the border with China. At about 9,000 feet, it is the highest mountain on the Korean Peninsula. Deep blue Heaven Lake fills its crater!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "About 80 percent of North Korea is covered by mountains and hills, so most people live in the valleys and along the coasts.",
+      "levels": {
+        "starter": "North Korea has lots of mountains. Most people live in valleys.",
+        "early": "Most of North Korea is mountains and hills. So most people live in valleys and by the coast.",
+        "growing": "About 80 percent of North Korea is covered by mountains and hills. That is why most people live in the valleys and along the coasts."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Pyongyang, the capital, has an Arch of Triumph that is even taller than the famous one in Paris.",
+      "levels": {
+        "starter": "Pyongyang has a big arch. It is taller than the Paris one!",
+        "early": "Pyongyang, the capital, has an Arch of Triumph. It is even taller than the famous one in Paris!",
+        "growing": "The capital, Pyongyang, has an Arch of Triumph. It is even taller than the famous Arch of Triumph in Paris!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Ryugyong Hotel in Pyongyang is a pyramid-shaped skyscraper 105 stories tall, one of the tallest buildings in the world shaped like a pyramid.",
+      "levels": {
+        "starter": "This hotel is shaped like a pyramid! It is super tall!",
+        "early": "The Ryugyong Hotel in Pyongyang is shaped like a pyramid. It is 105 stories tall!",
+        "growing": "The Ryugyong Hotel in Pyongyang is a pyramid-shaped skyscraper 105 stories tall. It is one of the tallest pyramid-shaped buildings in the world!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Pyongyang Metro is one of the deepest subway systems in the world, more than 300 feet underground, with stations decorated with chandeliers and murals.",
+      "levels": {
+        "starter": "The Pyongyang Metro is very deep! Its stations have fancy lights.",
+        "early": "The Pyongyang Metro runs more than 300 feet underground! Its stations have chandeliers and murals.",
+        "growing": "The Pyongyang Metro is one of the deepest subway systems in the world. It runs more than 300 feet underground. Its stations are decorated with chandeliers and murals!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Koreans in the north and the south share a long history. The traditional dress, called hanbok or joseon-ot, has a long flowing skirt and a short jacket.",
+      "levels": {
+        "starter": "Koreans have a special old dress. It has a long skirt!",
+        "early": "Koreans in the north and south share a long history. Their old-style dress has a long skirt and short jacket.",
+        "growing": "Koreans in the north and the south share a long history. Their traditional dress is called hanbok or joseon-ot. It has a long flowing skirt and a short jacket."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "North Korea is known for huge stadium shows where tens of thousands of performers flip colored cards in perfect timing to make giant pictures.",
+      "levels": {
+        "starter": "Lots of people flip cards at once. They make giant pictures!",
+        "early": "North Korea has huge stadium shows. Thousands of people flip colored cards to make giant pictures!",
+        "growing": "North Korea is known for huge stadium shows. Tens of thousands of performers flip colored cards in perfect timing. Together, the cards make giant pictures!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The city of Kaesong is famous for growing ginseng, a knobby root that people have prized as medicine for thousands of years.",
+      "levels": {
+        "starter": "Kaesong grows a bumpy root. People use it as medicine!",
+        "early": "Kaesong is famous for growing ginseng, a knobby root. People have used it as medicine for thousands of years!",
+        "growing": "The city of Kaesong is famous for growing ginseng, a knobby root. People have prized it as medicine for thousands of years."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Pyongyang is famous for naengmyeon, cold noodles made from buckwheat and served in an icy broth, perfect for a hot summer day.",
+      "levels": {
+        "starter": "Pyongyang has cold noodles! They are nice on a hot day.",
+        "early": "Pyongyang is famous for naengmyeon. These cold noodles come in an icy broth!",
+        "growing": "Pyongyang is famous for naengmyeon, cold buckwheat noodles served in an icy broth. They are perfect for a hot summer day!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Kimchi, spicy pickled cabbage, is eaten at almost every meal in Korea. In autumn, families make big batches to last through the winter.",
+      "levels": {
+        "starter": "Kimchi is spicy cabbage. Koreans eat it at almost every meal!",
+        "early": "Kimchi is spicy pickled cabbage. Koreans eat it at almost every meal! In fall, families make lots for winter.",
+        "growing": "In Korea, people eat kimchi, a spicy pickled cabbage, at almost every meal. Each autumn, families make big batches to last all winter!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Long ago, most Koreans followed Buddhism and the teachings of Confucius. Some old Buddhist temples still stand in North Korea's mountains, like at Mount Myohyang.",
+      "levels": {
+        "starter": "Long ago, many Koreans were Buddhist. Some old temples stand in the mountains!",
+        "early": "Long ago, most Koreans followed Buddhism and Confucius. Some old Buddhist temples still stand in the mountains.",
+        "growing": "Long ago, most Koreans followed Buddhism and the teachings of Confucius. You can still find old Buddhist temples in North Korea's mountains, like at Mount Myohyang."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in North Korea speak Korean and write it with Hangul, an alphabet invented about 600 years ago that is so simple a child can learn the letters in a day.",
+      "levels": {
+        "starter": "Korean has its own letters. Kids can learn them in a day!",
+        "early": "People in North Korea speak Korean. Its alphabet, Hangul, is very simple. A child can learn the letters in a day!",
+        "growing": "People in North Korea speak Korean and write it with Hangul. This alphabet was invented about 600 years ago. A child can learn its letters in a day!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 26 million people live in North Korea. Pyongyang, the capital, is by far the biggest city, with about 3 million people.",
+      "levels": {
+        "starter": "Pyongyang is the biggest city. It is the capital too!",
+        "early": "About 26 million people live in North Korea. Pyongyang, the capital, is the biggest city by far!",
+        "growing": "About 26 million people live in North Korea. The capital, Pyongyang, is by far the biggest city. About 3 million people live there."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "For more than a thousand years, Korea was one kingdom. In 1945 it was divided into two countries, North Korea and South Korea.",
+      "levels": {
+        "starter": "Long ago, Korea was one kingdom. Later, it became two countries.",
+        "early": "For over a thousand years, Korea was one kingdom. In 1945, it was split into two countries.",
+        "growing": "Korea was one kingdom for more than a thousand years. Then, in 1945, it was divided into two countries: North Korea and South Korea."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Goguryeo, an ancient Korean kingdom, built tombs near Pyongyang with colorful wall paintings more than 1,500 years ago. They are now a World Heritage site.",
+      "levels": {
+        "starter": "Old tombs near Pyongyang have bright paintings! They are very old.",
+        "early": "An old Korean kingdom built tombs near Pyongyang. Their walls have colorful paintings! They are over 1,500 years old.",
+        "growing": "More than 1,500 years ago, the ancient Korean kingdom of Goguryeo built tombs near Pyongyang. Their walls have colorful paintings. They are now a World Heritage site!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Red-crowned cranes, tall white birds with a bright red cap on their heads, spend their winters in North Korea's marshes and fields.",
+      "levels": {
+        "starter": "Tall white birds visit in winter. They have red caps!",
+        "early": "Red-crowned cranes are tall white birds with red caps. They spend winters in North Korea's fields!",
+        "growing": "Red-crowned cranes are tall white birds with a bright red cap on their heads. They spend their winters in North Korea's marshes and fields."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Magpies are loved across Korea as birds that bring good news, and the northern goshawk, a fierce gray hawk, is North Korea's national bird.",
+      "levels": {
+        "starter": "Koreans love magpies. They are birds of good news!",
+        "early": "Koreans love magpies as birds that bring good news. North Korea's national bird is a gray hawk!",
+        "growing": "All across Korea, people love magpies as birds that bring good news. North Korea's national bird is the northern goshawk, a fierce gray hawk!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the most popular sport in North Korea, and its women's and youth teams have won championships in Asia and around the world.",
+      "levels": {
+        "starter": "Soccer is the top sport here! Its women's teams have won big titles!",
+        "early": "Soccer is the most popular sport in North Korea. Its women's and youth teams have won big titles!",
+        "growing": "Soccer is the most popular sport in North Korea. Its women's and youth teams have won championships in Asia and around the world!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Taekwondo, the Korean martial art of fast, high kicks, is practiced across Korea, north and south.",
+      "levels": {
+        "starter": "Taekwondo uses high kicks! People do it all over Korea.",
+        "early": "Taekwondo is a Korean martial art with fast, high kicks. People practice it in North and South Korea!",
+        "growing": "Taekwondo is a Korean martial art known for fast, high kicks. People practice it all across Korea, in both the north and the south!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Arirang is a beloved folk song that Koreans in both the North and the South sing, with a gentle melody about longing for home.",
+      "levels": {
+        "starter": "Arirang is a song about missing home. Koreans love it!",
+        "early": "Koreans in the North and South sing Arirang. It is a gentle song about missing home.",
+        "growing": "Koreans in both the North and the South sing a beloved folk song called Arirang. Its gentle melody is about longing for home."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Chuseok, the harvest festival in autumn, is a time for families to honor their ancestors and share half-moon rice cakes called songpyeon.",
+      "levels": {
+        "starter": "Chuseok is a fall holiday. Families share rice cakes like half moons!",
+        "early": "Chuseok is a harvest festival in the fall. Families share rice cakes shaped like half moons!",
+        "growing": "Chuseok is the harvest festival in autumn. Families honor their ancestors and share half-moon rice cakes called songpyeon."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Mount Paektu is a volcano. Its last giant eruption, about 1,000 years ago, was one of the biggest in recorded history and spread ash all the way to Japan.",
+      "levels": {
+        "starter": "Mount Paektu is a volcano! Long ago, its ash reached Japan.",
+        "early": "Mount Paektu is a volcano. About 1,000 years ago, it had a giant eruption. Its ash reached Japan!",
+        "growing": "Mount Paektu is a volcano. About 1,000 years ago, it had one of the biggest eruptions in recorded history. Its ash spread all the way to Japan!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The name Pyongyang means flat land, which fits, because the city sits on a wide plain beside the Taedong River.",
+      "levels": {
+        "starter": "Pyongyang means flat land. The land there is flat!",
+        "early": "The name Pyongyang means flat land. It fits, because the city is on a wide plain!",
+        "growing": "The name Pyongyang means flat land. That name fits, because the city sits on a wide plain beside the Taedong River."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "North Korea's official name is the Democratic People's Republic of Korea.",
+      "levels": {
+        "starter": "North Korea has a long official name!",
+        "early": "North Korea has a long official name. It is the Democratic People's Republic of Korea.",
+        "growing": "The official name of North Korea is the Democratic People's Republic of Korea."
+      }
+    }
   ]
 }

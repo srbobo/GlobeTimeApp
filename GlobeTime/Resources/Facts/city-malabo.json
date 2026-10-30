@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-gnq",
   "facts": [
-    { "topic": "geography", "text": "Malabo is unusual for a capital city. It sits on an island called Bioko in the Atlantic Ocean, far away from the mainland part of its country, Equatorial Guinea." },
-    { "topic": "geography", "text": "Bioko island is actually closer to the country of Cameroon than to the rest of Equatorial Guinea, and on a clear day people in Malabo can see Cameroon's giant mountain across the water." },
-    { "topic": "geography", "text": "Behind Malabo rises Pico Basile, a sleeping volcano almost 10,000 feet tall, often wrapped in clouds, that forms the heart of the island." },
-    { "topic": "population", "text": "Malabo is a small capital. A few hundred thousand people live there, and the country's biggest city, Bata, is actually on the mainland across the sea." },
-    { "topic": "language", "text": "Malabo is the capital of the only country in Africa where Spanish is the main official language, so signs, schools, and television are in Spanish." },
-    { "topic": "language", "text": "Many people in Malabo also speak Bubi, the language of the island's first people, and a kind of English called Pichi that mixes English with African words." },
-    { "topic": "history", "text": "The city was founded in 1827 by the British, who named it Port Clarence, and later the Spanish ruled it and called it Santa Isabel." },
-    { "topic": "history", "text": "The city got its name Malabo in 1973 to honor King Malabo, a respected leader of the island's Bubi people." },
-    { "topic": "landmarks", "text": "The Cathedral of Santa Isabel is Malabo's most famous building, a tall church with two pointed towers that rise above the harbor, finished in 1916." },
-    { "topic": "landmarks", "text": "Malabo National Park is a huge green park inside the city, with lakes, lawns, and play areas where families picnic and children run around on weekends." },
-    { "topic": "food", "text": "In Malabo, meals often come with fried or boiled plantains, which look like big bananas but are cooked and eaten like potatoes." },
-    { "topic": "food", "text": "Fresh fish from the ocean is a favorite in Malabo, often grilled and served with a spicy sauce, cassava, and rice." },
-    { "topic": "food", "text": "A popular dish in Malabo is pepper soup, a hot, spicy broth with fish or meat that warms you up even on a rainy day." },
-    { "topic": "culture", "text": "The Bubi people are the original people of Bioko island, and their traditions, dances, and stories are an important part of life in Malabo." },
-    { "topic": "culture", "text": "Malabo mixes cultures from many places. You can see old Spanish-style buildings with balconies, hear African drums, and eat food flavored with both African and Spanish traditions." },
-    { "topic": "religion", "text": "Most people in Malabo are Christian, and the great majority are Catholic. Church bells ring out from the cathedral over the city every Sunday." },
-    { "topic": "animals", "text": "Bioko island is home to rare monkeys called drills, with bright colorful faces, and to shy red colobus monkeys that live in the misty mountain forests." },
-    { "topic": "animals", "text": "On the quiet southern beaches of Bioko island, giant sea turtles crawl ashore at night to lay their eggs in the sand, and people from Malabo help protect them." },
-    { "topic": "science", "text": "The whole island of Bioko was built by volcanoes rising from the sea floor, and its southern side is one of the rainiest places on Earth, with rain almost every day." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Malabo, and the country's national team is nicknamed Nzalang Nacional, which means National Thunder." },
-    { "topic": "sports", "text": "Malabo's soccer stadium has hosted the Africa Cup of Nations, the biggest soccer tournament in Africa, and fans filled it with drums, songs, and flags." },
-    { "topic": "holidays", "text": "On October 12th, Independence Day, Malabo celebrates with parades, music, and dancing to remember when Equatorial Guinea became its own country." },
-    { "topic": "government", "text": "Malabo is where the president and government of Equatorial Guinea work, in buildings near the sea in the center of the city." },
-    { "topic": "music", "text": "Traditional music in Malabo uses drums, rattles, and a harp-like instrument called the mvet, and dancers perform a joyful group dance called the balele." },
-    { "topic": "fun", "text": "Malabo is one of the only capital cities in the world that is not on the same piece of land as most of its country. To get to the mainland, you have to fly or take a boat." }
+    {
+      "topic": "geography",
+      "text": "Malabo is unusual for a capital city. It sits on an island called Bioko in the Atlantic Ocean, far away from the mainland part of its country, Equatorial Guinea.",
+      "levels": {
+        "starter": "Malabo is a capital on an island! It is far from the mainland.",
+        "early": "Malabo is the capital of Equatorial Guinea. But it sits on Bioko Island, far from the mainland!",
+        "growing": "Malabo is an unusual capital city. It sits on Bioko Island in the Atlantic Ocean. The rest of its country, Equatorial Guinea, is far away on the mainland."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Bioko island is actually closer to the country of Cameroon than to the rest of Equatorial Guinea, and on a clear day people in Malabo can see Cameroon's giant mountain across the water.",
+      "levels": {
+        "starter": "Malabo's island is close to Cameroon! You can see Cameroon's big peak.",
+        "early": "Bioko is closer to Cameroon than to its own mainland! On a clear day, Malabo can see Cameroon's big mountain.",
+        "growing": "Bioko Island is actually closer to Cameroon than to the rest of Equatorial Guinea. On a clear day, people in Malabo can see Cameroon's giant mountain across the water."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Behind Malabo rises Pico Basile, a sleeping volcano almost 10,000 feet tall, often wrapped in clouds, that forms the heart of the island.",
+      "levels": {
+        "starter": "A sleeping volcano rises behind Malabo! It is often in the clouds.",
+        "early": "Pico Basile is a sleeping volcano behind Malabo. It is almost 10,000 feet tall! Clouds often wrap around it.",
+        "growing": "Behind Malabo rises Pico Basile, a sleeping volcano almost 10,000 feet tall. It is often wrapped in clouds and forms the heart of the island."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Malabo is a small capital. A few hundred thousand people live there, and the country's biggest city, Bata, is actually on the mainland across the sea.",
+      "levels": {
+        "starter": "Malabo is a small capital. A bigger city is across the sea!",
+        "early": "Malabo is a small capital. A few hundred thousand people live there. The country's biggest city, Bata, is across the sea!",
+        "growing": "Malabo is a small capital where a few hundred thousand people live. The country's biggest city, Bata, is actually on the mainland across the sea."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Malabo is the capital of the only country in Africa where Spanish is the main official language, so signs, schools, and television are in Spanish.",
+      "levels": {
+        "starter": "In Malabo, signs and schools use Spanish! TV is in Spanish too.",
+        "early": "Spanish is the main official language in Malabo. No other African country has that! Signs, schools, and TV use Spanish.",
+        "growing": "Malabo's country is the only one in Africa where Spanish is the main official language. So signs, schools, and television in Malabo are all in Spanish!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Many people in Malabo also speak Bubi, the language of the island's first people, and a kind of English called Pichi that mixes English with African words.",
+      "levels": {
+        "starter": "Many in Malabo speak Bubi too! They speak Pichi, a kind of English.",
+        "early": "Many people in Malabo also speak Bubi. It is the language of the island's first people!",
+        "growing": "Many people in Malabo also speak Bubi, the language of the island's first people. Many also speak Pichi, a kind of English mixed with African words."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The city was founded in 1827 by the British, who named it Port Clarence, and later the Spanish ruled it and called it Santa Isabel.",
+      "levels": {
+        "starter": "Malabo once had other names! The British called it Port Clarence.",
+        "early": "The British founded Malabo in 1827. They named it Port Clarence. Later, the Spanish called it Santa Isabel!",
+        "growing": "The British founded the city in 1827 and named it Port Clarence. Later, the Spanish ruled it and called it Santa Isabel."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The city got its name Malabo in 1973 to honor King Malabo, a respected leader of the island's Bubi people.",
+      "levels": {
+        "starter": "Malabo is named after a king! He led the Bubi people.",
+        "early": "Malabo got its name in 1973. It honors King Malabo, a leader of the Bubi people!",
+        "growing": "In 1973, the city was named Malabo to honor King Malabo. He was a respected leader of the island's Bubi people."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Cathedral of Santa Isabel is Malabo's most famous building, a tall church with two pointed towers that rise above the harbor, finished in 1916.",
+      "levels": {
+        "starter": "Malabo's famous church has two pointy towers! They rise over the harbor.",
+        "early": "The Cathedral of Santa Isabel is Malabo's most famous building. Its two pointed towers rise above the harbor!",
+        "growing": "The Cathedral of Santa Isabel, finished in 1916, is Malabo's most famous building. It is a tall church with two pointed towers rising above the harbor."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Malabo National Park is a huge green park inside the city, with lakes, lawns, and play areas where families picnic and children run around on weekends.",
+      "levels": {
+        "starter": "Malabo has a huge park! Kids run and play there.",
+        "early": "Malabo National Park is huge and green. It has lakes, lawns, and play areas! Families picnic there on weekends.",
+        "growing": "Malabo National Park is a huge green park inside the city. It has lakes, lawns, and play areas. On weekends, families picnic there and children run around!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "In Malabo, meals often come with fried or boiled plantains, which look like big bananas but are cooked and eaten like potatoes.",
+      "levels": {
+        "starter": "Plantains look like big bananas. In Malabo, they are cooked like potatoes!",
+        "early": "In Malabo, meals often come with plantains. They look like big bananas but are eaten like potatoes!",
+        "growing": "In Malabo, meals often come with fried or boiled plantains. They look like big bananas, but they are cooked and eaten like potatoes."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fresh fish from the ocean is a favorite in Malabo, often grilled and served with a spicy sauce, cassava, and rice.",
+      "levels": {
+        "starter": "People in Malabo love fresh fish! It comes with a spicy sauce.",
+        "early": "Fresh fish is a favorite in Malabo. It is often grilled and served with spicy sauce!",
+        "growing": "Fresh fish from the ocean is a favorite food in Malabo. It is often grilled and served with spicy sauce, cassava, and rice."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A popular dish in Malabo is pepper soup, a hot, spicy broth with fish or meat that warms you up even on a rainy day.",
+      "levels": {
+        "starter": "Pepper soup is hot and spicy! It warms you up on rainy days.",
+        "early": "Pepper soup is a popular dish in Malabo. This hot, spicy soup warms you up on rainy days!",
+        "growing": "Pepper soup is a popular dish in Malabo. It is a hot, spicy broth with fish or meat. It warms you up, even on a rainy day!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Bubi people are the original people of Bioko island, and their traditions, dances, and stories are an important part of life in Malabo.",
+      "levels": {
+        "starter": "The Bubi people came first to Bioko! Malabo shares their dances and stories.",
+        "early": "The Bubi are the first people of Bioko Island. Their dances and stories are important in Malabo!",
+        "growing": "The Bubi people are the original people of Bioko Island. Their traditions, dances, and stories are an important part of life in Malabo."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Malabo mixes cultures from many places. You can see old Spanish-style buildings with balconies, hear African drums, and eat food flavored with both African and Spanish traditions.",
+      "levels": {
+        "starter": "Malabo is a mix of many places! Hear African drums and see Spanish buildings.",
+        "early": "Malabo mixes cultures from many places. You can see old Spanish buildings and hear African drums!",
+        "growing": "Malabo mixes cultures from many places. You can see old Spanish-style buildings with balconies and hear African drums. The food has both African and Spanish flavors!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Malabo are Christian, and the great majority are Catholic. Church bells ring out from the cathedral over the city every Sunday.",
+      "levels": {
+        "starter": "Most people in Malabo are Catholic. Church bells ring on Sundays!",
+        "early": "Most people in Malabo are Catholic Christians. Church bells ring from the cathedral every Sunday!",
+        "growing": "Most people in Malabo are Christian, and the great majority are Catholic. Every Sunday, church bells ring out from the cathedral over the city."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Bioko island is home to rare monkeys called drills, with bright colorful faces, and to shy red colobus monkeys that live in the misty mountain forests.",
+      "levels": {
+        "starter": "Rare monkeys live on Bioko! Some have bright faces.",
+        "early": "Bioko Island has rare monkeys called drills. They have bright, colorful faces! Shy red colobus monkeys live there too.",
+        "growing": "Bioko Island is home to rare monkeys called drills, which have bright, colorful faces. Shy red colobus monkeys live there too, in the misty mountain forests."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "On the quiet southern beaches of Bioko island, giant sea turtles crawl ashore at night to lay their eggs in the sand, and people from Malabo help protect them.",
+      "levels": {
+        "starter": "Giant sea turtles lay eggs on Bioko! People from Malabo help keep them safe.",
+        "early": "At night, giant sea turtles lay eggs on Bioko's beaches. People from Malabo help protect them!",
+        "growing": "Giant sea turtles crawl onto Bioko's quiet southern beaches at night. They lay their eggs in the sand, and people from Malabo help protect them."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The whole island of Bioko was built by volcanoes rising from the sea floor, and its southern side is one of the rainiest places on Earth, with rain almost every day.",
+      "levels": {
+        "starter": "Volcanoes made Bioko island! One side gets rain almost every day.",
+        "early": "Volcanoes built the whole island of Bioko. Its south side is one of Earth's rainiest places! Rain falls almost every day.",
+        "growing": "The whole island of Bioko was built by volcanoes rising from the sea floor. Its southern side is one of the rainiest places on Earth. It rains there almost every day!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Malabo, and the country's national team is nicknamed Nzalang Nacional, which means National Thunder.",
+      "levels": {
+        "starter": "People in Malabo love soccer! The team is called National Thunder.",
+        "early": "Soccer is the favorite sport in Malabo. The national team is nicknamed National Thunder!",
+        "growing": "Soccer is the favorite sport in Malabo. The country's national team is nicknamed Nzalang Nacional, which means National Thunder!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Malabo's soccer stadium has hosted the Africa Cup of Nations, the biggest soccer tournament in Africa, and fans filled it with drums, songs, and flags.",
+      "levels": {
+        "starter": "Malabo hosted a big soccer contest! Fans brought drums and flags.",
+        "early": "Malabo's stadium hosted the Africa Cup of Nations. It is Africa's biggest soccer contest! Fans filled it with drums and songs.",
+        "growing": "Malabo's soccer stadium has hosted the Africa Cup of Nations, the biggest tournament in Africa. Fans filled it with drums, songs, and flags!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On October 12th, Independence Day, Malabo celebrates with parades, music, and dancing to remember when Equatorial Guinea became its own country.",
+      "levels": {
+        "starter": "Malabo has a big party in October! It is Independence Day.",
+        "early": "On October 12, Malabo celebrates Independence Day. There are parades, music, and dancing!",
+        "growing": "On October 12th, Malabo celebrates Independence Day with parades, music, and dancing. It remembers when Equatorial Guinea became its own country."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Malabo is where the president and government of Equatorial Guinea work, in buildings near the sea in the center of the city.",
+      "levels": {
+        "starter": "The president works in Malabo! Offices are near the sea.",
+        "early": "The president of Equatorial Guinea works in Malabo. Government offices are near the sea!",
+        "growing": "Malabo is where the president and government of Equatorial Guinea work. Their buildings stand near the sea in the center of the city."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Traditional music in Malabo uses drums, rattles, and a harp-like instrument called the mvet, and dancers perform a joyful group dance called the balele.",
+      "levels": {
+        "starter": "Malabo music has drums and rattles! People dance the balele.",
+        "early": "Malabo music uses drums, rattles, and a harp-like mvet. Dancers do the balele, a joyful group dance!",
+        "growing": "Traditional music in Malabo uses drums, rattles, and a harp-like instrument called the mvet. Dancers perform a joyful group dance called the balele!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Malabo is one of the only capital cities in the world that is not on the same piece of land as most of its country. To get to the mainland, you have to fly or take a boat.",
+      "levels": {
+        "starter": "Malabo is on an island! You fly or sail to the mainland.",
+        "early": "Most of Malabo's country is on the mainland. Few capitals are like that! To get there, you fly or take a boat.",
+        "growing": "Most of Malabo's country is on a different piece of land. Very few capitals in the world are like that! To reach the mainland, you have to fly or take a boat."
+      }
+    }
   ]
 }

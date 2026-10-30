@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-tur",
   "facts": [
-    { "topic": "geography", "text": "Ankara sits in the middle of Turkey on a high, dry plateau about 3,000 feet above sea level, far from any ocean." },
-    { "topic": "geography", "text": "Ankara has hot, dry summers and cold, snowy winters, so kids there can sled in January and swim in outdoor pools in July." },
-    { "topic": "population", "text": "More than 5 million people live in Ankara, making it the second largest city in Turkey after Istanbul." },
-    { "topic": "government", "text": "Ankara has been the capital of Turkey since 1923, and the country's parliament, called the Grand National Assembly, meets there." },
-    { "topic": "landmarks", "text": "Anitkabir is a huge stone memorial in Ankara where Mustafa Kemal Atatürk, the founder of modern Turkey, rests, and visitors walk up a path lined with 24 stone lions to reach it." },
-    { "topic": "landmarks", "text": "Ankara Castle sits on a hill above the old town, with thick walls built and rebuilt by Romans, Byzantines, and Turks over more than a thousand years." },
-    { "topic": "landmarks", "text": "The Kocatepe Mosque in Ankara is one of the largest mosques in Turkey, with four tall minarets and a dome that glows at night." },
-    { "topic": "landmarks", "text": "Atakule is a tower in Ankara about 400 feet tall with a glass top, and from up there you can see the whole city spread across the hills." },
-    { "topic": "language", "text": "People in Ankara speak Turkish, which has been written with the Latin alphabet, the same letters English uses, since 1928." },
-    { "topic": "language", "text": "Ankara used to be called Angora, and that old name lives on in fluffy Angora cats, Angora goats, and Angora rabbits, all known for their soft fur and wool." },
-    { "topic": "food", "text": "A dish called Ankara tava is a city favorite, tender lamb baked with rice shaped pasta called orzo until it is golden and bubbling." },
-    { "topic": "food", "text": "Vendors in Ankara sell simit, chewy bread rings covered in sesame seeds, from carts and from trays balanced on their heads." },
-    { "topic": "food", "text": "Tea is served in Ankara in small, tulip shaped glasses, and people drink many glasses a day while chatting with friends." },
-    { "topic": "religion", "text": "Most people in Ankara are Muslim, and in the old town the Haci Bayram Mosque stands right beside the ruins of a Roman temple built almost 2,000 years ago." },
-    { "topic": "religion", "text": "During Ramadan in Ankara, drummers walk the streets before dawn to wake families for an early breakfast, and the evening meal is shared with neighbors." },
-    { "topic": "culture", "text": "Ankara's traditional dancers, called seymen, perform in embroidered vests and tall hats at celebrations, stepping proudly to the beat of drums." },
-    { "topic": "culture", "text": "Families in Ankara stroll and picnic in the big Youth Park downtown, where there is a lake with paddle boats and an amusement park with rides." },
-    { "topic": "history", "text": "Legend says Ankara was founded by King Midas, and its name may come from an ancient word for anchor, even though the city is hundreds of miles from the sea." },
-    { "topic": "history", "text": "When Ankara became Turkey's capital in 1923, it was a dusty town of about 30,000 people. In less than a hundred years it grew to more than 5 million." },
-    { "topic": "history", "text": "The Museum of Anatolian Civilizations in Ankara holds clay tablets, statues, and tools from the Hittites and other peoples who lived in Turkey thousands of years ago." },
-    { "topic": "animals", "text": "Angora cats, with silky white fur and sometimes one blue eye and one amber eye, come from the Ankara area and are a proud symbol of the city." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Ankara, where two rival clubs have been playing for about a hundred years, and in winter families ski on Mount Elmadag just outside the city." },
-    { "topic": "music", "text": "The Presidential Symphony Orchestra in Ankara is one of the oldest orchestras in the world, first formed in 1826 as a band for the Ottoman sultan." },
-    { "topic": "holidays", "text": "On April 23, Turkey's Children's Day, kids in Ankara take over the seats of the lawmakers in parliament for a day and celebrate with songs and dances in red and white." },
-    { "topic": "holidays", "text": "On October 29, Republic Day, Ankara celebrates the birth of modern Turkey with parades, flags on every building, and fireworks over the city." }
+    {
+      "topic": "geography",
+      "text": "Ankara sits in the middle of Turkey on a high, dry plateau about 3,000 feet above sea level, far from any ocean.",
+      "levels": {
+        "starter": "Ankara is in the middle of Turkey. It is high up and dry!",
+        "early": "Ankara is in the middle of Turkey. It sits high up on dry, flat land. It is far from any ocean.",
+        "growing": "Ankara sits in the middle of Turkey on a high, dry plateau. It is about 3,000 feet above sea level and far from any ocean."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Ankara has hot, dry summers and cold, snowy winters, so kids there can sled in January and swim in outdoor pools in July.",
+      "levels": {
+        "starter": "Ankara has hot summers and snowy winters. Kids sled and swim!",
+        "early": "Ankara has hot, dry summers and cold, snowy winters. Kids sled in January and swim in July!",
+        "growing": "Ankara has hot, dry summers and cold, snowy winters. Kids there can sled in January and swim in outdoor pools in July!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 5 million people live in Ankara, making it the second largest city in Turkey after Istanbul.",
+      "levels": {
+        "starter": "Lots of people live in Ankara. Only one city in Turkey is bigger!",
+        "early": "More than 5 million people live in Ankara. It is the second largest city in Turkey.",
+        "growing": "More than 5 million people live in Ankara. That makes it the second largest city in Turkey, after Istanbul."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Ankara has been the capital of Turkey since 1923, and the country's parliament, called the Grand National Assembly, meets there.",
+      "levels": {
+        "starter": "Ankara is the capital of Turkey. Its lawmakers meet there!",
+        "early": "Ankara has been the capital of Turkey since 1923. Turkey's lawmakers meet there.",
+        "growing": "Ankara has been the capital of Turkey since 1923. Turkey's parliament, called the Grand National Assembly, meets there."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Anitkabir is a huge stone memorial in Ankara where Mustafa Kemal Atatürk, the founder of modern Turkey, rests, and visitors walk up a path lined with 24 stone lions to reach it.",
+      "levels": {
+        "starter": "Anitkabir in Ankara is huge. Stone lions line its path!",
+        "early": "Anitkabir is a huge stone memorial in Ankara. The founder of modern Turkey rests there. Stone lions line the path!",
+        "growing": "Anitkabir is a huge stone memorial in Ankara. Atatürk, the founder of modern Turkey, rests there. Visitors walk up a path lined with 24 stone lions!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Ankara Castle sits on a hill above the old town, with thick walls built and rebuilt by Romans, Byzantines, and Turks over more than a thousand years.",
+      "levels": {
+        "starter": "Ankara Castle sits on a hill. Its walls are very old and thick!",
+        "early": "Ankara Castle sits on a hill above the old town. Its thick walls were built over more than 1,000 years!",
+        "growing": "Ankara Castle sits on a hill above the old town. Romans, Byzantines, and Turks built and rebuilt its thick walls. They worked on them for more than a thousand years!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Kocatepe Mosque in Ankara is one of the largest mosques in Turkey, with four tall minarets and a dome that glows at night.",
+      "levels": {
+        "starter": "The big Kocatepe Mosque is in Ankara. Its dome glows at night!",
+        "early": "Kocatepe Mosque in Ankara is one of Turkey's biggest. It has four tall towers. Its dome glows at night!",
+        "growing": "The Kocatepe Mosque in Ankara is one of the largest mosques in Turkey. It has four tall minarets and a dome that glows at night."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Atakule is a tower in Ankara about 400 feet tall with a glass top, and from up there you can see the whole city spread across the hills.",
+      "levels": {
+        "starter": "Atakule is a tall tower in Ankara. You can see the whole city!",
+        "early": "Atakule is a tower in Ankara. It is about 400 feet tall. You can see the whole city from the top!",
+        "growing": "Atakule is a tower in Ankara, about 400 feet tall, with a glass top. From up there, you can see the whole city spread across the hills!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Ankara speak Turkish, which has been written with the Latin alphabet, the same letters English uses, since 1928.",
+      "levels": {
+        "starter": "People in Ankara speak Turkish. It uses the same letters as English!",
+        "early": "People in Ankara speak Turkish. It is written with the same letters as English!",
+        "growing": "People in Ankara speak Turkish. Since 1928, it has been written with the Latin alphabet, the same letters English uses."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Ankara used to be called Angora, and that old name lives on in fluffy Angora cats, Angora goats, and Angora rabbits, all known for their soft fur and wool.",
+      "levels": {
+        "starter": "Ankara used to be called Angora. Angora cats are named for it!",
+        "early": "Ankara used to be called Angora. Fluffy Angora cats, goats, and rabbits share that old name!",
+        "growing": "Ankara used to be called Angora. That old name lives on in fluffy Angora cats, goats, and rabbits. They are all known for their soft fur and wool."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A dish called Ankara tava is a city favorite, tender lamb baked with rice shaped pasta called orzo until it is golden and bubbling.",
+      "levels": {
+        "starter": "Ankara tava is a dish with lamb. It is baked until golden!",
+        "early": "Ankara tava is a city favorite. It is lamb baked with tiny pasta until golden!",
+        "growing": "Ankara tava is a city favorite dish. Tender lamb is baked with rice-shaped pasta called orzo until it is golden and bubbling!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Vendors in Ankara sell simit, chewy bread rings covered in sesame seeds, from carts and from trays balanced on their heads.",
+      "levels": {
+        "starter": "Simit is a bread ring in Ankara. Some sellers carry it on their heads!",
+        "early": "Vendors in Ankara sell simit. These are chewy bread rings with sesame seeds. Some carry trays on their heads!",
+        "growing": "In Ankara, vendors sell simit, chewy bread rings covered in sesame seeds. They sell them from carts and from trays balanced on their heads!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Tea is served in Ankara in small, tulip shaped glasses, and people drink many glasses a day while chatting with friends.",
+      "levels": {
+        "starter": "People in Ankara drink lots of tea. The glasses look like tulips!",
+        "early": "In Ankara, tea comes in small glasses shaped like tulips. People drink many glasses a day!",
+        "growing": "In Ankara, tea is served in small, tulip-shaped glasses. People drink many glasses a day while chatting with friends."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Ankara are Muslim, and in the old town the Haci Bayram Mosque stands right beside the ruins of a Roman temple built almost 2,000 years ago.",
+      "levels": {
+        "starter": "Most people in Ankara are Muslim. A mosque sits by very old ruins!",
+        "early": "Most people in Ankara are Muslim. A mosque stands beside the ruins of a Roman temple!",
+        "growing": "Most people in Ankara are Muslim. In the old town, Haci Bayram Mosque stands beside a Roman temple's ruins. The temple was built almost 2,000 years ago!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "During Ramadan in Ankara, drummers walk the streets before dawn to wake families for an early breakfast, and the evening meal is shared with neighbors.",
+      "levels": {
+        "starter": "In Ramadan, drums wake people in Ankara. It is time for an early meal!",
+        "early": "During Ramadan in Ankara, drummers wake families before dawn. They eat an early breakfast. Later, they share dinner with neighbors.",
+        "growing": "During Ramadan in Ankara, drummers walk the streets before dawn. They wake families for an early breakfast, and the evening meal is shared with neighbors."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Ankara's traditional dancers, called seymen, perform in embroidered vests and tall hats at celebrations, stepping proudly to the beat of drums.",
+      "levels": {
+        "starter": "Seymen dancers in Ankara wear tall hats. They step to drums!",
+        "early": "Ankara's seymen dancers wear fancy vests and tall hats. They step proudly to the drums!",
+        "growing": "Ankara's traditional dancers are called seymen. At celebrations, they wear embroidered vests and tall hats. They step proudly to the beat of drums!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Families in Ankara stroll and picnic in the big Youth Park downtown, where there is a lake with paddle boats and an amusement park with rides.",
+      "levels": {
+        "starter": "Families play in Youth Park in Ankara. It has boats and rides!",
+        "early": "Families in Ankara walk and picnic in Youth Park. It has paddle boats and rides!",
+        "growing": "Families in Ankara stroll and picnic in the big Youth Park downtown. It has a lake with paddle boats and an amusement park with rides!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Legend says Ankara was founded by King Midas, and its name may come from an ancient word for anchor, even though the city is hundreds of miles from the sea.",
+      "levels": {
+        "starter": "A story says King Midas started Ankara. Its name may mean anchor!",
+        "early": "A legend says King Midas founded Ankara. Its name may come from an old word for anchor. The sea is far away!",
+        "growing": "Legend says King Midas founded Ankara. Its name may come from an ancient word for anchor. Yet the city is hundreds of miles from the sea!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "When Ankara became Turkey's capital in 1923, it was a dusty town of about 30,000 people. In less than a hundred years it grew to more than 5 million.",
+      "levels": {
+        "starter": "Ankara was once a small town. Now lots of people live there!",
+        "early": "Ankara became Turkey's capital in 1923. Back then, it was a small, dusty town. Now more than 5 million people live there!",
+        "growing": "Ankara became Turkey's capital in 1923. Back then, it was a dusty town of about 30,000 people. Less than a hundred years later, more than 5 million people lived there!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The Museum of Anatolian Civilizations in Ankara holds clay tablets, statues, and tools from the Hittites and other peoples who lived in Turkey thousands of years ago.",
+      "levels": {
+        "starter": "An Ankara museum has very old things. It has clay tablets and tools!",
+        "early": "A museum in Ankara has clay tablets, statues, and tools. They come from people who lived long, long ago!",
+        "growing": "The Museum of Anatolian Civilizations in Ankara holds clay tablets, statues, and tools. They come from the Hittites and others who lived in Turkey thousands of years ago."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Angora cats, with silky white fur and sometimes one blue eye and one amber eye, come from the Ankara area and are a proud symbol of the city.",
+      "levels": {
+        "starter": "Angora cats come from near Ankara. Some have two eye colors!",
+        "early": "Angora cats come from the Ankara area. They have silky white fur. Some have one blue eye and one amber eye!",
+        "growing": "Angora cats come from the Ankara area and are a proud symbol of the city. They have silky white fur, and some have one blue eye and one amber eye!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Ankara, where two rival clubs have been playing for about a hundred years, and in winter families ski on Mount Elmadag just outside the city.",
+      "levels": {
+        "starter": "Soccer is the favorite sport in Ankara. Families ski in winter too!",
+        "early": "Soccer is the favorite sport in Ankara. Two rival clubs have played for about 100 years. In winter, families ski nearby!",
+        "growing": "Soccer is the favorite sport in Ankara. Two rival clubs there have played for about a hundred years. In winter, families ski on Mount Elmadag, just outside the city!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The Presidential Symphony Orchestra in Ankara is one of the oldest orchestras in the world, first formed in 1826 as a band for the Ottoman sultan.",
+      "levels": {
+        "starter": "Ankara has a very old orchestra. It first played for a sultan!",
+        "early": "The Presidential Symphony Orchestra is in Ankara. It is one of the oldest in the world! It began in 1826.",
+        "growing": "The Presidential Symphony Orchestra in Ankara is one of the oldest orchestras in the world. It was first formed in 1826 as a band for the Ottoman sultan."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On April 23, Turkey's Children's Day, kids in Ankara take over the seats of the lawmakers in parliament for a day and celebrate with songs and dances in red and white.",
+      "levels": {
+        "starter": "It is Children's Day in Ankara. Kids take the lawmakers' seats!",
+        "early": "On April 23, Turkey has Children's Day. Kids in Ankara take the lawmakers' seats for a day! They sing and dance.",
+        "growing": "On April 23, Turkey celebrates Children's Day. Kids in Ankara take over the lawmakers' seats in parliament for a day. They celebrate with songs and dances in red and white!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On October 29, Republic Day, Ankara celebrates the birth of modern Turkey with parades, flags on every building, and fireworks over the city.",
+      "levels": {
+        "starter": "On Republic Day, Ankara has parades. Fireworks pop over the city!",
+        "early": "On October 29, Ankara celebrates Republic Day. It is the birthday of modern Turkey! There are parades, flags, and fireworks.",
+        "growing": "On October 29, Ankara celebrates Republic Day, the birth of modern Turkey. There are parades, flags on every building, and fireworks over the city!"
+      }
+    }
   ]
 }

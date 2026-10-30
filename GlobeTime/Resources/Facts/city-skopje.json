@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-mkd",
   "facts": [
-    { "topic": "geography", "text": "Skopje is the capital of North Macedonia, and it sits in a valley along the Vardar River with Mount Vodno rising right at the edge of the city." },
-    { "topic": "geography", "text": "Just outside Skopje is Matka Canyon, where steep cliffs drop into a green lake and families paddle kayaks to caves hidden along the shore." },
-    { "topic": "geography", "text": "Summers in Skopje are hot and dry, while winters bring snow to the city and heavy white blankets to the mountains all around it." },
-    { "topic": "landmarks", "text": "The Stone Bridge in Skopje was built in the 1400s and has carried people across the Vardar River for more than 500 years, connecting the old bazaar to the main square." },
-    { "topic": "landmarks", "text": "A giant bronze statue of a warrior on a rearing horse towers about 70 feet above Skopje's main square, standing on a fountain with lions that spray water." },
-    { "topic": "landmarks", "text": "On top of Mount Vodno above Skopje stands the Millennium Cross, about 217 feet tall and one of the tallest crosses in the world, and a cable car carries visitors up to it." },
-    { "topic": "landmarks", "text": "The Kale Fortress sits on a hill in Skopje, and from its old stone walls you can look out over the whole city and the river below." },
-    { "topic": "culture", "text": "Skopje's Old Bazaar is one of the biggest and oldest marketplaces in the Balkans, with cobblestone lanes full of goldsmiths, shoemakers and tea houses." },
-    { "topic": "culture", "text": "Skopje is sometimes called the city of statues, because hundreds of bronze figures of heroes, musicians and even ordinary people stand along its streets and bridges." },
-    { "topic": "culture", "text": "Just like in London, bright red double-decker buses roll through the streets of Skopje, and kids love to ride on the top deck." },
-    { "topic": "food", "text": "The favorite dish in Skopje is tavche gravche, beans baked slowly in a clay pot with onions, peppers and spices until they are thick and bubbly." },
-    { "topic": "food", "text": "Every autumn, families in Skopje roast piles of red peppers to make ajvar, a sweet and smoky spread that they eat on bread all winter long." },
-    { "topic": "food", "text": "Bakeries in Skopje sell burek, a flaky pastry filled with cheese, meat or spinach, and many people grab a slice with yogurt for breakfast." },
-    { "topic": "population", "text": "More than half a million people live in Skopje, which is about one out of every four people in all of North Macedonia." },
-    { "topic": "language", "text": "People in Skopje speak Macedonian, which is written in the Cyrillic alphabet, and many also speak Albanian, so signs in the city often appear in both." },
-    { "topic": "religion", "text": "Most people in Skopje are Orthodox Christian, and many are Muslim, so domed churches and old mosques with tall minarets share the same skyline." },
-    { "topic": "history", "text": "Skopje has been a city for about 2,000 years, and you can still see the ruins of the Roman town of Scupi and a stone aqueduct with more than 50 arches nearby." },
-    { "topic": "history", "text": "In 1963, a strong earthquake knocked down much of Skopje, and countries from all over the world sent help to rebuild it, so people call it the City of Solidarity." },
-    { "topic": "history", "text": "The clock on Skopje's old train station stopped at 5:17 on the morning of the 1963 earthquake, and it has been left that way ever since as a reminder." },
-    { "topic": "people", "text": "Mother Teresa, who spent her life caring for the poorest people in India and won the Nobel Peace Prize, was born in Skopje, and a museum there tells her story." },
-    { "topic": "animals", "text": "Matka Canyon near Skopje is home to dozens of kinds of butterflies, and its deep caves are the daytime sleeping spots for colonies of bats." },
-    { "topic": "sports", "text": "Handball is a big deal in Skopje, and the city's national arena fills with cheering fans whenever the home teams play." },
-    { "topic": "music", "text": "Skopje was the home of Esma Redzepova, a singer with a powerful voice who was called the Queen of Romani Music and performed all over the world." },
-    { "topic": "science", "text": "Vrelo Cave in Matka Canyon near Skopje is thought to be one of the deepest underwater caves on Earth, and divers have still not found its bottom." },
-    { "topic": "holidays", "text": "On Orthodox Epiphany in January, brave swimmers in Skopje jump into the icy Vardar River to grab a wooden cross tossed in by a priest, for good luck in the new year." }
+    {
+      "topic": "geography",
+      "text": "Skopje is the capital of North Macedonia, and it sits in a valley along the Vardar River with Mount Vodno rising right at the edge of the city.",
+      "levels": {
+        "starter": "Skopje is the capital of North Macedonia! It sits by a river.",
+        "early": "Skopje is the capital of North Macedonia. It sits along the Vardar River, by Mount Vodno!",
+        "growing": "Skopje, the capital of North Macedonia, sits in a valley along the Vardar River. Mount Vodno rises right at the edge of the city."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Just outside Skopje is Matka Canyon, where steep cliffs drop into a green lake and families paddle kayaks to caves hidden along the shore.",
+      "levels": {
+        "starter": "Matka Canyon has a green lake! Families paddle to caves.",
+        "early": "Just outside Skopje is Matka Canyon. Steep cliffs drop into a green lake! Families paddle kayaks to caves.",
+        "growing": "Matka Canyon is just outside Skopje. Its steep cliffs drop into a green lake. Families paddle kayaks to caves hidden along the shore!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Summers in Skopje are hot and dry, while winters bring snow to the city and heavy white blankets to the mountains all around it.",
+      "levels": {
+        "starter": "Skopje is hot in summer! In winter, it snows.",
+        "early": "Summers in Skopje are hot and dry. In winter, snow falls on the city and mountains!",
+        "growing": "Skopje has hot, dry summers. In winter, snow falls on the city. The mountains all around get heavy white blankets of snow!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Stone Bridge in Skopje was built in the 1400s and has carried people across the Vardar River for more than 500 years, connecting the old bazaar to the main square.",
+      "levels": {
+        "starter": "Skopje's Stone Bridge is very old! It goes over the Vardar River.",
+        "early": "The Stone Bridge in Skopje was built in the 1400s. It crosses the Vardar River!",
+        "growing": "Skopje's Stone Bridge was built in the 1400s. For more than 500 years, it has carried people across the Vardar River. It connects the old bazaar to the main square."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A giant bronze statue of a warrior on a rearing horse towers about 70 feet above Skopje's main square, standing on a fountain with lions that spray water.",
+      "levels": {
+        "starter": "A huge horse statue stands in Skopje! Lions spray water below it.",
+        "early": "A bronze warrior on a horse towers over Skopje's square! Lions on the fountain spray water.",
+        "growing": "In Skopje's square, a bronze warrior on a rearing horse towers about 70 feet high. The giant statue stands on a fountain with lions that spray water!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "On top of Mount Vodno above Skopje stands the Millennium Cross, about 217 feet tall and one of the tallest crosses in the world, and a cable car carries visitors up to it.",
+      "levels": {
+        "starter": "A huge cross stands on Mount Vodno! A cable car goes up to it.",
+        "early": "The Millennium Cross stands on Mount Vodno above Skopje. It is one of the world's tallest crosses!",
+        "growing": "The Millennium Cross stands on Mount Vodno, above Skopje. It is about 217 feet tall, one of the tallest crosses in the world! A cable car carries visitors up to it."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Kale Fortress sits on a hill in Skopje, and from its old stone walls you can look out over the whole city and the river below.",
+      "levels": {
+        "starter": "Kale Fortress sits on a hill! You can see all of Skopje.",
+        "early": "The Kale Fortress sits on a hill in Skopje. From its walls, you can see the whole city!",
+        "growing": "The Kale Fortress sits on a hill in Skopje. Its old stone walls look out over the whole city and the river below."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Skopje's Old Bazaar is one of the biggest and oldest marketplaces in the Balkans, with cobblestone lanes full of goldsmiths, shoemakers and tea houses.",
+      "levels": {
+        "starter": "Skopje's Old Bazaar is big and old! It has tea houses.",
+        "early": "Skopje's Old Bazaar is one of the Balkans' oldest markets! Its stone lanes have goldsmiths and tea houses.",
+        "growing": "Skopje's Old Bazaar is one of the biggest and oldest marketplaces in the Balkans. Its cobblestone lanes are full of goldsmiths, shoemakers, and tea houses."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Skopje is sometimes called the city of statues, because hundreds of bronze figures of heroes, musicians and even ordinary people stand along its streets and bridges.",
+      "levels": {
+        "starter": "Skopje has lots and lots of statues! Some call it the city of statues.",
+        "early": "Skopje is sometimes called the city of statues. Hundreds of bronze figures stand along its streets!",
+        "growing": "Skopje is sometimes called the city of statues. Hundreds of bronze figures stand along its streets and bridges. They show heroes, musicians, and even ordinary people!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Just like in London, bright red double-decker buses roll through the streets of Skopje, and kids love to ride on the top deck.",
+      "levels": {
+        "starter": "Skopje has red buses with two decks! Kids love the top.",
+        "early": "Just like in London, red double-decker buses roll through Skopje. Kids love the top deck!",
+        "growing": "Bright red double-decker buses roll through the streets of Skopje, just like in London. Kids love to ride up on the top deck!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The favorite dish in Skopje is tavche gravche, beans baked slowly in a clay pot with onions, peppers and spices until they are thick and bubbly.",
+      "levels": {
+        "starter": "Skopje's favorite dish is baked beans! They cook slowly in a clay pot.",
+        "early": "The favorite dish in Skopje is tavche gravche. It is beans baked slowly in a clay pot!",
+        "growing": "Tavche gravche is the favorite dish in Skopje. Beans are baked slowly in a clay pot with onions, peppers, and spices. They cook until they are thick and bubbly!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Every autumn, families in Skopje roast piles of red peppers to make ajvar, a sweet and smoky spread that they eat on bread all winter long.",
+      "levels": {
+        "starter": "Families roast red peppers in fall! They make a spread for bread.",
+        "early": "Every autumn, families in Skopje roast red peppers. They make ajvar, a smoky spread for bread!",
+        "growing": "Every autumn, families in Skopje roast piles of red peppers to make ajvar. This sweet and smoky spread is eaten on bread all winter long."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Bakeries in Skopje sell burek, a flaky pastry filled with cheese, meat or spinach, and many people grab a slice with yogurt for breakfast.",
+      "levels": {
+        "starter": "Bakeries sell burek! It is a flaky pastry with cheese.",
+        "early": "Bakeries in Skopje sell burek, a flaky pastry. Many people eat it with yogurt for breakfast!",
+        "growing": "Bakeries in Skopje sell burek, a flaky pastry filled with cheese, meat, or spinach. For breakfast, many people grab a slice and eat it with yogurt!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than half a million people live in Skopje, which is about one out of every four people in all of North Macedonia.",
+      "levels": {
+        "starter": "Lots of people live in Skopje!",
+        "early": "More than half a million people live in Skopje. That is about one in four North Macedonians!",
+        "growing": "Skopje is home to more than half a million people. That is about one out of every four people in all of North Macedonia!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Skopje speak Macedonian, which is written in the Cyrillic alphabet, and many also speak Albanian, so signs in the city often appear in both.",
+      "levels": {
+        "starter": "People in Skopje speak Macedonian! Many speak Albanian too.",
+        "early": "People in Skopje speak Macedonian and Albanian. Signs often show both languages!",
+        "growing": "People in Skopje speak Macedonian, which uses the Cyrillic alphabet. Many also speak Albanian, so city signs are often written in both."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Skopje are Orthodox Christian, and many are Muslim, so domed churches and old mosques with tall minarets share the same skyline.",
+      "levels": {
+        "starter": "Skopje has churches and mosques! They share the same sky.",
+        "early": "Most people in Skopje are Orthodox Christians. Many others are Muslim. Churches and mosques share the skyline!",
+        "growing": "Most people in Skopje are Orthodox Christian, and many are Muslim. Domed churches and old mosques with tall minarets share the same skyline."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Skopje has been a city for about 2,000 years, and you can still see the ruins of the Roman town of Scupi and a stone aqueduct with more than 50 arches nearby.",
+      "levels": {
+        "starter": "Skopje is very old! Old Roman ruins are nearby.",
+        "early": "Skopje has been a city for about 2,000 years. Nearby are Roman ruins and a stone aqueduct!",
+        "growing": "Skopje has been a city for about 2,000 years. You can still see ruins of the Roman town of Scupi. A stone aqueduct with more than 50 arches is nearby too!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1963, a strong earthquake knocked down much of Skopje, and countries from all over the world sent help to rebuild it, so people call it the City of Solidarity.",
+      "levels": {
+        "starter": "Long ago, an earthquake hit Skopje. The world helped rebuild it!",
+        "early": "In 1963, an earthquake knocked down much of Skopje. Countries all over the world helped rebuild it!",
+        "growing": "In 1963, a strong earthquake knocked down much of Skopje. Countries from all over the world sent help to rebuild it. People call it the City of Solidarity!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The clock on Skopje's old train station stopped at 5:17 on the morning of the 1963 earthquake, and it has been left that way ever since as a reminder.",
+      "levels": {
+        "starter": "Skopje's old station clock stopped long ago! It still shows that time.",
+        "early": "Skopje's old train station clock stopped in 1963. It was the morning of the earthquake. It still shows 5:17!",
+        "growing": "On the morning of the 1963 earthquake, the clock on Skopje's old train station stopped. Its hands froze at 5:17. It has been left that way ever since, as a reminder."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Mother Teresa, who spent her life caring for the poorest people in India and won the Nobel Peace Prize, was born in Skopje, and a museum there tells her story.",
+      "levels": {
+        "starter": "Mother Teresa was born in Skopje! She cared for poor people.",
+        "early": "Mother Teresa was born in Skopje. She cared for very poor people in India!",
+        "growing": "Mother Teresa was born in Skopje, and a museum there tells her story. She spent her life caring for the poorest people in India. She also won the Nobel Peace Prize!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Matka Canyon near Skopje is home to dozens of kinds of butterflies, and its deep caves are the daytime sleeping spots for colonies of bats.",
+      "levels": {
+        "starter": "Lots of butterflies live in Matka Canyon! Bats sleep in its caves.",
+        "early": "Matka Canyon near Skopje has dozens of kinds of butterflies. Bats sleep in its deep caves by day!",
+        "growing": "Dozens of kinds of butterflies live in Matka Canyon near Skopje. During the day, colonies of bats sleep in its deep caves."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Handball is a big deal in Skopje, and the city's national arena fills with cheering fans whenever the home teams play.",
+      "levels": {
+        "starter": "Handball is big in Skopje! Fans fill the arena to cheer.",
+        "early": "Handball is a big deal in Skopje. Cheering fans fill the national arena for home games!",
+        "growing": "Handball is a big deal in Skopje. Whenever the home teams play, the city's national arena fills with cheering fans!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Skopje was the home of Esma Redzepova, a singer with a powerful voice who was called the Queen of Romani Music and performed all over the world.",
+      "levels": {
+        "starter": "Esma Redzepova was a singer in Skopje! She sang all over the world.",
+        "early": "Esma Redzepova was a singer who lived in Skopje. She was called the Queen of Romani Music!",
+        "growing": "Skopje was the home of Esma Redzepova, a singer with a powerful voice. She was called the Queen of Romani Music and performed all over the world."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Vrelo Cave in Matka Canyon near Skopje is thought to be one of the deepest underwater caves on Earth, and divers have still not found its bottom.",
+      "levels": {
+        "starter": "Vrelo Cave is very deep! No one has found its bottom.",
+        "early": "Vrelo Cave may be one of Earth's deepest underwater caves! Divers still have not found its bottom.",
+        "growing": "Vrelo Cave is in Matka Canyon, near Skopje. It is thought to be one of the deepest underwater caves on Earth. Divers have still not found its bottom!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Orthodox Epiphany in January, brave swimmers in Skopje jump into the icy Vardar River to grab a wooden cross tossed in by a priest, for good luck in the new year.",
+      "levels": {
+        "starter": "Brave swimmers jump in an icy river! They grab a cross for good luck.",
+        "early": "In January, brave swimmers jump into Skopje's icy river! They try to grab a wooden cross for luck.",
+        "growing": "In January, on Orthodox Epiphany, brave swimmers jump into Skopje's icy Vardar River. A priest tosses in a wooden cross. They try to grab it for luck in the new year!"
+      }
+    }
   ]
 }

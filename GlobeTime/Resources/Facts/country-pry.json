@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-south-america",
   "facts": [
-    { "topic": "geography", "text": "Paraguay is one of only two countries in South America with no coastline on the ocean. It is surrounded by Brazil, Argentina, and Bolivia." },
-    { "topic": "geography", "text": "The Paraguay River flows through the middle of the country, splitting it into two very different halves: the green, hilly east and the dry, flat Chaco in the west." },
-    { "topic": "geography", "text": "The Gran Chaco in western Paraguay is a huge, hot, thorny wilderness. About 60 percent of the country's land is there, but only a tiny share of its people." },
-    { "topic": "landmarks", "text": "The Itaipu Dam on the Parana River, shared with Brazil, is one of the biggest power dams in the world and makes most of Paraguay's electricity." },
-    { "topic": "landmarks", "text": "The Jesuit ruins of Trinidad, built about 300 years ago, have carved stone walls and a great church, and are now a World Heritage site." },
-    { "topic": "landmarks", "text": "Asuncion, the capital, is one of the oldest cities in South America, founded in 1537 on the banks of the Paraguay River." },
-    { "topic": "culture", "text": "Nanduti is a Paraguayan lace made in circles like spiderwebs. The name means spiderweb in the Guarani language." },
-    { "topic": "culture", "text": "Paraguayans sip a cold herbal tea called terere all day long, passing a cup with a metal straw among friends." },
-    { "topic": "food", "text": "Chipa is a chewy cheese bread made from cassava flour, sold warm by vendors on buses and streets all over Paraguay." },
-    { "topic": "food", "text": "Sopa paraguaya means Paraguayan soup, but it is not a soup at all! It is a cheesy cornbread, maybe the only solid soup in the world." },
-    { "topic": "religion", "text": "Most Paraguayans are Catholic. On December 8, huge crowds travel to the city of Caacupe to honor the Virgin of Caacupe." },
-    { "topic": "language", "text": "Paraguay has two official languages, Spanish and Guarani, and most people speak both. Guarani is the language of the Indigenous Guarani people." },
-    { "topic": "language", "text": "Guarani is one of the few native languages in the Americas spoken by most of a country's people. Even the money is called the guarani!" },
-    { "topic": "population", "text": "About 7 million people live in Paraguay, and most of them live in the eastern part of the country near Asuncion." },
-    { "topic": "animals", "text": "Paraguay is home to capybaras, the largest rodents in the world. They look like giant guinea pigs and love to swim." },
-    { "topic": "animals", "text": "Jaguars, tapirs, and giant anteaters live in the Chaco. The Chacoan peccary, a pig-like animal, was known only from fossils until living ones were found there in the 1970s." },
-    { "topic": "animals", "text": "The bare-throated bellbird, Paraguay's national bird, has a call that sounds like a hammer striking an anvil." },
-    { "topic": "history", "text": "Long before the Spanish came, the Guarani people lived in villages across Paraguay, farming corn and cassava." },
-    { "topic": "fun", "text": "Paraguay is the only country with a flag that is different on its two sides. The front shows the national seal, and the back shows a lion." },
-    { "topic": "sports", "text": "Soccer is the most popular sport in Paraguay, and the headquarters of South America's soccer federation is near Asuncion." },
-    { "topic": "music", "text": "The Paraguayan harp is the national instrument. Its light wooden frame and quick plucked notes sound like rippling water." },
-    { "topic": "holidays", "text": "Independence Day is celebrated on May 14 and 15 with parades, music, and flags of red, white, and blue." },
-    { "topic": "science", "text": "Almost all of Paraguay's electricity comes from the power of flowing river water, making it one of the cleanest energy countries in the world." },
-    { "topic": "government", "text": "Paraguay's president works in a grand white palace by the river in Asuncion that glows with lights at night." },
-    { "topic": "people", "text": "Agustin Barrios, a guitarist from Paraguay, is considered one of the greatest guitar composers ever, and he sometimes performed in traditional Guarani dress." }
+    {
+      "topic": "geography",
+      "text": "Paraguay is one of only two countries in South America with no coastline on the ocean. It is surrounded by Brazil, Argentina, and Bolivia.",
+      "levels": {
+        "starter": "Paraguay has no ocean coast. That is rare in South America!",
+        "early": "Paraguay has no ocean coast. Only two countries in South America are like that! Brazil, Argentina, and Bolivia surround it.",
+        "growing": "Paraguay is one of only two countries in South America with no ocean coastline. Brazil, Argentina, and Bolivia surround it."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Paraguay River flows through the middle of the country, splitting it into two very different halves: the green, hilly east and the dry, flat Chaco in the west.",
+      "levels": {
+        "starter": "A river splits Paraguay in two! The east is green. The west is dry.",
+        "early": "The Paraguay River splits the country into two halves. The east is green and hilly. The west is dry and flat!",
+        "growing": "The Paraguay River flows through the middle of the country and splits it in two. The east is green and hilly. The Chaco in the west is dry and flat!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Gran Chaco in western Paraguay is a huge, hot, thorny wilderness. About 60 percent of the country's land is there, but only a tiny share of its people.",
+      "levels": {
+        "starter": "The Chaco is hot and thorny. Not many people live there!",
+        "early": "The Gran Chaco is a huge, hot, thorny wild land. It covers most of Paraguay, but few people live there!",
+        "growing": "The Gran Chaco in western Paraguay is a huge, hot, thorny wilderness. It holds about 60 percent of the land. Only a tiny share of the people live there!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Itaipu Dam on the Parana River, shared with Brazil, is one of the biggest power dams in the world and makes most of Paraguay's electricity.",
+      "levels": {
+        "starter": "The Itaipu Dam is huge! It makes most of Paraguay's power.",
+        "early": "Paraguay and Brazil share the Itaipu Dam. It is one of the world's biggest power dams! It makes most of Paraguay's power.",
+        "growing": "The Itaipu Dam on the Parana River is shared with Brazil. It is one of the world's biggest power dams. It makes most of Paraguay's electricity!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Jesuit ruins of Trinidad, built about 300 years ago, have carved stone walls and a great church, and are now a World Heritage site.",
+      "levels": {
+        "starter": "The ruins of Trinidad are very old. They have a great stone church!",
+        "early": "The ruins of Trinidad were built about 300 years ago. They have carved stone walls and a great church!",
+        "growing": "The Jesuit ruins of Trinidad were built about 300 years ago. They have carved stone walls and a great church. It is now a World Heritage site!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Asuncion, the capital, is one of the oldest cities in South America, founded in 1537 on the banks of the Paraguay River.",
+      "levels": {
+        "starter": "Asuncion is the capital. It is a very old city!",
+        "early": "Asuncion is the capital of Paraguay. It is one of the oldest cities in South America!",
+        "growing": "Asuncion, the capital, was founded in 1537 on the banks of the Paraguay River. It is one of the oldest cities in South America!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Nanduti is a Paraguayan lace made in circles like spiderwebs. The name means spiderweb in the Guarani language.",
+      "levels": {
+        "starter": "Nanduti is lace from Paraguay. It looks like spiderwebs!",
+        "early": "Nanduti is a lace from Paraguay. It is made in circles like spiderwebs! Its name means spiderweb.",
+        "growing": "Nanduti is a Paraguayan lace made in circles that look like spiderwebs. In the Guarani language, its name means spiderweb!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Paraguayans sip a cold herbal tea called terere all day long, passing a cup with a metal straw among friends.",
+      "levels": {
+        "starter": "Paraguayans sip cold tea all day! Friends share one cup.",
+        "early": "Paraguayans sip a cold tea called terere all day long. Friends pass one cup with a metal straw!",
+        "growing": "All day long, Paraguayans sip a cold herbal tea called terere. Friends pass around a cup with a metal straw!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Chipa is a chewy cheese bread made from cassava flour, sold warm by vendors on buses and streets all over Paraguay.",
+      "levels": {
+        "starter": "Chipa is a chewy cheese bread! People sell it on buses.",
+        "early": "Chipa is a chewy cheese bread made from cassava flour. People sell it warm on buses and streets!",
+        "growing": "Chipa is a chewy cheese bread made from cassava flour. All over Paraguay, vendors sell it warm on buses and streets."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Sopa paraguaya means Paraguayan soup, but it is not a soup at all! It is a cheesy cornbread, maybe the only solid soup in the world.",
+      "levels": {
+        "starter": "Sopa paraguaya means Paraguayan soup. But it is cheesy corn bread!",
+        "early": "Sopa paraguaya means Paraguayan soup. But it is not soup at all! It is a cheesy cornbread.",
+        "growing": "The name sopa paraguaya means Paraguayan soup. Yet it is not soup at all, but a cheesy cornbread! It may be the only solid soup in the world."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most Paraguayans are Catholic. On December 8, huge crowds travel to the city of Caacupe to honor the Virgin of Caacupe.",
+      "levels": {
+        "starter": "Most people in Paraguay are Catholic. Big crowds go to Caacupe!",
+        "early": "Most Paraguayans are Catholic. On December 8, huge crowds travel to Caacupe. They honor the Virgin of Caacupe.",
+        "growing": "Most Paraguayans are Catholic. On December 8, huge crowds go to the city of Caacupe. They gather there to honor the Virgin of Caacupe."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Paraguay has two official languages, Spanish and Guarani, and most people speak both. Guarani is the language of the Indigenous Guarani people.",
+      "levels": {
+        "starter": "Paraguay has two languages. Most people speak both! They are Spanish and Guarani.",
+        "early": "Paraguay has two official languages, Spanish and Guarani. Most people speak both! Guarani is the language of the Guarani people.",
+        "growing": "Spanish and Guarani are Paraguay's two official languages, and most people speak both. Guarani is the language of the Indigenous Guarani people."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Guarani is one of the few native languages in the Americas spoken by most of a country's people. Even the money is called the guarani!",
+      "levels": {
+        "starter": "Most people in Paraguay speak Guarani. Even the money is called guarani!",
+        "early": "Most people in Paraguay speak Guarani, a native language. Even the money is called the guarani!",
+        "growing": "Few native languages in the Americas are spoken by most of a country's people. Guarani is one of them, and even the money is called the guarani!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 7 million people live in Paraguay, and most of them live in the eastern part of the country near Asuncion.",
+      "levels": {
+        "starter": "Lots of people live in Paraguay. Most live in the east!",
+        "early": "About 7 million people live in Paraguay. Most live in the east, near Asuncion!",
+        "growing": "About 7 million people live in Paraguay. Most of them live in the eastern part of the country, near Asuncion."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Paraguay is home to capybaras, the largest rodents in the world. They look like giant guinea pigs and love to swim.",
+      "levels": {
+        "starter": "Capybaras live in Paraguay. They are the world's biggest rodents!",
+        "early": "Capybaras live in Paraguay. They are the largest rodents in the world! They look like giant guinea pigs.",
+        "growing": "Capybaras, the largest rodents in the world, live in Paraguay. They love to swim and look like giant guinea pigs!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Jaguars, tapirs, and giant anteaters live in the Chaco. The Chacoan peccary, a pig-like animal, was known only from fossils until living ones were found there in the 1970s.",
+      "levels": {
+        "starter": "People thought the peccary was gone. Then they found it alive!",
+        "early": "Jaguars and giant anteaters live in the Chaco. The Chacoan peccary was known only from fossils. Then live ones were found there!",
+        "growing": "Jaguars, tapirs, and giant anteaters live in the Chaco. The Chacoan peccary, a pig-like animal, was known only from fossils. Then, in the 1970s, living ones were found there!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The bare-throated bellbird, Paraguay's national bird, has a call that sounds like a hammer striking an anvil.",
+      "levels": {
+        "starter": "Paraguay's national bird sounds like a hammer!",
+        "early": "The bare-throated bellbird is Paraguay's national bird. Its call sounds like a hammer hitting metal!",
+        "growing": "Paraguay's national bird is the bare-throated bellbird. Its call sounds like a hammer striking an anvil!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long before the Spanish came, the Guarani people lived in villages across Paraguay, farming corn and cassava.",
+      "levels": {
+        "starter": "The Guarani lived in Paraguay long ago. They grew corn!",
+        "early": "Long before the Spanish came, the Guarani lived in Paraguay. They farmed corn and cassava!",
+        "growing": "Long before the Spanish arrived, the Guarani people lived in villages across Paraguay. They farmed corn and cassava."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Paraguay is the only country with a flag that is different on its two sides. The front shows the national seal, and the back shows a lion.",
+      "levels": {
+        "starter": "Only Paraguay's flag has two different sides! The back shows a lion.",
+        "early": "Only Paraguay has a flag with two different sides. The front has a seal. The back has a lion!",
+        "growing": "Paraguay is the only country with a flag that is different on each side. The front shows the national seal, and the back shows a lion!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the most popular sport in Paraguay, and the headquarters of South America's soccer federation is near Asuncion.",
+      "levels": {
+        "starter": "Soccer is the top sport in Paraguay!",
+        "early": "Soccer is the most popular sport in Paraguay. South America's soccer group is based near Asuncion!",
+        "growing": "Soccer is the most popular sport in Paraguay. The headquarters of South America's soccer federation is near Asuncion!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The Paraguayan harp is the national instrument. Its light wooden frame and quick plucked notes sound like rippling water.",
+      "levels": {
+        "starter": "The harp is Paraguay's special instrument. It sounds like running water!",
+        "early": "The Paraguayan harp is the national instrument. Its quick notes sound like rippling water!",
+        "growing": "The Paraguayan harp is the national instrument. It has a light wooden frame, and its quick plucked notes sound like rippling water."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Independence Day is celebrated on May 14 and 15 with parades, music, and flags of red, white, and blue.",
+      "levels": {
+        "starter": "Paraguay celebrates Independence Day in May! There are parades and music.",
+        "early": "Paraguay's Independence Day is on May 14 and 15. There are parades, music, and red, white, and blue flags!",
+        "growing": "Paraguay celebrates Independence Day on May 14 and 15. People enjoy parades, music, and flags of red, white, and blue!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Almost all of Paraguay's electricity comes from the power of flowing river water, making it one of the cleanest energy countries in the world.",
+      "levels": {
+        "starter": "Rivers make almost all of Paraguay's power! It is very clean power.",
+        "early": "Almost all of Paraguay's electricity comes from flowing river water. That makes it one of the cleanest energy countries!",
+        "growing": "Almost all of Paraguay's electricity comes from the power of flowing river water. This makes it one of the cleanest energy countries in the world!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Paraguay's president works in a grand white palace by the river in Asuncion that glows with lights at night.",
+      "levels": {
+        "starter": "The president works in a white palace! It glows at night.",
+        "early": "Paraguay's president works in a grand white palace in Asuncion. It glows with lights at night!",
+        "growing": "In Asuncion, Paraguay's president works in a grand white palace by the river. At night, it glows with lights!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Agustin Barrios, a guitarist from Paraguay, is considered one of the greatest guitar composers ever, and he sometimes performed in traditional Guarani dress.",
+      "levels": {
+        "starter": "Agustin Barrios played the guitar. He wrote great guitar music!",
+        "early": "Agustin Barrios was a guitarist from Paraguay. He is called one of the greatest guitar composers ever!",
+        "growing": "Agustin Barrios, a guitarist from Paraguay, is considered one of the greatest guitar composers ever. He sometimes performed in traditional Guarani dress!"
+      }
+    }
   ]
 }

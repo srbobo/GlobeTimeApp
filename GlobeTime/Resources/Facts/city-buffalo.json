@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-ny",
   "facts": [
-    { "topic": "geography", "text": "Buffalo sits at the eastern tip of Lake Erie, right where the Niagara River begins its journey toward the famous falls." },
-    { "topic": "landmarks", "text": "Niagara Falls, one of the most powerful waterfalls on Earth, is only about 20 miles from downtown Buffalo." },
-    { "topic": "food", "text": "Buffalo wings, spicy chicken wings served with blue cheese dressing and celery sticks, were invented at a Buffalo restaurant in 1964, and locals just call them wings." },
-    { "topic": "food", "text": "Beef on weck is a Buffalo sandwich of thin sliced roast beef on a roll topped with salt crystals and caraway seeds." },
-    { "topic": "food", "text": "Sponge candy, a crunchy honeycomb candy dipped in chocolate that melts in your mouth, is a sweet treat you will find all over Buffalo." },
-    { "topic": "population", "text": "About 280,000 people live in Buffalo, making it the second-largest city in New York State after New York City." },
-    { "topic": "language", "text": "Nobody is sure where Buffalo got its name. One story says it comes from French words for beautiful river, and people who live there are called Buffalonians." },
-    { "topic": "history", "text": "The Erie Canal opened in 1825 with Buffalo at its western end, and boats full of grain and goods made the little town boom into a big city." },
-    { "topic": "science", "text": "The grain elevator, a tall building that scoops grain up out of ships with buckets on a moving belt, was invented in Buffalo in 1842." },
-    { "topic": "history", "text": "In 1901, Buffalo hosted a huge world's fair that glowed with thousands of electric lights powered by Niagara Falls, earning it the nickname the City of Light." },
-    { "topic": "science", "text": "In 1896, electricity made by the rushing water of Niagara Falls was sent over wires more than 20 miles to Buffalo, one of the first long-distance power lines ever built." },
-    { "topic": "science", "text": "Modern air conditioning was designed in Buffalo in 1902 by an engineer named Willis Carrier, who wanted to help a printing company keep its paper from wrinkling in humid weather." },
-    { "topic": "landmarks", "text": "Buffalo City Hall is a 32-story tower decorated in bold Art Deco patterns, and visitors can climb to an open-air deck on top to see the lake and the city." },
-    { "topic": "landmarks", "text": "Buffalo has a famous house designed by Frank Lloyd Wright, with long low roofs and rows of art glass windows, called the Darwin Martin House." },
-    { "topic": "culture", "text": "Buffalo's parks were designed by Frederick Law Olmsted, the man who designed New York's Central Park, and they were the first connected park system in America." },
-    { "topic": "sports", "text": "Buffalo is one of the smallest cities with a National Football League team, the Bills, and the whole city turns red and blue on game days." },
-    { "topic": "geography", "text": "Buffalo gets about 8 feet of snow in a typical winter, because cold winds blowing across Lake Erie pick up moisture and dump it on the city as lake-effect snow." },
-    { "topic": "religion", "text": "Many Buffalo families are Catholic with Polish, Italian and Irish roots, and the city has grand old churches like Saint Joseph Cathedral downtown." },
-    { "topic": "holidays", "text": "The Monday after Easter, Buffalo throws the biggest Dyngus Day party in America, a Polish celebration with a parade, polka music and playful squirt guns." },
-    { "topic": "animals", "text": "Tifft Nature Preserve is a wild wetland inside Buffalo where deer, beavers and herons live just minutes from downtown." },
-    { "topic": "music", "text": "Buffalo's Kleinhans Music Hall is famous for its beautiful sound, and the Buffalo Philharmonic Orchestra plays concerts there." },
-    { "topic": "fun", "text": "A statue called Shark Girl sits on a bench by Buffalo's waterfront, a girl in a dress with the head of a shark, and visitors line up to sit next to her." },
-    { "topic": "people", "text": "Mark Twain, who wrote The Adventures of Tom Sawyer, lived in Buffalo for a while and worked for a newspaper there." },
-    { "topic": "government", "text": "Buffalo is where Theodore Roosevelt took the oath to become president in 1901, inside a house that is now a museum you can visit." },
-    { "topic": "geography", "text": "Across the Niagara River from Buffalo is Canada, and the Peace Bridge carries cars between the two countries in just a few minutes." }
+    {
+      "topic": "geography",
+      "text": "Buffalo sits at the eastern tip of Lake Erie, right where the Niagara River begins its journey toward the famous falls.",
+      "levels": {
+        "starter": "Buffalo sits by Lake Erie. The Niagara River starts there!",
+        "early": "Buffalo sits at the eastern tip of Lake Erie. That is where the Niagara River begins! It flows toward the famous falls.",
+        "growing": "Buffalo sits at the eastern tip of Lake Erie. That is right where the Niagara River begins its journey toward the famous falls."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Niagara Falls, one of the most powerful waterfalls on Earth, is only about 20 miles from downtown Buffalo.",
+      "levels": {
+        "starter": "Niagara Falls is close to Buffalo! It is a very strong waterfall.",
+        "early": "Niagara Falls is a super powerful waterfall. It is only about 20 miles from Buffalo!",
+        "growing": "Niagara Falls is one of the most powerful waterfalls on Earth. It is only about 20 miles from downtown Buffalo!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Buffalo wings, spicy chicken wings served with blue cheese dressing and celery sticks, were invented at a Buffalo restaurant in 1964, and locals just call them wings.",
+      "levels": {
+        "starter": "Buffalo wings come from Buffalo! People there just call them wings.",
+        "early": "Buffalo wings are spicy chicken wings. They were invented at a Buffalo restaurant! Locals just call them wings.",
+        "growing": "Buffalo wings are spicy chicken wings served with blue cheese dressing and celery sticks. They were invented at a Buffalo restaurant in 1964. Locals just call them wings!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Beef on weck is a Buffalo sandwich of thin sliced roast beef on a roll topped with salt crystals and caraway seeds.",
+      "levels": {
+        "starter": "Beef on weck is a Buffalo sandwich. The roll has salt on top!",
+        "early": "Beef on weck is a Buffalo sandwich. It has thin roast beef on a roll. Salt and seeds go on top!",
+        "growing": "Beef on weck is a Buffalo sandwich of thin sliced roast beef on a roll. The roll is topped with salt crystals and caraway seeds."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Sponge candy, a crunchy honeycomb candy dipped in chocolate that melts in your mouth, is a sweet treat you will find all over Buffalo.",
+      "levels": {
+        "starter": "Sponge candy is a crunchy treat! It melts in your mouth.",
+        "early": "Sponge candy is a crunchy treat dipped in chocolate. It melts in your mouth! You can find it all over Buffalo.",
+        "growing": "Sponge candy is a crunchy honeycomb candy dipped in chocolate that melts in your mouth. It is a sweet treat you will find all over Buffalo!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 280,000 people live in Buffalo, making it the second-largest city in New York State after New York City.",
+      "levels": {
+        "starter": "Buffalo is in New York State. Only New York City is bigger there!",
+        "early": "Almost 300,000 people live in Buffalo. It is the second biggest city in New York State!",
+        "growing": "About 280,000 people live in Buffalo. That makes it the second-largest city in New York State, after New York City."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Nobody is sure where Buffalo got its name. One story says it comes from French words for beautiful river, and people who live there are called Buffalonians.",
+      "levels": {
+        "starter": "Nobody knows how Buffalo got its name! People there are Buffalonians.",
+        "early": "Nobody is sure how Buffalo got its name. It may come from French words for beautiful river! People there are Buffalonians.",
+        "growing": "Nobody is sure where Buffalo got its name. One story says it comes from French words for beautiful river. People who live there are called Buffalonians!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The Erie Canal opened in 1825 with Buffalo at its western end, and boats full of grain and goods made the little town boom into a big city.",
+      "levels": {
+        "starter": "Buffalo was a little town. Then the Erie Canal opened! Buffalo grew big.",
+        "early": "The Erie Canal opened in 1825. Buffalo was at its western end! Boats full of grain helped the little town grow big.",
+        "growing": "The Erie Canal opened in 1825 with Buffalo at its western end. Boats full of grain and goods came through. They made the little town boom into a big city!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The grain elevator, a tall building that scoops grain up out of ships with buckets on a moving belt, was invented in Buffalo in 1842.",
+      "levels": {
+        "starter": "The first grain elevator was in Buffalo! It scoops grain out of ships.",
+        "early": "The grain elevator was invented in Buffalo in 1842. This tall building scoops grain out of ships!",
+        "growing": "The grain elevator was invented in Buffalo in 1842. It is a tall building that scoops grain up out of ships. Buckets on a moving belt do the scooping!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1901, Buffalo hosted a huge world's fair that glowed with thousands of electric lights powered by Niagara Falls, earning it the nickname the City of Light.",
+      "levels": {
+        "starter": "Buffalo had a fair full of lights! It became the City of Light.",
+        "early": "In 1901, Buffalo had a huge world's fair. Thousands of lights glowed, powered by Niagara Falls! Buffalo became the City of Light.",
+        "growing": "In 1901, Buffalo hosted a huge world's fair. It glowed with thousands of electric lights powered by Niagara Falls. That earned Buffalo the nickname the City of Light!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "In 1896, electricity made by the rushing water of Niagara Falls was sent over wires more than 20 miles to Buffalo, one of the first long-distance power lines ever built.",
+      "levels": {
+        "starter": "Niagara Falls made power long ago. Wires sent it to Buffalo!",
+        "early": "In 1896, rushing water at Niagara Falls made electricity. Wires carried it more than 20 miles to Buffalo!",
+        "growing": "In 1896, the rushing water of Niagara Falls made electricity. Wires sent it more than 20 miles to Buffalo! That was one of the first long-distance power lines ever built."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Modern air conditioning was designed in Buffalo in 1902 by an engineer named Willis Carrier, who wanted to help a printing company keep its paper from wrinkling in humid weather.",
+      "levels": {
+        "starter": "Modern air conditioning began in Buffalo! It helped keep paper flat.",
+        "early": "Willis Carrier designed modern air conditioning in Buffalo. He wanted to keep paper from wrinkling in damp weather!",
+        "growing": "Modern air conditioning was designed in Buffalo in 1902 by an engineer named Willis Carrier. He wanted to help a printing company keep its paper from wrinkling in humid weather."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Buffalo City Hall is a 32-story tower decorated in bold Art Deco patterns, and visitors can climb to an open-air deck on top to see the lake and the city.",
+      "levels": {
+        "starter": "Buffalo City Hall is a tall tower. Go up top to see the lake!",
+        "early": "Buffalo City Hall is a 32-story tower with bold patterns. From the deck on top, you can see the lake!",
+        "growing": "Buffalo City Hall is a 32-story tower decorated in bold Art Deco patterns. Visitors can climb to an open-air deck on top. From there, they see the lake and the city!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Buffalo has a famous house designed by Frank Lloyd Wright, with long low roofs and rows of art glass windows, called the Darwin Martin House.",
+      "levels": {
+        "starter": "Buffalo has a famous house. It has long, low roofs!",
+        "early": "Frank Lloyd Wright designed a famous house in Buffalo. It has long, low roofs and rows of glass windows!",
+        "growing": "Buffalo has a famous house designed by Frank Lloyd Wright, called the Darwin Martin House. It has long, low roofs and rows of art glass windows."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Buffalo's parks were designed by Frederick Law Olmsted, the man who designed New York's Central Park, and they were the first connected park system in America.",
+      "levels": {
+        "starter": "Buffalo's parks connect to each other. That was a first in America!",
+        "early": "The man who designed Central Park planned Buffalo's parks. They were America's first connected park system!",
+        "growing": "Frederick Law Olmsted designed New York's Central Park. He also designed Buffalo's parks! They were the first connected park system in America."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Buffalo is one of the smallest cities with a National Football League team, the Bills, and the whole city turns red and blue on game days.",
+      "levels": {
+        "starter": "The Bills play football in Buffalo! The whole city turns red and blue.",
+        "early": "Buffalo's football team is the Bills. Few cities so small have a pro team! Game days turn the city red and blue.",
+        "growing": "Buffalo is one of the smallest cities with a National Football League team, the Bills. On game days, the whole city turns red and blue!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Buffalo gets about 8 feet of snow in a typical winter, because cold winds blowing across Lake Erie pick up moisture and dump it on the city as lake-effect snow.",
+      "levels": {
+        "starter": "Buffalo gets lots and lots of snow! Winds over Lake Erie bring it.",
+        "early": "Buffalo gets about 8 feet of snow most winters! Cold winds blow across Lake Erie and bring the snow.",
+        "growing": "Buffalo gets about 8 feet of snow in a typical winter. Cold winds blowing across Lake Erie pick up moisture and dump it on the city. It is called lake-effect snow!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many Buffalo families are Catholic with Polish, Italian and Irish roots, and the city has grand old churches like Saint Joseph Cathedral downtown.",
+      "levels": {
+        "starter": "Many in Buffalo are Catholic. The city has grand old churches!",
+        "early": "Many Buffalo families are Catholic. Their roots are Polish, Italian, and Irish. Saint Joseph Cathedral is a grand old church downtown!",
+        "growing": "Many Buffalo families are Catholic, with Polish, Italian, and Irish roots. The city has grand old churches like Saint Joseph Cathedral downtown."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "The Monday after Easter, Buffalo throws the biggest Dyngus Day party in America, a Polish celebration with a parade, polka music and playful squirt guns.",
+      "levels": {
+        "starter": "Buffalo has a big Dyngus Day party! People play with squirt guns.",
+        "early": "The Monday after Easter is Dyngus Day. Buffalo has the biggest party in America! There is polka music and squirt guns.",
+        "growing": "The Monday after Easter, Buffalo throws the biggest Dyngus Day party in America. This Polish celebration has a parade, polka music, and playful squirt guns!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Tifft Nature Preserve is a wild wetland inside Buffalo where deer, beavers and herons live just minutes from downtown.",
+      "levels": {
+        "starter": "A wild wetland is inside Buffalo! Deer and beavers live there.",
+        "early": "Tifft Nature Preserve is a wild wetland inside Buffalo. Deer, beavers, and herons live there! It is just minutes from downtown.",
+        "growing": "Tifft Nature Preserve is a wild wetland inside Buffalo. Deer, beavers, and herons live there, just minutes from downtown!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Buffalo's Kleinhans Music Hall is famous for its beautiful sound, and the Buffalo Philharmonic Orchestra plays concerts there.",
+      "levels": {
+        "starter": "Kleinhans Music Hall is in Buffalo. It sounds so good inside!",
+        "early": "Kleinhans Music Hall is famous for its beautiful sound. The Buffalo Philharmonic Orchestra plays there!",
+        "growing": "Buffalo's Kleinhans Music Hall is famous for its beautiful sound. That is where the Buffalo Philharmonic Orchestra plays its concerts!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "A statue called Shark Girl sits on a bench by Buffalo's waterfront, a girl in a dress with the head of a shark, and visitors line up to sit next to her.",
+      "levels": {
+        "starter": "Shark Girl is a statue in Buffalo! She has the head of a shark.",
+        "early": "Shark Girl is a statue in Buffalo. She is a girl with a shark head! Visitors line up to sit by her.",
+        "growing": "A statue called Shark Girl sits on a bench by Buffalo's waterfront. She is a girl in a dress with the head of a shark! Visitors line up to sit by her."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Mark Twain, who wrote The Adventures of Tom Sawyer, lived in Buffalo for a while and worked for a newspaper there.",
+      "levels": {
+        "starter": "Mark Twain once lived in Buffalo! He wrote about Tom Sawyer.",
+        "early": "Mark Twain wrote The Adventures of Tom Sawyer. He lived in Buffalo for a while. He worked for a newspaper there!",
+        "growing": "Mark Twain lived in Buffalo for a while and worked for a newspaper there. He wrote The Adventures of Tom Sawyer!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Buffalo is where Theodore Roosevelt took the oath to become president in 1901, inside a house that is now a museum you can visit.",
+      "levels": {
+        "starter": "Theodore Roosevelt became president in Buffalo! You can visit the house.",
+        "early": "Theodore Roosevelt became president in Buffalo in 1901. It happened inside a house. Now that house is a museum!",
+        "growing": "Buffalo is where Theodore Roosevelt took the oath to become president in 1901. He took it inside a house that is now a museum you can visit!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Across the Niagara River from Buffalo is Canada, and the Peace Bridge carries cars between the two countries in just a few minutes.",
+      "levels": {
+        "starter": "Canada is across the river from Buffalo! A bridge takes cars there fast.",
+        "early": "Canada is just across the Niagara River from Buffalo. The Peace Bridge carries cars between the two countries!",
+        "growing": "Across the Niagara River from Buffalo is Canada. The Peace Bridge carries cars between the two countries in just a few minutes!"
+      }
+    }
   ]
 }

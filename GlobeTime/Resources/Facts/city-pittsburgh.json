@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-pa",
   "facts": [
-    { "topic": "geography", "text": "Pittsburgh sits where two rivers, the Allegheny and the Monongahela, flow together to form a third river, the mighty Ohio. Downtown is a triangle squeezed between them." },
-    { "topic": "geography", "text": "Pittsburgh is a city of steep hills. From the top of Mount Washington, you can look straight down on the skyscrapers, the rivers, and the bridges all at once." },
-    { "topic": "landmarks", "text": "Pittsburgh is called the City of Bridges. It has about 446 bridges, which is more than Venice, Italy, the famous city built on water!" },
-    { "topic": "landmarks", "text": "Three bright yellow bridges cross the Allegheny River side by side. They look almost exactly alike, and people call them the Three Sisters." },
-    { "topic": "landmarks", "text": "Two old cable cars called inclines carry people up and down Mount Washington. They have been climbing the hill for more than 140 years and still run every day." },
-    { "topic": "landmarks", "text": "The Cathedral of Learning is a 42-story school building that looks like a castle. It is the tallest building made just for learning in the whole Western Hemisphere." },
-    { "topic": "landmarks", "text": "At the very tip of downtown, a huge fountain shoots water high into the air right where the rivers meet. The park around it is called the Point." },
-    { "topic": "history", "text": "A long time ago, Pittsburgh made more steel than almost anywhere on Earth. The glowing mills lit up the night sky, and people nicknamed it the Steel City." },
-    { "topic": "history", "text": "The city is named after William Pitt, a British leader, and it started as a fort. Pittsburgh is one of the only American cities whose name ends with the letters b-u-r-g-h." },
-    { "topic": "population", "text": "About 300,000 people live inside Pittsburgh, and more than 2 million live in the towns and neighborhoods spread across the hills around it." },
-    { "topic": "language", "text": "Pittsburghers have their own way of talking. Instead of saying you all, many say yinz, and a nosy person is called nebby." },
-    { "topic": "culture", "text": "Pittsburgh's football, baseball, and hockey teams all wear the same colors, black and gold. It is the only big American city where every major team matches!" },
-    { "topic": "sports", "text": "At Pittsburgh Pirates baseball games, people dressed as giant pierogies race around the field while the crowd cheers for their favorite dumpling." },
-    { "topic": "food", "text": "Pittsburgh's most famous sandwich is stuffed with meat, cheese, coleslaw, and a handful of french fries, all piled right inside the bread." },
-    { "topic": "food", "text": "Pierogies are a favorite food here. They are soft dumplings filled with potato and cheese, brought to Pittsburgh by families from Poland and nearby countries." },
-    { "topic": "food", "text": "Heinz ketchup was born in Pittsburgh. A man named Henry John Heinz started selling his sauces here, and the company still has its name all over the city." },
-    { "topic": "people", "text": "Fred Rogers filmed his gentle television show, Mister Rogers' Neighborhood, in Pittsburgh for more than 30 years. You can see his sweater and sneakers in a museum here." },
-    { "topic": "people", "text": "The artist Andy Warhol, famous for painting soup cans and bright portraits, grew up in Pittsburgh. A seven-story museum here is filled with his art." },
-    { "topic": "science", "text": "At the University of Pittsburgh, a scientist named Jonas Salk created the first vaccine that stopped polio, a disease that once scared families everywhere." },
-    { "topic": "science", "text": "The Carnegie Museum of Natural History in Pittsburgh has one of the best dinosaur collections anywhere, including real skeletons of Tyrannosaurus rex and a long-necked Diplodocus." },
-    { "topic": "science", "text": "Pittsburgh is a world center for robots. Scientists at Carnegie Mellon University build robots that walk, roll, and even drive cars by themselves." },
-    { "topic": "animals", "text": "The National Aviary in Pittsburgh is the biggest bird zoo in the country. Penguins, flamingos, and colorful parrots live there, and some birds fly right over your head." },
-    { "topic": "religion", "text": "Pittsburgh's hills are dotted with church steeples and golden onion-shaped domes, built by families who came from Italy, Poland, Ukraine, and many other countries." },
-    { "topic": "music", "text": "Stephen Foster, who wrote Oh! Susanna and other songs people still sing, was born in Pittsburgh. Later, the city became a home for great jazz musicians, too." },
-    { "topic": "fun", "text": "Drivers coming through the Fort Pitt Tunnel pop out to see the whole glittering skyline all at once. Some people say Pittsburgh is the only city with a front door." }
+    {
+      "topic": "geography",
+      "text": "Pittsburgh sits where two rivers, the Allegheny and the Monongahela, flow together to form a third river, the mighty Ohio. Downtown is a triangle squeezed between them.",
+      "levels": {
+        "starter": "Two rivers meet in Pittsburgh. They make a third river!",
+        "early": "Two rivers meet in Pittsburgh to form the Ohio River. Downtown is a triangle between them!",
+        "growing": "Pittsburgh sits where the Allegheny and Monongahela rivers flow together. They form a third river, the mighty Ohio. Downtown is a triangle squeezed between them!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Pittsburgh is a city of steep hills. From the top of Mount Washington, you can look straight down on the skyscrapers, the rivers, and the bridges all at once.",
+      "levels": {
+        "starter": "Pittsburgh has steep hills! From one, you see the whole city.",
+        "early": "Pittsburgh is a city of steep hills. From Mount Washington, you can see rivers and bridges below!",
+        "growing": "Pittsburgh is a city of steep hills. From the top of Mount Washington, you can look down on skyscrapers, rivers, and bridges!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Pittsburgh is called the City of Bridges. It has about 446 bridges, which is more than Venice, Italy, the famous city built on water!",
+      "levels": {
+        "starter": "Pittsburgh has so many bridges! It has more than Venice.",
+        "early": "Pittsburgh is called the City of Bridges. It has about 446 bridges! That is more than Venice, Italy.",
+        "growing": "Pittsburgh is called the City of Bridges. It has about 446 bridges! That is more than Venice, Italy, the famous city built on water."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Three bright yellow bridges cross the Allegheny River side by side. They look almost exactly alike, and people call them the Three Sisters.",
+      "levels": {
+        "starter": "Three yellow bridges stand side by side. They are called the Three Sisters!",
+        "early": "Three yellow bridges cross the Allegheny River side by side. They look almost alike! People call them the Three Sisters.",
+        "growing": "Three bright yellow bridges cross the Allegheny River side by side. They look almost exactly alike, and people call them the Three Sisters!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Two old cable cars called inclines carry people up and down Mount Washington. They have been climbing the hill for more than 140 years and still run every day.",
+      "levels": {
+        "starter": "Old cable cars climb Mount Washington! They still run every day.",
+        "early": "Two old cable cars called inclines go up Mount Washington. They have climbed it for more than 140 years!",
+        "growing": "Two old cable cars called inclines carry people up and down Mount Washington. They have climbed the hill for more than 140 years. They still run every day!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Cathedral of Learning is a 42-story school building that looks like a castle. It is the tallest building made just for learning in the whole Western Hemisphere.",
+      "levels": {
+        "starter": "A school looks like a tall castle! It is in Pittsburgh.",
+        "early": "The Cathedral of Learning looks like a castle! It is a school that is 42 stories tall.",
+        "growing": "The Cathedral of Learning is a 42-story school building that looks like a castle. No building made just for learning in the Western Hemisphere is taller!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "At the very tip of downtown, a huge fountain shoots water high into the air right where the rivers meet. The park around it is called the Point.",
+      "levels": {
+        "starter": "A huge fountain shoots water up high! It is where the rivers meet.",
+        "early": "A huge fountain shoots water high where the rivers meet. The park around it is called the Point!",
+        "growing": "At the tip of downtown Pittsburgh, a huge fountain shoots water high into the air. It sits right where the rivers meet, in a park called the Point."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "A long time ago, Pittsburgh made more steel than almost anywhere on Earth. The glowing mills lit up the night sky, and people nicknamed it the Steel City.",
+      "levels": {
+        "starter": "Long ago, Pittsburgh made lots of steel! It is the Steel City.",
+        "early": "Long ago, Pittsburgh made more steel than almost anywhere! Glowing mills lit up the night sky. It is called the Steel City.",
+        "growing": "Long ago, Pittsburgh made more steel than almost anywhere on Earth. The glowing mills lit up the night sky, and people nicknamed it the Steel City."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The city is named after William Pitt, a British leader, and it started as a fort. Pittsburgh is one of the only American cities whose name ends with the letters b-u-r-g-h.",
+      "levels": {
+        "starter": "Pittsburgh is named for William Pitt. It started as a fort!",
+        "early": "Pittsburgh is named after William Pitt, a British leader. Its name ends with b-u-r-g-h! Very few American cities end that way.",
+        "growing": "Pittsburgh is named after William Pitt, a British leader, and it started as a fort. It is one of the only American cities whose name ends with b-u-r-g-h!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 300,000 people live inside Pittsburgh, and more than 2 million live in the towns and neighborhoods spread across the hills around it.",
+      "levels": {
+        "starter": "Lots of people live in Pittsburgh! More live in the hills nearby.",
+        "early": "About 300,000 people live in Pittsburgh. More than 2 million live in the hills around it!",
+        "growing": "About 300,000 people live inside Pittsburgh. More than 2 million live in the towns and neighborhoods across the hills around it."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Pittsburghers have their own way of talking. Instead of saying you all, many say yinz, and a nosy person is called nebby.",
+      "levels": {
+        "starter": "People in Pittsburgh say yinz! It means you all.",
+        "early": "Pittsburghers have their own way of talking. Many say yinz instead of you all! A nosy person is nebby.",
+        "growing": "Pittsburghers have their own way of talking. Instead of saying you all, many say yinz. A nosy person is called nebby!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Pittsburgh's football, baseball, and hockey teams all wear the same colors, black and gold. It is the only big American city where every major team matches!",
+      "levels": {
+        "starter": "Pittsburgh teams all wear black and gold! They all match.",
+        "early": "Pittsburgh's big sports teams all wear black and gold! No other big American city matches like that.",
+        "growing": "Pittsburgh's football, baseball, and hockey teams all wear black and gold. No other big American city has every major team matching!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "At Pittsburgh Pirates baseball games, people dressed as giant pierogies race around the field while the crowd cheers for their favorite dumpling.",
+      "levels": {
+        "starter": "People dress as giant dumplings. They race at Pirates games!",
+        "early": "At Pirates baseball games, people dressed as giant pierogies race! The crowd cheers for their favorite.",
+        "growing": "At Pittsburgh Pirates baseball games, people dressed as giant pierogies race around the field. The crowd cheers for their favorite dumpling!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Pittsburgh's most famous sandwich is stuffed with meat, cheese, coleslaw, and a handful of french fries, all piled right inside the bread.",
+      "levels": {
+        "starter": "Pittsburgh has a big sandwich! French fries go inside.",
+        "early": "Pittsburgh's most famous sandwich has meat, cheese, and coleslaw. French fries go right inside!",
+        "growing": "Pittsburgh's most famous sandwich is stuffed with meat, cheese, and coleslaw. A handful of french fries gets piled right inside the bread too!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Pierogies are a favorite food here. They are soft dumplings filled with potato and cheese, brought to Pittsburgh by families from Poland and nearby countries.",
+      "levels": {
+        "starter": "Pierogies are soft dumplings. They have potato and cheese inside!",
+        "early": "Pierogies are soft dumplings filled with potato and cheese. Families from Poland brought them to Pittsburgh!",
+        "growing": "Pierogies are a favorite food in Pittsburgh. They are soft dumplings filled with potato and cheese. Families from Poland and nearby countries brought them here!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Heinz ketchup was born in Pittsburgh. A man named Henry John Heinz started selling his sauces here, and the company still has its name all over the city.",
+      "levels": {
+        "starter": "Heinz ketchup began in Pittsburgh! Its name is all over town.",
+        "early": "Heinz ketchup was born in Pittsburgh! Henry John Heinz started selling his sauces there.",
+        "growing": "Heinz ketchup was born in Pittsburgh. A man named Henry John Heinz started selling his sauces there. The company's name is still all over the city!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Fred Rogers filmed his gentle television show, Mister Rogers' Neighborhood, in Pittsburgh for more than 30 years. You can see his sweater and sneakers in a museum here.",
+      "levels": {
+        "starter": "Mister Rogers made his show in Pittsburgh! You can see his sweater.",
+        "early": "Fred Rogers filmed his gentle TV show in Pittsburgh. It was Mister Rogers' Neighborhood! His sweater is in a museum there.",
+        "growing": "Fred Rogers filmed his gentle TV show in Pittsburgh for more than 30 years. It was called Mister Rogers' Neighborhood! You can see his sweater and sneakers in a museum there."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "The artist Andy Warhol, famous for painting soup cans and bright portraits, grew up in Pittsburgh. A seven-story museum here is filled with his art.",
+      "levels": {
+        "starter": "Andy Warhol painted soup cans! He grew up in Pittsburgh.",
+        "early": "Andy Warhol was an artist famous for painting soup cans. He grew up in Pittsburgh! A big museum there has his art.",
+        "growing": "The artist Andy Warhol was famous for painting soup cans and bright portraits. He grew up in Pittsburgh, where a seven-story museum is filled with his art!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "At the University of Pittsburgh, a scientist named Jonas Salk created the first vaccine that stopped polio, a disease that once scared families everywhere.",
+      "levels": {
+        "starter": "Jonas Salk worked in Pittsburgh. He made the first polio vaccine!",
+        "early": "Jonas Salk was a scientist in Pittsburgh. He made the first vaccine that stopped polio!",
+        "growing": "Jonas Salk was a scientist at the University of Pittsburgh. He created the first vaccine that stopped polio. Polio was a disease that once scared families everywhere."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Carnegie Museum of Natural History in Pittsburgh has one of the best dinosaur collections anywhere, including real skeletons of Tyrannosaurus rex and a long-necked Diplodocus.",
+      "levels": {
+        "starter": "A Pittsburgh museum has real dinosaur bones! One has a very long neck.",
+        "early": "The Carnegie Museum in Pittsburgh has great dinosaur skeletons. It has a real Tyrannosaurus rex!",
+        "growing": "Pittsburgh's Carnegie Museum of Natural History has one of the best dinosaur collections anywhere. It has real skeletons of Tyrannosaurus rex and a long-necked Diplodocus!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Pittsburgh is a world center for robots. Scientists at Carnegie Mellon University build robots that walk, roll, and even drive cars by themselves.",
+      "levels": {
+        "starter": "Pittsburgh is a big robot city! Some robots drive cars.",
+        "early": "Pittsburgh is a world center for robots. Scientists there build robots that walk, roll, and drive cars!",
+        "growing": "Pittsburgh is a world center for robots. At Carnegie Mellon University, scientists build robots that walk, roll, and drive cars by themselves!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The National Aviary in Pittsburgh is the biggest bird zoo in the country. Penguins, flamingos, and colorful parrots live there, and some birds fly right over your head.",
+      "levels": {
+        "starter": "Pittsburgh has a big bird zoo! Some birds fly over your head.",
+        "early": "Pittsburgh has the biggest bird zoo in the country! Penguins and flamingos live there. Some birds fly right over your head!",
+        "growing": "The National Aviary in Pittsburgh is the biggest bird zoo in the country. Penguins, flamingos, and colorful parrots live there. Some birds fly right over your head!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Pittsburgh's hills are dotted with church steeples and golden onion-shaped domes, built by families who came from Italy, Poland, Ukraine, and many other countries.",
+      "levels": {
+        "starter": "Pittsburgh has lots of churches! Some have gold domes.",
+        "early": "Pittsburgh's hills are dotted with church steeples and golden domes. Families from many countries built them!",
+        "growing": "Pittsburgh's hills are dotted with church steeples and golden onion-shaped domes. Families from Italy, Poland, Ukraine, and many other countries built them."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Stephen Foster, who wrote Oh! Susanna and other songs people still sing, was born in Pittsburgh. Later, the city became a home for great jazz musicians, too.",
+      "levels": {
+        "starter": "Stephen Foster wrote songs we still sing! He was born in Pittsburgh.",
+        "early": "Stephen Foster was born in Pittsburgh. He wrote songs people still sing! Later, great jazz musicians lived there too.",
+        "growing": "Stephen Foster, born in Pittsburgh, wrote Oh! Susanna and other songs people still sing. Later, the city became a home for great jazz musicians too!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Drivers coming through the Fort Pitt Tunnel pop out to see the whole glittering skyline all at once. Some people say Pittsburgh is the only city with a front door.",
+      "levels": {
+        "starter": "Cars pop out of a tunnel. Then they see the whole city!",
+        "early": "Drivers pop out of the Fort Pitt Tunnel. Then they see the whole glittering city! Some say it is a front door.",
+        "growing": "Drivers come through the Fort Pitt Tunnel. They pop out to see the whole glittering skyline at once! Some people say Pittsburgh is the only city with a front door."
+      }
+    }
   ]
 }

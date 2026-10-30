@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-va",
   "facts": [
-    { "topic": "geography", "text": "Richmond is the capital of Virginia and sits on the James River, about 100 miles south of Washington, the capital of the whole country." },
-    { "topic": "geography", "text": "The James River tumbles over rocks and rapids right through downtown Richmond, so kayakers can paddle whitewater with skyscrapers in the background." },
-    { "topic": "geography", "text": "Belle Isle is a rocky island in the James River that you reach by a footbridge hanging under a highway bridge, and people love to picnic on its big flat rocks." },
-    { "topic": "geography", "text": "Richmond is nicknamed the River City, and its old canal path along the James River is a favorite place for a stroll." },
-    { "topic": "population", "text": "About 230,000 people live in Richmond, and more than a million live in the towns and suburbs around it." },
-    { "topic": "landmarks", "text": "The Virginia State Capitol in Richmond was designed by Thomas Jefferson to look like an ancient Roman temple, with tall white columns in front." },
-    { "topic": "landmarks", "text": "Inside the Capitol stands a life-size marble statue of George Washington, the only statue he ever posed for in person." },
-    { "topic": "landmarks", "text": "Maymont is a huge old estate in Richmond that was given to the city, with fancy gardens, a Japanese garden, and a farm where kids can meet goats and cows." },
-    { "topic": "landmarks", "text": "The Science Museum of Virginia in Richmond fills a grand old train station with a giant dome, and it has a planetarium for stargazing indoors." },
-    { "topic": "landmarks", "text": "The Virginia Museum of Fine Arts in Richmond is free to visit and holds a famous collection of jeweled Faberge eggs made for Russian royalty." },
-    { "topic": "culture", "text": "Richmond is covered in colorful murals, and artists from around the world have painted giant pictures on the sides of its buildings." },
-    { "topic": "culture", "text": "At the Byrd Theatre in Richmond, a movie palace built almost a hundred years ago, a mighty organ rises up out of the floor before Saturday shows." },
-    { "topic": "food", "text": "A Richmond bakery has been making boxed lunches for about a hundred years, each with a sandwich, a deviled egg, and a cupcake frosted upside down." },
-    { "topic": "food", "text": "People in Richmond love ham biscuits, which are soft, buttery biscuits stuffed with thin slices of salty Virginia ham." },
-    { "topic": "language", "text": "Richmond is pronounced Rich-mund, and the people who live there speak English, often with a gentle Southern accent." },
-    { "topic": "religion", "text": "Richmond has many historic churches, and it is also home to one of the oldest Jewish congregations in the United States, started more than 200 years ago." },
-    { "topic": "history", "text": "Richmond got its name because a founder thought the view of the James River looked like the view from Richmond upon Thames near London, England." },
-    { "topic": "history", "text": "In a white church on a Richmond hill, Patrick Henry gave a famous speech asking for freedom shortly before the American Revolution began." },
-    { "topic": "science", "text": "Richmond had the first successful electric streetcar system in the country, with trolleys humming along its streets more than 130 years ago." },
-    { "topic": "animals", "text": "Huge fish called Atlantic sturgeon swim up the James River through Richmond every fall, and sometimes they leap right out of the water." },
-    { "topic": "sports", "text": "Richmond's baseball team is called the Flying Squirrels, and its soccer team, the Kickers, is one of the oldest professional soccer clubs in America." },
-    { "topic": "music", "text": "Every October, the Richmond Folk Festival fills the riverfront with free music from all over the world, from fiddles to drums to bagpipes." },
-    { "topic": "people", "text": "Arthur Ashe, the first Black man to win the Wimbledon tennis championship, grew up in Richmond, and a street and a statue there honor him." },
-    { "topic": "government", "text": "Virginia's governor lives in a mansion next to the Capitol in Richmond that has been home to governors for more than 200 years, longer than any other in the country." },
-    { "topic": "holidays", "text": "In December, some Richmond neighborhoods cover their houses in so many thousands of Christmas lights that people ride tour buses just to see them." }
+    {
+      "topic": "geography",
+      "text": "Richmond is the capital of Virginia and sits on the James River, about 100 miles south of Washington, the capital of the whole country.",
+      "levels": {
+        "starter": "Richmond is the capital of Virginia. It sits on the James River!",
+        "early": "Richmond is the capital of Virginia. It is about 100 miles south of Washington!",
+        "growing": "Richmond is the capital of Virginia and sits on the James River. It is about 100 miles south of Washington, the capital of the whole country."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The James River tumbles over rocks and rapids right through downtown Richmond, so kayakers can paddle whitewater with skyscrapers in the background.",
+      "levels": {
+        "starter": "A wild river runs through Richmond! People paddle by tall buildings.",
+        "early": "The James River rushes over rocks right through Richmond. Kayakers paddle past tall buildings!",
+        "growing": "The James River tumbles over rocks and rapids right through downtown Richmond. Kayakers can paddle whitewater with skyscrapers in the background!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Belle Isle is a rocky island in the James River that you reach by a footbridge hanging under a highway bridge, and people love to picnic on its big flat rocks.",
+      "levels": {
+        "starter": "Belle Isle is a rocky island. People picnic on its big rocks!",
+        "early": "Belle Isle is a rocky island in the James River. You walk there on a bridge under a highway!",
+        "growing": "Belle Isle is a rocky island in the James River. You reach it by a footbridge hanging under a highway bridge. People love to picnic on its big flat rocks!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Richmond is nicknamed the River City, and its old canal path along the James River is a favorite place for a stroll.",
+      "levels": {
+        "starter": "Richmond is called the River City. People like to walk by the river!",
+        "early": "Richmond is nicknamed the River City. People love to walk its old canal path!",
+        "growing": "Richmond is nicknamed the River City. Its old canal path along the James River is a favorite place for a stroll."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 230,000 people live in Richmond, and more than a million live in the towns and suburbs around it.",
+      "levels": {
+        "starter": "Lots of people live in Richmond. Even more live close by!",
+        "early": "About 230,000 people live in Richmond. Over a million live in towns around it!",
+        "growing": "About 230,000 people live in Richmond. More than a million people live in the towns and suburbs around it."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Virginia State Capitol in Richmond was designed by Thomas Jefferson to look like an ancient Roman temple, with tall white columns in front.",
+      "levels": {
+        "starter": "Thomas Jefferson designed the Capitol here. It looks like an old Roman temple!",
+        "early": "Thomas Jefferson designed the Virginia State Capitol. It looks like an old Roman temple!",
+        "growing": "Thomas Jefferson designed the Virginia State Capitol in Richmond. He made it look like an ancient Roman temple, with tall white columns in front."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Inside the Capitol stands a life-size marble statue of George Washington, the only statue he ever posed for in person.",
+      "levels": {
+        "starter": "A statue of George Washington is inside. He posed for it himself!",
+        "early": "Inside the Capitol stands a marble statue of George Washington. It is the only statue he ever posed for!",
+        "growing": "Inside the Capitol stands a life-size marble statue of George Washington. It is the only statue he ever posed for in person!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Maymont is a huge old estate in Richmond that was given to the city, with fancy gardens, a Japanese garden, and a farm where kids can meet goats and cows.",
+      "levels": {
+        "starter": "Maymont has big gardens and a farm. Kids can meet goats and cows!",
+        "early": "Maymont is a huge old estate in Richmond. It has a Japanese garden and a farm with goats!",
+        "growing": "Maymont is a huge old estate given to Richmond. It has fancy gardens and a Japanese garden. There is also a farm where kids can meet goats and cows!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Science Museum of Virginia in Richmond fills a grand old train station with a giant dome, and it has a planetarium for stargazing indoors.",
+      "levels": {
+        "starter": "An old train station holds a museum! You can see stars inside.",
+        "early": "Virginia's science museum fills an old train station. You can stargaze indoors in its planetarium!",
+        "growing": "The Science Museum of Virginia fills a grand old train station with a giant dome. It has a planetarium for stargazing indoors!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Virginia Museum of Fine Arts in Richmond is free to visit and holds a famous collection of jeweled Faberge eggs made for Russian royalty.",
+      "levels": {
+        "starter": "A Richmond museum has jeweled eggs! They were made for Russian royals.",
+        "early": "The Virginia Museum of Fine Arts is free to visit! It has jeweled eggs made for Russian royalty.",
+        "growing": "The Virginia Museum of Fine Arts in Richmond is free to visit. It holds a famous collection of jeweled Faberge eggs made for Russian royalty!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Richmond is covered in colorful murals, and artists from around the world have painted giant pictures on the sides of its buildings.",
+      "levels": {
+        "starter": "Richmond has lots of big wall paintings! They have lots of colors.",
+        "early": "Richmond is covered in colorful murals! Artists from around the world painted giant pictures on buildings.",
+        "growing": "Richmond is covered in colorful murals. Artists from around the world have painted giant pictures on the sides of its buildings!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "At the Byrd Theatre in Richmond, a movie palace built almost a hundred years ago, a mighty organ rises up out of the floor before Saturday shows.",
+      "levels": {
+        "starter": "An old movie theater is in Richmond. An organ rises out of the floor!",
+        "early": "The Byrd Theatre in Richmond is almost 100 years old. Before Saturday shows, a big organ rises from the floor!",
+        "growing": "The Byrd Theatre in Richmond is a movie palace built almost a hundred years ago. Before Saturday shows, a mighty organ rises up out of the floor!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A Richmond bakery has been making boxed lunches for about a hundred years, each with a sandwich, a deviled egg, and a cupcake frosted upside down.",
+      "levels": {
+        "starter": "A bakery in Richmond makes box lunches. The cupcake is frosted upside down!",
+        "early": "A Richmond bakery makes boxed lunches with a deviled egg. Each cupcake is frosted upside down!",
+        "growing": "A Richmond bakery has been making boxed lunches for about a hundred years. Each one has a sandwich, a deviled egg, and a cupcake frosted upside down!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "People in Richmond love ham biscuits, which are soft, buttery biscuits stuffed with thin slices of salty Virginia ham.",
+      "levels": {
+        "starter": "People in Richmond love ham biscuits! They are soft and salty.",
+        "early": "People in Richmond love ham biscuits. Soft, buttery biscuits are stuffed with salty Virginia ham!",
+        "growing": "People in Richmond love ham biscuits. They are soft, buttery biscuits stuffed with thin slices of salty Virginia ham!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Richmond is pronounced Rich-mund, and the people who live there speak English, often with a gentle Southern accent.",
+      "levels": {
+        "starter": "Say Richmond like Rich-mund! People there speak English.",
+        "early": "Richmond is said like Rich-mund. People there speak English, often with a Southern accent!",
+        "growing": "Richmond is pronounced Rich-mund. The people who live there speak English, often with a gentle Southern accent."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Richmond has many historic churches, and it is also home to one of the oldest Jewish congregations in the United States, started more than 200 years ago.",
+      "levels": {
+        "starter": "Richmond has many old churches. Its Jewish group is very old too!",
+        "early": "Richmond has many historic churches. It also has one of America's oldest Jewish congregations!",
+        "growing": "Richmond has many historic churches. It is also home to one of the oldest Jewish congregations in the United States. It started more than 200 years ago!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Richmond got its name because a founder thought the view of the James River looked like the view from Richmond upon Thames near London, England.",
+      "levels": {
+        "starter": "Richmond is named for an English place! The river views looked alike.",
+        "early": "Richmond got its name from a town near London, England. A founder thought the river views looked alike!",
+        "growing": "Richmond is named after Richmond upon Thames, near London, England. A founder thought the view of the James River looked just like the view there!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In a white church on a Richmond hill, Patrick Henry gave a famous speech asking for freedom shortly before the American Revolution began.",
+      "levels": {
+        "starter": "Patrick Henry gave a big speech here. He asked for freedom!",
+        "early": "Patrick Henry gave a famous speech in a Richmond church. He asked for freedom!",
+        "growing": "Patrick Henry gave a famous speech in a white church on a Richmond hill. He asked for freedom shortly before the American Revolution began."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Richmond had the first successful electric streetcar system in the country, with trolleys humming along its streets more than 130 years ago.",
+      "levels": {
+        "starter": "Richmond made trolley cars work first! They hummed down its streets.",
+        "early": "Richmond had America's first successful electric streetcars! Trolleys hummed along its streets over 130 years ago.",
+        "growing": "Richmond had the first successful electric streetcar system in the country. Trolleys hummed along its streets more than 130 years ago!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Huge fish called Atlantic sturgeon swim up the James River through Richmond every fall, and sometimes they leap right out of the water.",
+      "levels": {
+        "starter": "Huge fish swim through Richmond each fall! Sometimes they jump out.",
+        "early": "Every fall, huge fish called sturgeon swim through Richmond. Sometimes they leap right out of the water!",
+        "growing": "Every fall, huge fish called Atlantic sturgeon swim up the James River through Richmond. Sometimes they leap right out of the water!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Richmond's baseball team is called the Flying Squirrels, and its soccer team, the Kickers, is one of the oldest professional soccer clubs in America.",
+      "levels": {
+        "starter": "Richmond's baseball team is the Flying Squirrels! Its soccer team is the Kickers.",
+        "early": "Richmond's baseball team is called the Flying Squirrels! Its soccer team, the Kickers, is very old.",
+        "growing": "Richmond's baseball team is called the Flying Squirrels. Its soccer team, the Kickers, is one of the oldest professional soccer clubs in America!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Every October, the Richmond Folk Festival fills the riverfront with free music from all over the world, from fiddles to drums to bagpipes.",
+      "levels": {
+        "starter": "Each October, music fills Richmond's riverfront! It is free. You hear fiddles and drums!",
+        "early": "Every October, the Richmond Folk Festival has free music! You hear fiddles, drums, and bagpipes.",
+        "growing": "Every October, the Richmond Folk Festival fills the riverfront with free music. It comes from all over the world, from fiddles to drums to bagpipes!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Arthur Ashe, the first Black man to win the Wimbledon tennis championship, grew up in Richmond, and a street and a statue there honor him.",
+      "levels": {
+        "starter": "Arthur Ashe won a big tennis prize! He grew up in Richmond.",
+        "early": "Arthur Ashe was the first Black man to win Wimbledon. He grew up in Richmond!",
+        "growing": "Arthur Ashe grew up in Richmond. He was the first Black man to win the Wimbledon tennis championship. A street and a statue there honor him!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Virginia's governor lives in a mansion next to the Capitol in Richmond that has been home to governors for more than 200 years, longer than any other in the country.",
+      "levels": {
+        "starter": "Virginia's governor lives next to the Capitol. The house is very old!",
+        "early": "Virginia's governor lives in a mansion next to the Capitol. Governors have lived there for over 200 years!",
+        "growing": "Virginia's governor lives in a mansion next to the Capitol in Richmond. Governors have lived there for over 200 years. No other governor's home in America has been used longer!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "In December, some Richmond neighborhoods cover their houses in so many thousands of Christmas lights that people ride tour buses just to see them.",
+      "levels": {
+        "starter": "Richmond houses glow with lots of lights! People ride buses to see them.",
+        "early": "In December, some Richmond houses are covered in Christmas lights. People ride tour buses to see them!",
+        "growing": "In December, some Richmond neighborhoods cover their houses in thousands of Christmas lights. People even ride tour buses just to see them!"
+      }
+    }
   ]
 }

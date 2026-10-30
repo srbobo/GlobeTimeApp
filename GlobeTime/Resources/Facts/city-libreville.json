@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-gab",
   "facts": [
-    { "topic": "geography", "text": "Libreville sits on the Atlantic coast of Africa, right beside the wide mouth of the Gabon Estuary, where the Komo River meets the sea." },
-    { "topic": "geography", "text": "The city is almost exactly on the equator, the imaginary line around the middle of the Earth. Days and nights are nearly the same length all year long." },
-    { "topic": "language", "text": "The name Libreville is French for Free Town. People in the city speak French, and many also speak African languages such as Fang and Myene." },
-    { "topic": "history", "text": "Libreville was started in 1849 as a village for a group of African people who had been set free from a slave ship. The French named it Free Town in their honor." },
-    { "topic": "population", "text": "About 800,000 people live in Libreville, and that is roughly one out of every three people in the whole country of Gabon." },
-    { "topic": "government", "text": "Libreville is the capital of Gabon. The president works in a palace right along the waterfront, and the country's lawmakers meet in the city too." },
-    { "topic": "religion", "text": "Most people in Libreville are Christian, and the city has many churches. Some families also follow Bwiti, a traditional religion with music, masks, and dancing." },
-    { "topic": "landmarks", "text": "Saint Michael's Church in Libreville is famous for its 31 wooden columns, each one carved with scenes from Bible stories by a Gabonese artist." },
-    { "topic": "landmarks", "text": "Mont-Bouet Market is the biggest market in the city. Shoppers squeeze between stalls piled with fruit, fish, colorful cloth, and shoes while sellers call out their prices." },
-    { "topic": "landmarks", "text": "A long seaside boulevard runs along the edge of Libreville. Families stroll there in the evening to watch fishing boats and the sun setting over the Atlantic." },
-    { "topic": "geography", "text": "Thick rainforest grows right up to the edge of the city. Libreville is one of the few capitals in the world where you can be in the jungle within minutes of downtown." },
-    { "topic": "geography", "text": "Libreville gets about 100 inches of rain a year, more than twice as much as rainy Seattle. Huge thunderstorms roll in during the long rainy season." },
-    { "topic": "animals", "text": "Across the estuary from Libreville, giant leatherback sea turtles crawl up onto the beaches of Pongara National Park at night to lay their eggs in the sand." },
-    { "topic": "animals", "text": "Just north of the city, Akanda National Park is full of mangrove trees with roots standing in the salty water. Thousands of migrating shorebirds rest there each year." },
-    { "topic": "animals", "text": "Gabon's forests are home to gorillas, chimpanzees, and forest elephants, and people in Libreville are proud that so much of their country is still wild." },
-    { "topic": "food", "text": "A favorite dish is poulet nyembwe, chicken cooked in a rich sauce made from palm nuts. It is often served with sticks of cassava wrapped in leaves." },
-    { "topic": "food", "text": "Fresh fish from the ocean is grilled over charcoal and sold at stands along the shore, often with fried plantains, a cousin of the banana, on the side." },
-    { "topic": "culture", "text": "Wooden masks carved by the Fang and Punu peoples of Gabon are famous around the world. Their smooth shapes even inspired the painter Pablo Picasso." },
-    { "topic": "music", "text": "Fang storytellers sing long tales while playing the mvet, a stringed instrument made from a long stick and gourds. One story can last all night!" },
-    { "topic": "people", "text": "Many people in Libreville belong to the Fang people, known for their carved masks, their storytelling, and their long history in the forests of Central Africa." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Libreville. The city has a big stadium that has hosted the Africa Cup of Nations, the biggest soccer tournament on the continent." },
-    { "topic": "science", "text": "Because Libreville is on the equator, the sun passes directly overhead twice a year, and at noon on those days a flagpole casts almost no shadow at all." },
-    { "topic": "fun", "text": "If you sailed straight west from Libreville across the Atlantic Ocean, following the equator, you would land in Brazil near the mouth of the Amazon River." },
-    { "topic": "holidays", "text": "On Gabon's Independence Day, August 17, Libreville fills with parades, music, and dancing along the seaside boulevard, and the sky lights up with fireworks." },
-    { "topic": "culture", "text": "People from Libreville love to take weekend boat trips across the estuary to Pointe-Denis, a long sandy beach lined with palm trees where kids swim and play." }
+    {
+      "topic": "geography",
+      "text": "Libreville sits on the Atlantic coast of Africa, right beside the wide mouth of the Gabon Estuary, where the Komo River meets the sea.",
+      "levels": {
+        "starter": "Libreville is by the sea in Africa. A river meets the sea there!",
+        "early": "Libreville is on the Atlantic coast of Africa. It sits where the Komo River meets the sea!",
+        "growing": "Libreville sits on the Atlantic coast of Africa. It is beside the wide Gabon Estuary. There, the Komo River meets the sea!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The city is almost exactly on the equator, the imaginary line around the middle of the Earth. Days and nights are nearly the same length all year long.",
+      "levels": {
+        "starter": "Libreville is right by the equator. Days and nights are about even!",
+        "early": "Libreville is almost exactly on the equator. Days and nights are nearly the same length all year!",
+        "growing": "Libreville sits almost exactly on the equator. That is the imaginary line around the middle of the Earth. All year, days and nights are nearly the same length!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Libreville is French for Free Town. People in the city speak French, and many also speak African languages such as Fang and Myene.",
+      "levels": {
+        "starter": "Libreville means Free Town! People there speak French.",
+        "early": "Libreville is French for Free Town. People speak French, and many speak African languages too!",
+        "growing": "In French, the name Libreville means Free Town. People in the city speak French. Many also speak African languages such as Fang and Myene!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Libreville was started in 1849 as a village for a group of African people who had been set free from a slave ship. The French named it Free Town in their honor.",
+      "levels": {
+        "starter": "Libreville was a home for freed people. It means Free Town!",
+        "early": "Libreville began in 1849 as a village. It was for African people who were set free! The French named it Free Town.",
+        "growing": "Libreville was started in 1849 as a village for freed African people. They had been set free from a slave ship. The French named it Free Town in their honor."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 800,000 people live in Libreville, and that is roughly one out of every three people in the whole country of Gabon.",
+      "levels": {
+        "starter": "Lots of people live in Libreville. That is about a third of Gabon!",
+        "early": "About 800,000 people live in Libreville. That is about one in three people in Gabon!",
+        "growing": "About 800,000 people live in Libreville. That is roughly one out of every three people in the whole country of Gabon!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Libreville is the capital of Gabon. The president works in a palace right along the waterfront, and the country's lawmakers meet in the city too.",
+      "levels": {
+        "starter": "Libreville is the capital of Gabon. The president works by the water!",
+        "early": "Libreville is the capital of Gabon. The president works in a palace by the water!",
+        "growing": "Libreville is the capital of Gabon. The president works in a palace beside the waterfront. The country's lawmakers meet in the city too!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Libreville are Christian, and the city has many churches. Some families also follow Bwiti, a traditional religion with music, masks, and dancing.",
+      "levels": {
+        "starter": "Most people in Libreville are Christian. Some follow Bwiti. It has masks and dancing!",
+        "early": "Most people in Libreville are Christian. Some families follow Bwiti. It has music, masks, and dancing!",
+        "growing": "Most people in Libreville are Christian, and the city has many churches. Some families also follow Bwiti. It is a traditional religion with music, masks, and dancing."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Saint Michael's Church in Libreville is famous for its 31 wooden columns, each one carved with scenes from Bible stories by a Gabonese artist.",
+      "levels": {
+        "starter": "A church in Libreville has wooden posts. Each one shows Bible stories!",
+        "early": "Saint Michael's Church has 31 wooden columns. Each one is carved with Bible stories!",
+        "growing": "Saint Michael's Church in Libreville is famous for its 31 wooden columns. A Gabonese artist carved each one with scenes from Bible stories!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Mont-Bouet Market is the biggest market in the city. Shoppers squeeze between stalls piled with fruit, fish, colorful cloth, and shoes while sellers call out their prices.",
+      "levels": {
+        "starter": "Mont-Bouet is a big market. You can buy fish and fruit there!",
+        "early": "Mont-Bouet Market is the biggest market in Libreville. Stalls are piled with fruit, fish, and cloth!",
+        "growing": "Mont-Bouet Market is the biggest market in the city. Shoppers squeeze between stalls piled with fruit, fish, colorful cloth, and shoes. Sellers call out their prices!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A long seaside boulevard runs along the edge of Libreville. Families stroll there in the evening to watch fishing boats and the sun setting over the Atlantic.",
+      "levels": {
+        "starter": "Families in Libreville walk by the sea. They watch the sun set!",
+        "early": "A long road runs by the sea in Libreville. In the evening, families watch the sun set!",
+        "growing": "A long seaside boulevard runs along the edge of Libreville. In the evening, families stroll there to watch fishing boats. They see the sun set over the Atlantic!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Thick rainforest grows right up to the edge of the city. Libreville is one of the few capitals in the world where you can be in the jungle within minutes of downtown.",
+      "levels": {
+        "starter": "Thick jungle grows right by Libreville! You can get there fast.",
+        "early": "Thick rainforest grows right up to Libreville. You can be in the jungle in minutes!",
+        "growing": "Thick rainforest grows right up to the edge of Libreville. You can be in the jungle within minutes of downtown! Few capitals in the world are like that."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Libreville gets about 100 inches of rain a year, more than twice as much as rainy Seattle. Huge thunderstorms roll in during the long rainy season.",
+      "levels": {
+        "starter": "It rains so much in Libreville! Big storms roll in.",
+        "early": "Libreville gets about 100 inches of rain a year. That is more than twice as much as Seattle!",
+        "growing": "Each year, about 100 inches of rain falls on Libreville. That is more than twice as much as rainy Seattle! In the long rainy season, huge thunderstorms roll in."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Across the estuary from Libreville, giant leatherback sea turtles crawl up onto the beaches of Pongara National Park at night to lay their eggs in the sand.",
+      "levels": {
+        "starter": "Giant sea turtles lay eggs near Libreville! They come at night.",
+        "early": "Giant sea turtles crawl onto beaches near Libreville. They lay their eggs in the sand at night!",
+        "growing": "Across the estuary from Libreville is Pongara National Park. At night, giant leatherback sea turtles crawl onto its beaches. They lay their eggs in the sand!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Just north of the city, Akanda National Park is full of mangrove trees with roots standing in the salty water. Thousands of migrating shorebirds rest there each year.",
+      "levels": {
+        "starter": "Akanda Park has trees in salty water. Lots of birds rest there!",
+        "early": "Akanda National Park is just north of Libreville. Its mangrove trees stand in salty water! Thousands of birds rest there each year.",
+        "growing": "Just north of the city, Akanda National Park is full of mangrove trees. Their roots stand in the salty water. Each year, thousands of migrating shorebirds rest there!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Gabon's forests are home to gorillas, chimpanzees, and forest elephants, and people in Libreville are proud that so much of their country is still wild.",
+      "levels": {
+        "starter": "Gorillas and elephants live in Gabon! Much of it is still wild.",
+        "early": "Gorillas, chimpanzees, and forest elephants live in Gabon's forests. People in Libreville are proud it is still wild!",
+        "growing": "Gabon's forests are home to gorillas, chimpanzees, and forest elephants. So much of Gabon is still wild, and people in Libreville are proud of that!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite dish is poulet nyembwe, chicken cooked in a rich sauce made from palm nuts. It is often served with sticks of cassava wrapped in leaves.",
+      "levels": {
+        "starter": "Poulet nyembwe is a favorite dish. It is chicken in nut sauce!",
+        "early": "A favorite dish is poulet nyembwe. It is chicken cooked in a palm nut sauce!",
+        "growing": "Poulet nyembwe is a favorite dish. It is chicken cooked in a rich sauce made from palm nuts. Sticks of cassava wrapped in leaves often come with it!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fresh fish from the ocean is grilled over charcoal and sold at stands along the shore, often with fried plantains, a cousin of the banana, on the side.",
+      "levels": {
+        "starter": "Fish is grilled by the sea. It comes with fried plantains!",
+        "early": "Fresh fish is grilled at stands by the shore. It often comes with fried plantains!",
+        "growing": "Fresh ocean fish is grilled over charcoal and sold at stands along the shore. It often comes with fried plantains, a cousin of the banana!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Wooden masks carved by the Fang and Punu peoples of Gabon are famous around the world. Their smooth shapes even inspired the painter Pablo Picasso.",
+      "levels": {
+        "starter": "Wooden masks from Gabon are famous! They inspired a famous painter.",
+        "early": "Wooden masks from Gabon are famous around the world. They even inspired Pablo Picasso!",
+        "growing": "The Fang and Punu peoples of Gabon carve wooden masks. These masks are famous around the world. Their smooth shapes even inspired the painter Pablo Picasso!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Fang storytellers sing long tales while playing the mvet, a stringed instrument made from a long stick and gourds. One story can last all night!",
+      "levels": {
+        "starter": "Fang storytellers sing long tales. One story can last all night!",
+        "early": "Fang storytellers sing long tales while playing the mvet. One story can go on all night!",
+        "growing": "Fang storytellers sing long tales while playing the mvet. It is a stringed instrument made from a long stick and gourds. One story can last all night!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Many people in Libreville belong to the Fang people, known for their carved masks, their storytelling, and their long history in the forests of Central Africa.",
+      "levels": {
+        "starter": "Many people in Libreville are Fang. They carve masks and tell stories!",
+        "early": "Many people in Libreville are Fang. The Fang are known for masks and storytelling!",
+        "growing": "Many people in Libreville belong to the Fang people. They are known for their carved masks and their storytelling. They have a long history in the forests of Central Africa."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Libreville. The city has a big stadium that has hosted the Africa Cup of Nations, the biggest soccer tournament on the continent.",
+      "levels": {
+        "starter": "People in Libreville love soccer! The city has a big stadium.",
+        "early": "Soccer is the favorite sport in Libreville. Its big stadium has hosted the Africa Cup of Nations!",
+        "growing": "Soccer is the favorite sport in Libreville. Its big stadium has hosted the Africa Cup of Nations. That is the biggest soccer tournament in Africa!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Because Libreville is on the equator, the sun passes directly overhead twice a year, and at noon on those days a flagpole casts almost no shadow at all.",
+      "levels": {
+        "starter": "Twice a year, the sun is overhead! At noon, poles have almost no shadow.",
+        "early": "Libreville is on the equator. Twice a year, the sun passes right overhead. At noon, a flagpole has almost no shadow!",
+        "growing": "Libreville is on the equator, so the sun passes directly overhead twice a year. On those days at noon, a flagpole casts almost no shadow!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "If you sailed straight west from Libreville across the Atlantic Ocean, following the equator, you would land in Brazil near the mouth of the Amazon River.",
+      "levels": {
+        "starter": "Sail west from Libreville. You will get to Brazil!",
+        "early": "If you sailed west from Libreville, you would reach Brazil! You would land near the Amazon River.",
+        "growing": "Imagine sailing straight west from Libreville across the Atlantic Ocean, along the equator. You would land in Brazil, near the mouth of the Amazon River!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Gabon's Independence Day, August 17, Libreville fills with parades, music, and dancing along the seaside boulevard, and the sky lights up with fireworks.",
+      "levels": {
+        "starter": "Libreville has parades in August! The sky lights up too.",
+        "early": "On August 17, Gabon has its Independence Day. Libreville fills with parades, music, and dancing!",
+        "growing": "On Gabon's Independence Day, August 17, Libreville fills with parades, music, and dancing. The fun stretches along the seaside boulevard, and fireworks light up the sky!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "People from Libreville love to take weekend boat trips across the estuary to Pointe-Denis, a long sandy beach lined with palm trees where kids swim and play.",
+      "levels": {
+        "starter": "People take boats to a beach. Kids swim and play there!",
+        "early": "On weekends, people from Libreville ride boats to Pointe-Denis. It is a sandy beach with palm trees!",
+        "growing": "People from Libreville love weekend boat trips across the estuary to Pointe-Denis. It is a long sandy beach lined with palm trees, where kids swim and play!"
+      }
+    }
   ]
 }

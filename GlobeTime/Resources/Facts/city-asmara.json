@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-eri",
   "facts": [
-    { "topic": "geography", "text": "Asmara sits on a high plateau about 7,600 feet (2,300 meters) above the sea, which makes it one of the highest capital cities in the whole world." },
-    { "topic": "geography", "text": "The hot Red Sea coast is only about 40 miles from Asmara, but the road down to it twists and turns as it drops more than 7,000 feet through the mountains." },
-    { "topic": "geography", "text": "Even though Asmara is in East Africa, it stays pleasantly cool most of the year because it is so high up. Many days feel like a mild spring afternoon." },
-    { "topic": "population", "text": "More than half a million people live in Asmara, and it is by far the biggest city in Eritrea." },
-    { "topic": "landmarks", "text": "One of Asmara's most famous buildings looks like an airplane! The Fiat Tagliero building has two giant concrete wings, each about 50 feet long, that stick out with nothing underneath to hold them up." },
-    { "topic": "landmarks", "text": "Downtown Asmara is full of buildings from the 1930s with curves, towers, and bold shapes, and the whole center of the city has been named a World Heritage Site." },
-    { "topic": "landmarks", "text": "Cinema Impero is an old movie theater on Asmara's main avenue. Its front is decorated with rows of round lights, and it still shows films after all these years." },
-    { "topic": "language", "text": "Most people in Asmara speak Tigrinya, which is written in an alphabet where each letter stands for a whole syllable, like ka, ke, or ki." },
-    { "topic": "language", "text": "Many people in Asmara also speak Arabic or English, and you will hear Italian words too, like cappuccino and ciao, left over from long ago." },
-    { "topic": "food", "text": "A favorite meal in Asmara is injera, a soft, spongy flatbread. Everyone tears off pieces and uses them to scoop up spicy stews from one big shared plate." },
-    { "topic": "food", "text": "Making coffee in Asmara is a slow, happy ceremony. Beans are roasted in a pan, ground up, brewed in a clay pot called a jebena, and served in tiny cups, often with popcorn." },
-    { "topic": "food", "text": "Because Italians lived in Asmara long ago, you can still find pasta, pizza, and gelato in cafes all over the city." },
-    { "topic": "culture", "text": "Every evening, families and friends in Asmara stroll up and down Harnet Avenue, a wide street lined with palm trees, stopping to chat and sip coffee." },
-    { "topic": "culture", "text": "Asmara is nicknamed Little Rome because its cafes, wide avenues, and old buildings remind many visitors of Italy." },
-    { "topic": "religion", "text": "On Asmara's main avenue, a tall Catholic cathedral, a grand mosque, and an Orthodox church with a big bell tower all stand within a short walk of one another." },
-    { "topic": "religion", "text": "Christians and Muslims live side by side in Asmara, so on some days you can hear church bells and the call to prayer floating over the city." },
-    { "topic": "history", "text": "The name Asmara is said to come from an old story about four villages on the hill that agreed to join together as one, and the words for the four united became the city's name." },
-    { "topic": "history", "text": "A railway built more than a hundred years ago climbs all the way from the Red Sea up to Asmara, passing through about 30 tunnels on its way through the mountains." },
-    { "topic": "sports", "text": "Bicycle racing is the most loved sport in Asmara. On race days, crowds line the streets to cheer the riders, and some Eritrean cyclists have raced in the famous Tour de France." },
-    { "topic": "music", "text": "Songs in Asmara are often played on the krar, a stringed instrument plucked like a small harp, while dancers move in a circle with little steps and shoulder shakes." },
-    { "topic": "holidays", "text": "On May 24, Eritrea's Independence Day, Asmara fills with parades, music, and dancing along the main avenue." },
-    { "topic": "government", "text": "Asmara is the capital of Eritrea, where the country's leaders work. It became the capital of a brand-new nation when Eritrea became independent in 1993." },
-    { "topic": "fun", "text": "At the Medebar market in Asmara, clever workers turn old tires, cans, and scrap metal into sandals, stoves, pots, and coffee roasters." },
-    { "topic": "science", "text": "The air is thinner in Asmara because the city is so high up. Visitors arriving from the coast sometimes feel out of breath climbing stairs until their bodies get used to it." },
-    { "topic": "people", "text": "Many people in Asmara get around by bicycle, pedaling to school, work, and the market along quiet, tree-lined streets." }
+    {
+      "topic": "geography",
+      "text": "Asmara sits on a high plateau about 7,600 feet (2,300 meters) above the sea, which makes it one of the highest capital cities in the whole world.",
+      "levels": {
+        "starter": "Asmara is a very high city. It is one of the highest capitals!",
+        "early": "Asmara sits about 7,600 feet above the sea. It is one of the world's highest capital cities!",
+        "growing": "Asmara sits on a high plateau, about 7,600 feet above the sea. That makes it one of the highest capital cities in the whole world!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The hot Red Sea coast is only about 40 miles from Asmara, but the road down to it twists and turns as it drops more than 7,000 feet through the mountains.",
+      "levels": {
+        "starter": "The sea is not far from Asmara. The road down twists and turns!",
+        "early": "The Red Sea is only about 40 miles from Asmara. The road down to it twists and turns!",
+        "growing": "The hot Red Sea coast is only about 40 miles from Asmara. But the road down twists and turns, dropping more than 7,000 feet!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Even though Asmara is in East Africa, it stays pleasantly cool most of the year because it is so high up. Many days feel like a mild spring afternoon.",
+      "levels": {
+        "starter": "Asmara is high up. It is cool most of the year!",
+        "early": "Asmara is in East Africa, but it is high up. It stays cool most of the year!",
+        "growing": "Asmara is in East Africa, but it stays cool most of the year. That is because it is so high up! Many days feel like a mild spring afternoon."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than half a million people live in Asmara, and it is by far the biggest city in Eritrea.",
+      "levels": {
+        "starter": "Lots of people live in Asmara. It is Eritrea's biggest city!",
+        "early": "More than half a million people live in Asmara. It is the biggest city in Eritrea by far!",
+        "growing": "More than half a million people live in Asmara. It is by far the biggest city in all of Eritrea."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "One of Asmara's most famous buildings looks like an airplane! The Fiat Tagliero building has two giant concrete wings, each about 50 feet long, that stick out with nothing underneath to hold them up.",
+      "levels": {
+        "starter": "Asmara has a building like a plane! It has two big wings.",
+        "early": "A building in Asmara looks like an airplane! Its two giant wings have nothing under them.",
+        "growing": "The Fiat Tagliero building in Asmara looks like an airplane! It has two giant concrete wings, each about 50 feet long. Nothing underneath holds them up!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Downtown Asmara is full of buildings from the 1930s with curves, towers, and bold shapes, and the whole center of the city has been named a World Heritage Site.",
+      "levels": {
+        "starter": "Asmara has old buildings with bold shapes. The center is a World Heritage Site!",
+        "early": "Downtown Asmara has old buildings with curves and towers. The whole center is a World Heritage Site!",
+        "growing": "Downtown Asmara is full of buildings from the 1930s, with curves, towers, and bold shapes. The whole city center is a World Heritage Site!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Cinema Impero is an old movie theater on Asmara's main avenue. Its front is decorated with rows of round lights, and it still shows films after all these years.",
+      "levels": {
+        "starter": "Asmara has an old movie house. It still shows films!",
+        "early": "Cinema Impero is an old movie theater in Asmara. Round lights cover its front. It still shows films!",
+        "growing": "Cinema Impero is an old movie theater on Asmara's main avenue. Rows of round lights decorate its front, and it still shows films!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most people in Asmara speak Tigrinya, which is written in an alphabet where each letter stands for a whole syllable, like ka, ke, or ki.",
+      "levels": {
+        "starter": "Most people in Asmara speak Tigrinya. One letter can say ka!",
+        "early": "Most people in Asmara speak Tigrinya. Each letter stands for a syllable, like ka or ki!",
+        "growing": "Most people in Asmara speak Tigrinya. In its alphabet, each letter stands for a whole syllable, like ka, ke, or ki."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Many people in Asmara also speak Arabic or English, and you will hear Italian words too, like cappuccino and ciao, left over from long ago.",
+      "levels": {
+        "starter": "Many in Asmara speak Arabic or English. You may hear ciao too!",
+        "early": "Many people in Asmara also speak Arabic or English. You will hear Italian words too, like ciao!",
+        "growing": "Many people in Asmara also speak Arabic or English. You will hear Italian words too, like cappuccino and ciao, left from long ago."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite meal in Asmara is injera, a soft, spongy flatbread. Everyone tears off pieces and uses them to scoop up spicy stews from one big shared plate.",
+      "levels": {
+        "starter": "In Asmara, people love injera bread. They scoop stew with it!",
+        "early": "Injera is a soft, spongy bread loved in Asmara. People tear off bits to scoop up stew!",
+        "growing": "A favorite meal in Asmara is injera, a soft, spongy flatbread. Everyone tears off pieces to scoop spicy stew from one big shared plate!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Making coffee in Asmara is a slow, happy ceremony. Beans are roasted in a pan, ground up, brewed in a clay pot called a jebena, and served in tiny cups, often with popcorn.",
+      "levels": {
+        "starter": "Asmara makes coffee slowly. It is often served with popcorn!",
+        "early": "Making coffee in Asmara is slow and happy. It is brewed in a clay pot. People often eat popcorn with it!",
+        "growing": "Making coffee in Asmara is a slow, happy ceremony. Beans are roasted, ground, and brewed in a clay pot called a jebena. Tiny cups are often served with popcorn!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Because Italians lived in Asmara long ago, you can still find pasta, pizza, and gelato in cafes all over the city.",
+      "levels": {
+        "starter": "Asmara has pizza and pasta. Italians lived there long ago!",
+        "early": "Italians lived in Asmara long ago. You can still find pasta, pizza, and gelato there!",
+        "growing": "Long ago, Italians lived in Asmara. That is why cafes all over the city still serve pasta, pizza, and gelato!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every evening, families and friends in Asmara stroll up and down Harnet Avenue, a wide street lined with palm trees, stopping to chat and sip coffee.",
+      "levels": {
+        "starter": "Asmara families walk each evening. They stop to chat!",
+        "early": "Every evening, families in Asmara stroll down Harnet Avenue. They stop to chat and sip coffee!",
+        "growing": "Every evening, families and friends in Asmara stroll up and down Harnet Avenue. This wide street is lined with palm trees. People stop to chat and sip coffee!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Asmara is nicknamed Little Rome because its cafes, wide avenues, and old buildings remind many visitors of Italy.",
+      "levels": {
+        "starter": "Asmara is called Little Rome. It makes many visitors think of Italy!",
+        "early": "Asmara is nicknamed Little Rome. Its cafes and old buildings remind many visitors of Italy!",
+        "growing": "Asmara is nicknamed Little Rome. Its cafes, wide avenues, and old buildings remind many visitors of Italy."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "On Asmara's main avenue, a tall Catholic cathedral, a grand mosque, and an Orthodox church with a big bell tower all stand within a short walk of one another.",
+      "levels": {
+        "starter": "Asmara has churches and a mosque. They are near each other!",
+        "early": "Asmara's main avenue has two big churches and a mosque. They are a short walk apart!",
+        "growing": "On Asmara's main avenue, a tall Catholic cathedral and a grand mosque stand close. An Orthodox church with a big bell tower is a short walk away too."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Christians and Muslims live side by side in Asmara, so on some days you can hear church bells and the call to prayer floating over the city.",
+      "levels": {
+        "starter": "Christians and Muslims live in Asmara. They live side by side!",
+        "early": "Christians and Muslims live side by side in Asmara. You may hear church bells and the call to prayer!",
+        "growing": "In Asmara, Christians and Muslims live side by side. On some days, church bells and the call to prayer float over the city."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The name Asmara is said to come from an old story about four villages on the hill that agreed to join together as one, and the words for the four united became the city's name.",
+      "levels": {
+        "starter": "A story says four villages joined. That gave Asmara its name!",
+        "early": "An old story says four villages joined as one. The words for the four united became Asmara!",
+        "growing": "The name Asmara is said to come from an old story. Four villages on a hill agreed to join as one. The words for the four united became the city's name."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "A railway built more than a hundred years ago climbs all the way from the Red Sea up to Asmara, passing through about 30 tunnels on its way through the mountains.",
+      "levels": {
+        "starter": "An old railway climbs up to Asmara. It goes through lots of tunnels!",
+        "early": "An old railway climbs from the Red Sea to Asmara. It goes through about 30 tunnels!",
+        "growing": "A railway built more than 100 years ago climbs from the Red Sea to Asmara. On the way, it passes through about 30 mountain tunnels!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Bicycle racing is the most loved sport in Asmara. On race days, crowds line the streets to cheer the riders, and some Eritrean cyclists have raced in the famous Tour de France.",
+      "levels": {
+        "starter": "Asmara loves bike races most of all! Crowds cheer on the riders.",
+        "early": "Bike racing is the most loved sport in Asmara. Crowds line the streets to cheer the riders!",
+        "growing": "Bicycle racing is the most loved sport in Asmara. On race days, crowds line the streets to cheer. Some Eritrean cyclists have raced in the famous Tour de France!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Songs in Asmara are often played on the krar, a stringed instrument plucked like a small harp, while dancers move in a circle with little steps and shoulder shakes.",
+      "levels": {
+        "starter": "In Asmara, people often play the krar. Dancers shake their shoulders!",
+        "early": "In Asmara, people often play songs on the krar. It is plucked like a small harp. Dancers move in a circle!",
+        "growing": "Songs in Asmara are often played on the krar, plucked like a small harp. Dancers move in a circle with little steps and shoulder shakes!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On May 24, Eritrea's Independence Day, Asmara fills with parades, music, and dancing along the main avenue.",
+      "levels": {
+        "starter": "On Independence Day, Asmara has parades. There is music and dancing!",
+        "early": "May 24 is Independence Day in Eritrea. Asmara fills with parades, music, and dancing!",
+        "growing": "On May 24, Eritrea celebrates its Independence Day. Asmara fills with parades, music, and dancing along its main avenue!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Asmara is the capital of Eritrea, where the country's leaders work. It became the capital of a brand-new nation when Eritrea became independent in 1993.",
+      "levels": {
+        "starter": "Asmara is the capital of Eritrea. The leaders work there!",
+        "early": "Asmara is the capital of Eritrea. It became the capital of a new nation in 1993.",
+        "growing": "Asmara is the capital of Eritrea, where the country's leaders work. When Eritrea became independent in 1993, Asmara became the capital of a brand-new nation."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "At the Medebar market in Asmara, clever workers turn old tires, cans, and scrap metal into sandals, stoves, pots, and coffee roasters.",
+      "levels": {
+        "starter": "In Asmara, old tires become sandals! Old cans get used too.",
+        "early": "At Asmara's Medebar market, workers turn old tires into sandals. They make pots and stoves from cans and scrap metal!",
+        "growing": "At the Medebar market in Asmara, clever workers turn old junk into useful things. Tires, cans, and scrap metal become sandals, stoves, pots, and coffee roasters!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The air is thinner in Asmara because the city is so high up. Visitors arriving from the coast sometimes feel out of breath climbing stairs until their bodies get used to it.",
+      "levels": {
+        "starter": "The air is thin in Asmara. Visitors may puff on stairs!",
+        "early": "Asmara is so high that the air is thin. Visitors may get out of breath on stairs!",
+        "growing": "The air is thinner in Asmara because the city is so high up. Visitors from the coast may feel out of breath on stairs. Soon their bodies get used to it."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Many people in Asmara get around by bicycle, pedaling to school, work, and the market along quiet, tree-lined streets.",
+      "levels": {
+        "starter": "Many people in Asmara ride bikes. They ride to school!",
+        "early": "Many people in Asmara ride bikes. They pedal to school, work, and the market!",
+        "growing": "Many people in Asmara get around by bicycle. They pedal to school, work, and the market along quiet, tree-lined streets."
+      }
+    }
   ]
 }

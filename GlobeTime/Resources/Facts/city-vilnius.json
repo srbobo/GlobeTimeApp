@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-ltu",
   "facts": [
-    { "topic": "government", "text": "Vilnius is the capital of Lithuania and its biggest city, where the country's parliament and president work." },
-    { "topic": "geography", "text": "Vilnius sits where the little Vilnia River flows into the bigger Neris River, in the southeast corner of Lithuania, surrounded by green hills and forests." },
-    { "topic": "geography", "text": "Some geographers say the exact center of Europe is just north of Vilnius, and a monument marks the spot in a quiet field." },
-    { "topic": "landmarks", "text": "Gediminas Tower, a red brick tower on a hill above the Old Town, is all that remains of an old castle, and from the top you can see the whole city." },
-    { "topic": "landmarks", "text": "Vilnius Old Town is one of the biggest old towns in Europe, a maze of narrow cobbled streets, hidden courtyards, and dozens of churches." },
-    { "topic": "landmarks", "text": "The Gate of Dawn is the last of the old city gates still standing, and it has a small chapel above it with a famous painting of Mary covered in silver and gold." },
-    { "topic": "landmarks", "text": "Three white crosses stand on a hill above Vilnius, and at night they are lit up so they glow over the city." },
-    { "topic": "culture", "text": "In the little neighborhood of Uzupis, artists jokingly declared their own tiny republic with a flag and a constitution that says everyone has the right to be happy." },
-    { "topic": "culture", "text": "Shops in Vilnius sparkle with amber, a golden stone that is really ancient tree sap washed up on Lithuania's beaches, sometimes with tiny insects trapped inside." },
-    { "topic": "culture", "text": "Vilnius is one of the only capital cities in Europe where hot air balloons may float right over the center, so on summer evenings the sky fills with balloons." },
-    { "topic": "food", "text": "Lithuania's favorite dish, cepelinai, are big potato dumplings stuffed with meat and named after zeppelin airships because of their shape." },
-    { "topic": "food", "text": "In summer, people in Vilnius eat a bright pink cold soup made of beets, cucumbers, and buttermilk, served with a side of hot boiled potatoes." },
-    { "topic": "food", "text": "A special Lithuanian cake called sakotis looks like a spiky tree. Bakers drip batter onto a spinning rod over a fire so the drips harden into little branches." },
-    { "topic": "language", "text": "People in Vilnius speak Lithuanian, one of the oldest living languages in Europe, with some words that sound a bit like ancient Sanskrit from India." },
-    { "topic": "population", "text": "About 600,000 people live in Vilnius, roughly one out of every five people in Lithuania." },
-    { "topic": "religion", "text": "Most people in Vilnius are Catholic, and the Old Town is full of churches with fancy towers and domes. The city also has a long and proud Jewish history." },
-    { "topic": "history", "text": "A legend says Grand Duke Gediminas dreamed of an iron wolf howling on a hill, and a wise man told him to build a city there. That city became Vilnius in the 1320s." },
-    { "topic": "history", "text": "Vilnius University opened in 1579, making it one of the oldest universities in this part of Europe, and its old buildings hide 13 courtyards inside." },
-    { "topic": "history", "text": "In 1989, about two million people in Lithuania, Latvia, and Estonia held hands in a human chain about 400 miles long, from Vilnius to Tallinn, to ask for freedom." },
-    { "topic": "animals", "text": "The white stork is Lithuania's national bird, and in the countryside around Vilnius you can see their huge nests on poles and rooftops every spring." },
-    { "topic": "music", "text": "Every few years, Vilnius hosts a giant song festival where tens of thousands of singers in traditional costumes sing together as one enormous choir." },
-    { "topic": "sports", "text": "Basketball is the favorite sport in Vilnius. Lithuanians love it so much they call it their second religion, and kids shoot hoops in courtyards all over the city." },
-    { "topic": "holidays", "text": "Every March, Vilnius holds Saint Casimir's Fair, a street market more than 400 years old, where people buy colorful dried flower wands and gingerbread hearts." },
-    { "topic": "holidays", "text": "On Midsummer night in June, people around Vilnius wear flower crowns, light bonfires, and search for a magical fern flower that legend says blooms once a year." },
-    { "topic": "fun", "text": "In Cathedral Square there is a tile with the word Stebuklas, which means miracle. People say if you stand on it, spin around three times, and make a wish, it comes true." }
+    {
+      "topic": "government",
+      "text": "Vilnius is the capital of Lithuania and its biggest city, where the country's parliament and president work.",
+      "levels": {
+        "starter": "Vilnius is the capital of Lithuania. It is the biggest city there!",
+        "early": "Vilnius is the capital of Lithuania and its biggest city. The president works there!",
+        "growing": "Vilnius is the capital of Lithuania and its biggest city. The country's parliament and president both work there."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Vilnius sits where the little Vilnia River flows into the bigger Neris River, in the southeast corner of Lithuania, surrounded by green hills and forests.",
+      "levels": {
+        "starter": "Two rivers meet in Vilnius. Green hills are all around!",
+        "early": "Vilnius sits where two rivers meet. Green hills and forests surround it!",
+        "growing": "Vilnius sits where the little Vilnia River flows into the bigger Neris River. It is in the southeast corner of Lithuania, surrounded by green hills and forests."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Some geographers say the exact center of Europe is just north of Vilnius, and a monument marks the spot in a quiet field.",
+      "levels": {
+        "starter": "Is the middle of Europe near Vilnius? Some say yes!",
+        "early": "Some experts say the center of Europe is near Vilnius! A monument marks the spot in a field.",
+        "growing": "Just north of Vilnius may be the exact center of Europe, some geographers say. In a quiet field, a monument marks the spot!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Gediminas Tower, a red brick tower on a hill above the Old Town, is all that remains of an old castle, and from the top you can see the whole city.",
+      "levels": {
+        "starter": "A red tower sits on a hill. You can see the whole city!",
+        "early": "Gediminas Tower is a red brick tower on a hill. It is all that is left of a castle!",
+        "growing": "Gediminas Tower is a red brick tower on a hill above the Old Town. It is all that remains of an old castle. From the top, you can see the whole city!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Vilnius Old Town is one of the biggest old towns in Europe, a maze of narrow cobbled streets, hidden courtyards, and dozens of churches.",
+      "levels": {
+        "starter": "Old Town in Vilnius is very big! It is full of little streets.",
+        "early": "Vilnius has one of Europe's biggest old towns! It is a maze of narrow streets and hidden courtyards.",
+        "growing": "Vilnius Old Town is one of the biggest old towns in Europe. It is a maze of narrow cobbled streets and hidden courtyards, with dozens of churches!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Gate of Dawn is the last of the old city gates still standing, and it has a small chapel above it with a famous painting of Mary covered in silver and gold.",
+      "levels": {
+        "starter": "The Gate of Dawn is very old. It holds a painting of Mary!",
+        "early": "The last old gate left is the Gate of Dawn. A chapel above it has a painting of Mary!",
+        "growing": "The Gate of Dawn is the last of the old city gates still standing. Above it, a small chapel holds a famous painting of Mary. It is covered in silver and gold!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Three white crosses stand on a hill above Vilnius, and at night they are lit up so they glow over the city.",
+      "levels": {
+        "starter": "Three white crosses stand on a hill. They glow at night!",
+        "early": "Three white crosses stand on a hill above Vilnius. At night, they glow over the city!",
+        "growing": "On a hill above Vilnius stand three white crosses. At night they are lit up, so they glow over the city."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In the little neighborhood of Uzupis, artists jokingly declared their own tiny republic with a flag and a constitution that says everyone has the right to be happy.",
+      "levels": {
+        "starter": "Artists made a pretend country in Vilnius! It says all can be happy.",
+        "early": "As a joke, artists in Uzupis made a tiny country! Its rules say everyone has the right to be happy.",
+        "growing": "In the little neighborhood of Uzupis, artists jokingly declared their own tiny republic. It has a flag and a constitution. The constitution says everyone has the right to be happy!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Shops in Vilnius sparkle with amber, a golden stone that is really ancient tree sap washed up on Lithuania's beaches, sometimes with tiny insects trapped inside.",
+      "levels": {
+        "starter": "Amber is very old tree sap! Some has tiny bugs inside.",
+        "early": "Shops in Vilnius sell amber, a golden stone. It is really very old tree sap! Some has tiny bugs inside.",
+        "growing": "Shops in Vilnius sparkle with amber, a golden stone. It is really ancient tree sap that washed up on Lithuania's beaches. Sometimes tiny insects are trapped inside!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Vilnius is one of the only capital cities in Europe where hot air balloons may float right over the center, so on summer evenings the sky fills with balloons.",
+      "levels": {
+        "starter": "Hot air balloons float over Vilnius! The sky fills up in summer.",
+        "early": "Hot air balloons may float right over Vilnius. On summer evenings, the sky fills with them!",
+        "growing": "In Vilnius, hot air balloons may float right over the city center. Few capital cities in Europe allow that! On summer evenings, the sky fills with balloons."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Lithuania's favorite dish, cepelinai, are big potato dumplings stuffed with meat and named after zeppelin airships because of their shape.",
+      "levels": {
+        "starter": "Cepelinai are potato dumplings. They are shaped like an airship!",
+        "early": "Cepelinai are big potato dumplings stuffed with meat. They are named after zeppelin airships!",
+        "growing": "Lithuania's favorite dish is cepelinai, big potato dumplings stuffed with meat. Because of their shape, they are named after zeppelin airships!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "In summer, people in Vilnius eat a bright pink cold soup made of beets, cucumbers, and buttermilk, served with a side of hot boiled potatoes.",
+      "levels": {
+        "starter": "In summer, people eat cold pink soup! It is made from beets.",
+        "early": "People in Vilnius eat cold pink soup in summer. It is made of beets, cucumbers, and buttermilk!",
+        "growing": "In summer, people in Vilnius eat a bright pink cold soup. It is made of beets, cucumbers, and buttermilk. Hot boiled potatoes come on the side!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A special Lithuanian cake called sakotis looks like a spiky tree. Bakers drip batter onto a spinning rod over a fire so the drips harden into little branches.",
+      "levels": {
+        "starter": "Sakotis is a spiky cake. It looks like a tree!",
+        "early": "The sakotis cake looks like a spiky tree. Bakers drip batter onto a spinning rod over a fire!",
+        "growing": "A special Lithuanian cake called sakotis looks like a spiky tree. Bakers drip batter onto a spinning rod over a fire. The drips harden into little branches!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Vilnius speak Lithuanian, one of the oldest living languages in Europe, with some words that sound a bit like ancient Sanskrit from India.",
+      "levels": {
+        "starter": "People in Vilnius speak Lithuanian. It is a very old language!",
+        "early": "People in Vilnius speak Lithuanian. It is one of the oldest living languages in Europe!",
+        "growing": "People in Vilnius speak Lithuanian, one of the oldest living languages in Europe. Some of its words sound a bit like ancient Sanskrit from India!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 600,000 people live in Vilnius, roughly one out of every five people in Lithuania.",
+      "levels": {
+        "starter": "Lots of people live in Vilnius. That is about a fifth of Lithuania!",
+        "early": "About 600,000 people live in Vilnius. That is about one in five people in Lithuania!",
+        "growing": "About 600,000 people live in Vilnius. That is roughly one out of every five people in all of Lithuania!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Vilnius are Catholic, and the Old Town is full of churches with fancy towers and domes. The city also has a long and proud Jewish history.",
+      "levels": {
+        "starter": "Old Town has lots of churches! Some have fancy towers.",
+        "early": "Most people in Vilnius are Catholic. The Old Town is full of churches! The city also has a proud Jewish history.",
+        "growing": "Most people in Vilnius are Catholic. The Old Town is full of churches with fancy towers and domes. The city also has a long and proud Jewish history."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "A legend says Grand Duke Gediminas dreamed of an iron wolf howling on a hill, and a wise man told him to build a city there. That city became Vilnius in the 1320s.",
+      "levels": {
+        "starter": "A legend tells of an iron wolf! It howled where Vilnius now stands.",
+        "early": "In a legend, Duke Gediminas dreams of an iron wolf. A wise man says to build a city there! It became Vilnius.",
+        "growing": "Grand Duke Gediminas dreamed of an iron wolf howling on a hill, a legend says. A wise man told him to build a city there. It became Vilnius in the 1320s!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Vilnius University opened in 1579, making it one of the oldest universities in this part of Europe, and its old buildings hide 13 courtyards inside.",
+      "levels": {
+        "starter": "Vilnius University is very old! It has lots of hidden yards.",
+        "early": "Vilnius University opened in 1579. Its old buildings hide 13 courtyards!",
+        "growing": "Vilnius University opened in 1579. That makes it one of the oldest universities in this part of Europe. Its old buildings hide 13 courtyards inside!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1989, about two million people in Lithuania, Latvia, and Estonia held hands in a human chain about 400 miles long, from Vilnius to Tallinn, to ask for freedom.",
+      "levels": {
+        "starter": "People held hands in a huge chain! They asked for freedom.",
+        "early": "In 1989, about two million people held hands. Their chain ran from Vilnius to Tallinn! They asked for freedom.",
+        "growing": "In 1989, about two million people in Lithuania, Latvia, and Estonia held hands. Their human chain stretched about 400 miles, from Vilnius to Tallinn. They were asking for freedom!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The white stork is Lithuania's national bird, and in the countryside around Vilnius you can see their huge nests on poles and rooftops every spring.",
+      "levels": {
+        "starter": "The white stork is Lithuania's bird. It builds huge nests!",
+        "early": "The white stork is Lithuania's national bird. Its huge nests sit on poles and roofs every spring!",
+        "growing": "The white stork is Lithuania's national bird. Every spring, their huge nests appear on poles and rooftops around Vilnius!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Every few years, Vilnius hosts a giant song festival where tens of thousands of singers in traditional costumes sing together as one enormous choir.",
+      "levels": {
+        "starter": "Vilnius has a giant song festival! Lots of people sing as one.",
+        "early": "Every few years, Vilnius hosts a giant song festival. Thousands of singers sing together!",
+        "growing": "Every few years, Vilnius hosts a giant song festival. Tens of thousands of singers in traditional costumes sing together as one enormous choir!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Basketball is the favorite sport in Vilnius. Lithuanians love it so much they call it their second religion, and kids shoot hoops in courtyards all over the city.",
+      "levels": {
+        "starter": "Basketball is the top sport in Vilnius! Kids shoot hoops all over.",
+        "early": "Basketball is the favorite sport in Vilnius. People call it their second religion!",
+        "growing": "Basketball is the favorite sport in Vilnius. Lithuanians love it so much they call it their second religion. All over the city, kids shoot hoops in courtyards!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every March, Vilnius holds Saint Casimir's Fair, a street market more than 400 years old, where people buy colorful dried flower wands and gingerbread hearts.",
+      "levels": {
+        "starter": "Every March, Vilnius has a big fair! People buy gingerbread hearts.",
+        "early": "Every March, Vilnius holds Saint Casimir's Fair. This street market is more than 400 years old!",
+        "growing": "Every March, Vilnius holds Saint Casimir's Fair, a street market more than 400 years old. People buy colorful dried flower wands and gingerbread hearts there!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Midsummer night in June, people around Vilnius wear flower crowns, light bonfires, and search for a magical fern flower that legend says blooms once a year.",
+      "levels": {
+        "starter": "In June, people wear flower crowns! They light big fires.",
+        "early": "In June, people wear flower crowns and light bonfires. They search for a fern flower from a legend!",
+        "growing": "On Midsummer night in June, people around Vilnius wear flower crowns and light bonfires. They search for a magical fern flower. Legend says it blooms once a year!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "In Cathedral Square there is a tile with the word Stebuklas, which means miracle. People say if you stand on it, spin around three times, and make a wish, it comes true.",
+      "levels": {
+        "starter": "A tile says Stebuklas. It means miracle! Spin on it and make a wish.",
+        "early": "A tile in Cathedral Square says Stebuklas, which means miracle. Spin on it three times and make a wish!",
+        "growing": "Cathedral Square has a tile with the word Stebuklas, meaning miracle. People say to stand on it, spin around three times, and make a wish. They say it will come true!"
+      }
+    }
   ]
 }

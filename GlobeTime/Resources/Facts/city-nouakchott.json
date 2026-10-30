@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-mrt",
   "facts": [
-    { "topic": "geography", "text": "Nouakchott is the capital of Mauritania, in West Africa. It is one of the few big cities in the world where the Sahara Desert runs right up to the ocean, so you can see sand dunes and Atlantic waves from the same spot." },
-    { "topic": "geography", "text": "Nouakchott is one of the largest cities in the whole Sahara Desert. It is flat and sandy, and on windy days sand drifts across the streets and piles up against walls." },
-    { "topic": "culture", "text": "The name Nouakchott is thought to come from a Berber phrase meaning the place of the winds, which fits a city where breezes blow in from the desert and the sea." },
-    { "topic": "population", "text": "More than a million people live in Nouakchott, more than a quarter of everyone in Mauritania." },
-    { "topic": "history", "text": "Nouakchott was only a tiny fishing village until about 70 years ago, when it was picked to be the capital of a brand new country. Planners built it for about 15,000 people, but it grew to more than a million!" },
-    { "topic": "language", "text": "People in Nouakchott speak Arabic, in a local form called Hassaniya, and many also speak French, Pulaar, Soninke, or Wolof." },
-    { "topic": "religion", "text": "Nearly everyone in Nouakchott is Muslim. The city's Grand Mosque has two tall white minarets, and during the month of Ramadan families gather after sunset for a shared evening meal." },
-    { "topic": "landmarks", "text": "The Port de Peche, or fishing port, is the liveliest place in Nouakchott. Each afternoon hundreds of long, brightly painted wooden boats ride the waves onto the beach, and fishermen carry baskets of fish ashore." },
-    { "topic": "food", "text": "The favorite dish in Nouakchott is thieboudienne, fish cooked with rice, tomatoes, and vegetables in one big pot. Families eat it together from a shared platter." },
-    { "topic": "food", "text": "Mint tea is served in Nouakchott three times in a row, in tiny glasses. The pourer lifts the pot high so the tea falls in a long stream and makes a bubbly foam on top." },
-    { "topic": "food", "text": "Camel milk is a favorite drink in Nouakchott. It is often mixed with water and a little sugar to make a frothy drink called zrig." },
-    { "topic": "animals", "text": "Camels are everywhere around Nouakchott. On the edge of the city there is a big camel market where hundreds of camels wait to be sold, humming and grumbling." },
-    { "topic": "animals", "text": "The ocean off Nouakchott is one of the richest fishing waters on Earth. Cold currents stir up food from deep below, feeding huge schools of fish, and flocks of seabirds dive for their share." },
-    { "topic": "culture", "text": "Many men in Nouakchott wear a long, loose robe called a daraa, often sky blue or white, and women wrap themselves in a flowing, colorful cloth called a melahfa." },
-    { "topic": "people", "text": "Many families in Nouakchott have grandparents who grew up as nomads, moving through the desert with camels and tents. Some families still set up a tent in their yard to sit in and drink tea." },
-    { "topic": "science", "text": "To protect the city from drifting sand dunes, people have planted a wide belt of trees around Nouakchott. The tree roots hold the sand in place so it cannot bury the roads." },
-    { "topic": "science", "text": "It rarely rains in Nouakchott, only a few inches a year. When a big storm does come, puddles can sit in the sandy streets for days because the ground is so flat." },
-    { "topic": "music", "text": "Mauritanian music in Nouakchott is played by musician families called iggawen. Men pluck a lute called the tidinit, and women play the ardin, a harp made from a hollow gourd covered in skin." },
-    { "topic": "sports", "text": "Soccer is the most popular sport in Nouakchott, and kids play barefoot games on the sandy ground at the edge of the dunes." },
-    { "topic": "holidays", "text": "On November 28, Mauritania's Independence Day, Nouakchott holds parades with soldiers, camels, and dancers, and the streets are decorated in the national colors of green and gold." },
-    { "topic": "government", "text": "Nouakchott is home to Mauritania's president and parliament. The country's full name is the Islamic Republic of Mauritania." },
-    { "topic": "landmarks", "text": "The National Museum of Mauritania in Nouakchott displays ancient tools, jewelry, and clothing, and tells the story of the old caravan towns that once traded salt and gold across the Sahara." },
-    { "topic": "fun", "text": "Nouakchott has long sandy beaches right at the edge of town, where families picnic and children chase the waves at the end of hot afternoons." },
-    { "topic": "fun", "text": "People in Nouakchott sweep sand out of their doorways every morning, the way people in snowy places shovel snow off their front steps." },
-    { "topic": "culture", "text": "Nouakchott's biggest market, the Marche Capitale, sells silver jewelry, carved wooden boxes, leather cushions, and colorful cloth, and shoppers haggle happily over every price." }
+    {
+      "topic": "geography",
+      "text": "Nouakchott is the capital of Mauritania, in West Africa. It is one of the few big cities in the world where the Sahara Desert runs right up to the ocean, so you can see sand dunes and Atlantic waves from the same spot.",
+      "levels": {
+        "starter": "In Nouakchott, the desert meets the sea! You see sand and waves.",
+        "early": "Nouakchott is the capital of Mauritania. There, the Sahara Desert runs right up to the ocean! You can see dunes and waves.",
+        "growing": "Nouakchott is the capital of Mauritania, in West Africa. Here, the Sahara Desert runs right up to the ocean. You can see dunes and waves from one spot!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Nouakchott is one of the largest cities in the whole Sahara Desert. It is flat and sandy, and on windy days sand drifts across the streets and piles up against walls.",
+      "levels": {
+        "starter": "Nouakchott is a big desert city! Sand blows across the streets.",
+        "early": "Nouakchott is one of the Sahara's biggest cities. It is flat and sandy. On windy days, sand drifts across the streets!",
+        "growing": "Nouakchott is one of the largest cities in the whole Sahara Desert. It is flat and sandy. On windy days, sand drifts across the streets and piles up against walls!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The name Nouakchott is thought to come from a Berber phrase meaning the place of the winds, which fits a city where breezes blow in from the desert and the sea.",
+      "levels": {
+        "starter": "Nouakchott may mean place of the winds! Breezes blow in from desert and sea.",
+        "early": "The name Nouakchott may mean the place of the winds. Breezes blow in from the desert and the sea!",
+        "growing": "People think Nouakchott's name comes from a Berber phrase meaning the place of the winds. That fits, since breezes blow in from the desert and the sea!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than a million people live in Nouakchott, more than a quarter of everyone in Mauritania.",
+      "levels": {
+        "starter": "Lots of people live in Nouakchott! It is a big part of Mauritania.",
+        "early": "More than a million people live in Nouakchott. That is more than one in four people in Mauritania!",
+        "growing": "More than a million people live in Nouakchott. That is more than a quarter of everyone in Mauritania!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Nouakchott was only a tiny fishing village until about 70 years ago, when it was picked to be the capital of a brand new country. Planners built it for about 15,000 people, but it grew to more than a million!",
+      "levels": {
+        "starter": "Nouakchott was a tiny fishing village. Now it is a huge capital!",
+        "early": "Nouakchott was a tiny fishing village about 70 years ago. Then it became a capital! It grew to over a million people.",
+        "growing": "About 70 years ago, the fishing village of Nouakchott became a new country's capital. It was planned for about 15,000 people, but it grew past a million!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Nouakchott speak Arabic, in a local form called Hassaniya, and many also speak French, Pulaar, Soninke, or Wolof.",
+      "levels": {
+        "starter": "People in Nouakchott speak Arabic. Many speak French too!",
+        "early": "People in Nouakchott speak a kind of Arabic called Hassaniya. Many also speak French, Pulaar, Soninke, or Wolof!",
+        "growing": "People in Nouakchott speak Arabic, in a local form called Hassaniya. Many people also speak French, Pulaar, Soninke, or Wolof."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Nearly everyone in Nouakchott is Muslim. The city's Grand Mosque has two tall white minarets, and during the month of Ramadan families gather after sunset for a shared evening meal.",
+      "levels": {
+        "starter": "Nearly all people in Nouakchott are Muslim. The Grand Mosque has two towers.",
+        "early": "Nearly everyone in Nouakchott is Muslim. The Grand Mosque has two tall white towers. In Ramadan, families share a meal after sunset.",
+        "growing": "Nearly everyone in Nouakchott is Muslim. The city's Grand Mosque has two tall white minarets. During Ramadan, families gather after sunset to share an evening meal."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Port de Peche, or fishing port, is the liveliest place in Nouakchott. Each afternoon hundreds of long, brightly painted wooden boats ride the waves onto the beach, and fishermen carry baskets of fish ashore.",
+      "levels": {
+        "starter": "Bright boats ride waves onto the beach! Fishermen carry fish ashore.",
+        "early": "The fishing port is the liveliest place in Nouakchott. Each afternoon, bright wooden boats ride onto the beach! Fishermen carry fish ashore.",
+        "growing": "The fishing port is the liveliest place in Nouakchott. Each afternoon, hundreds of long, painted wooden boats ride the waves onto the beach. Fishermen carry baskets of fish ashore!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The favorite dish in Nouakchott is thieboudienne, fish cooked with rice, tomatoes, and vegetables in one big pot. Families eat it together from a shared platter.",
+      "levels": {
+        "starter": "Families in Nouakchott share one big plate! It has fish and rice.",
+        "early": "The favorite dish in Nouakchott is thieboudienne. It is fish and rice cooked in one big pot! Families share it.",
+        "growing": "The favorite dish in Nouakchott is thieboudienne. It is fish cooked with rice, tomatoes, and vegetables in one big pot. Families eat it together from a shared plate!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Mint tea is served in Nouakchott three times in a row, in tiny glasses. The pourer lifts the pot high so the tea falls in a long stream and makes a bubbly foam on top.",
+      "levels": {
+        "starter": "Mint tea in Nouakchott comes three times! The glasses are tiny.",
+        "early": "In Nouakchott, mint tea is served three times! The glasses are tiny. Tea poured from high up gets foamy!",
+        "growing": "In Nouakchott, mint tea comes three times in a row, in tiny glasses. The pourer lifts the pot high to make a long stream and bubbly foam!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Camel milk is a favorite drink in Nouakchott. It is often mixed with water and a little sugar to make a frothy drink called zrig.",
+      "levels": {
+        "starter": "People in Nouakchott drink camel milk! They mix it into a frothy drink.",
+        "early": "Camel milk is a favorite drink in Nouakchott. It can become a frothy drink called zrig!",
+        "growing": "People in Nouakchott love to drink camel milk. They often mix it with water and a little sugar. This frothy drink is called zrig!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Camels are everywhere around Nouakchott. On the edge of the city there is a big camel market where hundreds of camels wait to be sold, humming and grumbling.",
+      "levels": {
+        "starter": "Camels are all around Nouakchott! They hum and grumble.",
+        "early": "Camels are everywhere around Nouakchott! A big camel market is on the edge of town. The camels hum and grumble!",
+        "growing": "Camels are everywhere around Nouakchott. There is a big camel market on the edge of the city. Hundreds of camels wait there to be sold, humming and grumbling!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The ocean off Nouakchott is one of the richest fishing waters on Earth. Cold currents stir up food from deep below, feeding huge schools of fish, and flocks of seabirds dive for their share.",
+      "levels": {
+        "starter": "Nouakchott's sea is full of fish! Seabirds dive for them.",
+        "early": "The ocean off Nouakchott is full of fish! Cold water brings up food from deep below. Seabirds dive in too!",
+        "growing": "The ocean off Nouakchott is one of the richest fishing waters on Earth. Cold currents stir up food from deep below, feeding huge schools of fish. Seabirds dive for their share!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Many men in Nouakchott wear a long, loose robe called a daraa, often sky blue or white, and women wrap themselves in a flowing, colorful cloth called a melahfa.",
+      "levels": {
+        "starter": "Many men in Nouakchott wear long robes! Women wrap in bright cloth.",
+        "early": "Many men in Nouakchott wear a long robe, the daraa. Women wrap up in a colorful melahfa!",
+        "growing": "Many men in Nouakchott wear a daraa, a long, loose robe. It is often sky blue or white. Women wrap themselves in a flowing, colorful cloth called a melahfa."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Many families in Nouakchott have grandparents who grew up as nomads, moving through the desert with camels and tents. Some families still set up a tent in their yard to sit in and drink tea.",
+      "levels": {
+        "starter": "Many grandparents grew up in the desert! They moved with camels and tents.",
+        "early": "Many grandparents in Nouakchott grew up as nomads. They moved through the desert with camels and tents!",
+        "growing": "Many grandparents in Nouakchott grew up as nomads. They moved through the desert with camels and tents. Some families still set up a yard tent to sit in and drink tea."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "To protect the city from drifting sand dunes, people have planted a wide belt of trees around Nouakchott. The tree roots hold the sand in place so it cannot bury the roads.",
+      "levels": {
+        "starter": "People planted trees around Nouakchott. Their roots hold the sand!",
+        "early": "People planted a wide belt of trees around Nouakchott. The roots hold the sand in place! Then it cannot bury the roads.",
+        "growing": "People planted a wide belt of trees around Nouakchott. It protects the city from drifting sand dunes. The roots hold the sand so it cannot bury the roads!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "It rarely rains in Nouakchott, only a few inches a year. When a big storm does come, puddles can sit in the sandy streets for days because the ground is so flat.",
+      "levels": {
+        "starter": "It rarely rains in Nouakchott! Puddles can stay for days.",
+        "early": "It rarely rains in Nouakchott. It gets only a few inches a year. After a big storm, puddles can sit for days!",
+        "growing": "It rarely rains in Nouakchott, only a few inches a year. The ground is very flat. So after a big storm, puddles can sit in the sandy streets for days!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Mauritanian music in Nouakchott is played by musician families called iggawen. Men pluck a lute called the tidinit, and women play the ardin, a harp made from a hollow gourd covered in skin.",
+      "levels": {
+        "starter": "In Nouakchott, music families play. Men pluck a lute. Women play a harp!",
+        "early": "In Nouakchott, musician families called iggawen play music. Men pluck a lute called the tidinit. Women play a gourd harp!",
+        "growing": "In Nouakchott, Mauritanian music is played by musician families called iggawen. Men pluck a lute called the tidinit. Women play the ardin, a harp made from a hollow gourd covered in skin."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the most popular sport in Nouakchott, and kids play barefoot games on the sandy ground at the edge of the dunes.",
+      "levels": {
+        "starter": "Kids in Nouakchott play soccer! They play with bare feet.",
+        "early": "Soccer is the most popular sport in Nouakchott. Kids play barefoot on the sand by the dunes!",
+        "growing": "Soccer is the most popular sport in Nouakchott. Kids play barefoot games on the sandy ground at the edge of the dunes!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On November 28, Mauritania's Independence Day, Nouakchott holds parades with soldiers, camels, and dancers, and the streets are decorated in the national colors of green and gold.",
+      "levels": {
+        "starter": "Nouakchott has parades on Independence Day! Camels join in!",
+        "early": "On November 28, Mauritania celebrates Independence Day. Nouakchott has parades with camels and dancers! Streets turn green and gold.",
+        "growing": "On November 28, Mauritania's Independence Day, Nouakchott holds parades with soldiers, camels, and dancers. The streets are decorated in the national colors, green and gold!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Nouakchott is home to Mauritania's president and parliament. The country's full name is the Islamic Republic of Mauritania.",
+      "levels": {
+        "starter": "Nouakchott is home to Mauritania's president! Lawmakers meet there too.",
+        "early": "Mauritania's president and parliament are in Nouakchott. The country's full name is the Islamic Republic of Mauritania!",
+        "growing": "Mauritania's president and parliament are based in Nouakchott. Did you know the country's full name is the Islamic Republic of Mauritania?"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The National Museum of Mauritania in Nouakchott displays ancient tools, jewelry, and clothing, and tells the story of the old caravan towns that once traded salt and gold across the Sahara.",
+      "levels": {
+        "starter": "Nouakchott has a national museum! It shows very old tools.",
+        "early": "Nouakchott's National Museum shows ancient tools, jewelry, and clothing. It tells of old towns that traded salt and gold!",
+        "growing": "The National Museum of Mauritania in Nouakchott displays ancient tools, jewelry, and clothing. It also tells how old caravan towns once traded salt and gold across the Sahara!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Nouakchott has long sandy beaches right at the edge of town, where families picnic and children chase the waves at the end of hot afternoons.",
+      "levels": {
+        "starter": "Nouakchott has long sandy beaches! Kids chase the waves.",
+        "early": "Nouakchott has long sandy beaches at the edge of town. Families picnic and kids chase the waves!",
+        "growing": "Long sandy beaches stretch right at the edge of Nouakchott. At the end of hot afternoons, families picnic there and children chase the waves!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "People in Nouakchott sweep sand out of their doorways every morning, the way people in snowy places shovel snow off their front steps.",
+      "levels": {
+        "starter": "People in Nouakchott sweep sand each morning! It is like shoveling snow!",
+        "early": "Every morning, people in Nouakchott sweep out sand. It is like shoveling snow off the steps!",
+        "growing": "Every morning, people in Nouakchott sweep sand out of their doorways. It is just like people in snowy places shoveling snow off their front steps!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Nouakchott's biggest market, the Marche Capitale, sells silver jewelry, carved wooden boxes, leather cushions, and colorful cloth, and shoppers haggle happily over every price.",
+      "levels": {
+        "starter": "Nouakchott has a big market! Shoppers bargain over every price.",
+        "early": "The Marche Capitale is Nouakchott's biggest market. It sells silver jewelry and colorful cloth! Shoppers happily haggle over prices.",
+        "growing": "The Marche Capitale is the biggest market in Nouakchott. It sells silver jewelry, carved wooden boxes, leather cushions, and colorful cloth. Shoppers haggle happily over every price!"
+      }
+    }
   ]
 }

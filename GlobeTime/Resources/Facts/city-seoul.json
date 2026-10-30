@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-kor",
   "facts": [
-    { "topic": "population", "text": "About 10 million people live in Seoul, and when you count the towns around it, nearly half of all the people in South Korea live in the Seoul area." },
-    { "topic": "geography", "text": "The wide Han River flows right through the middle of Seoul, and more than two dozen bridges cross it, carrying cars, subway trains and people." },
-    { "topic": "geography", "text": "Seoul is surrounded by rocky mountains, and Bukhansan National Park sits right inside the city, so people can ride the subway to go hiking on granite peaks." },
-    { "topic": "geography", "text": "Seoul has four very different seasons, with cherry blossoms in spring, hot sticky summers, bright red leaves in fall and snowy, icy winters." },
-    { "topic": "landmarks", "text": "Gyeongbokgung Palace in Seoul was built in 1395 for Korea's kings, and guards in bright robes and hats still march in a changing-of-the-guard ceremony at its gate." },
-    { "topic": "landmarks", "text": "N Seoul Tower sits on top of Namsan Mountain in the middle of the city, and its fences are covered in thousands of padlocks left by friends and families." },
-    { "topic": "landmarks", "text": "Lotte World Tower in Seoul has 123 floors and rises about 1,800 feet, making it one of the tallest buildings in the whole world, with a glass floor at the top." },
-    { "topic": "landmarks", "text": "At night, Seoul's Banpo Bridge sprays colorful fountains of water from both sides, making it the longest bridge fountain in the world." },
-    { "topic": "culture", "text": "In Bukchon Hanok Village in Seoul, hundreds of traditional Korean houses with curved tile roofs sit side by side on hilly lanes between tall modern buildings." },
-    { "topic": "culture", "text": "Seoul is the home of K-pop, and groups of singers and dancers from the city perform in matching outfits for fans all around the world." },
-    { "topic": "culture", "text": "In Seoul, people take off their shoes before stepping inside a home, and many homes have heated floors called ondol that keep toes warm in winter." },
-    { "topic": "food", "text": "Street stalls in Seoul sell tteokbokki, chewy rice cakes bubbling in a sweet and spicy red sauce that kids eat with little wooden sticks." },
-    { "topic": "food", "text": "Almost every meal in Seoul comes with kimchi, cabbage that has been salted, spiced and left to ferment until it is tangy and crunchy." },
-    { "topic": "food", "text": "At Korean barbecue restaurants in Seoul, families grill thin slices of meat right at their table and wrap them in lettuce leaves with rice and sauce." },
-    { "topic": "food", "text": "On warm nights, people in Seoul spread blankets on the grass beside the Han River and order fried chicken delivered straight to their picnic spot." },
-    { "topic": "language", "text": "People in Seoul speak Korean and write it with Hangul, an alphabet invented by King Sejong about 600 years ago so that everyone could learn to read." },
-    { "topic": "language", "text": "In Seoul, a polite hello is annyeonghaseyo, and people often bow a little when they say it." },
-    { "topic": "religion", "text": "Seoul has many Buddhist temples and Christian churches, and at Jogyesa Temple downtown, thousands of paper lanterns hang in rainbow rows for Buddha's Birthday." },
-    { "topic": "history", "text": "Seoul has been Korea's capital for more than 600 years, and parts of the old stone wall built to protect it still run along the ridges of the hills." },
-    { "topic": "history", "text": "In Gwanghwamun Square in Seoul, a golden statue of King Sejong sits on a throne, honoring the king who gave the Korean people their own alphabet." },
-    { "topic": "animals", "text": "The black and white magpie is the official bird of Seoul, and its chattering call can be heard in parks and palace gardens all over the city." },
-    { "topic": "sports", "text": "Taekwondo, the Korean martial art of high kicks, has its world headquarters in Seoul, and children all over the city practice it in white uniforms." },
-    { "topic": "science", "text": "Seoul's subway is one of the biggest in the world, with heated seats in winter and fast internet that works even deep underground." },
-    { "topic": "holidays", "text": "On Seollal, the Korean New Year, children in Seoul put on colorful hanbok clothes, bow deeply to their grandparents and receive crisp money in return." },
-    { "topic": "fun", "text": "Lotte World in Seoul is one of the biggest indoor theme parks in the world, with a roller coaster, an ice rink and a castle, all under one giant glass roof." }
+    {
+      "topic": "population",
+      "text": "About 10 million people live in Seoul, and when you count the towns around it, nearly half of all the people in South Korea live in the Seoul area.",
+      "levels": {
+        "starter": "So many people live in Seoul! Nearly half the country lives nearby.",
+        "early": "About 10 million people live in Seoul. Nearly half of South Korea lives in the Seoul area!",
+        "growing": "About 10 million people live in Seoul. The towns around it count too. Together, the Seoul area holds nearly half of all the people in South Korea!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The wide Han River flows right through the middle of Seoul, and more than two dozen bridges cross it, carrying cars, subway trains and people.",
+      "levels": {
+        "starter": "The Han River runs through Seoul! Many bridges go over it.",
+        "early": "The wide Han River flows through the middle of Seoul. More than two dozen bridges cross it!",
+        "growing": "The wide Han River flows right through the middle of Seoul. More than two dozen bridges cross it, carrying cars, subway trains, and people."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Seoul is surrounded by rocky mountains, and Bukhansan National Park sits right inside the city, so people can ride the subway to go hiking on granite peaks.",
+      "levels": {
+        "starter": "Seoul has mountains all around! People take the subway to hike.",
+        "early": "Seoul is surrounded by rocky mountains. A national park is right inside the city! People ride the subway to go hiking.",
+        "growing": "Rocky mountains surround Seoul, and Bukhansan National Park is right inside the city. Just hop on the subway to go hiking on granite peaks!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Seoul has four very different seasons, with cherry blossoms in spring, hot sticky summers, bright red leaves in fall and snowy, icy winters.",
+      "levels": {
+        "starter": "Seoul has four seasons! Summers are hot. Winters are snowy!",
+        "early": "Seoul has four very different seasons. Spring has cherry blossoms, and fall has red leaves. Winters are snowy and icy!",
+        "growing": "Seoul has four very different seasons. Spring brings cherry blossoms, and summers are hot and sticky. Fall has bright red leaves, and winters are snowy and icy."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Gyeongbokgung Palace in Seoul was built in 1395 for Korea's kings, and guards in bright robes and hats still march in a changing-of-the-guard ceremony at its gate.",
+      "levels": {
+        "starter": "Seoul has a palace for old kings! Guards march at its gate.",
+        "early": "Gyeongbokgung Palace in Seoul was built for Korea's kings. Guards in bright robes still march at its gate!",
+        "growing": "Gyeongbokgung Palace in Seoul was built in 1395 for Korea's kings. Guards in bright robes and hats still march at its gate in a changing-of-the-guard ceremony."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "N Seoul Tower sits on top of Namsan Mountain in the middle of the city, and its fences are covered in thousands of padlocks left by friends and families.",
+      "levels": {
+        "starter": "N Seoul Tower sits on a mountain! Its fences have lots of locks.",
+        "early": "N Seoul Tower sits on Namsan Mountain. Its fences are covered in thousands of padlocks! Friends and families left them.",
+        "growing": "N Seoul Tower sits on top of Namsan Mountain in the middle of the city. Friends and families have covered its fences with thousands of padlocks."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Lotte World Tower in Seoul has 123 floors and rises about 1,800 feet, making it one of the tallest buildings in the whole world, with a glass floor at the top.",
+      "levels": {
+        "starter": "Seoul's Lotte World Tower is very tall! Its top has a glass floor.",
+        "early": "Lotte World Tower in Seoul has 123 floors! It is one of the world's tallest buildings.",
+        "growing": "Lotte World Tower in Seoul has 123 floors and rises about 1,800 feet. It is one of the tallest buildings in the whole world. At the top is a glass floor!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "At night, Seoul's Banpo Bridge sprays colorful fountains of water from both sides, making it the longest bridge fountain in the world.",
+      "levels": {
+        "starter": "Banpo Bridge sprays colorful water at night! It is in Seoul.",
+        "early": "Seoul's Banpo Bridge sprays colorful water at night. It is the longest bridge fountain in the world!",
+        "growing": "At night, Seoul's Banpo Bridge sprays colorful fountains of water from both sides. It is the longest bridge fountain in the world!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Bukchon Hanok Village in Seoul, hundreds of traditional Korean houses with curved tile roofs sit side by side on hilly lanes between tall modern buildings.",
+      "levels": {
+        "starter": "Seoul has a village of old houses! Their roofs are curved.",
+        "early": "Bukchon Hanok Village is in Seoul. Hundreds of old Korean houses sit side by side! They are between tall new buildings.",
+        "growing": "In Bukchon Hanok Village in Seoul, hundreds of traditional Korean houses sit side by side. They have curved tile roofs and line hilly lanes between tall modern buildings."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Seoul is the home of K-pop, and groups of singers and dancers from the city perform in matching outfits for fans all around the world.",
+      "levels": {
+        "starter": "Seoul is the home of K-pop! Singers dance in matching outfits.",
+        "early": "Seoul is the home of K-pop. Groups sing and dance in matching outfits. They perform for fans around the world!",
+        "growing": "Seoul is the home of K-pop. Groups of singers and dancers from the city wear matching outfits. They perform for fans all around the world!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Seoul, people take off their shoes before stepping inside a home, and many homes have heated floors called ondol that keep toes warm in winter.",
+      "levels": {
+        "starter": "In Seoul, people take off shoes inside! Many floors are warm in winter.",
+        "early": "People in Seoul take off their shoes inside a home. Many homes have heated floors called ondol!",
+        "growing": "In Seoul, people take off their shoes before stepping inside a home. Many homes have heated floors called ondol, which keep toes warm in winter."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Street stalls in Seoul sell tteokbokki, chewy rice cakes bubbling in a sweet and spicy red sauce that kids eat with little wooden sticks.",
+      "levels": {
+        "starter": "Stalls in Seoul sell spicy rice cakes! Kids eat them with sticks.",
+        "early": "Street stalls in Seoul sell tteokbokki. They are chewy rice cakes in a sweet, spicy sauce! Kids eat them with little sticks.",
+        "growing": "Street stalls in Seoul sell tteokbokki. These chewy rice cakes bubble in a sweet and spicy red sauce. Kids eat them with little wooden sticks!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Almost every meal in Seoul comes with kimchi, cabbage that has been salted, spiced and left to ferment until it is tangy and crunchy.",
+      "levels": {
+        "starter": "Almost every meal in Seoul has kimchi! It is tangy cabbage.",
+        "early": "Almost every meal in Seoul comes with kimchi. It is spiced cabbage left to ferment. It is tangy and crunchy!",
+        "growing": "Almost every meal in Seoul comes with kimchi. To make it, cabbage is salted, spiced, and left to ferment. Then it is tangy and crunchy!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "At Korean barbecue restaurants in Seoul, families grill thin slices of meat right at their table and wrap them in lettuce leaves with rice and sauce.",
+      "levels": {
+        "starter": "Families in Seoul grill at the table! They wrap meat in lettuce.",
+        "early": "In Seoul, families grill meat right at their table! They wrap it in lettuce with rice and sauce.",
+        "growing": "In Seoul's Korean barbecue restaurants, families grill thin slices of meat at their table. Then they wrap it in lettuce leaves with rice and sauce."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "On warm nights, people in Seoul spread blankets on the grass beside the Han River and order fried chicken delivered straight to their picnic spot.",
+      "levels": {
+        "starter": "People in Seoul picnic by the river! Fried chicken comes to them.",
+        "early": "On warm nights, people picnic by Seoul's Han River. They get fried chicken delivered right to their blankets!",
+        "growing": "On warm nights, people in Seoul spread blankets on the grass beside the Han River. Then they order fried chicken delivered straight to their picnic spot!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Seoul speak Korean and write it with Hangul, an alphabet invented by King Sejong about 600 years ago so that everyone could learn to read.",
+      "levels": {
+        "starter": "People in Seoul write with Hangul! A king made it for everyone.",
+        "early": "People in Seoul speak Korean and write with Hangul. King Sejong invented it about 600 years ago. He wanted everyone to read!",
+        "growing": "People in Seoul speak Korean and write it with Hangul. King Sejong invented this alphabet about 600 years ago. He made it so that everyone could learn to read!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "In Seoul, a polite hello is annyeonghaseyo, and people often bow a little when they say it.",
+      "levels": {
+        "starter": "People in Seoul often bow a little. They do it when they say hello!",
+        "early": "In Seoul, a polite hello is annyeonghaseyo. People often bow a little when they say it!",
+        "growing": "To say a polite hello in Seoul, people say annyeonghaseyo. They often bow a little as they say it."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Seoul has many Buddhist temples and Christian churches, and at Jogyesa Temple downtown, thousands of paper lanterns hang in rainbow rows for Buddha's Birthday.",
+      "levels": {
+        "starter": "Seoul has many temples and churches. Lots of lamps hang for Buddha's Birthday!",
+        "early": "Seoul has many Buddhist temples and Christian churches. At Jogyesa Temple, lanterns hang in rainbow rows! This is for Buddha's Birthday.",
+        "growing": "Seoul has many Buddhist temples and Christian churches. For Buddha's Birthday, thousands of paper lanterns hang in rainbow rows at Jogyesa Temple downtown."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Seoul has been Korea's capital for more than 600 years, and parts of the old stone wall built to protect it still run along the ridges of the hills.",
+      "levels": {
+        "starter": "Seoul is a very old capital! Parts of its old wall still stand.",
+        "early": "Seoul has been Korea's capital for more than 600 years. Parts of its old stone wall still stand!",
+        "growing": "Seoul has been Korea's capital for more than 600 years. Long ago, a stone wall was built to protect the city. Parts of it still run along the ridges of the hills."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In Gwanghwamun Square in Seoul, a golden statue of King Sejong sits on a throne, honoring the king who gave the Korean people their own alphabet.",
+      "levels": {
+        "starter": "A golden King Sejong sits in Seoul! He gave Korea its letters.",
+        "early": "Seoul has a golden statue of King Sejong. It sits in Gwanghwamun Square. He gave Koreans their own alphabet!",
+        "growing": "In Gwanghwamun Square in Seoul, a golden statue of King Sejong sits on a throne. The statue honors him for giving the Korean people their own alphabet."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The black and white magpie is the official bird of Seoul, and its chattering call can be heard in parks and palace gardens all over the city.",
+      "levels": {
+        "starter": "The magpie is Seoul's bird! You can hear it chatter.",
+        "early": "The magpie is the official bird of Seoul. It is black and white. You can hear it chatter in parks!",
+        "growing": "Seoul's official bird is the black and white magpie. All over the city, you can hear its chattering call in parks and palace gardens."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Taekwondo, the Korean martial art of high kicks, has its world headquarters in Seoul, and children all over the city practice it in white uniforms.",
+      "levels": {
+        "starter": "Kids in Seoul do taekwondo! It has high kicks.",
+        "early": "Taekwondo is a Korean martial art with high kicks. Its world headquarters is in Seoul! Kids there practice in white uniforms.",
+        "growing": "The world headquarters of taekwondo, the Korean martial art of high kicks, is in Seoul. All over the city, children in white uniforms practice it."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Seoul's subway is one of the biggest in the world, with heated seats in winter and fast internet that works even deep underground.",
+      "levels": {
+        "starter": "Seoul has a very big subway! Its seats are warm in winter.",
+        "early": "Seoul's subway is one of the biggest in the world. Its seats are heated in winter! The internet works deep underground.",
+        "growing": "Seoul's subway is one of the biggest in the world. Its seats are heated in winter, and fast internet works even deep underground."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Seollal, the Korean New Year, children in Seoul put on colorful hanbok clothes, bow deeply to their grandparents and receive crisp money in return.",
+      "levels": {
+        "starter": "Kids in Seoul bow to grandparents! They get money for New Year.",
+        "early": "Seollal is the Korean New Year. Kids in Seoul wear colorful hanbok clothes. They bow to their grandparents and get money!",
+        "growing": "On Seollal, the Korean New Year, children in Seoul put on colorful hanbok clothes. They bow deeply to their grandparents and receive crisp money in return."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Lotte World in Seoul is one of the biggest indoor theme parks in the world, with a roller coaster, an ice rink and a castle, all under one giant glass roof.",
+      "levels": {
+        "starter": "Seoul has a big indoor theme park! It has a roller coaster.",
+        "early": "Lotte World is a theme park in Seoul. It is one of the world's biggest indoor ones! A glass roof covers it.",
+        "growing": "Lotte World in Seoul is one of the biggest indoor theme parks in the world. A roller coaster, an ice rink, and a castle sit under a giant glass roof!"
+      }
+    }
   ]
 }

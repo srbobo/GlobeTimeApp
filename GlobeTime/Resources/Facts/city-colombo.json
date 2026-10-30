@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-lka",
   "facts": [
-    { "topic": "geography", "text": "Colombo is the biggest city in Sri Lanka, an island country in the Indian Ocean just off the southern tip of India. The city sits right on the island's western coast." },
-    { "topic": "geography", "text": "In the middle of Colombo is a lake called Beira Lake, with a Buddhist temple built on little platforms over the water and swan boats floating past." },
-    { "topic": "geography", "text": "Colombo is warm all year, usually in the 80s. Twice a year, monsoon winds bring weeks of heavy rain, and then the sun comes back and everything turns extra green." },
-    { "topic": "population", "text": "About 750,000 people live in the city of Colombo, and a few million more live in the towns packed closely around it." },
-    { "topic": "government", "text": "Colombo is Sri Lanka's main capital, where the president's office and the courts are. The lawmakers meet in a Parliament building on an island in a lake in Kotte, right next door." },
-    { "topic": "landmarks", "text": "The Lotus Tower in Colombo is about 1,150 feet tall, the tallest tower in South Asia. Its top is shaped like a lotus flower bud and glows in changing colors at night." },
-    { "topic": "landmarks", "text": "Galle Face Green is a long grassy park beside the ocean in Colombo. In the evening, families fly kites there, eat spicy snacks, and watch the sun sink into the sea." },
-    { "topic": "landmarks", "text": "The Red Mosque in Colombo's busy Pettah market is painted in red and white stripes and checks, so it looks a little like a giant piece of candy." },
-    { "topic": "landmarks", "text": "One of the oldest buildings in Colombo was a hospital built by Dutch traders about 400 years ago. Now its shady courtyards are full of shops and cafes." },
-    { "topic": "history", "text": "Ships from Arabia, China, and India sailed into Colombo's harbor more than 1,000 years ago to trade for cinnamon, gems, and elephants." },
-    { "topic": "history", "text": "Sailors came to Colombo from far away because Sri Lanka grew the best cinnamon in the world. One neighborhood in the city is still called Cinnamon Gardens." },
-    { "topic": "language", "text": "People in Colombo speak Sinhala and Tamil, and many also speak English. The Sinhala alphabet is made of round, curly letters that look like little loops and swirls." },
-    { "topic": "language", "text": "In Colombo, people often greet each other by pressing their palms together and saying ayubowan, which means may you live long." },
-    { "topic": "religion", "text": "Many people in Colombo are Buddhist, and the city also has Hindu temples with brightly painted towers, mosques, and old churches, often on the very same street." },
-    { "topic": "holidays", "text": "During the festival of Vesak in May, Colombo glows with thousands of paper lanterns, and families set up stalls to hand out free food and drinks to anyone passing by." },
-    { "topic": "culture", "text": "Little three-wheeled taxis called tuk-tuks buzz all over Colombo. They zip through traffic with their horns beeping and bright decorations fluttering." },
-    { "topic": "culture", "text": "Colombo's trains run right along the edge of the ocean. Passengers hang out the open doors as the waves splash on the rocks just a few feet from the tracks." },
-    { "topic": "food", "text": "A favorite breakfast in Colombo is a hopper, a crispy bowl-shaped pancake made from rice flour and coconut milk, often with an egg cooked right in the middle." },
-    { "topic": "food", "text": "On Colombo's streets at night you can hear cooks making kottu roti, chopping flatbread with vegetables and eggs on a hot griddle with two clanging metal blades." },
-    { "topic": "food", "text": "Sri Lanka grows some of the world's most famous tea. In Colombo, sacks of tea from the mountains are sold at a giant tea auction before being shipped all over the world." },
-    { "topic": "animals", "text": "Big water monitor lizards, some longer than a grown-up is tall, swim in Colombo's canals and lakes and sun themselves on the banks right in the middle of the city." },
-    { "topic": "animals", "text": "Pelicans with spotted bills paddle around Beira Lake in downtown Colombo, and noisy crows hop along every street looking for dropped snacks." },
-    { "topic": "science", "text": "Arthur C. Clarke, the writer who imagined satellites circling the Earth long before they were built, lived in Colombo for more than 50 years and wrote many of his books there." },
-    { "topic": "sports", "text": "Cricket is the favorite sport in Colombo. Kids play it on beaches and in alleys with homemade bats, and the whole city cheers when Sri Lanka's team plays in the big stadiums." },
-    { "topic": "music", "text": "At parties in Colombo, people dance to baila, a fast and happy music with roots going back to Portuguese sailors who arrived 500 years ago." }
+    {
+      "topic": "geography",
+      "text": "Colombo is the biggest city in Sri Lanka, an island country in the Indian Ocean just off the southern tip of India. The city sits right on the island's western coast.",
+      "levels": {
+        "starter": "Colombo is Sri Lanka's biggest city! Sri Lanka is an island.",
+        "early": "Colombo is the biggest city in Sri Lanka. Sri Lanka is an island near India. Colombo is on its west coast!",
+        "growing": "Colombo is the biggest city in Sri Lanka, an island country in the Indian Ocean. The island sits just off India's southern tip, and Colombo is on its western coast."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "In the middle of Colombo is a lake called Beira Lake, with a Buddhist temple built on little platforms over the water and swan boats floating past.",
+      "levels": {
+        "starter": "Colombo has a lake in the middle. A temple sits on the water!",
+        "early": "Beira Lake is in the middle of Colombo. A Buddhist temple sits over the water. Swan boats float by!",
+        "growing": "Beira Lake lies in the middle of Colombo. A Buddhist temple stands on little platforms over the water, and swan boats float past."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Colombo is warm all year, usually in the 80s. Twice a year, monsoon winds bring weeks of heavy rain, and then the sun comes back and everything turns extra green.",
+      "levels": {
+        "starter": "Colombo is warm all year. Big rains come two times a year!",
+        "early": "Colombo is warm all year long. Twice a year, winds bring weeks of heavy rain. Then everything turns extra green!",
+        "growing": "Colombo is warm all year, usually in the 80s. Twice a year, monsoon winds bring weeks of heavy rain. Then the sun returns and everything turns extra green!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 750,000 people live in the city of Colombo, and a few million more live in the towns packed closely around it.",
+      "levels": {
+        "starter": "Lots of people live in Colombo. More live in towns all around!",
+        "early": "About 750,000 people live in Colombo. A few million more live in the towns around it!",
+        "growing": "The city of Colombo has about 750,000 people. A few million more live in towns packed close around it."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Colombo is Sri Lanka's main capital, where the president's office and the courts are. The lawmakers meet in a Parliament building on an island in a lake in Kotte, right next door.",
+      "levels": {
+        "starter": "Colombo is Sri Lanka's main capital! Lawmakers meet on a lake island nearby.",
+        "early": "Colombo is Sri Lanka's main capital. The president's office is there. Lawmakers meet on a lake island in Kotte, next door!",
+        "growing": "Colombo is Sri Lanka's main capital, with the president's office and courts. Lawmakers meet in a Parliament building on an island in a lake. It is in Kotte, right next door."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Lotus Tower in Colombo is about 1,150 feet tall, the tallest tower in South Asia. Its top is shaped like a lotus flower bud and glows in changing colors at night.",
+      "levels": {
+        "starter": "The Lotus Tower is very tall! At night it glows.",
+        "early": "Colombo's Lotus Tower is the tallest tower in South Asia! At night, it glows in changing colors.",
+        "growing": "Colombo's Lotus Tower is about 1,150 feet tall. It is the tallest tower in South Asia! Its top is shaped like a lotus bud that glows at night."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Galle Face Green is a long grassy park beside the ocean in Colombo. In the evening, families fly kites there, eat spicy snacks, and watch the sun sink into the sea.",
+      "levels": {
+        "starter": "Colombo has a park by the sea. Families fly kites there!",
+        "early": "Galle Face Green is a seaside park in Colombo. In the evening, families fly kites and eat spicy snacks!",
+        "growing": "Galle Face Green is a long, grassy park beside the ocean in Colombo. In the evening, families fly kites and eat spicy snacks. They watch the sun sink into the sea."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Red Mosque in Colombo's busy Pettah market is painted in red and white stripes and checks, so it looks a little like a giant piece of candy.",
+      "levels": {
+        "starter": "Colombo has a red and white mosque. It looks like candy!",
+        "early": "The Red Mosque in Colombo has red and white stripes. It looks a little like a giant candy!",
+        "growing": "The Red Mosque stands in Colombo's busy Pettah market. It is painted in red and white stripes and checks. It looks a little like a giant piece of candy!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "One of the oldest buildings in Colombo was a hospital built by Dutch traders more than 300 years ago. Now its shady courtyards are full of shops and cafes.",
+      "levels": {
+        "starter": "Dutch traders built a hospital in Colombo. Now it has shops and cafes!",
+        "early": "Dutch traders built a hospital in Colombo. It is more than 300 years old! Now it is full of shops and cafes.",
+        "growing": "One of the oldest buildings in Colombo was a hospital built by Dutch traders. It is more than 300 years old. Now its shady courtyards are full of shops and cafes."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Ships from Arabia, China, and India sailed into Colombo's harbor more than 1,000 years ago to trade for cinnamon, gems, and elephants.",
+      "levels": {
+        "starter": "Long ago, ships came to Colombo. They traded for gems and elephants!",
+        "early": "More than 1,000 years ago, ships sailed into Colombo. They came to trade for cinnamon, gems, and elephants!",
+        "growing": "More than 1,000 years ago, ships from Arabia, China, and India sailed into Colombo's harbor. They came to trade for cinnamon, gems, and even elephants!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Sailors came to Colombo from far away because Sri Lanka grew the best cinnamon in the world. One neighborhood in the city is still called Cinnamon Gardens.",
+      "levels": {
+        "starter": "Sri Lanka grew the best cinnamon! Sailors came to Colombo for it.",
+        "early": "Sailors came to Colombo for the world's best cinnamon. One part of the city is called Cinnamon Gardens!",
+        "growing": "Sri Lanka grew the best cinnamon in the world. Sailors came from far away to Colombo for it. One neighborhood is still called Cinnamon Gardens."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Colombo speak Sinhala and Tamil, and many also speak English. The Sinhala alphabet is made of round, curly letters that look like little loops and swirls.",
+      "levels": {
+        "starter": "People in Colombo speak Sinhala. Its letters are round and curly!",
+        "early": "People in Colombo speak Sinhala and Tamil. Many speak English too. Sinhala letters look like loops and swirls!",
+        "growing": "People in Colombo speak Sinhala and Tamil, and many also speak English. The Sinhala alphabet has round, curly letters that look like little loops and swirls."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "In Colombo, people often greet each other by pressing their palms together and saying ayubowan, which means may you live long.",
+      "levels": {
+        "starter": "In Colombo, people press their hands together. Their hello means may you live long!",
+        "early": "In Colombo, people often greet by pressing palms together. They say ayubowan. It means may you live long!",
+        "growing": "In Colombo, people often greet each other by pressing their palms together. They say ayubowan, which means may you live long."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Colombo are Buddhist, and the city also has Hindu temples with brightly painted towers, mosques, and old churches, often on the very same street.",
+      "levels": {
+        "starter": "Many people in Colombo are Buddhist. There are mosques and churches too!",
+        "early": "Many people in Colombo are Buddhist. The city also has Hindu temples, mosques, and churches. They are often on the same street!",
+        "growing": "Many people in Colombo are Buddhist. The city also has Hindu temples with brightly painted towers, mosques, and old churches. They are often on the very same street!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "During the festival of Vesak in May, Colombo glows with thousands of paper lanterns, and families set up stalls to hand out free food and drinks to anyone passing by.",
+      "levels": {
+        "starter": "Colombo glows with lanterns for Vesak! Families give out free food.",
+        "early": "During Vesak in May, Colombo glows with paper lanterns. Families hand out free food and drinks to anyone!",
+        "growing": "During the festival of Vesak in May, Colombo glows with thousands of paper lanterns. Families set up stalls and hand out free food and drinks to anyone passing by."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Little three-wheeled taxis called tuk-tuks buzz all over Colombo. They zip through traffic with their horns beeping and bright decorations fluttering.",
+      "levels": {
+        "starter": "Tuk-tuks zip all over Colombo. They have three wheels. Beep beep!",
+        "early": "Little taxis called tuk-tuks zip all over Colombo. They have three wheels and beeping horns!",
+        "growing": "In Colombo, tuk-tuks are little taxis with three wheels. They buzz through traffic, beeping their horns, with bright decorations fluttering!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Colombo's trains run right along the edge of the ocean. Passengers hang out the open doors as the waves splash on the rocks just a few feet from the tracks.",
+      "levels": {
+        "starter": "Colombo trains run by the sea! Waves splash close by.",
+        "early": "Colombo's trains run right along the ocean. Riders hang out the open doors. Waves splash just a few feet away!",
+        "growing": "Colombo's trains run right along the edge of the ocean. Passengers hang out the open doors. Just a few feet away, waves splash on the rocks!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite breakfast in Colombo is a hopper, a crispy bowl-shaped pancake made from rice flour and coconut milk, often with an egg cooked right in the middle.",
+      "levels": {
+        "starter": "Colombo has hoppers. They are crispy pancake bowls! Some have an egg inside.",
+        "early": "Colombo loves hoppers for breakfast. They are crispy pancakes shaped like bowls. Many have an egg inside!",
+        "growing": "A favorite breakfast in Colombo is a hopper. This crispy, bowl-shaped pancake is made from rice flour and coconut milk. Often, an egg is cooked right in the middle!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "On Colombo's streets at night you can hear cooks making kottu roti, chopping flatbread with vegetables and eggs on a hot griddle with two clanging metal blades.",
+      "levels": {
+        "starter": "At night in Colombo, cooks chop bread. Clang clang!",
+        "early": "Cooks in Colombo make kottu roti at night. They chop bread on a hot griddle. Two metal blades go clang!",
+        "growing": "On Colombo's streets at night, you can hear cooks making kottu roti. They chop flatbread, vegetables, and eggs on a hot griddle with two clanging metal blades."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Sri Lanka grows some of the world's most famous tea. In Colombo, sacks of tea from the mountains are sold at a giant tea auction before being shipped all over the world.",
+      "levels": {
+        "starter": "Sri Lanka grows famous tea! It is sold in Colombo.",
+        "early": "Sri Lanka grows some of the world's most famous tea. It is sold at a giant tea auction in Colombo!",
+        "growing": "Sri Lanka grows some of the world's most famous tea. Sacks of tea from the mountains are sold at a giant auction in Colombo. It is then shipped around the world."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Big water monitor lizards, some longer than a grown-up is tall, swim in Colombo's canals and lakes and sun themselves on the banks right in the middle of the city.",
+      "levels": {
+        "starter": "Big lizards swim in Colombo! Some are longer than a grown-up.",
+        "early": "Big lizards called water monitors swim in Colombo's lakes. Some are longer than a grown-up is tall!",
+        "growing": "Big water monitor lizards swim in Colombo's canals and lakes. Some are longer than a grown-up is tall! They sun themselves on the banks, right in the middle of the city."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Pelicans with spotted bills paddle around Beira Lake in downtown Colombo, and noisy crows hop along every street looking for dropped snacks.",
+      "levels": {
+        "starter": "Pelicans swim on a lake in Colombo! Crows look for snacks.",
+        "early": "Pelicans with spotted bills paddle on Beira Lake. Noisy crows hop along Colombo's streets, looking for snacks!",
+        "growing": "On Beira Lake in downtown Colombo, pelicans with spotted bills paddle around. Meanwhile, noisy crows hop down every street hunting for dropped snacks!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Arthur C. Clarke, the writer who imagined satellites circling the Earth long before they were built, lived in Colombo for more than 50 years and wrote many of his books there.",
+      "levels": {
+        "starter": "A writer lived in Colombo for years. He dreamed up satellites!",
+        "early": "A writer dreamed up satellites long before they were built. He lived in Colombo for over 50 years!",
+        "growing": "A writer named Arthur C. Clarke imagined satellites circling the Earth long before they were built. He lived in Colombo for more than 50 years!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Cricket is the favorite sport in Colombo. Kids play it on beaches and in alleys with homemade bats, and the whole city cheers when Sri Lanka's team plays in the big stadiums.",
+      "levels": {
+        "starter": "Kids in Colombo love cricket! They play on the beach.",
+        "early": "Cricket is the favorite sport in Colombo. Kids play on beaches with homemade bats. The whole city cheers for Sri Lanka!",
+        "growing": "Cricket is the favorite sport in Colombo. Kids use homemade bats to play on beaches and in alleys. The whole city cheers when Sri Lanka's team plays in big stadiums."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "At parties in Colombo, people dance to baila, a fast and happy music with roots going back to Portuguese sailors who arrived 500 years ago.",
+      "levels": {
+        "starter": "People in Colombo dance to baila. It is fast and happy!",
+        "early": "At parties in Colombo, people dance to baila. It is fast and happy music. Its roots go back to Portuguese sailors!",
+        "growing": "At parties in Colombo, people dance to baila, a fast and happy kind of music. Its roots go back to Portuguese sailors who arrived 500 years ago."
+      }
+    }
   ]
 }

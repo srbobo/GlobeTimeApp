@@ -23,12 +23,15 @@ struct FactCard: View {
                     .accessibilityIdentifier("fact.place")
             }
 
-            ScrollView(.vertical, showsIndicators: false) {
-                CaptionText(text: text, highlighted: session.spokenText == text ? session.spokenRange : nil,
-                            size: level.captionSize)
-                    .frame(maxWidth: .infinity, alignment: .leading)
+            // The whole fact shows without scrolling, since new readers would not know to scroll. It only
+            // scrolls when the card has no room, as in an iPhone's landscape layout.
+            let caption = CaptionText(text: text, highlighted: session.spokenText == text ? session.spokenRange : nil,
+                                      size: level.captionSize)
+                .frame(maxWidth: .infinity, alignment: .leading)
+            ViewThatFits(in: .vertical) {
+                caption.fixedSize(horizontal: false, vertical: true)
+                ScrollView(.vertical, showsIndicators: false) { caption }
             }
-            .frame(minHeight: 70, maxHeight: 170)
 
             ReadingLevelControl(level: level, onEasier: session.readEasier, onHarder: session.readHarder)
 

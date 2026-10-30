@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-jor",
   "facts": [
-    { "topic": "geography", "text": "Amman is built on a cluster of steep hills in the middle of Jordan, so almost every street goes up or down, and long stairways connect the neighborhoods." },
-    { "topic": "geography", "text": "Amman sits about 2,500 feet above sea level, but just an hour's drive away is the Dead Sea, the lowest spot on the surface of the Earth." },
-    { "topic": "population", "text": "About 4 million people live in Amman, which is close to half of everyone in Jordan." },
-    { "topic": "government", "text": "Amman is the capital of Jordan, a kingdom, and the king's offices are in palaces on a hill overlooking the old downtown." },
-    { "topic": "landmarks", "text": "A Roman theater carved into a hillside in downtown Amman has about 6,000 stone seats, and it is still used for concerts almost 2,000 years after it was built." },
-    { "topic": "landmarks", "text": "On top of Citadel Hill in Amman stand the pillars of the Temple of Hercules, along with a giant marble hand that once belonged to a statue as tall as a four story building." },
-    { "topic": "landmarks", "text": "The Jordan Museum in Amman displays statues with wide, staring eyes that were made about 9,000 years ago, some of the oldest statues of people ever found." },
-    { "topic": "landmarks", "text": "A flagpole in Amman stands more than 400 feet tall, one of the tallest free standing flagpoles on Earth, and its huge Jordanian flag can be seen for miles." },
-    { "topic": "language", "text": "People in Amman speak Arabic, and you will often hear the warm greeting ahlan wa sahlan, which means welcome." },
-    { "topic": "language", "text": "English is taught in schools in Amman, and many street signs are written in both Arabic and English." },
-    { "topic": "food", "text": "Jordan's national dish, mansaf, is a huge platter of rice and lamb covered in a tangy yogurt sauce, and families in Amman eat it together with their right hands." },
-    { "topic": "food", "text": "Downtown Amman is famous for falafel and hummus, and some tiny restaurants have been frying crispy falafel balls for more than 60 years." },
-    { "topic": "food", "text": "Knafeh is a favorite dessert in Amman, warm, gooey cheese covered in crunchy orange colored pastry and sweet syrup, sprinkled with pistachios." },
-    { "topic": "religion", "text": "Most people in Amman are Muslim, and the beautiful blue dome of the King Abdullah Mosque is one of the first things visitors notice." },
-    { "topic": "religion", "text": "Amman also has a Christian community that goes back nearly 2,000 years, so church bells and the call to prayer can both be heard in the city." },
-    { "topic": "culture", "text": "Nearly every building in Amman is covered in creamy white limestone by law, so the whole city glows pale gold at sunset and is nicknamed the White City." },
-    { "topic": "culture", "text": "Hospitality is a big deal in Amman. Guests are offered coffee or tea the moment they arrive, and it is polite to accept." },
-    { "topic": "history", "text": "People have lived where Amman is for more than 9,000 years, making it one of the oldest places on Earth where people have lived without stopping." },
-    { "topic": "history", "text": "Long ago Amman was called Philadelphia, which means brotherly love in Greek, a name given to it more than 2,000 years ago." },
-    { "topic": "history", "text": "In the 1800s Amman was mostly quiet ruins until families called Circassians settled among the old stones and brought the city back to life." },
-    { "topic": "animals", "text": "The Wild Jordan Center in Amman teaches kids about animals of Jordan's deserts and mountains, like the Arabian oryx with its long straight horns and the Nubian ibex." },
-    { "topic": "sports", "text": "Soccer is the most popular sport in Amman, and the two biggest clubs, Al-Faisaly and Al-Wehdat, have a rivalry that fills the stadiums." },
-    { "topic": "music", "text": "At weddings in Amman, guests join hands and stomp and leap in a line dance called dabke while drums pound and everyone claps." },
-    { "topic": "holidays", "text": "During Eid in Amman, children put on brand new clothes, visit grandparents, and receive small gifts of money called eidiyeh." },
-    { "topic": "fun", "text": "Rainbow Street in Amman is a lively old street full of cafes, ice cream shops, and art, where families wander in the cool evening air." }
+    {
+      "topic": "geography",
+      "text": "Amman is built on a cluster of steep hills in the middle of Jordan, so almost every street goes up or down, and long stairways connect the neighborhoods.",
+      "levels": {
+        "starter": "Amman is on steep hills. Streets go up and down!",
+        "early": "Amman is built on steep hills in Jordan. Almost every street goes up or down!",
+        "growing": "Amman is built on a cluster of steep hills in the middle of Jordan. Almost every street goes up or down, and long stairways connect the neighborhoods."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Amman sits about 2,500 feet above sea level, but just an hour's drive away is the Dead Sea, the lowest spot on the surface of the Earth.",
+      "levels": {
+        "starter": "Amman is high up. Nearby is the lowest land on Earth!",
+        "early": "Amman sits about 2,500 feet high. An hour away is the Dead Sea. It is the lowest spot on Earth's surface!",
+        "growing": "Amman sits about 2,500 feet above sea level. Just an hour's drive away is the Dead Sea. It is the lowest spot on the surface of the Earth!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 4 million people live in Amman, which is more than a third of everyone in Jordan.",
+      "levels": {
+        "starter": "Lots of people live in Amman. About a third of Jordan lives there!",
+        "early": "About 4 million people live in Amman. That is about a third of Jordan!",
+        "growing": "About 4 million people live in Amman. That is more than a third of everyone who lives in Jordan."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Amman is the capital of Jordan, a kingdom, and the king's offices are in palaces on a hill overlooking the old downtown.",
+      "levels": {
+        "starter": "Amman is the capital of Jordan. A king has offices on a hill!",
+        "early": "Amman is the capital of Jordan. Jordan has a king! His offices are in palaces on a hill.",
+        "growing": "Amman is the capital of Jordan, which is a kingdom. The king's offices are in palaces on a hill above the old downtown."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A Roman theater carved into a hillside in downtown Amman has about 6,000 stone seats, and it is still used for concerts almost 2,000 years after it was built.",
+      "levels": {
+        "starter": "Amman has a very old Roman theater. Concerts are still held there!",
+        "early": "A Roman theater in Amman has about 6,000 stone seats. It is almost 2,000 years old! People still hold concerts there.",
+        "growing": "A Roman theater is carved into a hillside in downtown Amman. It has about 6,000 stone seats. Almost 2,000 years after it was built, it still hosts concerts!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "On top of Citadel Hill in Amman stand the pillars of the Temple of Hercules, along with a giant marble hand that once belonged to a statue as tall as a four story building.",
+      "levels": {
+        "starter": "Amman has a giant stone hand! It was part of a huge statue.",
+        "early": "Old temple pillars stand on Citadel Hill in Amman. A giant marble hand is there too! It came from a huge statue.",
+        "growing": "The Temple of Hercules pillars stand on Citadel Hill in Amman. A giant marble hand is there too. It once belonged to a statue as tall as a four story building!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Jordan Museum in Amman displays statues with wide, staring eyes that were made about 9,000 years ago, some of the oldest statues of people ever found.",
+      "levels": {
+        "starter": "Amman has very old statues. They have big wide eyes!",
+        "early": "A museum in Amman has statues with wide, staring eyes. They were made about 9,000 years ago!",
+        "growing": "The Jordan Museum in Amman has statues with wide, staring eyes. They were made about 9,000 years ago. They are some of the oldest statues of people ever found!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A flagpole in Amman stands more than 400 feet tall, one of the tallest free standing flagpoles on Earth, and its huge Jordanian flag can be seen for miles.",
+      "levels": {
+        "starter": "Amman has a very tall flagpole. Its flag is huge!",
+        "early": "A flagpole in Amman is more than 400 feet tall! Its huge flag can be seen for miles.",
+        "growing": "A flagpole in Amman is more than 400 feet tall. It is one of the tallest free standing flagpoles on Earth! Its huge Jordanian flag can be seen for miles."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Amman speak Arabic, and you will often hear the warm greeting ahlan wa sahlan, which means welcome.",
+      "levels": {
+        "starter": "People in Amman say ahlan wa sahlan. It means welcome!",
+        "early": "People in Amman speak Arabic. You will often hear ahlan wa sahlan. It means welcome!",
+        "growing": "People in Amman speak Arabic. You will often hear the warm greeting ahlan wa sahlan, which means welcome."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is taught in schools in Amman, and many street signs are written in both Arabic and English.",
+      "levels": {
+        "starter": "Kids in Amman learn English. Many signs are in Arabic and English!",
+        "early": "English is taught in schools in Amman. Many street signs are in Arabic and English.",
+        "growing": "Children learn English in schools in Amman. Many street signs are written in both Arabic and English!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Jordan's national dish, mansaf, is a huge platter of rice and lamb covered in a tangy yogurt sauce, and families in Amman eat it together with their right hands.",
+      "levels": {
+        "starter": "Families in Amman eat mansaf by hand. It is rice and lamb!",
+        "early": "Mansaf is rice and lamb with a tangy yogurt sauce. Families in Amman eat it together with their right hands!",
+        "growing": "Jordan's national dish is mansaf. It is a huge platter of rice and lamb in tangy yogurt sauce. Families in Amman eat it together with their right hands."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Downtown Amman is famous for falafel and hummus, and some tiny restaurants have been frying crispy falafel balls for more than 60 years.",
+      "levels": {
+        "starter": "Amman is famous for falafel. Some tiny shops are very old!",
+        "early": "Downtown Amman is famous for falafel and hummus. Some tiny shops have fried falafel for over 60 years!",
+        "growing": "Downtown Amman is famous for falafel and hummus. Some tiny restaurants have been frying crispy falafel balls for more than 60 years!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Knafeh is a favorite dessert in Amman, warm, gooey cheese covered in crunchy orange colored pastry and sweet syrup, sprinkled with pistachios.",
+      "levels": {
+        "starter": "Knafeh is a sweet treat in Amman. It has warm gooey cheese!",
+        "early": "Knafeh is a favorite dessert in Amman. It is warm cheese under crunchy orange pastry. Sweet syrup goes on top!",
+        "growing": "Knafeh is a favorite dessert in Amman. It is warm, gooey cheese covered in crunchy orange pastry and sweet syrup. Pistachios are sprinkled on top!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Amman are Muslim, and the beautiful blue dome of the King Abdullah Mosque is one of the first things visitors notice.",
+      "levels": {
+        "starter": "Most people in Amman are Muslim. One mosque has a pretty blue dome!",
+        "early": "Most people in Amman are Muslim. The King Abdullah Mosque has a beautiful blue dome!",
+        "growing": "Most people in Amman are Muslim. The King Abdullah Mosque has a beautiful blue dome. It is one of the first things visitors notice!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Amman also has a Christian community that goes back nearly 2,000 years, so church bells and the call to prayer can both be heard in the city.",
+      "levels": {
+        "starter": "Amman has church bells. It has the call to prayer too!",
+        "early": "Christians have lived in Amman for nearly 2,000 years. You can hear church bells and the call to prayer!",
+        "growing": "Amman also has a Christian community that goes back nearly 2,000 years. Church bells and the call to prayer can both be heard in the city."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Nearly every building in Amman is covered in creamy white limestone by law, so the whole city glows pale gold at sunset and is nicknamed the White City.",
+      "levels": {
+        "starter": "Amman is called the White City. It glows gold at sunset!",
+        "early": "Almost every building in Amman is covered in white stone. At sunset, the city glows pale gold!",
+        "growing": "By law, nearly every building in Amman is covered in creamy white limestone. The city glows pale gold at sunset and is nicknamed the White City."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Hospitality is a big deal in Amman. Guests are offered coffee or tea the moment they arrive, and it is polite to accept.",
+      "levels": {
+        "starter": "Guests in Amman get coffee or tea. It is polite to say yes!",
+        "early": "Guests in Amman are offered coffee or tea right away. It is polite to say yes!",
+        "growing": "Being a good host is a big deal in Amman. Guests are offered coffee or tea the moment they arrive. It is polite to accept!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "People have lived where Amman is for more than 9,000 years, making it one of the oldest places on Earth where people have lived without stopping.",
+      "levels": {
+        "starter": "People lived in Amman long, long ago. They still live there!",
+        "early": "People have lived in Amman for more than 9,000 years! They never stopped living there.",
+        "growing": "People have lived where Amman is for more than 9,000 years. That makes it one of the oldest places on Earth where people never stopped living!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago Amman was called Philadelphia, which means brotherly love in Greek, a name given to it more than 2,000 years ago.",
+      "levels": {
+        "starter": "Long ago, Amman had a different name. It was Philadelphia!",
+        "early": "Long ago, Amman was called Philadelphia. That means brotherly love in Greek!",
+        "growing": "More than 2,000 years ago, Amman was given the name Philadelphia. In Greek, it means brotherly love!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In the 1800s Amman was mostly quiet ruins until families called Circassians settled among the old stones and brought the city back to life.",
+      "levels": {
+        "starter": "Amman was once quiet ruins. Then families came and it woke up!",
+        "early": "In the 1800s, Amman was mostly quiet ruins. Then Circassian families settled there. They brought the city back to life!",
+        "growing": "In the 1800s, Amman was mostly quiet ruins. Then families called Circassians settled among the old stones. They brought the city back to life!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Wild Jordan Center in Amman teaches kids about animals of Jordan's deserts and mountains, like the Arabian oryx with its long straight horns and the Nubian ibex.",
+      "levels": {
+        "starter": "Kids learn about animals in Amman. The oryx has long horns!",
+        "early": "The Wild Jordan Center in Amman teaches kids about animals. The Arabian oryx has long, straight horns!",
+        "growing": "The Wild Jordan Center in Amman teaches kids about animals of Jordan's deserts and mountains. They include the Arabian oryx, with long straight horns, and the Nubian ibex."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the most popular sport in Amman, and the two biggest clubs, Al-Faisaly and Al-Wehdat, have a rivalry that fills the stadiums.",
+      "levels": {
+        "starter": "Soccer is the top sport in Amman. Two big teams fill the stands!",
+        "early": "Soccer is the most popular sport in Amman. Fans of the two biggest clubs fill the stadiums!",
+        "growing": "Soccer is the most popular sport in Amman. The two biggest clubs are Al-Faisaly and Al-Wehdat. Their rivalry fills the stadiums!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "At weddings in Amman, guests join hands and stomp and leap in a line dance called dabke while drums pound and everyone claps.",
+      "levels": {
+        "starter": "Amman weddings have a line dance. Drums play and people clap!",
+        "early": "Guests at weddings in Amman dance the dabke. They stomp and leap in a line! Drums pound and everyone claps.",
+        "growing": "At weddings in Amman, guests join hands for a line dance called dabke. They stomp and leap while drums pound and everyone claps!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "During Eid in Amman, children put on brand new clothes, visit grandparents, and receive small gifts of money called eidiyeh.",
+      "levels": {
+        "starter": "Eid is fun in Amman! Kids get new clothes and gifts.",
+        "early": "During Eid in Amman, children wear brand new clothes. They visit grandparents and get small gifts of money!",
+        "growing": "During Eid in Amman, children put on brand new clothes and visit grandparents. They receive small gifts of money called eidiyeh!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Rainbow Street in Amman is a lively old street full of cafes, ice cream shops, and art, where families wander in the cool evening air.",
+      "levels": {
+        "starter": "Rainbow Street is in Amman. It has ice cream and art!",
+        "early": "Rainbow Street in Amman has cafes, ice cream, and art. Families walk there on cool evenings!",
+        "growing": "Rainbow Street is a lively old street in Amman. It is full of cafes, ice cream shops, and art. Families wander there in the cool evening air."
+      }
+    }
   ]
 }

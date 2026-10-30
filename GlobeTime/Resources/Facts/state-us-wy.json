@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "Most of Yellowstone, the very first national park in the world, is in Wyoming. It is bigger than the states of Rhode Island and Delaware put together." },
-    { "topic": "geography", "text": "The jagged peaks of the Grand Teton mountains shoot straight up about 7,000 feet from the flat valley floor of Jackson Hole." },
-    { "topic": "geography", "text": "Wyoming is shaped almost like a perfect rectangle. All four of its borders are straight lines!" },
-    { "topic": "geography", "text": "Wyoming is a high place. Only Colorado sits higher above the sea on average, and Gannett Peak, the tallest mountain, is about 13,800 feet tall." },
-    { "topic": "population", "text": "Fewer people live in Wyoming than in any other state, about 580,000. Cheyenne is the capital and the biggest city." },
-    { "topic": "language", "text": "The name Wyoming comes from a Native American word that means at the big river flat. Most people here speak English, and Shoshone and Arapaho are spoken too." },
-    { "topic": "culture", "text": "Wyoming is called the Cowboy State. Its license plates show a cowboy riding a bucking horse with one hand waving his hat in the air." },
-    { "topic": "culture", "text": "Wyoming is also called the Equality State, because it was the first place in the country where women were allowed to vote." },
-    { "topic": "food", "text": "Many Wyoming families eat beef from local ranches, and some enjoy bison burgers, elk, and fresh trout caught in mountain streams." },
-    { "topic": "food", "text": "Chokecherries are small, tart berries that grow wild in Wyoming. People cook them into syrup and jam for their pancakes and toast." },
-    { "topic": "religion", "text": "Many people in Wyoming are Christian. On the Wind River Reservation, Shoshone and Arapaho families keep sacred traditions such as the Sun Dance." },
-    { "topic": "history", "text": "Long ago, pioneers in covered wagons crossed Wyoming on the Oregon Trail. Their wheels cut ruts into the rock that you can still see." },
-    { "topic": "history", "text": "At Independence Rock, thousands of pioneers carved their names into a giant granite boulder as they passed by on their way west." },
-    { "topic": "people", "text": "Nellie Tayloe Ross of Wyoming was the first woman ever to be governor of a state in the United States." },
-    { "topic": "landmarks", "text": "Old Faithful is a geyser in Yellowstone that shoots hot water more than 100 feet into the air about every 90 minutes, day and night." },
-    { "topic": "landmarks", "text": "Devils Tower is a huge column of rock that rises about 870 feet above the plains. Native stories say its grooves were made by the claws of a giant bear." },
-    { "topic": "landmarks", "text": "Grand Prismatic Spring in Yellowstone is a hot spring bigger than a football field, with rings of blue, green, yellow, and orange." },
-    { "topic": "landmarks", "text": "In the town square of Jackson, four big arches are made entirely of elk antlers that the elk shed naturally each year." },
-    { "topic": "science", "text": "Yellowstone has more than 10,000 hot springs, geysers, and bubbling mud pots, more than anywhere else on Earth, because hot rock lies deep underground." },
-    { "topic": "science", "text": "Wyoming is full of dinosaur bones. The Triceratops, with its three horns and bony neck shield, is the official state dinosaur." },
-    { "topic": "animals", "text": "Yellowstone has the largest herd of wild bison in the country, along with grizzly bears, wolves, elk, and moose." },
-    { "topic": "animals", "text": "The pronghorn is the fastest land animal in North America, running about 55 miles an hour. Wyoming has almost as many pronghorn as people!" },
-    { "topic": "sports", "text": "Rodeo is Wyoming's official state sport. Every July, Cheyenne Frontier Days hosts the biggest outdoor rodeo in the world." },
-    { "topic": "government", "text": "The flag of Wyoming shows a white bison on a blue field, with the state seal drawn on the bison's side." },
-    { "topic": "fun", "text": "The town of Douglas calls itself the home of the jackalope, a make-believe animal that is a jackrabbit with antlers. A giant jackalope statue stands in town." }
+    {
+      "topic": "geography",
+      "text": "Most of Yellowstone, the very first national park in the world, is in Wyoming. It is bigger than the states of Rhode Island and Delaware put together.",
+      "levels": {
+        "starter": "Most of Yellowstone is in Wyoming. It is a very big park!",
+        "early": "Most of Yellowstone is in Wyoming. It is bigger than Rhode Island and Delaware put together!",
+        "growing": "Most of Yellowstone, the world's first national park, is in Wyoming. The park is bigger than Rhode Island and Delaware put together!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The jagged peaks of the Grand Teton mountains shoot straight up about 7,000 feet from the flat valley floor of Jackson Hole.",
+      "levels": {
+        "starter": "The Grand Teton peaks are very tall. They shoot straight up!",
+        "early": "The Grand Teton mountains have jagged peaks. They rise about 7,000 feet from a flat valley!",
+        "growing": "The jagged peaks of the Grand Teton mountains shoot straight up about 7,000 feet. They rise from the flat valley floor of Jackson Hole."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Wyoming is shaped almost like a perfect rectangle. All four of its borders are straight lines!",
+      "levels": {
+        "starter": "Wyoming is shaped almost like a box! All four sides are straight.",
+        "early": "Wyoming is shaped almost like a perfect rectangle. Its four borders are all straight lines!",
+        "growing": "Wyoming is shaped almost like a perfect rectangle. Each of its four borders is a straight line!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Wyoming is a high place. Only Colorado sits higher above the sea on average, and Gannett Peak, the tallest mountain, is about 13,800 feet tall.",
+      "levels": {
+        "starter": "Gannett Peak is the top of Wyoming. The whole state is high up!",
+        "early": "Wyoming is a high place. Only Colorado is higher on average! Gannett Peak is about 13,800 feet tall.",
+        "growing": "Wyoming is a high place, and only Colorado sits higher above the sea on average. Its tallest mountain, Gannett Peak, is about 13,800 feet tall."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Fewer people live in Wyoming than in any other state, about 580,000. Cheyenne is the capital and the biggest city.",
+      "levels": {
+        "starter": "Not many people live in Wyoming. No state has fewer!",
+        "early": "Fewer people live in Wyoming than in any other state. Cheyenne is the capital and the biggest city.",
+        "growing": "Wyoming has fewer people than any other state, about 580,000. Cheyenne is both the capital and the biggest city."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Wyoming comes from a Native American word that means at the big river flat. Most people here speak English, and Shoshone and Arapaho are spoken too.",
+      "levels": {
+        "starter": "Wyoming comes from a Native American word. It means at the big river flat!",
+        "early": "The name Wyoming means at the big river flat. Most people speak English. Shoshone and Arapaho are spoken too!",
+        "growing": "The name Wyoming comes from a Native American word meaning at the big river flat. Most people speak English, and Shoshone and Arapaho are spoken too."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Wyoming is called the Cowboy State. Its license plates show a cowboy riding a bucking horse with one hand waving his hat in the air.",
+      "levels": {
+        "starter": "A cowboy rides on Wyoming's license plates! It is the Cowboy State.",
+        "early": "Wyoming is called the Cowboy State. Its license plates show a cowboy on a bucking horse!",
+        "growing": "Wyoming is called the Cowboy State. Its license plates show a cowboy riding a bucking horse. He waves his hat in the air with one hand!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Wyoming is also called the Equality State, because it was the first place in the country where women were allowed to vote.",
+      "levels": {
+        "starter": "Women in Wyoming could vote first! It is the Equality State.",
+        "early": "Wyoming is called the Equality State. It was first in the country to let women vote!",
+        "growing": "Wyoming is also called the Equality State. It was the first place in the country where women were allowed to vote!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Many Wyoming families eat beef from local ranches, and some enjoy bison burgers, elk, and fresh trout caught in mountain streams.",
+      "levels": {
+        "starter": "Many Wyoming families eat beef. Some eat bison burgers!",
+        "early": "Many Wyoming families eat beef from local ranches. Some enjoy bison burgers, elk, and fresh trout!",
+        "growing": "Many Wyoming families eat beef from local ranches. Some enjoy bison burgers, elk, and fresh trout caught in mountain streams."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Chokecherries are small, tart berries that grow wild in Wyoming. People cook them into syrup and jam for their pancakes and toast.",
+      "levels": {
+        "starter": "Chokecherries grow wild in Wyoming. People make jam with them!",
+        "early": "Chokecherries are small, tart berries that grow wild in Wyoming. People cook them into syrup and jam!",
+        "growing": "Chokecherries are small, tart berries that grow wild in Wyoming. People cook them into syrup and jam to put on pancakes and toast."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Wyoming are Christian. On the Wind River Reservation, Shoshone and Arapaho families keep sacred traditions such as the Sun Dance.",
+      "levels": {
+        "starter": "Many in Wyoming are Christian. Shoshone and Arapaho people keep sacred ways.",
+        "early": "Many people in Wyoming are Christian. Shoshone and Arapaho families keep sacred traditions too. One is the Sun Dance.",
+        "growing": "Many people in Wyoming are Christian. On the Wind River Reservation, Shoshone and Arapaho families keep sacred traditions. One of them is the Sun Dance."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, pioneers in covered wagons crossed Wyoming on the Oregon Trail. Their wheels cut ruts into the rock that you can still see.",
+      "levels": {
+        "starter": "Long ago, wagons crossed Wyoming. You can still see their tracks!",
+        "early": "Long ago, pioneers in covered wagons crossed Wyoming. Their wheels cut ruts into the rock! You can still see them.",
+        "growing": "Long ago, pioneers in covered wagons crossed Wyoming on the Oregon Trail. Their wheels cut ruts into the rock, and you can still see them!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "At Independence Rock, thousands of pioneers carved their names into a giant granite boulder as they passed by on their way west.",
+      "levels": {
+        "starter": "Pioneers carved names on a big rock! It is called Independence Rock.",
+        "early": "At Independence Rock, thousands of pioneers carved their names! The rock is a giant granite boulder.",
+        "growing": "Independence Rock is a giant granite boulder. Thousands of pioneers carved their names into it on their way west."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Nellie Tayloe Ross of Wyoming was the first woman ever to be governor of a state in the United States.",
+      "levels": {
+        "starter": "Nellie Tayloe Ross was from Wyoming. She was the first woman governor!",
+        "early": "Nellie Tayloe Ross was from Wyoming. She was the first woman to be a state governor!",
+        "growing": "Nellie Tayloe Ross came from Wyoming. She was the first woman ever to be a state governor in the United States."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Old Faithful is a geyser in Yellowstone that shoots hot water more than 100 feet into the air about every 90 minutes, day and night.",
+      "levels": {
+        "starter": "Old Faithful shoots hot water up high! It does it day and night.",
+        "early": "Old Faithful shoots hot water more than 100 feet high! It goes off about every 90 minutes.",
+        "growing": "Old Faithful is a geyser in Yellowstone. It shoots hot water more than 100 feet into the air. This happens about every 90 minutes, day and night!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Devils Tower is a huge column of rock that rises about 870 feet above the plains. Native stories say its grooves were made by the claws of a giant bear.",
+      "levels": {
+        "starter": "Devils Tower is a huge rock. It rises high above the plains!",
+        "early": "Devils Tower is a huge column of rock. Native stories say a giant bear made its grooves!",
+        "growing": "Devils Tower is a huge column of rock. It rises about 870 feet above the plains. Native stories say a giant bear's claws made its grooves."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Grand Prismatic Spring in Yellowstone is a hot spring bigger than a football field, with rings of blue, green, yellow, and orange.",
+      "levels": {
+        "starter": "Grand Prismatic Spring is a hot spring. It has rings of many colors!",
+        "early": "Grand Prismatic Spring is bigger than a football field! It has blue, green, yellow, and orange rings.",
+        "growing": "Grand Prismatic Spring in Yellowstone is a hot spring bigger than a football field. It has rings of blue, green, yellow, and orange."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the town square of Jackson, four big arches are made entirely of elk antlers that the elk shed naturally each year.",
+      "levels": {
+        "starter": "Jackson has arches made of antlers! Elk drop them each year.",
+        "early": "Jackson has four big arches made of elk antlers! The elk shed them naturally each year.",
+        "growing": "In the town square of Jackson, four big arches are made entirely of elk antlers. The elk shed these antlers naturally each year."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Yellowstone has more than 10,000 hot springs, geysers, and bubbling mud pots, more than anywhere else on Earth, because hot rock lies deep underground.",
+      "levels": {
+        "starter": "Yellowstone has lots of hot springs! It has bubbling mud too.",
+        "early": "Yellowstone has over 10,000 hot springs, geysers, and mud pots. That is more than anywhere on Earth!",
+        "growing": "Yellowstone has more than 10,000 hot springs, geysers, and bubbling mud pots. That is more than anywhere else on Earth, because hot rock lies deep underground."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Wyoming is full of dinosaur bones. The Triceratops, with its three horns and bony neck shield, is the official state dinosaur.",
+      "levels": {
+        "starter": "Dinosaur bones fill Wyoming! Triceratops had three horns.",
+        "early": "Wyoming is full of dinosaur bones. The Triceratops is the state dinosaur! It had three horns.",
+        "growing": "Wyoming is full of dinosaur bones. Its official state dinosaur is the Triceratops, with three horns and a bony neck shield."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Yellowstone has the largest herd of wild bison in the country, along with grizzly bears, wolves, elk, and moose.",
+      "levels": {
+        "starter": "Yellowstone has lots of wild bison! Bears and wolves live there too.",
+        "early": "Yellowstone has the country's biggest herd of wild bison! Grizzly bears, wolves, elk, and moose live there too.",
+        "growing": "Yellowstone has the largest herd of wild bison in the country. Grizzly bears, wolves, elk, and moose live there too."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The pronghorn is the fastest land animal in North America, running about 55 miles an hour. Wyoming has almost as many pronghorn as people!",
+      "levels": {
+        "starter": "The pronghorn runs very fast! Wyoming has lots of them.",
+        "early": "The pronghorn is the fastest land animal in North America! Wyoming has almost as many pronghorn as people.",
+        "growing": "The pronghorn can run about 55 miles an hour. It is the fastest land animal in North America! Wyoming has almost as many pronghorn as people."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Rodeo is Wyoming's official state sport. Every July, Cheyenne Frontier Days hosts the biggest outdoor rodeo in the world.",
+      "levels": {
+        "starter": "Rodeo is the state sport in Wyoming! Cheyenne has a giant rodeo.",
+        "early": "Rodeo is Wyoming's state sport. Every July, Cheyenne has the world's biggest outdoor rodeo! It is called Cheyenne Frontier Days.",
+        "growing": "Rodeo is the official state sport of Wyoming. Every July, Cheyenne Frontier Days hosts the world's biggest outdoor rodeo!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The flag of Wyoming shows a white bison on a blue field, with the state seal drawn on the bison's side.",
+      "levels": {
+        "starter": "Wyoming's flag has a white bison! The flag is blue.",
+        "early": "The flag of Wyoming shows a white bison on blue. The state seal is drawn on its side!",
+        "growing": "Wyoming's flag shows a white bison on a blue field. The state seal is drawn on the bison's side."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The town of Douglas calls itself the home of the jackalope, a make-believe animal that is a jackrabbit with antlers. A giant jackalope statue stands in town.",
+      "levels": {
+        "starter": "A jackalope is a pretend animal. It is a rabbit with antlers!",
+        "early": "Douglas calls itself the home of the jackalope. It is a pretend rabbit with antlers!",
+        "growing": "The town of Douglas calls itself the home of the jackalope. That is a make-believe jackrabbit with antlers! A giant jackalope statue stands in town."
+      }
+    }
   ]
 }

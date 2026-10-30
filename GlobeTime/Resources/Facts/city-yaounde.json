@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-cmr",
   "facts": [
-    { "topic": "government", "text": "Yaounde is the capital of Cameroon, where the president and the parliament work, even though the port city of Douala is a little bigger and busier." },
-    { "topic": "geography", "text": "Yaounde is built on seven hills, so people call it the City of Seven Hills, and its streets go up and down like a roller coaster." },
-    { "topic": "geography", "text": "Yaounde sits about 2,500 feet above sea level in the middle of Cameroon, surrounded by rainforest, about 125 miles inland from the Atlantic coast." },
-    { "topic": "geography", "text": "Because Yaounde is up in the hills, it stays cooler than the hot, sticky coast, and it has two rainy seasons every year." },
-    { "topic": "landmarks", "text": "The Reunification Monument in Yaounde is a tall spiral tower that celebrates the day the two halves of Cameroon, one French-speaking and one English-speaking, joined together." },
-    { "topic": "landmarks", "text": "Mount Febe rises over Yaounde, and at the top is a monastery where monks keep a small museum of masks and carvings from all over Cameroon." },
-    { "topic": "landmarks", "text": "Yaounde's main cathedral, Our Lady of Victories, has a bold triangle shape with a soaring pointed roof that looks nothing like an old European church." },
-    { "topic": "landmarks", "text": "The National Museum of Cameroon in Yaounde is inside a former presidential palace, filled with royal thrones, beaded masks, and carved wooden drums." },
-    { "topic": "culture", "text": "Mokolo Market in Yaounde is one of the biggest markets in Central Africa, where you can buy anything from bright printed cloth to live chickens." },
-    { "topic": "culture", "text": "In Yaounde, bright yellow shared taxis zip around the hills, and riders shout their destination through the window to see if the driver will stop." },
-    { "topic": "food", "text": "Ndole is Cameroon's national dish, a stew of bitter leaves cooked with peanuts and fish or beef, and families in Yaounde serve it with boiled plantains." },
-    { "topic": "food", "text": "Street vendors in Yaounde grill fish and skewers of spicy beef called soya over charcoal, and the smoky smell drifts down the streets every evening." },
-    { "topic": "food", "text": "Kids in Yaounde cool off with icy bags of bissap, a sweet red drink made from hibiscus flowers, or spicy ginger juice." },
-    { "topic": "language", "text": "French is the main language in Yaounde, but Cameroon has about 250 languages, and local people also speak Ewondo, the language of the area's first families." },
-    { "topic": "language", "text": "Young people in Yaounde invented a playful slang called Camfranglais that mixes French, English, and African words all in one sentence." },
-    { "topic": "population", "text": "About 3 million people live in Yaounde, making it the second biggest city in Cameroon after Douala." },
-    { "topic": "religion", "text": "Most people in Yaounde are Christian, and on Sundays churches fill with singing, while the city's Muslim families gather at mosques on Fridays." },
-    { "topic": "history", "text": "Yaounde was founded in 1889 as a small trading post, and later became the capital of Cameroon when the country gained its independence in 1960." },
-    { "topic": "history", "text": "The Ewondo people have a nickname for Yaounde: Ongola, which means fence, because the first trading post was surrounded by a wooden wall." },
-    { "topic": "animals", "text": "The Mvog-Betsi Zoo in Yaounde is a rescue home for gorillas, chimpanzees, and brightly colored mandrill monkeys that were saved from the forest trade." },
-    { "topic": "sports", "text": "Soccer rules in Yaounde. Fans fill the stadiums to cheer for Cameroon's national team, the Indomitable Lions, famous for their green, red, and yellow jerseys." },
-    { "topic": "people", "text": "Roger Milla, one of Africa's greatest soccer players, was born in Yaounde, and he became famous for dancing by the corner flag every time he scored a goal." },
-    { "topic": "music", "text": "Bikutsi, a fast dance music with rattling wooden xylophones, was born among the Beti people around Yaounde, and its name means to beat the earth with your feet." },
-    { "topic": "holidays", "text": "On February 11, Youth Day, thousands of schoolchildren in Yaounde march in parades wearing their uniforms while crowds clap along the avenues." },
-    { "topic": "fun", "text": "Cocoa trees grow on farms in the hills around Yaounde, and the beans inside their big pods are dried and shipped around the world to be made into chocolate." }
+    {
+      "topic": "government",
+      "text": "Yaounde is the capital of Cameroon, where the president and the parliament work, even though the port city of Douala is a little bigger and busier.",
+      "levels": {
+        "starter": "Yaounde is the capital of Cameroon! The president works there.",
+        "early": "Yaounde is the capital of Cameroon. But Douala is a little bigger and busier!",
+        "growing": "Yaounde is the capital of Cameroon, where the president and the parliament work. Still, the port city of Douala is a little bigger and busier!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Yaounde is built on seven hills, so people call it the City of Seven Hills, and its streets go up and down like a roller coaster.",
+      "levels": {
+        "starter": "Yaounde is built on seven hills! Its streets go up and down.",
+        "early": "Yaounde is called the City of Seven Hills. Its streets go up and down like a roller coaster!",
+        "growing": "Yaounde is built on seven hills, so people call it the City of Seven Hills. Its streets rise and dip like a roller coaster ride!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Yaounde sits about 2,500 feet above sea level in the middle of Cameroon, surrounded by rainforest, about 125 miles inland from the Atlantic coast.",
+      "levels": {
+        "starter": "Yaounde is in the middle of Cameroon! Rainforest is all around.",
+        "early": "Yaounde sits in the middle of Cameroon. Rainforest surrounds it, far from the coast!",
+        "growing": "Yaounde sits about 2,500 feet above sea level in the middle of Cameroon. It is surrounded by rainforest, about 125 miles inland from the Atlantic coast."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Because Yaounde is up in the hills, it stays cooler than the hot, sticky coast, and it has two rainy seasons every year.",
+      "levels": {
+        "starter": "Yaounde is cooler than the coast! It has two rainy seasons.",
+        "early": "Up in the hills, Yaounde stays cooler than the coast. It has two rainy seasons each year!",
+        "growing": "Yaounde is up in the hills, so it stays cooler than the hot, sticky coast. Every year, it has two rainy seasons."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Reunification Monument in Yaounde is a tall spiral tower that celebrates the day the two halves of Cameroon, one French-speaking and one English-speaking, joined together.",
+      "levels": {
+        "starter": "Yaounde has a tall spiral tower. Two halves of Cameroon joined into one!",
+        "early": "The Reunification Monument in Yaounde is a tall spiral tower. It celebrates two halves of Cameroon joining!",
+        "growing": "The Reunification Monument in Yaounde is a tall spiral tower. It celebrates the day two halves of Cameroon joined together. One half spoke French, and one spoke English!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Mount Febe rises over Yaounde, and at the top is a monastery where monks keep a small museum of masks and carvings from all over Cameroon.",
+      "levels": {
+        "starter": "Mount Febe is by Yaounde! Monks there keep a mask museum.",
+        "early": "A monastery sits on top of Mount Febe, over Yaounde. Monks keep a small museum of masks there!",
+        "growing": "Mount Febe rises over Yaounde, and a monastery sits at the top. Monks there keep a small museum of masks and carvings from all over Cameroon."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Yaounde's main cathedral, Our Lady of Victories, has a bold triangle shape with a soaring pointed roof that looks nothing like an old European church.",
+      "levels": {
+        "starter": "Yaounde's big church is a triangle! Its roof is very pointy.",
+        "early": "Yaounde's main cathedral has a bold triangle shape. Its roof soars up to a point!",
+        "growing": "Yaounde's main cathedral, Our Lady of Victories, has a bold triangle shape. Its soaring pointed roof looks nothing like an old European church!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The National Museum of Cameroon in Yaounde is inside a former presidential palace, filled with royal thrones, beaded masks, and carved wooden drums.",
+      "levels": {
+        "starter": "Yaounde's big museum was once a palace! It has royal thrones.",
+        "early": "The National Museum of Cameroon was once a presidential palace. It has royal thrones and beaded masks!",
+        "growing": "The National Museum of Cameroon in Yaounde is inside a former presidential palace. It is filled with royal thrones, beaded masks, and carved wooden drums."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Mokolo Market in Yaounde is one of the biggest markets in Central Africa, where you can buy anything from bright printed cloth to live chickens.",
+      "levels": {
+        "starter": "Mokolo Market is huge! You can even buy live chickens.",
+        "early": "Mokolo Market is one of Central Africa's biggest markets. You can even buy live chickens there!",
+        "growing": "Mokolo Market in Yaounde is one of the biggest markets in Central Africa. You can buy anything there, from bright printed cloth to live chickens!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Yaounde, bright yellow shared taxis zip around the hills, and riders shout their destination through the window to see if the driver will stop.",
+      "levels": {
+        "starter": "Yellow taxis zip around Yaounde! Riders shout where they want to go.",
+        "early": "Bright yellow shared taxis zip around Yaounde's hills. Riders shout where they are going!",
+        "growing": "In Yaounde, bright yellow shared taxis zip around the hills. To catch one, riders shout where they are going through the window. Then they see if the driver will stop!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Ndole is Cameroon's national dish, a stew of bitter leaves cooked with peanuts and fish or beef, and families in Yaounde serve it with boiled plantains.",
+      "levels": {
+        "starter": "Ndole is a stew of bitter leaves! It has peanuts too.",
+        "early": "Ndole is Cameroon's national dish. It is a stew of bitter leaves and peanuts!",
+        "growing": "Ndole is Cameroon's national dish. It is a stew of bitter leaves cooked with peanuts and fish or beef. In Yaounde, families serve it with boiled plantains."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Street vendors in Yaounde grill fish and skewers of spicy beef called soya over charcoal, and the smoky smell drifts down the streets every evening.",
+      "levels": {
+        "starter": "Every evening, Yaounde smells smoky! People grill fish and beef.",
+        "early": "Yaounde street sellers grill spicy beef called soya. Every evening, the smoky smell drifts down the streets!",
+        "growing": "Street vendors in Yaounde grill fish and skewers of spicy beef called soya over charcoal. Every evening, the smoky smell drifts down the streets."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Kids in Yaounde cool off with icy bags of bissap, a sweet red drink made from hibiscus flowers, or spicy ginger juice.",
+      "levels": {
+        "starter": "Kids in Yaounde drink icy bissap! It is sweet and red.",
+        "early": "Kids in Yaounde cool off with icy bissap. It is a sweet red drink made from flowers!",
+        "growing": "Kids in Yaounde cool off with icy bags of bissap, or spicy ginger juice. Bissap is a sweet red drink made from hibiscus flowers."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "French is the main language in Yaounde, but Cameroon has about 250 languages, and local people also speak Ewondo, the language of the area's first families.",
+      "levels": {
+        "starter": "People in Yaounde speak French! Cameroon has lots of languages.",
+        "early": "French is the main language in Yaounde. Cameroon has about 250 languages!",
+        "growing": "French is the main language in Yaounde, but Cameroon has about 250 languages. Local people also speak Ewondo, the language of the area's first families."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Young people in Yaounde invented a playful slang called Camfranglais that mixes French, English, and African words all in one sentence.",
+      "levels": {
+        "starter": "Young people in Yaounde made up slang! It mixes French and English.",
+        "early": "Young people in Yaounde invented a slang called Camfranglais. It mixes French, English, and African words!",
+        "growing": "Young people in Yaounde invented a playful slang called Camfranglais. It mixes French, English, and African words, all in one sentence!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 3 million people live in Yaounde, making it the second biggest city in Cameroon after Douala.",
+      "levels": {
+        "starter": "Lots of people live in Yaounde! Only Douala is bigger in Cameroon.",
+        "early": "About 3 million people live in Yaounde. It is Cameroon's second biggest city!",
+        "growing": "Yaounde is home to about 3 million people. That makes it the second biggest city in Cameroon, after Douala."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Yaounde are Christian, and on Sundays churches fill with singing, while the city's Muslim families gather at mosques on Fridays.",
+      "levels": {
+        "starter": "Most people in Yaounde are Christian. Muslim families go to mosques too!",
+        "early": "Most people in Yaounde are Christian. On Sundays, churches fill with singing! Muslim families gather at mosques on Fridays.",
+        "growing": "Most people in Yaounde are Christian, and on Sundays the churches fill with singing. On Fridays, the city's Muslim families gather at mosques."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Yaounde was founded in 1889 as a small trading post, and later became the capital of Cameroon when the country gained its independence in 1960.",
+      "levels": {
+        "starter": "Yaounde began as a small trading post! Later it became the capital.",
+        "early": "Yaounde was founded in 1889 as a small trading post. In 1960, it became Cameroon's capital!",
+        "growing": "Yaounde began in 1889 as a small trading post. It later became the capital of Cameroon, when the country gained its independence in 1960."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The Ewondo people have a nickname for Yaounde: Ongola, which means fence, because the first trading post was surrounded by a wooden wall.",
+      "levels": {
+        "starter": "Yaounde has a nickname, Ongola! It means fence.",
+        "early": "The Ewondo people call Yaounde Ongola. It means fence, after an old wooden wall!",
+        "growing": "The Ewondo people have a nickname for Yaounde, Ongola, which means fence. That is because a wooden wall surrounded the first trading post."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Mvog-Betsi Zoo in Yaounde is a rescue home for gorillas, chimpanzees, and brightly colored mandrill monkeys that were saved from the forest trade.",
+      "levels": {
+        "starter": "A zoo in Yaounde helps rescued animals! Gorillas and chimps live there.",
+        "early": "The Mvog-Betsi Zoo in Yaounde is a rescue home. Gorillas, chimps, and colorful mandrills live there!",
+        "growing": "Gorillas, chimpanzees, and brightly colored mandrill monkeys live at the Mvog-Betsi Zoo in Yaounde. This rescue home cares for animals saved from the forest trade."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer rules in Yaounde. Fans fill the stadiums to cheer for Cameroon's national team, the Indomitable Lions, famous for their green, red, and yellow jerseys.",
+      "levels": {
+        "starter": "Soccer rules in Yaounde! Cameroon's team is the Indomitable Lions.",
+        "early": "Soccer rules in Yaounde! Fans cheer for Cameroon's team, the Indomitable Lions.",
+        "growing": "Soccer rules in Yaounde. Fans fill the stadiums to cheer for Cameroon's national team, the Indomitable Lions. They are famous for their green, red, and yellow jerseys!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Roger Milla, one of Africa's greatest soccer players, was born in Yaounde, and he became famous for dancing by the corner flag every time he scored a goal.",
+      "levels": {
+        "starter": "Roger Milla was born in Yaounde! He danced after each goal.",
+        "early": "Soccer star Roger Milla was born in Yaounde. He danced by the corner flag after every goal!",
+        "growing": "Roger Milla, one of Africa's greatest soccer players, was born in Yaounde. He became famous for dancing by the corner flag every time he scored!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Bikutsi, a fast dance music with rattling wooden xylophones, was born among the Beti people around Yaounde, and its name means to beat the earth with your feet.",
+      "levels": {
+        "starter": "Bikutsi is fast dance music! Its name means beat the earth.",
+        "early": "Bikutsi is fast dance music from around Yaounde. Its name means to beat the earth with your feet!",
+        "growing": "Bikutsi is a fast dance music with rattling wooden xylophones. It was born among the Beti people around Yaounde. Its name means to beat the earth with your feet!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On February 11, Youth Day, thousands of schoolchildren in Yaounde march in parades wearing their uniforms while crowds clap along the avenues.",
+      "levels": {
+        "starter": "On Youth Day, kids march in Yaounde! Crowds clap for them.",
+        "early": "On February 11, Youth Day, schoolchildren march in Yaounde. Crowds clap along the avenues!",
+        "growing": "On February 11, Youth Day, thousands of schoolchildren march in parades in Yaounde. They wear their uniforms, and crowds clap along the avenues!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Cocoa trees grow on farms in the hills around Yaounde, and the beans inside their big pods are dried and shipped around the world to be made into chocolate.",
+      "levels": {
+        "starter": "Cocoa trees grow near Yaounde! Their beans become chocolate.",
+        "early": "Cocoa trees grow on farms around Yaounde. Their beans are shipped around the world to make chocolate!",
+        "growing": "Cocoa trees grow on farms in the hills around Yaounde. The beans inside their big pods are dried. Then they are shipped around the world to be made into chocolate!"
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-bra",
   "facts": [
-    { "topic": "history", "text": "Brasília did not exist before the 1950s. It was built from nothing on an empty plain in about four years and became Brazil's capital in 1960." },
-    { "topic": "fun", "text": "Seen from the sky, Brasília is shaped like an airplane, with government buildings along the body and neighborhoods of homes stretching out on the two wings." },
-    { "topic": "geography", "text": "Brasília sits on a high plateau in the middle of Brazil, about 3,500 feet above sea level and hundreds of miles from the ocean." },
-    { "topic": "people", "text": "Architect Oscar Niemeyer designed Brasília's curving white buildings, and planner Lucio Costa drew up the airplane-shaped city map." },
-    { "topic": "landmarks", "text": "The Cathedral of Brasília has 16 curved concrete pillars that reach up like hands opening to the sky, and inside, angel statues hang from the ceiling." },
-    { "topic": "landmarks", "text": "Brazil's National Congress building has two tall towers standing between a giant bowl that faces up and a dome that faces down." },
-    { "topic": "landmarks", "text": "The JK Bridge leaps across Lake Paranoa in Brasília with three enormous arches that look like a stone skipping over the water." },
-    { "topic": "geography", "text": "Lake Paranoa is a huge lake made by people damming a river when Brasília was built, and on weekends it is full of sailboats and paddleboards." },
-    { "topic": "culture", "text": "Brasília is one of the only cities built in the 1900s to be named a World Heritage Site, honored for its bold and unusual design." },
-    { "topic": "population", "text": "About 3 million people live in Brasília, and many of their grandparents came from all over Brazil to help build the brand-new city." },
-    { "topic": "language", "text": "People in Brasília speak Portuguese, and the workers who came to build the city were given a special nickname, the candangos." },
-    { "topic": "food", "text": "A popular treat in Brasília is pao de queijo, warm little cheese breads that are crispy on the outside and chewy on the inside." },
-    { "topic": "food", "text": "Around Brasília grows a yellow fruit called pequi, which people cook with rice and chicken to give the meal a strong, special flavor." },
-    { "topic": "religion", "text": "Most people in Brasília are Christian, and the Dom Bosco Sanctuary is a church with walls of blue glass that make the whole inside glow like you are underwater." },
-    { "topic": "religion", "text": "The Temple of Good Will in Brasília is shaped like a pyramid topped with a giant crystal, and it welcomes people of every religion." },
-    { "topic": "government", "text": "Brasília is where Brazil is governed. The president, the Congress and the Supreme Court all have their buildings around one grand plaza called the Plaza of the Three Powers." },
-    { "topic": "geography", "text": "Brasília is surrounded by the cerrado, a Brazilian savanna of grasses and twisted trees, and a national park at the edge of the city has natural spring-fed swimming pools." },
-    { "topic": "animals", "text": "The maned wolf, a tall, long-legged, reddish animal with big ears, lives in the cerrado grasslands around Brasília and even appears on Brazilian money." },
-    { "topic": "animals", "text": "Giant anteaters with long snouts and bushy tails roam the cerrado near Brasília, and parakeets and toucans fly over the city's parks." },
-    { "topic": "culture", "text": "Brasília's neighborhoods are built as superblocks, groups of apartment buildings with no fences and lots of trees, so children can walk to school and the playground." },
-    { "topic": "science", "text": "Brasília's streets have hardly any traffic lights, because the planners designed loops and overpasses so cars could flow without stopping." },
-    { "topic": "sports", "text": "Brasília's big soccer stadium, named for the player Mane Garrincha, hosted games during the 2014 World Cup." },
-    { "topic": "music", "text": "Brasília is called the capital of Brazilian rock, because many of Brazil's most famous rock bands got their start playing there in the 1980s." },
-    { "topic": "holidays", "text": "Brasília celebrates its birthday every April 21 with concerts and fireworks, and the day is a holiday across the city." },
-    { "topic": "fun", "text": "Streets in central Brasília have no names. Addresses are made of letters and numbers, so you might live at a place that sounds like a secret code." }
+    {
+      "topic": "history",
+      "text": "Brasília did not exist before the 1950s. It was built from nothing on an empty plain in about four years and became Brazil's capital in 1960.",
+      "levels": {
+        "starter": "Brasília was built very fast! Before that, the land was empty.",
+        "early": "Brasília did not exist before the 1950s. It was built in about four years on empty land!",
+        "growing": "Brasília did not exist before the 1950s. It was built from nothing on an empty plain in about four years. In 1960, it became Brazil's capital!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Seen from the sky, Brasília is shaped like an airplane, with government buildings along the body and neighborhoods of homes stretching out on the two wings.",
+      "levels": {
+        "starter": "Brasília is shaped like a plane! Homes are on the wings.",
+        "early": "Seen from the sky, Brasília is shaped like an airplane! Homes stretch out on its two wings.",
+        "growing": "From the sky, Brasília is shaped like an airplane. Government buildings line the body, and neighborhoods of homes stretch out on the two wings!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Brasília sits on a high plateau in the middle of Brazil, about 3,500 feet above sea level and hundreds of miles from the ocean.",
+      "levels": {
+        "starter": "Brasília is up high. It is far from the sea!",
+        "early": "Brasília sits up high in the middle of Brazil. It is hundreds of miles from the ocean!",
+        "growing": "Brasília sits on a high plateau in the middle of Brazil. It is about 3,500 feet above sea level and hundreds of miles from the ocean."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Architect Oscar Niemeyer designed Brasília's curving white buildings, and planner Lucio Costa drew up the airplane-shaped city map.",
+      "levels": {
+        "starter": "Oscar Niemeyer drew the curvy buildings. Lucio Costa drew the city map!",
+        "early": "Oscar Niemeyer designed the curving white buildings of Brasília. Lucio Costa drew the airplane-shaped map!",
+        "growing": "The architect Oscar Niemeyer designed the curving white buildings in Brasília. The planner Lucio Costa drew up the city map, shaped like an airplane."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Cathedral of Brasília has 16 curved concrete pillars that reach up like hands opening to the sky, and inside, angel statues hang from the ceiling.",
+      "levels": {
+        "starter": "The cathedral looks like open hands! Angel statues hang inside.",
+        "early": "The Cathedral of Brasília has 16 curved pillars. They reach up like hands opening to the sky!",
+        "growing": "The Cathedral of Brasília has 16 curved concrete pillars that reach up like opening hands. Inside, angel statues hang from the ceiling!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Brazil's National Congress building has two tall towers standing between a giant bowl that faces up and a dome that faces down.",
+      "levels": {
+        "starter": "Brazil's Congress has a big bowl. It has a dome too!",
+        "early": "Brazil's Congress has two tall towers. A giant bowl faces up, and a dome faces down!",
+        "growing": "Brazil's National Congress building has two tall towers. They stand between a giant bowl that faces up and a dome that faces down!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The JK Bridge leaps across Lake Paranoa in Brasília with three enormous arches that look like a stone skipping over the water.",
+      "levels": {
+        "starter": "The JK Bridge has three big arches. They look like a skipping stone!",
+        "early": "The JK Bridge crosses Lake Paranoa in Brasília. Its three arches look like a stone skipping over water!",
+        "growing": "The JK Bridge leaps across Lake Paranoa in Brasília with three enormous arches. They look like a stone skipping over the water!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Lake Paranoa is a huge lake made by people damming a river when Brasília was built, and on weekends it is full of sailboats and paddleboards.",
+      "levels": {
+        "starter": "People made Lake Paranoa! Boats sail on it.",
+        "early": "Lake Paranoa was made by people when Brasília was built. On weekends, it is full of sailboats!",
+        "growing": "People made huge Lake Paranoa by damming a river. They did it when Brasília was built. On weekends, it is full of sailboats and paddleboards!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Brasília is one of the only cities built in the 1900s to be named a World Heritage Site, honored for its bold and unusual design.",
+      "levels": {
+        "starter": "Brasília is a World Heritage Site! It has a bold design.",
+        "early": "Few cities built in the 1900s are World Heritage Sites. Brasília is one of them!",
+        "growing": "Very few cities built in the 1900s have been named World Heritage Sites. Brasília is one of them, honored for its bold and unusual design!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 3 million people live in Brasília, and many of their grandparents came from all over Brazil to help build the brand-new city.",
+      "levels": {
+        "starter": "Lots of people live in Brasília. Many grandparents there helped build it!",
+        "early": "About 3 million people live in Brasília. Many of their grandparents came to help build it!",
+        "growing": "About 3 million people live in Brasília. Many of their grandparents came from all over Brazil to help build the brand-new city."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Brasília speak Portuguese, and the workers who came to build the city were given a special nickname, the candangos.",
+      "levels": {
+        "starter": "People in Brasília speak Portuguese! The workers got a nickname.",
+        "early": "People in Brasília speak Portuguese. The workers who built the city were called candangos!",
+        "growing": "People in Brasília speak Portuguese. The workers who came to build the city got a special nickname. They were called the candangos!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A popular treat in Brasília is pao de queijo, warm little cheese breads that are crispy on the outside and chewy on the inside.",
+      "levels": {
+        "starter": "Pao de queijo are little cheese breads! They are crispy and chewy.",
+        "early": "A popular treat in Brasília is pao de queijo. These little cheese breads are crispy and chewy!",
+        "growing": "A popular treat in Brasília is pao de queijo, warm little cheese breads. They are crispy on the outside and chewy on the inside!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Around Brasília grows a yellow fruit called pequi, which people cook with rice and chicken to give the meal a strong, special flavor.",
+      "levels": {
+        "starter": "Pequi is a yellow fruit. People cook it with rice!",
+        "early": "A yellow fruit called pequi grows near Brasília. People cook it with rice and chicken!",
+        "growing": "A yellow fruit called pequi grows around Brasília. People cook it with rice and chicken, which gives the meal a strong, special flavor."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Brasília are Christian, and the Dom Bosco Sanctuary is a church with walls of blue glass that make the whole inside glow like you are underwater.",
+      "levels": {
+        "starter": "Dom Bosco Sanctuary has blue glass walls. Inside, it glows like underwater!",
+        "early": "Most people in Brasília are Christian. The Dom Bosco Sanctuary has walls of blue glass. Inside, it glows like underwater!",
+        "growing": "Most people in Brasília are Christian. The Dom Bosco Sanctuary is a church with walls of blue glass. They make the whole inside glow like you are underwater!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "The Temple of Good Will in Brasília is shaped like a pyramid topped with a giant crystal, and it welcomes people of every religion.",
+      "levels": {
+        "starter": "A temple in Brasília is a pyramid! All are welcome there.",
+        "early": "The Temple of Good Will is shaped like a pyramid. A giant crystal sits on top! It welcomes people of every religion.",
+        "growing": "In Brasília, the Temple of Good Will is a pyramid topped with a giant crystal. It welcomes people of every religion!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Brasília is where Brazil is governed. The president, the Congress and the Supreme Court all have their buildings around one grand plaza called the Plaza of the Three Powers.",
+      "levels": {
+        "starter": "Brazil is run from Brasília! Leaders work by a big plaza.",
+        "early": "Brasília is where Brazil is governed. The president, Congress, and Supreme Court work around one plaza!",
+        "growing": "Brasília is where Brazil is governed. The president, the Congress, and the Supreme Court all have buildings around one grand plaza. It is called the Plaza of the Three Powers!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Brasília is surrounded by the cerrado, a Brazilian savanna of grasses and twisted trees, and a national park at the edge of the city has natural spring-fed swimming pools.",
+      "levels": {
+        "starter": "Grass and twisty trees grow around Brasília. A park has pools made by springs!",
+        "early": "The cerrado around Brasília has grass and twisted trees. A park nearby has natural pools fed by springs!",
+        "growing": "Brasília is surrounded by the cerrado, a Brazilian savanna of grasses and twisted trees. At the city's edge, a national park has natural pools fed by springs!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The maned wolf, a tall, long-legged, reddish animal with big ears, lives in the cerrado grasslands around Brasília and even appears on Brazilian money.",
+      "levels": {
+        "starter": "The maned wolf has very long legs! It is on Brazil's money.",
+        "early": "The maned wolf lives near Brasília. It is tall and reddish with big ears! It is on Brazilian money.",
+        "growing": "The maned wolf is a tall, long-legged, reddish animal with big ears. It lives in the cerrado grasslands around Brasília and even appears on Brazilian money!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Giant anteaters with long snouts and bushy tails roam the cerrado near Brasília, and parakeets and toucans fly over the city's parks.",
+      "levels": {
+        "starter": "Giant anteaters live near Brasília! Toucans fly over the parks.",
+        "early": "Giant anteaters with long snouts roam near Brasília. Parakeets and toucans fly over the city's parks!",
+        "growing": "Giant anteaters with long snouts and bushy tails roam the cerrado near Brasília. Parakeets and toucans fly over the city's parks!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Brasília's neighborhoods are built as superblocks, groups of apartment buildings with no fences and lots of trees, so children can walk to school and the playground.",
+      "levels": {
+        "starter": "Kids in Brasília can walk to school! The homes have no fences.",
+        "early": "Brasília has superblocks, groups of homes with no fences. Kids can walk to school and to play!",
+        "growing": "Brasília's neighborhoods are built as superblocks. These are groups of apartment buildings with no fences and lots of trees. Children can walk to school and the playground!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Brasília's streets have hardly any traffic lights, because the planners designed loops and overpasses so cars could flow without stopping.",
+      "levels": {
+        "starter": "Brasília has almost no stop lights! Cars just keep going.",
+        "early": "Brasília's streets have hardly any traffic lights! Loops and overpasses let cars flow without stopping.",
+        "growing": "Brasília's streets have hardly any traffic lights. The planners designed loops and overpasses, so cars could flow without stopping!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Brasília's big soccer stadium, named for the player Mane Garrincha, hosted games during the 2014 World Cup.",
+      "levels": {
+        "starter": "Brasília has a big soccer stadium! World Cup games were there.",
+        "early": "Brasília's big soccer stadium is named for Mane Garrincha. It hosted World Cup games in 2014!",
+        "growing": "Brasília's big soccer stadium is named for the soccer player Mane Garrincha. During the 2014 World Cup, it hosted games!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Brasília is called the capital of Brazilian rock, because many of Brazil's most famous rock bands got their start playing there in the 1980s.",
+      "levels": {
+        "starter": "Many Brazilian rock bands began in Brasília!",
+        "early": "Brasília is called the capital of Brazilian rock. Many famous Brazilian bands started there in the 1980s!",
+        "growing": "Brasília is called the capital of Brazilian rock. Many of Brazil's most famous rock bands got their start playing there in the 1980s!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Brasília celebrates its birthday every April 21 with concerts and fireworks, and the day is a holiday across the city.",
+      "levels": {
+        "starter": "Each April, Brasília has a birthday party! It is a holiday there.",
+        "early": "Brasília celebrates its birthday every April 21. There are concerts and fireworks!",
+        "growing": "Every April 21, Brasília celebrates its birthday with concerts and fireworks. The day is a holiday across the city!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Streets in central Brasília have no names. Addresses are made of letters and numbers, so you might live at a place that sounds like a secret code.",
+      "levels": {
+        "starter": "Central Brasília streets have no names! Addresses sound like a secret code.",
+        "early": "Streets in central Brasília have no names! Addresses use letters and numbers, like a secret code.",
+        "growing": "In central Brasília, the streets have no names. Addresses are made of letters and numbers, so yours might sound like a secret code!"
+      }
+    }
   ]
 }

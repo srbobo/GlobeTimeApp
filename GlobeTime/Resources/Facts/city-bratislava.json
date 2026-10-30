@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-svk",
   "facts": [
-    { "topic": "geography", "text": "Bratislava sits on the Danube River in Slovakia, and it is the only national capital in the world that touches the borders of two other countries, Austria and Hungary." },
-    { "topic": "geography", "text": "Bratislava and Vienna, the capital of Austria, are only about 35 miles apart, making them two of the closest capital cities on Earth." },
-    { "topic": "landmarks", "text": "Bratislava Castle is a big white castle on a hill above the river with a tower at each of its four corners, so locals joke it looks like an upside-down table." },
-    { "topic": "landmarks", "text": "One of Bratislava's bridges has a round restaurant perched high on top of its tower that looks just like a flying saucer, so everyone calls it the UFO Bridge." },
-    { "topic": "religion", "text": "The Blue Church in Bratislava is painted pale blue inside and out, with blue roof tiles and white trim, so it looks like a frosted birthday cake." },
-    { "topic": "fun", "text": "In Bratislava's old town, a bronze statue of a man named Cumil peeks out of a manhole in the sidewalk, and visitors love to pose with him." },
-    { "topic": "landmarks", "text": "Saint Michael's Gate is the last of Bratislava's old city gates still standing, with a tall tower topped by a green copper roof." },
-    { "topic": "history", "text": "Eleven kings and eight queens were crowned in Bratislava's Saint Martin's Cathedral long ago, and a golden crown sits on top of its tower to remember them." },
-    { "topic": "history", "text": "For about 250 years, Bratislava was the capital of the Kingdom of Hungary, and back then it was called Pressburg." },
-    { "topic": "government", "text": "Bratislava became the capital of Slovakia in 1993, when Czechoslovakia peacefully split into two countries, the Czech Republic and Slovakia." },
-    { "topic": "population", "text": "Nearly half a million people live in Bratislava, making it the largest city in Slovakia." },
-    { "topic": "language", "text": "People in Bratislava speak Slovak, and the words dobry den mean good day, a friendly greeting you will hear all over the city." },
-    { "topic": "food", "text": "Bratislava's special treat is the Bratislava roll, a little crescent-shaped pastry filled with ground walnuts or sweet poppy seeds." },
-    { "topic": "food", "text": "A favorite dish in Bratislava is bryndzove halusky, soft potato dumplings covered in creamy sheep cheese and crispy bits of bacon." },
-    { "topic": "religion", "text": "Most people in Bratislava are Christian, and the tall pointed spire of Saint Martin's Cathedral has watched over the old town for hundreds of years." },
-    { "topic": "holidays", "text": "In December, Bratislava's main square fills with a Christmas market where families sip hot drinks and eat pastries under twinkling lights." },
-    { "topic": "music", "text": "The composer Mozart gave a concert in Bratislava when he was only six years old, and another famous composer, Johann Nepomuk Hummel, was born in the city." },
-    { "topic": "animals", "text": "Bratislava's zoo has a special area with life-size model dinosaurs hidden among the trees, right next to the real animals." },
-    { "topic": "sports", "text": "Ice hockey is the favorite sport in Bratislava, and fans cheer loudly for the city's team, Slovan." },
-    { "topic": "government", "text": "Slovakia's president lives in the Grassalkovich Palace in Bratislava, a grand palace with a garden that anyone can walk through." },
-    { "topic": "geography", "text": "On the edge of Bratislava, the ruins of Devin Castle stand on a cliff where the Morava River flows into the Danube, right at the border with Austria." },
-    { "topic": "culture", "text": "Bratislava's old town is full of pastel-colored buildings, and its main square has an old town hall and a fountain where people gather to meet friends." },
-    { "topic": "culture", "text": "Grapevines grow right inside Bratislava, on the sunny slopes of the Little Carpathian hills, and families have made wine there for centuries." },
-    { "topic": "fun", "text": "A fast boat called the Twin City Liner zips down the Danube from Bratislava to Vienna in about an hour and fifteen minutes." },
-    { "topic": "history", "text": "Bratislava has had many names over the centuries, including Pressburg and Pozsony, and it got the name Bratislava in 1919." }
+    {
+      "topic": "geography",
+      "text": "Bratislava sits on the Danube River in Slovakia, and it is the only national capital in the world that touches the borders of two other countries, Austria and Hungary.",
+      "levels": {
+        "starter": "Bratislava touches two other countries! No other capital does.",
+        "early": "Bratislava touches the borders of Austria and Hungary. It is the only capital in the world like that!",
+        "growing": "Bratislava sits on the Danube River in Slovakia. It is the only national capital in the world that borders two other countries. They are Austria and Hungary!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Bratislava and Vienna, the capital of Austria, are only about 35 miles apart, making them two of the closest capital cities on Earth.",
+      "levels": {
+        "starter": "Vienna is very close to Bratislava. Both are capitals!",
+        "early": "Bratislava and Vienna are only about 35 miles apart. They are two of the closest capitals on Earth!",
+        "growing": "Bratislava is only about 35 miles from Vienna, the capital of Austria. They are two of the closest capital cities on Earth!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Bratislava Castle is a big white castle on a hill above the river with a tower at each of its four corners, so locals joke it looks like an upside-down table.",
+      "levels": {
+        "starter": "Bratislava Castle has four towers. Some joke it is an upside-down table!",
+        "early": "Big, white Bratislava Castle sits on a hill. It has four corner towers. People joke it looks like an upside-down table!",
+        "growing": "Bratislava Castle is big and white, on a hill above the river. It has a tower at each of its four corners. Locals joke that it looks like an upside-down table!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "One of Bratislava's bridges has a round restaurant perched high on top of its tower that looks just like a flying saucer, so everyone calls it the UFO Bridge.",
+      "levels": {
+        "starter": "Look at the UFO Bridge in Bratislava! Its top looks like a flying saucer.",
+        "early": "One bridge in Bratislava has a round restaurant up high. It looks like a flying saucer! It is the UFO Bridge.",
+        "growing": "One of Bratislava's bridges has a round restaurant perched high on top of its tower. It looks just like a flying saucer, so everyone calls it the UFO Bridge!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "The Blue Church in Bratislava is painted pale blue inside and out, with blue roof tiles and white trim, so it looks like a frosted birthday cake.",
+      "levels": {
+        "starter": "The Blue Church is all blue! It looks like a cake.",
+        "early": "The Blue Church in Bratislava is blue inside and out. It looks like a frosted birthday cake!",
+        "growing": "The Blue Church in Bratislava is painted pale blue inside and out. With blue roof tiles and white trim, it looks like a frosted birthday cake!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "In Bratislava's old town, a bronze statue of a man named Cumil peeks out of a manhole in the sidewalk, and visitors love to pose with him.",
+      "levels": {
+        "starter": "Cumil is a statue in Bratislava. He peeks out of a manhole!",
+        "early": "A bronze statue named Cumil peeks out of a manhole. Visitors in Bratislava love to pose with him!",
+        "growing": "A bronze statue named Cumil peeks out of a manhole in Bratislava's old town. Visitors love to pose with him!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Saint Michael's Gate is the last of Bratislava's old city gates still standing, with a tall tower topped by a green copper roof.",
+      "levels": {
+        "starter": "Only one old city gate is left. Its tower has a green roof!",
+        "early": "Saint Michael's Gate is Bratislava's last old city gate. Its tall tower has a green copper roof!",
+        "growing": "Saint Michael's Gate is the last of Bratislava's old city gates still standing. Its tall tower is topped by a green copper roof."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Eleven kings and eight queens were crowned in Bratislava's Saint Martin's Cathedral long ago, and a golden crown sits on top of its tower to remember them.",
+      "levels": {
+        "starter": "Kings and queens were crowned in Bratislava! A gold crown tops the church.",
+        "early": "Eleven kings and eight queens were crowned in Bratislava! Saint Martin's Cathedral has a gold crown on top.",
+        "growing": "Long ago, eleven kings and eight queens were crowned in Bratislava's Saint Martin's Cathedral. A golden crown sits on top of its tower to remember them."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "For about 250 years, Bratislava was the capital of the Kingdom of Hungary, and back then it was called Pressburg.",
+      "levels": {
+        "starter": "Bratislava was once Hungary's capital. Its name was Pressburg!",
+        "early": "For about 250 years, Bratislava was the capital of Hungary. Back then, it was called Pressburg!",
+        "growing": "For about 250 years, Bratislava was the capital of the Kingdom of Hungary. Back then, people called it Pressburg."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Bratislava became the capital of Slovakia in 1993, when Czechoslovakia peacefully split into two countries, the Czech Republic and Slovakia.",
+      "levels": {
+        "starter": "A country split in two in peace. Bratislava became a capital!",
+        "early": "In 1993, Czechoslovakia split into two countries. It was peaceful! Bratislava became the capital of Slovakia.",
+        "growing": "In 1993, Czechoslovakia peacefully split into two countries, the Czech Republic and Slovakia. Bratislava became the capital of Slovakia."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Nearly half a million people live in Bratislava, making it the largest city in Slovakia.",
+      "levels": {
+        "starter": "Slovakia's biggest city is Bratislava. Lots of people live there!",
+        "early": "Nearly half a million people live in Bratislava. It is the largest city in Slovakia!",
+        "growing": "With nearly half a million people, Bratislava is the largest city in Slovakia."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Bratislava speak Slovak, and the words dobry den mean good day, a friendly greeting you will hear all over the city.",
+      "levels": {
+        "starter": "People in Bratislava speak Slovak. Dobry den means good day!",
+        "early": "People in Bratislava speak Slovak. You will hear dobry den, which means good day!",
+        "growing": "People in Bratislava speak Slovak. All over the city, you will hear dobry den. It means good day, and it is a friendly greeting."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Bratislava's special treat is the Bratislava roll, a little crescent-shaped pastry filled with ground walnuts or sweet poppy seeds.",
+      "levels": {
+        "starter": "The Bratislava roll is a sweet treat. It has nuts inside!",
+        "early": "Bratislava has a special treat, the Bratislava roll. It is filled with walnuts or poppy seeds!",
+        "growing": "The Bratislava roll is the city's special treat. This little crescent-shaped pastry is filled with ground walnuts or sweet poppy seeds."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite dish in Bratislava is bryndzove halusky, soft potato dumplings covered in creamy sheep cheese and crispy bits of bacon.",
+      "levels": {
+        "starter": "Try soft dumplings with sheep cheese! It is a top Bratislava dish.",
+        "early": "A favorite dish in Bratislava is bryndzove halusky. It is potato dumplings with sheep cheese and bacon!",
+        "growing": "A favorite dish in Bratislava is bryndzove halusky. These soft potato dumplings come covered in creamy sheep cheese and crispy bits of bacon."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Bratislava are Christian, and the tall pointed spire of Saint Martin's Cathedral has watched over the old town for hundreds of years.",
+      "levels": {
+        "starter": "Most people in Bratislava are Christian. Its tall church is very old!",
+        "early": "Most people in Bratislava are Christian. Saint Martin's Cathedral has stood there for hundreds of years!",
+        "growing": "Most people in Bratislava are Christian. Saint Martin's Cathedral has a tall pointed spire. It has watched over the old town for hundreds of years."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "In December, Bratislava's main square fills with a Christmas market where families sip hot drinks and eat pastries under twinkling lights.",
+      "levels": {
+        "starter": "In December, Bratislava has a Christmas market. Lights twinkle! Families sip hot drinks.",
+        "early": "In December, Bratislava's main square has a Christmas market. Families sip hot drinks under twinkling lights!",
+        "growing": "In December, a Christmas market fills Bratislava's main square. Families sip hot drinks and eat pastries under twinkling lights."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The composer Mozart gave a concert in Bratislava when he was only six years old, and another famous composer, Johann Nepomuk Hummel, was born in the city.",
+      "levels": {
+        "starter": "Mozart played music in Bratislava. He was only six!",
+        "early": "Mozart gave a concert in Bratislava at age six! Another composer, Hummel, was born there.",
+        "growing": "Mozart gave a concert in Bratislava when he was only six years old. Another famous composer, Johann Nepomuk Hummel, was born in the city."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Bratislava's zoo has a special area with life-size model dinosaurs hidden among the trees, right next to the real animals.",
+      "levels": {
+        "starter": "The zoo in Bratislava has dinosaurs! They are big models.",
+        "early": "Bratislava's zoo has life-size model dinosaurs. They hide among the trees, next to real animals!",
+        "growing": "Bratislava's zoo has a special area with life-size model dinosaurs. They are hidden among the trees, right next to the real animals!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Ice hockey is the favorite sport in Bratislava, and fans cheer loudly for the city's team, Slovan.",
+      "levels": {
+        "starter": "Fans love ice hockey in Bratislava! They cheer for Slovan.",
+        "early": "Ice hockey is the favorite sport in Bratislava. Fans cheer loudly for the city's team, Slovan!",
+        "growing": "In Bratislava, ice hockey is the favorite sport. Fans cheer loudly for the city's team, which is called Slovan!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Slovakia's president lives in the Grassalkovich Palace in Bratislava, a grand palace with a garden that anyone can walk through.",
+      "levels": {
+        "starter": "Slovakia's president lives in Bratislava. Anyone can visit the palace garden!",
+        "early": "Slovakia's president lives in the Grassalkovich Palace in Bratislava. Anyone can walk through its garden!",
+        "growing": "Slovakia's president lives in Bratislava, in the grand Grassalkovich Palace. It has a garden that anyone can walk through!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "On the edge of Bratislava, the ruins of Devin Castle stand on a cliff where the Morava River flows into the Danube, right at the border with Austria.",
+      "levels": {
+        "starter": "Devin Castle ruins sit on a cliff. Two rivers meet there!",
+        "early": "Devin Castle's ruins sit on a cliff in Bratislava. There, the Morava River flows into the Danube!",
+        "growing": "On the edge of Bratislava, the ruins of Devin Castle stand on a cliff. There, the Morava River flows into the Danube, right at the Austrian border."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Bratislava's old town is full of pastel-colored buildings, and its main square has an old town hall and a fountain where people gather to meet friends.",
+      "levels": {
+        "starter": "Bratislava's old town has pastel buildings. Friends meet in the square!",
+        "early": "Bratislava's old town is full of pastel-colored buildings. People meet friends by a fountain in the main square!",
+        "growing": "Bratislava's old town is full of pastel-colored buildings. Its main square has an old town hall and a fountain. People gather there to meet friends."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Grapevines grow right inside Bratislava, on the sunny slopes of the Little Carpathian hills, and families have made wine there for centuries.",
+      "levels": {
+        "starter": "Grapes grow right in Bratislava! They grow on sunny hills.",
+        "early": "Grapevines grow right inside Bratislava, on sunny hills. Families have made wine there for hundreds of years.",
+        "growing": "Grapevines grow right inside Bratislava, on the sunny slopes of the Little Carpathian hills. Families have made wine there for centuries."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "A fast boat called the Twin City Liner zips down the Danube from Bratislava to Vienna in about an hour and fifteen minutes.",
+      "levels": {
+        "starter": "A fast boat zips to Vienna. It leaves from Bratislava!",
+        "early": "The Twin City Liner is a fast boat. It zips down the Danube from Bratislava to Vienna!",
+        "growing": "The Twin City Liner is a fast boat on the Danube. It zips from Bratislava to Vienna in about an hour and fifteen minutes!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Bratislava has had many names over the centuries, including Pressburg and Pozsony, and it got the name Bratislava in 1919.",
+      "levels": {
+        "starter": "Over time, this city had many names. One was Pozsony!",
+        "early": "Bratislava has had many names, like Pressburg and Pozsony. It got the name Bratislava in 1919!",
+        "growing": "Over the centuries, Bratislava has had many names, including Pressburg and Pozsony. It got the name Bratislava in 1919."
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-europe",
   "facts": [
-    { "topic": "geography", "text": "Serbia is a country in southeastern Europe with no coastline. Instead of beaches it has rolling hills, farmland, and the mighty Danube River flowing across it." },
-    { "topic": "geography", "text": "The Danube, Europe's second longest river, winds through Serbia for more than 350 miles. Big river boats carry goods past castles and vineyards." },
-    { "topic": "landmarks", "text": "Belgrade, the capital, sits where the Sava River flows into the Danube. On the hill above is the Belgrade Fortress, where people have built walls for about 2,000 years." },
-    { "topic": "landmarks", "text": "The Temple of Saint Sava in Belgrade is one of the largest Orthodox churches in the world. Its huge green dome can be seen from all over the city." },
-    { "topic": "landmarks", "text": "Devil's Town in southern Serbia is a strange place where about 200 tall stone towers stand close together. Each tower has a rock cap on top like a little hat." },
-    { "topic": "landmarks", "text": "A clock tower in Novi Sad has its hands swapped. The big hand shows the hours and the small hand shows minutes, so fishermen on the river could read the time from far away." },
-    { "topic": "population", "text": "About 7 million people live in Serbia. More than one and a half million of them live in and around Belgrade, the capital city." },
-    { "topic": "language", "text": "People in Serbia speak Serbian, and they can write it two different ways! Serbian uses both the Cyrillic alphabet and the Latin alphabet, and kids learn both in school." },
-    { "topic": "food", "text": "A favorite street food in Serbia is chevapi, little finger-shaped grilled sausages served in a soft flatbread with chopped onions." },
-    { "topic": "food", "text": "Serbians love a red spread called ajvar, made from roasted red peppers. In autumn, families roast piles of peppers outdoors to make enough jars to last the winter." },
-    { "topic": "food", "text": "Serbia grows so many raspberries that it is one of the top raspberry countries in the world. The fruit is picked by hand in summer and shipped around the globe." },
-    { "topic": "culture", "text": "When a guest visits a Serbian home, the host offers a spoonful of slatko, a sweet fruit preserve, along with a glass of cold water as a welcome." },
-    { "topic": "religion", "text": "Most people in Serbia belong to the Serbian Orthodox Church. Each family celebrates a special day called a slava to honor the saint who protects their family." },
-    { "topic": "holidays", "text": "Serbians celebrate Christmas on January 7. On Christmas Eve, families bring home an oak branch called a badnjak and burn it in the fire or at church for good luck." },
-    { "topic": "holidays", "text": "At Easter in Serbia, people dye eggs red and then play a game where two people tap their eggs together. The one whose egg does not crack is the winner!" },
-    { "topic": "history", "text": "Lepenski Vir, on the banks of the Danube, is one of Europe's oldest villages, about 8,000 years old. People there carved big stone heads with fish-like faces." },
-    { "topic": "history", "text": "Several Roman emperors were born in what is now Serbia, including Constantine the Great, who was born in the city of Nis about 1,700 years ago." },
-    { "topic": "people", "text": "The inventor Nikola Tesla, whose ideas help bring electricity into homes everywhere, is a hero in Serbia. Belgrade's airport and a museum there are named after him." },
-    { "topic": "science", "text": "A Serbian scientist named Milutin Milankovic figured out that tiny wobbles in the way Earth travels around the sun can cause ice ages to come and go." },
-    { "topic": "sports", "text": "Basketball is a huge deal in Serbia. Many Serbian players have gone on to star in the NBA, and kids shoot hoops on courts in every neighborhood." },
-    { "topic": "music", "text": "In the small town of Guca, brass bands gather every summer for a trumpet festival. Trumpets blare, drums thump, and people dance in the streets all night." },
-    { "topic": "culture", "text": "A favorite folk dance in Serbia is the kolo. Dancers hold hands in a long chain or circle and step quickly to the music, faster and faster!" },
-    { "topic": "animals", "text": "Griffon vultures with wings nearly 9 feet across soar over the Uvac canyon in Serbia, where the river twists back and forth in giant loops." },
-    { "topic": "government", "text": "Belgrade is the capital of Serbia. The country's flag has red, blue, and white stripes with a two-headed eagle on a shield." },
-    { "topic": "fun", "text": "The name Belgrade means White City. People have lived there for thousands of years, which makes it one of the oldest cities in Europe." }
+    {
+      "topic": "geography",
+      "text": "Serbia is a country in southeastern Europe with no coastline. Instead of beaches it has rolling hills, farmland, and the mighty Danube River flowing across it.",
+      "levels": {
+        "starter": "Serbia has no beaches! It has hills and a big river.",
+        "early": "Serbia is in Europe and has no coastline. It has rolling hills and the mighty Danube River!",
+        "growing": "Serbia is a country in southeastern Europe with no coastline. Instead of beaches, it has rolling hills, farmland, and the mighty Danube River."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Danube, Europe's second longest river, winds through Serbia for more than 350 miles. Big river boats carry goods past castles and vineyards.",
+      "levels": {
+        "starter": "The Danube is a very long river! Boats go past castles.",
+        "early": "The Danube is Europe's second longest river. It winds through Serbia for more than 350 miles!",
+        "growing": "Europe's second longest river, the Danube, winds through Serbia for over 350 miles. Big boats carry goods past castles and vineyards."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Belgrade, the capital, sits where the Sava River flows into the Danube. On the hill above is the Belgrade Fortress, where people have built walls for about 2,000 years.",
+      "levels": {
+        "starter": "Belgrade is where two rivers meet! An old fort sits on the hill.",
+        "early": "Belgrade sits where the Sava River flows into the Danube. An old fortress stands on the hill above!",
+        "growing": "Belgrade, the capital, is where the Sava River meets the Danube. On the hill above is the Belgrade Fortress. People have built walls there for about 2,000 years!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Temple of Saint Sava in Belgrade is one of the largest Orthodox churches in the world. Its huge green dome can be seen from all over the city.",
+      "levels": {
+        "starter": "The Temple of Saint Sava is huge! It has a big green dome.",
+        "early": "The Temple of Saint Sava is in Belgrade. You can see its huge green dome from all over!",
+        "growing": "In Belgrade, the Temple of Saint Sava is one of the world's largest Orthodox churches. You can see its huge green dome from all over the city!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Devil's Town in southern Serbia is a strange place where about 200 tall stone towers stand close together. Each tower has a rock cap on top like a little hat.",
+      "levels": {
+        "starter": "Devil's Town has lots of stone towers! Each one wears a rock hat.",
+        "early": "Devil's Town has about 200 tall stone towers. Each tower has a rock on top like a hat!",
+        "growing": "Devil's Town in southern Serbia is a strange place. About 200 tall stone towers stand close together there. Each one has a rock cap on top, like a little hat!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A clock tower in Novi Sad has its hands swapped. The big hand shows the hours and the small hand shows minutes, so fishermen on the river could read the time from far away.",
+      "levels": {
+        "starter": "Novi Sad has a funny clock! Its big hand shows the hours.",
+        "early": "A Novi Sad clock tower has its hands swapped. The big hand shows the hours! Fishermen could see it from far away.",
+        "growing": "A Novi Sad clock tower has its hands swapped. Its big hand shows the hours, and its small hand shows minutes. Fishermen on the river could read it from far away!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 7 million people live in Serbia. More than one and a half million of them live in and around Belgrade, the capital city.",
+      "levels": {
+        "starter": "Lots of people live in Serbia! Many live near Belgrade.",
+        "early": "About 7 million people live in Serbia. More than 1 million live in and around Belgrade!",
+        "growing": "Serbia is home to about 7 million people. More than one and a half million live in and around Belgrade, the capital."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Serbia speak Serbian, and they can write it two different ways! Serbian uses both the Cyrillic alphabet and the Latin alphabet, and kids learn both in school.",
+      "levels": {
+        "starter": "Serbian can be written two ways! Kids learn both.",
+        "early": "People in Serbia speak Serbian. They can write it in two different alphabets! Kids learn both in school.",
+        "growing": "People in Serbia speak Serbian, and they can write it two different ways! It uses both the Cyrillic and the Latin alphabet, and kids learn both in school."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite street food in Serbia is chevapi, little finger-shaped grilled sausages served in a soft flatbread with chopped onions.",
+      "levels": {
+        "starter": "Chevapi are little grilled sausages! They come in soft bread.",
+        "early": "Chevapi are little sausages shaped like fingers. They come in soft flatbread with onions!",
+        "growing": "A favorite street food in Serbia is chevapi. These little finger-shaped sausages are grilled and served in soft flatbread with chopped onions."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Serbians love a red spread called ajvar, made from roasted red peppers. In autumn, families roast piles of peppers outdoors to make enough jars to last the winter.",
+      "levels": {
+        "starter": "Ajvar is made from red peppers! Families roast lots of them outside.",
+        "early": "Serbians love a red pepper spread called ajvar. In fall, families roast piles of peppers outside!",
+        "growing": "Serbians love ajvar, a red spread made from roasted red peppers. In autumn, families roast piles of peppers outdoors to fill enough jars for the winter."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Serbia grows so many raspberries that it is one of the top raspberry countries in the world. The fruit is picked by hand in summer and shipped around the globe.",
+      "levels": {
+        "starter": "Serbia grows lots of raspberries! They are picked by hand.",
+        "early": "Serbia is one of the world's top raspberry growers! The fruit is picked by hand in summer.",
+        "growing": "Serbia grows so many raspberries that it is one of the world's top raspberry countries. People pick the fruit by hand in summer, then ship it around the globe."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "When a guest visits a Serbian home, the host offers a spoonful of slatko, a sweet fruit preserve, along with a glass of cold water as a welcome.",
+      "levels": {
+        "starter": "Guests get a spoon of sweet jam! They get cold water too.",
+        "early": "In Serbia, guests get a spoonful of sweet slatko. It comes with a glass of cold water!",
+        "growing": "Serbian hosts welcome guests with a spoonful of slatko, a sweet fruit preserve. They also offer a glass of cold water."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Serbia belong to the Serbian Orthodox Church. Each family celebrates a special day called a slava to honor the saint who protects their family.",
+      "levels": {
+        "starter": "Serbian families have a special day. It is a slava!",
+        "early": "Most people in Serbia are Serbian Orthodox. Each family has a special day called a slava!",
+        "growing": "Most people in Serbia belong to the Serbian Orthodox Church. Each family has a slava, a special day to honor the saint who protects them."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Serbians celebrate Christmas on January 7. On Christmas Eve, families bring home an oak branch called a badnjak and burn it in the fire or at church for good luck.",
+      "levels": {
+        "starter": "Serbians have Christmas in January! Families burn an oak branch for luck.",
+        "early": "Serbians celebrate Christmas on January 7. Families bring home an oak branch for good luck!",
+        "growing": "In Serbia, Christmas is celebrated on January 7. On Christmas Eve, families bring home an oak branch called a badnjak. They burn it in the fire or at church for good luck!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "At Easter in Serbia, people dye eggs red and then play a game where two people tap their eggs together. The one whose egg does not crack is the winner!",
+      "levels": {
+        "starter": "At Easter, two people tap red eggs. Your egg must not crack to win!",
+        "early": "At Easter in Serbia, people dye eggs red. Two people tap their eggs together. If your egg does not crack, you win!",
+        "growing": "At Easter, people in Serbia dye eggs red. Then two people play a game, tapping their eggs together. The one whose egg does not crack is the winner!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Lepenski Vir, on the banks of the Danube, is one of Europe's oldest villages, about 8,000 years old. People there carved big stone heads with fish-like faces.",
+      "levels": {
+        "starter": "Lepenski Vir is a very old village! People there carved stone heads.",
+        "early": "Lepenski Vir is one of Europe's oldest villages. People there carved stone heads with fish-like faces!",
+        "growing": "Lepenski Vir, on the banks of the Danube, is one of Europe's oldest villages. It is about 8,000 years old. People there carved big stone heads with fish-like faces!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Several Roman emperors were born in what is now Serbia, including Constantine the Great, who was born in the city of Nis about 1,700 years ago.",
+      "levels": {
+        "starter": "Some Roman emperors were born here! Constantine the Great was one.",
+        "early": "Several Roman emperors were born in what is now Serbia. Constantine the Great was born in Nis!",
+        "growing": "Several Roman emperors were born in what is now Serbia. One was Constantine the Great, born in the city of Nis about 1,700 years ago."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "The inventor Nikola Tesla, whose ideas help bring electricity into homes everywhere, is a hero in Serbia. Belgrade's airport and a museum there are named after him.",
+      "levels": {
+        "starter": "Nikola Tesla is a hero in Serbia! An airport is named for him.",
+        "early": "The inventor Nikola Tesla is a hero in Serbia. His ideas help bring power into homes!",
+        "growing": "Nikola Tesla is a hero in Serbia. His ideas as an inventor help bring electricity into homes everywhere. Belgrade's airport and a museum there are named after him!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A Serbian scientist named Milutin Milankovic figured out that tiny wobbles in the way Earth travels around the sun can cause ice ages to come and go.",
+      "levels": {
+        "starter": "Tiny Earth wobbles can bring ice ages! A Serbian scientist figured that out.",
+        "early": "Milutin Milankovic was a Serbian scientist. He found tiny wobbles of Earth can cause ice ages!",
+        "growing": "Milutin Milankovic was a Serbian scientist. He figured out tiny wobbles in Earth's path around the sun can cause ice ages."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Basketball is a huge deal in Serbia. Many Serbian players have gone on to star in the NBA, and kids shoot hoops on courts in every neighborhood.",
+      "levels": {
+        "starter": "Basketball is a big deal in Serbia! Kids shoot hoops all over.",
+        "early": "Basketball is huge in Serbia. Many Serbian players have become stars in the NBA!",
+        "growing": "Basketball is a huge deal in Serbia. Many Serbian players have gone on to star in the NBA. Kids shoot hoops on courts in every neighborhood!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "In the small town of Guca, brass bands gather every summer for a trumpet festival. Trumpets blare, drums thump, and people dance in the streets all night.",
+      "levels": {
+        "starter": "Guca has a trumpet party each summer! People dance all night.",
+        "early": "Each summer, Guca has a trumpet festival. Brass bands play, and people dance all night!",
+        "growing": "Every summer, brass bands gather in the small town of Guca for a trumpet festival. Trumpets blare, drums thump, and people dance in the streets all night!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "A favorite folk dance in Serbia is the kolo. Dancers hold hands in a long chain or circle and step quickly to the music, faster and faster!",
+      "levels": {
+        "starter": "In the kolo, dancers hold hands! They go faster and faster.",
+        "early": "The kolo is a favorite folk dance in Serbia. Dancers hold hands and step faster and faster!",
+        "growing": "The kolo is a favorite Serbian folk dance. Dancers hold hands in a long chain or circle. They step quickly to the music, faster and faster!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Griffon vultures with wings nearly 9 feet across soar over the Uvac canyon in Serbia, where the river twists back and forth in giant loops.",
+      "levels": {
+        "starter": "Big birds fly over the Uvac canyon! The river twists in loops.",
+        "early": "Griffon vultures soar over the Uvac canyon. Their wings are nearly 9 feet across!",
+        "growing": "Griffon vultures with wings nearly 9 feet across soar over the Uvac canyon in Serbia. Below them, the river twists back and forth in giant loops!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Belgrade is the capital of Serbia. The country's flag has red, blue, and white stripes with a two-headed eagle on a shield.",
+      "levels": {
+        "starter": "The Serbian flag has a two-headed eagle!",
+        "early": "Belgrade is the capital of Serbia. Its flag has a two-headed eagle on a shield!",
+        "growing": "Serbia's capital is Belgrade. Its flag has red, blue, and white stripes, with a two-headed eagle on a shield."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The name Belgrade means White City. People have lived there for thousands of years, which makes it one of the oldest cities in Europe.",
+      "levels": {
+        "starter": "Belgrade means White City! It is a very old city.",
+        "early": "The name Belgrade means White City. It is one of the oldest cities in Europe!",
+        "growing": "The name Belgrade means White City. People have lived there for thousands of years. That makes it one of Europe's oldest cities!"
+      }
+    }
   ]
 }

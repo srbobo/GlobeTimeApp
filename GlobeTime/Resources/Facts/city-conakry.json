@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-gin",
   "facts": [
-    { "topic": "geography", "text": "Conakry is the capital of Guinea in West Africa. It sits on a long, skinny peninsula that pokes out into the Atlantic Ocean like a finger." },
-    { "topic": "geography", "text": "The city of Conakry is about 20 miles long but only a few miles wide, so almost everyone lives close to the sea." },
-    { "topic": "geography", "text": "Conakry is one of the rainiest capital cities in the world. In the rainy season, more than 12 feet of rain can pour down in a single year!" },
-    { "topic": "geography", "text": "The oldest part of Conakry, called Kaloum, was once a small island. People filled in the water long ago so the city could grow onto the mainland." },
-    { "topic": "population", "text": "About 2 million people live in Conakry, far more than in any other city in Guinea." },
-    { "topic": "language", "text": "French is the official language in Conakry, but on the streets you will hear Susu, Pular, and Maninka, which are languages from Guinea's own peoples." },
-    { "topic": "religion", "text": "Most people in Conakry are Muslim. The city's Grand Mosque is one of the largest in West Africa, with room for many thousands of people to pray together." },
-    { "topic": "landmarks", "text": "The Grand Mosque of Conakry has a huge round dome and four tall towers called minarets that can be seen from far across the city." },
-    { "topic": "landmarks", "text": "Conakry's botanical garden is a shady green spot in the busy city, with giant kapok trees whose roots spread out like walls." },
-    { "topic": "landmarks", "text": "A short boat ride from Conakry takes you to the Los Islands, where there are sandy beaches, palm trees, and little fishing villages." },
-    { "topic": "culture", "text": "Madina Market in Conakry is one of the biggest markets in West Africa. You can find bright cloth, spices, shoes, radios, and mountains of mangoes." },
-    { "topic": "culture", "text": "Les Ballets Africains, a famous dance company based in Conakry, has traveled the world performing Guinea's drumming and dancing for more than 60 years." },
-    { "topic": "culture", "text": "Women in Conakry often wear long dresses made from cloth with bold, colorful patterns, and many wear a matching head wrap." },
-    { "topic": "food", "text": "Rice is eaten at almost every meal in Conakry, often with a thick green sauce made from pounded leaves or a rich peanut sauce called mafe." },
-    { "topic": "food", "text": "Fresh fish from the Atlantic is grilled right on the beaches of Conakry, and street sellers offer skewers of spicy meat and fried plantains." },
-    { "topic": "food", "text": "Mango trees grow all over Conakry, and in mango season kids can pick the sweet, juicy fruit right off the branches." },
-    { "topic": "music", "text": "Conakry is famous for the djembe, a goblet-shaped drum played with bare hands. Drummers from the city are known all over the world." },
-    { "topic": "music", "text": "Bembeya Jazz, one of Africa's most beloved bands, was based in Conakry and mixed electric guitars with the sounds of old Guinean songs." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Conakry. Kids play on dusty fields and beaches, and the city's team Hafia was once the champion of all Africa three times." },
-    { "topic": "animals", "text": "Colorful wooden fishing boats called pirogues bring in fish every day, while white egrets and other sea birds wait nearby hoping for a snack." },
-    { "topic": "science", "text": "Big ships leave the port of Conakry carrying a reddish rock called bauxite. Guinea has more of it than almost any other country, and it is used to make aluminum." },
-    { "topic": "history", "text": "Guinea became its own country in 1958, and Conakry became the capital. A big celebration is held every year on the second of October." },
-    { "topic": "government", "text": "Conakry is divided into five parts called communes. Kaloum, at the tip of the peninsula, is where the government buildings and the main port are." },
-    { "topic": "holidays", "text": "During Eid holidays, families in Conakry dress in their finest clothes, share big meals with neighbors, and children receive small gifts and sweets." },
-    { "topic": "fun", "text": "Clocks in Conakry show the same time as clocks in London, England, even though the two cities are thousands of miles apart!" }
+    {
+      "topic": "geography",
+      "text": "Conakry is the capital of Guinea in West Africa. It sits on a long, skinny peninsula that pokes out into the Atlantic Ocean like a finger.",
+      "levels": {
+        "starter": "Conakry pokes into the sea. It looks like a finger!",
+        "early": "Conakry is the capital of Guinea. It pokes into the Atlantic Ocean like a finger!",
+        "growing": "Conakry is the capital of Guinea in West Africa. Its long, skinny peninsula pokes into the Atlantic Ocean like a finger."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The city of Conakry is about 20 miles long but only a few miles wide, so almost everyone lives close to the sea.",
+      "levels": {
+        "starter": "Conakry is long and thin. Most people live near the sea!",
+        "early": "Conakry is about 20 miles long. But it is only a few miles wide! Almost everyone lives near the sea.",
+        "growing": "Conakry is about 20 miles long, but it is only a few miles wide. That means almost everyone lives close to the sea."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Conakry is one of the rainiest capital cities in the world. About 12 feet of rain can pour down in a single year, most of it in the rainy season!",
+      "levels": {
+        "starter": "It rains and rains in Conakry. So much rain falls each year!",
+        "early": "Conakry is one of the rainiest capitals in the world. About 12 feet of rain can fall in one year!",
+        "growing": "Conakry is one of the rainiest capital cities in the world. About 12 feet of rain can fall in one year, mostly in the rainy season!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The oldest part of Conakry, called Kaloum, was once a small island. People filled in the water long ago so the city could grow onto the mainland.",
+      "levels": {
+        "starter": "Part of Conakry was once an island! People filled in the water.",
+        "early": "The oldest part of Conakry is called Kaloum. It was once a small island!",
+        "growing": "The oldest part of Conakry, called Kaloum, was once a small island. Long ago, people filled in the water so the city could grow onto the mainland."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 2 million people live in Conakry, far more than in any other city in Guinea.",
+      "levels": {
+        "starter": "Lots of people live in Conakry. It is the biggest city in Guinea!",
+        "early": "About 2 million people live in Conakry. That is far more than any other city in Guinea!",
+        "growing": "About 2 million people live in Conakry. No other city in Guinea comes close to that many people!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "French is the official language in Conakry, but on the streets you will hear Susu, Pular, and Maninka, which are languages from Guinea's own peoples.",
+      "levels": {
+        "starter": "People in Conakry speak French. They speak other languages too!",
+        "early": "French is the official language in Conakry. But on the streets, you hear Susu and Pular too!",
+        "growing": "French is the official language in Conakry. On the streets, you will also hear Susu, Pular, and Maninka. These languages come from Guinea's own peoples."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Conakry are Muslim. The city's Grand Mosque is one of the largest in West Africa, with room for many thousands of people to pray together.",
+      "levels": {
+        "starter": "Most people in Conakry are Muslim. The Grand Mosque is very big!",
+        "early": "Most people in Conakry are Muslim. Its Grand Mosque is among the largest in West Africa!",
+        "growing": "Most people in Conakry are Muslim. The city's Grand Mosque is one of the largest in West Africa. Many thousands of people can pray there together."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Grand Mosque of Conakry has a huge round dome and four tall towers called minarets that can be seen from far across the city.",
+      "levels": {
+        "starter": "Conakry's mosque has a big round dome. It has four tall towers!",
+        "early": "The Grand Mosque of Conakry has a huge round dome. Its four tall towers are called minarets!",
+        "growing": "The Grand Mosque of Conakry has a huge round dome. Its four tall towers, called minarets, can be seen from far across the city."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Conakry's botanical garden is a shady green spot in the busy city, with giant kapok trees whose roots spread out like walls.",
+      "levels": {
+        "starter": "Conakry has a shady garden. Big tree roots look like walls!",
+        "early": "Conakry has a shady green garden. Giant kapok trees grow there. Their roots spread out like walls!",
+        "growing": "Conakry's botanical garden is a shady green spot in the busy city. Its giant kapok trees have roots that spread out like walls!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A short boat ride from Conakry takes you to the Los Islands, where there are sandy beaches, palm trees, and little fishing villages.",
+      "levels": {
+        "starter": "Take a boat from Conakry. Go to islands with sandy beaches!",
+        "early": "From Conakry, take a short boat to the Los Islands. They have sandy beaches and palm trees!",
+        "growing": "The Los Islands are a short boat ride from Conakry. They have sandy beaches, palm trees, and little fishing villages."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Madina Market in Conakry is one of the biggest markets in West Africa. You can find bright cloth, spices, shoes, radios, and mountains of mangoes.",
+      "levels": {
+        "starter": "Conakry has a huge market. It has mountains of mangoes!",
+        "early": "Madina Market in Conakry is huge. It is one of the biggest in West Africa! You can find mountains of mangoes.",
+        "growing": "Conakry's Madina Market is one of the biggest markets in West Africa. It sells bright cloth, spices, shoes, radios, and mountains of mangoes!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Les Ballets Africains, a famous dance company based in Conakry, has traveled the world performing Guinea's drumming and dancing for more than 60 years.",
+      "levels": {
+        "starter": "A famous dance group is from Conakry. They dance all over the world!",
+        "early": "Les Ballets Africains is a famous dance group in Conakry. They have danced around the world for over 60 years!",
+        "growing": "Les Ballets Africains is a famous dance company based in Conakry. For more than 60 years, it has traveled the world performing Guinea's drumming and dancing."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Women in Conakry often wear long dresses made from cloth with bold, colorful patterns, and many wear a matching head wrap.",
+      "levels": {
+        "starter": "Women in Conakry often wear bright dresses. Many wear a head wrap too!",
+        "early": "Women in Conakry often wear long, colorful dresses. Many wear a head wrap that matches!",
+        "growing": "Women in Conakry often wear long dresses made from boldly patterned, colorful cloth. Many also wear a head wrap that matches."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Rice is eaten at almost every meal in Conakry, often with a thick green sauce made from pounded leaves or a rich peanut sauce called mafe.",
+      "levels": {
+        "starter": "People in Conakry eat lots of rice. They have it with most meals!",
+        "early": "In Conakry, rice is eaten at almost every meal. It may come with a peanut sauce called mafe!",
+        "growing": "Rice is eaten at almost every meal in Conakry. It often comes with a thick green sauce made from pounded leaves. Or it comes with a rich peanut sauce called mafe."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fresh fish from the Atlantic is grilled right on the beaches of Conakry, and street sellers offer skewers of spicy meat and fried plantains.",
+      "levels": {
+        "starter": "Fresh fish is grilled on Conakry beaches! Sellers have spicy meat too.",
+        "early": "Fish from the ocean is grilled on Conakry beaches. Street sellers offer spicy meat and fried plantains!",
+        "growing": "In Conakry, fresh fish from the Atlantic is grilled right on the beach. Street sellers also offer skewers of spicy meat and fried plantains."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Mango trees grow all over Conakry, and in mango season kids can pick the sweet, juicy fruit right off the branches.",
+      "levels": {
+        "starter": "Mango trees grow all over Conakry. Kids pick the sweet fruit!",
+        "early": "Mango trees grow all over Conakry. In mango season, kids pick them right off the branches!",
+        "growing": "Mango trees grow all over Conakry. When mango season comes, kids can pick the sweet, juicy fruit right off the branches!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Conakry is famous for the djembe, a goblet-shaped drum played with bare hands. Drummers from the city are known all over the world.",
+      "levels": {
+        "starter": "Conakry is famous for a drum. You play it with your hands!",
+        "early": "Conakry is famous for the djembe. It is a drum played with bare hands!",
+        "growing": "Conakry is famous for the djembe, a goblet-shaped drum. Players beat it with their bare hands. Drummers from the city are known all over the world."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Bembeya Jazz, one of Africa's most beloved bands, was based in Conakry and mixed electric guitars with the sounds of old Guinean songs.",
+      "levels": {
+        "starter": "Bembeya Jazz was a band in Conakry. It mixed guitars and old songs!",
+        "early": "Bembeya Jazz, a much-loved band, was based in Conakry. It mixed electric guitars with old Guinean songs!",
+        "growing": "Bembeya Jazz, one of the most beloved bands in Africa, was based in Conakry. It mixed electric guitars with the sounds of old Guinean songs."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Conakry. Kids play on dusty fields and beaches, and the city's team Hafia was once the champion of all Africa three times.",
+      "levels": {
+        "starter": "Kids in Conakry play soccer on beaches. Hafia was best in Africa three times!",
+        "early": "Soccer is the favorite sport in Conakry. Its team Hafia was champion of Africa three times!",
+        "growing": "Soccer is the favorite sport in Conakry. Kids play on dusty fields and beaches. Hafia, the city's team, was champion of all Africa three times!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Colorful wooden fishing boats called pirogues bring in fish every day, while white egrets and other sea birds wait nearby hoping for a snack.",
+      "levels": {
+        "starter": "Wooden boats bring in fish. White birds wait for a snack!",
+        "early": "Colorful wooden boats called pirogues bring in fish every day. White egrets wait nearby for a snack!",
+        "growing": "Colorful wooden fishing boats called pirogues bring in fish every day. White egrets and other sea birds wait nearby, hoping for a snack!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Big ships leave the port of Conakry carrying a reddish rock called bauxite. Guinea has more of it than almost any other country, and it is used to make aluminum.",
+      "levels": {
+        "starter": "Big ships take red rock from Conakry. It helps make a metal!",
+        "early": "Big ships carry a reddish rock called bauxite from Conakry. It is used to make aluminum!",
+        "growing": "Ships carry a reddish rock called bauxite out of Conakry's port. Almost no other country has as much of it as Guinea. Bauxite is used to make aluminum."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Guinea became its own country in 1958, and Conakry became the capital. A big celebration is held every year on the second of October.",
+      "levels": {
+        "starter": "Guinea became its own country. Conakry became the capital!",
+        "early": "Guinea became its own country in 1958. Conakry became its capital! There is a big party every October.",
+        "growing": "In 1958, Guinea became its own country, and Conakry became the capital. A big celebration is held every year on October 2."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Conakry is divided into five parts called communes. Kaloum, at the tip of the peninsula, is where the government buildings and the main port are.",
+      "levels": {
+        "starter": "Conakry has five parts. Kaloum is at the tip. Ships dock there!",
+        "early": "Conakry is split into five parts called communes. Kaloum is at the tip. It has the main port!",
+        "growing": "Conakry is divided into five parts called communes. Kaloum sits at the tip of the peninsula. It has the government buildings and the main port."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "During Eid holidays, families in Conakry dress in their finest clothes, share big meals with neighbors, and children receive small gifts and sweets.",
+      "levels": {
+        "starter": "On Eid, families in Conakry dress up. Kids get sweets!",
+        "early": "During Eid, families in Conakry wear their best clothes. They share big meals, and kids get gifts!",
+        "growing": "During Eid holidays, families in Conakry dress in their finest clothes. They share big meals with neighbors, and children get small gifts and sweets."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Clocks in Conakry show the same time as clocks in London, England, even though the two cities are thousands of miles apart!",
+      "levels": {
+        "starter": "Clocks in Conakry match clocks in London! Yet they are far apart.",
+        "early": "Conakry clocks show the same time as London clocks! But the cities are very far apart.",
+        "growing": "Clocks in Conakry show the same time as clocks in London, England. That is surprising, since the two cities are thousands of miles apart!"
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-brn",
   "facts": [
-    { "topic": "geography", "text": "Bandar Seri Begawan sits beside the Brunei River near where it flows into the sea, on the huge island of Borneo, the third largest island in the world." },
-    { "topic": "geography", "text": "The city is hot, humid, and rainy all year, and thick green rain forest grows right up to its edges. Mangrove trees with tangled roots line the river." },
-    { "topic": "geography", "text": "Brunei is a tiny country, and its capital is close to everything. The beaches of the South China Sea are just a short drive from downtown." },
-    { "topic": "population", "text": "Only about 100,000 people live in Bandar Seri Begawan, making it one of the smallest capital cities in Asia. Many more live in the neighborhoods around it." },
-    { "topic": "landmarks", "text": "Kampong Ayer is a whole village built on stilts over the Brunei River, right in the capital. Thousands of people live there, with schools, shops, mosques, and even a fire station on wooden walkways above the water." },
-    { "topic": "landmarks", "text": "The Sultan Omar Ali Saifuddien Mosque has a golden dome that shines over a lagoon. In the water floats a stone copy of a royal barge from hundreds of years ago." },
-    { "topic": "landmarks", "text": "The Jame Asr Hassanil Bolkiah Mosque is topped with 29 golden domes, one for each of the 29 sultans who have ruled Brunei." },
-    { "topic": "landmarks", "text": "Istana Nurul Iman, the Sultan's palace in Bandar Seri Begawan, is the biggest palace anyone lives in anywhere in the world, with about 1,700 rooms and more than 250 bathrooms!" },
-    { "topic": "landmarks", "text": "The Royal Regalia Museum displays the golden chariot, crowns, and jeweled gifts given to Brunei's Sultan. Visitors take off their shoes before stepping onto its soft carpets." },
-    { "topic": "language", "text": "People in Bandar Seri Begawan speak Malay, and most also speak English. Signs are often written in two alphabets, the Latin letters we use and an Arabic-style script called Jawi." },
-    { "topic": "language", "text": "The city's name means the Port of Seri Begawan, a title of a beloved former sultan. Locals often just call it Bandar, which means town." },
-    { "topic": "food", "text": "Brunei's national dish is ambuyat, a sticky, gooey paste made from a palm tree. You twirl it around a bamboo fork, dip it in a sour sauce, and swallow it without chewing!" },
-    { "topic": "food", "text": "Nasi katok is the favorite cheap meal in Bandar Seri Begawan. It is rice, fried chicken, and spicy sauce wrapped in paper, and the name means knock rice, because customers once knocked on the door to buy it." },
-    { "topic": "food", "text": "At the night market in the city's Gadong neighborhood, stalls sell colorful rice cakes called kuih, grilled chicken on sticks, and sweet drinks in every color of the rainbow." },
-    { "topic": "culture", "text": "In Kampong Ayer, the water village, children ride speedy little boats to school, and water taxis zip people across the river in just a few minutes." },
-    { "topic": "culture", "text": "Weavers in Brunei make a special cloth called kain tenunan with shiny gold and silver threads, worn at weddings and royal ceremonies in the capital." },
-    { "topic": "religion", "text": "Most people in Bandar Seri Begawan are Muslim, and Islam is the official religion of Brunei. The city also has a Chinese temple and Christian churches." },
-    { "topic": "history", "text": "Brunei's sultans have ruled for more than 600 years, making it one of the oldest royal families in the world. The capital has been the Sultan's home for centuries." },
-    { "topic": "history", "text": "In 1521, a sailor on the first voyage around the world visited Brunei and wrote about a city of houses built on the water. More than 500 years later, Kampong Ayer is still there." },
-    { "topic": "animals", "text": "Proboscis monkeys with big droopy noses and round bellies live in the mangroves along the Brunei River. Boat trips from the capital often spot them leaping between trees at sunset." },
-    { "topic": "sports", "text": "A favorite game in Brunei is sepak takraw, which is like volleyball but played with the feet and a ball woven from rattan. Soccer is popular too." },
-    { "topic": "music", "text": "At weddings in Bandar Seri Begawan, musicians play the gulingtangan, a row of small brass gongs struck with sticks to make bright, ringing tunes." },
-    { "topic": "holidays", "text": "During Hari Raya, the Sultan opens his palace to the public for three days. Tens of thousands of people line up to shake his hand and eat a free feast, and children receive small green packets of money." },
-    { "topic": "government", "text": "Brunei is ruled by a Sultan, a king who lives in the capital. He is one of the only absolute monarchs left in the world, meaning he makes the country's big decisions himself." },
-    { "topic": "fun", "text": "Visitors sometimes call Kampong Ayer the Venice of the East, because like the famous Italian city, people there get around by boat instead of by car." }
+    {
+      "topic": "geography",
+      "text": "Bandar Seri Begawan sits beside the Brunei River near where it flows into the sea, on the huge island of Borneo, the third largest island in the world.",
+      "levels": {
+        "starter": "Borneo is a huge island. Bandar Seri Begawan is on it!",
+        "early": "Bandar Seri Begawan sits by the Brunei River. It is on Borneo, a huge island!",
+        "growing": "Bandar Seri Begawan sits beside the Brunei River, near the sea. It is on Borneo, the third largest island in the world!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The city is hot, humid, and rainy all year, and thick green rain forest grows right up to its edges. Mangrove trees with tangled roots line the river.",
+      "levels": {
+        "starter": "The city is hot and rainy. Thick forest grows all around!",
+        "early": "The city is hot, humid, and rainy all year. Thick green rain forest grows right up to it!",
+        "growing": "The city is hot, humid, and rainy all year. Thick green rain forest grows right up to its edges. Mangroves with tangled roots grow along the river!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Brunei is a tiny country, and its capital is close to everything. The beaches of the South China Sea are just a short drive from downtown.",
+      "levels": {
+        "starter": "Brunei is a tiny country. The beach is close by!",
+        "early": "Brunei is a tiny country. Its capital is close to everything! Beaches are a short drive away.",
+        "growing": "Brunei is a tiny country, and its capital is close to everything. Beaches on the South China Sea are a short drive from downtown!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Only about 100,000 people live in Bandar Seri Begawan, making it one of the smallest capital cities in Asia. Many more live in the neighborhoods around it.",
+      "levels": {
+        "starter": "Bandar Seri Begawan is a small capital. Not many people live there.",
+        "early": "About 100,000 people live in Bandar Seri Begawan. It is one of the smallest capitals in Asia!",
+        "growing": "Only about 100,000 people live in Bandar Seri Begawan. That makes it one of the smallest capital cities in Asia! Many more live in the neighborhoods around it."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Kampong Ayer is a whole village built on stilts over the Brunei River, right in the capital. Thousands of people live there, with schools, shops, mosques, and even a fire station on wooden walkways above the water.",
+      "levels": {
+        "starter": "Kampong Ayer is a village on stilts. It is over the water!",
+        "early": "Kampong Ayer is a village on stilts over the river. It has schools, shops, and even a fire station!",
+        "growing": "Kampong Ayer is a village on stilts over the Brunei River. Thousands of people live there. Schools, shops, mosques, and even a fire station sit on wooden walkways above the water!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Sultan Omar Ali Saifuddien Mosque has a golden dome that shines over a lagoon. In the water floats a stone copy of a royal barge from hundreds of years ago.",
+      "levels": {
+        "starter": "A mosque has a gold dome. A stone boat floats by it!",
+        "early": "One mosque has a golden dome over a lagoon. A stone royal boat floats in the water!",
+        "growing": "The Sultan Omar Ali Saifuddien Mosque has a golden dome that shines over a lagoon. A stone copy of a royal barge from long ago floats in the water!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Jame Asr Hassanil Bolkiah Mosque is topped with 29 golden domes, one for each of the 29 sultans who have ruled Brunei.",
+      "levels": {
+        "starter": "One mosque has lots of gold domes. Each is for a sultan!",
+        "early": "One mosque in the city has 29 golden domes. There is one for each of Brunei's sultans!",
+        "growing": "The Jame Asr Hassanil Bolkiah Mosque is topped with 29 golden domes. There is one for each of the 29 sultans who have ruled Brunei!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Istana Nurul Iman, the Sultan's palace in Bandar Seri Begawan, is the biggest palace anyone lives in anywhere in the world, with about 1,700 rooms and more than 250 bathrooms!",
+      "levels": {
+        "starter": "The Sultan's palace has lots of rooms. No one lives in a bigger palace!",
+        "early": "The Sultan's palace has about 1,700 rooms! It is the world's biggest palace that someone lives in.",
+        "growing": "Istana Nurul Iman is the Sultan's palace. No one in the world lives in a bigger palace! It has about 1,700 rooms and more than 250 bathrooms!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Royal Regalia Museum displays the golden chariot, crowns, and jeweled gifts given to Brunei's Sultan. Visitors take off their shoes before stepping onto its soft carpets.",
+      "levels": {
+        "starter": "A museum has crowns. It has a gold chariot! Shoes come off first.",
+        "early": "The Royal Regalia Museum shows a golden chariot and crowns. Visitors take off their shoes to walk on its carpets!",
+        "growing": "The Royal Regalia Museum shows the Sultan's golden chariot, crowns, and jeweled gifts. Visitors take off their shoes to walk on its soft carpets!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Bandar Seri Begawan speak Malay, and most also speak English. Signs are often written in two alphabets, the Latin letters we use and an Arabic-style script called Jawi.",
+      "levels": {
+        "starter": "People in Bandar Seri Begawan speak Malay. Signs use two kinds of letters!",
+        "early": "People in the city speak Malay. Most also speak English! Signs often use two alphabets.",
+        "growing": "People in Bandar Seri Begawan speak Malay, and most also speak English. Signs often use two alphabets, our Latin letters and an Arabic-style script called Jawi."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The city's name means the Port of Seri Begawan, a title of a beloved former sultan. Locals often just call it Bandar, which means town.",
+      "levels": {
+        "starter": "People call the city Bandar. That means town!",
+        "early": "The city's name means the Port of Seri Begawan. People often just call it Bandar, which means town!",
+        "growing": "The city's name means the Port of Seri Begawan. Seri Begawan was a title of a beloved former sultan. Locals often just call it Bandar, meaning town!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Brunei's national dish is ambuyat, a sticky, gooey paste made from a palm tree. You twirl it around a bamboo fork, dip it in a sour sauce, and swallow it without chewing!",
+      "levels": {
+        "starter": "Ambuyat is sticky and gooey. You do not chew it!",
+        "early": "Brunei's national dish is ambuyat, a sticky, gooey paste. You twirl it on a bamboo fork. Then you swallow it without chewing!",
+        "growing": "Brunei's national dish is ambuyat, a sticky, gooey paste made from a palm tree. Twirl it on a bamboo fork and dip it in sour sauce. Then swallow it without chewing!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Nasi katok is the favorite cheap meal in Bandar Seri Begawan. It is rice, fried chicken, and spicy sauce wrapped in paper, and the name means knock rice, because customers once knocked on the door to buy it.",
+      "levels": {
+        "starter": "Nasi katok means knock rice! People once knocked to buy it.",
+        "early": "Nasi katok is rice, fried chicken, and spicy sauce. Its name means knock rice! People once knocked to buy it.",
+        "growing": "Nasi katok is the city's favorite cheap meal. It is rice, fried chicken, and spicy sauce wrapped in paper. The name means knock rice, because customers once knocked to buy it!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "At the night market in the city's Gadong neighborhood, stalls sell colorful rice cakes called kuih, grilled chicken on sticks, and sweet drinks in every color of the rainbow.",
+      "levels": {
+        "starter": "The night market has rice cakes. Drinks come in every color!",
+        "early": "The Gadong night market sells colorful rice cakes called kuih. It also has sweet drinks of every color!",
+        "growing": "At the night market in Gadong, stalls sell colorful rice cakes called kuih. They also sell grilled chicken on sticks and sweet drinks in every rainbow color!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Kampong Ayer, the water village, children ride speedy little boats to school, and water taxis zip people across the river in just a few minutes.",
+      "levels": {
+        "starter": "Kampong Ayer kids ride boats to school! Water taxis zip across the river.",
+        "early": "In Kampong Ayer, kids ride speedy little boats to school. Water taxis zip across the river in minutes!",
+        "growing": "Children in the water village of Kampong Ayer take speedy little boats to school. Water taxis can carry people across the river in just a few minutes!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Weavers in Brunei make a special cloth called kain tenunan with shiny gold and silver threads, worn at weddings and royal ceremonies in the capital.",
+      "levels": {
+        "starter": "This cloth has gold and silver threads! People wear it at weddings.",
+        "early": "Kain tenunan is a cloth made in Brunei. It has shiny gold and silver threads!",
+        "growing": "Weavers in Brunei make a special cloth called kain tenunan. It has shiny gold and silver threads. People wear it at weddings and royal ceremonies in the capital."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Bandar Seri Begawan are Muslim, and Islam is the official religion of Brunei. The city also has a Chinese temple and Christian churches.",
+      "levels": {
+        "starter": "Most people in the city are Muslim. The city has a Chinese temple too!",
+        "early": "Most people in the city are Muslim. Islam is the official religion of Brunei. There is a Chinese temple and churches too.",
+        "growing": "Most people in Bandar Seri Begawan are Muslim, and Islam is Brunei's official religion. There is also a Chinese temple, along with Christian churches."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Brunei's sultans have ruled for more than 600 years, making it one of the oldest royal families in the world. The capital has been the Sultan's home for centuries.",
+      "levels": {
+        "starter": "Sultans have ruled Brunei for very long. Few royal families are older!",
+        "early": "Brunei's sultans have ruled for more than 600 years! They are one of the world's oldest royal families.",
+        "growing": "Brunei's sultans have ruled for more than 600 years. This is one of the oldest royal families in the world. The capital has been the Sultan's home for centuries."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1521, a sailor on the first voyage around the world visited Brunei and wrote about a city of houses built on the water. More than 500 years later, Kampong Ayer is still there.",
+      "levels": {
+        "starter": "Kampong Ayer is very old. A sailor saw it long ago!",
+        "early": "Long ago, a sailor visited Brunei. He saw a city of houses on the water. Kampong Ayer is still there!",
+        "growing": "In 1521, a sailor on the first trip around the world visited Brunei. He wrote about a city of houses on water. More than 500 years later, Kampong Ayer is still there!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Proboscis monkeys with big droopy noses and round bellies live in the mangroves along the Brunei River. Boat trips from the capital often spot them leaping between trees at sunset.",
+      "levels": {
+        "starter": "Some monkeys have big droopy noses! They live by the Brunei River.",
+        "early": "Proboscis monkeys have big droopy noses and round bellies. They live in the trees by the Brunei River!",
+        "growing": "Proboscis monkeys with big droopy noses and round bellies live along the Brunei River. Boat trips from the capital often spot them leaping between trees at sunset!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "A favorite game in Brunei is sepak takraw, which is like volleyball but played with the feet and a ball woven from rattan. Soccer is popular too.",
+      "levels": {
+        "starter": "Sepak takraw is like volleyball. But you use your feet!",
+        "early": "Sepak takraw is a favorite game in Brunei. It is like volleyball, but played with the feet!",
+        "growing": "A favorite game in Brunei is sepak takraw. It is like volleyball, but played with the feet and a ball woven from rattan. Soccer is popular too!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "At weddings in Bandar Seri Begawan, musicians play the gulingtangan, a row of small brass gongs struck with sticks to make bright, ringing tunes.",
+      "levels": {
+        "starter": "At weddings, people play small gongs. They ring and ring!",
+        "early": "At weddings, musicians play a row of small brass gongs. The gongs make bright, ringing tunes!",
+        "growing": "At weddings in Bandar Seri Begawan, musicians play the gulingtangan. It is a row of small brass gongs. Players strike them with sticks to make bright, ringing tunes!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "During Hari Raya, the Sultan opens his palace to the public for three days. Tens of thousands of people line up to shake his hand and eat a free feast, and children receive small green packets of money.",
+      "levels": {
+        "starter": "On Hari Raya, the palace opens up! Kids get green packets of money.",
+        "early": "During Hari Raya, the Sultan opens his palace to all. People line up to shake his hand!",
+        "growing": "During Hari Raya, the Sultan opens his palace for three days. Tens of thousands come to shake his hand and eat a free feast. Children get small green packets of money!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Brunei is ruled by a Sultan, a king who lives in the capital. He is one of the only absolute monarchs left in the world, meaning he makes the country's big decisions himself.",
+      "levels": {
+        "starter": "Brunei's Sultan is a king. He makes the big choices himself!",
+        "early": "A Sultan rules Brunei. He is a king who lives in the capital. He makes the big decisions himself!",
+        "growing": "A Sultan, a king who lives in the capital, rules Brunei. He is one of the only absolute monarchs left in the world. So he makes the country's big decisions himself."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Visitors sometimes call Kampong Ayer the Venice of the East, because like the famous Italian city, people there get around by boat instead of by car.",
+      "levels": {
+        "starter": "Kampong Ayer is like Venice. People get around by boat!",
+        "early": "Visitors sometimes call Kampong Ayer the Venice of the East. People there get around by boat, not car!",
+        "growing": "Visitors sometimes call Kampong Ayer the Venice of the East. Like the famous Italian city, people there travel by boat instead of by car!"
+      }
+    }
   ]
 }

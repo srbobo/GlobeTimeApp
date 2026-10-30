@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "Louisiana sits at the bottom of the mighty Mississippi River, where it empties into the Gulf of Mexico. On a map, the state is shaped a bit like a boot." },
-    { "topic": "geography", "text": "Louisiana is full of swamps and slow, winding streams called bayous. Tall cypress trees grow right out of the water, with Spanish moss hanging from their branches." },
-    { "topic": "population", "text": "More than 4 and a half million people live in Louisiana. The biggest city is New Orleans, and the capital is Baton Rouge." },
-    { "topic": "holidays", "text": "Every year, New Orleans celebrates Mardi Gras with giant parades. People on colorful floats toss beads and toys to the crowds, and everyone wears purple, green, and gold." },
-    { "topic": "culture", "text": "Many people in southern Louisiana are Cajuns. Their families came from French-speaking Canada long ago and brought their music, cooking, and way of talking with them." },
-    { "topic": "language", "text": "Louisiana is the only state where lots of people still speak French. Cajun families have passed down their own kind of French for hundreds of years." },
-    { "topic": "food", "text": "Gumbo is a famous Louisiana dish. It is a thick, spicy stew served over rice, often made with shrimp, chicken, sausage, and a green vegetable called okra." },
-    { "topic": "food", "text": "In New Orleans, people love beignets, which are puffy square doughnuts covered in a snowy pile of powdered sugar." },
-    { "topic": "food", "text": "Louisiana raises more crawfish than any other state. Families gather for crawfish boils, where piles of the little red critters are dumped onto a table to share." },
-    { "topic": "religion", "text": "Lots of families in southern Louisiana are Catholic. Saint Louis Cathedral in New Orleans is one of the oldest cathedrals in America, with three pointy steeples." },
-    { "topic": "landmarks", "text": "The bridge across Lake Pontchartrain near New Orleans is almost 24 miles long. In the middle, you cannot see land in either direction!" },
-    { "topic": "landmarks", "text": "The Louisiana State Capitol in Baton Rouge is 450 feet tall with 34 floors. It is the tallest capitol building of any state." },
-    { "topic": "history", "text": "In 1803, the United States bought Louisiana and a huge amount of land from France. It was called the Louisiana Purchase, and it doubled the size of the country." },
-    { "topic": "animals", "text": "Louisiana has about 2 million alligators living in its swamps and marshes, more than any other state. They can grow longer than a car!" },
-    { "topic": "animals", "text": "The brown pelican is Louisiana's state bird and is even on the state flag. Pelicans scoop up fish with the big stretchy pouch under their beaks." },
-    { "topic": "music", "text": "Jazz music was born in New Orleans more than a hundred years ago. Louis Armstrong, one of the greatest trumpet players ever, grew up there." },
-    { "topic": "music", "text": "In Cajun country, people dance to zydeco music, which is played with accordions, fiddles, and a metal washboard that the player wears like a vest." },
-    { "topic": "sports", "text": "The Superdome in New Orleans is one of the biggest domed stadiums in the world. More than 70,000 fans can fit inside to watch a football game." },
-    { "topic": "science", "text": "The Mississippi River carries mud from far away and drops it when it reaches the sea. Over thousands of years, that mud built much of the land in southern Louisiana." },
-    { "topic": "people", "text": "A pirate named Jean Lafitte once hid out in the swamps south of New Orleans. A national park in those swamps is now named after him." },
-    { "topic": "government", "text": "Louisiana's capital is Baton Rouge, which means red stick in French. It got its name from a red pole that early French explorers saw on the river bank." },
-    { "topic": "government", "text": "Louisiana is the only state that does not have counties. Instead, it is divided into 64 areas called parishes." },
-    { "topic": "holidays", "text": "On Christmas Eve, families along the Mississippi River in Louisiana build tall bonfires on the levees to light the way for Papa Noel, the Cajun Santa Claus." },
-    { "topic": "fun", "text": "Tabasco hot sauce has been made on Avery Island, Louisiana since 1868. Every bottle of Tabasco in the world still comes from that one little island." },
-    { "topic": "fun", "text": "During Mardi Gras season, people eat king cake, a sweet ring-shaped cake with a tiny plastic baby hidden inside. Whoever finds the baby buys the next cake!" }
+    {
+      "topic": "geography",
+      "text": "Louisiana sits at the bottom of the mighty Mississippi River, where it empties into the Gulf of Mexico. On a map, the state is shaped a bit like a boot.",
+      "levels": {
+        "starter": "Louisiana is shaped like a boot! A big river meets the sea there.",
+        "early": "The Mississippi River ends in Louisiana. It flows into the Gulf of Mexico. On a map, Louisiana looks like a boot!",
+        "growing": "Louisiana sits at the bottom of the mighty Mississippi River. There, the river empties into the Gulf of Mexico. On a map, the state looks a bit like a boot!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Louisiana is full of swamps and slow, winding streams called bayous. Tall cypress trees grow right out of the water, with Spanish moss hanging from their branches.",
+      "levels": {
+        "starter": "Louisiana has lots of swamps. Trees grow right out of the water!",
+        "early": "Louisiana is full of swamps and slow streams called bayous. Tall trees grow right out of the water!",
+        "growing": "Louisiana is full of swamps and slow, winding streams called bayous. Tall cypress trees grow right out of the water, draped with Spanish moss."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 4 and a half million people live in Louisiana. The biggest city is New Orleans, and the capital is Baton Rouge.",
+      "levels": {
+        "starter": "Lots of people live in Louisiana. New Orleans is the biggest city!",
+        "early": "More than 4 million people live in Louisiana. The biggest city is New Orleans. The capital is Baton Rouge.",
+        "growing": "More than 4 and a half million people live in Louisiana. New Orleans is its biggest city, and Baton Rouge is its capital."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every year, New Orleans celebrates Mardi Gras with giant parades. People on colorful floats toss beads and toys to the crowds, and everyone wears purple, green, and gold.",
+      "levels": {
+        "starter": "New Orleans has Mardi Gras. People toss beads from big floats!",
+        "early": "New Orleans celebrates Mardi Gras with giant parades. People on floats toss beads and toys. Everyone wears purple, green, and gold!",
+        "growing": "Every year, New Orleans celebrates Mardi Gras with giant parades. People on colorful floats toss beads and toys to the crowds. Everyone wears purple, green, and gold!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Many people in southern Louisiana are Cajuns. Their families came from French-speaking Canada long ago and brought their music, cooking, and way of talking with them.",
+      "levels": {
+        "starter": "Many Cajuns live in Louisiana. Their families came from Canada long ago.",
+        "early": "Many people in southern Louisiana are Cajuns. Long ago, their families came from Canada. They brought their music and cooking!",
+        "growing": "Many people in southern Louisiana are Cajuns. Long ago, their families came from French-speaking Canada. They brought their music, cooking, and way of talking with them."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Louisiana is the only state where lots of people still speak French. Cajun families have passed down their own kind of French for hundreds of years.",
+      "levels": {
+        "starter": "Many people in Louisiana still speak French! Cajun families speak their own French.",
+        "early": "Lots of people in Louisiana still speak French. It is the only state like that! Cajuns have their own kind of French.",
+        "growing": "Louisiana is the only state where many people still speak French. For hundreds of years, Cajun families have passed down their own kind of French."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Gumbo is a famous Louisiana dish. It is a thick, spicy stew served over rice, often made with shrimp, chicken, sausage, and a green vegetable called okra.",
+      "levels": {
+        "starter": "Gumbo is a spicy Louisiana stew. It goes on rice!",
+        "early": "Gumbo is a famous Louisiana dish. It is a thick, spicy stew served over rice. It often has shrimp and okra!",
+        "growing": "Gumbo is a famous Louisiana dish. It is a thick, spicy stew served over rice. It is often made with shrimp, chicken, sausage, and okra."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "In New Orleans, people love beignets, which are puffy square doughnuts covered in a snowy pile of powdered sugar.",
+      "levels": {
+        "starter": "New Orleans loves beignets. They are puffy and sugary!",
+        "early": "People in New Orleans love beignets. They are puffy, square doughnuts. They are covered in powdered sugar!",
+        "growing": "In New Orleans, people love beignets. These puffy square doughnuts are covered in a snowy pile of powdered sugar!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Louisiana raises more crawfish than any other state. Families gather for crawfish boils, where piles of the little red critters are dumped onto a table to share.",
+      "levels": {
+        "starter": "Louisiana raises the most crawfish! Families eat them in big piles.",
+        "early": "Louisiana raises more crawfish than any other state. Families gather for crawfish boils. Piles of crawfish get dumped on a table!",
+        "growing": "Louisiana raises more crawfish than any other state. At crawfish boils, piles of the little red critters get dumped onto a table."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Lots of families in southern Louisiana are Catholic. Saint Louis Cathedral in New Orleans is one of the oldest cathedrals in America, with three pointy steeples.",
+      "levels": {
+        "starter": "Saint Louis Cathedral is very old. It has three pointy steeples!",
+        "early": "Lots of families in southern Louisiana are Catholic. Saint Louis Cathedral in New Orleans is very old. It has three pointy steeples!",
+        "growing": "Lots of families in southern Louisiana are Catholic. Saint Louis Cathedral in New Orleans is one of the oldest cathedrals in America. It has three pointy steeples."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The bridge across Lake Pontchartrain near New Orleans is almost 24 miles long. In the middle, you cannot see land in either direction!",
+      "levels": {
+        "starter": "Lake Pontchartrain has a very long bridge. From the middle, you see no land!",
+        "early": "The bridge across Lake Pontchartrain is almost 24 miles long. In the middle, you cannot see land either way!",
+        "growing": "The bridge across Lake Pontchartrain near New Orleans is almost 24 miles long. In the middle, you cannot see land in any direction!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Louisiana State Capitol in Baton Rouge is 450 feet tall with 34 floors. It is the tallest capitol building of any state.",
+      "levels": {
+        "starter": "Louisiana has the tallest state capitol. It is in Baton Rouge!",
+        "early": "The Louisiana State Capitol in Baton Rouge has 34 floors. It is the tallest state capitol in America!",
+        "growing": "The Louisiana State Capitol in Baton Rouge is 450 feet tall, with 34 floors. No other state has a taller capitol building!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1803, the United States bought Louisiana and a huge amount of land from France. It was called the Louisiana Purchase, and it doubled the size of the country.",
+      "levels": {
+        "starter": "The United States bought land from France. The country got twice as big!",
+        "early": "Long ago, the United States bought Louisiana from France. It was called the Louisiana Purchase. The country doubled in size!",
+        "growing": "In 1803, the United States bought Louisiana and a huge amount of land from France. This Louisiana Purchase doubled the size of the country!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Louisiana has about 2 million alligators living in its swamps and marshes, more than any other state. They can grow longer than a car!",
+      "levels": {
+        "starter": "Lots of alligators live in Louisiana. Some are longer than a car!",
+        "early": "About 2 million alligators live in Louisiana. That is more than any other state! They can grow longer than a car.",
+        "growing": "About 2 million alligators live in Louisiana's swamps and marshes. That is more than any other state! They can grow longer than a car."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The brown pelican is Louisiana's state bird and is even on the state flag. Pelicans scoop up fish with the big stretchy pouch under their beaks.",
+      "levels": {
+        "starter": "The pelican is on the Louisiana flag. It scoops fish in its pouch!",
+        "early": "The brown pelican is Louisiana's state bird. It is even on the flag! Pelicans scoop up fish with their big pouches.",
+        "growing": "The brown pelican is Louisiana's state bird, and it is even on the state flag. Pelicans scoop up fish with the stretchy pouch under their beaks."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Jazz music was born in New Orleans more than a hundred years ago. Louis Armstrong, one of the greatest trumpet players ever, grew up there.",
+      "levels": {
+        "starter": "Jazz music began in New Orleans! Louis Armstrong grew up there.",
+        "early": "Jazz music was born in New Orleans long ago. Louis Armstrong grew up there. He was a great trumpet player!",
+        "growing": "More than a hundred years ago, jazz music was born in New Orleans. Louis Armstrong grew up there. He was one of the greatest trumpet players ever!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "In Cajun country, people dance to zydeco music, which is played with accordions, fiddles, and a metal washboard that the player wears like a vest.",
+      "levels": {
+        "starter": "Zydeco music has a washboard. The player wears it like a vest!",
+        "early": "In Cajun country, people dance to zydeco music. It uses fiddles and a metal washboard. The player wears it like a vest!",
+        "growing": "In Cajun country, people dance to zydeco music. It is played with accordions, fiddles, and a metal washboard. The player wears the washboard like a vest!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The Superdome in New Orleans is one of the biggest domed stadiums in the world. More than 70,000 fans can fit inside to watch a football game.",
+      "levels": {
+        "starter": "The Superdome is very, very big. Lots of fans fit inside!",
+        "early": "The Superdome in New Orleans is a giant domed stadium. More than 70,000 fans can fit inside!",
+        "growing": "The Superdome in New Orleans is one of the biggest domed stadiums in the world. More than 70,000 fans can fit inside to watch football!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Mississippi River carries mud from far away and drops it when it reaches the sea. Over thousands of years, that mud built much of the land in southern Louisiana.",
+      "levels": {
+        "starter": "The Mississippi River carries lots of mud. That mud built land in Louisiana!",
+        "early": "The Mississippi River drops mud where it meets the sea. That mud built much of southern Louisiana! It took thousands of years.",
+        "growing": "The Mississippi River carries mud from far away. It drops the mud when it reaches the sea. Over thousands of years, that mud built much of southern Louisiana!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "A pirate named Jean Lafitte once hid out in the swamps south of New Orleans. A national park in those swamps is now named after him.",
+      "levels": {
+        "starter": "Jean Lafitte was a pirate. He hid in the swamps!",
+        "early": "Jean Lafitte was a pirate. He hid in the swamps south of New Orleans. A national park there is named after him!",
+        "growing": "Long ago, a pirate named Jean Lafitte hid in the swamps south of New Orleans. Now a national park there is named after him!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Louisiana's capital is Baton Rouge, which means red stick in French. It got its name from a red pole that early French explorers saw on the river bank.",
+      "levels": {
+        "starter": "Baton Rouge means red stick in French! It is Louisiana's capital.",
+        "early": "Baton Rouge is the capital of Louisiana. Its name means red stick in French. Explorers saw a red pole by the river!",
+        "growing": "Louisiana's capital is Baton Rouge, which means red stick in French. It was named for a red pole that early French explorers saw by the river."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Louisiana is the only state that does not have counties. Instead, it is divided into 64 areas called parishes.",
+      "levels": {
+        "starter": "Louisiana is split into parts called parishes. It is the only state like this!",
+        "early": "Louisiana is the only state with no counties. Instead, it has 64 areas called parishes!",
+        "growing": "Louisiana is the only state that does not have counties. Instead, it is split into 64 areas called parishes."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Christmas Eve, families along the Mississippi River in Louisiana build tall bonfires on the levees to light the way for Papa Noel, the Cajun Santa Claus.",
+      "levels": {
+        "starter": "On Christmas Eve, families build big fires. They light the way for Papa Noel!",
+        "early": "On Christmas Eve, families build tall bonfires by the river. They light the way for Papa Noel, the Cajun Santa!",
+        "growing": "On Christmas Eve, families along the Mississippi River build tall bonfires on the levees. The fires light the way for Papa Noel, the Cajun Santa Claus!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Tabasco hot sauce has been made on Avery Island, Louisiana since 1868. Every bottle of Tabasco in the world still comes from that one little island.",
+      "levels": {
+        "starter": "Tabasco is made on Avery Island. Every bottle comes from there!",
+        "early": "Tabasco hot sauce is made on Avery Island, Louisiana. Every bottle in the world comes from that little island!",
+        "growing": "Tabasco hot sauce has been made on Avery Island, Louisiana since 1868. Every bottle of Tabasco in the world comes from that one little island!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "During Mardi Gras season, people eat king cake, a sweet ring-shaped cake with a tiny plastic baby hidden inside. Whoever finds the baby buys the next cake!",
+      "levels": {
+        "starter": "King cake hides a tiny toy baby! Find it? You buy the next cake!",
+        "early": "During Mardi Gras, people eat king cake. A tiny plastic baby is hidden inside. Whoever finds the baby buys the next cake!",
+        "growing": "During Mardi Gras season, people eat king cake, a sweet cake shaped like a ring. A tiny plastic baby is hidden inside. Whoever finds it buys the next cake!"
+      }
+    }
   ]
 }

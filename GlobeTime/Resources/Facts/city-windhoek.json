@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-nam",
   "facts": [
-    { "topic": "government", "text": "Windhoek is the capital of Namibia, and its parliament meets in a building called the Tintenpalast, which means Ink Palace, a joke about how much ink government workers used." },
-    { "topic": "geography", "text": "Windhoek sits almost exactly in the middle of Namibia, high up in a bowl of hills about 5,600 feet above sea level." },
-    { "topic": "geography", "text": "Windhoek lies between two deserts: the Namib Desert toward the Atlantic coast to the west and the Kalahari Desert to the east." },
-    { "topic": "geography", "text": "Because Windhoek is in the Southern Hemisphere, winter comes in June and July, and on winter nights the air can get cold enough for frost." },
-    { "topic": "landmarks", "text": "Christ Church is Windhoek's most famous building, a church with a tall pointed tower built from local sandstone more than 100 years ago." },
-    { "topic": "landmarks", "text": "The Alte Feste, a white fort built in 1890, is the oldest building in Windhoek, and it stands on a hill looking over the city center." },
-    { "topic": "landmarks", "text": "Windhoek has three small castles on a hill, built over 100 years ago by a German architect, and one of them is now a hotel where you can sleep like royalty." },
-    { "topic": "landmarks", "text": "In the middle of Windhoek is Zoo Park, where a stone column topped with an elephant marks the spot where ancient elephant bones were dug up." },
-    { "topic": "culture", "text": "Herero women in Windhoek wear beautiful long dresses with puffy sleeves and a wide hat shaped like cow horns, to honor the cattle their families have raised for ages." },
-    { "topic": "culture", "text": "Windhoek has German bakeries selling pretzels and apple strudel, and even a yearly carnival with costumes and parades, because German settlers came here long ago." },
-    { "topic": "food", "text": "Kapana is Windhoek's favorite street food: thin strips of beef grilled over open fires at the market and eaten hot with spicy salsa and salt." },
-    { "topic": "food", "text": "Many families in Windhoek eat a thick porridge made from a grain called mahangu, scooping it up with their fingers along with meat or vegetables." },
-    { "topic": "food", "text": "Biltong, strips of dried spiced meat a bit like beef jerky, is a popular snack in Windhoek, and it is sometimes made from wild animals like kudu or oryx." },
-    { "topic": "language", "text": "English is the official language in Windhoek, but people also speak Afrikaans, German, Oshiwambo, and Nama, a language full of clicking sounds made with the tongue." },
-    { "topic": "language", "text": "The name Windhoek may come from words meaning windy corner. The Herero people call the city Otjomuise, the place of steam, because of hot springs that once bubbled here." },
-    { "topic": "population", "text": "About 450,000 people live in Windhoek, which is about one out of every six people in Namibia, one of the emptiest countries on Earth." },
-    { "topic": "religion", "text": "Most people in Windhoek are Christian, and many belong to Lutheran churches, including Christ Church, whose bells ring out over the city on Sunday mornings." },
-    { "topic": "history", "text": "Windhoek was founded as a small fort in 1890, and when Namibia became an independent country in 1990, the celebrations were held in the city's stadium." },
-    { "topic": "animals", "text": "Just west of Windhoek is Daan Viljoen Game Reserve, where you can hike on foot among giraffes, zebras, and antelopes because no lions or other big hunters live there." },
-    { "topic": "animals", "text": "The oryx, a tall antelope with long straight horns and a black and white face, is Namibia's national animal, and you can spot them in the hills around Windhoek." },
-    { "topic": "sports", "text": "Frankie Fredericks, one of the fastest sprinters ever, grew up in Windhoek and won four Olympic silver medals racing for Namibia." },
-    { "topic": "science", "text": "Windhoek was the first city in the world to clean its used water so well that it could be turned back into drinking water, and it has done this since 1968." },
-    { "topic": "science", "text": "Thirty-three meteorites that fell from space long ago are displayed on a fountain in Windhoek's Post Street Mall, and you can walk right up and touch them." },
-    { "topic": "holidays", "text": "On March 21, Namibia's Independence Day, people in Windhoek celebrate with parades, singing, and dancing in the national colors of blue, red, green, and gold." },
-    { "topic": "fun", "text": "Every October, the streets of Windhoek turn purple when thousands of jacaranda trees bloom at once, carpeting the sidewalks with purple petals." }
+    {
+      "topic": "government",
+      "text": "Windhoek is the capital of Namibia, and its parliament meets in a building called the Tintenpalast, which means Ink Palace, a joke about how much ink government workers used.",
+      "levels": {
+        "starter": "Windhoek is the capital of Namibia! Its lawmakers meet in the Ink Palace.",
+        "early": "Windhoek is the capital of Namibia. Its parliament meets in the Tintenpalast, or Ink Palace!",
+        "growing": "Windhoek is the capital of Namibia. Its parliament meets in the Tintenpalast, which means Ink Palace. The name jokes about how much ink government workers used!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Windhoek sits almost exactly in the middle of Namibia, high up in a bowl of hills about 5,600 feet above sea level.",
+      "levels": {
+        "starter": "Windhoek is in the middle of Namibia! It is high up in the hills.",
+        "early": "Windhoek sits almost right in the middle of Namibia. It is high up in a bowl of hills!",
+        "growing": "Windhoek sits almost exactly in the middle of Namibia. It is high up in a bowl of hills, about 5,600 feet above sea level!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Windhoek lies between two deserts: the Namib Desert toward the Atlantic coast to the west and the Kalahari Desert to the east.",
+      "levels": {
+        "starter": "Windhoek is between two deserts! They are the Namib and Kalahari.",
+        "early": "Windhoek lies between two deserts. The Namib Desert is to the west. The Kalahari Desert is to the east!",
+        "growing": "Windhoek lies between two deserts. To the west, the Namib Desert reaches toward the Atlantic coast. To the east lies the Kalahari Desert!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Because Windhoek is in the Southern Hemisphere, winter comes in June and July, and on winter nights the air can get cold enough for frost.",
+      "levels": {
+        "starter": "In Windhoek, winter comes in June! Nights can get frosty.",
+        "early": "In Windhoek, winter comes in June and July! Winter nights can be cold enough for frost.",
+        "growing": "Since Windhoek is in the Southern Hemisphere, its winter comes in June and July. On winter nights, it can get cold enough for frost!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Christ Church is Windhoek's most famous building, a church with a tall pointed tower built from local sandstone more than 100 years ago.",
+      "levels": {
+        "starter": "Christ Church is Windhoek's most famous building! It has a tall, pointy tower.",
+        "early": "Christ Church is Windhoek's most famous building. It is built of sandstone, with a tall pointed tower!",
+        "growing": "Windhoek's most famous building is Christ Church. It has a tall pointed tower. The church was built from local sandstone more than 100 years ago!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Alte Feste, a white fort built in 1890, is the oldest building in Windhoek, and it stands on a hill looking over the city center.",
+      "levels": {
+        "starter": "The Alte Feste is a white fort. It is the oldest building in Windhoek!",
+        "early": "The Alte Feste is a white fort built in 1890. It is the oldest building in Windhoek!",
+        "growing": "The Alte Feste, a white fort built in 1890, is Windhoek's oldest building. It stands on a hill looking over the city center!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Windhoek has three small castles on a hill, built over 100 years ago by a German architect, and one of them is now a hotel where you can sleep like royalty.",
+      "levels": {
+        "starter": "Windhoek has three little castles! You can sleep in one.",
+        "early": "Windhoek has three small castles on a hill. One of them is now a hotel!",
+        "growing": "Windhoek has three small castles on a hill. A German architect built them over 100 years ago. One is now a hotel where you can sleep like royalty!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the middle of Windhoek is Zoo Park, where a stone column topped with an elephant marks the spot where ancient elephant bones were dug up.",
+      "levels": {
+        "starter": "Very old bones were found in Windhoek! A stone elephant marks the spot.",
+        "early": "In Windhoek's Zoo Park, ancient elephant bones were dug up. A column topped with an elephant marks the spot!",
+        "growing": "In the middle of Windhoek is Zoo Park. A stone column topped with an elephant marks the spot. Ancient elephant bones were dug up there!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Herero women in Windhoek wear beautiful long dresses with puffy sleeves and a wide hat shaped like cow horns, to honor the cattle their families have raised for ages.",
+      "levels": {
+        "starter": "Herero women wear long dresses! Their hats look like cow horns.",
+        "early": "Herero women in Windhoek wear long, puffy-sleeved dresses. Their wide hats are shaped like cow horns!",
+        "growing": "Herero women in Windhoek wear beautiful long dresses with puffy sleeves. Their wide hats are shaped like cow horns. The hats honor the cattle their families have raised for ages!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Windhoek has German bakeries selling pretzels and apple strudel, and even a yearly carnival with costumes and parades, because German settlers came here long ago.",
+      "levels": {
+        "starter": "You can buy German pretzels in Windhoek! It has parades too.",
+        "early": "Windhoek has German bakeries with pretzels and apple strudel. German settlers came here long ago!",
+        "growing": "Windhoek has German bakeries selling pretzels and apple strudel. It even has a yearly carnival with costumes and parades. That is because German settlers came here long ago."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Kapana is Windhoek's favorite street food: thin strips of beef grilled over open fires at the market and eaten hot with spicy salsa and salt.",
+      "levels": {
+        "starter": "Windhoek loves kapana! It is beef grilled on a fire.",
+        "early": "Kapana is Windhoek's favorite street food. Thin strips of beef are grilled over open fires!",
+        "growing": "Kapana is Windhoek's favorite street food. Thin strips of beef are grilled over open fires at the market. People eat them hot with spicy salsa and salt!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Many families in Windhoek eat a thick porridge made from a grain called mahangu, scooping it up with their fingers along with meat or vegetables.",
+      "levels": {
+        "starter": "Many people in Windhoek eat mahangu porridge! They scoop it up with their fingers!",
+        "early": "Many families in Windhoek eat thick mahangu porridge. They scoop it up with their fingers!",
+        "growing": "Many families in Windhoek eat a thick porridge made from a grain called mahangu. They scoop it up with their fingers, along with meat or vegetables!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Biltong, strips of dried spiced meat a bit like beef jerky, is a popular snack in Windhoek, and it is sometimes made from wild animals like kudu or oryx.",
+      "levels": {
+        "starter": "Biltong is dried meat! People in Windhoek love it.",
+        "early": "Biltong is dried, spiced meat, a bit like beef jerky. It is a popular snack in Windhoek!",
+        "growing": "Biltong is a popular snack in Windhoek. It is made of dried spiced meat strips, a bit like beef jerky. Sometimes it comes from wild animals like kudu or oryx!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is the official language in Windhoek, but people also speak Afrikaans, German, Oshiwambo, and Nama, a language full of clicking sounds made with the tongue.",
+      "levels": {
+        "starter": "People in Windhoek speak many languages! One has click sounds.",
+        "early": "English is the official language in Windhoek. People also speak Nama, which has clicking sounds!",
+        "growing": "English is the official language in Windhoek. People also speak Afrikaans, German, Oshiwambo, and Nama. Nama is full of clicking sounds made with the tongue!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Windhoek may come from words meaning windy corner. The Herero people call the city Otjomuise, the place of steam, because of hot springs that once bubbled here.",
+      "levels": {
+        "starter": "Windhoek may mean windy corner! Its other name means place of steam.",
+        "early": "The name Windhoek may mean windy corner. The Herero call it Otjomuise, the place of steam! Hot springs once bubbled there.",
+        "growing": "The name Windhoek may come from words meaning windy corner. The Herero people call the city Otjomuise, the place of steam. That is because hot springs once bubbled here!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 450,000 people live in Windhoek, which is about one out of every six people in Namibia, one of the emptiest countries on Earth.",
+      "levels": {
+        "starter": "Many in Namibia live in Windhoek! Namibia is a very empty land.",
+        "early": "About 450,000 people live in Windhoek. That is about one in six people in Namibia!",
+        "growing": "About 450,000 people live in Windhoek. That is about one out of every six people in Namibia. Namibia is one of the emptiest countries on Earth!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Windhoek are Christian, and many belong to Lutheran churches, including Christ Church, whose bells ring out over the city on Sunday mornings.",
+      "levels": {
+        "starter": "Most people in Windhoek are Christian. Church bells ring on Sundays!",
+        "early": "Most people in Windhoek are Christian. Many go to Lutheran churches. Church bells ring on Sunday mornings!",
+        "growing": "Most people in Windhoek are Christian, and many belong to Lutheran churches. On Sunday mornings, the bells of Christ Church ring out over the city!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Windhoek was founded as a small fort in 1890, and when Namibia became an independent country in 1990, the celebrations were held in the city's stadium.",
+      "levels": {
+        "starter": "Windhoek began as a small fort! Namibia became its own country later.",
+        "early": "Windhoek began as a small fort in 1890. In 1990, Namibia became independent! The party was in Windhoek's stadium.",
+        "growing": "Windhoek was founded as a small fort in 1890. In 1990, Namibia became an independent country. The city's stadium held the celebration!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Just west of Windhoek is Daan Viljoen Game Reserve, where you can hike on foot among giraffes, zebras, and antelopes because no lions or other big hunters live there.",
+      "levels": {
+        "starter": "Near Windhoek, you can walk by giraffes! No lions live there.",
+        "early": "Daan Viljoen Game Reserve is just west of Windhoek. You can hike there among giraffes and zebras! No lions live there.",
+        "growing": "Just west of Windhoek is Daan Viljoen Game Reserve. You can hike on foot among giraffes, zebras, and antelopes. That is because no lions or other big hunters live there!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The oryx, a tall antelope with long straight horns and a black and white face, is Namibia's national animal, and you can spot them in the hills around Windhoek.",
+      "levels": {
+        "starter": "The oryx is Namibia's national animal! You can see them near Windhoek.",
+        "early": "The oryx is Namibia's national animal. It has long straight horns! You can spot them in the hills around Windhoek.",
+        "growing": "The oryx is Namibia's national animal. It is a tall antelope with long straight horns and a black and white face. You can spot oryx in the hills around Windhoek!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Frankie Fredericks, one of the fastest sprinters ever, grew up in Windhoek and won four Olympic silver medals racing for Namibia.",
+      "levels": {
+        "starter": "Frankie Fredericks grew up in Windhoek! He was a very fast runner.",
+        "early": "Frankie Fredericks grew up in Windhoek. He won four Olympic silver medals for Namibia!",
+        "growing": "Frankie Fredericks grew up in Windhoek. He became one of the fastest sprinters ever. Racing for Namibia, he won four Olympic silver medals!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Windhoek was the first city in the world to clean its used water so well that it could be turned back into drinking water, and it has done this since 1968.",
+      "levels": {
+        "starter": "Windhoek turns used water into drinking water! It did this first in the world!",
+        "early": "Windhoek cleans used water until it is safe to drink! It was the world's first city to do this.",
+        "growing": "Windhoek was the world's first city to clean used water well enough to drink again. It has done this since 1968!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Thirty-three meteorites that fell from space long ago are displayed on a fountain in Windhoek's Post Street Mall, and you can walk right up and touch them.",
+      "levels": {
+        "starter": "Windhoek has rocks from space! You can touch them.",
+        "early": "Thirty-three meteorites from space sit on a fountain in Windhoek. You can walk up and touch them!",
+        "growing": "Thirty-three meteorites fell from space long ago. Now they are displayed on a fountain in Windhoek's Post Street Mall. You can walk right up and touch them!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On March 21, Namibia's Independence Day, people in Windhoek celebrate with parades, singing, and dancing in the national colors of blue, red, green, and gold.",
+      "levels": {
+        "starter": "On March 21, Windhoek has parades! People sing and dance.",
+        "early": "March 21 is Namibia's Independence Day. People in Windhoek celebrate with parades, singing, and dancing!",
+        "growing": "On March 21, Namibia's Independence Day, people in Windhoek celebrate with parades, singing, and dancing. They wear the national colors of blue, red, green, and gold!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Every October, the streets of Windhoek turn purple when thousands of jacaranda trees bloom at once, carpeting the sidewalks with purple petals.",
+      "levels": {
+        "starter": "Windhoek turns purple in October! The trees bloom all at once.",
+        "early": "Every October, thousands of jacaranda trees bloom in Windhoek. The streets turn purple!",
+        "growing": "Every October, the streets of Windhoek turn purple. Thousands of jacaranda trees bloom at once, carpeting the sidewalks with purple petals!"
+      }
+    }
   ]
 }

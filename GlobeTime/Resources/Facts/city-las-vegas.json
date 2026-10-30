@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-nv",
   "facts": [
-    { "topic": "geography", "text": "Las Vegas sits in the Mojave Desert, in a wide valley ringed by mountains. Summer days often climb past 100 degrees, and the city gets only about 4 inches of rain a year." },
-    { "topic": "language", "text": "The name Las Vegas means The Meadows in Spanish. Long ago, natural springs made this spot a patch of green grass where thirsty travelers could rest in the desert." },
-    { "topic": "population", "text": "About 650,000 people live in the city of Las Vegas, and more than 2 million live in the valley around it. It is the biggest city in Nevada." },
-    { "topic": "fun", "text": "Tens of millions of visitors come to Las Vegas every year, far more than the number of people who live there. Many come just to see the dazzling lights at night." },
-    { "topic": "landmarks", "text": "The Las Vegas Strip is a street about 4 miles long lined with enormous hotels. One has a half-size Eiffel Tower, one is a glass pyramid, and one has canals with gondola boats." },
-    { "topic": "landmarks", "text": "The Bellagio fountains shoot water more than 400 feet into the air in shows set to music. Hundreds of jets dance together while lights make the water glow." },
-    { "topic": "landmarks", "text": "Hoover Dam, about 30 miles from Las Vegas, is a wall of concrete about 726 feet tall that holds back the Colorado River. It was built in the 1930s and created Lake Mead." },
-    { "topic": "landmarks", "text": "The famous Welcome to Fabulous Las Vegas sign has greeted visitors at the south end of the Strip since 1959. Families line up to take pictures in front of it." },
-    { "topic": "landmarks", "text": "The tower at the north end of the Strip is about 1,149 feet tall, the tallest observation tower in the United States, with thrill rides near the very top!" },
-    { "topic": "science", "text": "A pyramid-shaped hotel in Las Vegas shines a beam of light straight up into the sky every night. It is one of the brightest lights on Earth, and pilots can see it from far away." },
-    { "topic": "science", "text": "Las Vegas is famous for saving water in the desert. Almost all the water used indoors is cleaned and sent back to Lake Mead so it can be used again." },
-    { "topic": "culture", "text": "Las Vegas is called the Entertainment Capital of the World. Every night, magicians, acrobats, singers, and dancers put on shows in theaters along the Strip." },
-    { "topic": "music", "text": "Elvis Presley performed hundreds of sold-out shows in Las Vegas in the 1970s. Ever since, famous singers have come to do long runs of concerts in the city." },
-    { "topic": "food", "text": "Las Vegas is known for giant all-you-can-eat buffets, where you can pile your plate with pizza, sushi, tacos, and dessert all in one meal. Shrimp cocktail is a classic Vegas treat." },
-    { "topic": "religion", "text": "People from all over the world have moved to Las Vegas, so the city has hundreds of churches of many kinds, plus synagogues, mosques, and Buddhist and Hindu temples." },
-    { "topic": "animals", "text": "Real pink flamingos live in a garden habitat right on the Strip. Out in the desert, you might spot roadrunners, coyotes, and slow desert tortoises, Nevada's state reptile." },
-    { "topic": "geography", "text": "Red Rock Canyon, just 15 miles west of the city, has towering cliffs of red and cream-colored sandstone where families hike, climb, and watch for bighorn sheep." },
-    { "topic": "geography", "text": "Mount Charleston rises to nearly 12,000 feet less than an hour from Las Vegas. In winter, you can ski in the snow in the morning and swim in a warm pool in the afternoon." },
-    { "topic": "sports", "text": "Las Vegas has a professional hockey team, the Golden Knights, and a pro football team, the Raiders, whose stadium near the Strip looks like a shiny black spaceship." },
-    { "topic": "history", "text": "The first settlers in Las Vegas were Mormon pioneers who built a small fort in 1855. Part of that fort still stands, and it is the oldest building in Nevada." },
-    { "topic": "history", "text": "Las Vegas became a town in 1905, when the railroad arrived and sold plots of land. When Hoover Dam was built nearby in the 1930s, thousands of workers came to live here." },
-    { "topic": "government", "text": "Las Vegas is the biggest city in Nevada, but it is not the capital. Carson City, a much smaller city far to the north, is where Nevada's leaders meet." },
-    { "topic": "fun", "text": "Did you know that most of the famous Strip is actually outside the city limits of Las Vegas? Many of the giant hotels are technically in a town called Paradise." },
-    { "topic": "holidays", "text": "On New Year's Eve, fireworks blast off from the rooftops of the big Strip hotels all at once, and hundreds of thousands of people fill the street to watch." },
-    { "topic": "landmarks", "text": "At the Neon Museum, old glowing signs from hotels of long ago are saved and displayed in a big outdoor yard called the Neon Boneyard." }
+    {
+      "topic": "geography",
+      "text": "Las Vegas sits in the Mojave Desert, in a wide valley ringed by mountains. Summer days often climb past 100 degrees, and the city gets only about 4 inches of rain a year.",
+      "levels": {
+        "starter": "Las Vegas is in a desert. It is very hot!",
+        "early": "Las Vegas sits in the Mojave Desert. Summer days often get hotter than 100 degrees!",
+        "growing": "Las Vegas sits in the Mojave Desert, in a valley ringed by mountains. Summer days often climb past 100 degrees. It gets only about 4 inches of rain a year."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Las Vegas means The Meadows in Spanish. Long ago, natural springs made this spot a patch of green grass where thirsty travelers could rest in the desert.",
+      "levels": {
+        "starter": "Las Vegas means The Meadows. Grass grew here long ago!",
+        "early": "Las Vegas means The Meadows in Spanish. Long ago, springs made green grass grow here!",
+        "growing": "The name Las Vegas means The Meadows in Spanish. Long ago, natural springs made a patch of green grass here. Thirsty travelers could rest in the desert."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 650,000 people live in the city of Las Vegas, and more than 2 million live in the valley around it. It is the biggest city in Nevada.",
+      "levels": {
+        "starter": "Las Vegas is Nevada's biggest city! Lots of people live there.",
+        "early": "About 650,000 people live in Las Vegas. It is the biggest city in Nevada!",
+        "growing": "About 650,000 people live in the city of Las Vegas. More than 2 million live in the valley around it. It is the biggest city in Nevada."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Tens of millions of visitors come to Las Vegas every year, far more than the number of people who live there. Many come just to see the dazzling lights at night.",
+      "levels": {
+        "starter": "So many people visit Las Vegas! They come to see the lights.",
+        "early": "Tens of millions of people visit Las Vegas each year. Many come to see the bright lights!",
+        "growing": "Tens of millions of visitors come to Las Vegas every year. That is far more than the people who live there! Many come to see the dazzling lights."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Las Vegas Strip is a street about 4 miles long lined with enormous hotels. One has a half-size Eiffel Tower, one is a glass pyramid, and one has canals with gondola boats.",
+      "levels": {
+        "starter": "One hotel is a glass pyramid! Another has boats on canals.",
+        "early": "The Las Vegas Strip has giant hotels. One has a half-size Eiffel Tower! One is a glass pyramid.",
+        "growing": "The Las Vegas Strip is about 4 miles long and lined with huge hotels. One has a half-size Eiffel Tower, and one is a glass pyramid. Another has canals with gondola boats!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Bellagio fountains shoot water more than 400 feet into the air in shows set to music. Hundreds of jets dance together while lights make the water glow.",
+      "levels": {
+        "starter": "The water shoots up so high! It dances to music.",
+        "early": "The Bellagio fountains shoot water over 400 feet high! They dance to music.",
+        "growing": "The Bellagio fountains shoot water more than 400 feet into the air! Hundreds of jets dance to music while lights make the water glow."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Hoover Dam, about 30 miles from Las Vegas, is a wall of concrete about 726 feet tall that holds back the Colorado River. It was built in the 1930s and created Lake Mead.",
+      "levels": {
+        "starter": "Hoover Dam is a huge wall. It made a big lake!",
+        "early": "Hoover Dam is about 30 miles from Las Vegas. It is a huge wall that made Lake Mead!",
+        "growing": "Hoover Dam is about 30 miles from Las Vegas. It is a concrete wall about 726 feet tall. It holds back the Colorado River and made Lake Mead."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The famous Welcome to Fabulous Las Vegas sign has greeted visitors at the south end of the Strip since 1959. Families line up to take pictures in front of it.",
+      "levels": {
+        "starter": "A famous sign says Welcome! Families take pictures there.",
+        "early": "The Welcome to Fabulous Las Vegas sign is very famous. Families line up for pictures!",
+        "growing": "The famous Welcome to Fabulous Las Vegas sign has greeted visitors since 1959. Families line up to take pictures in front of it."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The tower at the north end of the Strip is about 1,149 feet tall, the tallest observation tower in the United States, with thrill rides near the very top!",
+      "levels": {
+        "starter": "A tall tower has rides on top!",
+        "early": "A tower on the Strip is over 1,000 feet tall. It has thrill rides near the top!",
+        "growing": "The tower at the north end of the Strip is about 1,149 feet tall. It is the tallest observation tower in the country, with thrill rides near the top!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A pyramid-shaped hotel in Las Vegas shines a beam of light straight up into the sky every night. It is one of the brightest lights on Earth, and pilots can see it from far away.",
+      "levels": {
+        "starter": "A hotel shines a big light up! Pilots can see it.",
+        "early": "A pyramid hotel shines a beam of light up high. It is one of the brightest lights on Earth!",
+        "growing": "A pyramid-shaped hotel in Las Vegas shines a beam of light straight up every night. It is one of the brightest lights on Earth. Pilots can see it from far away."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Las Vegas is famous for saving water in the desert. Almost all the water used indoors is cleaned and sent back to Lake Mead so it can be used again.",
+      "levels": {
+        "starter": "Las Vegas saves water. It cleans it and uses it again!",
+        "early": "Las Vegas is famous for saving water. Water used inside is cleaned and used again!",
+        "growing": "Las Vegas is famous for saving water in the desert. Almost all the water used indoors is cleaned. Then it goes back to Lake Mead to be used again."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Las Vegas is called the Entertainment Capital of the World. Every night, magicians, acrobats, singers, and dancers put on shows in theaters along the Strip.",
+      "levels": {
+        "starter": "Every night, there are shows. Magicians do tricks!",
+        "early": "Las Vegas is the Entertainment Capital of the World. Every night, magicians and dancers put on shows!",
+        "growing": "Las Vegas is called the Entertainment Capital of the World. Every night, magicians, acrobats, singers, and dancers put on shows along the Strip."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Elvis Presley performed hundreds of sold-out shows in Las Vegas in the 1970s. Ever since, famous singers have come to do long runs of concerts in the city.",
+      "levels": {
+        "starter": "Elvis sang here lots of times! Many singers still come.",
+        "early": "Elvis Presley sang hundreds of shows in Las Vegas. Many famous singers have come since!",
+        "growing": "Elvis Presley performed hundreds of sold-out shows in Las Vegas in the 1970s. Ever since, famous singers have come for long runs of concerts."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Las Vegas is known for giant all-you-can-eat buffets, where you can pile your plate with pizza, sushi, tacos, and dessert all in one meal. Shrimp cocktail is a classic Vegas treat.",
+      "levels": {
+        "starter": "Las Vegas has huge buffets. You can eat pizza and tacos!",
+        "early": "Las Vegas has giant buffets. Pile your plate with pizza, sushi, tacos, and dessert!",
+        "growing": "Las Vegas is known for giant all-you-can-eat buffets. You can pile your plate with pizza, sushi, tacos, and dessert in one meal. Shrimp cocktail is a classic treat."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "People from all over the world have moved to Las Vegas, so the city has hundreds of churches of many kinds, plus synagogues, mosques, and Buddhist and Hindu temples.",
+      "levels": {
+        "starter": "People from all over live here. There are many kinds of churches.",
+        "early": "People from all over the world live in Las Vegas. It has hundreds of churches, plus mosques and temples.",
+        "growing": "People from all over the world have moved to Las Vegas. So the city has hundreds of churches, plus synagogues, mosques, and Buddhist and Hindu temples."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Real pink flamingos live in a garden habitat right on the Strip. Out in the desert, you might spot roadrunners, coyotes, and slow desert tortoises, Nevada's state reptile.",
+      "levels": {
+        "starter": "Pink flamingos live on the Strip! You might see coyotes in the desert.",
+        "early": "Real pink flamingos live right on the Strip! In the desert, you might spot coyotes and slow tortoises.",
+        "growing": "Real pink flamingos live in a garden right on the Strip. In the desert, you might spot roadrunners, coyotes, and slow desert tortoises."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Red Rock Canyon, just 15 miles west of the city, has towering cliffs of red and cream-colored sandstone where families hike, climb, and watch for bighorn sheep.",
+      "levels": {
+        "starter": "Red Rock Canyon has tall red cliffs. Families hike there!",
+        "early": "Red Rock Canyon is just 15 miles from the city. It has tall cliffs of red rock!",
+        "growing": "Red Rock Canyon is just 15 miles west of the city. It has towering cliffs of red and cream sandstone. Families hike, climb, and watch for bighorn sheep there."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Mount Charleston rises to nearly 12,000 feet less than an hour from Las Vegas. In winter, you can ski in the snow in the morning and swim in a warm pool in the afternoon.",
+      "levels": {
+        "starter": "You can ski in the morning. Then swim in the afternoon!",
+        "early": "Mount Charleston is less than an hour from Las Vegas. In winter, you can ski, then swim!",
+        "growing": "Mount Charleston rises to nearly 12,000 feet, less than an hour from Las Vegas. In winter, you can ski in the morning and swim in a warm pool later!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Las Vegas has a professional hockey team, the Golden Knights, and a pro football team, the Raiders, whose stadium near the Strip looks like a shiny black spaceship.",
+      "levels": {
+        "starter": "Las Vegas has a hockey team. It has a football team too!",
+        "early": "Las Vegas has a hockey team and a football team. The football stadium looks like a spaceship!",
+        "growing": "Las Vegas has a hockey team, the Golden Knights, and a football team, the Raiders. The Raiders stadium near the Strip looks like a shiny black spaceship!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The first settlers in Las Vegas were Mormon pioneers who built a small fort in 1855. Part of that fort still stands, and it is the oldest building in Nevada.",
+      "levels": {
+        "starter": "Part of an old fort still stands! It is Nevada's oldest building.",
+        "early": "Mormon pioneers built a small fort here long ago. Part of it still stands, the oldest building in Nevada!",
+        "growing": "The first settlers in Las Vegas were Mormon pioneers. They built a small fort in 1855. Part of it still stands, the oldest building in Nevada."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Las Vegas became a town in 1905, when the railroad arrived and sold plots of land. When Hoover Dam was built nearby in the 1930s, thousands of workers came to live here.",
+      "levels": {
+        "starter": "Las Vegas began when the trains came!",
+        "early": "Las Vegas became a town when the railroad came. Later, workers came to build Hoover Dam!",
+        "growing": "Las Vegas became a town in 1905, when the railroad arrived and sold land. In the 1930s, thousands of Hoover Dam workers came to live here."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Las Vegas is the biggest city in Nevada, but it is not the capital. Carson City, a much smaller city far to the north, is where Nevada's leaders meet.",
+      "levels": {
+        "starter": "Las Vegas is big. But it is not the capital!",
+        "early": "Las Vegas is the biggest city in Nevada. But the capital is Carson City!",
+        "growing": "Las Vegas is the biggest city in Nevada, but it is not the capital. Nevada's leaders meet in Carson City, a much smaller city far to the north."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Did you know that most of the famous Strip is actually outside the city limits of Las Vegas? Many of the giant hotels are technically in a town called Paradise.",
+      "levels": {
+        "starter": "Many big hotels are in Paradise!",
+        "early": "Most of the Strip is outside Las Vegas! Many big hotels are in a town called Paradise.",
+        "growing": "Most of the famous Strip is outside the city limits of Las Vegas! Many of its giant hotels are in a town called Paradise."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On New Year's Eve, fireworks blast off from the rooftops of the big Strip hotels all at once, and hundreds of thousands of people fill the street to watch.",
+      "levels": {
+        "starter": "Fireworks go off from the hotels! It is New Year's Eve.",
+        "early": "On New Year's Eve, fireworks blast off from Strip hotels. Huge crowds fill the street!",
+        "growing": "On New Year's Eve, fireworks blast off from the big Strip hotels all at once. Hundreds of thousands of people fill the street to watch."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "At the Neon Museum, old glowing signs from hotels of long ago are saved and displayed in a big outdoor yard called the Neon Boneyard.",
+      "levels": {
+        "starter": "Old signs glow in a big yard!",
+        "early": "The Neon Museum saves old glowing signs from hotels. They sit in a yard called the Neon Boneyard!",
+        "growing": "At the Neon Museum, old glowing signs from hotels of long ago are saved. They are shown in a big outdoor yard called the Neon Boneyard."
+      }
+    }
   ]
 }

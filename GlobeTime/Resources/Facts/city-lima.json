@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-per",
   "facts": [
-    { "topic": "geography", "text": "Lima sits on the Pacific coast of Peru, squeezed between the ocean and dry desert hills, with the tall Andes Mountains rising up behind it." },
-    { "topic": "geography", "text": "Lima is one of the driest big cities on Earth. It almost never rains, less than half an inch in a whole year, yet gray clouds and fog cover the sky for much of the winter." },
-    { "topic": "science", "text": "Cold ocean water flowing up from the south cools the air over Lima. That makes thick clouds, but the air is too cool for real rain, so the city stays dry under a gray sky." },
-    { "topic": "science", "text": "On the foggy hills around Lima, people hang big nets called fog catchers. Tiny drops of mist collect on the nets and drip down into tanks to water gardens." },
-    { "topic": "population", "text": "About 10 million people live in Lima, which is nearly one out of every three people in Peru. It is one of the largest cities in all of South America." },
-    { "topic": "history", "text": "Lima was founded in 1535 by the Spanish explorer Francisco Pizarro, who named it the City of Kings. For almost 300 years it was the most important Spanish city in South America." },
-    { "topic": "history", "text": "The University of San Marcos in Lima opened in 1551, which makes it the oldest university in all of the Americas that has stayed open ever since." },
-    { "topic": "landmarks", "text": "In the middle of Lima's Miraflores neighborhood stands Huaca Pucllana, a pyramid made of millions of mud bricks about 1,500 years ago, long before the Spanish arrived." },
-    { "topic": "landmarks", "text": "The Plaza Mayor is the heart of old Lima, with the cathedral, the government palace, and a bronze fountain from the 1600s. Guards in fancy uniforms march there every day at noon." },
-    { "topic": "culture", "text": "Lima's old town is famous for its carved wooden balconies. Hundreds of them hang from the fronts of old buildings, like little wooden rooms floating above the street." },
-    { "topic": "landmarks", "text": "The Magic Water Circuit in Lima is one of the biggest fountain parks in the world, with more than a dozen fountains that light up in rainbow colors at night. Kids run through the sprays!" },
-    { "topic": "landmarks", "text": "In the Barranco neighborhood, there is a wooden bridge called the Bridge of Sighs. Legend says if you hold your breath all the way across, your wish will come true." },
-    { "topic": "food", "text": "Lima is famous for ceviche, fresh raw fish soaked in lime juice with onions and chili until it turns tender and tangy. Many people say it is the best dish in Peru." },
-    { "topic": "food", "text": "Peruvians love Inca Kola, a bright yellow soda that tastes a bit like bubblegum. For dessert, people in Lima eat picarones, sweet potato doughnuts drizzled with syrup." },
-    { "topic": "food", "text": "Chefs from around the world travel to Lima to eat, because the city is known as one of the great food capitals of the Americas, mixing Peruvian, Spanish, Chinese, and Japanese flavors." },
-    { "topic": "language", "text": "People in Lima speak Spanish, and many also speak Quechua, the language of the Incas. English words like llama, puma, condor, and jerky all come from Quechua." },
-    { "topic": "religion", "text": "Most people in Lima are Roman Catholic. Every October, huge crowds dressed in purple follow the Lord of Miracles painting through the streets in one of the biggest religious parades in the world." },
-    { "topic": "people", "text": "Saint Rose of Lima was born in the city in 1586 and became the very first saint from the Americas. A church and a park in Lima are named after her." },
-    { "topic": "animals", "text": "Boats from Lima's port take visitors to the Palomino Islands, where thousands of noisy sea lions sunbathe on the rocks and Humboldt penguins waddle along the shore." },
-    { "topic": "animals", "text": "The Peruvian hairless dog is an ancient breed with warm, smooth skin and no fur. You can often see these friendly dogs at Lima's old pyramids and parks." },
-    { "topic": "sports", "text": "Soccer is the biggest sport in Lima, and the whole city stops to watch when its two most famous teams play each other. Surfers also ride the cold Pacific waves at the city's beaches all year long." },
-    { "topic": "music", "text": "A musician's box drum called the cajon was invented in Lima long ago by Afro-Peruvians. The player sits on top and slaps the front to make the beat." },
-    { "topic": "fun", "text": "Kennedy Park in Miraflores is famous for its cats. Dozens of friendly cats live in the park, nap under the flowers, and are fed and cared for by neighbors." },
-    { "topic": "holidays", "text": "Every July 28 and 29, Lima celebrates Peru's independence with parades, flags on every building, and fireworks. Families gather for big meals and dancing." },
-    { "topic": "government", "text": "Lima is the capital of Peru. The president lives and works in the Government Palace on the Plaza Mayor, where the changing of the guard is a daily show." }
+    {
+      "topic": "geography",
+      "text": "Lima sits on the Pacific coast of Peru, squeezed between the ocean and dry desert hills, with the tall Andes Mountains rising up behind it.",
+      "levels": {
+        "starter": "Lima is by the sea in Peru. Tall mountains are behind it!",
+        "early": "Lima is on the coast of Peru. It sits between the ocean and dry hills. The Andes Mountains rise behind it!",
+        "growing": "Lima sits on the Pacific coast of Peru. It is squeezed between the ocean and dry desert hills. Behind it, the tall Andes Mountains rise up!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Lima is one of the driest big cities on Earth. It almost never rains, less than an inch in a whole year, yet gray clouds and fog cover the sky for much of the winter.",
+      "levels": {
+        "starter": "It almost never rains in Lima! But the sky is often gray.",
+        "early": "Lima almost never gets rain! It is one of the driest big cities on Earth. Yet winter skies are often gray.",
+        "growing": "Lima is one of the driest big cities on Earth. It gets less than an inch of rain a year! Yet clouds and fog cover the sky for much of winter."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Cold ocean water flowing up from the south cools the air over Lima. That makes thick clouds, but the air is too cool for real rain, so the city stays dry under a gray sky.",
+      "levels": {
+        "starter": "Cold sea water cools Lima's air. The air is too cool for rain!",
+        "early": "Cold ocean water cools the air over Lima. That makes thick clouds. But it is too cool for real rain!",
+        "growing": "Cold ocean water flowing up from the south cools the air over Lima. That makes thick clouds. But the air is too cool for real rain, so Lima stays dry!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "On the foggy hills around Lima, people hang big nets called fog catchers. Tiny drops of mist collect on the nets and drip down into tanks to water gardens.",
+      "levels": {
+        "starter": "Big nets catch fog near Lima! The drops water gardens.",
+        "early": "People hang big nets on the foggy hills around Lima. Drops of mist collect on the nets. The drops water gardens!",
+        "growing": "On the foggy hills around Lima, people hang big nets called fog catchers. Tiny drops of mist collect on the nets. They drip down into tanks to water gardens!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 10 million people live in Lima, which is nearly one out of every three people in Peru. It is one of the largest cities in all of South America.",
+      "levels": {
+        "starter": "Lots of people live in Lima! It is a very big city.",
+        "early": "About 10 million people live in Lima! That is nearly one out of three people in Peru.",
+        "growing": "About 10 million people live in Lima. That is nearly one out of every three people in Peru! It is one of the largest cities in all of South America."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Lima was founded in 1535 by the Spanish explorer Francisco Pizarro, who named it the City of Kings. For almost 300 years it was the most important Spanish city in South America.",
+      "levels": {
+        "starter": "Lima was once the City of Kings! A man from Spain started it.",
+        "early": "A Spanish explorer founded Lima long ago. He named it the City of Kings! It was a very important Spanish city.",
+        "growing": "In 1535, Spanish explorer Francisco Pizarro founded Lima. He named it the City of Kings. For almost 300 years, it was the most important Spanish city in South America!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The University of San Marcos in Lima opened in 1551, which makes it the oldest university in all of the Americas that has stayed open ever since.",
+      "levels": {
+        "starter": "Lima has a very old school. It is still open!",
+        "early": "The University of San Marcos in Lima opened long ago. It is the oldest in the Americas that never closed!",
+        "growing": "The University of San Marcos in Lima opened in 1551. That makes it the oldest university in the Americas that has stayed open ever since!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the middle of Lima's Miraflores neighborhood stands Huaca Pucllana, a pyramid made of millions of mud bricks about 1,500 years ago, long before the Spanish arrived.",
+      "levels": {
+        "starter": "Lima has a mud brick pyramid. It is very old!",
+        "early": "A pyramid stands in the middle of Lima. It was made of millions of mud bricks long ago!",
+        "growing": "Huaca Pucllana is a pyramid in the middle of Lima's Miraflores neighborhood. It was made of millions of mud bricks about 1,500 years ago. That was long before the Spanish arrived!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Plaza Mayor is the heart of old Lima, with the cathedral, the government palace, and a bronze fountain from the 1600s. Guards in fancy uniforms march there every day at noon.",
+      "levels": {
+        "starter": "Guards march in old Lima every day! They have fancy clothes.",
+        "early": "The Plaza Mayor is the heart of old Lima. Guards in fancy uniforms march there every day at noon!",
+        "growing": "The Plaza Mayor is the heart of old Lima. It has a cathedral, a palace, and a bronze fountain from the 1600s. Guards in fancy uniforms march there every day at noon!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Lima's old town is famous for its carved wooden balconies. Hundreds of them hang from the fronts of old buildings, like little wooden rooms floating above the street.",
+      "levels": {
+        "starter": "Old Lima has wooden balconies. They look like little rooms!",
+        "early": "Old Lima is famous for carved wooden balconies. They hang above the street like little rooms!",
+        "growing": "Lima's old town is famous for its carved wooden balconies. Hundreds of them hang from old buildings. They look like little wooden rooms floating above the street!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Magic Water Circuit in Lima is one of the biggest fountain parks in the world, with more than a dozen fountains that light up in rainbow colors at night. Kids run through the sprays!",
+      "levels": {
+        "starter": "Lima has a big fountain park. Kids run in the water!",
+        "early": "Lima's Magic Water Circuit is a huge fountain park! The fountains glow in rainbow colors at night. Kids run through the sprays!",
+        "growing": "Lima's Magic Water Circuit is one of the biggest fountain parks in the world. More than a dozen fountains light up in rainbow colors at night. Kids run through the sprays!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the Barranco neighborhood, there is a wooden bridge called the Bridge of Sighs. Legend says if you hold your breath all the way across, your wish will come true.",
+      "levels": {
+        "starter": "Hold your breath on a Lima bridge. People say your wish comes true!",
+        "early": "Lima has a wooden Bridge of Sighs. Hold your breath all the way across! A legend says your wish will come true.",
+        "growing": "Lima's Barranco neighborhood has a wooden bridge called the Bridge of Sighs. Hold your breath all the way across it. Legend says your wish will then come true!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Lima is famous for ceviche, fresh raw fish soaked in lime juice with onions and chili until it turns tender and tangy. Many people say it is the best dish in Peru.",
+      "levels": {
+        "starter": "Lima is famous for ceviche. It is fish in lime juice!",
+        "early": "Lima is famous for ceviche! It is raw fish soaked in lime juice. Many say it is the best dish in Peru!",
+        "growing": "Lima is famous for ceviche. Fresh raw fish soaks in lime juice, onions, and chili until tender and tangy. Many people say it is the best dish in Peru!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Peruvians love Inca Kola, a bright yellow soda that tastes a bit like bubblegum. For dessert, people in Lima eat picarones, sweet potato doughnuts drizzled with syrup.",
+      "levels": {
+        "starter": "Inca Kola is a yellow soda. It tastes a bit like bubblegum!",
+        "early": "Peruvians love Inca Kola, a bright yellow soda! In Lima, people eat sweet potato doughnuts for dessert.",
+        "growing": "Peruvians love Inca Kola, a bright yellow soda that tastes a bit like bubblegum. For dessert, people in Lima eat picarones. These are sweet potato doughnuts drizzled with syrup!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Chefs from around the world travel to Lima to eat, because the city is known as one of the great food capitals of the Americas, mixing Peruvian, Spanish, Chinese, and Japanese flavors.",
+      "levels": {
+        "starter": "Chefs come to Lima to eat! The food is so good.",
+        "early": "Chefs from around the world come to Lima to eat! Its food mixes flavors from many lands.",
+        "growing": "Chefs from around the world travel to Lima to eat. It is known as one of the great food capitals of the Americas. Its food mixes Peruvian, Spanish, Chinese, and Japanese flavors!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Lima speak Spanish, and many also speak Quechua, the language of the Incas. English words like llama, puma, condor, and jerky all come from Quechua.",
+      "levels": {
+        "starter": "The word llama comes from Quechua! Many people in Lima speak it.",
+        "early": "People in Lima speak Spanish, and many speak Quechua too. The words llama and puma come from Quechua!",
+        "growing": "People in Lima speak Spanish, and many also speak Quechua, the language of the Incas. English words like llama, puma, condor, and jerky all come from Quechua!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Lima are Roman Catholic. Every October, huge crowds dressed in purple follow the Lord of Miracles painting through the streets in one of the biggest religious parades in the world.",
+      "levels": {
+        "starter": "In October, Lima has a huge parade. People wear purple!",
+        "early": "Most people in Lima are Roman Catholic. Each October, huge crowds in purple follow a painting!",
+        "growing": "Most people in Lima are Roman Catholic. Every October, huge crowds dressed in purple follow the Lord of Miracles painting. It is one of the biggest religious parades in the world!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Saint Rose of Lima was born in the city in 1586 and became the very first saint from the Americas. A church and a park in Lima are named after her.",
+      "levels": {
+        "starter": "Saint Rose was from Lima. She was the Americas' first saint!",
+        "early": "Saint Rose was born in Lima long ago. She was the very first saint from the Americas!",
+        "growing": "Saint Rose of Lima was born in the city in 1586. She became the very first saint from the Americas. A church and a park in Lima are named after her!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Boats from Lima's port take visitors to the Palomino Islands, where thousands of noisy sea lions sunbathe on the rocks and Humboldt penguins waddle along the shore.",
+      "levels": {
+        "starter": "Sea lions sun on rocks near Lima! Penguins waddle there too.",
+        "early": "Boats from Lima go to the Palomino Islands. Thousands of noisy sea lions lie in the sun there! Penguins waddle too!",
+        "growing": "Boats from Lima's port take visitors to the Palomino Islands. Thousands of noisy sea lions sunbathe on the rocks there. Humboldt penguins waddle along the shore too!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Peruvian hairless dog is an ancient breed with warm, smooth skin and no fur. You can often see these friendly dogs at Lima's old pyramids and parks.",
+      "levels": {
+        "starter": "Some dogs in Lima have no fur! Their skin is warm.",
+        "early": "The Peruvian hairless dog has smooth skin and no fur! You can often see them at Lima's old pyramids.",
+        "growing": "The Peruvian hairless dog is an ancient breed with warm, smooth skin and no fur. You can often see these friendly dogs at Lima's old pyramids and parks!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the biggest sport in Lima, and the whole city stops to watch when its two most famous teams play each other. Surfers also ride the cold Pacific waves at the city's beaches all year long.",
+      "levels": {
+        "starter": "Lima loves soccer! Surfers ride the waves too.",
+        "early": "Soccer is the biggest sport in Lima. The whole city stops when its two top teams play! Surfers ride waves all year.",
+        "growing": "Soccer is the biggest sport in Lima. The whole city stops to watch when its two most famous teams play each other! Surfers ride the cold Pacific waves all year long."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "A musician's box drum called the cajon was invented in Lima long ago by Afro-Peruvians. The player sits on top and slaps the front to make the beat.",
+      "levels": {
+        "starter": "The cajon is from Lima! You sit on it and slap it.",
+        "early": "The cajon is a box drum invented in Lima. The player sits on top and slaps the front!",
+        "growing": "The cajon, a box drum, was invented in Lima long ago by Afro-Peruvians. The player sits on top and slaps the front to make the beat!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Kennedy Park in Miraflores is famous for its cats. Dozens of friendly cats live in the park, nap under the flowers, and are fed and cared for by neighbors.",
+      "levels": {
+        "starter": "Lima has a park full of cats! They nap under flowers.",
+        "early": "Kennedy Park in Lima is famous for its cats! Dozens of friendly cats live there. Neighbors feed them and care for them.",
+        "growing": "Kennedy Park in Miraflores is famous for its cats. Dozens of friendly cats live in the park and nap under the flowers. Neighbors feed them and care for them!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every July 28 and 29, Lima celebrates Peru's independence with parades, flags on every building, and fireworks. Families gather for big meals and dancing.",
+      "levels": {
+        "starter": "Peru's big day is in July. Lima has fireworks!",
+        "early": "Every July, Lima has a party for Peru's independence! There are parades, flags, and fireworks. Families share big meals and dance.",
+        "growing": "Every July 28 and 29, Lima celebrates Peru's independence. There are parades, fireworks, and flags on every building! Families gather for big meals and dancing."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Lima is the capital of Peru. The president lives and works in the Government Palace on the Plaza Mayor, where the changing of the guard is a daily show.",
+      "levels": {
+        "starter": "Lima is the capital of Peru! The president lives there.",
+        "early": "Lima is the capital of Peru. The president lives and works in a palace there!",
+        "growing": "Lima is the capital of Peru. The president lives and works in the Government Palace on the Plaza Mayor. There, the changing of the guard is a daily show!"
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-mex",
   "facts": [
-    { "topic": "geography", "text": "Monterrey lies in a valley in northeastern Mexico, surrounded by the rugged peaks of the Sierra Madre Oriental mountains. From almost any street, you can see mountains." },
-    { "topic": "landmarks", "text": "Cerro de la Silla, which means Saddle Mountain, towers over Monterrey. Its two humps really do look like a horse's saddle, and it is the symbol of the city." },
-    { "topic": "geography", "text": "The Santa Catarina River runs right through the middle of Monterrey, but most of the year its wide bed is dry. People use it for soccer fields, until a big storm fills it with water." },
-    { "topic": "geography", "text": "La Huasteca is a canyon on the edge of Monterrey with gray rock walls that shoot straight up like giant knife blades. Rock climbers come from far away to climb them." },
-    { "topic": "population", "text": "About 1 million people live inside Monterrey, and more than 5 million live in the city and its suburbs. It is one of the three biggest city areas in all of Mexico." },
-    { "topic": "landmarks", "text": "The Macroplaza in downtown Monterrey is one of the largest city squares in the world. A tall orange tower there shoots green laser beams across the night sky." },
-    { "topic": "landmarks", "text": "Paseo Santa Lucia is a man-made river that winds for more than a mile through downtown Monterrey. Visitors glide along it in little boats past fountains and gardens." },
-    { "topic": "landmarks", "text": "Fundidora Park was built where a huge steel factory once stood. The old blast furnace, a giant tower where iron was melted, is now a museum with a thrilling light show." },
-    { "topic": "history", "text": "Monterrey was founded by Spanish settlers more than 400 years ago. It was named in honor of a Spanish nobleman called the Count of Monterrey." },
-    { "topic": "history", "text": "Monterrey built the first big steel mill in Latin America more than a hundred years ago. The city grew into Mexico's capital of factories, making steel, glass, and cement." },
-    { "topic": "food", "text": "The most famous dish in Monterrey is cabrito, young goat roasted slowly over hot coals until the skin turns crispy. Restaurants display the roasting goats in their front windows." },
-    { "topic": "food", "text": "In Monterrey, families fire up the grill on Sundays for carne asada, cooking beef over charcoal and wrapping it in warm flour tortillas, which are more common here than corn ones." },
-    { "topic": "food", "text": "Glorias are a sweet treat from near Monterrey, made of goat milk caramel rolled with crunchy pecans and wrapped in bright cellophane. They are chewy, nutty, and very sweet." },
-    { "topic": "culture", "text": "People from Monterrey proudly call themselves regios. They are known across Mexico for working hard, loving their city, and being very good at business." },
-    { "topic": "music", "text": "Norteno music fills the air in Monterrey. Bands play fast, bouncy songs on the accordion and a big twelve-string guitar called the bajo sexto, and people dance in pairs." },
-    { "topic": "language", "text": "People in Monterrey speak Spanish, and they have their own favorite slang. Because the city is close to Texas, many people also speak English quite well." },
-    { "topic": "religion", "text": "Most people in Monterrey are Catholic. The city's Basilica of Guadalupe has a tall, striking tower, and every December huge crowds walk there to honor the Virgin of Guadalupe." },
-    { "topic": "animals", "text": "Black bears live in the mountains that ring Monterrey. Every so often a curious bear wanders down into a neighborhood to look for snacks before rangers guide it back to the forest." },
-    { "topic": "sports", "text": "Monterrey has two famous soccer teams, Tigres and Rayados, and the whole city splits into yellow and blue fans. When the two teams play each other, it is the biggest game of the year." },
-    { "topic": "sports", "text": "Long ago, a team of boys from Monterrey won the Little League World Series in the United States. They were the first team from outside the country ever to win the title." },
-    { "topic": "science", "text": "Monterrey is home to one of the best universities in Latin America, where students learn engineering and build robots. Many of Mexico's inventors and engineers study there." },
-    { "topic": "fun", "text": "Just outside Monterrey, a cable car carries visitors up a mountainside to the Garcia Caves. Inside, you can walk through huge rooms filled with sparkling rock formations." },
-    { "topic": "holidays", "text": "In December, neighborhoods in Monterrey hold posadas, evening parties with songs, hot punch, and pinatas. Children line up to swing a stick and send candy flying." },
-    { "topic": "landmarks", "text": "Outside Monterrey's modern art museum stands a giant bronze dove, taller than a grown-up. Children love to pose beside the plump, friendly-looking bird." },
-    { "topic": "government", "text": "Monterrey is the capital of the Mexican state of Nuevo Leon. The state's leaders work in the Government Palace, a grand old building of red and gray stone on the Macroplaza." }
+    {
+      "topic": "geography",
+      "text": "Monterrey lies in a valley in northeastern Mexico, surrounded by the rugged peaks of the Sierra Madre Oriental mountains. From almost any street, you can see mountains.",
+      "levels": {
+        "starter": "Mountains are all around Monterrey! You can see them from most streets.",
+        "early": "Monterrey sits in a valley ringed by mountains. From almost any street, you can see mountains!",
+        "growing": "Monterrey lies in a valley in northeastern Mexico. The rugged peaks of the Sierra Madre Oriental mountains surround it. You can see mountains from almost any street!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Cerro de la Silla, which means Saddle Mountain, towers over Monterrey. Its two humps really do look like a horse's saddle, and it is the symbol of the city.",
+      "levels": {
+        "starter": "Saddle Mountain is by Monterrey! It looks like a horse's saddle.",
+        "early": "Cerro de la Silla means Saddle Mountain. Its two humps look like a horse's saddle!",
+        "growing": "Cerro de la Silla, or Saddle Mountain, towers over Monterrey. Its two humps really do look like a horse's saddle! It is the symbol of the city."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Santa Catarina River runs right through the middle of Monterrey, but most of the year its wide bed is dry. People use it for soccer fields, until a big storm fills it with water.",
+      "levels": {
+        "starter": "A river in Monterrey is often dry! People play soccer in it.",
+        "early": "The Santa Catarina River runs through Monterrey. Most of the year, its wide bed is dry. People play soccer on it!",
+        "growing": "The Santa Catarina River runs through Monterrey. Most of the year its wide bed is dry, so people use it for soccer. That lasts until a big storm fills it!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "La Huasteca is a canyon on the edge of Monterrey with gray rock walls that shoot straight up like giant knife blades. Rock climbers come from far away to climb them.",
+      "levels": {
+        "starter": "La Huasteca has tall rock walls! People come to climb them.",
+        "early": "La Huasteca is a canyon by Monterrey. Its gray rock walls shoot straight up! Climbers come from far away.",
+        "growing": "La Huasteca is a canyon on the edge of Monterrey. Its gray rock walls shoot straight up like giant knife blades. Rock climbers come from far away to climb them!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 1 million people live inside Monterrey, and more than 5 million live in the city and its suburbs. It is one of the three biggest city areas in all of Mexico.",
+      "levels": {
+        "starter": "So many people live in Monterrey! It is one of Mexico's biggest cities.",
+        "early": "More than 5 million people live in and around Monterrey. It is one of Mexico's three biggest city areas!",
+        "growing": "About 1 million people live inside Monterrey. Counting its suburbs, more than 5 million people live there! It is one of the three biggest city areas in all of Mexico."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Macroplaza in downtown Monterrey is one of the largest city squares in the world. A tall orange tower there shoots green laser beams across the night sky.",
+      "levels": {
+        "starter": "The Macroplaza is a huge square! A tower there shoots green lasers.",
+        "early": "The Macroplaza is one of the world's biggest city squares! At night, an orange tower shoots green lasers.",
+        "growing": "Downtown Monterrey's Macroplaza is one of the largest city squares in the world. At night, a tall orange tower there shoots green laser beams across the sky!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Paseo Santa Lucia is a man-made river that winds for more than a mile through downtown Monterrey. Visitors glide along it in little boats past fountains and gardens.",
+      "levels": {
+        "starter": "Monterrey has a river made by people! Little boats float on it.",
+        "early": "Paseo Santa Lucia is a man-made river in Monterrey. Visitors ride little boats past fountains and gardens!",
+        "growing": "In downtown Monterrey, a man-made river called Paseo Santa Lucia winds for over a mile. Visitors glide along in little boats, past fountains and gardens."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Fundidora Park was built where a huge steel factory once stood. The old blast furnace, a giant tower where iron was melted, is now a museum with a thrilling light show.",
+      "levels": {
+        "starter": "Fundidora Park was once a steel factory! It has a light show.",
+        "early": "Fundidora Park was built where a steel factory once stood. Its old furnace tower is now a museum!",
+        "growing": "Fundidora Park was built where a huge steel factory once stood. Its old blast furnace, a giant tower where iron was melted, is now a museum. It has a thrilling light show!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Monterrey was founded by Spanish settlers more than 400 years ago. It was named in honor of a Spanish nobleman called the Count of Monterrey.",
+      "levels": {
+        "starter": "Spanish settlers started Monterrey long ago! Its name honors a Spanish count.",
+        "early": "Spanish settlers founded Monterrey more than 400 years ago. It was named for the Count of Monterrey!",
+        "growing": "More than 400 years ago, Spanish settlers founded Monterrey. They named it in honor of a Spanish nobleman, the Count of Monterrey."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Monterrey built the first big steel mill in Latin America more than a hundred years ago. The city grew into Mexico's capital of factories, making steel, glass, and cement.",
+      "levels": {
+        "starter": "Monterrey makes steel and glass! It has lots of factories.",
+        "early": "Monterrey built Latin America's first big steel mill! It became Mexico's capital of factories.",
+        "growing": "Over a hundred years ago, Monterrey built Latin America's first big steel mill. The city became Mexico's capital of factories, making steel, glass, and cement."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The most famous dish in Monterrey is cabrito, young goat roasted slowly over hot coals until the skin turns crispy. Restaurants display the roasting goats in their front windows.",
+      "levels": {
+        "starter": "Cabrito is Monterrey's most famous dish! It is roasted goat.",
+        "early": "The most famous dish in Monterrey is cabrito. It is young goat roasted slowly over hot coals!",
+        "growing": "Cabrito is the most famous dish in Monterrey. It is young goat roasted slowly over hot coals until the skin turns crispy. Restaurants show the roasting goats in their front windows."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "In Monterrey, families fire up the grill on Sundays for carne asada, cooking beef over charcoal and wrapping it in warm flour tortillas, which are more common here than corn ones.",
+      "levels": {
+        "starter": "On Sundays, people in Monterrey grill beef! They wrap it in flour tortillas.",
+        "early": "On Sundays, Monterrey families grill beef for carne asada. They wrap it in warm flour tortillas!",
+        "growing": "In Monterrey, families fire up the grill on Sundays for carne asada. They cook beef over charcoal and wrap it in flour tortillas. Here, flour tortillas are more common than corn ones!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Glorias are a sweet treat from near Monterrey, made of goat milk caramel rolled with crunchy pecans and wrapped in bright cellophane. They are chewy, nutty, and very sweet.",
+      "levels": {
+        "starter": "Glorias are a very sweet treat! They have nuts inside.",
+        "early": "Glorias are a sweet treat from near Monterrey. They are made of goat milk caramel and pecans!",
+        "growing": "Glorias are a sweet treat from near Monterrey. Goat milk caramel is rolled with crunchy pecans and wrapped in bright cellophane. They are chewy, nutty, and very sweet!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "People from Monterrey proudly call themselves regios. They are known across Mexico for working hard, loving their city, and being very good at business.",
+      "levels": {
+        "starter": "People from Monterrey call themselves regios! They work hard.",
+        "early": "People from Monterrey proudly call themselves regios. They are known for working hard!",
+        "growing": "People from Monterrey proudly call themselves regios. They are known across Mexico for working hard and loving their city. They are also known for being very good at business!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Norteno music fills the air in Monterrey. Bands play fast, bouncy songs on the accordion and a big twelve-string guitar called the bajo sexto, and people dance in pairs.",
+      "levels": {
+        "starter": "Norteno music is fast and bouncy! People dance in pairs.",
+        "early": "Norteno music fills Monterrey. Bands play fast, bouncy songs on the accordion! People dance in pairs.",
+        "growing": "Norteno music fills the air in Monterrey. Bands play bouncy songs on the accordion and a twelve-string guitar called the bajo sexto. People dance in pairs!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Monterrey speak Spanish, and they have their own favorite slang. Because the city is close to Texas, many people also speak English quite well.",
+      "levels": {
+        "starter": "People in Monterrey speak Spanish! Many speak English too.",
+        "early": "People in Monterrey speak Spanish, with their own slang. Monterrey is near Texas, so many people speak English too!",
+        "growing": "People in Monterrey speak Spanish, and they have their own favorite slang. Many people there also speak English quite well, because Texas is close by."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Monterrey are Catholic. The city's Basilica of Guadalupe has a tall, striking tower, and every December huge crowds walk there to honor the Virgin of Guadalupe.",
+      "levels": {
+        "starter": "Most people in Monterrey are Catholic. In December, crowds walk to a church!",
+        "early": "Most people in Monterrey are Catholic. Every December, huge crowds walk to the Basilica of Guadalupe!",
+        "growing": "In Monterrey, most people are Catholic. The Basilica of Guadalupe there has a tall, striking tower. Each December, huge crowds walk to it to honor the Virgin of Guadalupe."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Black bears live in the mountains that ring Monterrey. Every so often a curious bear wanders down into a neighborhood to look for snacks before rangers guide it back to the forest.",
+      "levels": {
+        "starter": "Black bears live near Monterrey! Sometimes one comes down for snacks.",
+        "early": "Black bears live in the mountains around Monterrey. Sometimes one wanders into town to look for snacks!",
+        "growing": "Black bears live in the mountains that ring Monterrey. Every so often, a curious bear wanders into a neighborhood looking for snacks. Then rangers guide it back to the forest."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Monterrey has two famous soccer teams, Tigres and Rayados, and the whole city splits into yellow and blue fans. When the two teams play each other, it is the biggest game of the year.",
+      "levels": {
+        "starter": "Monterrey has two big soccer teams! Fans wear yellow or blue.",
+        "early": "Monterrey has two famous soccer teams, Tigres and Rayados. The city splits into yellow and blue fans!",
+        "growing": "Monterrey has two famous soccer teams, Tigres and Rayados. The whole city splits into yellow and blue fans. When they play each other, it is the biggest game of the year!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Long ago, a team of boys from Monterrey won the Little League World Series in the United States. They were the first team from outside the country ever to win the title.",
+      "levels": {
+        "starter": "Monterrey boys won the Little League title! They were the first from another country.",
+        "early": "Boys from Monterrey won the Little League World Series! No team from outside the United States had won before.",
+        "growing": "Long ago, a team of boys from Monterrey won the Little League World Series. The games were in the United States. No team from outside that country had won before!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Monterrey is home to one of the best universities in Latin America, where students learn engineering and build robots. Many of Mexico's inventors and engineers study there.",
+      "levels": {
+        "starter": "Monterrey has a great school! Students build robots there.",
+        "early": "Monterrey has one of the best universities in Latin America. Students there build robots!",
+        "growing": "Monterrey is home to one of the best universities in Latin America. Students learn engineering and build robots, and many of Mexico's inventors and engineers study there."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Just outside Monterrey, a cable car carries visitors up a mountainside to the Garcia Caves. Inside, you can walk through huge rooms filled with sparkling rock formations.",
+      "levels": {
+        "starter": "A cable car goes up to caves! The rocks inside sparkle.",
+        "early": "Near Monterrey, a cable car rides up to Garcia Caves. Huge rooms inside are full of sparkling rocks!",
+        "growing": "A cable car near Monterrey carries visitors up a mountainside to the Garcia Caves. They have huge rooms you can walk through, filled with sparkling rock formations!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "In December, neighborhoods in Monterrey hold posadas, evening parties with songs, hot punch, and pinatas. Children line up to swing a stick and send candy flying.",
+      "levels": {
+        "starter": "In December, Monterrey has posadas! Kids hit pinatas for candy.",
+        "early": "In December, neighborhoods in Monterrey hold posadas. These evening parties have songs, hot punch, and pinatas!",
+        "growing": "In December, Monterrey neighborhoods hold posadas, evening parties with songs, hot punch, and pinatas. Children take turns swinging a stick to send candy flying!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Outside Monterrey's modern art museum stands a giant bronze dove, taller than a grown-up. Children love to pose beside the plump, friendly-looking bird.",
+      "levels": {
+        "starter": "A giant dove stands outside a museum! Kids love to pose by it.",
+        "early": "A giant bronze dove stands outside Monterrey's art museum. It is taller than a grown-up!",
+        "growing": "A giant bronze dove stands outside Monterrey's modern art museum. It is taller than a grown-up, and it looks plump and friendly. Children love to pose beside it!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Monterrey is the capital of the Mexican state of Nuevo Leon. The state's leaders work in the Government Palace, a grand old building of red and gray stone on the Macroplaza.",
+      "levels": {
+        "starter": "Monterrey is the capital of Nuevo Leon! Its leaders work in a stone palace.",
+        "early": "Monterrey is the capital of the state of Nuevo Leon. The state's leaders work in the Government Palace!",
+        "growing": "Monterrey is the capital of the Mexican state of Nuevo Leon. The state's leaders work in the Government Palace on the Macroplaza. This grand old building is red and gray stone."
+      }
+    }
   ]
 }

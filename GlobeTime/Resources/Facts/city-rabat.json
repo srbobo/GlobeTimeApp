@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-mar",
   "facts": [
-    { "topic": "geography", "text": "Rabat sits on the Atlantic coast of Morocco, right where a river called the Bou Regreg flows out into the ocean." },
-    { "topic": "geography", "text": "Across the river from Rabat is its twin city, Sale, and the two cities are joined by bridges and a sleek modern tram." },
-    { "topic": "geography", "text": "Cool breezes from the Atlantic Ocean keep Rabat milder than cities deep inside Morocco, so summers are warm but rarely scorching." },
-    { "topic": "population", "text": "More than half a million people live in Rabat, and when you count Sale across the river, the two cities together hold almost 2 million." },
-    { "topic": "landmarks", "text": "The Hassan Tower is a stone tower about 145 feet tall that was meant to be the tallest in the world when building began more than 800 years ago, but it was never finished." },
-    { "topic": "landmarks", "text": "Around the Hassan Tower stand about 200 old stone columns in neat rows, the remains of a giant mosque that was never completed." },
-    { "topic": "landmarks", "text": "The Mausoleum of Mohammed the Fifth is a gleaming white marble building with a green tiled roof, and royal guards on horseback stand at its gates." },
-    { "topic": "landmarks", "text": "The Kasbah of the Udayas is an old walled fortress on a cliff above the river, and its narrow lanes are painted bright blue and white." },
-    { "topic": "landmarks", "text": "At the edge of Rabat lie the ruins of Chellah, an ancient Roman town, and storks build enormous nests on top of its crumbling walls." },
-    { "topic": "landmarks", "text": "Thick old stone walls with grand gates still wrap around the oldest part of Rabat, and some of them were built more than 800 years ago." },
-    { "topic": "culture", "text": "Rabat is famous for its handmade wool rugs, which often have a big medallion in the middle and deep red backgrounds." },
-    { "topic": "culture", "text": "The old market streets of Rabat are known for being calm and friendly, with little shops selling leather slippers, brass lamps, and spices." },
-    { "topic": "food", "text": "On Fridays, many families in Rabat gather for a big dish of couscous, tiny steamed grains piled high with vegetables and meat." },
-    { "topic": "food", "text": "Mint tea is poured in Rabat from high above the glass so it gets frothy, and it is sweet enough to make a kid grin." },
-    { "topic": "food", "text": "Fishing boats come into Rabat with fresh sardines from the Atlantic, and people grill them right by the water." },
-    { "topic": "language", "text": "Street signs in Rabat are often written in three ways at once: Arabic, French, and the Amazigh language with its own special alphabet." },
-    { "topic": "religion", "text": "Most people in Rabat are Muslim, and five times a day the call to prayer rings out from the minarets of mosques across the city." },
-    { "topic": "history", "text": "Rabat was founded more than 800 years ago as a fortress by the sea, and its name comes from an Arabic word for a fortified place." },
-    { "topic": "history", "text": "Rabat has been the capital of Morocco for more than a hundred years, but long before that, cities like Fez and Marrakesh took turns as the capital." },
-    { "topic": "animals", "text": "The zoo in Rabat is home to rare Atlas lions, a kind of lion with a huge dark mane that no longer lives in the wild." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Rabat, and kids play pickup games on the beach below the old kasbah walls." },
-    { "topic": "music", "text": "Every year Rabat hosts one of the biggest music festivals on Earth, with free outdoor concerts that draw millions of people over about a week." },
-    { "topic": "government", "text": "The king of Morocco has his main palace in Rabat, and the country's parliament meets in a grand building downtown." },
-    { "topic": "holidays", "text": "At the end of the holy month of Ramadan, families in Rabat put on new clothes, visit relatives, and share plates of honey-sweet pastries." },
-    { "topic": "fun", "text": "Surfers in Rabat ride ocean waves right below the ancient fortress walls, so you can see old stone towers and surfboards in the same view." }
+    {
+      "topic": "geography",
+      "text": "Rabat sits on the Atlantic coast of Morocco, right where a river called the Bou Regreg flows out into the ocean.",
+      "levels": {
+        "starter": "Rabat is by the sea in Morocco. A river flows in there!",
+        "early": "Rabat is on the coast of Morocco. There, the Bou Regreg River meets the ocean!",
+        "growing": "Rabat sits on the Atlantic coast of Morocco. A river called the Bou Regreg flows out into the ocean right there."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Across the river from Rabat is its twin city, Sale, and the two cities are joined by bridges and a sleek modern tram.",
+      "levels": {
+        "starter": "Sale is Rabat's twin city. A tram goes there!",
+        "early": "Across the river from Rabat is its twin city, Sale. Bridges and a tram join them!",
+        "growing": "Rabat's twin city, Sale, sits across the river. The two cities are joined by bridges and a sleek modern tram."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Cool breezes from the Atlantic Ocean keep Rabat milder than cities deep inside Morocco, so summers are warm but rarely scorching.",
+      "levels": {
+        "starter": "Cool sea winds blow in Rabat. Summers are warm, but rarely too hot!",
+        "early": "Cool winds from the ocean keep Rabat mild. Summers are warm but rarely scorching!",
+        "growing": "Cool breezes from the Atlantic Ocean keep Rabat milder than cities deep inside Morocco. Its summers are warm but rarely scorching."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than half a million people live in Rabat, and when you count Sale across the river, the two cities together hold almost 2 million.",
+      "levels": {
+        "starter": "Lots of people live in Rabat. Lots more live in Sale!",
+        "early": "More than half a million people live in Rabat. With Sale, there are almost 2 million!",
+        "growing": "More than half a million people live in Rabat. If you count Sale across the river, the two cities together hold almost 2 million."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Hassan Tower is a stone tower about 145 feet tall that was meant to be the tallest in the world when building began more than 800 years ago, but it was never finished.",
+      "levels": {
+        "starter": "The Hassan Tower was never finished. It was planned as the world's tallest!",
+        "early": "Hassan Tower was meant to be the world's tallest. Building began over 800 years ago. It was never finished!",
+        "growing": "The stone Hassan Tower is about 145 feet tall. Building began more than 800 years ago. It was meant to be the tallest in the world, but it was never finished."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Around the Hassan Tower stand about 200 old stone columns in neat rows, the remains of a giant mosque that was never completed.",
+      "levels": {
+        "starter": "Old stone posts stand in neat rows. A big mosque was never done!",
+        "early": "About 200 old stone columns stand around the Hassan Tower. They were part of a giant mosque. It was never finished.",
+        "growing": "About 200 old stone columns stand in neat rows around the Hassan Tower. They are the remains of a giant mosque that was never completed."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Mausoleum of Mohammed the Fifth is a gleaming white marble building with a green tiled roof, and royal guards on horseback stand at its gates.",
+      "levels": {
+        "starter": "This white building has a green roof! Guards on horses stand by it.",
+        "early": "The Mausoleum of Mohammed the Fifth has a green roof. Royal guards on horses stand at its gates!",
+        "growing": "The Mausoleum of Mohammed the Fifth is made of gleaming white marble. It has a green tiled roof. Royal guards on horseback stand at its gates."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Kasbah of the Udayas is an old walled fortress on a cliff above the river, and its narrow lanes are painted bright blue and white.",
+      "levels": {
+        "starter": "An old fort sits on a cliff. Its lanes are blue and white!",
+        "early": "The Kasbah of the Udayas is an old fortress. Its narrow lanes are painted blue and white!",
+        "growing": "The Kasbah of the Udayas is an old walled fortress. It sits on a cliff above the river. Its narrow lanes are painted bright blue and white!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "At the edge of Rabat lie the ruins of Chellah, an ancient Roman town, and storks build enormous nests on top of its crumbling walls.",
+      "levels": {
+        "starter": "Storks make big nests in Rabat! They sit on old walls.",
+        "early": "Chellah, an old Roman town, is in ruins in Rabat. Storks build huge nests on its walls!",
+        "growing": "The ruins of Chellah, an ancient Roman town, lie at the edge of Rabat. On top of its crumbling walls, storks build enormous nests!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Thick old stone walls with grand gates still wrap around the oldest part of Rabat, and some of them were built more than 800 years ago.",
+      "levels": {
+        "starter": "Thick walls wrap around old Rabat. Some are very, very old!",
+        "early": "Thick stone walls with grand gates wrap around old Rabat. Some are more than 800 years old!",
+        "growing": "The oldest part of Rabat is still wrapped in thick stone walls with grand gates. Some of these walls were built more than 800 years ago!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Rabat is famous for its handmade wool rugs, which often have a big medallion in the middle and deep red backgrounds.",
+      "levels": {
+        "starter": "Rabat makes famous rugs! They are made by hand.",
+        "early": "Rabat is famous for its handmade wool rugs. Many have deep red backgrounds!",
+        "growing": "Rabat is famous for its handmade wool rugs. They often have a big medallion in the middle and deep red backgrounds."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The old market streets of Rabat are known for being calm and friendly, with little shops selling leather slippers, brass lamps, and spices.",
+      "levels": {
+        "starter": "Rabat's old market is calm. You can buy slippers!",
+        "early": "The old market streets of Rabat are calm and friendly. Little shops sell slippers, lamps, and spices!",
+        "growing": "Rabat's old market streets are known for being calm and friendly. Little shops there sell leather slippers, brass lamps, and spices."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "On Fridays, many families in Rabat gather for a big dish of couscous, tiny steamed grains piled high with vegetables and meat.",
+      "levels": {
+        "starter": "On Fridays, many in Rabat eat couscous. It is made of tiny grains!",
+        "early": "On Fridays, many families in Rabat eat couscous. It is tiny grains with vegetables and meat!",
+        "growing": "On Fridays, many families in Rabat gather for a big dish of couscous. The tiny steamed grains are piled high with vegetables and meat."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Mint tea is poured in Rabat from high above the glass so it gets frothy, and it is sweet enough to make a kid grin.",
+      "levels": {
+        "starter": "In Rabat, mint tea is poured high! It is very sweet.",
+        "early": "In Rabat, mint tea is poured from high up. That makes it frothy! It is very sweet too.",
+        "growing": "In Rabat, mint tea is poured from high above the glass so it gets frothy. It is sweet enough to make a kid grin!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fishing boats come into Rabat with fresh sardines from the Atlantic, and people grill them right by the water.",
+      "levels": {
+        "starter": "Boats bring fish to Rabat. People grill them by the water!",
+        "early": "Fishing boats bring fresh sardines into Rabat. People grill them right by the water!",
+        "growing": "Fishing boats come into Rabat with fresh sardines from the Atlantic Ocean. People grill them right beside the water!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Street signs in Rabat are often written in three ways at once: Arabic, French, and the Amazigh language with its own special alphabet.",
+      "levels": {
+        "starter": "Many signs in Rabat use three languages! One has its own letters.",
+        "early": "Street signs in Rabat are often in three languages. They are Arabic, French, and Amazigh!",
+        "growing": "Street signs in Rabat are often written in three ways at once. They use Arabic, French, and the Amazigh language, which has its own special alphabet."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Rabat are Muslim, and five times a day the call to prayer rings out from the minarets of mosques across the city.",
+      "levels": {
+        "starter": "Most people in Rabat are Muslim. The call to prayer rings out!",
+        "early": "Most people in Rabat are Muslim. Five times a day, the call to prayer rings out!",
+        "growing": "Most people in Rabat are Muslim. Five times a day, the call to prayer rings out from minarets across the city."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Rabat was founded more than 800 years ago as a fortress by the sea, and its name comes from an Arabic word for a fortified place.",
+      "levels": {
+        "starter": "Rabat began as a sea fort! Its name means a strong place.",
+        "early": "Rabat began as a fort by the sea. That was more than 800 years ago! Its name comes from an Arabic word.",
+        "growing": "More than 800 years ago, Rabat was founded as a fortress by the sea. Its name comes from an Arabic word meaning a fortified place."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Rabat has been the capital of Morocco for more than a hundred years, but long before that, cities like Fez and Marrakesh took turns as the capital.",
+      "levels": {
+        "starter": "Morocco's capital is Rabat! Long ago, other cities were.",
+        "early": "Rabat has been Morocco's capital for over 100 years. Before that, Fez and Marrakesh took turns!",
+        "growing": "Rabat has been the capital of Morocco for more than a hundred years. Long before that, cities like Fez and Marrakesh took turns being the capital."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The zoo in Rabat is home to rare Atlas lions, a kind of lion with a huge dark mane that no longer lives in the wild.",
+      "levels": {
+        "starter": "Rabat's zoo has rare Atlas lions. None live in the wild anymore.",
+        "early": "The zoo in Rabat has rare Atlas lions. They have huge, dark manes! They no longer live in the wild.",
+        "growing": "The zoo in Rabat is home to rare Atlas lions. This kind of lion has a huge dark mane. It no longer lives in the wild."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Rabat, and kids play pickup games on the beach below the old kasbah walls.",
+      "levels": {
+        "starter": "Kids play soccer on Rabat's beach! Old walls stand above them.",
+        "early": "Soccer is the favorite sport in Rabat. Kids play on the beach below the old walls!",
+        "growing": "In Rabat, soccer is the favorite sport. Kids play pickup games on the beach, right below the old kasbah walls!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Every year Rabat hosts one of the biggest music festivals on Earth, with free outdoor concerts that draw millions of people over about a week.",
+      "levels": {
+        "starter": "Rabat has a huge music festival! Lots and lots of people come.",
+        "early": "Rabat hosts one of Earth's biggest music festivals! The outdoor concerts are free. Millions of people come!",
+        "growing": "Every year, Rabat hosts one of the biggest music festivals on Earth. Its free outdoor concerts draw millions of people over about a week!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The king of Morocco has his main palace in Rabat, and the country's parliament meets in a grand building downtown.",
+      "levels": {
+        "starter": "The king has a palace in Rabat! Leaders meet there too.",
+        "early": "The king of Morocco has his main palace in Rabat. Lawmakers meet in a grand building downtown!",
+        "growing": "Rabat is home to the main palace of Morocco's king. Downtown, the country's parliament meets in a grand building."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "At the end of the holy month of Ramadan, families in Rabat put on new clothes, visit relatives, and share plates of honey-sweet pastries.",
+      "levels": {
+        "starter": "After Ramadan, Rabat families wear new clothes. They share sweet treats!",
+        "early": "When Ramadan ends, families in Rabat put on new clothes. They share honey-sweet pastries!",
+        "growing": "When the holy month of Ramadan ends, families in Rabat put on new clothes. They visit relatives and share plates of honey-sweet pastries."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Surfers in Rabat ride ocean waves right below the ancient fortress walls, so you can see old stone towers and surfboards in the same view.",
+      "levels": {
+        "starter": "Surfers ride waves in Rabat! Old walls stand right above.",
+        "early": "Surfers in Rabat ride waves below old fortress walls. You can see towers and surfboards together!",
+        "growing": "In Rabat, surfers ride ocean waves right below ancient fortress walls. Old stone towers and surfboards show up in the same view!"
+      }
+    }
   ]
 }

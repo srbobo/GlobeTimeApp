@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-asia",
   "facts": [
-    { "topic": "geography", "text": "Pakistan is in South Asia, with India to the east, Afghanistan and Iran to the west, China to the north, and the Arabian Sea to the south." },
-    { "topic": "geography", "text": "K2, the second tallest mountain on Earth, is in northern Pakistan. It rises about 28,250 feet, only about 780 feet shorter than Mount Everest." },
-    { "topic": "geography", "text": "Five of the fourteen tallest mountains in the world are in Pakistan. Three great mountain ranges, the Himalayas, the Karakoram, and the Hindu Kush, all meet there." },
-    { "topic": "geography", "text": "The Indus River flows the whole length of Pakistan, from the mountains to the sea. Its water helps farmers grow much of the country's food." },
-    { "topic": "landmarks", "text": "The Badshahi Mosque in Lahore was built more than 300 years ago from red sandstone. It is one of the largest mosques in the world." },
-    { "topic": "landmarks", "text": "The Lahore Fort is a huge old palace with a hall covered in thousands of tiny mirrors. It is called the Sheesh Mahal, the Palace of Mirrors." },
-    { "topic": "landmarks", "text": "The Faisal Mosque in Islamabad is shaped like a giant desert tent. Including its courtyards, it can hold tens of thousands of people at once." },
-    { "topic": "history", "text": "Mohenjo-daro in Pakistan was one of the world's first big cities, built about 4,500 years ago. It had brick houses, wells, and even covered drains." },
-    { "topic": "history", "text": "The Karakoram Highway is one of the highest paved roads in the world. It follows the ancient Silk Road through the mountains between Pakistan and China." },
-    { "topic": "culture", "text": "The national dress of Pakistan is the shalwar kameez, loose pants with a long shirt, worn by both men and women." },
-    { "topic": "fun", "text": "Trucks in Pakistan are famous for being painted with bright flowers, birds, and swirling designs in every color, so they look like rolling works of art." },
-    { "topic": "food", "text": "Biryani is a favorite dish in Pakistan. Spiced rice and meat are cooked together in a big pot until every grain is full of flavor." },
-    { "topic": "food", "text": "Many Pakistani meals come with warm flatbread like naan or roti, often baked in a hot clay oven called a tandoor." },
-    { "topic": "food", "text": "Pakistan grows some of the sweetest mangoes in the world. The fruit is so loved that people call it the king of fruits." },
-    { "topic": "religion", "text": "Most people in Pakistan are Muslim, and the call to prayer can be heard from mosques five times each day." },
-    { "topic": "language", "text": "Urdu is the national language, and English is used in government and schools. People in Pakistan speak more than 70 languages, including Punjabi, Sindhi, and Pashto." },
-    { "topic": "population", "text": "With more than 230 million people, Pakistan is one of the five most populated countries in the world." },
-    { "topic": "population", "text": "Karachi, on the coast, is Pakistan's biggest city, home to more than 15 million people. Islamabad, the capital, is a newer city built in the 1960s." },
-    { "topic": "sports", "text": "Cricket is the most popular sport in Pakistan. Children play it in streets and fields everywhere, sometimes with a ball made of rolled-up tape." },
-    { "topic": "animals", "text": "The snow leopard, a rare spotted cat with a thick fluffy tail, lives high in Pakistan's northern mountains." },
-    { "topic": "animals", "text": "The markhor, Pakistan's national animal, is a wild goat with amazing twisted horns shaped like corkscrews." },
-    { "topic": "science", "text": "Doctor Abdus Salam from Pakistan won the Nobel Prize in Physics for his ideas about the tiny forces at work inside atoms." },
-    { "topic": "music", "text": "Qawwali is a kind of joyful spiritual music from Pakistan, with powerful singing, clapping, and harmoniums. A performance can go on for hours!" },
-    { "topic": "holidays", "text": "Families in Pakistan celebrate Eid with new clothes, sweet treats, and gifts of money for children called Eidi." },
-    { "topic": "people", "text": "Malala Yousafzai, a girl from Pakistan who spoke up so that every child could go to school, became the youngest person ever to win the Nobel Peace Prize." }
+    {
+      "topic": "geography",
+      "text": "Pakistan is in South Asia, with India to the east, Afghanistan and Iran to the west, China to the north, and the Arabian Sea to the south.",
+      "levels": {
+        "starter": "Pakistan is in Asia. It is by the Arabian Sea!",
+        "early": "Pakistan is in South Asia. Its neighbors include India, China, Iran, and Afghanistan. The Arabian Sea is to the south!",
+        "growing": "Pakistan is in South Asia. India is east, Afghanistan and Iran are west, and China is north. The Arabian Sea lies to the south."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "K2, the second tallest mountain on Earth, is in northern Pakistan. It rises about 28,250 feet, only about 780 feet shorter than Mount Everest.",
+      "levels": {
+        "starter": "K2 is a mountain in Pakistan. Only Everest is taller!",
+        "early": "K2 is the second tallest mountain on Earth. It is in northern Pakistan. Only Mount Everest is taller!",
+        "growing": "K2, in northern Pakistan, is the second tallest mountain on Earth. It rises about 28,250 feet, only about 780 feet shorter than Mount Everest!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Five of the fourteen tallest mountains in the world are in Pakistan. Three great mountain ranges, the Himalayas, the Karakoram, and the Hindu Kush, all meet there.",
+      "levels": {
+        "starter": "Pakistan has lots of very tall mountains! Three big ranges meet there.",
+        "early": "Five of the world's fourteen tallest mountains are in Pakistan! Three great mountain ranges meet there.",
+        "growing": "Five of the fourteen tallest mountains in the world are in Pakistan. Three great ranges, the Himalayas, the Karakoram, and the Hindu Kush, all meet there!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Indus River flows the whole length of Pakistan, from the mountains to the sea. Its water helps farmers grow much of the country's food.",
+      "levels": {
+        "starter": "The Indus River runs all through Pakistan. It helps farms grow food!",
+        "early": "The Indus River flows the whole length of Pakistan. Its water helps farmers grow much of the food!",
+        "growing": "The Indus River flows from the mountains to the sea, the whole length of Pakistan. Farmers use its water to grow much of the country's food."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Badshahi Mosque in Lahore was built more than 300 years ago from red sandstone. It is one of the largest mosques in the world.",
+      "levels": {
+        "starter": "The Badshahi Mosque is very big. It is made of red stone!",
+        "early": "The Badshahi Mosque in Lahore is over 300 years old. It is one of the world's largest mosques!",
+        "growing": "The Badshahi Mosque in Lahore was built from red sandstone more than 300 years ago. It is one of the largest mosques in the world."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Lahore Fort is a huge old palace with a hall covered in thousands of tiny mirrors. It is called the Sheesh Mahal, the Palace of Mirrors.",
+      "levels": {
+        "starter": "Lahore Fort is a big old palace. One hall has lots of tiny mirrors!",
+        "early": "The Lahore Fort is a huge palace. One hall is covered in thousands of tiny mirrors! It is the Palace of Mirrors.",
+        "growing": "The Lahore Fort is a huge old palace. One hall is covered in thousands of tiny mirrors. It is called the Sheesh Mahal, the Palace of Mirrors!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Faisal Mosque in Islamabad is shaped like a giant desert tent. Including its courtyards, it can hold tens of thousands of people at once.",
+      "levels": {
+        "starter": "The Faisal Mosque looks like a tent! Lots of people can fit there.",
+        "early": "The Faisal Mosque in Islamabad looks like a giant tent. Tens of thousands of people can fit there!",
+        "growing": "The Faisal Mosque in Islamabad is shaped like a giant desert tent. With its courtyards, it can hold tens of thousands of people at once!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Mohenjo-daro in Pakistan was one of the world's first big cities, built about 4,500 years ago. It had brick houses, wells, and even covered drains.",
+      "levels": {
+        "starter": "Mohenjo-daro was a big city long ago. It had brick houses!",
+        "early": "Mohenjo-daro was one of the world's first big cities. It was built about 4,500 years ago! It even had drains.",
+        "growing": "Built about 4,500 years ago, Mohenjo-daro was one of the world's first big cities. It had brick houses, wells, and even covered drains!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The Karakoram Highway is one of the highest paved roads in the world. It follows the ancient Silk Road through the mountains between Pakistan and China.",
+      "levels": {
+        "starter": "The Karakoram Highway is very high! It runs through the mountains.",
+        "early": "The Karakoram Highway links Pakistan and China. It is one of the world's highest paved roads! It follows the old Silk Road.",
+        "growing": "The Karakoram Highway, between Pakistan and China, is one of the world's highest paved roads. It winds through the mountains along the ancient Silk Road!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The national dress of Pakistan is the shalwar kameez, loose pants with a long shirt, worn by both men and women.",
+      "levels": {
+        "starter": "Pakistan's national dress is the shalwar kameez. Men and women wear it!",
+        "early": "The shalwar kameez is Pakistan's national dress. It is loose pants with a long shirt. Men and women both wear it!",
+        "growing": "Pakistan's national dress is the shalwar kameez, which is loose pants with a long shirt. Both men and women wear it."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Trucks in Pakistan are famous for being painted with bright flowers, birds, and swirling designs in every color, so they look like rolling works of art.",
+      "levels": {
+        "starter": "Pakistan's trucks have bright flowers and birds! They look like art.",
+        "early": "Trucks in Pakistan are painted with bright flowers and birds. They look like art on wheels!",
+        "growing": "Pakistan's trucks are famous for being painted in every color. Bright flowers, birds, and swirling designs make them look like rolling works of art!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Biryani is a favorite dish in Pakistan. Spiced rice and meat are cooked together in a big pot until every grain is full of flavor.",
+      "levels": {
+        "starter": "Biryani is rice and meat cooked together. People in Pakistan love it!",
+        "early": "Biryani is a favorite dish in Pakistan. Spiced rice and meat cook together in a big pot!",
+        "growing": "Biryani is a favorite dish in Pakistan. Spiced rice and meat cook together in a big pot. Every grain gets full of flavor!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Many Pakistani meals come with warm flatbread like naan or roti, often baked in a hot clay oven called a tandoor.",
+      "levels": {
+        "starter": "Pakistani meals often come with warm bread! Some bake in a hot clay oven.",
+        "early": "Many Pakistani meals come with warm naan or roti. It is often baked in a hot clay oven!",
+        "growing": "Warm flatbread like naan or roti comes with many Pakistani meals. It is often baked in a hot clay oven called a tandoor!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Pakistan grows some of the sweetest mangoes in the world. The fruit is so loved that people call it the king of fruits.",
+      "levels": {
+        "starter": "Pakistan grows very sweet mangoes. It is called the king of fruits!",
+        "early": "Pakistan grows some of the sweetest mangoes in the world. People call the mango the king of fruits!",
+        "growing": "Some of the sweetest mangoes in the world grow in Pakistan. The fruit is so loved that people call it the king of fruits!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Pakistan are Muslim, and the call to prayer can be heard from mosques five times each day.",
+      "levels": {
+        "starter": "Most people in Pakistan are Muslim. Mosques call people to prayer each day!",
+        "early": "Most people in Pakistan are Muslim. Mosques sound the call to prayer five times a day!",
+        "growing": "Most people in Pakistan are Muslim. Five times each day, the call to prayer can be heard from mosques."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Urdu is the national language, and English is used in government and schools. People in Pakistan speak more than 70 languages, including Punjabi, Sindhi, and Pashto.",
+      "levels": {
+        "starter": "Urdu is Pakistan's own language. People speak lots of others too!",
+        "early": "Urdu is the national language of Pakistan. People there speak more than 70 languages! English is used in schools.",
+        "growing": "Urdu is Pakistan's national language, and English is used in government and schools. People speak more than 70 languages, including Punjabi, Sindhi, and Pashto!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "With more than 230 million people, Pakistan is one of the five most populated countries in the world.",
+      "levels": {
+        "starter": "So many people live in Pakistan! Few countries have more.",
+        "early": "More than 230 million people live in Pakistan. It is one of the top five countries for people!",
+        "growing": "More than 230 million people live in Pakistan. That makes it one of the five most populated countries in the world!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Karachi, on the coast, is Pakistan's biggest city, home to more than 15 million people. Islamabad, the capital, is a newer city built in the 1960s.",
+      "levels": {
+        "starter": "Karachi is Pakistan's biggest city. It is by the sea!",
+        "early": "Karachi is Pakistan's biggest city. More than 15 million people live there! Islamabad, the capital, is a newer city.",
+        "growing": "Karachi, on the coast, is Pakistan's biggest city, with more than 15 million people. The capital, Islamabad, is a newer city that was built in the 1960s."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Cricket is the most popular sport in Pakistan. Children play it in streets and fields everywhere, sometimes with a ball made of rolled-up tape.",
+      "levels": {
+        "starter": "Pakistan loves cricket! Some kids make a ball from tape.",
+        "early": "Cricket is the most popular sport in Pakistan. Kids play it everywhere! Some use a ball of rolled-up tape.",
+        "growing": "Cricket is the most popular sport in Pakistan. Children play it in streets and fields everywhere. Sometimes they use a ball made of rolled-up tape!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The snow leopard, a rare spotted cat with a thick fluffy tail, lives high in Pakistan's northern mountains.",
+      "levels": {
+        "starter": "The snow leopard is a rare cat. It lives high up in Pakistan!",
+        "early": "The snow leopard is a rare, spotted cat. It has a thick, fluffy tail! It lives high in Pakistan's mountains.",
+        "growing": "The snow leopard is a rare spotted cat with a thick, fluffy tail. It lives high in the mountains of northern Pakistan."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The markhor, Pakistan's national animal, is a wild goat with amazing twisted horns shaped like corkscrews.",
+      "levels": {
+        "starter": "The markhor is a wild goat. Its horns twist round and round!",
+        "early": "The markhor is Pakistan's national animal. It is a wild goat with corkscrew horns!",
+        "growing": "Pakistan's national animal is the markhor. This wild goat has amazing twisted horns that are shaped like corkscrews!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Doctor Abdus Salam from Pakistan won the Nobel Prize in Physics for his ideas about the tiny forces at work inside atoms.",
+      "levels": {
+        "starter": "Abdus Salam won a Nobel Prize! His ideas were about tiny atoms.",
+        "early": "Abdus Salam from Pakistan won the Nobel Prize in Physics. His ideas were about tiny forces inside atoms!",
+        "growing": "Doctor Abdus Salam from Pakistan won the Nobel Prize in Physics. He was honored for his ideas about the tiny forces at work inside atoms."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Qawwali is a kind of joyful spiritual music from Pakistan, with powerful singing, clapping, and harmoniums. A performance can go on for hours!",
+      "levels": {
+        "starter": "Qawwali is happy music from Pakistan! It can go on for hours.",
+        "early": "Qawwali is joyful spiritual music from Pakistan. It has powerful singing and clapping! One show can last for hours.",
+        "growing": "Qawwali is a joyful kind of spiritual music from Pakistan. It has powerful singing, clapping, and harmoniums. A performance can go on for hours!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Families in Pakistan celebrate Eid with new clothes, sweet treats, and gifts of money for children called Eidi.",
+      "levels": {
+        "starter": "Families in Pakistan celebrate Eid! Kids get sweets and money.",
+        "early": "Pakistani families celebrate Eid with new clothes and sweets. Children get money gifts called Eidi!",
+        "growing": "In Pakistan, families celebrate Eid with new clothes and sweet treats. Children also get gifts of money called Eidi!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Malala Yousafzai, a girl from Pakistan who spoke up so that every child could go to school, became the youngest person ever to win the Nobel Peace Prize.",
+      "levels": {
+        "starter": "Malala spoke up so kids could learn. She won a big peace prize!",
+        "early": "Malala Yousafzai is from Pakistan. She spoke up so all kids could learn! She is the youngest Nobel Peace Prize winner ever.",
+        "growing": "Malala Yousafzai is from Pakistan. As a girl, she spoke up so that every child could go to school. She became the youngest person ever to win the Nobel Peace Prize!"
+      }
+    }
   ]
 }

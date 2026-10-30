@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-ny",
   "facts": [
-    { "topic": "population", "text": "New York is the biggest city in the United States. More than 8 million people live there, which is more people than live in most entire states." },
-    { "topic": "geography", "text": "New York City is made of five parts called boroughs: Manhattan, Brooklyn, Queens, the Bronx, and Staten Island. Four of the five are on islands!" },
-    { "topic": "people", "text": "Long before there were skyscrapers, the Lenape people lived on the island of Manhattan, and the name Manhattan comes from their language." },
-    { "topic": "landmarks", "text": "The Statue of Liberty stands on an island in New York Harbor holding a torch high in the air. She was a gift from France, and from her feet to the tip of her torch she is about 151 feet tall." },
-    { "topic": "landmarks", "text": "The Empire State Building has 102 floors and rises about 1,450 feet to the tip of its antenna. On a clear day you can see five states from the top." },
-    { "topic": "landmarks", "text": "Central Park is a giant green park right in the middle of Manhattan, bigger than 600 football fields. It has lakes, a zoo, a castle, a carousel, and miles of winding paths." },
-    { "topic": "landmarks", "text": "The Brooklyn Bridge, finished in 1883, was the longest suspension bridge in the world when it opened. People still walk and bike across it every day between Brooklyn and Manhattan." },
-    { "topic": "history", "text": "New York began as a small Dutch trading town called New Amsterdam about 400 years ago. When the English took over, they renamed it New York." },
-    { "topic": "history", "text": "New York was the very first capital of the United States. George Washington took his oath as the first president on a balcony on Wall Street in 1789." },
-    { "topic": "language", "text": "Around 800 different languages are spoken in New York City, more than in any other city in the world. Ride the subway and you might hear six languages before your stop." },
-    { "topic": "religion", "text": "New York has houses of worship for almost every faith. Saint Patrick's Cathedral rises among the skyscrapers of Fifth Avenue, and the city has more Jewish residents than any city outside Israel." },
-    { "topic": "food", "text": "New York is famous for its pizza. People fold a big thin slice in half and eat it while walking down the street." },
-    { "topic": "food", "text": "Bagels are a New York breakfast favorite. These chewy round rolls with a hole in the middle are boiled before they are baked, then often spread with cream cheese." },
-    { "topic": "culture", "text": "Broadway is New York's famous theater district, where dozens of plays and musicals are performed every night in grand old theaters with glowing signs." },
-    { "topic": "culture", "text": "Each neighborhood in New York has its own flavor. In Chinatown you can eat dumplings and shop for lanterns, while Harlem is famous for its music, dancing, and history." },
-    { "topic": "fun", "text": "New York's subway runs all day and all night, every day of the year. It has more than 470 stations, more than any other subway system in the world." },
-    { "topic": "fun", "text": "Grand Central Terminal in New York has a ceiling painted with the constellations of the night sky. The stars are painted backward, as if seen from the other side of the sky, and nobody ever changed them!" },
-    { "topic": "science", "text": "The American Museum of Natural History in New York has a model of a blue whale 94 feet long hanging from the ceiling, plus halls full of dinosaur skeletons." },
-    { "topic": "animals", "text": "Peregrine falcons, the fastest animals on Earth, nest on New York's skyscrapers and bridges, diving at pigeons at more than 200 miles per hour." },
-    { "topic": "sports", "text": "New York loves baseball, with two big-league teams, the Yankees in the Bronx and the Mets in Queens. Every fall, tens of thousands of runners race through all five boroughs in the New York City Marathon." },
-    { "topic": "music", "text": "Hip hop music was born at block parties in the Bronx in the 1970s, when DJs spun records and friends rapped rhymes over the beats." },
-    { "topic": "holidays", "text": "On New Year's Eve, huge crowds pack into Times Square to watch a giant glittering crystal ball slide down a pole as everyone counts down to midnight." },
-    { "topic": "holidays", "text": "On Thanksgiving morning, New York holds a giant parade with marching bands, floats, and enormous balloons shaped like cartoon characters floating above the streets." },
-    { "topic": "government", "text": "New York is home to the headquarters of the United Nations, where people from nearly every country in the world meet to talk about peace." },
-    { "topic": "geography", "text": "New York City sits where the Hudson River meets the Atlantic Ocean, and its deep, sheltered harbor is one of the best natural harbors in the world." }
+    {
+      "topic": "population",
+      "text": "New York is the biggest city in the United States. More than 8 million people live there, which is more people than live in most entire states.",
+      "levels": {
+        "starter": "New York is America's biggest city! So many people live there!",
+        "early": "New York is the biggest city in the United States. More than 8 million people live there!",
+        "growing": "New York is the biggest city in the United States. More than 8 million people live there, more than in most entire states!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "New York City is made of five parts called boroughs: Manhattan, Brooklyn, Queens, the Bronx, and Staten Island. Four of the five are on islands!",
+      "levels": {
+        "starter": "New York City has five parts. Four are on islands!",
+        "early": "New York City has five parts called boroughs. Four of the five are on islands!",
+        "growing": "New York City has five boroughs: Manhattan, Brooklyn, Queens, the Bronx, and Staten Island. Four of the five are on islands!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Long before there were skyscrapers, the Lenape people lived on the island of Manhattan, and the name Manhattan comes from their language.",
+      "levels": {
+        "starter": "Long ago, the Lenape lived on Manhattan. The name Manhattan comes from them!",
+        "early": "Long before skyscrapers, the Lenape people lived on Manhattan. The name Manhattan comes from their language!",
+        "growing": "Long before there were skyscrapers, the Lenape people lived on the island of Manhattan. The name Manhattan comes from their language."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Statue of Liberty stands on an island in New York Harbor holding a torch high in the air. She was a gift from France, and from her feet to the tip of her torch she is about 151 feet tall.",
+      "levels": {
+        "starter": "The Statue of Liberty is very tall. She was a gift from France!",
+        "early": "The Statue of Liberty holds a torch up high. She was a gift from France! She is about 151 feet tall.",
+        "growing": "The Statue of Liberty stands in New York Harbor. She was a gift from France. From her feet to the tip of her torch, she is about 151 feet tall!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Empire State Building has 102 floors and rises about 1,450 feet to the tip of its antenna. On a clear day you can see five states from the top.",
+      "levels": {
+        "starter": "The Empire State Building is very tall! From the top, you see five states!",
+        "early": "The Empire State Building has 102 floors! From the top, you can see five states!",
+        "growing": "The Empire State Building has 102 floors. It rises about 1,450 feet to the tip of its antenna! On a clear day, you can see five states from the top."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Central Park is a giant green park right in the middle of Manhattan, bigger than 600 football fields. It has lakes, a zoo, a castle, a carousel, and miles of winding paths.",
+      "levels": {
+        "starter": "Central Park is a giant park. It has a zoo and a castle!",
+        "early": "Central Park is a giant park in Manhattan. It has lakes, a zoo, a castle, and a carousel!",
+        "growing": "Central Park is a giant park right in the middle of Manhattan. It is bigger than 600 football fields! It has lakes, a zoo, a castle, a carousel, and miles of paths."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Brooklyn Bridge, finished in 1883, was the longest suspension bridge in the world when it opened. People still walk and bike across it every day between Brooklyn and Manhattan.",
+      "levels": {
+        "starter": "The Brooklyn Bridge is very old. People walk and bike on it!",
+        "early": "The Brooklyn Bridge was finished in 1883. It was the world's longest suspension bridge! People still walk across it.",
+        "growing": "The Brooklyn Bridge was finished in 1883. When it opened, it was the longest suspension bridge in the world! People still walk and bike across it between Brooklyn and Manhattan."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "New York began as a small Dutch trading town called New Amsterdam about 400 years ago. When the English took over, they renamed it New York.",
+      "levels": {
+        "starter": "New York was once called New Amsterdam! Then it got a new name.",
+        "early": "New York began as a Dutch town called New Amsterdam. The English took over and renamed it New York!",
+        "growing": "About 400 years ago, New York began as a Dutch trading town called New Amsterdam. When the English took over, they renamed it New York."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "New York was the very first capital of the United States. George Washington took his oath as the first president on a balcony on Wall Street in 1789.",
+      "levels": {
+        "starter": "New York was America's first capital! George Washington became president there.",
+        "early": "New York was the first capital of the United States! George Washington became president there in 1789.",
+        "growing": "New York was the very first capital of the United States. In 1789, George Washington took his oath as first president on a Wall Street balcony."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Around 800 different languages are spoken in New York City, more than in any other city in the world. Ride the subway and you might hear six languages before your stop.",
+      "levels": {
+        "starter": "New York has so many languages! No city has more.",
+        "early": "About 800 languages are spoken in New York City! That is more than in any other city.",
+        "growing": "Around 800 different languages are spoken in New York City. That is more than any other city in the world! On the subway, you might hear six languages before your stop."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "New York has houses of worship for almost every faith. Saint Patrick's Cathedral rises among the skyscrapers of Fifth Avenue, and the city has more Jewish residents than any city outside Israel.",
+      "levels": {
+        "starter": "New York has many places to pray. Saint Patrick's Cathedral is one!",
+        "early": "New York has houses of worship for almost every faith. Saint Patrick's Cathedral stands among tall skyscrapers!",
+        "growing": "New York has houses of worship for almost every faith. Saint Patrick's Cathedral rises among the skyscrapers of Fifth Avenue. The city has more Jewish residents than any city outside Israel."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "New York is famous for its pizza. People fold a big thin slice in half and eat it while walking down the street.",
+      "levels": {
+        "starter": "New York is famous for pizza! People fold the slice in half.",
+        "early": "New York is famous for its pizza. People fold a big, thin slice in half! Then they eat it while walking.",
+        "growing": "New York is famous for its pizza. People fold a big, thin slice in half. Then they eat it while walking down the street!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Bagels are a New York breakfast favorite. These chewy round rolls with a hole in the middle are boiled before they are baked, then often spread with cream cheese.",
+      "levels": {
+        "starter": "Bagels are round with a hole. People in New York love them!",
+        "early": "Bagels are a New York breakfast favorite. These chewy rolls are boiled, then baked! Many get cream cheese.",
+        "growing": "Bagels are a New York breakfast favorite. These chewy round rolls have a hole in the middle. They are boiled before they are baked, then often spread with cream cheese!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Broadway is New York's famous theater district, where dozens of plays and musicals are performed every night in grand old theaters with glowing signs.",
+      "levels": {
+        "starter": "Broadway is in New York. People put on shows there every night!",
+        "early": "Broadway is New York's famous theater district. Dozens of plays and musicals happen there every night!",
+        "growing": "Broadway is New York's famous theater district. Every night, dozens of plays and musicals are performed in grand theaters with glowing signs."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Each neighborhood in New York has its own flavor. In Chinatown you can eat dumplings and shop for lanterns, while Harlem is famous for its music, dancing, and history.",
+      "levels": {
+        "starter": "In Chinatown, you can eat dumplings! Harlem is famous for music.",
+        "early": "Each New York neighborhood has its own flavor. In Chinatown, you can eat dumplings! Harlem is famous for music and dancing.",
+        "growing": "Each neighborhood in New York has its own flavor. In Chinatown, you can eat dumplings and shop for lanterns. Harlem is famous for its music, dancing, and history."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "New York's subway runs all day and all night, every day of the year. It has more than 470 stations, more than any other subway system in the world.",
+      "levels": {
+        "starter": "The subway never stops in New York! It has lots of stations.",
+        "early": "New York's subway runs all day and all night! It has more than 470 stations. No subway in the world has more!",
+        "growing": "The New York subway never stops running, day or night, all year long. Its more than 470 stations are the most of any subway system in the world!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Grand Central Terminal in New York has a ceiling painted with the constellations of the night sky. The stars are painted backward, as if seen from the other side of the sky, and nobody ever changed them!",
+      "levels": {
+        "starter": "Grand Central has stars on its ceiling! They are painted backward.",
+        "early": "Grand Central Terminal has a ceiling painted with stars. The stars are backward! Nobody ever changed them.",
+        "growing": "Grand Central Terminal has a ceiling painted with the constellations. The stars are painted backward, as if seen from the other side of the sky. Nobody ever changed them!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The American Museum of Natural History in New York has a model of a blue whale 94 feet long hanging from the ceiling, plus halls full of dinosaur skeletons.",
+      "levels": {
+        "starter": "A museum has a giant whale model! There are dinosaur bones too.",
+        "early": "A New York museum has a model blue whale. It is 94 feet long and hangs from the ceiling!",
+        "growing": "The American Museum of Natural History is in New York. A model of a blue whale 94 feet long hangs from its ceiling. Its halls are full of dinosaur skeletons too!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Peregrine falcons, the fastest animals on Earth, nest on New York's skyscrapers and bridges, diving at pigeons at more than 200 miles per hour.",
+      "levels": {
+        "starter": "Falcons nest on New York buildings. They are the fastest animals on Earth!",
+        "early": "Peregrine falcons nest on New York's skyscrapers and bridges. They are the fastest animals on Earth!",
+        "growing": "Peregrine falcons, the fastest animals on Earth, nest on New York's skyscrapers and bridges. They dive at pigeons at more than 200 miles per hour!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "New York loves baseball, with two big-league teams, the Yankees in the Bronx and the Mets in Queens. Every fall, tens of thousands of runners race through all five boroughs in the New York City Marathon.",
+      "levels": {
+        "starter": "New York loves baseball! It has two big teams.",
+        "early": "New York loves baseball! It has the Yankees and the Mets. Each fall, thousands of runners race through the city!",
+        "growing": "New York has two big-league baseball teams, the Yankees and the Mets. Every fall, tens of thousands of runners race through all five boroughs. It is the New York City Marathon!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Hip hop music was born at block parties in the Bronx in the 1970s, when DJs spun records and friends rapped rhymes over the beats.",
+      "levels": {
+        "starter": "Hip hop music started in the Bronx! People rapped at parties.",
+        "early": "Hip hop was born at block parties in the Bronx. DJs spun records, and friends rapped rhymes!",
+        "growing": "Hip hop music was born at block parties in the Bronx in the 1970s. DJs spun records, and friends rapped rhymes over the beats!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On New Year's Eve, huge crowds pack into Times Square to watch a giant glittering crystal ball slide down a pole as everyone counts down to midnight.",
+      "levels": {
+        "starter": "A shiny ball slides down a pole! Crowds count down in Times Square.",
+        "early": "On New Year's Eve, crowds pack into Times Square. A giant crystal ball slides down a pole! Everyone counts down to midnight.",
+        "growing": "On New Year's Eve, huge crowds pack into Times Square. They watch a giant glittering crystal ball slide down a pole. Everyone counts down to midnight!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Thanksgiving morning, New York holds a giant parade with marching bands, floats, and enormous balloons shaped like cartoon characters floating above the streets.",
+      "levels": {
+        "starter": "On Thanksgiving, New York has a parade! Giant balloons float by.",
+        "early": "On Thanksgiving morning, New York holds a giant parade. Huge cartoon balloons float above the streets!",
+        "growing": "On Thanksgiving morning, New York holds a giant parade with marching bands and floats. Enormous balloons shaped like cartoon characters float above the streets!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "New York is home to the headquarters of the United Nations, where people from nearly every country in the world meet to talk about peace.",
+      "levels": {
+        "starter": "Many countries meet in New York. They talk about peace!",
+        "early": "The United Nations is in New York. People from almost every country meet there. They talk about peace!",
+        "growing": "New York is home to the headquarters of the United Nations. People from nearly every country in the world meet there to talk about peace."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "New York City sits where the Hudson River meets the Atlantic Ocean, and its deep, sheltered harbor is one of the best natural harbors in the world.",
+      "levels": {
+        "starter": "New York sits by the ocean. A big river meets the sea there!",
+        "early": "In New York, the Hudson River meets the Atlantic Ocean. The city's harbor is one of the world's best!",
+        "growing": "New York City sits where the Hudson River meets the Atlantic Ocean. Its deep, sheltered harbor is one of the best natural harbors in the world."
+      }
+    }
   ]
 }

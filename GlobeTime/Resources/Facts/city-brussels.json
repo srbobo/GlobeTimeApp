@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-bel",
   "facts": [
-    { "topic": "government", "text": "Brussels is the capital of Belgium and also the home of the European Union, where leaders from many countries meet, so it is often called the capital of Europe." },
-    { "topic": "landmarks", "text": "The Grand Place is Brussels' main square, surrounded by old guild houses trimmed in gold and a town hall with a tower about 315 feet tall." },
-    { "topic": "landmarks", "text": "Manneken Pis is a tiny bronze statue of a little boy peeing into a fountain, and he has a wardrobe of more than a thousand costumes that he wears on special days." },
-    { "topic": "landmarks", "text": "The Atomium is a giant sculpture of nine shiny steel balls connected by tubes, built for the 1958 World's Fair, and you can ride an escalator up inside it." },
-    { "topic": "science", "text": "The Atomium is shaped like a tiny iron crystal made 165 billion times bigger, and it stands about 335 feet tall." },
-    { "topic": "landmarks", "text": "At Mini-Europe in Brussels, you can walk among detailed little models of Europe's most famous buildings, from Big Ben to the Eiffel Tower." },
-    { "topic": "food", "text": "Brussels is famous for waffles. The Brussels waffle is big, rectangular and light, dusted with sugar or piled with whipped cream and strawberries." },
-    { "topic": "food", "text": "Belgians say they invented french fries, and in Brussels crispy fries are sold in paper cones with a dollop of mayonnaise on top." },
-    { "topic": "food", "text": "Pralines, chocolates with soft fillings inside, were invented in Brussels in 1912, and chocolate shops line the streets around the Grand Place." },
-    { "topic": "fun", "text": "Brussels sprouts, the little green vegetables that look like baby cabbages, are named after Brussels, where farmers grew them hundreds of years ago." },
-    { "topic": "language", "text": "Brussels has two official languages, French and Dutch, so every street sign is written in both, and the city's name is Bruxelles in one and Brussel in the other." },
-    { "topic": "population", "text": "About 1.2 million people live in Brussels, and they come from more than 180 countries, so you can hear dozens of languages on one street." },
-    { "topic": "religion", "text": "Most Belgians are Catholic, and the Cathedral of Saint Michael and Saint Gudula in Brussels has two tall stone towers and windows of brilliant stained glass." },
-    { "topic": "culture", "text": "Comic books are a big deal in Brussels. Tintin's creator Herge and the Smurfs' creator Peyo were both from the city, and giant comic murals cover its walls." },
-    { "topic": "culture", "text": "Every other summer, the Grand Place is covered with a huge flower carpet made of hundreds of thousands of begonias arranged in patterns." },
-    { "topic": "history", "text": "Brussels began about a thousand years ago as a village on an island in the Senne River, and the river was later covered over and still flows under the streets." },
-    { "topic": "history", "text": "Belgium became its own country in 1830, and Brussels was chosen as its capital." },
-    { "topic": "geography", "text": "Brussels lies near the center of Belgium, about 40 miles from the North Sea, with the ancient beech trees of the Sonian Forest at its edge." },
-    { "topic": "animals", "text": "Flocks of bright green parakeets fly wild over Brussels. They are the descendants of birds released from a park long ago that decided they liked the city." },
-    { "topic": "music", "text": "The Musical Instruments Museum in Brussels holds thousands of instruments, and visitors wear headphones that play each instrument's sound as they walk up to it." },
-    { "topic": "sports", "text": "Cycling is huge in Brussels, and the city's soccer team, Anderlecht, has won more Belgian championships than any other club." },
-    { "topic": "people", "text": "Audrey Hepburn, the famous movie star, was born in Brussels in 1929." },
-    { "topic": "fun", "text": "Manneken Pis has a little sister statue named Jeanneke Pis and even a dog statue named Zinneke Pis, both hidden in nearby streets." },
-    { "topic": "holidays", "text": "On Belgium's National Day, July 21, Brussels holds a big parade and fireworks, and in December a Christmas market with a giant Ferris wheel and ice rink." },
-    { "topic": "geography", "text": "Brussels is made up of 19 towns called communes, each with its own mayor and town hall, all joined together into one capital region." }
+    {
+      "topic": "government",
+      "text": "Brussels is the capital of Belgium and also the home of the European Union, where leaders from many countries meet, so it is often called the capital of Europe.",
+      "levels": {
+        "starter": "Brussels is the capital of Belgium. Many call it the capital of Europe!",
+        "early": "Brussels is the capital of Belgium. Leaders from many countries meet there. It is often called the capital of Europe!",
+        "growing": "Brussels is the capital of Belgium and the home of the European Union. Since leaders from many countries meet there, people often call it the capital of Europe."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Grand Place is Brussels' main square, surrounded by old guild houses trimmed in gold and a town hall with a tower about 315 feet tall.",
+      "levels": {
+        "starter": "The Grand Place is the main square. Its old houses have gold trim!",
+        "early": "The Grand Place is Brussels' main square. Its old houses are trimmed in gold! Its town hall has a very tall tower.",
+        "growing": "The Grand Place is the main square of Brussels. Old guild houses trimmed in gold surround it. Its town hall has a tower about 315 feet tall!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Manneken Pis is a tiny bronze statue of a little boy peeing into a fountain, and he has a wardrobe of more than a thousand costumes that he wears on special days.",
+      "levels": {
+        "starter": "Manneken Pis is a tiny boy statue. He has lots of outfits!",
+        "early": "Manneken Pis is a tiny statue of a little boy. He pees into a fountain! He has more than 1,000 costumes.",
+        "growing": "Manneken Pis is a tiny bronze statue of a little boy peeing into a fountain. He has more than a thousand costumes, which he wears on special days!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Atomium is a giant sculpture of nine shiny steel balls connected by tubes, built for the 1958 World's Fair, and you can ride an escalator up inside it.",
+      "levels": {
+        "starter": "The Atomium has nine big steel balls. You can ride up inside!",
+        "early": "The Atomium is made of nine shiny steel balls. Tubes join them together. You can ride an escalator inside!",
+        "growing": "The Atomium is a giant sculpture of nine shiny steel balls connected by tubes. It was built for the 1958 World's Fair. You can ride an escalator up inside!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Atomium is shaped like a tiny iron crystal made 165 billion times bigger, and it stands about 335 feet tall.",
+      "levels": {
+        "starter": "The Atomium is like a tiny crystal. But it is huge!",
+        "early": "The Atomium is shaped like a tiny iron crystal. It is 165 billion times bigger! It stands about 335 feet tall.",
+        "growing": "The Atomium is shaped like a tiny iron crystal, made 165 billion times bigger. It stands about 335 feet tall!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "At Mini-Europe in Brussels, you can walk among detailed little models of Europe's most famous buildings, from Big Ben to the Eiffel Tower.",
+      "levels": {
+        "starter": "Mini-Europe has little models of famous buildings! You can see Big Ben there!",
+        "early": "At Mini-Europe in Brussels, you can walk among little models. They show Big Ben, the Eiffel Tower, and more!",
+        "growing": "At Mini-Europe in Brussels, you can walk among detailed little models of Europe's famous buildings. They range from Big Ben to the Eiffel Tower!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Brussels is famous for waffles. The Brussels waffle is big, rectangular and light, dusted with sugar or piled with whipped cream and strawberries.",
+      "levels": {
+        "starter": "Brussels is famous for waffles! Some have cream and strawberries.",
+        "early": "Brussels is famous for its waffles. They are light and shaped like a rectangle. They come with sugar or cream and strawberries!",
+        "growing": "Brussels is famous for waffles. A Brussels waffle is big, rectangular, and light. It is dusted with sugar or piled with whipped cream and strawberries!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Belgians say they invented french fries, and in Brussels crispy fries are sold in paper cones with a dollop of mayonnaise on top.",
+      "levels": {
+        "starter": "Belgians say they made the first fries! They come in paper cones.",
+        "early": "Belgians say they invented french fries. In Brussels, fries come in paper cones. Mayonnaise goes on top!",
+        "growing": "Belgians say they invented french fries! In Brussels, fries are sold in paper cones, with a dollop of mayonnaise on top."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Pralines, chocolates with soft fillings inside, were invented in Brussels in 1912, and chocolate shops line the streets around the Grand Place.",
+      "levels": {
+        "starter": "Pralines were first made in Brussels! They are chocolates with soft middles.",
+        "early": "Pralines are chocolates with soft fillings. They were invented in Brussels in 1912! Chocolate shops line the streets near the Grand Place.",
+        "growing": "Pralines, which are chocolates with soft fillings, were invented in Brussels in 1912. Chocolate shops line the streets around the Grand Place."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Brussels sprouts, the little green vegetables that look like baby cabbages, are named after Brussels, where farmers grew them hundreds of years ago.",
+      "levels": {
+        "starter": "Brussels sprouts are named for Brussels! They look like baby cabbages.",
+        "early": "Brussels sprouts look like baby cabbages. They are named after Brussels! Farmers grew them there long ago.",
+        "growing": "Brussels sprouts are little green vegetables that look like baby cabbages. They are named after Brussels, where farmers grew them hundreds of years ago!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Brussels has two official languages, French and Dutch, so every street sign is written in both, and the city's name is Bruxelles in one and Brussel in the other.",
+      "levels": {
+        "starter": "French and Dutch are official in Brussels! Street signs show both.",
+        "early": "Brussels has two official languages, French and Dutch. Every street sign is in both! Its name is Bruxelles or Brussel.",
+        "growing": "Brussels has two official languages, French and Dutch, so every street sign uses both. The city's name is Bruxelles in one language and Brussel in the other!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 1.2 million people live in Brussels, and they come from more than 180 countries, so you can hear dozens of languages on one street.",
+      "levels": {
+        "starter": "Lots of people live in Brussels. They come from many lands!",
+        "early": "About 1.2 million people live in Brussels. They come from over 180 countries! You can hear dozens of languages on one street.",
+        "growing": "About 1.2 million people live in Brussels, and they come from more than 180 countries. On one street, you can hear dozens of languages!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most Belgians are Catholic, and the Cathedral of Saint Michael and Saint Gudula in Brussels has two tall stone towers and windows of brilliant stained glass.",
+      "levels": {
+        "starter": "Brussels has a cathedral with two towers! Its windows are full of color.",
+        "early": "Most Belgians are Catholic. A cathedral in Brussels has two tall stone towers. Its windows have bright stained glass!",
+        "growing": "Most Belgians are Catholic. In Brussels, the Cathedral of Saint Michael and Saint Gudula has two tall stone towers. Its windows are made of brilliant stained glass!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Comic books are a big deal in Brussels. Tintin's creator Herge and the Smurfs' creator Peyo were both from the city, and giant comic murals cover its walls.",
+      "levels": {
+        "starter": "Comics are big in Brussels! The Smurfs maker came from there.",
+        "early": "Brussels is big on comic books. The creators of Tintin and the Smurfs were from there! Comic murals cover its walls.",
+        "growing": "Comic books are a big deal in Brussels. Herge, who created Tintin, and Peyo, who created the Smurfs, were both from the city. Giant comic murals cover its walls!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every other summer, the Grand Place is covered with a huge flower carpet made of hundreds of thousands of begonias arranged in patterns.",
+      "levels": {
+        "starter": "Flowers make a huge carpet in Brussels! It happens every other summer.",
+        "early": "Every other summer, a flower carpet covers the Grand Place. It is made of hundreds of thousands of begonias!",
+        "growing": "Every other summer, the Grand Place is covered with a huge carpet of flowers. Hundreds of thousands of begonias are arranged in patterns to make it!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Brussels began about a thousand years ago as a village on an island in the Senne River, and the river was later covered over and still flows under the streets.",
+      "levels": {
+        "starter": "Brussels began on an island long ago. A river still runs under its streets!",
+        "early": "Brussels began on an island about 1,000 years ago. Later, the Senne River was covered over. It still flows under the streets!",
+        "growing": "Brussels began as a village on an island in the Senne River. That was about a thousand years ago. The river was later covered, but it still flows under the streets!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Belgium became its own country in 1830, and Brussels was chosen as its capital.",
+      "levels": {
+        "starter": "Belgium became a country long ago. Brussels was picked as its capital!",
+        "early": "Belgium became its own country in 1830. Brussels was chosen to be its capital!",
+        "growing": "In 1830, Belgium became its own country. Brussels was chosen as the capital of the new nation."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Brussels lies near the center of Belgium, about 40 miles from the North Sea, with the ancient beech trees of the Sonian Forest at its edge.",
+      "levels": {
+        "starter": "Brussels is near the middle of Belgium. A forest is at its edge!",
+        "early": "Brussels lies near the center of Belgium. The North Sea is about 40 miles away. Old beech trees grow at its edge!",
+        "growing": "Brussels lies near the center of Belgium, about 40 miles from the North Sea. The ancient beech trees of the Sonian Forest grow at its edge."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Flocks of bright green parakeets fly wild over Brussels. They are the descendants of birds released from a park long ago that decided they liked the city.",
+      "levels": {
+        "starter": "Bright green parakeets fly over Brussels! They like the city.",
+        "early": "Green parakeets fly wild over Brussels. Long ago, some birds were let go from a park. They liked the city and stayed!",
+        "growing": "Flocks of bright green parakeets fly wild over Brussels. Long ago, their ancestors were released from a park. Those birds decided they liked the city!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The Musical Instruments Museum in Brussels holds thousands of instruments, and visitors wear headphones that play each instrument's sound as they walk up to it.",
+      "levels": {
+        "starter": "Brussels has a museum full of instruments. You can hear each one play!",
+        "early": "The Musical Instruments Museum is in Brussels. It has thousands of instruments! Walk up to one to hear how it sounds.",
+        "growing": "The Musical Instruments Museum in Brussels holds thousands of instruments. As visitors walk up to each one, their headphones play its sound!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Cycling is huge in Brussels, and the city's soccer team, Anderlecht, has won more Belgian championships than any other club.",
+      "levels": {
+        "starter": "Anderlecht is a soccer team in Brussels. It has won the most in Belgium!",
+        "early": "Cycling is huge in Brussels. Its soccer team is called Anderlecht. It has won the most Belgian titles of any club!",
+        "growing": "Brussels loves cycling. Its soccer team, Anderlecht, has won more Belgian championships than any other club!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Audrey Hepburn, the famous movie star, was born in Brussels in 1929.",
+      "levels": {
+        "starter": "Audrey Hepburn was born in Brussels! She was a movie star.",
+        "early": "Audrey Hepburn was a famous movie star. She was born in Brussels in 1929!",
+        "growing": "In 1929, a baby named Audrey Hepburn was born in Brussels. She grew up to be a famous movie star!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Manneken Pis has a little sister statue named Jeanneke Pis and even a dog statue named Zinneke Pis, both hidden in nearby streets.",
+      "levels": {
+        "starter": "Manneken Pis has a sister statue! There is a dog statue too.",
+        "early": "Manneken Pis has a little sister statue, Jeanneke Pis. There is even a dog statue, Zinneke Pis! Both hide on nearby streets.",
+        "growing": "Manneken Pis has a little sister statue named Jeanneke Pis. There is even a dog statue named Zinneke Pis. Both are hidden in nearby streets!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Belgium's National Day, July 21, Brussels holds a big parade and fireworks, and in December a Christmas market with a giant Ferris wheel and ice rink.",
+      "levels": {
+        "starter": "Brussels has fireworks in July. December brings a Christmas market!",
+        "early": "Brussels has a big parade and fireworks on July 21. Its December Christmas market has a giant Ferris wheel!",
+        "growing": "On Belgium's National Day, July 21, Brussels holds a big parade and fireworks. In December, its Christmas market has a giant Ferris wheel and an ice rink!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Brussels is made up of 19 towns called communes, each with its own mayor and town hall, all joined together into one capital region.",
+      "levels": {
+        "starter": "Brussels is made of lots of towns! Each has its own mayor.",
+        "early": "Brussels is made up of 19 towns called communes. Each one has its own mayor and town hall!",
+        "growing": "Brussels is really 19 towns, called communes. Each has its own mayor and town hall, but all join into one capital region."
+      }
+    }
   ]
 }

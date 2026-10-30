@@ -50,7 +50,8 @@ BANNED_PATTERNS = [
     (re.compile(r"\b(20[2-9]\d)\b"), "mentions a very recent year (facts should be timeless)"),
 ]
 SENTENCE_END = re.compile(r"[.!?]$")
-SENTENCE_SPLIT = re.compile(r"(?<=[.!?])\s+")
+# A title ("Mr.") or a period before a lowercase word ("T. rex") does not end a sentence.
+TITLE = re.compile(r"(?:Mr|Mrs|Ms|Dr)\.")
 
 # Reading levels (easiest first). The original "text" is the fourth, Storyteller level.
 # Limits target approximate Lexile bands by capping sentence length and long lowercase words.
@@ -63,7 +64,18 @@ LEVEL_RULES = {
 
 
 def sentences_of(text: str) -> list[str]:
-    return [s for s in SENTENCE_SPLIT.split(text.strip()) if s]
+    sentences, current = [], []
+    words = text.split()
+    for index, word in enumerate(words):
+        current.append(word)
+        next_word = words[index + 1] if index + 1 < len(words) else ""
+        continues = TITLE.fullmatch(word) or next_word[:1].islower()
+        if word[-1] in ".!?" and not continues:
+            sentences.append(" ".join(current))
+            current = []
+    if current:
+        sentences.append(" ".join(current))
+    return sentences
 
 
 def long_lowercase_words(text: str, min_letters: int) -> list[str]:

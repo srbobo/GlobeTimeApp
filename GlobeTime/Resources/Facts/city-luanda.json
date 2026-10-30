@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-ago",
   "facts": [
-    { "topic": "geography", "text": "Luanda sits on the west coast of Africa, right on the Atlantic Ocean, and it is the capital and biggest city of the country of Angola." },
-    { "topic": "geography", "text": "A long, thin strip of sand called the Ilha de Luanda curves out into the ocean in front of the city, protecting a calm bay full of boats." },
-    { "topic": "population", "text": "More than 8 million people live in and around Luanda, making it one of the biggest cities in all of Africa." },
-    { "topic": "population", "text": "Luanda has grown so fast that it is now one of the largest Portuguese-speaking cities in the world, much bigger than Lisbon, the capital of Portugal." },
-    { "topic": "language", "text": "People in Luanda speak Portuguese, because Angola was ruled by Portugal for hundreds of years. Many families also speak an African language called Kimbundu." },
-    { "topic": "history", "text": "Portuguese sailors founded Luanda in 1576, which makes it one of the oldest cities built by Europeans in all of Africa south of the Sahara Desert." },
-    { "topic": "history", "text": "For a long time Luanda was ruled by Portugal, and Angola finally became its own independent country in 1975, with Luanda as its capital." },
-    { "topic": "landmarks", "text": "The Fortress of Saint Michael sits on a hill above the bay. It was built more than 400 years ago, and its thick old walls still look out over the city." },
-    { "topic": "landmarks", "text": "One of Luanda's most famous buildings is the Iron Palace, a fancy yellow building made of iron panels that many people believe was designed by the team behind the Eiffel Tower." },
-    { "topic": "landmarks", "text": "A tall tower shaped like a rocket rises near the bay. It is a monument to Agostinho Neto, Angola's first president, and it is one of the tallest things in the city." },
-    { "topic": "landmarks", "text": "The Marginal is a wide, palm-lined walkway that curves along Luanda's bay, where families stroll, jog, and watch the boats in the evening." },
-    { "topic": "food", "text": "A favorite food in Luanda is funge, a thick, smooth porridge made from cassava or corn flour, eaten by scooping up tasty sauces and stews." },
-    { "topic": "food", "text": "Muamba de galinha is a famous Luanda dish of chicken cooked slowly in red palm oil with okra and garlic, and many people call it Angola's national dish." },
-    { "topic": "food", "text": "On the beaches of the Ilha de Luanda, people eat mufete, which is fresh grilled fish served with beans, sweet potatoes, and plantains." },
-    { "topic": "culture", "text": "Luanda is the birthplace of kizomba, a slow, smooth partner dance that is now danced in cities all over the world." },
-    { "topic": "religion", "text": "Most people in Luanda are Christian, and many are Catholic. The city has some of the oldest churches in southern Africa, built by the Portuguese in the 1600s." },
-    { "topic": "music", "text": "A fast, bouncy dance music called kuduro was invented in Luanda, and it got its funny name from the stiff, bouncy way the dancers move to it." },
-    { "topic": "music", "text": "Semba is a lively, older style of music and dance from Angola that fills the air in Luanda, and some say it helped inspire samba in Brazil." },
-    { "topic": "holidays", "text": "Every year Luanda celebrates Carnival with parades along the bay, where groups in colorful costumes dance and drum for hours as crowds cheer them on." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Luanda, and the city's huge stadium, named for the eleventh of November, Angola's independence day, can hold about 50,000 fans." },
-    { "topic": "sports", "text": "Basketball is very popular in Luanda too, and Angola's national team, based in the city, has won the African championship many times." },
-    { "topic": "people", "text": "A statue of Queen Nzinga stands in Luanda. She was a clever and brave queen who ruled kingdoms in this part of Africa about 400 years ago." },
-    { "topic": "science", "text": "Even though Luanda is in the tropics, it gets very little rain, because a cold ocean current from the south, called the Benguela Current, keeps the air dry." },
-    { "topic": "animals", "text": "About an hour's drive south of Luanda is Kissama National Park, where elephants, giraffes, and zebras roam, so city families can see wild animals on a weekend trip." },
-    { "topic": "government", "text": "Luanda is where Angola's president and government work, in an old hilltop neighborhood called the Cidade Alta, which means Upper City." }
+    {
+      "topic": "geography",
+      "text": "Luanda sits on the west coast of Africa, right on the Atlantic Ocean, and it is the capital and biggest city of the country of Angola.",
+      "levels": {
+        "starter": "Luanda is by the sea. It is Angola's biggest city!",
+        "early": "Luanda is on the west coast of Africa. It is the capital and biggest city of Angola!",
+        "growing": "Luanda sits right on the Atlantic Ocean, on Africa's west coast. It is both the capital and the biggest city of Angola."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "A long, thin strip of sand called the Ilha de Luanda curves out into the ocean in front of the city, protecting a calm bay full of boats.",
+      "levels": {
+        "starter": "Sand curves out into the ocean. It keeps a bay calm for boats!",
+        "early": "The Ilha de Luanda is a long strip of sand. It protects a calm bay full of boats!",
+        "growing": "In front of Luanda, a long, thin strip of sand curves out into the ocean. It is called the Ilha de Luanda. It protects a calm bay full of boats!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 8 million people live in and around Luanda, making it one of the biggest cities in all of Africa.",
+      "levels": {
+        "starter": "So many people live in Luanda! It is one of Africa's biggest cities.",
+        "early": "More than 8 million people live in and around Luanda. It is one of the biggest cities in Africa!",
+        "growing": "More than 8 million people live in and around Luanda. That makes it one of the biggest cities in all of Africa!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Luanda has grown so fast that it is now one of the largest Portuguese-speaking cities in the world, much bigger than Lisbon, the capital of Portugal.",
+      "levels": {
+        "starter": "Luanda has grown very fast! It is bigger than Lisbon.",
+        "early": "Luanda has grown very fast. It is much bigger than Lisbon, the capital of Portugal!",
+        "growing": "Luanda has grown very fast. It is one of the largest Portuguese-speaking cities in the world. It is much bigger than Lisbon, Portugal's capital!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Luanda speak Portuguese, because Angola was ruled by Portugal for hundreds of years. Many families also speak an African language called Kimbundu.",
+      "levels": {
+        "starter": "People in Luanda speak Portuguese. Many also speak Kimbundu!",
+        "early": "People in Luanda speak Portuguese. Portugal ruled Angola for hundreds of years! Many families also speak Kimbundu.",
+        "growing": "People in Luanda speak Portuguese because Portugal ruled Angola for hundreds of years. Many families also speak Kimbundu, an African language."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Portuguese sailors founded Luanda in 1576, which makes it one of the oldest cities built by Europeans in all of Africa south of the Sahara Desert.",
+      "levels": {
+        "starter": "Sailors from Portugal started Luanda long ago! It is very old.",
+        "early": "Portuguese sailors founded Luanda in 1576. It is a very old city!",
+        "growing": "Portuguese sailors founded Luanda in 1576. South of the Sahara, it is one of Africa's oldest cities built by Europeans!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "For a long time Luanda was ruled by Portugal, and Angola finally became its own independent country in 1975, with Luanda as its capital.",
+      "levels": {
+        "starter": "Angola became its own country. Luanda is its capital!",
+        "early": "For a long time, Portugal ruled Luanda. In 1975, Angola became its own country! Luanda became its capital.",
+        "growing": "Portugal ruled Luanda for a long time. In 1975, Angola finally became its own independent country, with Luanda as its capital."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Fortress of Saint Michael sits on a hill above the bay. It was built more than 400 years ago, and its thick old walls still look out over the city.",
+      "levels": {
+        "starter": "An old fort sits on a hill. It looks out over the city!",
+        "early": "The Fortress of Saint Michael sits on a hill. It was built more than 400 years ago!",
+        "growing": "The Fortress of Saint Michael sits on a hill above the bay. It was built more than 400 years ago. Its thick old walls still look out over Luanda!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "One of Luanda's most famous buildings is the Iron Palace, a fancy yellow building made of iron panels that many people believe was designed by the team behind the Eiffel Tower.",
+      "levels": {
+        "starter": "The Iron Palace is yellow. It is made of iron!",
+        "early": "The Iron Palace is a fancy yellow iron building. Many think the Eiffel Tower team designed it!",
+        "growing": "The Iron Palace is one of Luanda's most famous buildings. It is fancy, yellow, and made of iron panels. Many believe the team behind the Eiffel Tower designed it."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A tall tower shaped like a rocket rises near the bay. It is a monument to Agostinho Neto, Angola's first president, and it is one of the tallest things in the city.",
+      "levels": {
+        "starter": "A tall tower looks like a rocket! It honors Angola's first president.",
+        "early": "A tall tower by the bay looks like a rocket. It honors Angola's first president!",
+        "growing": "A tall tower shaped like a rocket rises near the bay. It honors Agostinho Neto, Angola's first president. It is one of the tallest things in Luanda!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Marginal is a wide, palm-lined walkway that curves along Luanda's bay, where families stroll, jog, and watch the boats in the evening.",
+      "levels": {
+        "starter": "Palms line a path by the bay. Families walk there in the evening!",
+        "early": "The Marginal is a wide walkway by Luanda's bay. Families walk, jog, and watch the boats!",
+        "growing": "The Marginal is a wide walkway lined with palm trees. It curves along Luanda's bay. In the evening, families stroll, jog, and watch the boats there."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite food in Luanda is funge, a thick, smooth porridge made from cassava or corn flour, eaten by scooping up tasty sauces and stews.",
+      "levels": {
+        "starter": "Funge is a thick, smooth porridge. You scoop up sauce with it!",
+        "early": "Funge is a favorite food in Luanda. It is a thick porridge for scooping up stews!",
+        "growing": "A favorite food in Luanda is funge, a thick, smooth porridge. It is made from cassava or corn flour. People eat it by scooping up tasty sauces and stews!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Muamba de galinha is a famous Luanda dish of chicken cooked slowly in red palm oil with okra and garlic, and many people call it Angola's national dish.",
+      "levels": {
+        "starter": "Muamba de galinha is a chicken dish. Many call it Angola's national dish!",
+        "early": "Muamba de galinha is chicken cooked in red palm oil. Many people call it Angola's national dish!",
+        "growing": "Muamba de galinha is a famous Luanda dish. Chicken is cooked slowly in red palm oil with okra and garlic. Many people call it Angola's national dish!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "On the beaches of the Ilha de Luanda, people eat mufete, which is fresh grilled fish served with beans, sweet potatoes, and plantains.",
+      "levels": {
+        "starter": "Mufete is fresh grilled fish. People eat it on the beach!",
+        "early": "People eat mufete on the beaches of the Ilha. It is grilled fish with beans!",
+        "growing": "On the beaches of the Ilha de Luanda, people eat mufete. It is fresh grilled fish served with beans, sweet potatoes, and plantains!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Luanda is the birthplace of kizomba, a slow, smooth partner dance that is now danced in cities all over the world.",
+      "levels": {
+        "starter": "Kizomba is a slow dance from Luanda. People dance it all over the world!",
+        "early": "Kizomba is a slow, smooth dance for partners. It began in Luanda. Now it is danced all over the world!",
+        "growing": "Luanda is the birthplace of kizomba, a slow, smooth partner dance. Now it is danced in cities all over the world!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Luanda are Christian, and many are Catholic. The city has some of the oldest churches in southern Africa, built by the Portuguese in the 1600s.",
+      "levels": {
+        "starter": "Most people in Luanda are Christian. Some churches are very old!",
+        "early": "Most people in Luanda are Christian. Some of its churches were built in the 1600s!",
+        "growing": "Most people in Luanda are Christian, and many are Catholic. Luanda has some of the oldest churches in southern Africa. The Portuguese built them in the 1600s."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "A fast, bouncy dance music called kuduro was invented in Luanda, and it got its funny name from the stiff, bouncy way the dancers move to it.",
+      "levels": {
+        "starter": "Kuduro is fast, bouncy music. It was made up in Luanda!",
+        "early": "Kuduro is a fast, bouncy dance music from Luanda. Its funny name comes from the stiff way dancers move!",
+        "growing": "Kuduro, a fast and bouncy dance music, was invented in Luanda. It got its funny name from the stiff, bouncy way the dancers move!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Semba is a lively, older style of music and dance from Angola that fills the air in Luanda, and some say it helped inspire samba in Brazil.",
+      "levels": {
+        "starter": "Semba is a lively dance from Angola. Some say it inspired samba!",
+        "early": "Semba is a lively music and dance from Angola. Some say it helped inspire samba in Brazil!",
+        "growing": "Semba is a lively, older style of music and dance from Angola. It fills the air in Luanda. Some people say it helped inspire samba in Brazil!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every year Luanda celebrates Carnival with parades along the bay, where groups in colorful costumes dance and drum for hours as crowds cheer them on.",
+      "levels": {
+        "starter": "Luanda has Carnival every year! People dance in bright costumes.",
+        "early": "Every year, Luanda has Carnival parades by the bay. Groups in colorful costumes dance and drum!",
+        "growing": "Every year, Luanda celebrates Carnival with parades along the bay. Groups in colorful costumes dance and drum for hours as crowds cheer!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Luanda, and the city's huge stadium, named for the eleventh of November, Angola's independence day, can hold about 50,000 fans.",
+      "levels": {
+        "starter": "People in Luanda love soccer! The big stadium holds lots of fans.",
+        "early": "Soccer is the favorite sport in Luanda. Its huge stadium can hold about 50,000 fans!",
+        "growing": "Soccer is the favorite sport in Luanda. The city's huge stadium is named for November 11, Angola's independence day. It can hold about 50,000 fans!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Basketball is very popular in Luanda too, and Angola's national team, based in the city, has won the African championship many times.",
+      "levels": {
+        "starter": "Basketball is big in Luanda! Angola's team has won many times.",
+        "early": "Basketball is very popular in Luanda. Angola's team has won the African championship many times!",
+        "growing": "Basketball is very popular in Luanda too. Angola's national team is based in the city. It has won the African championship many times!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "A statue of Queen Nzinga stands in Luanda. She was a clever and brave queen who ruled kingdoms in this part of Africa about 400 years ago.",
+      "levels": {
+        "starter": "Queen Nzinga was clever and brave. Her statue is in Luanda!",
+        "early": "A statue of Queen Nzinga stands in Luanda. She was a clever and brave queen long ago!",
+        "growing": "Queen Nzinga was a clever and brave queen. About 400 years ago, she ruled kingdoms in this part of Africa. Her statue stands in Luanda."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Even though Luanda is in the tropics, it gets very little rain, because a cold ocean current from the south, called the Benguela Current, keeps the air dry.",
+      "levels": {
+        "starter": "Luanda gets very little rain. A cold sea current keeps it dry!",
+        "early": "Luanda is in the tropics. But it gets very little rain! A cold ocean current keeps the air dry.",
+        "growing": "Luanda is in the tropics, but it gets very little rain. A cold ocean current from the south, called the Benguela Current, keeps the air dry."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "About an hour's drive south of Luanda is Kissama National Park, where elephants, giraffes, and zebras roam, so city families can see wild animals on a weekend trip.",
+      "levels": {
+        "starter": "Near Luanda, elephants and zebras roam! People drive out to see them.",
+        "early": "Kissama National Park is about an hour from Luanda. Elephants, giraffes, and zebras roam there!",
+        "growing": "About an hour's drive south of Luanda is Kissama National Park. Elephants, giraffes, and zebras roam there. City families can visit them on a weekend trip!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Luanda is where Angola's president and government work, in an old hilltop neighborhood called the Cidade Alta, which means Upper City.",
+      "levels": {
+        "starter": "Angola's leaders work up on a hill! The spot is called Upper City.",
+        "early": "Angola's president works in Luanda. The spot is an old hilltop area called Upper City!",
+        "growing": "Angola's president and government work in Luanda. They are in an old hilltop neighborhood called the Cidade Alta, which means Upper City."
+      }
+    }
   ]
 }

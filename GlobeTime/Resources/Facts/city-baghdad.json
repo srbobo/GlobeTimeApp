@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-irq",
   "facts": [
-    { "topic": "geography", "text": "Baghdad is built along the Tigris River, which curves through the middle of the city. About a dozen bridges link the two sides." },
-    { "topic": "geography", "text": "Baghdad lies between two great rivers, the Tigris and the Euphrates. The ancient Greeks called this land Mesopotamia, which means the land between the rivers." },
-    { "topic": "geography", "text": "Summers in Baghdad are some of the hottest of any big city on Earth, with temperatures often climbing above 110 degrees. Date palms line the streets and offer welcome shade." },
-    { "topic": "population", "text": "More than seven million people live in Baghdad, which makes it one of the largest cities in the Middle East." },
-    { "topic": "landmarks", "text": "The Mustansiriya School in Baghdad opened almost 800 years ago and is one of the oldest universities in the world. Its old brick walls still stand beside the Tigris." },
-    { "topic": "landmarks", "text": "The Iraq Museum in Baghdad holds treasures from the world's first cities, including carved stone vases and golden jewelry made more than 4,000 years ago." },
-    { "topic": "landmarks", "text": "Mutanabbi Street is Baghdad's famous street of books. Every Friday, sellers spread books out on tables and sidewalks, and people browse for hours, then sip tea in an old cafe nearby." },
-    { "topic": "landmarks", "text": "The Kadhimiya shrine in Baghdad gleams with two golden domes and four golden minarets. Its courtyard fills with visitors from near and far." },
-    { "topic": "language", "text": "People in Baghdad speak Arabic, which is written from right to left. Many people say the city's name comes from old Persian words meaning gift of God." },
-    { "topic": "language", "text": "The word algebra comes from a math book written in Baghdad more than 1,000 years ago by a scholar named al-Khwarizmi. The word algorithm comes from his name!" },
-    { "topic": "food", "text": "Baghdad's most famous dish is masgouf, a big river fish split open and slow-cooked standing up around a wood fire for hours. Families eat it by the Tigris at night." },
-    { "topic": "food", "text": "For breakfast, people in Baghdad love kahi, flaky layered pastry topped with thick cream called geymar and a drizzle of syrup." },
-    { "topic": "food", "text": "Iraq grows many kinds of dates, and in Baghdad people dip them in a sweet syrup made from dates mixed with sesame paste. Hot sweet tea is served in small glasses all day long." },
-    { "topic": "culture", "text": "The stories of Aladdin, Sinbad, and Ali Baba from One Thousand and One Nights are set in old Baghdad. A statue by the river shows Scheherazade telling her tales to the king." },
-    { "topic": "culture", "text": "People in Baghdad love games. In tea houses, men play dominoes and backgammon, and during Ramadan nights, teams play mheibes, trying to guess which fist is hiding a ring just by watching faces." },
-    { "topic": "religion", "text": "Most people in Baghdad are Muslim, and the call to prayer sounds from mosques across the city five times a day. Baghdad also has old Christian churches, and Iraq's Christians are among the oldest Christian communities in the world." },
-    { "topic": "history", "text": "Baghdad was founded in the year 762 as a perfectly round city with thick walls and four gates. Builders drew its circle on the ground with lines of ash before they started." },
-    { "topic": "history", "text": "About 1,000 years ago, Baghdad was one of the biggest and smartest cities in the world. Scholars at its House of Wisdom translated books from Greek, Persian, and Indian into Arabic." },
-    { "topic": "science", "text": "Scientists in old Baghdad invented amazing things. Three brothers wrote a Book of Ingenious Devices describing trick fountains, automatic lamps, and a flute that played by itself." },
-    { "topic": "animals", "text": "Big river carp swim in the Tigris, and fishermen in small boats catch them to sell in Baghdad's markets. Keeping and flying pigeons from flat rooftops is a favorite hobby in the city." },
-    { "topic": "sports", "text": "Soccer is the most loved sport in Baghdad. Kids play in every neighborhood, and when Iraq's national team wins, the whole city celebrates with honking horns and flags." },
-    { "topic": "music", "text": "The oud, a pear-shaped instrument with a bent-back neck and a deep, warm sound, is the heart of music in Baghdad. Some of the world's greatest oud players have come from the city." },
-    { "topic": "holidays", "text": "During Eid, children in Baghdad get new clothes and small gifts of money, and families bake klecha, cookies stuffed with dates or nuts, to share with neighbors." },
-    { "topic": "government", "text": "Baghdad is the capital of Iraq, where the country's leaders meet. It has been an important capital city for more than 1,200 years." },
-    { "topic": "fun", "text": "On hot summer nights, many families in Baghdad sleep on their flat rooftops under the stars, where a breeze makes it cooler than inside." }
+    {
+      "topic": "geography",
+      "text": "Baghdad is built along the Tigris River, which curves through the middle of the city. About a dozen bridges link the two sides.",
+      "levels": {
+        "starter": "A river runs through Baghdad. Lots of bridges cross it!",
+        "early": "The Tigris River curves through Baghdad. About a dozen bridges join the two sides!",
+        "growing": "The Tigris River curves right through the middle of Baghdad. About a dozen bridges link the two sides of the city."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Baghdad lies between two great rivers, the Tigris and the Euphrates. The ancient Greeks called this land Mesopotamia, which means the land between the rivers.",
+      "levels": {
+        "starter": "Baghdad is between two rivers. The land's old name means just that!",
+        "early": "Baghdad lies between two great rivers. Long ago, Greeks called this land Mesopotamia. It means the land between the rivers!",
+        "growing": "Baghdad lies between two great rivers, the Tigris and the Euphrates. The ancient Greeks named this land Mesopotamia, meaning the land between the rivers."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Summers in Baghdad are some of the hottest of any big city on Earth, with temperatures often climbing above 110 degrees. Date palms line the streets and offer welcome shade.",
+      "levels": {
+        "starter": "Baghdad summers are so hot! Date palm trees give shade.",
+        "early": "Baghdad summers often go above 110 degrees! Few big cities on Earth are this hot. Date palms give shade.",
+        "growing": "Summers in Baghdad are some of the hottest of any big city on Earth. Temperatures often climb above 110 degrees, and date palms offer shade."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than seven million people live in Baghdad, which makes it one of the largest cities in the Middle East.",
+      "levels": {
+        "starter": "So many people live in Baghdad! It is a very big city.",
+        "early": "More than 7 million people live in Baghdad. That makes it one of the Middle East's biggest cities!",
+        "growing": "More than seven million people live in Baghdad. That makes it one of the largest cities in the Middle East."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Mustansiriya School in Baghdad opened almost 800 years ago and is one of the oldest universities in the world. Its old brick walls still stand beside the Tigris.",
+      "levels": {
+        "starter": "A school in Baghdad is very old. Its walls still stand!",
+        "early": "The Mustansiriya School in Baghdad is almost 800 years old. It is one of the oldest colleges in the world!",
+        "growing": "The Mustansiriya School in Baghdad opened almost 800 years ago. It is one of the oldest universities in the world. Its brick walls still stand by the Tigris."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Iraq Museum in Baghdad holds treasures from the world's first cities, including carved stone vases and golden jewelry made more than 4,000 years ago.",
+      "levels": {
+        "starter": "A Baghdad museum has old gold jewelry. It is so old!",
+        "early": "The Iraq Museum is in Baghdad. It has treasures from the world's first cities! Some gold jewelry is over 4,000 years old.",
+        "growing": "The Iraq Museum in Baghdad holds treasures from the world's first cities. Among them are carved stone vases and golden jewelry made over 4,000 years ago."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Mutanabbi Street is Baghdad's famous street of books. Every Friday, sellers spread books out on tables and sidewalks, and people browse for hours, then sip tea in an old cafe nearby.",
+      "levels": {
+        "starter": "Baghdad has a street of books! People come each Friday.",
+        "early": "Mutanabbi Street in Baghdad is a street of books. Every Friday, people look at books for hours. Then they sip tea!",
+        "growing": "Mutanabbi Street is Baghdad's famous street of books. Every Friday, sellers spread books on tables and sidewalks. People browse for hours, then sip tea in an old cafe."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Kadhimiya shrine in Baghdad gleams with two golden domes and four golden minarets. Its courtyard fills with visitors from near and far.",
+      "levels": {
+        "starter": "A shrine in Baghdad has gold domes. They shine!",
+        "early": "The Kadhimiya shrine in Baghdad has two gold domes. It also has four gold towers!",
+        "growing": "Two golden domes shine on the Kadhimiya shrine in Baghdad. It also has four golden minarets. Visitors from near and far fill its courtyard."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Baghdad speak Arabic, which is written from right to left. Many people say the city's name comes from old Persian words meaning gift of God.",
+      "levels": {
+        "starter": "People in Baghdad speak Arabic. They write it from right to left!",
+        "early": "People in Baghdad speak Arabic. It is written from right to left! Many say Baghdad means gift of God.",
+        "growing": "People in Baghdad speak Arabic, which is written from right to left. Many people say the name Baghdad comes from old Persian words for gift of God."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The word algebra comes from a math book written in Baghdad more than 1,000 years ago by a scholar named al-Khwarizmi. The word algorithm comes from his name!",
+      "levels": {
+        "starter": "The math word algebra came from Baghdad! It is from an old book.",
+        "early": "Algebra is a math word. It comes from a book written in Baghdad! The book is over 1,000 years old.",
+        "growing": "The word algebra comes from a math book written in Baghdad over 1,000 years ago. Its writer was a scholar named al-Khwarizmi. The word algorithm comes from his name!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Baghdad's most famous dish is masgouf, a big river fish split open and slow-cooked standing up around a wood fire for hours. Families eat it by the Tigris at night.",
+      "levels": {
+        "starter": "Baghdad has a fish dish. The fish stands up by a fire!",
+        "early": "Masgouf is a famous Baghdad dish. A big fish is split open. It cooks standing up by a fire for hours!",
+        "growing": "Masgouf is Baghdad's most famous dish. A big river fish is split open and slow-cooked standing up around a wood fire. Families eat it by the Tigris at night."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "For breakfast, people in Baghdad love kahi, flaky layered pastry topped with thick cream called geymar and a drizzle of syrup.",
+      "levels": {
+        "starter": "Kahi is a breakfast in Baghdad. It has cream on top!",
+        "early": "People in Baghdad love kahi for breakfast. It is a flaky pastry with thick cream and syrup!",
+        "growing": "For breakfast, people in Baghdad love kahi. It is a flaky, layered pastry. On top go thick cream called geymar and a drizzle of syrup."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Iraq grows many kinds of dates, and in Baghdad people dip them in a sweet syrup made from dates mixed with sesame paste. Hot sweet tea is served in small glasses all day long.",
+      "levels": {
+        "starter": "Baghdad has sweet dates. People dip them in syrup!",
+        "early": "Iraq grows many kinds of dates. In Baghdad, people dip them in a sweet date syrup. Tea comes in small glasses!",
+        "growing": "Iraq grows many kinds of dates. In Baghdad, people dip them in a sweet syrup of dates and sesame paste. Hot, sweet tea is served in small glasses all day."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The stories of Aladdin, Sinbad, and Ali Baba from One Thousand and One Nights are set in old Baghdad. A statue by the river shows Scheherazade telling her tales to the king.",
+      "levels": {
+        "starter": "Aladdin stories are set in old Baghdad! A statue shows the storyteller.",
+        "early": "Aladdin and Sinbad stories take place in old Baghdad! A statue by the river shows Scheherazade telling them.",
+        "growing": "The stories of Aladdin, Sinbad, and Ali Baba are set in old Baghdad. They come from One Thousand and One Nights. A statue by the river shows Scheherazade telling her tales."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "People in Baghdad love games. In tea houses, men play dominoes and backgammon, and during Ramadan nights, teams play mheibes, trying to guess which fist is hiding a ring just by watching faces.",
+      "levels": {
+        "starter": "People in Baghdad love games! One game hides a ring.",
+        "early": "People in Baghdad love games. In one game, teams guess which fist hides a ring! They just watch faces.",
+        "growing": "People in Baghdad love games like dominoes and backgammon. During Ramadan nights, teams play mheibes. They guess which fist hides a ring just by watching faces!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Baghdad are Muslim, and the call to prayer sounds from mosques across the city five times a day. Baghdad also has old Christian churches, and Iraq's Christians are among the oldest Christian communities in the world.",
+      "levels": {
+        "starter": "Most people in Baghdad are Muslim. The city has old churches too.",
+        "early": "Most people in Baghdad are Muslim. The call to prayer sounds five times a day. Baghdad also has old churches.",
+        "growing": "Most people in Baghdad are Muslim. The call to prayer sounds from mosques five times a day. Iraq's Christians are among the oldest Christian groups in the world."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Baghdad was founded in the year 762 as a perfectly round city with thick walls and four gates. Builders drew its circle on the ground with lines of ash before they started.",
+      "levels": {
+        "starter": "Old Baghdad was built in a circle. It had four gates!",
+        "early": "Baghdad was built as a round city long ago. It had thick walls and four gates! Builders drew the circle with ash.",
+        "growing": "Baghdad was founded in the year 762 as a perfectly round city. It had thick walls and four gates. Builders first drew its circle with lines of ash."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "About 1,000 years ago, Baghdad was one of the biggest and smartest cities in the world. Scholars at its House of Wisdom translated books from Greek, Persian, and Indian into Arabic.",
+      "levels": {
+        "starter": "Old Baghdad was big and smart! It had a House of Wisdom.",
+        "early": "Long ago, Baghdad was one of the world's smartest cities. Scholars there put books from other lands into Arabic!",
+        "growing": "About 1,000 years ago, Baghdad was one of the world's biggest and smartest cities. At its House of Wisdom, scholars translated books from Greek, Persian, and Indian into Arabic."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Scientists in old Baghdad invented amazing things. Three brothers wrote a Book of Ingenious Devices describing trick fountains, automatic lamps, and a flute that played by itself.",
+      "levels": {
+        "starter": "Old Baghdad had smart thinkers! Their book shows a flute. It plays itself!",
+        "early": "In old Baghdad, three brothers wrote a book of inventions. One was a flute that played by itself!",
+        "growing": "Scientists in old Baghdad invented amazing things. Three brothers wrote a Book of Ingenious Devices. It describes trick fountains, automatic lamps, and a flute that played itself!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Big river carp swim in the Tigris, and fishermen in small boats catch them to sell in Baghdad's markets. Keeping and flying pigeons from flat rooftops is a favorite hobby in the city.",
+      "levels": {
+        "starter": "In Baghdad, people fly pigeons from roofs! Big fish swim in the river.",
+        "early": "Big carp swim in the Tigris River. Fishermen catch them to sell in Baghdad. Many people fly pigeons from rooftops!",
+        "growing": "Big river carp swim in the Tigris. Fishermen in small boats catch them to sell in Baghdad's markets. Flying pigeons from flat rooftops is a favorite hobby there."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the most loved sport in Baghdad. Kids play in every neighborhood, and when Iraq's national team wins, the whole city celebrates with honking horns and flags.",
+      "levels": {
+        "starter": "Kids in Baghdad love soccer! When Iraq wins, horns honk.",
+        "early": "Soccer is the top sport in Baghdad. When Iraq's team wins, the whole city honks horns!",
+        "growing": "Soccer is the most loved sport in Baghdad, and kids play it in every neighborhood. When Iraq's national team wins, the city celebrates with honking horns and flags."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The oud, a pear-shaped instrument with a bent-back neck and a deep, warm sound, is the heart of music in Baghdad. Some of the world's greatest oud players have come from the city.",
+      "levels": {
+        "starter": "The oud is shaped like a pear. Baghdad loves its sound!",
+        "early": "The oud is a pear-shaped instrument with a warm sound. It is the heart of music in Baghdad!",
+        "growing": "The oud is a pear-shaped instrument with a bent-back neck. Its warm sound is the heart of music in Baghdad. Some of the world's greatest oud players came from there."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "During Eid, children in Baghdad get new clothes and small gifts of money, and families bake klecha, cookies stuffed with dates or nuts, to share with neighbors.",
+      "levels": {
+        "starter": "On Eid, Baghdad kids get new clothes! Families bake cookies to share.",
+        "early": "At Eid, kids in Baghdad get new clothes and gifts. Families bake klecha cookies to share with neighbors!",
+        "growing": "During Eid, children in Baghdad get new clothes and small gifts of money. Families also bake klecha to share with neighbors. These cookies are stuffed with dates or nuts."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Baghdad is the capital of Iraq, where the country's leaders meet. It has been an important capital city for more than 1,200 years.",
+      "levels": {
+        "starter": "Baghdad is the capital of Iraq. It is a very old capital!",
+        "early": "Baghdad is the capital of Iraq. Its leaders meet there. It has been a capital for over 1,200 years!",
+        "growing": "Iraq's leaders meet in Baghdad, the country's capital. Baghdad has been an important capital city for over 1,200 years."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "On hot summer nights, many families in Baghdad sleep on their flat rooftops under the stars, where a breeze makes it cooler than inside.",
+      "levels": {
+        "starter": "Baghdad nights get hot. Many families sleep on the roof! They see stars.",
+        "early": "In Baghdad, many families sleep on flat roofs in summer. A breeze makes it cooler than inside!",
+        "growing": "On hot summer nights, many families in Baghdad sleep on their flat rooftops. Under the stars, a breeze makes it cooler than inside."
+      }
+    }
   ]
 }

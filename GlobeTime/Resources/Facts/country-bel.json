@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-europe",
   "facts": [
-    { "topic": "geography", "text": "Belgium is a small country in western Europe, about the size of the state of Maryland. It sits between France, Germany, the Netherlands, and Luxembourg, with a short sandy coast on the North Sea." },
-    { "topic": "language", "text": "Belgium has three official languages. People in the north speak Dutch, people in the south speak French, and a small group near the German border speaks German." },
-    { "topic": "food", "text": "Belgium is famous for waffles. In the city of Liege, the waffles are made with crunchy bits of sugar baked right into the dough, so they are crispy and sweet all the way through." },
-    { "topic": "food", "text": "Many people believe french fries were really invented in Belgium! Belgians buy their fries in a paper cone at little stands called friteries and dip them in mayonnaise." },
-    { "topic": "food", "text": "Belgian chocolate is loved all over the world. A chocolate maker in Brussels invented the praline, a chocolate shell with a soft, creamy filling hidden inside." },
-    { "topic": "food", "text": "Brussels sprouts, those tiny green cabbages, are named after Brussels, the capital of Belgium, where farmers were growing them hundreds of years ago." },
-    { "topic": "landmarks", "text": "The Atomium in Brussels is a giant shiny sculpture of nine steel balls connected by tubes. It is about 335 feet tall, and you can ride an elevator up to a restaurant in the top ball!" },
-    { "topic": "landmarks", "text": "In Brussels, a tiny bronze statue of a little boy called Manneken Pis is a beloved city mascot. He has a wardrobe of hundreds of costumes, and he gets dressed up for special days." },
-    { "topic": "landmarks", "text": "The Grand Place is the main square of Brussels, surrounded by old buildings trimmed with gold. Every two years in August, the whole square is covered with a giant carpet made of flowers." },
-    { "topic": "landmarks", "text": "The old city of Bruges is full of canals, stone bridges, swans, and cobblestone streets. Some people call it the Venice of the North, and you can tour it by boat or by horse and carriage." },
-    { "topic": "culture", "text": "Belgium is a comic book paradise. Tintin, the brave young reporter with his dog Snowy, was created by a Belgian artist, and the city of Brussels has giant comic pictures painted on its walls." },
-    { "topic": "culture", "text": "The Smurfs, those little blue creatures who live in mushroom houses, were created by a Belgian cartoonist named Peyo." },
-    { "topic": "population", "text": "About 11 million people live in Belgium. Because the country is small, it is one of the most crowded countries in Europe, with towns and villages close together." },
-    { "topic": "religion", "text": "Most people in Belgium who follow a religion are Roman Catholic, and nearly every town has an old church or a tall cathedral with bells that ring across the rooftops." },
-    { "topic": "government", "text": "Belgium has a king, but the laws are made by leaders that the people vote for. Brussels is also where many countries of Europe meet together as the European Union." },
-    { "topic": "history", "text": "Belgium became its own country in 1830, after its people decided they wanted to rule themselves. Before that, the land had been part of many different kingdoms and empires." },
-    { "topic": "music", "text": "The saxophone was invented by a Belgian named Adolphe Sax. He was born in the town of Dinant, where you can see giant colorful saxophones lined up along the bridge." },
-    { "topic": "sports", "text": "Belgians love bicycle racing. Big races roll over bumpy cobblestone roads and steep hills, and crowds line the streets to cheer. Eddy Merckx, one of the greatest cyclists ever, is Belgian." },
-    { "topic": "animals", "text": "The Belgian draft horse is one of the biggest and strongest horses in the world. These gentle giants can weigh more than 2,000 pounds and were bred to pull heavy wagons and plows." },
-    { "topic": "science", "text": "A Belgian priest and scientist named Georges Lemaitre was one of the first people to suggest that the universe is growing bigger and began long ago from a tiny point." },
-    { "topic": "geography", "text": "Belgium is very flat. Its highest point is a hill in the Ardennes forest only about 2,277 feet high, which is less than half the height of many mountains in the Rocky Mountains." },
-    { "topic": "fun", "text": "Belgium lights up its highways at night with so many lamps that astronauts in space can spot the country glowing in the dark." },
-    { "topic": "holidays", "text": "On December 6, Belgian children celebrate Saint Nicholas Day. They leave a shoe by the fireplace and wake up to find it filled with chocolate, cookies, and little gifts." },
-    { "topic": "people", "text": "The famous movie star Audrey Hepburn was born in Brussels, Belgium, before she grew up to charm audiences around the world." },
-    { "topic": "fun", "text": "The city of Antwerp is famous for diamonds. Most of the sparkling diamonds in the world pass through Antwerp to be cut, polished, and sold." }
+    {
+      "topic": "geography",
+      "text": "Belgium is a small country in western Europe, about the size of the state of Maryland. It sits between France, Germany, the Netherlands, and Luxembourg, with a short sandy coast on the North Sea.",
+      "levels": {
+        "starter": "Belgium is a small country. It has a short sandy coast!",
+        "early": "Belgium is a small country in Europe. It is about the size of Maryland! It has a short, sandy coast.",
+        "growing": "Belgium is a small country in western Europe, about as big as Maryland. It sits between France, Germany, the Netherlands, and Luxembourg. It has a short, sandy coast on the North Sea."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Belgium has three official languages. People in the north speak Dutch, people in the south speak French, and a small group near the German border speaks German.",
+      "levels": {
+        "starter": "Three languages are spoken in Belgium! Some speak Dutch. Some speak French.",
+        "early": "Belgium has three official languages. People in the north speak Dutch. People in the south speak French.",
+        "growing": "Belgium has three official languages. Dutch is spoken in the north and French in the south. A small group near the German border speaks German."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Belgium is famous for waffles. In the city of Liege, the waffles are made with crunchy bits of sugar baked right into the dough, so they are crispy and sweet all the way through.",
+      "levels": {
+        "starter": "Belgian waffles are famous! Some have crunchy sugar inside.",
+        "early": "Belgium is famous for waffles. Liege waffles have crunchy bits of sugar baked inside!",
+        "growing": "Belgium is famous for its waffles. In the city of Liege, crunchy bits of sugar are baked right into the dough. That makes them crispy and sweet all the way through!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Many people believe french fries were really invented in Belgium! Belgians buy their fries in a paper cone at little stands called friteries and dip them in mayonnaise.",
+      "levels": {
+        "starter": "Did fries come from Belgium? Many say so! Belgians dip them in mayo.",
+        "early": "Many people believe fries were first made in Belgium! They come in a paper cone. Belgians dip them in mayonnaise!",
+        "growing": "Many people believe french fries were really invented in Belgium! Belgians buy them in paper cones at little stands called friteries. Then they dip them in mayonnaise."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Belgian chocolate is loved all over the world. A chocolate maker in Brussels invented the praline, a chocolate shell with a soft, creamy filling hidden inside.",
+      "levels": {
+        "starter": "Belgian chocolate is loved all over! Brussels made the first praline.",
+        "early": "Belgian chocolate is loved all over the world. A chocolate maker in Brussels invented the praline! It has a soft, creamy middle.",
+        "growing": "People all over the world love Belgian chocolate. The praline was invented by a chocolate maker in Brussels. It is a chocolate shell with a soft, creamy filling inside!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Brussels sprouts, those tiny green cabbages, are named after Brussels, the capital of Belgium, where farmers were growing them hundreds of years ago.",
+      "levels": {
+        "starter": "Brussels sprouts are tiny green cabbages. They are named for Brussels!",
+        "early": "Brussels sprouts are tiny green cabbages. They are named after Brussels, the capital of Belgium!",
+        "growing": "Brussels sprouts, those tiny green cabbages, are named after Belgium's capital city. Farmers in Brussels were growing them hundreds of years ago!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Atomium in Brussels is a giant shiny sculpture of nine steel balls connected by tubes. It is about 335 feet tall, and you can ride an elevator up to a restaurant in the top ball!",
+      "levels": {
+        "starter": "The Atomium has nine big steel balls. You can eat in the top one!",
+        "early": "The Atomium is nine giant steel balls joined by tubes. You can ride up to eat in the top ball!",
+        "growing": "The Atomium in Brussels is a shiny sculpture of nine steel balls. Tubes join them, and it is about 335 feet tall. An elevator goes up to a restaurant at the top!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In Brussels, a tiny bronze statue of a little boy called Manneken Pis is a beloved city mascot. He has a wardrobe of hundreds of costumes, and he gets dressed up for special days.",
+      "levels": {
+        "starter": "Manneken Pis is a tiny statue! He has lots and lots of clothes!",
+        "early": "Manneken Pis is a tiny bronze boy in Brussels. He has hundreds of costumes for special days!",
+        "growing": "Manneken Pis is a tiny bronze statue of a little boy in Brussels. The city loves him as its mascot. He has hundreds of costumes and gets dressed up on special days!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Grand Place is the main square of Brussels, surrounded by old buildings trimmed with gold. Every two years in August, the whole square is covered with a giant carpet made of flowers.",
+      "levels": {
+        "starter": "Brussels has a big square. Some years, it gets a flower carpet!",
+        "early": "The Grand Place is the main square of Brussels. Every two years, it is covered in a flower carpet!",
+        "growing": "The Grand Place, the main square in Brussels, has old buildings trimmed with gold. Every two years in August, a giant carpet of flowers covers the whole square!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The old city of Bruges is full of canals, stone bridges, swans, and cobblestone streets. Some people call it the Venice of the North, and you can tour it by boat or by horse and carriage.",
+      "levels": {
+        "starter": "Bruges has lots of canals and swans. You can ride a boat there!",
+        "early": "Bruges is full of canals, bridges, and swans. Some people call it the Venice of the North!",
+        "growing": "Old Bruges is full of canals, stone bridges, swans, and cobblestone streets. Some call it the Venice of the North. You can tour it by boat or by horse and carriage!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Belgium is a comic book paradise. Tintin, the brave young reporter with his dog Snowy, was created by a Belgian artist, and the city of Brussels has giant comic pictures painted on its walls.",
+      "levels": {
+        "starter": "Belgium loves comics! Brussels paints big comics on walls.",
+        "early": "Belgium is a comic book paradise! A Belgian artist created Tintin and his dog Snowy.",
+        "growing": "Belgium is a comic book paradise. A Belgian artist created Tintin, the brave young reporter, and his dog Snowy. Brussels even has giant comic pictures painted on its walls!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Smurfs, those little blue creatures who live in mushroom houses, were created by a Belgian cartoonist named Peyo.",
+      "levels": {
+        "starter": "The Smurfs are small and blue. A man from Belgium made them!",
+        "early": "The little blue Smurfs live in mushroom houses. A Belgian cartoonist named Peyo created them!",
+        "growing": "The Smurfs are little blue creatures who live in houses shaped like mushrooms. They were created by Peyo, a cartoonist from Belgium."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 11 million people live in Belgium. Because the country is small, it is one of the most crowded countries in Europe, with towns and villages close together.",
+      "levels": {
+        "starter": "Lots of people live in Belgium. Towns are close together!",
+        "early": "About 11 million people live in Belgium. It is one of the most crowded countries in Europe!",
+        "growing": "About 11 million people live in Belgium. The country is small, so it is one of the most crowded in Europe. Towns and villages sit close together."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Belgium who follow a religion are Roman Catholic, and nearly every town has an old church or a tall cathedral with bells that ring across the rooftops.",
+      "levels": {
+        "starter": "Almost every town has an old church. Bells ring over the roofs!",
+        "early": "Most religious Belgians are Roman Catholic. Almost every town has an old church with bells!",
+        "growing": "In Belgium, most people who follow a religion are Roman Catholic. Nearly every town has an old church or tall cathedral. Its bells ring out across the rooftops!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Belgium has a king, but the laws are made by leaders that the people vote for. Brussels is also where many countries of Europe meet together as the European Union.",
+      "levels": {
+        "starter": "There is a king in Belgium! People vote for leaders who make laws.",
+        "early": "Belgium has a king. But the people vote for leaders who make the laws. Many European countries meet in Brussels!",
+        "growing": "Belgium has a king, but its laws are made by leaders the people vote for. Brussels is also where many countries of Europe meet as the European Union."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Belgium became its own country in 1830, after its people decided they wanted to rule themselves. Before that, the land had been part of many different kingdoms and empires.",
+      "levels": {
+        "starter": "Long ago, Belgium became its own country. Its people chose to rule themselves.",
+        "early": "Belgium became its own country in 1830. Its people wanted to rule themselves!",
+        "growing": "Belgium became its own country in 1830, after its people decided to rule themselves. Before that, the land belonged to many different kingdoms and empires."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The saxophone was invented by a Belgian named Adolphe Sax. He was born in the town of Dinant, where you can see giant colorful saxophones lined up along the bridge.",
+      "levels": {
+        "starter": "Adolphe Sax made the first saxophone. He was Belgian!",
+        "early": "A Belgian named Adolphe Sax invented the saxophone. Giant colorful saxophones line a bridge in his hometown, Dinant!",
+        "growing": "The saxophone was invented by Adolphe Sax, who was from Belgium. In Dinant, the town where he was born, giant colorful saxophones line the bridge!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Belgians love bicycle racing. Big races roll over bumpy cobblestone roads and steep hills, and crowds line the streets to cheer. Eddy Merckx, one of the greatest cyclists ever, is Belgian.",
+      "levels": {
+        "starter": "Belgians love bike races! Crowds line the streets to cheer.",
+        "early": "Belgians love bike racing! Races roll over bumpy stone roads and steep hills. Crowds cheer them on!",
+        "growing": "Belgians love bicycle racing. Big races roll over bumpy cobblestone roads and steep hills while crowds cheer. Eddy Merckx, one of the greatest cyclists ever, is Belgian!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Belgian draft horse is one of the biggest and strongest horses in the world. These gentle giants can weigh more than 2,000 pounds and were bred to pull heavy wagons and plows.",
+      "levels": {
+        "starter": "Belgian draft horses are big and strong! They are gentle giants.",
+        "early": "Belgian draft horses are among the world's biggest horses! They can weigh more than 2,000 pounds.",
+        "growing": "The Belgian draft horse is one of the world's biggest and strongest horses. These gentle giants can weigh over 2,000 pounds. They were bred to pull heavy wagons and plows."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A Belgian priest and scientist named Georges Lemaitre was one of the first people to suggest that the universe is growing bigger and began long ago from a tiny point.",
+      "levels": {
+        "starter": "A Belgian man had a big idea. He said the universe is growing!",
+        "early": "Georges Lemaitre was a Belgian scientist. He said the universe is growing bigger. He said it began from a tiny point!",
+        "growing": "Georges Lemaitre was a priest and scientist from Belgium. He was one of the first to suggest the universe is growing bigger. He said it began long ago from a tiny point!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Belgium is very flat. Its highest point is a hill in the Ardennes forest only about 2,277 feet high, which is less than half the height of many mountains in the Rocky Mountains.",
+      "levels": {
+        "starter": "Belgium is very flat. Its top spot is just a hill!",
+        "early": "Belgium is very flat. Its highest point is a hill in the Ardennes forest. It is only about 2,277 feet high!",
+        "growing": "Belgium is very flat. Its highest point is a hill in the Ardennes forest, about 2,277 feet high. Many mountains in the Rockies are more than twice as tall!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Belgium lights up its highways at night with so many lamps that astronauts in space can spot the country glowing in the dark.",
+      "levels": {
+        "starter": "At night, Belgium's roads glow! Astronauts can see them from space.",
+        "early": "Belgium lights up its highways at night. Astronauts in space can see the country glow!",
+        "growing": "At night, Belgium lights its highways with so many lamps that the country glows. Astronauts can spot it shining in the dark from space!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On December 6, Belgian children celebrate Saint Nicholas Day. They leave a shoe by the fireplace and wake up to find it filled with chocolate, cookies, and little gifts.",
+      "levels": {
+        "starter": "Kids in Belgium leave out a shoe. It fills up with treats!",
+        "early": "On Saint Nicholas Day, Belgian kids leave out a shoe. In the morning, it is full of treats!",
+        "growing": "Belgian children celebrate Saint Nicholas Day on December 6. They leave a shoe by the fireplace. When they wake up, it is filled with chocolate, cookies, and little gifts!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "The famous movie star Audrey Hepburn was born in Brussels, Belgium, before she grew up to charm audiences around the world.",
+      "levels": {
+        "starter": "Audrey Hepburn was born in Brussels! She was a movie star.",
+        "early": "Audrey Hepburn was born in Brussels, Belgium. She grew up to be a famous movie star!",
+        "growing": "Audrey Hepburn, the famous movie star, was born in Brussels, Belgium. She grew up to charm people all around the world!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The city of Antwerp is famous for diamonds. Most of the sparkling diamonds in the world pass through Antwerp to be cut, polished, and sold.",
+      "levels": {
+        "starter": "Antwerp is a diamond city! Most diamonds in the world go there.",
+        "early": "The city of Antwerp is famous for diamonds. Most of the world's diamonds pass through it!",
+        "growing": "Antwerp is famous for diamonds. Most of the sparkling diamonds in the world pass through this city. There they are cut, polished, and sold!"
+      }
+    }
   ]
 }

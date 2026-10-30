@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "Maine is the farthest northeast of all the states. It is the only state that touches just one other state, New Hampshire, and the rest of its border is Canada or the ocean." },
-    { "topic": "geography", "text": "Maine's rocky coast is full of bays, coves, and more than 3,000 islands. If you walked along every twist and turn of the shore, you would travel about 3,500 miles." },
-    { "topic": "population", "text": "About 1 and a half million people live in Maine, fewer than in many big cities. The largest city is Portland, and the capital is Augusta." },
-    { "topic": "food", "text": "Maine fishermen catch more lobsters than anyone else in the country, more than 100 million pounds every year. A lobster roll is a favorite summer treat." },
-    { "topic": "food", "text": "Maine grows more wild blueberries than any other state. They are tiny and extra sweet, and in August the blueberry fields turn the hillsides blue." },
-    { "topic": "language", "text": "Some folks in Maine say ayuh instead of yes, and when something is really good, they call it wicked good." },
-    { "topic": "religion", "text": "Most people in Maine who follow a religion are Christian, including many Catholics and Protestants. Small white wooden churches with pointy steeples stand in villages all over the state." },
-    { "topic": "landmarks", "text": "For part of the year, the top of Cadillac Mountain in Acadia National Park is the first place in the United States to see the sun rise each morning." },
-    { "topic": "landmarks", "text": "Maine has more than 60 lighthouses along its coast. Portland Head Light was built in 1791 and is one of the oldest lighthouses in America." },
-    { "topic": "landmarks", "text": "A red and white striped lighthouse stands at West Quoddy Head, the farthest east point of land in the 48 connected states." },
-    { "topic": "history", "text": "Maine became the 23rd state in 1820. Before that, it was part of Massachusetts, even though the two were not connected." },
-    { "topic": "science", "text": "Earmuffs were invented in Farmington, Maine by a 15-year-old boy named Chester Greenwood, whose ears got too cold while he was ice skating." },
-    { "topic": "animals", "text": "Maine has more moose than any state except Alaska. A grown moose is taller than a basketball player at the shoulder and can weigh more than 1,000 pounds." },
-    { "topic": "animals", "text": "Puffins, little black and white seabirds with bright orange beaks, nest on rocky islands off the coast of Maine every summer." },
-    { "topic": "science", "text": "In far eastern Maine, the ocean tide rises and falls about 20 feet twice a day. Boats tied to the docks go way up and way down with the water." },
-    { "topic": "science", "text": "Maine is the most forested state in the country. About nine out of every ten acres are covered in trees, which is why it is called the Pine Tree State." },
-    { "topic": "sports", "text": "Maine gets lots of snow, and people love skiing at Sugarloaf and Sunday River, two of the biggest ski mountains in the eastern United States." },
-    { "topic": "people", "text": "The writer E. B. White wrote Charlotte's Web while living on a farm in Maine, and the barn in the story was inspired by his very own barn." },
-    { "topic": "government", "text": "Augusta is the capital of Maine. With fewer than 20,000 people, it is one of the smallest state capitals in the country." },
-    { "topic": "holidays", "text": "Every August, the town of Rockland holds the Maine Lobster Festival, where thousands of pounds of lobster are cooked in the world's largest lobster cooker." },
-    { "topic": "fun", "text": "Maine has a real desert! The Desert of Maine near Freeport is about 40 acres of sand dunes left behind by a glacier long ago." },
-    { "topic": "geography", "text": "Mount Katahdin is the highest mountain in Maine at about 5,270 feet. It is the northern end of the Appalachian Trail, a footpath that runs all the way to Georgia." },
-    { "topic": "culture", "text": "Long ago, Maine built more wooden sailing ships than almost anywhere in America. The town of Bath is still called the City of Ships." },
-    { "topic": "food", "text": "Maine's official state treat is the whoopie pie, two soft rounds of chocolate cake with fluffy sweet cream in the middle." },
-    { "topic": "culture", "text": "Each lobster fisherman in Maine paints their floating buoys in their own special colors so they can tell their traps apart from everyone else's." }
+    {
+      "topic": "geography",
+      "text": "Maine is the farthest northeast of all the states. It is the only state that touches just one other state, New Hampshire, and the rest of its border is Canada or the ocean.",
+      "levels": {
+        "starter": "Maine is way up in the northeast. It touches just one state!",
+        "early": "Maine is the farthest northeast of all the states. It touches only one other state, New Hampshire!",
+        "growing": "Maine is the farthest northeast of all the states. It touches just one other state, New Hampshire. The rest of its border is Canada or the ocean."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Maine's rocky coast is full of bays, coves, and more than 3,000 islands. If you walked along every twist and turn of the shore, you would travel about 3,500 miles.",
+      "levels": {
+        "starter": "Maine has a rocky coast. It has lots and lots of islands!",
+        "early": "Maine's rocky coast has more than 3,000 islands. Its twisty shore is about 3,500 miles long!",
+        "growing": "Maine's rocky coast is full of bays, coves, and more than 3,000 islands. Walking every twist and turn of the shore would take you about 3,500 miles!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 1 and a half million people live in Maine, fewer than in many big cities. The largest city is Portland, and the capital is Augusta.",
+      "levels": {
+        "starter": "Not many people live in Maine. Portland is its biggest city!",
+        "early": "About 1 and a half million people live in Maine. That is fewer than many big cities!",
+        "growing": "About 1 and a half million people live in Maine. That is fewer than in many big cities. Portland is the largest city, and Augusta is the capital."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Maine fishermen catch more lobsters than anyone else in the country, more than 100 million pounds every year. A lobster roll is a favorite summer treat.",
+      "levels": {
+        "starter": "Fishermen in Maine catch lots of lobsters. No state catches more!",
+        "early": "Maine fishermen catch more lobsters than any other state! A lobster roll is a favorite summer treat.",
+        "growing": "Maine fishermen catch more lobsters than anyone else in the country. They catch more than 100 million pounds every year! A lobster roll is a favorite summer treat."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Maine grows more wild blueberries than any other state. They are tiny and extra sweet, and in August the blueberry fields turn the hillsides blue.",
+      "levels": {
+        "starter": "Maine grows lots of tiny blueberries. They make the hills blue!",
+        "early": "Maine grows more wild blueberries than any other state. In August, the fields turn the hillsides blue!",
+        "growing": "Maine grows more wild blueberries than any other state. They are tiny and extra sweet. In August, the blueberry fields turn the hillsides blue!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Some folks in Maine say ayuh instead of yes, and when something is really good, they call it wicked good.",
+      "levels": {
+        "starter": "In Maine, some folks say ayuh. It means yes!",
+        "early": "In Maine, some people say ayuh for yes. Something really good is wicked good!",
+        "growing": "Some folks in Maine say ayuh instead of yes. When something is really good, they call it wicked good!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Maine who follow a religion are Christian, including many Catholics and Protestants. Small white wooden churches with pointy steeples stand in villages all over the state.",
+      "levels": {
+        "starter": "Maine has small white churches. They have pointy tops!",
+        "early": "Most people in Maine who follow a religion are Christian. Small white churches stand in villages all over!",
+        "growing": "Most people in Maine who follow a religion are Christian. Many are Catholics and Protestants. Small white wooden churches with pointy steeples stand in villages all over."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "For part of the year, the top of Cadillac Mountain in Acadia National Park is the first place in the United States to see the sun rise each morning.",
+      "levels": {
+        "starter": "Cadillac Mountain is in Maine. America's sunrise starts there some days!",
+        "early": "Cadillac Mountain is in Maine. Part of the year, it gets America's first sunrise!",
+        "growing": "Cadillac Mountain is in Acadia National Park in Maine. For part of the year, its top sees sunrise first in the whole United States."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Maine has more than 60 lighthouses along its coast. Portland Head Light was built in 1791 and is one of the oldest lighthouses in America.",
+      "levels": {
+        "starter": "Maine has lots of lighthouses. Some are very old!",
+        "early": "Maine has more than 60 lighthouses on its coast. Portland Head Light is one of the oldest in America!",
+        "growing": "Maine has more than 60 lighthouses along its coast. Portland Head Light was built in 1791. It is one of the oldest lighthouses in America!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A red and white striped lighthouse stands at West Quoddy Head, the farthest east point of land in the 48 connected states.",
+      "levels": {
+        "starter": "A striped lighthouse is in Maine. It is way out east!",
+        "early": "West Quoddy Head in Maine has a striped lighthouse. No land in the 48 connected states is farther east!",
+        "growing": "A red and white striped lighthouse stands at West Quoddy Head in Maine. It is the farthest east point of land in the 48 connected states."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Maine became the 23rd state in 1820. Before that, it was part of Massachusetts, even though the two were not connected.",
+      "levels": {
+        "starter": "Maine was once part of Massachusetts. But they did not touch!",
+        "early": "Maine became the 23rd state in 1820. Before that, it was part of Massachusetts. But the two did not touch!",
+        "growing": "Maine became the 23rd state in 1820. Until then, it was part of Massachusetts. The two were not even connected!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Earmuffs were invented in Farmington, Maine by a 15-year-old boy named Chester Greenwood, whose ears got too cold while he was ice skating.",
+      "levels": {
+        "starter": "Earmuffs come from a boy in Maine. His ears got cold when he skated!",
+        "early": "Chester Greenwood invented earmuffs in Farmington, Maine. He was 15. His ears got cold while ice skating!",
+        "growing": "Earmuffs were invented in Farmington, Maine by a 15-year-old boy named Chester Greenwood. His ears got too cold while he was ice skating!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Maine has more moose than any state except Alaska. A grown moose is taller than a basketball player at the shoulder and can weigh more than 1,000 pounds.",
+      "levels": {
+        "starter": "Maine has lots of moose. Only Alaska has more!",
+        "early": "Only Alaska has more moose than Maine. A grown moose can weigh over 1,000 pounds!",
+        "growing": "Maine has more moose than any state except Alaska. At the shoulder, a grown moose is taller than a basketball player. It can weigh more than 1,000 pounds!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Puffins, little black and white seabirds with bright orange beaks, nest on rocky islands off the coast of Maine every summer.",
+      "levels": {
+        "starter": "Puffins have bright orange beaks. They nest on rocky islands in Maine!",
+        "early": "Puffins are little black and white seabirds with orange beaks. Every summer, they nest on islands off Maine!",
+        "growing": "Puffins are little black and white seabirds with bright orange beaks. Every summer, they nest on rocky islands off the coast of Maine."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "In far eastern Maine, the ocean tide rises and falls about 20 feet twice a day. Boats tied to the docks go way up and way down with the water.",
+      "levels": {
+        "starter": "In Maine, the sea goes way up. Then it goes way down!",
+        "early": "In eastern Maine, tides rise and fall about 20 feet! Boats at the docks go way up and way down.",
+        "growing": "In far eastern Maine, the ocean tide rises and falls about 20 feet. This happens twice a day! Boats tied to the docks go way up and way down!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Maine is the most forested state in the country. About nine out of every ten acres are covered in trees, which is why it is called the Pine Tree State.",
+      "levels": {
+        "starter": "Maine is covered in trees. It is the Pine Tree State!",
+        "early": "Maine is the most forested state in the country. It is called the Pine Tree State!",
+        "growing": "Maine is the most forested state in the country. About nine out of every ten acres are covered in trees. That is why it is called the Pine Tree State!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Maine gets lots of snow, and people love skiing at Sugarloaf and Sunday River, two of the biggest ski mountains in the eastern United States.",
+      "levels": {
+        "starter": "Maine gets lots of snow. People love to ski there!",
+        "early": "Maine gets lots of snow. People love skiing at Sugarloaf and Sunday River!",
+        "growing": "Maine gets lots of snow, and people love to go skiing. Sugarloaf and Sunday River are among the biggest ski mountains in the eastern United States."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "The writer E. B. White wrote Charlotte's Web while living on a farm in Maine, and the barn in the story was inspired by his very own barn.",
+      "levels": {
+        "starter": "A writer in Maine wrote Charlotte's Web. His own barn gave him the idea!",
+        "early": "Charlotte's Web was written on a farm in Maine. The book's barn came from the writer's real barn!",
+        "growing": "The writer of Charlotte's Web lived on a farm in Maine while he wrote it. The barn in the story was inspired by his very own barn!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Augusta is the capital of Maine. With fewer than 20,000 people, it is one of the smallest state capitals in the country.",
+      "levels": {
+        "starter": "Augusta is the capital of Maine. It is a small city!",
+        "early": "Augusta is the capital of Maine. It has fewer than 20,000 people. It is one of the smallest state capitals!",
+        "growing": "Augusta is the capital of Maine. Fewer than 20,000 people live there. That makes it one of the smallest state capitals in the country."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every August, the town of Rockland holds the Maine Lobster Festival, where thousands of pounds of lobster are cooked in the world's largest lobster cooker.",
+      "levels": {
+        "starter": "Rockland has a lobster festival. It has the biggest lobster cooker!",
+        "early": "Every August, Rockland has a big lobster festival. It has the world's largest lobster cooker!",
+        "growing": "Every August, the town of Rockland holds the Maine Lobster Festival. Thousands of pounds of lobster are cooked in the world's largest lobster cooker!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Maine has a real desert! The Desert of Maine near Freeport is about 40 acres of sand dunes left behind by a glacier long ago.",
+      "levels": {
+        "starter": "Maine has a real desert! A glacier left the sand there.",
+        "early": "Maine has a real desert! The Desert of Maine is near Freeport. Its sand was left by a glacier long ago.",
+        "growing": "Maine has a real desert! The Desert of Maine near Freeport has about 40 acres of sand dunes. A glacier left them behind long ago."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Mount Katahdin is the highest mountain in Maine at about 5,270 feet. It is the northern end of the Appalachian Trail, a footpath that runs all the way to Georgia.",
+      "levels": {
+        "starter": "Mount Katahdin is Maine's highest mountain. A long trail ends there!",
+        "early": "Mount Katahdin is the highest mountain in Maine. It is the north end of the Appalachian Trail!",
+        "growing": "Mount Katahdin is the highest mountain in Maine, at about 5,270 feet. It is the northern end of the Appalachian Trail. That footpath runs all the way to Georgia!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Long ago, Maine built more wooden sailing ships than almost anywhere in America. The town of Bath is still called the City of Ships.",
+      "levels": {
+        "starter": "Long ago, Maine made lots of ships. They were made of wood!",
+        "early": "Long ago, Maine built lots of wooden sailing ships. Bath is still called the City of Ships!",
+        "growing": "Long ago, Maine built more wooden sailing ships than almost anywhere in America. To this day, the town of Bath is known as the City of Ships!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Maine's official state treat is the whoopie pie, two soft rounds of chocolate cake with fluffy sweet cream in the middle.",
+      "levels": {
+        "starter": "The whoopie pie is a Maine treat. It has cream in the middle!",
+        "early": "Maine's state treat is the whoopie pie. It is two soft chocolate cakes with sweet cream inside!",
+        "growing": "Maine's official state treat is the whoopie pie. It has two soft rounds of chocolate cake with fluffy sweet cream in the middle!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Each lobster fisherman in Maine paints their floating buoys in their own special colors so they can tell their traps apart from everyone else's.",
+      "levels": {
+        "starter": "In Maine, lobster fishermen paint their buoys. Each has their own colors!",
+        "early": "Each lobster fisherman in Maine paints buoys in special colors. That way, they can tell their traps apart!",
+        "growing": "Each lobster fisherman in Maine paints their floating buoys in their own special colors. That way, they can tell their traps apart from everyone else's!"
+      }
+    }
   ]
 }

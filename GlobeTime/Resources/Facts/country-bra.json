@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-south-america",
   "facts": [
-    { "topic": "geography", "text": "Brazil is the biggest country in South America and the fifth biggest in the world. It covers almost half the continent and touches every South American country except Chile and Ecuador." },
-    { "topic": "geography", "text": "The Amazon River flows across Brazil for thousands of miles and carries more water than any other river on Earth. It is so wide in places that you cannot see the other side." },
-    { "topic": "geography", "text": "The Amazon rainforest is the largest rainforest in the world, and most of it is in Brazil. About one out of every ten kinds of animals and plants known on Earth lives there." },
-    { "topic": "geography", "text": "The Pantanal in Brazil is the biggest tropical wetland in the world. In the rainy season it floods into a huge shallow lake, and jaguars, caimans, and giant otters hunt along its rivers." },
-    { "topic": "population", "text": "More than 200 million people live in Brazil, more than in any other country in South America. Sao Paulo, its biggest city, is home to more than 12 million people." },
-    { "topic": "language", "text": "Brazilians speak Portuguese, not Spanish. Brazil is the only country in South America where Portuguese is the official language, and it has more Portuguese speakers than Portugal itself." },
-    { "topic": "language", "text": "In Brazil, hi is oi and thank you depends on who is talking: boys and men say obrigado, while girls and women say obrigada." },
-    { "topic": "religion", "text": "Most Brazilians are Christian, and Brazil has more Roman Catholics than any other country in the world. Many people also belong to Protestant churches or follow Afro-Brazilian religions." },
-    { "topic": "landmarks", "text": "The statue of Christ the Redeemer stands on a mountain above Rio de Janeiro with its arms spread wide. It is about 98 feet tall, and its outstretched arms reach 92 feet across." },
-    { "topic": "landmarks", "text": "Iguazu Falls, on Brazil's border with Argentina, is made of about 275 separate waterfalls that thunder down over cliffs taller than Niagara Falls. Rainbows float in the mist all day long." },
-    { "topic": "landmarks", "text": "Brasilia, the capital, was built from scratch in just about four years and finished in 1960. Seen from the air, the city is laid out in the shape of an airplane." },
-    { "topic": "landmarks", "text": "In the middle of the Amazon rainforest, the city of Manaus has a grand opera house built more than 100 years ago, with a dome covered in tiles painted the colors of the Brazilian flag." },
-    { "topic": "animals", "text": "The capybara, the largest rodent in the world, lives in Brazil. It looks like a giant guinea pig, weighs up to 140 pounds, and loves to swim and nap by the water." },
-    { "topic": "animals", "text": "Pink river dolphins swim in the Amazon River. These friendly dolphins really are pink, and they can turn their heads from side to side, which ocean dolphins cannot do." },
-    { "topic": "animals", "text": "Toucans, sloths, howler monkeys, anacondas, and the tiny golden lion tamarin all live in Brazil's forests. Brazil has more kinds of animals than almost any other country." },
-    { "topic": "food", "text": "Feijoada is Brazil's national dish, a thick black bean stew with pork, served with rice, orange slices, and crunchy toasted flour called farofa. Families often eat it on Saturdays." },
-    { "topic": "food", "text": "Pao de queijo are little warm cheese breads that are crispy outside and chewy inside. Brazilians eat them for breakfast and as snacks all day long." },
-    { "topic": "food", "text": "No Brazilian birthday party is complete without brigadeiros, soft chocolate balls rolled in chocolate sprinkles. Kids often help roll them in the kitchen." },
-    { "topic": "culture", "text": "Carnival in Brazil is one of the biggest parties on Earth. In Rio de Janeiro, samba schools parade through a special stadium with giant floats, drummers, and dancers in sparkling feathered costumes." },
-    { "topic": "music", "text": "Samba is the heartbeat of Brazil, with fast drums and swaying dance steps. Brazilians also created bossa nova, a soft, dreamy music heard in the famous song The Girl from Ipanema." },
-    { "topic": "sports", "text": "Soccer is the great love of Brazil. The men's national team has won the World Cup five times, more than any other country, and Pele, from Brazil, is often called the greatest player ever." },
-    { "topic": "sports", "text": "Capoeira is a Brazilian mix of dance, acrobatics, and martial arts. Players spin, kick, and cartwheel to the twang of a one-stringed bow called the berimbau." },
-    { "topic": "history", "text": "Portuguese sailors reached Brazil in the year 1500. The country is named after brazilwood, a tree whose wood gives a bright red dye that was once very valuable." },
-    { "topic": "holidays", "text": "In June, Brazilians hold Festa Junina, a country fair with bonfires, square dancing, straw hats, painted freckles, and lots of sweet corn treats." },
-    { "topic": "fun", "text": "On New Year's Eve in Rio de Janeiro, millions of people dress in white and crowd onto Copacabana Beach. At midnight, many jump over seven small waves for good luck in the new year." }
+    {
+      "topic": "geography",
+      "text": "Brazil is the biggest country in South America and the fifth biggest in the world. It covers almost half the continent and touches every South American country except Chile and Ecuador.",
+      "levels": {
+        "starter": "Brazil is a very big country. It is the biggest in South America!",
+        "early": "Brazil is the biggest country in South America. It covers almost half the continent!",
+        "growing": "Brazil is the biggest country in South America and the fifth biggest in the world. It touches every South American country except Chile and Ecuador!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Amazon River flows across Brazil for thousands of miles and carries more water than any other river on Earth. It is so wide in places that you cannot see the other side.",
+      "levels": {
+        "starter": "The Amazon River is very wide. In some spots, you cannot see across!",
+        "early": "The Amazon River carries more water than any other river. In places, you cannot see the other side!",
+        "growing": "The Amazon River flows across Brazil for thousands of miles. It carries more water than any other river on Earth! In places, it is too wide to see the other side."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Amazon rainforest is the largest rainforest in the world, and most of it is in Brazil. About one out of every ten kinds of animals and plants known on Earth lives there.",
+      "levels": {
+        "starter": "The Amazon is the biggest rainforest. Most of it is in Brazil!",
+        "early": "The Amazon rainforest is the largest in the world. Most of it is in Brazil!",
+        "growing": "The Amazon is the largest rainforest in the world. Most of it is in Brazil. About 1 in 10 known kinds of animals and plants lives there!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Pantanal in Brazil is the biggest tropical wetland in the world. In the rainy season it floods into a huge shallow lake, and jaguars, caimans, and giant otters hunt along its rivers.",
+      "levels": {
+        "starter": "The Pantanal floods into a huge lake! Jaguars hunt there.",
+        "early": "The Pantanal is the biggest tropical wetland on Earth. In the rainy season, it floods into a huge lake! Jaguars hunt there.",
+        "growing": "The Pantanal in Brazil is the biggest tropical wetland in the world. In the rainy season, it floods into a huge, shallow lake. Jaguars, caimans, and giant otters hunt there!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 200 million people live in Brazil, more than in any other country in South America. Sao Paulo, its biggest city, is home to more than 12 million people.",
+      "levels": {
+        "starter": "Lots of people live in Brazil. Sao Paulo is a very big city!",
+        "early": "More than 200 million people live in Brazil. Its biggest city is Sao Paulo!",
+        "growing": "More than 200 million people live in Brazil, the most in South America. Sao Paulo, its biggest city, has more than 12 million people!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Brazilians speak Portuguese, not Spanish. Brazil is the only country in South America where Portuguese is the official language, and it has more Portuguese speakers than Portugal itself.",
+      "levels": {
+        "starter": "People in Brazil speak Portuguese. They do not speak Spanish!",
+        "early": "Brazilians speak Portuguese, not Spanish. Brazil has more Portuguese speakers than Portugal!",
+        "growing": "Brazilians speak Portuguese, not Spanish. Brazil is the only country in South America where Portuguese is the official language. More people speak Portuguese in Brazil than in Portugal itself!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "In Brazil, hi is oi and thank you depends on who is talking: boys and men say obrigado, while girls and women say obrigada.",
+      "levels": {
+        "starter": "In Brazil, you say oi for hi! Girls say obrigada for thank you.",
+        "early": "In Brazil, hi is oi. Boys and men say obrigado for thank you. Girls and women say obrigada!",
+        "growing": "In Brazil, hi is oi. Thank you depends on who is talking. Boys and men say obrigado, while girls and women say obrigada!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most Brazilians are Christian, and Brazil has more Roman Catholics than any other country in the world. Many people also belong to Protestant churches or follow Afro-Brazilian religions.",
+      "levels": {
+        "starter": "Most people in Brazil are Christian. Lots are Catholic!",
+        "early": "Most Brazilians are Christian. No country in the world has more Roman Catholics!",
+        "growing": "Most Brazilians are Christian, and Brazil has more Roman Catholics than any other country. Many people also belong to Protestant churches or follow Afro-Brazilian religions."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The statue of Christ the Redeemer stands on a mountain above Rio de Janeiro with its arms spread wide. It is about 98 feet tall, and its outstretched arms reach 92 feet across.",
+      "levels": {
+        "starter": "A big statue stands above Rio. Its arms are spread wide!",
+        "early": "Christ the Redeemer stands on a mountain above Rio. It is about 98 feet tall!",
+        "growing": "The statue of Christ the Redeemer stands on a mountain above Rio de Janeiro. It is about 98 feet tall, and its arms reach 92 feet across!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Iguazu Falls, on Brazil's border with Argentina, is made of about 275 separate waterfalls that thunder down over cliffs taller than Niagara Falls. Rainbows float in the mist all day long.",
+      "levels": {
+        "starter": "Iguazu Falls has lots of waterfalls! Rainbows float in the mist.",
+        "early": "Iguazu Falls is made of about 275 waterfalls! Rainbows float in the mist all day.",
+        "growing": "Iguazu Falls, on Brazil's border with Argentina, is made of about 275 waterfalls. They thunder over cliffs taller than Niagara Falls. Rainbows float in the mist all day long!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Brasilia, the capital, was built from scratch in just about four years and finished in 1960. Seen from the air, the city is laid out in the shape of an airplane.",
+      "levels": {
+        "starter": "Brasilia was built fast. It is shaped like a plane!",
+        "early": "Brasilia, the capital, was built in about four years. From the air, it looks like an airplane!",
+        "growing": "Brasilia, the capital, was built from scratch in just about four years. It was finished in 1960. Seen from the air, the city has the shape of an airplane!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the middle of the Amazon rainforest, the city of Manaus has a grand opera house built more than 100 years ago, with a dome covered in tiles painted the colors of the Brazilian flag.",
+      "levels": {
+        "starter": "Manaus is in the rainforest. It has a grand opera house!",
+        "early": "Manaus is a city in the Amazon rainforest. It has a grand opera house over 100 years old!",
+        "growing": "Manaus is a city in the middle of the Amazon rainforest. Its grand opera house was built more than 100 years ago. The dome has tiles in the colors of Brazil's flag!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The capybara, the largest rodent in the world, lives in Brazil. It looks like a giant guinea pig, weighs up to 140 pounds, and loves to swim and nap by the water.",
+      "levels": {
+        "starter": "Capybaras live in Brazil. They look like giant guinea pigs!",
+        "early": "The capybara is the largest rodent in the world. It lives in Brazil and loves to swim!",
+        "growing": "The capybara, the largest rodent in the world, lives in Brazil. It looks like a giant guinea pig and weighs up to 140 pounds! It loves to swim."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Pink river dolphins swim in the Amazon River. These friendly dolphins really are pink, and they can turn their heads from side to side, which ocean dolphins cannot do.",
+      "levels": {
+        "starter": "Pink dolphins swim in the Amazon! They really are pink.",
+        "early": "Pink river dolphins swim in the Amazon River. They can turn their heads side to side!",
+        "growing": "Pink river dolphins swim in the Amazon River, and they really are pink! They can turn their heads from side to side, which ocean dolphins cannot do."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Toucans, sloths, howler monkeys, anacondas, and the tiny golden lion tamarin all live in Brazil's forests. Brazil has more kinds of animals than almost any other country.",
+      "levels": {
+        "starter": "Sloths and monkeys live in Brazil. So do toucans!",
+        "early": "Toucans, sloths, and howler monkeys live in Brazil's forests. Brazil has so many kinds of animals!",
+        "growing": "Toucans, sloths, howler monkeys, anacondas, and tiny golden lion tamarins live in Brazil's forests. Brazil has more kinds of animals than almost any other country!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Feijoada is Brazil's national dish, a thick black bean stew with pork, served with rice, orange slices, and crunchy toasted flour called farofa. Families often eat it on Saturdays.",
+      "levels": {
+        "starter": "Feijoada is a black bean stew. Many families eat it on Saturdays!",
+        "early": "Feijoada is a thick black bean stew with pork. Families often eat it on Saturdays!",
+        "growing": "Feijoada is Brazil's national dish, a thick black bean stew with pork. It comes with rice, orange slices, and crunchy toasted flour called farofa. Families often eat it on Saturdays."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Pao de queijo are little warm cheese breads that are crispy outside and chewy inside. Brazilians eat them for breakfast and as snacks all day long.",
+      "levels": {
+        "starter": "Pao de queijo are little cheese breads. They are crispy and chewy!",
+        "early": "Pao de queijo are warm little cheese breads. Brazilians eat them for breakfast and snacks!",
+        "growing": "Pao de queijo are little warm cheese breads, crispy outside and chewy inside. Brazilians eat them for breakfast and as snacks all day long!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "No Brazilian birthday party is complete without brigadeiros, soft chocolate balls rolled in chocolate sprinkles. Kids often help roll them in the kitchen.",
+      "levels": {
+        "starter": "Brigadeiros are soft chocolate balls. Kids help roll them!",
+        "early": "Brigadeiros are soft chocolate balls with sprinkles. A Brazilian birthday party needs them!",
+        "growing": "No Brazilian birthday party is complete without brigadeiros! These soft chocolate balls are rolled in chocolate sprinkles. Kids often help roll them in the kitchen."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Carnival in Brazil is one of the biggest parties on Earth. In Rio de Janeiro, samba schools parade through a special stadium with giant floats, drummers, and dancers in sparkling feathered costumes.",
+      "levels": {
+        "starter": "Carnival in Brazil is a huge party! People dance in feathers.",
+        "early": "Brazil's Carnival is one of the biggest parties on Earth! Dancers wear sparkly feather costumes.",
+        "growing": "Carnival in Brazil is one of the biggest parties on Earth. In Rio de Janeiro, samba schools parade with giant floats and drummers. Dancers wear sparkling feathered costumes!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Samba is the heartbeat of Brazil, with fast drums and swaying dance steps. Brazilians also created bossa nova, a soft, dreamy music heard in the famous song The Girl from Ipanema.",
+      "levels": {
+        "starter": "Samba has fast drums. People dance and sway!",
+        "early": "Samba is the heartbeat of Brazil, with fast drums. Bossa nova is soft, dreamy music from Brazil too!",
+        "growing": "Samba is the heartbeat of Brazil, with fast drums and swaying dance steps. Brazilians also created soft, dreamy bossa nova, heard in The Girl from Ipanema."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the great love of Brazil. The men's national team has won the World Cup five times, more than any other country, and Pele, from Brazil, is often called the greatest player ever.",
+      "levels": {
+        "starter": "Brazil loves soccer! No team has won more World Cups.",
+        "early": "Soccer is the great love of Brazil. Its men's team has won the World Cup five times!",
+        "growing": "Soccer is the great love of Brazil. The men's team has won the World Cup five times, more than any other country. Pele, from Brazil, is often called the greatest player ever!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Capoeira is a Brazilian mix of dance, acrobatics, and martial arts. Players spin, kick, and cartwheel to the twang of a one-stringed bow called the berimbau.",
+      "levels": {
+        "starter": "Capoeira mixes dance and flips. Players spin and kick!",
+        "early": "Capoeira mixes dance, flips, and martial arts. Players spin, kick, and cartwheel!",
+        "growing": "Capoeira mixes dance, acrobatics, and martial arts. Players spin, kick, and cartwheel to music from a one-stringed bow called the berimbau."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Portuguese sailors reached Brazil in the year 1500. The country is named after brazilwood, a tree whose wood gives a bright red dye that was once very valuable.",
+      "levels": {
+        "starter": "Brazil is named after a tree! Its wood makes red dye.",
+        "early": "Portuguese sailors reached Brazil in 1500. Brazil is named after brazilwood, a tree with red dye!",
+        "growing": "Portuguese sailors reached Brazil in the year 1500. The country is named after brazilwood, a tree whose wood makes a bright red dye. That dye was once very valuable."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "In June, Brazilians hold Festa Junina, a country fair with bonfires, square dancing, straw hats, painted freckles, and lots of sweet corn treats.",
+      "levels": {
+        "starter": "Festa Junina is a fair in June. People wear straw hats!",
+        "early": "In June, Brazilians hold Festa Junina. It is a country fair with bonfires and square dancing!",
+        "growing": "In June, Brazilians hold Festa Junina, a country fair. There are bonfires, square dancing, straw hats, painted freckles, and lots of sweet corn treats!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "On New Year's Eve in Rio de Janeiro, millions of people dress in white and crowd onto Copacabana Beach. At midnight, many jump over seven small waves for good luck in the new year.",
+      "levels": {
+        "starter": "People in Rio dress in white. They jump over waves for luck!",
+        "early": "On New Year's Eve, crowds in Rio dress in white. At midnight, many jump over seven waves for luck!",
+        "growing": "On New Year's Eve, millions crowd onto Copacabana Beach in Rio de Janeiro. They dress in white. At midnight, many jump over seven small waves for good luck!"
+      }
+    }
   ]
 }

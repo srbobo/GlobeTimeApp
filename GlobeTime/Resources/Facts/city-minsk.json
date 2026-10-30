@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-blr",
   "facts": [
-    { "topic": "geography", "text": "Minsk sits almost exactly in the center of Belarus, on the banks of the Svislach River. The land around it is flat and green, with forests, lakes, and marshes." },
-    { "topic": "geography", "text": "Belarus has no seacoast at all, so people in Minsk made their own. A big lake on the edge of the city, built by damming a river, is lovingly called the Minsk Sea." },
-    { "topic": "population", "text": "About 2 million people live in Minsk, far more than in any other city in Belarus. Roughly one out of every five people in the whole country lives in the capital." },
-    { "topic": "history", "text": "Minsk is a very old city. It was first written about in an ancient book of records more than 950 years ago, when it was a small wooden town with a fort." },
-    { "topic": "history", "text": "Much of Minsk was badly damaged in a big war a long time ago, so the city was rebuilt almost from scratch. That is why it has such wide avenues and large, grand buildings." },
-    { "topic": "landmarks", "text": "The National Library of Belarus looks like a giant glittering diamond, 23 stories tall. At night its glass sides light up with moving colors, and there is a lookout deck on top." },
-    { "topic": "landmarks", "text": "Independence Avenue is the main street of Minsk and runs for about 9 miles through the city. Walking from one end to the other would take you more than three hours." },
-    { "topic": "landmarks", "text": "Trinity Hill is a cozy old neighborhood by the river with little houses painted pink, yellow, and blue. Its narrow cobblestone streets feel like a storybook village." },
-    { "topic": "landmarks", "text": "Two tall matching towers called the Gates of Minsk stand across from the train station. For travelers stepping off the train, they are the first sight of the city." },
-    { "topic": "landmarks", "text": "The Red Church on Independence Square is built of bright red bricks and has three pointed towers. It stands out against the gray and white buildings around it." },
-    { "topic": "religion", "text": "Many people in Minsk are Orthodox Christians. The white Holy Spirit Cathedral, with its two towers, sits on a hill in the Upper Town, and the city also has Catholic churches and synagogues." },
-    { "topic": "language", "text": "Belarus has two official languages, Belarusian and Russian, and both are written in the Cyrillic alphabet. Most people in Minsk use Russian every day, and street signs often show both." },
-    { "topic": "food", "text": "Draniki are crispy potato pancakes and a favorite food in Minsk. They are fried golden brown and eaten with a big spoonful of sour cream." },
-    { "topic": "food", "text": "People in Minsk eat a lot of potatoes, cooked in dozens of ways. They also enjoy hearty soups like borscht, made with beets, which turns the soup a beautiful deep purple-red." },
-    { "topic": "culture", "text": "Traditional Belarusian clothing is decorated with red and white embroidered patterns. People in Minsk still wear these embroidered shirts on special days." },
-    { "topic": "culture", "text": "Minsk is known as one of the cleanest and tidiest capital cities in Europe. Workers sweep the wide sidewalks every day, and the parks are neat and full of flowers." },
-    { "topic": "culture", "text": "The Bolshoi Theatre in Minsk puts on ballets and operas in a grand building surrounded by a park. Children in the city often see their first ballet there." },
-    { "topic": "animals", "text": "White storks build huge nests on rooftops and poles in the villages around Minsk. The stork is a beloved symbol of Belarus, and people believe it brings good luck." },
-    { "topic": "sports", "text": "Ice hockey is the most popular sport in Minsk. The Minsk Arena is one of the biggest hockey arenas in Europe, and kids learn to skate almost as soon as they can walk." },
-    { "topic": "music", "text": "The tsymbaly is a Belarusian instrument with many strings that you play by tapping with small wooden hammers. Folk bands in Minsk play it at festivals and concerts." },
-    { "topic": "holidays", "text": "On the midsummer holiday of Kupalle, people near Minsk weave crowns of flowers, float them on the river, sing old songs, and leap over bonfires as the sun sets late at night." },
-    { "topic": "holidays", "text": "New Year is the biggest celebration in Minsk. A giant decorated tree goes up in the main square, and Grandfather Frost in his long blue coat brings gifts to children." },
-    { "topic": "science", "text": "Minsk has a huge factory that builds tractors, and farmers in many countries drive tractors made there. The city is also home to thousands of computer programmers who create apps and games." },
-    { "topic": "fun", "text": "Gorky Park in the middle of Minsk has a tall Ferris wheel that lifts riders high above the trees. From the top you can see the river winding through the whole city." },
-    { "topic": "government", "text": "Minsk is the capital of Belarus, where the country's leaders meet and make laws. The Government House is a huge gray building that takes up a whole side of Independence Square." }
+    {
+      "topic": "geography",
+      "text": "Minsk sits almost exactly in the center of Belarus, on the banks of the Svislach River. The land around it is flat and green, with forests, lakes, and marshes.",
+      "levels": {
+        "starter": "Minsk is in the middle of Belarus. The land is flat and green!",
+        "early": "Minsk is almost right in the center of Belarus. It sits by the Svislach River. The land around is flat and green.",
+        "growing": "Minsk sits almost exactly in the center of Belarus, beside the Svislach River. The land around it is flat and green, with forests, lakes, and marshes."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Belarus has no seacoast at all, so people in Minsk made their own. A big lake on the edge of the city, built by damming a river, is lovingly called the Minsk Sea.",
+      "levels": {
+        "starter": "Belarus has no sea. So Minsk made one! It is a big lake.",
+        "early": "Belarus has no seacoast, so Minsk made its own! People call a big lake there the Minsk Sea.",
+        "growing": "Belarus has no seacoast, so people in Minsk made their own! A big lake, built by damming a river, sits at the city's edge. It is lovingly called the Minsk Sea."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 2 million people live in Minsk, far more than in any other city in Belarus. Roughly one out of every five people in the whole country lives in the capital.",
+      "levels": {
+        "starter": "Minsk is the biggest city in Belarus! Lots of people live there.",
+        "early": "About 2 million people live in Minsk. No other city in Belarus comes close! About one in five Belarusians lives there.",
+        "growing": "About 2 million people live in Minsk. That is far more than any other city in Belarus! Roughly one out of every five people in the country lives there."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Minsk is a very old city. It was first written about in an ancient book of records more than 950 years ago, when it was a small wooden town with a fort.",
+      "levels": {
+        "starter": "Minsk is a very old city! It was once a little wooden town.",
+        "early": "Minsk is a very old city. It was first written about over 950 years ago! It was a small wooden town then.",
+        "growing": "Minsk is very old. It first appears in an ancient book of records from more than 950 years ago. Back then, it was a small wooden town with a fort."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Much of Minsk was badly damaged in a big war a long time ago, so the city was rebuilt almost from scratch. That is why it has such wide avenues and large, grand buildings.",
+      "levels": {
+        "starter": "Minsk was built again long ago. So its streets are very wide!",
+        "early": "Much of Minsk was damaged in a war long ago. It was rebuilt with wide streets and big buildings!",
+        "growing": "Much of Minsk was badly damaged in a big war long ago. The city was rebuilt almost from scratch. That is why it has such wide avenues and large, grand buildings!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The National Library of Belarus looks like a giant glittering diamond, 23 stories tall. At night its glass sides light up with moving colors, and there is a lookout deck on top.",
+      "levels": {
+        "starter": "Minsk's library looks like a diamond! It lights up at night.",
+        "early": "The National Library of Belarus looks like a giant diamond! At night, its glass sides light up with colors.",
+        "growing": "The National Library of Belarus looks like a giant glittering diamond, 23 stories tall. At night, moving colors light up its glass sides. There is a lookout deck on top!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Independence Avenue is the main street of Minsk and runs for about 9 miles through the city. Walking from one end to the other would take you more than three hours.",
+      "levels": {
+        "starter": "Minsk has a very long main street! It takes hours to walk.",
+        "early": "Independence Avenue is the main street of Minsk. It is about 9 miles long! Walking it takes over three hours.",
+        "growing": "Independence Avenue is the main street of Minsk, running about 9 miles through the city. Walking from one end to the other would take more than three hours!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Trinity Hill is a cozy old neighborhood by the river with little houses painted pink, yellow, and blue. Its narrow cobblestone streets feel like a storybook village.",
+      "levels": {
+        "starter": "Trinity Hill has pink and blue houses. It is like a storybook!",
+        "early": "Trinity Hill is a cozy old part of Minsk. Its little houses are pink, yellow, and blue!",
+        "growing": "Trinity Hill is a cozy old neighborhood by the river in Minsk. Its little houses are painted pink, yellow, and blue. The narrow cobblestone streets feel like a storybook village!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Two tall matching towers called the Gates of Minsk stand across from the train station. For travelers stepping off the train, they are the first sight of the city.",
+      "levels": {
+        "starter": "Two tall towers greet you in Minsk! They stand by the train station.",
+        "early": "Two tall towers are called the Gates of Minsk. They stand across from the train station. Travelers see them first!",
+        "growing": "Two tall matching towers stand across from the train station. They are called the Gates of Minsk. Travelers stepping off the train see them first!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Red Church on Independence Square is built of bright red bricks and has three pointed towers. It stands out against the gray and white buildings around it.",
+      "levels": {
+        "starter": "Minsk has a bright Red Church! It has three pointy towers.",
+        "early": "The Red Church in Minsk has bright red bricks. It has three pointed towers!",
+        "growing": "The Red Church on Independence Square is built of bright red bricks. It has three pointed towers. It stands out against the gray and white buildings around it!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Minsk are Orthodox Christians. The white Holy Spirit Cathedral, with its two towers, sits on a hill in the Upper Town, and the city also has Catholic churches and synagogues.",
+      "levels": {
+        "starter": "Many people in Minsk are Christian. A white church sits on a hill!",
+        "early": "Many people in Minsk are Orthodox Christians. The white Holy Spirit Cathedral sits on a hill. Minsk also has synagogues.",
+        "growing": "Many people in Minsk are Orthodox Christians. The white, two-towered Holy Spirit Cathedral sits on a hill in the Upper Town. The city also has Catholic churches and synagogues."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Belarus has two official languages, Belarusian and Russian, and both are written in the Cyrillic alphabet. Most people in Minsk use Russian every day, and street signs often show both.",
+      "levels": {
+        "starter": "Most people in Minsk speak Russian. Signs often show two languages!",
+        "early": "Belarus has two official languages, Belarusian and Russian. Most people in Minsk use Russian every day!",
+        "growing": "Belarus has two official languages, Belarusian and Russian. Both use the Cyrillic alphabet. Most people in Minsk use Russian every day, and street signs often show both."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Draniki are crispy potato pancakes and a favorite food in Minsk. They are fried golden brown and eaten with a big spoonful of sour cream.",
+      "levels": {
+        "starter": "People in Minsk love draniki! They are crispy potato pancakes.",
+        "early": "Draniki are a favorite food in Minsk. They are crispy potato pancakes with sour cream!",
+        "growing": "Draniki, crispy potato pancakes, are a favorite food in Minsk. They are fried golden brown and eaten with a big spoonful of sour cream!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "People in Minsk eat a lot of potatoes, cooked in dozens of ways. They also enjoy hearty soups like borscht, made with beets, which turns the soup a beautiful deep purple-red.",
+      "levels": {
+        "starter": "People in Minsk eat lots of potatoes! Their beet soup is deep red.",
+        "early": "People in Minsk cook potatoes in dozens of ways! Borscht is a soup made with beets. It turns deep purple-red!",
+        "growing": "People in Minsk eat a lot of potatoes, cooked in dozens of ways. They also enjoy hearty soups like borscht. Its beets turn the soup a beautiful deep purple-red!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Traditional Belarusian clothing is decorated with red and white embroidered patterns. People in Minsk still wear these embroidered shirts on special days.",
+      "levels": {
+        "starter": "People in Minsk wear special shirts. They have red and white patterns!",
+        "early": "In Minsk, people wear embroidered shirts on special days. The patterns are red and white!",
+        "growing": "Traditional Belarusian clothing is decorated with red and white embroidered patterns. People in Minsk still wear these shirts on special days!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Minsk is known as one of the cleanest and tidiest capital cities in Europe. Workers sweep the wide sidewalks every day, and the parks are neat and full of flowers.",
+      "levels": {
+        "starter": "Minsk is a very clean city! Workers sweep every day.",
+        "early": "Minsk is known as one of Europe's cleanest capitals. Workers sweep the sidewalks every day!",
+        "growing": "Minsk is known as one of the cleanest and tidiest capital cities in Europe. Workers sweep the wide sidewalks every day, and the parks are full of flowers!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Bolshoi Theatre in Minsk puts on ballets and operas in a grand building surrounded by a park. Children in the city often see their first ballet there.",
+      "levels": {
+        "starter": "Minsk has a big theater for ballet! Many kids see their first ballet there!",
+        "early": "The Bolshoi Theatre in Minsk puts on ballets and operas. Many kids see their first ballet there!",
+        "growing": "The Bolshoi Theatre in Minsk is a grand building surrounded by a park. It puts on ballets and operas. Children in the city often see their first ballet there!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "White storks build huge nests on rooftops and poles in the villages around Minsk. The stork is a beloved symbol of Belarus, and people believe it brings good luck.",
+      "levels": {
+        "starter": "Storks build big nests near Minsk! People say they bring luck.",
+        "early": "White storks build huge nests on roofs near Minsk. People believe storks bring good luck!",
+        "growing": "In the villages around Minsk, white storks build huge nests on rooftops and poles. The stork is a beloved symbol of Belarus, believed to bring good luck!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Ice hockey is the most popular sport in Minsk. The Minsk Arena is one of the biggest hockey arenas in Europe, and kids learn to skate almost as soon as they can walk.",
+      "levels": {
+        "starter": "Minsk loves ice hockey! Kids learn to skate so young.",
+        "early": "Ice hockey is the top sport in Minsk. Kids learn to skate when they are very young!",
+        "growing": "Ice hockey is the most popular sport in Minsk. The Minsk Arena is one of the biggest hockey arenas in Europe! Kids learn to skate almost as soon as they can walk."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The tsymbaly is a Belarusian instrument with many strings that you play by tapping with small wooden hammers. Folk bands in Minsk play it at festivals and concerts.",
+      "levels": {
+        "starter": "The tsymbaly has lots of strings. You tap it with little hammers!",
+        "early": "The tsymbaly is an instrument with many strings. You play it by tapping with small hammers!",
+        "growing": "The tsymbaly is a Belarusian instrument with many strings. You play it by tapping with small wooden hammers. Folk bands in Minsk play it at festivals and concerts!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On the midsummer holiday of Kupalle, people near Minsk weave crowns of flowers, float them on the river, sing old songs, and leap over bonfires as the sun sets late at night.",
+      "levels": {
+        "starter": "People near Minsk make flower crowns. They float them on the river!",
+        "early": "On Kupalle, people near Minsk make crowns of flowers. They float them on the river and sing old songs!",
+        "growing": "On Kupalle, a midsummer holiday, people near Minsk weave flower crowns. They float them on the river and sing old songs. As the sun sets late at night, they leap over bonfires!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "New Year is the biggest celebration in Minsk. A giant decorated tree goes up in the main square, and Grandfather Frost in his long blue coat brings gifts to children.",
+      "levels": {
+        "starter": "New Year is Minsk's biggest party! Grandfather Frost brings gifts.",
+        "early": "New Year is the biggest celebration in Minsk. A giant tree goes up in the main square!",
+        "growing": "In Minsk, New Year is the biggest celebration of all. A giant decorated tree stands in the main square. Grandfather Frost wears a long blue coat and brings children gifts!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Minsk has a huge factory that builds tractors, and farmers in many countries drive tractors made there. The city is also home to thousands of computer programmers who create apps and games.",
+      "levels": {
+        "starter": "Minsk makes big tractors! Farmers in many lands drive them.",
+        "early": "A huge factory in Minsk builds tractors. Farmers in many countries drive them! Minsk also has lots of computer programmers.",
+        "growing": "Minsk has a huge factory that builds tractors, and farmers in many countries drive them. The city is also home to thousands of programmers who create apps and games!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Gorky Park in the middle of Minsk has a tall Ferris wheel that lifts riders high above the trees. From the top you can see the river winding through the whole city.",
+      "levels": {
+        "starter": "Minsk has a tall Ferris wheel! From the top, you see the river.",
+        "early": "Gorky Park in Minsk has a tall Ferris wheel. It lifts riders above the trees!",
+        "growing": "In the middle of Minsk, Gorky Park has a tall Ferris wheel. It lifts riders high above the trees. From the top, you can see the river winding through the city!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Minsk is the capital of Belarus, where the country's leaders meet and make laws. The Government House is a huge gray building that takes up a whole side of Independence Square.",
+      "levels": {
+        "starter": "Minsk is the capital of Belarus! Leaders make laws there.",
+        "early": "Minsk is the capital of Belarus. The country's leaders meet there to make laws. The Government House is huge and gray!",
+        "growing": "Minsk is the capital of Belarus, where the country's leaders meet and make laws. The huge gray Government House takes up a whole side of Independence Square!"
+      }
+    }
   ]
 }

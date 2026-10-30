@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-vt",
   "facts": [
-    { "topic": "geography", "text": "Burlington sits on the eastern shore of Lake Champlain in Vermont, with the Adirondack Mountains of New York across the water and the Green Mountains behind it." },
-    { "topic": "population", "text": "About 45,000 people live in Burlington. It is the biggest city in Vermont, yet it is the smallest biggest city of any state in the country." },
-    { "topic": "landmarks", "text": "Church Street Marketplace is a brick street in the heart of Burlington closed to cars, where shoppers stroll past stores, cafes and street performers." },
-    { "topic": "landmarks", "text": "The ECHO center on Burlington's waterfront is a science museum and aquarium where kids meet turtles, frogs and fish that live in Lake Champlain." },
-    { "topic": "fun", "text": "Lake Champlain is said to be home to a friendly lake monster named Champ, and Burlington's baseball team is called the Lake Monsters in his honor." },
-    { "topic": "food", "text": "Ben and Jerry's ice cream began in 1978 when two friends opened a little shop in an old gas station in Burlington." },
-    { "topic": "food", "text": "Vermont makes more maple syrup than any other state, and in Burlington a soft-serve ice cream cone, which locals call a creemee, often comes in maple flavor." },
-    { "topic": "language", "text": "Vermont's name comes from French words meaning green mountains, and Lake Champlain is named after Samuel de Champlain, a French explorer who sailed it in 1609." },
-    { "topic": "religion", "text": "Church Street in Burlington is named for the white steepled church at its top, built in 1816, and the city also has a cathedral, a synagogue and a mosque." },
-    { "topic": "history", "text": "Ethan Allen, the leader of a brave band of Vermonters called the Green Mountain Boys, spent his last years on a farm in Burlington that you can still visit." },
-    { "topic": "history", "text": "The University of Vermont in Burlington was founded in 1791, the same year Vermont became the 14th state, making it one of America's oldest universities." },
-    { "topic": "history", "text": "In the 1800s, Burlington was one of the busiest lumber ports in the whole country, with logs floating down the lake to its sawmills." },
-    { "topic": "culture", "text": "A bike path leaves Burlington along an old railroad causeway that runs right out into Lake Champlain, with a tiny ferry to carry bikes across a gap in the middle." },
-    { "topic": "music", "text": "The rock band Phish formed in Burlington in 1983 when its members were students at the University of Vermont." },
-    { "topic": "animals", "text": "Bald eagles and ospreys dive for fish in Lake Champlain near Burlington, and in winter snowy owls sometimes visit from the far north." },
-    { "topic": "science", "text": "Burlington was one of the first cities in the United States to get all of its electricity from renewable sources, like flowing water, wind, sun and wood chips." },
-    { "topic": "fun", "text": "In 1998, Lake Champlain was officially declared one of the Great Lakes for just 18 days before the decision was changed back." },
-    { "topic": "sports", "text": "Burlington kids grow up skiing and snowboarding, with several ski mountains less than an hour away, and in summer they sail and paddle on the lake." },
-    { "topic": "holidays", "text": "On the Fourth of July, Burlington shoots fireworks over Lake Champlain, and families watch from the waterfront park with the mountains glowing behind." },
-    { "topic": "geography", "text": "Lake Champlain is about 120 miles long and more than 400 feet deep, one of the largest freshwater lakes in the United States outside the Great Lakes." },
-    { "topic": "geography", "text": "Burlington faces west across the lake, so the whole city gets front-row seats to brilliant sunsets over the Adirondack Mountains." },
-    { "topic": "government", "text": "Even though Burlington is Vermont's biggest city, it is not the capital. That job belongs to the much smaller city of Montpelier." },
-    { "topic": "fun", "text": "A chocolate factory in Burlington makes candy with Vermont cream and maple, and visitors can watch the chocolate being made." },
-    { "topic": "people", "text": "John Dewey, a famous teacher and thinker who changed how schools taught children, was born in Burlington in 1859." },
-    { "topic": "culture", "text": "Burlington is a college town where thousands of students live, and its lakeside bike path, music festivals and farmers market keep it lively all year." }
+    {
+      "topic": "geography",
+      "text": "Burlington sits on the eastern shore of Lake Champlain in Vermont, with the Adirondack Mountains of New York across the water and the Green Mountains behind it.",
+      "levels": {
+        "starter": "Burlington sits by a big lake. Mountains are all around!",
+        "early": "Burlington is on the shore of Lake Champlain in Vermont. Mountains rise across the water and behind it!",
+        "growing": "Burlington sits on the eastern shore of Lake Champlain in Vermont. The Adirondack Mountains are across the water, and the Green Mountains are behind it."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 45,000 people live in Burlington. It is the biggest city in Vermont, yet it is the smallest biggest city of any state in the country.",
+      "levels": {
+        "starter": "Burlington is the biggest city in Vermont. But it is small!",
+        "early": "Burlington is the biggest city in Vermont. But no state has a smaller biggest city! About 45,000 people live there.",
+        "growing": "About 45,000 people live in Burlington, the biggest city in Vermont. But it is the smallest biggest city of any state!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Church Street Marketplace is a brick street in the heart of Burlington closed to cars, where shoppers stroll past stores, cafes and street performers.",
+      "levels": {
+        "starter": "No cars can go on Church Street. People walk and shop!",
+        "early": "Church Street in Burlington is closed to cars. People shop and watch street performers!",
+        "growing": "Church Street Marketplace is a brick street in the heart of Burlington. No cars are allowed. Shoppers stroll past stores, cafes, and street performers."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The ECHO center on Burlington's waterfront is a science museum and aquarium where kids meet turtles, frogs and fish that live in Lake Champlain.",
+      "levels": {
+        "starter": "Kids meet turtles and frogs at ECHO!",
+        "early": "ECHO in Burlington is a science museum and aquarium. Kids meet turtles, frogs, and fish from the lake!",
+        "growing": "The ECHO center on the Burlington waterfront is a science museum and aquarium. Kids meet turtles, frogs, and fish that live in Lake Champlain."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Lake Champlain is said to be home to a friendly lake monster named Champ, and Burlington's baseball team is called the Lake Monsters in his honor.",
+      "levels": {
+        "starter": "Some say a friendly monster lives here. He is Champ!",
+        "early": "People say a friendly lake monster named Champ lives here. The baseball team is the Lake Monsters!",
+        "growing": "Lake Champlain is said to be home to a friendly lake monster named Champ. The Burlington baseball team is called the Lake Monsters in his honor!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Ben and Jerry's ice cream began in 1978 when two friends opened a little shop in an old gas station in Burlington.",
+      "levels": {
+        "starter": "Ben and Jerry's ice cream began here!",
+        "early": "Ben and Jerry's ice cream began in Burlington. It started in an old gas station!",
+        "growing": "Ben and Jerry's ice cream began in 1978. Two friends opened a little shop in an old gas station in Burlington."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Vermont makes more maple syrup than any other state, and in Burlington a soft-serve ice cream cone, which locals call a creemee, often comes in maple flavor.",
+      "levels": {
+        "starter": "Vermont makes lots of maple syrup. Try a maple ice cream!",
+        "early": "Vermont makes more maple syrup than any other state. In Burlington, ice cream often comes in maple!",
+        "growing": "Vermont makes more maple syrup than any other state. In Burlington, a soft-serve cone is called a creemee, and often comes in maple flavor."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Vermont's name comes from French words meaning green mountains, and Lake Champlain is named after Samuel de Champlain, a French explorer who sailed it in 1609.",
+      "levels": {
+        "starter": "Vermont means green mountains in French!",
+        "early": "The name Vermont comes from French words for green mountains. The lake is named for a French explorer.",
+        "growing": "The name Vermont comes from French words meaning green mountains. Lake Champlain is named after Samuel de Champlain. He was a French explorer who sailed it in 1609."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Church Street in Burlington is named for the white steepled church at its top, built in 1816, and the city also has a cathedral, a synagogue and a mosque.",
+      "levels": {
+        "starter": "Church Street is named for a church! It is white.",
+        "early": "Church Street is named for its white church. Burlington also has a synagogue and a mosque.",
+        "growing": "Church Street is named for the white church at its top, built in 1816. The city also has a cathedral, a synagogue, and a mosque."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Ethan Allen, the leader of a brave band of Vermonters called the Green Mountain Boys, spent his last years on a farm in Burlington that you can still visit.",
+      "levels": {
+        "starter": "Ethan Allen led the Green Mountain Boys. You can visit his farm!",
+        "early": "Ethan Allen led the Green Mountain Boys. He spent his last years on a farm in Burlington. You can still visit it!",
+        "growing": "Ethan Allen led a brave band of Vermonters called the Green Mountain Boys. He spent his last years on a Burlington farm that you can still visit."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The University of Vermont in Burlington was founded in 1791, the same year Vermont became the 14th state, making it one of America's oldest universities.",
+      "levels": {
+        "starter": "The college here is very old!",
+        "early": "The University of Vermont is in Burlington. It is one of the oldest in America!",
+        "growing": "The University of Vermont in Burlington was founded in 1791. That is the same year Vermont became the 14th state! It is one of the oldest universities in America."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In the 1800s, Burlington was one of the busiest lumber ports in the whole country, with logs floating down the lake to its sawmills.",
+      "levels": {
+        "starter": "Long ago, logs came here by lake!",
+        "early": "In the 1800s, Burlington was a very busy lumber port. Logs floated down the lake to its sawmills!",
+        "growing": "In the 1800s, Burlington was one of the busiest lumber ports in the whole country. Logs floated down the lake to its sawmills."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "A bike path leaves Burlington along an old railroad causeway that runs right out into Lake Champlain, with a tiny ferry to carry bikes across a gap in the middle.",
+      "levels": {
+        "starter": "A bike path runs into the lake! A tiny boat helps you cross.",
+        "early": "A bike path runs right out into Lake Champlain! A tiny ferry carries bikes across a gap.",
+        "growing": "A bike path leaves Burlington on an old railroad causeway. It runs right out into Lake Champlain! A tiny ferry carries bikes across a gap in the middle."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The rock band Phish formed in Burlington in 1983 when its members were students at the University of Vermont.",
+      "levels": {
+        "starter": "A rock band began here. They were students!",
+        "early": "The rock band Phish formed in Burlington. Its members were students at the university there.",
+        "growing": "The rock band Phish formed in Burlington in 1983. Its members were students at the University of Vermont."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Bald eagles and ospreys dive for fish in Lake Champlain near Burlington, and in winter snowy owls sometimes visit from the far north.",
+      "levels": {
+        "starter": "Eagles dive for fish in the lake. Owls visit in winter!",
+        "early": "Bald eagles and ospreys dive for fish near Burlington. In winter, snowy owls sometimes visit!",
+        "growing": "Bald eagles and ospreys dive for fish in Lake Champlain near Burlington. In winter, snowy owls sometimes visit from the far north."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Burlington was one of the first cities in the United States to get all of its electricity from renewable sources, like flowing water, wind, sun and wood chips.",
+      "levels": {
+        "starter": "Burlington uses power from wind and sun!",
+        "early": "Burlington's power comes from wind, sun, water, and wood! It was among the first cities to do that!",
+        "growing": "Burlington was one of the first American cities to use all renewable power. That power comes from flowing water, wind, sun, and wood chips."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "In 1998, Lake Champlain was officially declared one of the Great Lakes for just 18 days before the decision was changed back.",
+      "levels": {
+        "starter": "The lake was a Great Lake. But not for long!",
+        "early": "Lake Champlain was once named a Great Lake. It only lasted 18 days!",
+        "growing": "In 1998, Lake Champlain was officially named one of the Great Lakes. It lasted just 18 days before the decision was changed back!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Burlington kids grow up skiing and snowboarding, with several ski mountains less than an hour away, and in summer they sail and paddle on the lake.",
+      "levels": {
+        "starter": "Kids here ski in winter. In summer, they sail!",
+        "early": "Burlington kids grow up skiing and snowboarding. In summer, they sail and paddle on the lake!",
+        "growing": "Burlington kids grow up skiing and snowboarding, with ski mountains less than an hour away. In summer, they sail and paddle on the lake."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On the Fourth of July, Burlington shoots fireworks over Lake Champlain, and families watch from the waterfront park with the mountains glowing behind.",
+      "levels": {
+        "starter": "Fireworks fly over the lake! Families watch on the Fourth of July.",
+        "early": "On the Fourth of July, fireworks go over Lake Champlain. Families watch from the park by the water!",
+        "growing": "On the Fourth of July, Burlington shoots fireworks over Lake Champlain. Families watch from the waterfront park, with mountains glowing behind."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Lake Champlain is about 120 miles long and more than 400 feet deep, one of the largest freshwater lakes in the United States outside the Great Lakes.",
+      "levels": {
+        "starter": "Lake Champlain is very long. It is very deep too!",
+        "early": "Lake Champlain is about 120 miles long. It is more than 400 feet deep!",
+        "growing": "Lake Champlain is about 120 miles long and more than 400 feet deep. It is one of the biggest freshwater lakes in the country outside the Great Lakes."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Burlington faces west across the lake, so the whole city gets front-row seats to brilliant sunsets over the Adirondack Mountains.",
+      "levels": {
+        "starter": "The sun sets over the lake. It is so pretty!",
+        "early": "Burlington faces west across the lake. Everyone gets to see bright sunsets over the mountains!",
+        "growing": "Burlington faces west across the lake. So the whole city gets front-row seats to brilliant sunsets over the Adirondack Mountains!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Even though Burlington is Vermont's biggest city, it is not the capital. That job belongs to the much smaller city of Montpelier.",
+      "levels": {
+        "starter": "Burlington is not the capital. Montpelier is!",
+        "early": "Burlington is the biggest city in Vermont. But the capital is Montpelier, a much smaller city.",
+        "growing": "Even though Burlington is the biggest city in Vermont, it is not the capital. That job belongs to the much smaller city of Montpelier."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "A chocolate factory in Burlington makes candy with Vermont cream and maple, and visitors can watch the chocolate being made.",
+      "levels": {
+        "starter": "Burlington makes chocolate. You can watch!",
+        "early": "A chocolate factory in Burlington uses Vermont cream and maple. Visitors can watch the chocolate being made!",
+        "growing": "A chocolate factory in Burlington makes candy with Vermont cream and maple. Visitors can watch the chocolate being made."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "John Dewey, a famous teacher and thinker who changed how schools taught children, was born in Burlington in 1859.",
+      "levels": {
+        "starter": "A famous teacher was born here. He changed schools!",
+        "early": "John Dewey was born in Burlington. He was a famous teacher who changed how schools teach!",
+        "growing": "John Dewey was born in Burlington in 1859. He was a famous teacher and thinker who changed how schools taught children."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Burlington is a college town where thousands of students live, and its lakeside bike path, music festivals and farmers market keep it lively all year.",
+      "levels": {
+        "starter": "Lots of students live here. It is a fun town!",
+        "early": "Burlington is a college town with thousands of students. Its bike path, music, and markets keep it lively!",
+        "growing": "Burlington is a college town where thousands of students live. Its lakeside bike path, music festivals, and farmers market keep it lively all year."
+      }
+    }
   ]
 }

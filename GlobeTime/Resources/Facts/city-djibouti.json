@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-dji",
   "facts": [
-    { "topic": "geography", "text": "The city of Djibouti is the capital of a country with the very same name, in the Horn of Africa where the Red Sea meets the Indian Ocean." },
-    { "topic": "geography", "text": "Djibouti sits on the Gulf of Tadjoura, a deep inlet of calm water. Across the sea to the east is Yemen, a country on the continent of Asia." },
-    { "topic": "geography", "text": "Djibouti is one of the hottest capital cities in the world. In summer, the temperature often climbs above 100 degrees, and hardly any rain falls all year." },
-    { "topic": "geography", "text": "A few hours from Djibouti city is Lake Assal, the lowest spot in Africa, about 500 feet below sea level. Its shores are covered in white salt crystals." },
-    { "topic": "population", "text": "About 600,000 people live in Djibouti city. That is more than half of everyone in the entire country!" },
-    { "topic": "language", "text": "People in Djibouti speak French and Arabic, the official languages, as well as Somali and Afar. The city's name is pronounced jih BOO tee." },
-    { "topic": "religion", "text": "Almost everyone in Djibouti is Muslim. The Hamoudi Mosque, with its tall white tower, has stood in the center of the city since 1906." },
-    { "topic": "landmarks", "text": "The old European quarter of Djibouti has buildings with rows of arches and shady walkways, built to keep people out of the blazing sun." },
-    { "topic": "landmarks", "text": "Place Menelik is Djibouti's main square, surrounded by white buildings with Moorish arches. Cafes and shops line its edges." },
-    { "topic": "landmarks", "text": "The port of Djibouti is one of the busiest in Africa. Giant ships stop there on their way between the Suez Canal and the Indian Ocean." },
-    { "topic": "culture", "text": "Women in Djibouti wear long, flowing dresses called diracs in bright colors, and men often wear a wrapped skirt called a macawis." },
-    { "topic": "culture", "text": "The Somali and Afar peoples of Djibouti love poetry. Poems are spoken aloud and passed down, telling stories of camels, the desert, and the sea." },
-    { "topic": "culture", "text": "Because the days are so hot, Djibouti comes alive after dark. Families stroll, shop, and sip juice at outdoor cafes late into the cool night." },
-    { "topic": "food", "text": "The national dish of Djibouti is skoudehkaris, rice cooked with lamb, tomatoes, and warm spices like cumin and cardamom." },
-    { "topic": "food", "text": "Breakfast in Djibouti often means laxoox, a spongy pancake full of little holes, eaten with honey or dipped in stew." },
-    { "topic": "food", "text": "A favorite meal in Djibouti is whole fish baked in a clay oven, served with flat bread and a sweet mashed banana sauce." },
-    { "topic": "animals", "text": "Every winter, whale sharks, the biggest fish in the world, swim into the Gulf of Tadjoura near Djibouti, and people snorkel right beside them." },
-    { "topic": "animals", "text": "Camels and goats wander the edges of Djibouti city, and in the market you can see camels loaded with goods arriving from the desert." },
-    { "topic": "science", "text": "Djibouti sits where the Earth's crust is slowly pulling apart. Far in the future, the sea may flood in and make the land here into a new ocean." },
-    { "topic": "history", "text": "Djibouti city was founded in 1888 as a port, and a railroad built from the city to Ethiopia helped it grow into a busy trading town." },
-    { "topic": "history", "text": "Djibouti became an independent country in 1977, and every year on the 27th of June the capital celebrates with parades and fireworks." },
-    { "topic": "government", "text": "Djibouti is both the capital and the only big city in the country, so the president's palace, the parliament, and the main port are all right there." },
-    { "topic": "sports", "text": "Soccer is the most popular sport in Djibouti, and the country is proud of its runners. Ahmed Salah won an Olympic bronze medal in the marathon in 1988." },
-    { "topic": "music", "text": "Music in Djibouti is played on the oud, a pear-shaped stringed instrument, along with drums and clapping, with songs sung in Somali and Afar." },
-    { "topic": "fun", "text": "Did you know a train runs from Djibouti city all the way to Addis Ababa, the capital of Ethiopia, a trip of about 450 miles?" }
+    {
+      "topic": "geography",
+      "text": "The city of Djibouti is the capital of a country with the very same name, in the Horn of Africa where the Red Sea meets the Indian Ocean.",
+      "levels": {
+        "starter": "The city of Djibouti is a capital. Its country has the same name!",
+        "early": "The city of Djibouti is a capital. Its country is called Djibouti too! The Red Sea meets the Indian Ocean nearby.",
+        "growing": "The city of Djibouti is the capital of a country with the very same name. It sits in the Horn of Africa. There, the Red Sea meets the Indian Ocean."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Djibouti sits on the Gulf of Tadjoura, a deep inlet of calm water. Across the sea to the east is Yemen, a country on the continent of Asia.",
+      "levels": {
+        "starter": "Djibouti sits by calm water. Yemen is across the sea!",
+        "early": "Djibouti sits on the Gulf of Tadjoura. Its water is deep and calm. Across the sea is Yemen, in Asia!",
+        "growing": "Djibouti sits on the Gulf of Tadjoura, a deep inlet of calm water. Across the sea to the east is Yemen, a country in Asia."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Djibouti is one of the hottest capital cities in the world. In summer, the temperature often climbs above 100 degrees, and hardly any rain falls all year.",
+      "levels": {
+        "starter": "Djibouti is very hot! It hardly ever rains.",
+        "early": "Djibouti is one of the world's hottest capitals. In summer, it is often over 100 degrees! Hardly any rain falls.",
+        "growing": "Djibouti is one of the hottest capital cities in the world. In summer, it often gets hotter than 100 degrees. Hardly any rain falls all year!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "A few hours from Djibouti city is Lake Assal, the lowest spot in Africa, about 500 feet below sea level. Its shores are covered in white salt crystals.",
+      "levels": {
+        "starter": "Lake Assal is near Djibouti. It is the lowest spot in Africa!",
+        "early": "Lake Assal is a few hours from Djibouti city. It is the lowest spot in Africa! White salt covers its shores.",
+        "growing": "Lake Assal, a few hours from Djibouti city, is the lowest spot in Africa. It is about 500 feet below sea level. White salt crystals cover its shores!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 600,000 people live in Djibouti city. That is more than half of everyone in the entire country!",
+      "levels": {
+        "starter": "Lots of people live in Djibouti city. That is over half the country!",
+        "early": "About 600,000 people live in Djibouti city. That is more than half of the whole country!",
+        "growing": "Djibouti city is home to about 600,000 people. That is more than half of everyone in the whole country!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Djibouti speak French and Arabic, the official languages, as well as Somali and Afar. The city's name is pronounced jih BOO tee.",
+      "levels": {
+        "starter": "Djibouti has four languages. Say its name jih BOO tee!",
+        "early": "French and Arabic are the official languages of Djibouti. People also speak Somali and Afar. Say it jih BOO tee!",
+        "growing": "People in Djibouti speak French and Arabic, the official languages, plus Somali and Afar. The city's name is said jih BOO tee."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Almost everyone in Djibouti is Muslim. The Hamoudi Mosque, with its tall white tower, has stood in the center of the city since 1906.",
+      "levels": {
+        "starter": "Almost all people in Djibouti are Muslim. A mosque has a tall white tower!",
+        "early": "Almost everyone in Djibouti is Muslim. The Hamoudi Mosque has a tall white tower. It has stood there since 1906!",
+        "growing": "Almost everyone in Djibouti is Muslim. The Hamoudi Mosque has a tall white tower. It has stood in the center of the city since 1906."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The old European quarter of Djibouti has buildings with rows of arches and shady walkways, built to keep people out of the blazing sun.",
+      "levels": {
+        "starter": "Old parts of Djibouti have shady walkways. They block the hot sun!",
+        "early": "Djibouti's old European quarter has rows of arches. Its shady walkways keep people out of the hot sun!",
+        "growing": "The old European quarter of Djibouti has buildings with rows of arches. Their shady walkways were built to keep people out of the blazing sun."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Place Menelik is Djibouti's main square, surrounded by white buildings with Moorish arches. Cafes and shops line its edges.",
+      "levels": {
+        "starter": "Place Menelik is Djibouti's main square. It has cafes and shops!",
+        "early": "Place Menelik is Djibouti's main square. White buildings with arches stand all around it. Cafes and shops line its edges.",
+        "growing": "Place Menelik is Djibouti's main square. White buildings with Moorish arches surround it, and cafes and shops line its edges."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The port of Djibouti is one of the busiest in Africa. Giant ships stop there on their way between the Suez Canal and the Indian Ocean.",
+      "levels": {
+        "starter": "Djibouti has a very busy port. Giant ships stop there!",
+        "early": "Djibouti's port is one of the busiest in Africa. Giant ships stop there!",
+        "growing": "The port of Djibouti is one of the busiest in Africa. Giant ships stop there between the Suez Canal and the Indian Ocean."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Women in Djibouti wear long, flowing dresses called diracs in bright colors, and men often wear a wrapped skirt called a macawis.",
+      "levels": {
+        "starter": "Women in Djibouti wear long bright dresses. Men wear wrapped skirts!",
+        "early": "Women in Djibouti wear long, bright dresses called diracs. Men often wear a wrapped skirt called a macawis.",
+        "growing": "Women in Djibouti wear long, flowing dresses in bright colors, called diracs. Men often wear a wrapped skirt called a macawis."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Somali and Afar peoples of Djibouti love poetry. Poems are spoken aloud and passed down, telling stories of camels, the desert, and the sea.",
+      "levels": {
+        "starter": "People in Djibouti love poems. They tell of camels and the sea!",
+        "early": "The Somali and Afar peoples of Djibouti love poetry. Poems are spoken out loud. They tell of camels, desert, and sea!",
+        "growing": "The Somali and Afar peoples of Djibouti love poetry. Poems are spoken aloud and passed down. They tell stories of camels, the desert, and the sea."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Because the days are so hot, Djibouti comes alive after dark. Families stroll, shop, and sip juice at outdoor cafes late into the cool night.",
+      "levels": {
+        "starter": "Days in Djibouti are very hot. So people go out at night!",
+        "early": "Days in Djibouti are very hot. So the city comes alive after dark! Families stroll, shop, and sip juice.",
+        "growing": "The days in Djibouti are so hot that the city comes alive after dark. Late into the cool night, families stroll, shop, and sip juice at outdoor cafes."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The national dish of Djibouti is skoudehkaris, rice cooked with lamb, tomatoes, and warm spices like cumin and cardamom.",
+      "levels": {
+        "starter": "Djibouti's national dish is rice and lamb. It has warm spices!",
+        "early": "The national dish of Djibouti is skoudehkaris. It is rice cooked with lamb, tomatoes, and warm spices!",
+        "growing": "Djibouti's national dish is skoudehkaris. It is rice cooked with lamb, tomatoes, and warm spices like cumin and cardamom."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Breakfast in Djibouti often means laxoox, a spongy pancake full of little holes, eaten with honey or dipped in stew.",
+      "levels": {
+        "starter": "Laxoox is a soft pancake with holes. People in Djibouti eat it for breakfast!",
+        "early": "Breakfast in Djibouti is often laxoox. It is a spongy pancake full of holes! People eat it with honey or stew.",
+        "growing": "In Djibouti, breakfast often means laxoox, a spongy pancake full of little holes. People eat it with honey or dip it in stew!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite meal in Djibouti is whole fish baked in a clay oven, served with flat bread and a sweet mashed banana sauce.",
+      "levels": {
+        "starter": "People in Djibouti love baked fish. It comes with banana sauce!",
+        "early": "Djibouti loves whole fish baked in a clay oven. It comes with flat bread and sweet banana sauce!",
+        "growing": "A favorite meal in Djibouti is whole fish baked in a clay oven. It is served with flat bread and a sweet mashed banana sauce."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Every winter, whale sharks, the biggest fish in the world, swim into the Gulf of Tadjoura near Djibouti, and people snorkel right beside them.",
+      "levels": {
+        "starter": "Whale sharks swim near Djibouti. No fish in the world is bigger!",
+        "early": "Every winter, whale sharks swim near Djibouti. They are the biggest fish in the world! People snorkel right beside them.",
+        "growing": "Every winter, whale sharks swim into the Gulf of Tadjoura near Djibouti. These are the biggest fish in the world, and people snorkel right beside them!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Camels and goats wander the edges of Djibouti city, and in the market you can see camels loaded with goods arriving from the desert.",
+      "levels": {
+        "starter": "Camels and goats roam near Djibouti. Camels bring goods to market!",
+        "early": "Camels and goats wander the edges of Djibouti city. In the market, camels arrive loaded with goods!",
+        "growing": "Camels and goats wander the edges of Djibouti city. In the market, you can see camels arriving from the desert loaded with goods!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Djibouti sits where the Earth's crust is slowly pulling apart. Far in the future, the sea may flood in and make the land here into a new ocean.",
+      "levels": {
+        "starter": "The land at Djibouti is pulling apart. A new ocean may form one day!",
+        "early": "Djibouti sits where the Earth's crust is pulling apart. Far in the future, a new ocean may form here!",
+        "growing": "Djibouti sits where the Earth's crust is slowly pulling apart. Far in the future, the sea may flood in. The land here could become a new ocean!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Djibouti city was founded in 1888 as a port, and a railroad built from the city to Ethiopia helped it grow into a busy trading town.",
+      "levels": {
+        "starter": "Djibouti city began as a port. A train helped it grow!",
+        "early": "Djibouti city began as a port in 1888. A railroad to Ethiopia helped it grow!",
+        "growing": "Djibouti city was founded as a port in 1888. Then a railroad was built from the city to Ethiopia. It helped Djibouti grow into a busy trading town."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Djibouti became an independent country in 1977, and every year on the 27th of June the capital celebrates with parades and fireworks.",
+      "levels": {
+        "starter": "Djibouti became its own country. Each June it has a big party!",
+        "early": "Djibouti became its own country in 1977. Every June 27, the capital has parades and fireworks!",
+        "growing": "Djibouti became an independent country in 1977. Every year on June 27, the capital celebrates with parades and fireworks!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Djibouti is both the capital and the only big city in the country, so the president's palace, the parliament, and the main port are all right there.",
+      "levels": {
+        "starter": "Djibouti has just one big city. The president's palace is there!",
+        "early": "Djibouti city is the only big city in the country. The president's palace and the main port are there!",
+        "growing": "Djibouti city is both the capital and the only big city in its country. The president's palace, the parliament, and the main port are all right there."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the most popular sport in Djibouti, and the country is proud of its runners. Ahmed Salah won an Olympic bronze medal in the marathon in 1988.",
+      "levels": {
+        "starter": "Djibouti loves soccer. It is proud of its runners too!",
+        "early": "Soccer is the most popular sport in Djibouti. Ahmed Salah, a runner, won an Olympic medal in 1988!",
+        "growing": "Soccer is the most popular sport in Djibouti. The country is also proud of its runners. Ahmed Salah won an Olympic bronze medal in the marathon in 1988!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Music in Djibouti is played on the oud, a pear-shaped stringed instrument, along with drums and clapping, with songs sung in Somali and Afar.",
+      "levels": {
+        "starter": "Music in Djibouti has drums and clapping. The oud has strings!",
+        "early": "Music in Djibouti uses the oud, drums, and clapping. The oud is a stringed instrument shaped like a pear!",
+        "growing": "Music in Djibouti is played on the oud, a pear-shaped stringed instrument. Drums and clapping join in, and songs are sung in Somali and Afar."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Did you know a train runs from Djibouti city all the way to Addis Ababa, the capital of Ethiopia, a trip of about 450 miles?",
+      "levels": {
+        "starter": "A train goes from Djibouti to Ethiopia. It is a long trip!",
+        "early": "A train runs from Djibouti city to Addis Ababa. That is the capital of Ethiopia! The trip is about 450 miles.",
+        "growing": "Did you know a train runs from Djibouti city all the way to Addis Ababa? That is the capital of Ethiopia, about 450 miles away!"
+      }
+    }
   ]
 }

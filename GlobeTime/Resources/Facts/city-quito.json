@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-ecu",
   "facts": [
-    { "topic": "geography", "text": "Quito sits high in the Andes Mountains, about 9,350 feet above the sea, so it is one of the highest capital cities in the whole world." },
-    { "topic": "geography", "text": "The equator, the imaginary line around the middle of the Earth, runs just a few miles north of Quito." },
-    { "topic": "geography", "text": "Quito is built on the slopes of a volcano called Pichincha, and on clear days you can see snowy Cotopaxi, another giant volcano, in the distance." },
-    { "topic": "geography", "text": "Quito is long and skinny because it is squeezed into a mountain valley, stretching about 30 miles from north to south but only a few miles across." },
-    { "topic": "geography", "text": "People in Quito like to say you can feel all four seasons in one day, with sunny warm mornings, rainy afternoons, and chilly nights all year round." },
-    { "topic": "population", "text": "About 2 million people live in Quito, and most of them live in the long valley between the mountains." },
-    { "topic": "landmarks", "text": "A huge winged statue of the Virgin Mary stands on a hill in Quito called El Panecillo, which means little bread loaf, and she is made of thousands of aluminum pieces." },
-    { "topic": "landmarks", "text": "The big stone church called the Basilica has carved animals from Ecuador on its sides instead of gargoyles, including iguanas, tortoises, and condors." },
-    { "topic": "landmarks", "text": "Inside the church of La Compania, nearly every wall and ceiling is covered in shining gold leaf, so the whole room glows." },
-    { "topic": "landmarks", "text": "Quito's old town, with its cobblestone streets and old churches, was one of the very first places in the world to be named a World Heritage Site." },
-    { "topic": "landmarks", "text": "A cable car called the Teleferico carries riders up the side of Pichincha volcano to about 13,000 feet, where the air is thin and the view is enormous." },
-    { "topic": "landmarks", "text": "Just north of Quito, a tall monument called the Middle of the World marks the equator, and visitors love to stand with one foot in each half of the planet." },
-    { "topic": "culture", "text": "On a narrow old street called La Ronda, craftspeople in Quito still make candles, hats, and wooden spinning tops by hand the way their grandparents did." },
-    { "topic": "food", "text": "A favorite meal in Quito is locro de papa, a thick and creamy potato soup topped with cheese and slices of avocado." },
-    { "topic": "food", "text": "Empanadas de viento, which means wind empanadas, are fried pastries in Quito that puff up with air, are filled with cheese, and get a sprinkle of sugar on top." },
-    { "topic": "holidays", "text": "In early November, families in Quito drink colada morada, a warm purple berry drink, and eat sweet bread shaped like little babies called guaguas de pan." },
-    { "topic": "holidays", "text": "Every December, Quito celebrates its birthday with a week of parades, music, and open-air buses full of singing riders rolling through the streets." },
-    { "topic": "language", "text": "People in Quito speak Spanish, and many also speak Kichwa, an ancient language of the Andes that was spoken by the Incas." },
-    { "topic": "religion", "text": "Most people in Quito are Roman Catholic, and the old town has dozens of churches, including San Francisco, one of the oldest churches in South America." },
-    { "topic": "history", "text": "Quito is named after the Quitu people who lived there long ago, and later it became an important city at the northern edge of the Inca Empire." },
-    { "topic": "animals", "text": "Hummingbirds zip through gardens all over Quito, including the sword-billed hummingbird, whose beak is longer than the rest of its body." },
-    { "topic": "animals", "text": "In the cloud forests just outside Quito lives the Andean bear, the only kind of bear in South America, with pale markings around its eyes like glasses." },
-    { "topic": "science", "text": "Nearly 300 years ago, scientists traveled to the mountains near Quito to measure the Earth, and their work helped prove that our planet bulges out at the equator." },
-    { "topic": "science", "text": "Because Quito is right by the equator, the sun rises and sets at almost the same time every single day of the year, close to six o'clock." },
-    { "topic": "sports", "text": "Soccer teams visiting Quito often get out of breath, because the city's stadium is so high up that the air has less oxygen than they are used to." }
+    {
+      "topic": "geography",
+      "text": "Quito sits high in the Andes Mountains, about 9,350 feet above the sea, so it is one of the highest capital cities in the whole world.",
+      "levels": {
+        "starter": "Quito is very high up! It is one of the highest capitals.",
+        "early": "Quito sits high in the Andes Mountains. It is one of the world's highest capital cities!",
+        "growing": "Quito sits high in the Andes Mountains, about 9,350 feet above the sea. That makes it one of the highest capital cities in the whole world!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The equator, the imaginary line around the middle of the Earth, runs just a few miles north of Quito.",
+      "levels": {
+        "starter": "The equator is near Quito! It goes around the middle of Earth.",
+        "early": "The equator is an imaginary line around Earth's middle. It runs just a few miles north of Quito!",
+        "growing": "The equator is the imaginary line around the middle of the Earth. It runs just a few miles north of Quito!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Quito is built on the slopes of a volcano called Pichincha, and on clear days you can see snowy Cotopaxi, another giant volcano, in the distance.",
+      "levels": {
+        "starter": "Quito is built on a volcano! On clear days, you see another.",
+        "early": "Quito is built on the side of Pichincha volcano. On clear days, you can see snowy Cotopaxi too!",
+        "growing": "Quito is built on the slopes of a volcano called Pichincha. On clear days, you can see another giant volcano, snowy Cotopaxi, in the distance."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Quito is long and skinny because it is squeezed into a mountain valley, stretching about 30 miles from north to south but only a few miles across.",
+      "levels": {
+        "starter": "Quito is long and skinny! It fits in a valley.",
+        "early": "Quito is squeezed into a mountain valley. So it is long and skinny!",
+        "growing": "Quito is squeezed into a mountain valley, so it is long and skinny. It stretches about 30 miles from north to south but only a few miles across."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "People in Quito like to say you can feel all four seasons in one day, with sunny warm mornings, rainy afternoons, and chilly nights all year round.",
+      "levels": {
+        "starter": "People say Quito has all four seasons. And all in one day!",
+        "early": "In Quito, people say a day has four seasons! Mornings are sunny and nights are chilly.",
+        "growing": "People in Quito like to say you can feel all four seasons in one day. Mornings are sunny and warm, afternoons are rainy, and nights are chilly, all year round."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 2 million people live in Quito, and most of them live in the long valley between the mountains.",
+      "levels": {
+        "starter": "Lots of people live in Quito! Most live in a long valley.",
+        "early": "About 2 million people live in Quito. Most live in the long valley between mountains!",
+        "growing": "Quito is home to about 2 million people. Most of them live in the long valley that lies between the mountains."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A huge winged statue of the Virgin Mary stands on a hill in Quito called El Panecillo, which means little bread loaf, and she is made of thousands of aluminum pieces.",
+      "levels": {
+        "starter": "A big statue of Mary has wings! The hill's name means little bread loaf.",
+        "early": "A huge winged statue of Mary stands on El Panecillo. That hill's name means little bread loaf!",
+        "growing": "A huge winged statue of the Virgin Mary stands on a hill in Quito. The hill, El Panecillo, means little bread loaf. She is made of thousands of aluminum pieces!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The big stone church called the Basilica has carved animals from Ecuador on its sides instead of gargoyles, including iguanas, tortoises, and condors.",
+      "levels": {
+        "starter": "Quito's big church has stone iguanas! It has tortoises too.",
+        "early": "The Basilica in Quito has carved animals instead of gargoyles. There are iguanas, tortoises, and condors!",
+        "growing": "The big stone church called the Basilica has animals from Ecuador carved on its sides. Instead of gargoyles, it has iguanas, tortoises, and condors!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Inside the church of La Compania, nearly every wall and ceiling is covered in shining gold leaf, so the whole room glows.",
+      "levels": {
+        "starter": "La Compania church is full of gold! It glows inside.",
+        "early": "Almost every wall in La Compania church shines with gold! The whole room glows.",
+        "growing": "Inside the church of La Compania, nearly every wall and ceiling shines with gold leaf. It makes the whole room glow!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Quito's old town, with its cobblestone streets and old churches, was one of the very first places in the world to be named a World Heritage Site.",
+      "levels": {
+        "starter": "Quito's old town has stone streets! It was an early World Heritage Site.",
+        "early": "Quito's old town has cobblestone streets and old churches. It was one of the first World Heritage Sites!",
+        "growing": "Quito's old town has cobblestone streets and old churches. It was among the very first places in the world named a World Heritage Site!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A cable car called the Teleferico carries riders up the side of Pichincha volcano to about 13,000 feet, where the air is thin and the view is enormous.",
+      "levels": {
+        "starter": "A cable car goes up a volcano! The view is huge.",
+        "early": "The Teleferico cable car carries riders up Pichincha volcano. The air is thin, and the view is huge!",
+        "growing": "A cable car called the Teleferico carries riders up the side of Pichincha volcano. At about 13,000 feet, the air is thin and the view is enormous!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Just north of Quito, a tall monument called the Middle of the World marks the equator, and visitors love to stand with one foot in each half of the planet.",
+      "levels": {
+        "starter": "A tall monument marks the equator! Put one foot on each side.",
+        "early": "The Middle of the World monument marks the equator. Visitors stand with one foot in each half of Earth!",
+        "growing": "Just north of Quito stands the Middle of the World, a tall monument. It marks the equator. Visitors love to stand with one foot in each half of the planet!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "On a narrow old street called La Ronda, craftspeople in Quito still make candles, hats, and wooden spinning tops by hand the way their grandparents did.",
+      "levels": {
+        "starter": "La Ronda is an old street. People there make tops by hand!",
+        "early": "La Ronda is a narrow old street in Quito. Craftspeople there make candles, hats, and spinning tops by hand!",
+        "growing": "La Ronda is a narrow old street in Quito. Craftspeople there still make candles, hats, and wooden spinning tops by hand. They work the way their grandparents did!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite meal in Quito is locro de papa, a thick and creamy potato soup topped with cheese and slices of avocado.",
+      "levels": {
+        "starter": "Locro de papa is potato soup! It has cheese and avocado on top.",
+        "early": "A favorite meal in Quito is locro de papa. It is a thick, creamy potato soup!",
+        "growing": "A favorite meal in Quito is locro de papa, a thick and creamy potato soup. It is topped with cheese and slices of avocado."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Empanadas de viento, which means wind empanadas, are fried pastries in Quito that puff up with air, are filled with cheese, and get a sprinkle of sugar on top.",
+      "levels": {
+        "starter": "Wind empanadas puff up with air! They have sugar on top.",
+        "early": "Empanadas de viento means wind empanadas. These fried pastries in Quito puff up with air!",
+        "growing": "Empanadas de viento means wind empanadas. In Quito, these fried pastries puff up with air. They are filled with cheese and get a sprinkle of sugar on top!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "In early November, families in Quito drink colada morada, a warm purple berry drink, and eat sweet bread shaped like little babies called guaguas de pan.",
+      "levels": {
+        "starter": "Families drink a warm purple drink! They eat bread shaped like babies.",
+        "early": "In early November, families in Quito drink colada morada. It is a warm purple berry drink!",
+        "growing": "In early November, families in Quito drink colada morada, a warm purple berry drink. They also eat sweet bread shaped like little babies, called guaguas de pan."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every December, Quito celebrates its birthday with a week of parades, music, and open-air buses full of singing riders rolling through the streets.",
+      "levels": {
+        "starter": "Quito has a birthday each December! Buses full of singers roll by.",
+        "early": "Every December, Quito celebrates its birthday for a week! There are parades and music.",
+        "growing": "Every December, Quito celebrates its birthday with a week of parades and music. Open-air buses full of singing riders roll through the streets!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Quito speak Spanish, and many also speak Kichwa, an ancient language of the Andes that was spoken by the Incas.",
+      "levels": {
+        "starter": "People in Quito speak Spanish! Many speak Kichwa too.",
+        "early": "People in Quito speak Spanish. Many also speak Kichwa, an old language the Incas spoke!",
+        "growing": "People in Quito speak Spanish, and many also speak Kichwa. This ancient language of the Andes was spoken by the Incas."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Quito are Roman Catholic, and the old town has dozens of churches, including San Francisco, one of the oldest churches in South America.",
+      "levels": {
+        "starter": "Most people in Quito are Catholic. The old town has lots of churches!",
+        "early": "Most people in Quito are Roman Catholic. Quito's San Francisco is one of South America's oldest churches!",
+        "growing": "Most people in Quito are Roman Catholic. The old town has dozens of churches. One of them, San Francisco, is among the oldest churches in South America!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Quito is named after the Quitu people who lived there long ago, and later it became an important city at the northern edge of the Inca Empire.",
+      "levels": {
+        "starter": "Quito is named for the Quitu people! They lived there long ago.",
+        "early": "Quito is named after the Quitu people. Later, it became an important Inca city!",
+        "growing": "Quito is named after the Quitu people, who lived there long ago. Later, it became an important city at the northern edge of the Inca Empire."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Hummingbirds zip through gardens all over Quito, including the sword-billed hummingbird, whose beak is longer than the rest of its body.",
+      "levels": {
+        "starter": "Hummingbirds zip around Quito! Some have beaks longer than their bodies.",
+        "early": "Hummingbirds zip through gardens all over Quito. The sword-billed hummingbird's beak is longer than its body!",
+        "growing": "Hummingbirds zip through gardens all over Quito. The sword-billed hummingbird lives there too. Its beak is longer than the rest of its body!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In the cloud forests just outside Quito lives the Andean bear, the only kind of bear in South America, with pale markings around its eyes like glasses.",
+      "levels": {
+        "starter": "Andean bears live near Quito! They look like they wear glasses.",
+        "early": "The Andean bear lives in cloud forests near Quito. It is the only bear in South America!",
+        "growing": "The Andean bear lives in the cloud forests just outside Quito. It is the only kind of bear in South America. Pale markings around its eyes look like glasses!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Nearly 300 years ago, scientists traveled to the mountains near Quito to measure the Earth, and their work helped prove that our planet bulges out at the equator.",
+      "levels": {
+        "starter": "Long ago, people measured Earth near Quito! It helped show that Earth bulges.",
+        "early": "Nearly 300 years ago, scientists measured the Earth near Quito. Their work helped prove Earth bulges at the equator!",
+        "growing": "Nearly 300 years ago, scientists traveled to the mountains near Quito to measure the Earth. What they found helped prove that our planet bulges out around the equator."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Because Quito is right by the equator, the sun rises and sets at almost the same time every single day of the year, close to six o'clock.",
+      "levels": {
+        "starter": "Quito's sun rises near six each day! It sets near six too.",
+        "early": "Quito is right by the equator. The sun rises and sets near six o'clock every day!",
+        "growing": "Quito is right by the equator. So the sun rises and sets at almost the same time all year long. Both times are close to six o'clock!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer teams visiting Quito often get out of breath, because the city's stadium is so high up that the air has less oxygen than they are used to.",
+      "levels": {
+        "starter": "Teams visiting Quito often puff and pant! The air is thin up high.",
+        "early": "Soccer teams visiting Quito often get out of breath. The stadium is so high up!",
+        "growing": "Soccer teams visiting Quito often get out of breath. The city's stadium is very high up. The air there has less oxygen than they are used to!"
+      }
+    }
   ]
 }

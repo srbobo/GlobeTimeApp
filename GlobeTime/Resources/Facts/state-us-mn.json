@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "Minnesota is in the far north of the United States, right on the border with Canada. A little bump of land called the Northwest Angle is the farthest north spot in the 48 connected states." },
-    { "topic": "geography", "text": "Minnesota is called the Land of 10,000 Lakes, but it really has more than 11,000! The state's name comes from a Dakota word meaning sky-tinted water." },
-    { "topic": "geography", "text": "The mighty Mississippi River begins at Lake Itasca in Minnesota. There it is so small and shallow that you can walk across it on stepping stones." },
-    { "topic": "population", "text": "About 5 and a half million people live in Minnesota. Minneapolis and Saint Paul sit side by side on the Mississippi River and are nicknamed the Twin Cities." },
-    { "topic": "culture", "text": "Many Minnesotans have grandparents or great-grandparents who came from Norway, Sweden, and Germany, and some towns hold festivals with Scandinavian food, music, and dancing." },
-    { "topic": "food", "text": "A favorite Minnesota supper is hotdish, a warm casserole baked in one pan, often with meat, vegetables, creamy soup, and a crunchy top layer of tater tots." },
-    { "topic": "food", "text": "Wild rice is Minnesota's state grain. Ojibwe families have gathered it for hundreds of years, paddling canoes through the marshes and knocking the grains into the boat." },
-    { "topic": "language", "text": "Most Minnesotans speak English, but in Saint Paul and Minneapolis you can also hear Hmong and Somali, because many families from Laos and Somalia have made Minnesota home." },
-    { "topic": "religion", "text": "Many people in Minnesota are Lutheran or Catholic Christians. The Cathedral of Saint Paul sits on a hill with a huge copper dome you can see from far away." },
-    { "topic": "landmarks", "text": "The Mall of America near Minneapolis is the biggest shopping mall in the country. It even has an amusement park with roller coasters right in the middle!" },
-    { "topic": "landmarks", "text": "Split Rock Lighthouse stands on a cliff 130 feet above Lake Superior. It was built to guide ships safely past the rocky shore during fierce storms." },
-    { "topic": "history", "text": "Hundreds of years ago, French-speaking fur traders called voyageurs paddled big birch bark canoes across Minnesota's lakes, singing songs to keep their paddles in rhythm." },
-    { "topic": "animals", "text": "The common loon is Minnesota's state bird. It has red eyes, a black and white speckled back, and a haunting call that echoes across the lakes at night." },
-    { "topic": "animals", "text": "The north woods of Minnesota have more wild wolves than any other state except Alaska. On quiet nights, you might hear them howling far away in the forest." },
-    { "topic": "science", "text": "The Mayo Clinic in Rochester, Minnesota is one of the most famous hospitals in the world. It was started more than 100 years ago by two doctor brothers and their father." },
-    { "topic": "science", "text": "Scotch tape and Post-it notes were both invented in Minnesota by scientists working at a company called 3M." },
-    { "topic": "sports", "text": "Minnesota is called the State of Hockey. In winter, kids skate and play hockey on thousands of frozen ponds and outdoor rinks." },
-    { "topic": "sports", "text": "Water skiing was invented in Minnesota in 1922 by an 18-year-old named Ralph Samuelson, who tried it on Lake Pepin with two long wooden boards." },
-    { "topic": "fun", "text": "When Minnesota's lakes freeze solid in winter, people drive out onto the ice, set up little houses, drill holes, and go ice fishing." },
-    { "topic": "music", "text": "The musician Prince grew up in Minneapolis and recorded his songs at his home studio, Paisley Park, which is now a museum." },
-    { "topic": "people", "text": "Charles Schulz, who drew Charlie Brown and Snoopy, grew up in Saint Paul, Minnesota. Statues of the Peanuts characters are scattered around the city." },
-    { "topic": "government", "text": "Saint Paul is Minnesota's capital. Above the front of the State Capitol stands a shiny golden chariot pulled by four golden horses." },
-    { "topic": "holidays", "text": "At the Minnesota State Fair every August, a sculptor carves the faces of dairy princesses out of 90-pound blocks of butter while everyone watches." },
-    { "topic": "fun", "text": "The town of International Falls, Minnesota is nicknamed the Icebox of the Nation because winter temperatures there can drop to 40 degrees below zero." },
-    { "topic": "fun", "text": "In Bemidji, Minnesota, giant statues of the lumberjack Paul Bunyan and his pet, Babe the Blue Ox, have greeted visitors by the lake for more than 80 years." }
+    {
+      "topic": "geography",
+      "text": "Minnesota is in the far north of the United States, right on the border with Canada. A little bump of land called the Northwest Angle is the farthest north spot in the 48 connected states.",
+      "levels": {
+        "starter": "Minnesota is way up north. Canada is next door!",
+        "early": "Minnesota is in the far north, next to Canada. Its Northwest Angle is farthest north of the 48 states!",
+        "growing": "Minnesota is in the far north, right on the border with Canada. Its Northwest Angle is the farthest north spot in the 48 connected states."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Minnesota is called the Land of 10,000 Lakes, but it really has more than 11,000! The state's name comes from a Dakota word meaning sky-tinted water.",
+      "levels": {
+        "starter": "Minnesota has lots and lots of lakes!",
+        "early": "Minnesota is called the Land of 10,000 Lakes. It really has more than 11,000!",
+        "growing": "Minnesota is called the Land of 10,000 Lakes, but it really has more than 11,000! Its name comes from a Dakota word meaning sky-tinted water."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The mighty Mississippi River begins at Lake Itasca in Minnesota. There it is so small and shallow that you can walk across it on stepping stones.",
+      "levels": {
+        "starter": "A big river starts here. You can walk across it!",
+        "early": "The Mississippi River begins at Lake Itasca. There, you can walk across it on stones!",
+        "growing": "The mighty Mississippi River begins at Lake Itasca in Minnesota. There it is so small that you can walk across on stepping stones!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 5 and a half million people live in Minnesota. Minneapolis and Saint Paul sit side by side on the Mississippi River and are nicknamed the Twin Cities.",
+      "levels": {
+        "starter": "Lots of people live in Minnesota. Two big cities sit side by side!",
+        "early": "About 5 and a half million people live in Minnesota. Minneapolis and Saint Paul are the Twin Cities!",
+        "growing": "About 5 and a half million people live in Minnesota. Minneapolis and Saint Paul sit side by side on the Mississippi River. They are called the Twin Cities."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Many Minnesotans have grandparents or great-grandparents who came from Norway, Sweden, and Germany, and some towns hold festivals with Scandinavian food, music, and dancing.",
+      "levels": {
+        "starter": "Many families came from Norway and Sweden. Towns have big parties!",
+        "early": "Many Minnesotans have family from Norway, Sweden, and Germany. Some towns hold festivals with food and dancing!",
+        "growing": "Many Minnesotans have grandparents who came from Norway, Sweden, and Germany. Some towns hold festivals with Scandinavian food, music, and dancing."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite Minnesota supper is hotdish, a warm casserole baked in one pan, often with meat, vegetables, creamy soup, and a crunchy top layer of tater tots.",
+      "levels": {
+        "starter": "Hotdish is baked in one pan. Tater tots often go on top!",
+        "early": "Hotdish is a favorite Minnesota supper. It is baked in one pan. Tater tots often go on top!",
+        "growing": "A favorite Minnesota supper is hotdish, a warm casserole baked in one pan. It often has meat, vegetables, creamy soup, and a crunchy layer of tater tots."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Wild rice is Minnesota's state grain. Ojibwe families have gathered it for hundreds of years, paddling canoes through the marshes and knocking the grains into the boat.",
+      "levels": {
+        "starter": "Wild rice grows in Minnesota. People gather it from canoes!",
+        "early": "Wild rice is the state grain of Minnesota. Ojibwe families gather it from canoes!",
+        "growing": "Wild rice is the state grain of Minnesota. Ojibwe families have gathered it for hundreds of years. They paddle canoes through marshes and knock the grains into the boat."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most Minnesotans speak English, but in Saint Paul and Minneapolis you can also hear Hmong and Somali, because many families from Laos and Somalia have made Minnesota home.",
+      "levels": {
+        "starter": "Most people here speak English. Some speak Hmong or Somali!",
+        "early": "Most Minnesotans speak English. In the Twin Cities, you also hear Hmong and Somali!",
+        "growing": "Most Minnesotans speak English. In Saint Paul and Minneapolis, you can also hear Hmong and Somali. Many families from Laos and Somalia have made Minnesota home."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Minnesota are Lutheran or Catholic Christians. The Cathedral of Saint Paul sits on a hill with a huge copper dome you can see from far away.",
+      "levels": {
+        "starter": "Many people in Minnesota are Christian. A big church has a copper dome!",
+        "early": "Many Minnesotans are Lutheran or Catholic Christians. The Cathedral of Saint Paul has a huge copper dome!",
+        "growing": "Many people in Minnesota are Lutheran or Catholic Christians. The Cathedral of Saint Paul sits on a hill. Its huge copper dome can be seen from far away."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Mall of America near Minneapolis is the biggest shopping mall in the country. It even has an amusement park with roller coasters right in the middle!",
+      "levels": {
+        "starter": "A mall here has roller coasters inside!",
+        "early": "The Mall of America is the biggest mall in America. It even has roller coasters inside!",
+        "growing": "The Mall of America near Minneapolis is the biggest shopping mall in the country. It even has an amusement park with roller coasters in the middle!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Split Rock Lighthouse stands on a cliff 130 feet above Lake Superior. It was built to guide ships safely past the rocky shore during fierce storms.",
+      "levels": {
+        "starter": "A lighthouse sits high on a cliff. It helps ships!",
+        "early": "Split Rock Lighthouse stands on a cliff above Lake Superior. It was built to guide ships safely!",
+        "growing": "Split Rock Lighthouse stands on a cliff 130 feet above Lake Superior. It was built to guide ships safely past the rocky shore during storms."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Hundreds of years ago, French-speaking fur traders called voyageurs paddled big birch bark canoes across Minnesota's lakes, singing songs to keep their paddles in rhythm.",
+      "levels": {
+        "starter": "Long ago, traders paddled big canoes. They sang songs!",
+        "early": "Long ago, fur traders paddled big canoes across Minnesota lakes. They sang to keep their paddles in time!",
+        "growing": "Hundreds of years ago, French-speaking fur traders called voyageurs crossed Minnesota lakes by canoe. They sang songs to keep their paddles in rhythm."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The common loon is Minnesota's state bird. It has red eyes, a black and white speckled back, and a haunting call that echoes across the lakes at night.",
+      "levels": {
+        "starter": "The loon is the state bird. It has red eyes!",
+        "early": "The common loon is the state bird of Minnesota. It has red eyes and a spotted back!",
+        "growing": "The common loon is the state bird of Minnesota. It has red eyes and a black and white speckled back. Its haunting call echoes across the lakes at night."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The north woods of Minnesota have more wild wolves than any other state except Alaska. On quiet nights, you might hear them howling far away in the forest.",
+      "levels": {
+        "starter": "Wild wolves live in the woods here! You might hear them howl.",
+        "early": "Minnesota has more wild wolves than any state but Alaska. On quiet nights, they howl far away.",
+        "growing": "Minnesota has more wild wolves than any other state except Alaska. They live in the north woods. On quiet nights, you might hear them howl far away."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Mayo Clinic in Rochester, Minnesota is one of the most famous hospitals in the world. It was started more than 100 years ago by two doctor brothers and their father.",
+      "levels": {
+        "starter": "A famous hospital is here! Two doctors and their dad began it.",
+        "early": "The Mayo Clinic in Rochester is a famous hospital. Two doctor brothers and their father started it!",
+        "growing": "The Mayo Clinic in Rochester is one of the most famous hospitals in the world. Two doctor brothers and their father started it over 100 years ago."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Scotch tape and Post-it notes were both invented in Minnesota by scientists working at a company called 3M.",
+      "levels": {
+        "starter": "Sticky notes were made in Minnesota!",
+        "early": "Scotch tape and Post-it notes were invented in Minnesota! Scientists at 3M made them.",
+        "growing": "Scotch tape and Post-it notes were both invented in Minnesota. Scientists at a company called 3M came up with them."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Minnesota is called the State of Hockey. In winter, kids skate and play hockey on thousands of frozen ponds and outdoor rinks.",
+      "levels": {
+        "starter": "Minnesota is the State of Hockey! Kids skate on ponds.",
+        "early": "Minnesota is called the State of Hockey. In winter, kids play on frozen ponds!",
+        "growing": "Minnesota is called the State of Hockey. Each winter, kids skate and play on thousands of frozen ponds and outdoor rinks!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Water skiing was invented in Minnesota in 1922 by an 18-year-old named Ralph Samuelson, who tried it on Lake Pepin with two long wooden boards.",
+      "levels": {
+        "starter": "Water skiing began in Minnesota! A teen tried it on a lake.",
+        "early": "Water skiing was invented in Minnesota! An 18-year-old tried it with two wooden boards.",
+        "growing": "Water skiing was invented in Minnesota in 1922 by 18-year-old Ralph Samuelson. He tried it on Lake Pepin with two long wooden boards."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "When Minnesota's lakes freeze solid in winter, people drive out onto the ice, set up little houses, drill holes, and go ice fishing.",
+      "levels": {
+        "starter": "The lakes freeze in winter. People fish on the ice!",
+        "early": "In winter, Minnesota lakes freeze solid. People drive onto the ice and go ice fishing!",
+        "growing": "When the lakes of Minnesota freeze solid in winter, people drive out onto the ice. They set up little houses, drill holes, and go ice fishing."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The musician Prince grew up in Minneapolis and recorded his songs at his home studio, Paisley Park, which is now a museum.",
+      "levels": {
+        "starter": "Prince grew up in Minneapolis. He made music!",
+        "early": "The musician Prince grew up in Minneapolis. His home studio is now a museum!",
+        "growing": "The musician Prince grew up in Minneapolis. He recorded songs at his home studio, Paisley Park, which is now a museum."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Charles Schulz, who drew Charlie Brown and Snoopy, grew up in Saint Paul, Minnesota. Statues of the Peanuts characters are scattered around the city.",
+      "levels": {
+        "starter": "Charles Schulz drew Snoopy! He grew up in Saint Paul.",
+        "early": "Charles Schulz drew Charlie Brown and Snoopy. He grew up in Saint Paul, Minnesota!",
+        "growing": "Charles Schulz, who drew Charlie Brown and Snoopy, grew up in Saint Paul. Statues of the Peanuts characters are scattered around the city."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Saint Paul is Minnesota's capital. Above the front of the State Capitol stands a shiny golden chariot pulled by four golden horses.",
+      "levels": {
+        "starter": "Saint Paul is the capital. Gold horses shine on the capitol!",
+        "early": "Saint Paul is the capital of Minnesota. Four golden horses pull a golden chariot on the Capitol!",
+        "growing": "Saint Paul is the capital of Minnesota. On the front of the State Capitol, four golden horses pull a shiny golden chariot."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "At the Minnesota State Fair every August, a sculptor carves the faces of dairy princesses out of 90-pound blocks of butter while everyone watches.",
+      "levels": {
+        "starter": "Butter faces are made at the fair!",
+        "early": "At the state fair, faces are carved out of butter! Each butter block weighs 90 pounds.",
+        "growing": "At the Minnesota State Fair, a sculptor carves the faces of dairy princesses in butter. Each block weighs 90 pounds, and everyone watches! This happens every August."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The town of International Falls, Minnesota is nicknamed the Icebox of the Nation because winter temperatures there can drop to 40 degrees below zero.",
+      "levels": {
+        "starter": "International Falls is so cold! It is the Icebox of the Nation.",
+        "early": "International Falls is called the Icebox of the Nation. It can get 40 degrees below zero!",
+        "growing": "The town of International Falls, Minnesota is nicknamed the Icebox of the Nation. Winter temperatures there can drop to 40 degrees below zero!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "In Bemidji, Minnesota, giant statues of the lumberjack Paul Bunyan and his pet, Babe the Blue Ox, have greeted visitors by the lake for more than 80 years.",
+      "levels": {
+        "starter": "Giant Paul Bunyan stands by a lake! His ox Babe is blue.",
+        "early": "Bemidji has a giant Paul Bunyan statue! Babe the Blue Ox is there too.",
+        "growing": "In Bemidji, Minnesota, a giant statue of the lumberjack Paul Bunyan stands by the lake. His pet, Babe the Blue Ox, stands there too. They have greeted visitors for over 80 years!"
+      }
+    }
   ]
 }

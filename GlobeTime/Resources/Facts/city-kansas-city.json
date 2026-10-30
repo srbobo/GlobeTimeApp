@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-mo",
   "facts": [
-    { "topic": "geography", "text": "Kansas City, Missouri sits where two big rivers meet, the Missouri River and the Kansas River. Boats and trading posts along the rivers are how the city got its start." },
-    { "topic": "geography", "text": "There are two Kansas Cities side by side! Kansas City, Missouri is the bigger one, and right across the state line is a separate city called Kansas City, Kansas." },
-    { "topic": "population", "text": "About half a million people live inside Kansas City, Missouri, making it the biggest city in the state. With all the towns around it, the metro area has more than 2 million people." },
-    { "topic": "history", "text": "In the 1800s, Kansas City was the jumping-off point for pioneers heading west. Covered wagons loaded up here before setting out on the Oregon, California, and Santa Fe trails." },
-    { "topic": "history", "text": "In 1920, team owners met at a YMCA in Kansas City and formed the Negro National League, giving Black baseball players their own major league. A museum at 18th and Vine tells their story." },
-    { "topic": "landmarks", "text": "Union Station in Kansas City is a grand old train station with a ceiling 95 feet high and a giant clock hanging in the hall. Inside is Science City, a hands-on science museum." },
-    { "topic": "landmarks", "text": "Outside the Nelson-Atkins Museum of Art, four giant badminton shuttlecocks sit on the lawn as if a huge game were being played. Each one is about 18 feet tall." },
-    { "topic": "landmarks", "text": "The Liberty Memorial is a stone tower more than 200 feet tall standing on a hill above downtown Kansas City. At night, steam and colored lights make it look like a flame burns at the top." },
-    { "topic": "landmarks", "text": "Kansas City's public library has a parking garage disguised as a giant bookshelf. Its wall shows 22 huge book spines, each about 25 feet tall, with titles like Charlotte's Web." },
-    { "topic": "culture", "text": "Kansas City calls itself the City of Fountains. It has more than 200 fountains splashing in parks and plazas, more than almost any other city on Earth." },
-    { "topic": "culture", "text": "In the 1920s and 1930s, Kansas City was one of the great jazz cities. The music still swings every night in the clubs around 18th and Vine, where the American Jazz Museum stands." },
-    { "topic": "food", "text": "Kansas City is famous for barbecue. Meat is smoked slowly for hours over wood and slathered with a thick, sweet, tomato-based sauce. The city has more than 100 barbecue restaurants." },
-    { "topic": "food", "text": "Burnt ends, the crispy, smoky tips of a slow-cooked beef brisket, were made famous in Kansas City. They started as free scraps handed out at a barbecue counter and became a beloved dish." },
-    { "topic": "language", "text": "English is the main language in Kansas City. The city's name comes from the Kansa people, a Native American nation whose name is often said to mean people of the south wind." },
-    { "topic": "religion", "text": "Downtown Kansas City's Catholic cathedral has a dome covered in real gold leaf. On sunny days the golden dome gleams so brightly you can spot it from far away." },
-    { "topic": "religion", "text": "A faith movement called Unity was begun in Kansas City in 1889 by a husband and wife, Charles and Myrtle Fillmore. Its peaceful headquarters, Unity Village, with a tall tower and rose gardens, sits just outside the city." },
-    { "topic": "animals", "text": "The Kansas City Zoo sits inside Swope Park, one of the largest city parks in the country, twice the size of New York's Central Park. The zoo is home to penguins, giraffes, and elephants." },
-    { "topic": "sports", "text": "The Kansas City Chiefs play football at Arrowhead Stadium, known as one of the loudest stadiums in the world. When the fans roar together, the noise can be as loud as a jet engine." },
-    { "topic": "sports", "text": "The Kansas City Royals play baseball at Kauffman Stadium, where giant fountains spray water beyond the outfield fence, the biggest fountains at any ballpark." },
-    { "topic": "music", "text": "Jazz legend Charlie Parker grew up in Kansas City and learned to play the saxophone here as a boy. Count Basie's famous big band also got its start in the city's clubs." },
-    { "topic": "science", "text": "The Linda Hall Library in Kansas City is one of the largest science and engineering libraries in the world, with books about everything from bugs to rockets." },
-    { "topic": "holidays", "text": "Every year on Thanksgiving night, a crowd gathers at the Country Club Plaza to flip a switch and light up miles of colored lights outlining every tower and rooftop. The lights glow until January." },
-    { "topic": "government", "text": "Kansas City's City Hall is a skyscraper about 30 stories tall, one of the tallest city halls in the world. There is an observation deck on top where you can see the whole city." },
-    { "topic": "people", "text": "Walt Disney lived in Kansas City as a young man and started his very first cartoon studio here, years before he created Mickey Mouse and moved to Hollywood." },
-    { "topic": "fun", "text": "Hallmark greeting cards started in Kansas City in 1910 when a teenager named Joyce Hall arrived with two shoeboxes full of postcards to sell. The company is still based in the city." }
+    {
+      "topic": "geography",
+      "text": "Kansas City, Missouri sits where two big rivers meet, the Missouri River and the Kansas River. Boats and trading posts along the rivers are how the city got its start.",
+      "levels": {
+        "starter": "Kansas City is where two rivers meet! Boats helped the city start.",
+        "early": "Kansas City, Missouri sits where two big rivers meet. The city got its start with boats and trading posts.",
+        "growing": "Kansas City, Missouri sits where two big rivers meet. They are the Missouri River and the Kansas River. Boats and trading posts along the rivers got the city started!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "There are two Kansas Cities side by side! Kansas City, Missouri is the bigger one, and right across the state line is a separate city called Kansas City, Kansas.",
+      "levels": {
+        "starter": "There are two Kansas Cities! They sit side by side.",
+        "early": "There are two Kansas Cities side by side! The bigger one is in Missouri. The other is in Kansas.",
+        "growing": "There are two Kansas Cities side by side! Kansas City, Missouri is the bigger one. Right across the state line is a separate city called Kansas City, Kansas."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About half a million people live inside Kansas City, Missouri, making it the biggest city in the state. With all the towns around it, the metro area has more than 2 million people.",
+      "levels": {
+        "starter": "Lots of people live in Kansas City! It is Missouri's biggest city.",
+        "early": "About half a million people live in Kansas City, Missouri. It is the biggest city in the state!",
+        "growing": "About half a million people live in Kansas City, Missouri. It is the biggest city in the state! With nearby towns, the metro area has more than 2 million people."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In the 1800s, Kansas City was the jumping-off point for pioneers heading west. Covered wagons loaded up here before setting out on the Oregon, California, and Santa Fe trails.",
+      "levels": {
+        "starter": "Wagons left Kansas City to go west! Pioneers loaded up there.",
+        "early": "Long ago, pioneers heading west started in Kansas City. Covered wagons loaded up there before setting out on trails!",
+        "growing": "In the 1800s, Kansas City was the jumping-off point for pioneers heading west. Covered wagons loaded up there. Then they set out on the Oregon, California, and Santa Fe trails!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1920, team owners met at a YMCA in Kansas City and formed the Negro National League, giving Black baseball players their own major league. A museum at 18th and Vine tells their story.",
+      "levels": {
+        "starter": "Black baseball players got their own league! It started in Kansas City.",
+        "early": "The Negro National League began in Kansas City in 1920. It gave Black baseball players their own major league!",
+        "growing": "In 1920, the Negro National League was formed at a YMCA in Kansas City. It gave Black baseball players their own major league. A museum at 18th and Vine tells their story."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Union Station in Kansas City is a grand old train station with a ceiling 95 feet high and a giant clock hanging in the hall. Inside is Science City, a hands-on science museum.",
+      "levels": {
+        "starter": "Union Station has a giant clock! A science museum is inside too.",
+        "early": "Union Station is a grand old train station. Its ceiling is 95 feet high! Inside is Science City, a science museum.",
+        "growing": "Union Station is a grand old train station. Its ceiling is 95 feet high, and a giant clock hangs in the hall. Inside is Science City, a hands-on science museum!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Outside the Nelson-Atkins Museum of Art, four giant badminton shuttlecocks sit on the lawn as if a huge game were being played. Each one is about 18 feet tall.",
+      "levels": {
+        "starter": "Giant badminton birdies sit on a lawn! It looks like a huge game.",
+        "early": "Four giant badminton shuttlecocks sit outside an art museum. Each one is about 18 feet tall!",
+        "growing": "Outside the Nelson-Atkins Museum of Art, four giant badminton shuttlecocks sit on the lawn. It looks as if a huge game were being played! Each one is about 18 feet tall."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Liberty Memorial is a stone tower more than 200 feet tall standing on a hill above downtown Kansas City. At night, steam and colored lights make it look like a flame burns at the top.",
+      "levels": {
+        "starter": "Kansas City has a tall stone tower. The top glows like a flame!",
+        "early": "The Liberty Memorial is a tall stone tower. At night, steam and lights glow on top. It looks like a flame!",
+        "growing": "The Liberty Memorial stands on a hill above downtown Kansas City. This stone tower is more than 200 feet tall. At night, steam and colored lights look like a flame on top!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Kansas City's public library has a parking garage disguised as a giant bookshelf. Its wall shows 22 huge book spines, each about 25 feet tall, with titles like Charlotte's Web.",
+      "levels": {
+        "starter": "A garage looks like a giant bookshelf! The books are huge.",
+        "early": "The library garage in Kansas City looks like a bookshelf! Its wall shows 22 huge book spines. One says Charlotte's Web!",
+        "growing": "Kansas City's public library has a parking garage disguised as a giant bookshelf. Its wall shows 22 huge book spines, each about 25 feet tall. One of the titles is Charlotte's Web!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Kansas City calls itself the City of Fountains. It has more than 200 fountains splashing in parks and plazas, more than almost any other city on Earth.",
+      "levels": {
+        "starter": "Kansas City has so many fountains! It is the City of Fountains.",
+        "early": "Kansas City calls itself the City of Fountains. It has more than 200 fountains! Few cities on Earth have more.",
+        "growing": "Kansas City calls itself the City of Fountains. More than 200 fountains splash in its parks and plazas. That is more than almost any other city on Earth!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In the 1920s and 1930s, Kansas City was one of the great jazz cities. The music still swings every night in the clubs around 18th and Vine, where the American Jazz Museum stands.",
+      "levels": {
+        "starter": "Kansas City was a great jazz city! The music still plays every night.",
+        "early": "Kansas City was a great jazz city long ago. Jazz still swings every night at 18th and Vine!",
+        "growing": "In the 1920s and 1930s, Kansas City was one of the great jazz cities. The music still swings every night in the clubs around 18th and Vine."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Kansas City is famous for barbecue. Meat is smoked slowly for hours over wood and slathered with a thick, sweet, tomato-based sauce. The city has more than 100 barbecue restaurants.",
+      "levels": {
+        "starter": "Kansas City is famous for barbecue! The sauce is thick and sweet.",
+        "early": "Kansas City is famous for barbecue. Meat is smoked slowly over wood. Then it gets a thick, sweet sauce!",
+        "growing": "Kansas City is famous for barbecue, with more than 100 barbecue restaurants. Meat is smoked slowly for hours over wood. Then it is covered in a thick, sweet, tomato-based sauce!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Burnt ends, the crispy, smoky tips of a slow-cooked beef brisket, were made famous in Kansas City. They started as free scraps handed out at a barbecue counter and became a beloved dish.",
+      "levels": {
+        "starter": "Burnt ends are crispy bits of beef. They used to be free!",
+        "early": "Burnt ends are the crispy, smoky tips of beef brisket. They began as free scraps! Kansas City made them famous.",
+        "growing": "Burnt ends are the crispy, smoky tips of a slow-cooked beef brisket. They started as free scraps handed out at a barbecue counter in Kansas City. Now they are a beloved dish!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is the main language in Kansas City. The city's name comes from the Kansa people, a Native American nation whose name is often said to mean people of the south wind.",
+      "levels": {
+        "starter": "People in Kansas City speak English. The name comes from the Kansa people!",
+        "early": "The name Kansas City comes from the Kansa people. Their name may mean people of the south wind!",
+        "growing": "English is the main language in Kansas City. The city's name comes from the Kansa people, a Native American nation. Their name is often said to mean people of the south wind."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Downtown Kansas City's Catholic cathedral has a dome covered in real gold leaf. On sunny days the golden dome gleams so brightly you can spot it from far away.",
+      "levels": {
+        "starter": "Kansas City has a gold church dome! It shines on sunny days.",
+        "early": "Kansas City's Catholic cathedral has a real gold dome. On sunny days, you can see it from far away!",
+        "growing": "Downtown Kansas City's Catholic cathedral has a dome covered in real gold leaf. On sunny days, it gleams so brightly that you can spot it from far away!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "A faith movement called Unity was begun in Kansas City in 1889 by a husband and wife, Charles and Myrtle Fillmore. Its peaceful headquarters, Unity Village, with a tall tower and rose gardens, sits just outside the city.",
+      "levels": {
+        "starter": "Unity is a faith from Kansas City. Its home has rose gardens!",
+        "early": "Unity is a faith that began in Kansas City. A husband and wife started it! Its home has rose gardens.",
+        "growing": "In 1889, a husband and wife began a faith movement called Unity in Kansas City. Their names were Charles and Myrtle Fillmore. Its peaceful home has a tall tower and rose gardens."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Kansas City Zoo sits inside Swope Park, one of the largest city parks in the country, twice the size of New York's Central Park. The zoo is home to penguins, giraffes, and elephants.",
+      "levels": {
+        "starter": "The Kansas City Zoo has penguins! It sits in a huge park.",
+        "early": "The Kansas City Zoo is in Swope Park. The park is twice as big as Central Park! Penguins and elephants live there.",
+        "growing": "The Kansas City Zoo sits inside Swope Park. This park is twice the size of New York's Central Park! The zoo is home to penguins, giraffes, and elephants."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The Kansas City Chiefs play football at Arrowhead Stadium, known as one of the loudest stadiums in the world. When the fans roar together, the noise can be as loud as a jet engine.",
+      "levels": {
+        "starter": "The Chiefs play football in Kansas City! The fans are very loud.",
+        "early": "The Kansas City Chiefs play at Arrowhead Stadium. It is one of the loudest stadiums in the world!",
+        "growing": "The Kansas City Chiefs play football at Arrowhead Stadium. It is one of the loudest stadiums in the world! When fans roar, it can be as loud as a jet engine."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The Kansas City Royals play baseball at Kauffman Stadium, where giant fountains spray water beyond the outfield fence, the biggest fountains at any ballpark.",
+      "levels": {
+        "starter": "The Royals' park has huge fountains! No ball field has bigger ones.",
+        "early": "The Royals play baseball at Kauffman Stadium. Giant fountains spray water past the outfield fence! They are the biggest at any ballpark.",
+        "growing": "The Kansas City Royals play baseball at Kauffman Stadium. Giant fountains spray water beyond the outfield fence. They are the biggest fountains at any ballpark!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Jazz legend Charlie Parker grew up in Kansas City and learned to play the saxophone here as a boy. Count Basie's famous big band also got its start in the city's clubs.",
+      "levels": {
+        "starter": "Charlie Parker grew up in Kansas City. He learned the saxophone there!",
+        "early": "Jazz star Charlie Parker grew up in Kansas City. He learned to play the saxophone there as a boy!",
+        "growing": "Jazz legend Charlie Parker grew up in Kansas City. He learned to play the saxophone there as a boy. Count Basie's famous big band also got its start in the city's clubs!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Linda Hall Library in Kansas City is one of the largest science and engineering libraries in the world, with books about everything from bugs to rockets.",
+      "levels": {
+        "starter": "Kansas City has a huge science library! It has books on bugs and rockets.",
+        "early": "The Linda Hall Library in Kansas City is huge! It is full of science books. They cover everything from bugs to rockets!",
+        "growing": "The Linda Hall Library is in Kansas City. It is one of the largest science and engineering libraries in the world! It has books about everything from bugs to rockets."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every year on Thanksgiving night, a crowd gathers at the Country Club Plaza to flip a switch and light up miles of colored lights outlining every tower and rooftop. The lights glow until January.",
+      "levels": {
+        "starter": "On Thanksgiving night, the Plaza lights up! The lights glow until January.",
+        "early": "On Thanksgiving night, a crowd watches the Plaza light up! Miles of colored lights outline every rooftop. They glow until January!",
+        "growing": "Every Thanksgiving night, a crowd gathers at Kansas City's Country Club Plaza. A switch is flipped, and miles of colored lights outline every tower and rooftop. They glow until January."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Kansas City's City Hall is a skyscraper about 30 stories tall, one of the tallest city halls in the world. There is an observation deck on top where you can see the whole city.",
+      "levels": {
+        "starter": "Kansas City's City Hall is so tall! From the top, you see the city.",
+        "early": "Kansas City's City Hall is about 30 stories tall. Few city halls in the world are taller!",
+        "growing": "Kansas City's City Hall is a skyscraper about 30 stories tall. It is one of the tallest city halls in the world! From the top deck, you can see the whole city."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Walt Disney lived in Kansas City as a young man and started his very first cartoon studio here, years before he created Mickey Mouse and moved to Hollywood.",
+      "levels": {
+        "starter": "Walt Disney lived in Kansas City! He made his first cartoon studio there.",
+        "early": "Walt Disney lived in Kansas City as a young man. He started his very first cartoon studio there!",
+        "growing": "Walt Disney lived in Kansas City as a young man. He started his very first cartoon studio there. It was years before he created Mickey Mouse and moved to Hollywood!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Hallmark greeting cards started in Kansas City in 1910 when a teenager named Joyce Hall arrived with two shoeboxes full of postcards to sell. The company is still based in the city.",
+      "levels": {
+        "starter": "Hallmark cards began in Kansas City! A teen came with boxes of postcards.",
+        "early": "Hallmark cards started in Kansas City in 1910. A teen named Joyce Hall brought shoeboxes of postcards! The company is still there.",
+        "growing": "Hallmark greeting cards started in Kansas City in 1910. A teenager named Joyce Hall arrived with two shoeboxes full of postcards to sell. The company is still based in the city!"
+      }
+    }
   ]
 }

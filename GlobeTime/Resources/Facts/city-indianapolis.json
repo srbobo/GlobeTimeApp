@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-in",
   "facts": [
-    { "topic": "geography", "text": "Indianapolis sits right in the middle of Indiana, on flat land along the White River. It was chosen as the capital because it is so close to the center of the state." },
-    { "topic": "geography", "text": "Indianapolis is nicknamed the Crossroads of America because more big highways meet there than in almost any other city in the country." },
-    { "topic": "geography", "text": "Eagle Creek Park in Indianapolis is one of the largest city parks in the United States, with a big lake, forests, and trails covering about 3,900 acres." },
-    { "topic": "population", "text": "About 880,000 people live in Indianapolis. It is the biggest city in Indiana and one of the 20 biggest cities in the United States." },
-    { "topic": "landmarks", "text": "The Soldiers and Sailors Monument stands in the middle of downtown Indianapolis on Monument Circle. It is 284 feet tall, and you can climb 331 steps to the top." },
-    { "topic": "landmarks", "text": "The Indianapolis Motor Speedway is a racetrack shaped like an oval 2.5 miles around. With more than 250,000 seats, it is the biggest sports stadium in the world." },
-    { "topic": "landmarks", "text": "The Children's Museum of Indianapolis is the largest children's museum in the world. Giant dinosaur sculptures look like they are bursting out of the building." },
-    { "topic": "culture", "text": "Every May, Indianapolis hosts the Indianapolis 500 car race. By tradition, the winner celebrates by drinking a cold bottle of milk!" },
-    { "topic": "culture", "text": "The Indiana State Fair takes place in Indianapolis each August, with farm animals, giant pumpkins, carnival rides, and a cow sculpted out of butter." },
-    { "topic": "food", "text": "A favorite Indianapolis meal is the breaded pork tenderloin sandwich. The crispy pork is pounded so wide that it sticks out far beyond the edges of the bun." },
-    { "topic": "food", "text": "Sugar cream pie is Indiana's official state pie, and bakeries in Indianapolis make it with cream, sugar, and a sprinkle of nutmeg on top." },
-    { "topic": "food", "text": "A famous Indianapolis steakhouse serves shrimp cocktail with a horseradish sauce so fiery it makes grown-ups' eyes water, and people love it anyway." },
-    { "topic": "religion", "text": "Many families in Indianapolis are Christian, and the city has churches of many kinds. The oldest building on Monument Circle is a stone church built in the 1850s." },
-    { "topic": "language", "text": "People in Indianapolis speak English. The city's name means City of Indiana, because polis is the old Greek word for city." },
-    { "topic": "language", "text": "People from Indiana are called Hoosiers, and nobody knows for sure where the word came from. Indianapolis is often just called Indy for short." },
-    { "topic": "history", "text": "Indianapolis was planned in 1821 by Alexander Ralston, who had helped design Washington, D.C. He put a circle in the middle of the city with streets spreading out like spokes." },
-    { "topic": "people", "text": "Madam C. J. Walker, one of the first women in America to become a millionaire on her own, built her hair care company in Indianapolis." },
-    { "topic": "animals", "text": "The Indianapolis Zoo is known for its dolphins and its big center for orangutans, where the clever apes can climb high cables above the visitors." },
-    { "topic": "sports", "text": "Basketball is a passion in Indianapolis. The city is the headquarters of college sports in America, and its professional basketball team is called the Pacers." },
-    { "topic": "sports", "text": "In the Indianapolis 500, race cars zoom around the track 200 times to cover 500 miles. They reach speeds of more than 220 miles per hour!" },
-    { "topic": "music", "text": "Before the big race in Indianapolis each May, a singer performs the song Back Home Again in Indiana while thousands of balloons float up into the sky." },
-    { "topic": "science", "text": "A medicine company founded in Indianapolis was the first to make insulin in large amounts, about a hundred years ago. It has helped millions of people with diabetes." },
-    { "topic": "holidays", "text": "Each winter, the Soldiers and Sailors Monument in Indianapolis is wrapped in thousands of colored lights so that it looks like a giant Christmas tree." },
-    { "topic": "government", "text": "Indianapolis is the capital of Indiana. The State House, with its tall dome and stained glass, sits just a few blocks west of Monument Circle." },
-    { "topic": "fun", "text": "The winner of the very first Indianapolis 500 in 1911 attached a mirror to his car to see behind him, one of the first rear-view mirrors ever used." }
+    {
+      "topic": "geography",
+      "text": "Indianapolis sits right in the middle of Indiana, on flat land along the White River. It was chosen as the capital because it is so close to the center of the state.",
+      "levels": {
+        "starter": "Indianapolis is in the middle of Indiana. That is why it is the capital!",
+        "early": "Indianapolis is near the center of Indiana. That is why it was chosen as the capital!",
+        "growing": "Indianapolis sits in the middle of Indiana, on flat land along the White River. It became the capital because it is so close to the center of the state."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Indianapolis is nicknamed the Crossroads of America because more big highways meet there than in almost any other city in the country.",
+      "levels": {
+        "starter": "Lots of big roads meet in Indianapolis! It is the Crossroads of America.",
+        "early": "Indianapolis is called the Crossroads of America. More big highways meet there than almost anywhere!",
+        "growing": "Indianapolis is nicknamed the Crossroads of America. More big highways meet there than in almost any other city in the country!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Eagle Creek Park in Indianapolis is one of the largest city parks in the United States, with a big lake, forests, and trails covering about 3,900 acres.",
+      "levels": {
+        "starter": "Eagle Creek Park is very big! It has a lake and woods.",
+        "early": "Eagle Creek Park is one of America's biggest city parks! It has a big lake, forests, and trails.",
+        "growing": "Eagle Creek Park is one of the largest city parks in the United States. Its big lake, forests, and trails cover about 3,900 acres!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 880,000 people live in Indianapolis. It is the biggest city in Indiana and one of the 20 biggest cities in the United States.",
+      "levels": {
+        "starter": "Lots of people live in Indianapolis. It is Indiana's biggest city!",
+        "early": "Almost 900,000 people live in Indianapolis. It is the biggest city in Indiana!",
+        "growing": "About 880,000 people live in Indianapolis. It is the biggest city in Indiana. It is also one of the 20 biggest cities in the United States!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Soldiers and Sailors Monument stands in the middle of downtown Indianapolis on Monument Circle. It is 284 feet tall, and you can climb 331 steps to the top.",
+      "levels": {
+        "starter": "A tall monument stands in Indianapolis. You can climb to the top!",
+        "early": "The Soldiers and Sailors Monument is very tall. You can climb over 300 steps to the top!",
+        "growing": "The Soldiers and Sailors Monument stands on Monument Circle in downtown Indianapolis. It is 284 feet tall, and you can climb 331 steps to the top!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Indianapolis Motor Speedway is a racetrack shaped like an oval 2.5 miles around. With more than 250,000 seats, it is the biggest sports stadium in the world.",
+      "levels": {
+        "starter": "Indianapolis has a huge race track. It is the biggest in the world!",
+        "early": "The Indianapolis Motor Speedway has more than 250,000 seats! It is the biggest sports stadium in the world.",
+        "growing": "The Indianapolis Motor Speedway is an oval racetrack 2.5 miles around. With more than 250,000 seats, it is the biggest sports stadium in the world!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Children's Museum of Indianapolis is the largest children's museum in the world. Giant dinosaur sculptures look like they are bursting out of the building.",
+      "levels": {
+        "starter": "Indianapolis has the biggest kids museum! Dinosaurs seem to burst out of it.",
+        "early": "Indianapolis has the world's largest children's museum. Giant dinosaurs seem to burst out of the building!",
+        "growing": "The biggest children's museum in the world is in Indianapolis. Giant dinosaur sculptures seem to be bursting out of the building!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every May, Indianapolis hosts the Indianapolis 500 car race. By tradition, the winner celebrates by drinking a cold bottle of milk!",
+      "levels": {
+        "starter": "A big car race is in Indianapolis. The winner drinks milk!",
+        "early": "Every May, Indianapolis hosts the Indianapolis 500 car race. The winner drinks a cold bottle of milk!",
+        "growing": "The Indianapolis 500 car race happens every May. By tradition, the winner gets to celebrate with a cold bottle of milk!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Indiana State Fair takes place in Indianapolis each August, with farm animals, giant pumpkins, carnival rides, and a cow sculpted out of butter.",
+      "levels": {
+        "starter": "The fair has a butter cow! It has big pumpkins too.",
+        "early": "The Indiana State Fair is in Indianapolis each August. It has rides, giant pumpkins, and a butter cow!",
+        "growing": "The Indiana State Fair comes to Indianapolis each August. It has farm animals, giant pumpkins, and carnival rides. There is even a cow sculpted out of butter!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite Indianapolis meal is the breaded pork tenderloin sandwich. The crispy pork is pounded so wide that it sticks out far beyond the edges of the bun.",
+      "levels": {
+        "starter": "This pork sandwich is very big! The meat is wider than the bun.",
+        "early": "A favorite meal in Indianapolis is a pork sandwich. The crispy pork sticks out past the bun!",
+        "growing": "A favorite Indianapolis meal is the breaded pork tenderloin sandwich. The crispy pork is pounded so wide that it sticks out far past the bun!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Sugar cream pie is Indiana's official state pie, and bakeries in Indianapolis make it with cream, sugar, and a sprinkle of nutmeg on top.",
+      "levels": {
+        "starter": "Sugar cream pie is the state pie. It is made with cream and sugar!",
+        "early": "Sugar cream pie is Indiana's state pie! It has cream, sugar, and a bit of nutmeg.",
+        "growing": "Sugar cream pie is Indiana's official state pie. Bakeries in Indianapolis make it with cream, sugar, and a sprinkle of nutmeg on top."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A famous Indianapolis steakhouse serves shrimp cocktail with a horseradish sauce so fiery it makes grown-ups' eyes water, and people love it anyway.",
+      "levels": {
+        "starter": "One sauce here is super hot! It makes grown-ups' eyes water.",
+        "early": "An Indianapolis steakhouse serves a very hot shrimp sauce. It makes grown-ups' eyes water! People love it anyway.",
+        "growing": "A famous Indianapolis steakhouse serves shrimp cocktail with a fiery horseradish sauce. It makes grown-ups' eyes water, but people love it anyway!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many families in Indianapolis are Christian, and the city has churches of many kinds. The oldest building on Monument Circle is a stone church built in the 1850s.",
+      "levels": {
+        "starter": "Many people in Indianapolis are Christian. An old stone church is downtown!",
+        "early": "Many families in Indianapolis are Christian. The oldest building on Monument Circle is a stone church!",
+        "growing": "Many families in Indianapolis are Christian, and the city has churches of many kinds. The oldest building on Monument Circle is a stone church from the 1850s."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Indianapolis speak English. The city's name means City of Indiana, because polis is the old Greek word for city.",
+      "levels": {
+        "starter": "Indianapolis means City of Indiana! Polis is an old word for city.",
+        "early": "People in Indianapolis speak English. The name means City of Indiana! Polis is an old Greek word for city.",
+        "growing": "People in Indianapolis speak English. The city's name means City of Indiana. That is because polis is the old Greek word for city!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People from Indiana are called Hoosiers, and nobody knows for sure where the word came from. Indianapolis is often just called Indy for short.",
+      "levels": {
+        "starter": "People from Indiana are called Hoosiers! Nobody knows where the word came from.",
+        "early": "People from Indiana are called Hoosiers. Nobody knows where the word came from! Indianapolis is called Indy for short.",
+        "growing": "People from Indiana are called Hoosiers. Nobody knows for sure where that word came from! Many people call Indianapolis Indy for short."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Indianapolis was planned in 1821 by Alexander Ralston, who had helped design Washington, D.C. He put a circle in the middle of the city with streets spreading out like spokes.",
+      "levels": {
+        "starter": "Indianapolis has a circle in the middle. Streets go out like spokes!",
+        "early": "Alexander Ralston planned Indianapolis. He put a circle right in the middle! Streets spread out from it like spokes.",
+        "growing": "Alexander Ralston, who had helped design Washington, D.C., planned Indianapolis in 1821. He put a circle in the middle, with streets spreading out like spokes!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Madam C. J. Walker, one of the first women in America to become a millionaire on her own, built her hair care company in Indianapolis.",
+      "levels": {
+        "starter": "Madam Walker started a hair company here. She became a millionaire!",
+        "early": "Madam Walker built a hair care company in Indianapolis. She was one of the first self-made women millionaires!",
+        "growing": "Madam Walker built her hair care company in Indianapolis. She was one of the first American women to become a millionaire on her own!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Indianapolis Zoo is known for its dolphins and its big center for orangutans, where the clever apes can climb high cables above the visitors.",
+      "levels": {
+        "starter": "The zoo has clever orangutans! They climb high above you.",
+        "early": "The Indianapolis Zoo has dolphins and orangutans. The clever apes climb high cables above visitors!",
+        "growing": "The Indianapolis Zoo is known for its dolphins and its big orangutan center. There, the clever apes climb high cables above the visitors!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Basketball is a passion in Indianapolis. The city is the headquarters of college sports in America, and its professional basketball team is called the Pacers.",
+      "levels": {
+        "starter": "People in Indianapolis love basketball! The team is the Pacers.",
+        "early": "Basketball is a big deal in Indianapolis. Its basketball team is the Pacers! It is the home base of college sports.",
+        "growing": "Basketball is a passion in Indianapolis. The city is the headquarters of college sports in America. Its professional basketball team is called the Pacers!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "In the Indianapolis 500, race cars zoom around the track 200 times to cover 500 miles. They reach speeds of more than 220 miles per hour!",
+      "levels": {
+        "starter": "Race cars go around and around! They go so fast.",
+        "early": "In the Indianapolis 500, cars circle the track 200 times! They go over 220 miles per hour.",
+        "growing": "In the Indianapolis 500, race cars zoom around the track 200 times. That covers 500 miles! They can go faster than 220 miles per hour."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Before the big race in Indianapolis each May, a singer performs the song Back Home Again in Indiana while thousands of balloons float up into the sky.",
+      "levels": {
+        "starter": "Before the race, someone sings a song. Lots of balloons float up!",
+        "early": "Before the big race, a singer sings a special song. Thousands of balloons float up into the sky!",
+        "growing": "Before the race in Indianapolis each May, a singer performs Back Home Again in Indiana. Meanwhile, thousands of balloons float up into the sky!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A medicine company founded in Indianapolis was the first to make insulin in large amounts, about a hundred years ago. It has helped millions of people with diabetes.",
+      "levels": {
+        "starter": "A company here made lots of medicine. It helped many people!",
+        "early": "An Indianapolis company first made lots of insulin. It has helped millions of people with diabetes!",
+        "growing": "A medicine company founded in Indianapolis was the first to make insulin in large amounts. That was about a hundred years ago. It has helped millions of people with diabetes!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Each winter, the Soldiers and Sailors Monument in Indianapolis is wrapped in thousands of colored lights so that it looks like a giant Christmas tree.",
+      "levels": {
+        "starter": "In winter, the monument gets bright lights! It looks like a giant Christmas tree.",
+        "early": "Each winter, the monument is wrapped in colored lights. It looks like a giant Christmas tree!",
+        "growing": "Each winter, the Soldiers and Sailors Monument is wrapped in thousands of colored lights. It looks like a giant Christmas tree!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Indianapolis is the capital of Indiana. The State House, with its tall dome and stained glass, sits just a few blocks west of Monument Circle.",
+      "levels": {
+        "starter": "Indianapolis is the capital of Indiana. The State House has a tall dome!",
+        "early": "Indianapolis is the capital of Indiana. Its State House has a dome and stained glass!",
+        "growing": "Indianapolis is the capital of Indiana. The State House has a tall dome and stained glass. It sits just a few blocks west of Monument Circle."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The winner of the very first Indianapolis 500 in 1911 attached a mirror to his car to see behind him, one of the first rear-view mirrors ever used.",
+      "levels": {
+        "starter": "The first race winner used a mirror! It let him see behind him.",
+        "early": "The first Indy 500 winner used a mirror! It was one of the first rearview mirrors.",
+        "growing": "The very first Indianapolis 500 was in 1911. Its winner attached a mirror to his car to see behind him. It was one of the first rear-view mirrors ever used!"
+      }
+    }
   ]
 }

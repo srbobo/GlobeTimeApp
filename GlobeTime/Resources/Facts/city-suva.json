@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-fji",
   "facts": [
-    { "topic": "geography", "text": "Suva is the capital of Fiji, and it sits on a hilly peninsula on the southeast coast of Viti Levu, the biggest of Fiji's more than 300 islands." },
-    { "topic": "geography", "text": "Suva is on the rainy side of its island, so it gets about 120 inches of rain a year, which is why everything around the city is so green and lush." },
-    { "topic": "population", "text": "About 90,000 people live in the city of Suva, and many more live in the towns right next door, making it one of the biggest urban areas in the South Pacific islands." },
-    { "topic": "language", "text": "People in Suva speak English, Fijian and Fiji Hindi, and the cheerful greeting Bula, which means life, is called out to friends and strangers alike all day long." },
-    { "topic": "culture", "text": "Men in Suva often wear a sulu, a wraparound skirt, even with a shirt and tie for work, and police officers wear white sulus with a zigzag hem." },
-    { "topic": "culture", "text": "At special gatherings in Suva, people sit in a circle for a kava ceremony, sharing a drink made from the ground root of a pepper plant in a big wooden bowl and clapping once before each sip." },
-    { "topic": "culture", "text": "Fijian meke is a traditional performance in Suva where dancers tell stories with their hands and feet while a chorus chants and beats rhythms on bamboo and drums." },
-    { "topic": "food", "text": "Kokoda is a favorite Suva dish of fresh raw fish soaked in lime juice and mixed with coconut cream, tomatoes and onions, cool and tangy on a hot day." },
-    { "topic": "food", "text": "For celebrations, families in Suva cook a lovo, wrapping meat, fish and root vegetables in leaves and burying them over hot stones in the ground to bake for hours." },
-    { "topic": "food", "text": "Suva's giant market is piled with taro roots, cassava, pineapples and bundles of kava root, and upstairs vendors sell spices and curry for the city's Indian-Fijian cooking." },
-    { "topic": "religion", "text": "Many people in Suva are Christian, and on Sunday mornings the city grows quiet as families walk to church in their best clothes and fill the air with singing." },
-    { "topic": "religion", "text": "Suva is also home to many Hindus and Muslims, whose families came from India long ago, so the city has colorful Hindu temples and mosques alongside its churches." },
-    { "topic": "landmarks", "text": "The Fiji Museum in Suva displays a giant double-hulled sailing canoe and the actual rudder from the famous ship called the Bounty." },
-    { "topic": "landmarks", "text": "The Grand Pacific Hotel is a big white building on Suva's waterfront that was built in 1914 so travelers arriving on ocean liners would feel like they were still aboard a ship." },
-    { "topic": "government", "text": "Fiji's president lives in Government House in Suva, where guards wear bright red jackets and white sulus and stand very still in the tropical heat." },
-    { "topic": "history", "text": "Suva became the capital of Fiji in 1882, taking over from a little town called Levuka on another island that had run out of room to grow between the mountains and the sea." },
-    { "topic": "people", "text": "In 1928, a pilot named Charles Kingsford Smith landed his airplane in Suva's Albert Park during the first-ever flight across the Pacific Ocean, and the park is still a favorite spot for rugby games." },
-    { "topic": "sports", "text": "Rugby is the heart of sports in Suva, and on any afternoon you can see kids playing on grassy fields, dreaming of joining Fiji's famous rugby sevens team." },
-    { "topic": "animals", "text": "Mongooses scurry through Suva's gardens, and noisy mynah birds chatter from the trees, while at dusk big fruit bats glide across the sky." },
-    { "topic": "animals", "text": "Just offshore from Suva are coral reefs where bright parrotfish, clownfish and sea turtles swim in the warm, clear water." },
-    { "topic": "science", "text": "Fiji sits right next to the International Date Line, so Suva is one of the first cities in the world to see the sun rise on each new day." },
-    { "topic": "holidays", "text": "Diwali, the Hindu festival of lights, is a holiday for everyone in Fiji, and Suva sparkles with little lamps while sweets are shared and fireworks pop over the city." },
-    { "topic": "music", "text": "Fijian church choirs in Suva sing in rich harmony without any instruments, and a hollowed wooden drum called a lali is beaten to call people to worship." },
-    { "topic": "fun", "text": "Many buses in Suva have no glass windows at all, just rolled-up canvas flaps that are let down when the rain comes pouring in." },
-    { "topic": "fun", "text": "Colo-i-Suva Forest Park, just outside the city, is a rainforest with waterfalls and natural swimming pools where you can swing on a rope into the cool water." }
+    {
+      "topic": "geography",
+      "text": "Suva is the capital of Fiji, and it sits on a hilly peninsula on the southeast coast of Viti Levu, the biggest of Fiji's more than 300 islands.",
+      "levels": {
+        "starter": "Suva is the capital of Fiji! It is on Fiji's biggest island.",
+        "early": "Suva is the capital of Fiji. It sits on Viti Levu, the biggest of Fiji's islands!",
+        "growing": "Suva is the capital of Fiji. It sits on a hilly peninsula on the southeast coast of Viti Levu. That is the biggest of Fiji's more than 300 islands!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Suva is on the rainy side of its island, so it gets about 120 inches of rain a year, which is why everything around the city is so green and lush.",
+      "levels": {
+        "starter": "Suva gets lots of rain! It is so green.",
+        "early": "Suva is on the rainy side of its island. It gets about 120 inches of rain a year!",
+        "growing": "Suva is on its island's rainy side, with about 120 inches of rain a year. That is why everything around the city is so green and lush!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 90,000 people live in the city of Suva, and many more live in the towns right next door, making it one of the biggest urban areas in the South Pacific islands.",
+      "levels": {
+        "starter": "Lots of people live in Suva! Even more live in towns next door.",
+        "early": "About 90,000 people live in Suva. Many more live in the towns right next door!",
+        "growing": "About 90,000 people live in Suva, and many more live in nearby towns. It is one of the biggest urban areas in the South Pacific islands."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Suva speak English, Fijian and Fiji Hindi, and the cheerful greeting Bula, which means life, is called out to friends and strangers alike all day long.",
+      "levels": {
+        "starter": "People in Suva say Bula! It means life.",
+        "early": "People in Suva speak English, Fijian, and Fiji Hindi. They greet everyone with Bula, which means life!",
+        "growing": "People in Suva speak English, Fijian, and Fiji Hindi. All day long, they call out Bula, which means life, to friends and strangers!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Men in Suva often wear a sulu, a wraparound skirt, even with a shirt and tie for work, and police officers wear white sulus with a zigzag hem.",
+      "levels": {
+        "starter": "Men in Suva often wear wrap skirts! Police wear white ones.",
+        "early": "Men in Suva often wear a sulu, a wraparound skirt. Police officers wear white sulus with a zigzag hem!",
+        "growing": "Men in Suva often wear a sulu, which is a wraparound skirt. They wear it to work, even with a shirt and tie! Police officers wear white sulus with a zigzag hem."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "At special gatherings in Suva, people sit in a circle for a kava ceremony, sharing a drink made from the ground root of a pepper plant in a big wooden bowl and clapping once before each sip.",
+      "levels": {
+        "starter": "People in Suva sit in a circle. They clap before each sip!",
+        "early": "In Suva, people sit in a circle to share kava. Kava is a root drink. They clap once before each sip!",
+        "growing": "At special gatherings in Suva, people share kava in a circle. Kava is a drink made from the ground root of a pepper plant. They clap once before each sip!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Fijian meke is a traditional performance in Suva where dancers tell stories with their hands and feet while a chorus chants and beats rhythms on bamboo and drums.",
+      "levels": {
+        "starter": "Meke dancers tell stories! They use their hands and feet.",
+        "early": "In Suva, meke dancers tell stories with hands and feet. A chorus chants and beats drums!",
+        "growing": "Meke is a traditional Fijian performance in Suva. Dancers tell stories with their hands and feet. A chorus chants and beats rhythms on bamboo and drums!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Kokoda is a favorite Suva dish of fresh raw fish soaked in lime juice and mixed with coconut cream, tomatoes and onions, cool and tangy on a hot day.",
+      "levels": {
+        "starter": "Kokoda is raw fish in lime juice! It is cool on hot days.",
+        "early": "Kokoda is a favorite dish in Suva. It is raw fish in lime juice and coconut cream!",
+        "growing": "Kokoda, a favorite Suva dish, is raw fish soaked in lime juice. Then it is mixed with coconut cream, tomatoes, and onions. It is cool and tangy on a hot day!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "For celebrations, families in Suva cook a lovo, wrapping meat, fish and root vegetables in leaves and burying them over hot stones in the ground to bake for hours.",
+      "levels": {
+        "starter": "Families in Suva bake food underground! It cooks on hot stones for hours.",
+        "early": "For celebrations, families in Suva cook a lovo. Food wrapped in leaves bakes on hot stones underground!",
+        "growing": "For celebrations, families in Suva cook a lovo. They wrap meat, fish, and root vegetables in leaves. Then they bury them over hot stones in the ground to bake for hours!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Suva's giant market is piled with taro roots, cassava, pineapples and bundles of kava root, and upstairs vendors sell spices and curry for the city's Indian-Fijian cooking.",
+      "levels": {
+        "starter": "Suva has a giant market! It has pineapples and spices.",
+        "early": "Suva's giant market is piled with taro, cassava, and pineapples. Upstairs, sellers have spices and curry!",
+        "growing": "Suva's giant market is piled with taro roots, cassava, pineapples, and bundles of kava root. Upstairs, vendors sell spices and curry for the city's Indian-Fijian cooking."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Suva are Christian, and on Sunday mornings the city grows quiet as families walk to church in their best clothes and fill the air with singing.",
+      "levels": {
+        "starter": "On Sundays, Suva grows quiet. Families sing at church!",
+        "early": "Many people in Suva are Christian. On Sunday mornings, the city grows quiet. Families walk to church and sing!",
+        "growing": "Many people in Suva are Christian. On Sunday mornings, the city grows quiet as families walk to church. They wear their best clothes and fill the air with singing!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Suva is also home to many Hindus and Muslims, whose families came from India long ago, so the city has colorful Hindu temples and mosques alongside its churches.",
+      "levels": {
+        "starter": "Suva has temples and mosques too! Many families came from India long ago.",
+        "early": "Many Hindus and Muslims live in Suva. Their families came from India long ago! The city has bright temples and mosques.",
+        "growing": "Many Hindus and Muslims also live in Suva. Their families came from India long ago. The city has colorful Hindu temples and mosques alongside its churches."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Fiji Museum in Suva displays a giant double-hulled sailing canoe and the actual rudder from the famous ship called the Bounty.",
+      "levels": {
+        "starter": "Suva's museum has a giant canoe! It has a famous ship's rudder too.",
+        "early": "The Fiji Museum in Suva has a giant sailing canoe. It also has the real rudder from the Bounty!",
+        "growing": "The Fiji Museum in Suva shows a giant sailing canoe with two hulls. It also has the actual rudder from a famous ship called the Bounty!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Grand Pacific Hotel is a big white building on Suva's waterfront that was built in 1914 so travelers arriving on ocean liners would feel like they were still aboard a ship.",
+      "levels": {
+        "starter": "Suva has a big white hotel! It feels like being on a ship.",
+        "early": "Suva's Grand Pacific Hotel is a big white building. It was built to feel like a ship!",
+        "growing": "Suva's Grand Pacific Hotel is a big white waterfront building. It was built in 1914 for travelers arriving on ocean liners. It made them feel like they were still aboard a ship!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Fiji's president lives in Government House in Suva, where guards wear bright red jackets and white sulus and stand very still in the tropical heat.",
+      "levels": {
+        "starter": "Fiji's president lives in Suva. Guards in red jackets stand very still!",
+        "early": "Fiji's president lives in Government House in Suva. Guards in red jackets and white sulus stand very still!",
+        "growing": "Fiji's president lives in Government House in Suva. Its guards wear bright red jackets and white sulus. They stand very still in the tropical heat!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Suva became the capital of Fiji in 1882, taking over from a little town called Levuka on another island that had run out of room to grow between the mountains and the sea.",
+      "levels": {
+        "starter": "Suva became Fiji's capital long ago. The old capital ran out of room!",
+        "early": "Suva became the capital of Fiji in 1882. The old capital, Levuka, had run out of room!",
+        "growing": "Suva became the capital of Fiji in 1882. It took over from Levuka, a little town on another island. Levuka had run out of room between the mountains and the sea!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "In 1928, a pilot named Charles Kingsford Smith landed his airplane in Suva's Albert Park during the first-ever flight across the Pacific Ocean, and the park is still a favorite spot for rugby games.",
+      "levels": {
+        "starter": "A plane landed in Suva's Albert Park! It was the first Pacific flight.",
+        "early": "In 1928, a plane landed in Suva's Albert Park. It was on the first flight across the Pacific! People play rugby there.",
+        "growing": "In 1928, pilot Charles Kingsford Smith landed his plane in Suva's Albert Park. He was making the first-ever flight across the Pacific Ocean! The park is still a favorite rugby spot."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Rugby is the heart of sports in Suva, and on any afternoon you can see kids playing on grassy fields, dreaming of joining Fiji's famous rugby sevens team.",
+      "levels": {
+        "starter": "Kids in Suva love rugby! They dream of playing for Fiji.",
+        "early": "Rugby is the top sport in Suva. Kids play on grassy fields every afternoon! They dream of joining Fiji's famous team.",
+        "growing": "Rugby is the heart of sports in Suva. On any afternoon, kids play rugby on grassy fields. They dream of joining Fiji's famous rugby sevens team!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Mongooses scurry through Suva's gardens, and noisy mynah birds chatter from the trees, while at dusk big fruit bats glide across the sky.",
+      "levels": {
+        "starter": "Mongooses run through Suva's gardens! Big bats fly at dusk.",
+        "early": "Mongooses scurry through Suva's gardens. Noisy mynah birds chatter in the trees. At dusk, big fruit bats glide across the sky!",
+        "growing": "Mongooses scurry through the gardens of Suva, and noisy mynah birds chatter from the trees. At dusk, big fruit bats glide across the sky."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Just offshore from Suva are coral reefs where bright parrotfish, clownfish and sea turtles swim in the warm, clear water.",
+      "levels": {
+        "starter": "Coral reefs are close to Suva! Sea turtles swim there.",
+        "early": "Coral reefs lie just off the coast of Suva. Parrotfish, clownfish, and sea turtles swim there!",
+        "growing": "Coral reefs sit just offshore from Suva. Bright parrotfish, clownfish, and sea turtles swim in the warm, clear water!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Fiji sits right next to the International Date Line, so Suva is one of the first cities in the world to see the sun rise on each new day.",
+      "levels": {
+        "starter": "Suva is near the date line. Few cities see each new day sooner!",
+        "early": "Fiji is right next to the International Date Line. Suva is among the first cities to see each sunrise!",
+        "growing": "Fiji sits right next to the International Date Line. So Suva is one of the world's first cities to see each new sunrise!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Diwali, the Hindu festival of lights, is a holiday for everyone in Fiji, and Suva sparkles with little lamps while sweets are shared and fireworks pop over the city.",
+      "levels": {
+        "starter": "Diwali is a festival of lights! Suva shines with little lamps.",
+        "early": "Diwali is the Hindu festival of lights. Everyone in Fiji gets a holiday! Suva sparkles with lamps and fireworks.",
+        "growing": "Diwali, the Hindu festival of lights, is a holiday for everyone in Fiji. Suva sparkles with little lamps, people share sweets, and fireworks pop over the city!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Fijian church choirs in Suva sing in rich harmony without any instruments, and a hollowed wooden drum called a lali is beaten to call people to worship.",
+      "levels": {
+        "starter": "Choirs in Suva sing with no instruments! A wooden drum calls people to church.",
+        "early": "Church choirs in Suva sing without instruments. A wooden drum called a lali calls people to worship!",
+        "growing": "Fijian church choirs in Suva sing in rich harmony without any instruments. A hollowed wooden drum called a lali is beaten to call people to worship."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Many buses in Suva have no glass windows at all, just rolled-up canvas flaps that are let down when the rain comes pouring in.",
+      "levels": {
+        "starter": "Many Suva buses have no glass windows! Flaps come down when it rains.",
+        "early": "Many buses in Suva have no glass windows at all. Cloth flaps roll down when the rain comes!",
+        "growing": "Many buses in Suva have no glass windows at all. Instead, rolled-up canvas flaps are let down when the rain comes pouring in!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Colo-i-Suva Forest Park, just outside the city, is a rainforest with waterfalls and natural swimming pools where you can swing on a rope into the cool water.",
+      "levels": {
+        "starter": "A rainforest is near Suva! Swing on a rope into a pool.",
+        "early": "Colo-i-Suva Forest Park is a rainforest just outside Suva. You can swing on a rope into cool water!",
+        "growing": "Just outside Suva is Colo-i-Suva Forest Park, a rainforest with waterfalls. In its natural pools, you can swing on a rope into the cool water!"
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-swe",
   "facts": [
-    { "topic": "geography", "text": "Stockholm is built on 14 islands connected by more than 50 bridges, right where a big lake called Malaren flows out into the Baltic Sea." },
-    { "topic": "geography", "text": "Nearly one third of Stockholm is water, and the water is so clean that people swim and fish right in the middle of the city." },
-    { "topic": "geography", "text": "Beyond Stockholm, the sea is dotted with about 30,000 islands and rocky islets called the archipelago, and many families spend summer days there in little red cottages." },
-    { "topic": "landmarks", "text": "Gamla Stan is Stockholm's old town, where narrow cobblestone lanes wind between tall houses painted yellow, orange and red that are hundreds of years old." },
-    { "topic": "landmarks", "text": "The Royal Palace in Stockholm has more than 600 rooms, making it one of the largest palaces in Europe, and soldiers in shiny helmets change guard outside it every day." },
-    { "topic": "landmarks", "text": "Stockholm's City Hall has a tall brick tower topped with three golden crowns, the symbol of Sweden, and it hosts a fancy banquet every December for the Nobel Prize winners." },
-    { "topic": "landmarks", "text": "The Vasa Museum in Stockholm holds a giant wooden warship from 1628 that sank on its very first voyage and was lifted out of the harbor more than 300 years later, almost in one piece." },
-    { "topic": "science", "text": "The Vasa warship survived underwater for centuries because the chilly, slightly salty water of the Baltic Sea has no shipworms, the tiny creatures that usually eat sunken wood." },
-    { "topic": "history", "text": "Stockholm was founded around the year 1252, and many people think its name means log island, because the first settlers protected their little island with walls of logs." },
-    { "topic": "people", "text": "The world-famous Nobel Prizes are handed out in Stockholm every December 10, following the wishes of Alfred Nobel, an inventor who was born in the city." },
-    { "topic": "population", "text": "About 1 million people live in the city of Stockholm, and more than 2 million live in the wider area, making it the biggest city in all the Nordic countries." },
-    { "topic": "language", "text": "People in Stockholm speak Swedish, which has three extra letters with little dots and circles on top, and most people speak excellent English too." },
-    { "topic": "food", "text": "Swedish meatballs with creamy gravy, mashed potatoes and sweet lingonberry jam are a favorite dinner in Stockholm homes." },
-    { "topic": "food", "text": "People in Stockholm take a daily break called fika, when friends sit down together for coffee or hot chocolate and a swirly cinnamon bun." },
-    { "topic": "religion", "text": "Most churches in Stockholm belong to the Lutheran Church of Sweden, and the old town's Great Church holds a huge wooden statue of Saint George fighting a dragon, carved more than 500 years ago." },
-    { "topic": "culture", "text": "Skansen in Stockholm was the world's first open-air museum, where old farmhouses and shops from all over Sweden were moved so visitors can see how people lived long ago." },
-    { "topic": "animals", "text": "At Skansen you can see animals of the Nordic forests, including moose, brown bears, wolves, lynx and reindeer, all in the middle of the capital city." },
-    { "topic": "animals", "text": "Stockholm has a huge green park called the Royal National City Park, where deer, foxes and hares live just a short walk from busy streets." },
-    { "topic": "holidays", "text": "On December 13, Stockholm celebrates Lucia Day, when children dressed in white walk in a procession singing, led by a girl wearing a crown of glowing candles." },
-    { "topic": "music", "text": "The pop group ABBA came from Stockholm, and the city has a whole museum where visitors can sing and dance along to their songs." },
-    { "topic": "people", "text": "Astrid Lindgren, who wrote the Pippi Longstocking books, lived in Stockholm, and a museum there lets children ride a little train through scenes from her stories." },
-    { "topic": "fun", "text": "Stockholm's subway is sometimes called the longest art gallery in the world, because about 90 of its stations are decorated with paintings, sculptures and carved cave-like walls." },
-    { "topic": "fun", "text": "In summer, the sun in Stockholm barely sets and the sky glows late into the night, but in the middle of winter it is light for only about six hours a day." },
-    { "topic": "sports", "text": "Winter is a favorite time for sports in Stockholm, when people skate for miles on frozen lakes and bays and children play ice hockey and bandy on outdoor rinks." },
-    { "topic": "government", "text": "Stockholm is the capital of Sweden, and the Swedish parliament meets on a tiny island of its own right next to the old town." }
+    {
+      "topic": "geography",
+      "text": "Stockholm is built on 14 islands connected by more than 50 bridges, right where a big lake called Malaren flows out into the Baltic Sea.",
+      "levels": {
+        "starter": "Stockholm is on lots of islands! Bridges link them.",
+        "early": "Stockholm is built on 14 islands. More than 50 bridges connect them!",
+        "growing": "Stockholm is built on 14 islands connected by more than 50 bridges. It sits where a big lake called Malaren flows out into the Baltic Sea."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Nearly one third of Stockholm is water, and the water is so clean that people swim and fish right in the middle of the city.",
+      "levels": {
+        "starter": "The water in Stockholm is so clean! People swim in it.",
+        "early": "Nearly one third of Stockholm is water! People swim and fish in its clean water.",
+        "growing": "Nearly one third of Stockholm is water. It is so clean that people swim and fish in the middle of the city!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Beyond Stockholm, the sea is dotted with about 30,000 islands and rocky islets called the archipelago, and many families spend summer days there in little red cottages.",
+      "levels": {
+        "starter": "Lots of islands are near Stockholm! Families stay in little red houses.",
+        "early": "About 30,000 islands dot the sea beyond Stockholm. Many families spend summer days in little red cottages!",
+        "growing": "The sea beyond Stockholm holds about 30,000 islands and rocky islets, called the archipelago. Many families spend summer days there in little red cottages."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Gamla Stan is Stockholm's old town, where narrow cobblestone lanes wind between tall houses painted yellow, orange and red that are hundreds of years old.",
+      "levels": {
+        "starter": "Gamla Stan is the old town! Its houses are yellow and red.",
+        "early": "Gamla Stan is Stockholm's old town. Narrow lanes wind between tall, colorful old houses!",
+        "growing": "Gamla Stan is Stockholm's old town. Narrow cobblestone lanes wind between tall yellow, orange and red houses. They are hundreds of years old!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Royal Palace in Stockholm has more than 600 rooms, making it one of the largest palaces in Europe, and soldiers in shiny helmets change guard outside it every day.",
+      "levels": {
+        "starter": "The Royal Palace has so many rooms! Guards change each day.",
+        "early": "The Royal Palace in Stockholm has more than 600 rooms! Soldiers in shiny helmets guard it.",
+        "growing": "The Royal Palace in Stockholm has more than 600 rooms. It is one of the largest palaces in Europe! Soldiers in shiny helmets change guard outside every day."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Stockholm's City Hall has a tall brick tower topped with three golden crowns, the symbol of Sweden, and it hosts a fancy banquet every December for the Nobel Prize winners.",
+      "levels": {
+        "starter": "Three gold crowns sit on City Hall! Nobel winners eat there.",
+        "early": "Stockholm's City Hall has a tower with three golden crowns. Nobel Prize winners have a fancy dinner there!",
+        "growing": "Stockholm's City Hall has a tall brick tower with three golden crowns on top. The crowns are the symbol of Sweden. Every December, it hosts a fancy banquet for Nobel Prize winners."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Vasa Museum in Stockholm holds a giant wooden warship from 1628 that sank on its very first voyage and was lifted out of the harbor more than 300 years later, almost in one piece.",
+      "levels": {
+        "starter": "A warship sank on its first trip! Now you can see it in Stockholm.",
+        "early": "The Vasa was a giant wooden warship. It sank on its first trip! Now it is in a Stockholm museum.",
+        "growing": "The Vasa Museum in Stockholm holds a giant wooden warship from 1628. It sank on its very first voyage. Over 300 years later, it was lifted out almost in one piece!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Vasa warship survived underwater for centuries because the chilly, slightly salty water of the Baltic Sea has no shipworms, the tiny creatures that usually eat sunken wood.",
+      "levels": {
+        "starter": "The Vasa ship lasted under the sea. No worms ate its wood!",
+        "early": "The Vasa lasted for hundreds of years underwater. The cold Baltic Sea has no shipworms to eat wood!",
+        "growing": "The Vasa warship survived underwater for centuries. The chilly, slightly salty water of the Baltic Sea has no shipworms. These tiny creatures usually eat sunken wood."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Stockholm was founded around the year 1252, and many people think its name means log island, because the first settlers protected their little island with walls of logs.",
+      "levels": {
+        "starter": "Stockholm is very old! Its name may mean log island.",
+        "early": "Stockholm was founded around 1252. Many people think its name means log island!",
+        "growing": "Stockholm was founded around the year 1252. Many people think its name means log island. That may be because the first settlers protected their island with log walls."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "The world-famous Nobel Prizes are handed out in Stockholm every December 10, following the wishes of Alfred Nobel, an inventor who was born in the city.",
+      "levels": {
+        "starter": "Stockholm hands out the Nobel Prizes! Alfred Nobel was born there.",
+        "early": "The Nobel Prizes are handed out in Stockholm each December. Alfred Nobel was born in the city!",
+        "growing": "The world-famous Nobel Prizes are handed out in Stockholm every December 10. This follows the wishes of Alfred Nobel, an inventor born in the city."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 1 million people live in the city of Stockholm, and more than 2 million live in the wider area, making it the biggest city in all the Nordic countries.",
+      "levels": {
+        "starter": "No Nordic city is bigger than Stockholm! Lots of people live there.",
+        "early": "About 1 million people live in Stockholm. It is the biggest city in the Nordic countries!",
+        "growing": "About 1 million people live in the city of Stockholm. More than 2 million live in the wider area. That makes it the biggest city in all the Nordic countries."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Stockholm speak Swedish, which has three extra letters with little dots and circles on top, and most people speak excellent English too.",
+      "levels": {
+        "starter": "People in Stockholm speak Swedish! Some letters have dots on top.",
+        "early": "People in Stockholm speak Swedish. It has three extra letters with dots and circles! Most people speak English too.",
+        "growing": "People in Stockholm speak Swedish. It has three extra letters with little dots and circles on top. Most people speak excellent English too."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Swedish meatballs with creamy gravy, mashed potatoes and sweet lingonberry jam are a favorite dinner in Stockholm homes.",
+      "levels": {
+        "starter": "Meatballs are a favorite dinner in Stockholm! They come with sweet jam.",
+        "early": "Swedish meatballs are a favorite dinner in Stockholm homes. They come with gravy, potatoes, and berry jam!",
+        "growing": "Swedish meatballs are a favorite dinner in Stockholm homes. They come with creamy gravy, mashed potatoes and sweet lingonberry jam."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "People in Stockholm take a daily break called fika, when friends sit down together for coffee or hot chocolate and a swirly cinnamon bun.",
+      "levels": {
+        "starter": "Fika is a break with friends! You get a cinnamon bun.",
+        "early": "People in Stockholm take a daily break called fika. Friends share coffee and a cinnamon bun!",
+        "growing": "People in Stockholm take a daily break called fika. Friends sit down together for coffee or hot chocolate and a swirly cinnamon bun."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most churches in Stockholm belong to the Lutheran Church of Sweden, and the old town's Great Church holds a huge wooden statue of Saint George fighting a dragon, carved more than 500 years ago.",
+      "levels": {
+        "starter": "Stockholm's Great Church has a big statue! It shows Saint George and a dragon.",
+        "early": "Most churches in Stockholm are Lutheran. The Great Church has a huge Saint George statue! He fights a dragon.",
+        "growing": "Most Stockholm churches belong to the Lutheran Church of Sweden. The Great Church holds a huge wooden statue of Saint George fighting a dragon. It was carved more than 500 years ago."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Skansen in Stockholm was the world's first open-air museum, where old farmhouses and shops from all over Sweden were moved so visitors can see how people lived long ago.",
+      "levels": {
+        "starter": "Skansen has old farms and shops! It was the first open-air museum.",
+        "early": "Skansen in Stockholm was the world's first open-air museum. Old farmhouses were moved there from all over Sweden!",
+        "growing": "Skansen in Stockholm was the world's first open-air museum. Old farmhouses and shops from all over Sweden were moved there. Visitors can see how people lived long ago!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "At Skansen you can see animals of the Nordic forests, including moose, brown bears, wolves, lynx and reindeer, all in the middle of the capital city.",
+      "levels": {
+        "starter": "Skansen has moose and bears! They live right in the city.",
+        "early": "At Skansen, you can see moose, bears, wolves, and reindeer. They are right in Stockholm!",
+        "growing": "At Skansen, you can see animals of the Nordic forests. There are moose, brown bears, wolves, lynx and reindeer. All of this is in the middle of the capital city!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Stockholm has a huge green park called the Royal National City Park, where deer, foxes and hares live just a short walk from busy streets.",
+      "levels": {
+        "starter": "Stockholm has a huge green park. Deer and foxes live there!",
+        "early": "Stockholm has a huge green park. Deer, foxes, and hares live there, near busy streets!",
+        "growing": "Stockholm has a huge green park called the Royal National City Park. Deer, foxes and hares live there, just a short walk from busy streets."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On December 13, Stockholm celebrates Lucia Day, when children dressed in white walk in a procession singing, led by a girl wearing a crown of glowing candles.",
+      "levels": {
+        "starter": "Kids wear white on Lucia Day! A girl wears a crown of candles.",
+        "early": "On Lucia Day, children in white walk and sing. A girl leads them, wearing a crown of candles!",
+        "growing": "On December 13, Stockholm celebrates Lucia Day. Children dressed in white walk in a singing procession. A girl wearing a crown of glowing candles leads them."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The pop group ABBA came from Stockholm, and the city has a whole museum where visitors can sing and dance along to their songs.",
+      "levels": {
+        "starter": "ABBA came from Stockholm! You can sing at their museum.",
+        "early": "The pop group ABBA came from Stockholm. At their museum, you can sing and dance!",
+        "growing": "The pop group ABBA came from Stockholm. At a whole museum about them, visitors can sing and dance along to their songs!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Astrid Lindgren, who wrote the Pippi Longstocking books, lived in Stockholm, and a museum there lets children ride a little train through scenes from her stories.",
+      "levels": {
+        "starter": "The writer of Pippi lived in Stockholm! Kids ride a train at her museum.",
+        "early": "Astrid Lindgren wrote the Pippi Longstocking books. She lived in Stockholm! At a museum there, kids ride a little train.",
+        "growing": "Astrid Lindgren, who wrote the Pippi Longstocking books, lived in Stockholm. At a museum there, children ride a little train through scenes from her stories."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Stockholm's subway is sometimes called the longest art gallery in the world, because about 90 of its stations are decorated with paintings, sculptures and carved cave-like walls.",
+      "levels": {
+        "starter": "Stockholm's subway is full of art! Some stations look like caves.",
+        "early": "People sometimes call Stockholm's subway the world's longest art gallery! About 90 of its stations have art.",
+        "growing": "Stockholm's subway is sometimes called the longest art gallery in the world. About 90 of its stations are decorated with paintings, sculptures and carved cave-like walls."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "In summer, the sun in Stockholm barely sets and the sky glows late into the night, but in the middle of winter it is light for only about six hours a day.",
+      "levels": {
+        "starter": "In summer, the sun barely sets! In winter, days are short.",
+        "early": "In Stockholm summers, the sun barely sets! In winter, it is light for only about six hours.",
+        "growing": "In summer, the sun in Stockholm barely sets. The sky glows late into the night! In the middle of winter, it is light for only about six hours a day."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Winter is a favorite time for sports in Stockholm, when people skate for miles on frozen lakes and bays and children play ice hockey and bandy on outdoor rinks.",
+      "levels": {
+        "starter": "People skate on frozen lakes in Stockholm! Kids play ice hockey too.",
+        "early": "In winter, Stockholm skaters glide for miles on frozen lakes! Kids play ice hockey on outdoor rinks.",
+        "growing": "Winter is a favorite time for sports in Stockholm. People skate for miles on frozen lakes and bays. Children play ice hockey and bandy on outdoor rinks."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Stockholm is the capital of Sweden, and the Swedish parliament meets on a tiny island of its own right next to the old town.",
+      "levels": {
+        "starter": "Stockholm is the capital of Sweden! Lawmakers meet on a tiny island.",
+        "early": "Stockholm is the capital of Sweden. The parliament meets on its own tiny island!",
+        "growing": "Stockholm is the capital of Sweden. The Swedish parliament meets on its own tiny island. It sits right next to the old town."
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-wv",
   "facts": [
-    { "topic": "geography", "text": "Charleston is the capital of West Virginia. It sits in a valley where the Elk River flows into the Kanawha River, with green hills rising on every side." },
-    { "topic": "geography", "text": "The Kanawha River runs right through the middle of Charleston. Its name comes from a Native American word, and local people say it like kuh-NAW." },
-    { "topic": "geography", "text": "Charleston is tucked into the Appalachian Mountains, so wherever you look there are forested hills. In autumn they turn bright orange, red, and gold." },
-    { "topic": "population", "text": "About 48,000 people live in Charleston. That makes it the biggest city in West Virginia, even though it is smaller than many towns in other states." },
-    { "topic": "landmarks", "text": "The West Virginia State Capitol in Charleston has a golden dome about 293 feet tall. That is a little taller than the dome of the United States Capitol in Washington!" },
-    { "topic": "landmarks", "text": "Inside the Capitol dome hangs a giant crystal chandelier that weighs about 4,000 pounds, as much as a car. It is made of more than 10,000 pieces of sparkling glass." },
-    { "topic": "landmarks", "text": "The Clay Center in Charleston has a science museum, a planetarium, and a concert hall all under one roof, so kids can explore space and hear an orchestra on the same day." },
-    { "topic": "landmarks", "text": "The Capitol Market in Charleston is a farmers market built in an old train station. In fall, it overflows with pumpkins, apples, and jars of honey." },
-    { "topic": "history", "text": "Charleston began more than 200 years ago as a small fort on the river. It was named after Charles Clendenin, the father of the man who built the fort." },
-    { "topic": "history", "text": "The famous frontiersman Daniel Boone lived near Charleston for several years and even represented the area in the government of Virginia, before West Virginia became its own state." },
-    { "topic": "history", "text": "West Virginia's capital moved back and forth between Charleston and the city of Wheeling several times. Once, the state's papers were carried to Charleston by steamboat!" },
-    { "topic": "people", "text": "Booker T. Washington, who grew up to become a famous teacher and leader, moved to a town just outside Charleston as a boy and worked hard at the salt furnaces there." },
-    { "topic": "people", "text": "Katherine Johnson, the mathematician whose figures helped astronauts reach space, went to college just a few miles from Charleston at West Virginia State." },
-    { "topic": "science", "text": "Long ago, people near Charleston drilled deep wells to pump up salty water, then boiled it in big kettles to make salt. Boats carried the salt down the river to faraway towns." },
-    { "topic": "science", "text": "Charleston's airport sits on top of a hill. To build it, workers sliced the tops off several hills and used the dirt to fill in the valleys between them." },
-    { "topic": "culture", "text": "A live music radio show called Mountain Stage has been recorded in Charleston for decades. Musicians from all over the world come to play, and radio stations across the country share it." },
-    { "topic": "culture", "text": "Every June, Charleston throws a festival called FestivALL, when the streets fill with art, dancing, music, and a big parade of decorated bicycles and floats." },
-    { "topic": "food", "text": "Pepperoni rolls are a favorite snack all over West Virginia, including Charleston. The soft bread is baked with sticks of pepperoni tucked inside, perfect for a lunchbox." },
-    { "topic": "food", "text": "A popular breakfast chain that serves fluffy biscuits stuffed with eggs, ham, or sausage gravy got its start right in Charleston." },
-    { "topic": "food", "text": "In spring, people around Charleston dig up ramps, a wild onion with a strong garlicky smell, and cook them with potatoes and eggs at big community dinners." },
-    { "topic": "language", "text": "People in Charleston speak English, and like many West Virginians, they call a small valley between the hills a holler." },
-    { "topic": "language", "text": "West Virginia's motto is written in Latin at the Capitol in Charleston. Montani Semper Liberi means Mountaineers Are Always Free." },
-    { "topic": "religion", "text": "Many people in Charleston are Christian, and the city has churches of many kinds, as well as a historic synagogue. On Sunday mornings, church bells ring across the valley." },
-    { "topic": "government", "text": "West Virginia's lawmakers meet in the Capitol in Charleston, and the governor lives next door in a red brick mansion that looks out over the river." },
-    { "topic": "animals", "text": "Bright red cardinals, West Virginia's state bird, flit through Charleston's yards all winter. In the hills around town live white-tailed deer, wild turkeys, and black bears." }
+    {
+      "topic": "geography",
+      "text": "Charleston is the capital of West Virginia. It sits in a valley where the Elk River flows into the Kanawha River, with green hills rising on every side.",
+      "levels": {
+        "starter": "Charleston is the capital of West Virginia. Green hills are all around!",
+        "early": "Charleston is the capital of West Virginia. It sits in a valley where two rivers meet!",
+        "growing": "Charleston is the capital of West Virginia. It sits in a valley where the Elk River flows into the Kanawha River. Green hills rise on every side!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Kanawha River runs right through the middle of Charleston. Its name comes from a Native American word, and local people say it like kuh-NAW.",
+      "levels": {
+        "starter": "The Kanawha River runs through Charleston. Say it kuh-NAW!",
+        "early": "The Kanawha River runs through Charleston. Its name comes from a Native American word. People say it kuh-NAW!",
+        "growing": "Right through the middle of Charleston runs the Kanawha River. Its name comes from a Native American word. Local people say it like kuh-NAW!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Charleston is tucked into the Appalachian Mountains, so wherever you look there are forested hills. In autumn they turn bright orange, red, and gold.",
+      "levels": {
+        "starter": "Charleston has hills all around. In fall, they turn red and gold!",
+        "early": "Charleston is in the Appalachian Mountains. Hills covered in trees are all around! In autumn, they turn orange, red, and gold.",
+        "growing": "Charleston is tucked into the Appalachian Mountains, so forested hills are everywhere you look. In autumn they turn bright orange, red, and gold!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 48,000 people live in Charleston. That makes it the biggest city in West Virginia, even though it is smaller than many towns in other states.",
+      "levels": {
+        "starter": "Charleston is West Virginia's biggest city. It is still small!",
+        "early": "Charleston is the biggest city in West Virginia. Yet many towns in other states are bigger!",
+        "growing": "About 48,000 people live in Charleston. That makes it the biggest city in West Virginia. Still, it is smaller than many towns in other states!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The West Virginia State Capitol in Charleston has a golden dome about 293 feet tall. That is a little taller than the dome of the United States Capitol in Washington!",
+      "levels": {
+        "starter": "Charleston's Capitol has a gold dome. It is very tall!",
+        "early": "The State Capitol in Charleston has a golden dome. It is a little taller than the dome in Washington!",
+        "growing": "The West Virginia State Capitol in Charleston has a golden dome about 293 feet tall. That is a little taller than the United States Capitol dome in Washington!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Inside the Capitol dome hangs a giant crystal chandelier that weighs about 4,000 pounds, as much as a car. It is made of more than 10,000 pieces of sparkling glass.",
+      "levels": {
+        "starter": "A giant chandelier hangs in the Capitol. It is as heavy as a car!",
+        "early": "A giant crystal chandelier hangs inside the Capitol dome. It weighs about 4,000 pounds, as much as a car!",
+        "growing": "A giant crystal chandelier hangs inside the Capitol dome. It weighs about 4,000 pounds, as much as a car! It has more than 10,000 pieces of sparkling glass."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Clay Center in Charleston has a science museum, a planetarium, and a concert hall all under one roof, so kids can explore space and hear an orchestra on the same day.",
+      "levels": {
+        "starter": "At the Clay Center, kids explore space. They hear music too!",
+        "early": "The Clay Center has a planetarium and a concert hall. Kids can explore space and hear music in one day!",
+        "growing": "The Clay Center has a science museum, a planetarium, and a concert hall. It is all under one roof! Kids can explore space and hear an orchestra on the same day."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Capitol Market in Charleston is a farmers market built in an old train station. In fall, it overflows with pumpkins, apples, and jars of honey.",
+      "levels": {
+        "starter": "The Capitol Market was a train station! In fall, it has lots of pumpkins.",
+        "early": "Charleston's farmers market is in an old train station. In fall, it fills with pumpkins, apples, and honey!",
+        "growing": "Charleston's Capitol Market is a farmers market inside an old train station. Every fall, it overflows with pumpkins, apples, and jars of honey!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Charleston began more than 200 years ago as a small fort on the river. It was named after Charles Clendenin, the father of the man who built the fort.",
+      "levels": {
+        "starter": "Charleston began as a small fort. It was by a river!",
+        "early": "Long ago, Charleston was a small fort on the river. It was named after a man called Charles!",
+        "growing": "More than 200 years ago, Charleston started as a small fort on the river. Its name honors Charles Clendenin, whose son built the fort."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The famous frontiersman Daniel Boone lived near Charleston for several years and even represented the area in the government of Virginia, before West Virginia became its own state.",
+      "levels": {
+        "starter": "Famous Daniel Boone lived near Charleston! He stayed for years.",
+        "early": "Frontiersman Daniel Boone lived near Charleston for several years. He even spoke for the area in Virginia's government!",
+        "growing": "The famous frontiersman Daniel Boone lived near Charleston for several years. He even represented the area in Virginia's government. That was before West Virginia became its own state!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "West Virginia's capital moved back and forth between Charleston and the city of Wheeling several times. Once, the state's papers were carried to Charleston by steamboat!",
+      "levels": {
+        "starter": "The capital moved back and forth! Once, papers came by boat.",
+        "early": "The capital moved between Charleston and Wheeling several times! Once, the state's papers came by steamboat.",
+        "growing": "The capital of West Virginia switched between Charleston and Wheeling several times. One time, the state's papers traveled to Charleston on a steamboat!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Booker T. Washington, who grew up to become a famous teacher and leader, moved to a town just outside Charleston as a boy and worked hard at the salt furnaces there.",
+      "levels": {
+        "starter": "Booker lived near Charleston as a boy. He worked hard making salt!",
+        "early": "As a boy, Booker T. Washington moved near Charleston. He worked hard at the salt furnaces!",
+        "growing": "Booker T. Washington grew up to be a famous teacher and leader. As a boy, he moved near Charleston and worked hard at the salt furnaces."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Katherine Johnson, the mathematician whose figures helped astronauts reach space, went to college just a few miles from Charleston at West Virginia State.",
+      "levels": {
+        "starter": "Katherine Johnson was great at math. She helped astronauts get to space!",
+        "early": "Katherine Johnson's math helped astronauts reach space! She went to college near Charleston.",
+        "growing": "Katherine Johnson was the mathematician whose figures helped astronauts reach space. She went to college at West Virginia State, just a few miles from Charleston."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Long ago, people near Charleston drilled deep wells to pump up salty water, then boiled it in big kettles to make salt. Boats carried the salt down the river to faraway towns.",
+      "levels": {
+        "starter": "Long ago, people made salt near Charleston. Boats took it far away!",
+        "early": "Long ago, people pumped up salty water near Charleston. They boiled it in big kettles to make salt!",
+        "growing": "Long ago, people near Charleston drilled deep wells to pump up salty water. They boiled it in big kettles to make salt. Boats carried it down the river to faraway towns."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Charleston's airport sits on top of a hill. To build it, workers sliced the tops off several hills and used the dirt to fill in the valleys between them.",
+      "levels": {
+        "starter": "Charleston's airport sits on a hill! Workers cut the tops off hills.",
+        "early": "Charleston's airport sits on top of a hill. Workers sliced the tops off hills to build it!",
+        "growing": "Charleston's airport sits on top of a hill. To build it, workers sliced the tops off several hills. They used the dirt to fill in the valleys between them!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "A live music radio show called Mountain Stage has been recorded in Charleston for decades. Musicians from all over the world come to play, and radio stations across the country share it.",
+      "levels": {
+        "starter": "Mountain Stage is a music radio show. It is made in Charleston!",
+        "early": "Mountain Stage is a live music radio show. It is recorded in Charleston! Musicians come from all over the world.",
+        "growing": "A live music radio show called Mountain Stage has been recorded in Charleston for decades. Musicians from all over the world come to play. Radio stations across the country share the show!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every June, Charleston throws a festival called FestivALL, when the streets fill with art, dancing, music, and a big parade of decorated bicycles and floats.",
+      "levels": {
+        "starter": "Charleston has a festival every June! There is a bike parade.",
+        "early": "Every June, Charleston holds a festival called FestivALL. The streets fill with art, music, and dancing!",
+        "growing": "Every June, Charleston throws a festival called FestivALL. The streets fill with art, dancing, and music. There is also a big parade of decorated bicycles and floats!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Pepperoni rolls are a favorite snack all over West Virginia, including Charleston. The soft bread is baked with sticks of pepperoni tucked inside, perfect for a lunchbox.",
+      "levels": {
+        "starter": "Pepperoni rolls are bread with pepperoni inside. Yum!",
+        "early": "Pepperoni rolls are a favorite West Virginia snack. Soft bread is baked with pepperoni sticks inside!",
+        "growing": "Pepperoni rolls are a favorite snack all over West Virginia, including Charleston. Soft bread is baked with sticks of pepperoni tucked inside, perfect for a lunchbox!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A popular breakfast chain that serves fluffy biscuits stuffed with eggs, ham, or sausage gravy got its start right in Charleston.",
+      "levels": {
+        "starter": "A popular biscuit shop began in Charleston! The biscuits are fluffy.",
+        "early": "A popular breakfast chain began in Charleston. It serves fluffy biscuits stuffed with eggs or ham!",
+        "growing": "A popular breakfast chain got its start right in Charleston. It serves fluffy biscuits stuffed with eggs, ham, or sausage gravy."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "In spring, people around Charleston dig up ramps, a wild onion with a strong garlicky smell, and cook them with potatoes and eggs at big community dinners.",
+      "levels": {
+        "starter": "In spring, people dig up ramps. Ramps are wild onions. They smell strong!",
+        "early": "In spring, people near Charleston dig up ramps. Ramps are wild onions with a strong, garlicky smell!",
+        "growing": "In spring, people around Charleston dig up ramps. A ramp is a wild onion with a strong, garlicky smell. People cook them with potatoes and eggs at big community dinners!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Charleston speak English, and like many West Virginians, they call a small valley between the hills a holler.",
+      "levels": {
+        "starter": "People in Charleston say holler. It means a small valley!",
+        "early": "People in Charleston speak English. A small valley between the hills is called a holler!",
+        "growing": "People in Charleston speak English. Like many West Virginians, they call a small valley between the hills a holler!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "West Virginia's motto is written in Latin at the Capitol in Charleston. Montani Semper Liberi means Mountaineers Are Always Free.",
+      "levels": {
+        "starter": "West Virginia has a motto. It means Mountaineers Are Always Free!",
+        "early": "West Virginia's motto is written in Latin at the Capitol. It means Mountaineers Are Always Free!",
+        "growing": "At the Capitol in Charleston, you can see West Virginia's motto written in Latin. The words Montani Semper Liberi mean Mountaineers Are Always Free!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Charleston are Christian, and the city has churches of many kinds, as well as a historic synagogue. On Sunday mornings, church bells ring across the valley.",
+      "levels": {
+        "starter": "Charleston has many kinds of churches. Bells ring on Sunday!",
+        "early": "Many people in Charleston are Christian. The city has many churches and a historic synagogue! On Sundays, church bells ring.",
+        "growing": "Many people in Charleston are Christian. The city has churches of many kinds, as well as a historic synagogue. On Sunday mornings, church bells ring across the valley!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "West Virginia's lawmakers meet in the Capitol in Charleston, and the governor lives next door in a red brick mansion that looks out over the river.",
+      "levels": {
+        "starter": "Lawmakers meet in Charleston. The governor lives next door!",
+        "early": "West Virginia's lawmakers meet in the Capitol in Charleston. The governor lives next door in a red brick mansion!",
+        "growing": "West Virginia's lawmakers meet in the Capitol in Charleston. The governor lives next door in a red brick mansion overlooking the river."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Bright red cardinals, West Virginia's state bird, flit through Charleston's yards all winter. In the hills around town live white-tailed deer, wild turkeys, and black bears.",
+      "levels": {
+        "starter": "Red cardinals fly around Charleston all winter. Deer live in the hills!",
+        "early": "Bright red cardinals flit through Charleston's yards all winter. Deer, wild turkeys, and black bears live in the hills!",
+        "growing": "Bright red cardinals, West Virginia's state bird, flit through Charleston's yards all winter. White-tailed deer, wild turkeys, and black bears live in the hills around town."
+      }
+    }
   ]
 }

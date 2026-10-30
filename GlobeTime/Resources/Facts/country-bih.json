@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-europe",
   "facts": [
-    { "topic": "geography", "text": "Bosnia and Herzegovina is a mountainous country in southeastern Europe. Bosnia is the larger northern part, named after the Bosna River, and Herzegovina is the sunny, rocky southern part." },
-    { "topic": "geography", "text": "The country has only about 12 miles of seacoast, at a little town called Neum on the Adriatic Sea. It is one of the shortest coastlines of any country in the world." },
-    { "topic": "population", "text": "More than 3 million people live in Bosnia and Herzegovina. The biggest city is Sarajevo, the capital, which lies in a long valley surrounded by mountains." },
-    { "topic": "language", "text": "People here speak Bosnian, Croatian, and Serbian, three languages so alike that everyone understands each other. They can be written in both the Latin alphabet and the Cyrillic alphabet." },
-    { "topic": "language", "text": "To say hello in Sarajevo, you can say zdravo, and to say thank you, you say hvala. Children often greet their friends with a simple hey, just like in English." },
-    { "topic": "religion", "text": "People of many faiths live together in Bosnia and Herzegovina, including Muslims, Orthodox Christians, and Catholics. In Sarajevo, a mosque, a cathedral, an Orthodox church, and a synagogue all stand within a short walk of each other." },
-    { "topic": "landmarks", "text": "The Old Bridge in Mostar is a tall stone arch that curves high over the green Neretva River. It was first built more than 400 years ago, and brave divers leap from it into the water about 70 feet below." },
-    { "topic": "landmarks", "text": "Bascarsija is the old bazaar of Sarajevo, with narrow lanes full of coppersmiths hammering shiny trays and coffee pots. In the middle stands a wooden fountain surrounded by pigeons." },
-    { "topic": "landmarks", "text": "Near the town of Blagaj, the Buna River gushes right out of a cave at the bottom of a cliff more than 600 feet tall. A white house for prayer and rest has stood beside the spring for about 600 years." },
-    { "topic": "landmarks", "text": "Kravica is a horseshoe of waterfalls where the Trebizat River tumbles about 80 feet over mossy cliffs into a cool green pool. On hot days, families swim right below the falls." },
-    { "topic": "geography", "text": "In the town of Jajce, a river plunges over a waterfall about 70 feet tall right in the middle of town, one of the few big waterfalls in the world that is in a city center." },
-    { "topic": "culture", "text": "Bosnian coffee is a tradition. It is brewed in a long-handled copper pot called a dzezva and served in tiny cups with a sugar cube. People sip it slowly while chatting with friends for hours." },
-    { "topic": "food", "text": "Cevapi are the favorite food of Bosnia and Herzegovina. These little grilled sausages are tucked into a fluffy flatbread with chopped onions and a soft, creamy cheese called kajmak." },
-    { "topic": "food", "text": "Burek is a long roll of flaky, paper-thin pastry filled with meat and coiled into a spiral. Pastry shops sell it hot by the slice for breakfast, lunch, or a snack." },
-    { "topic": "food", "text": "Tufahija is a special dessert from Bosnia. A whole apple is cooked in sweet syrup, stuffed with chopped walnuts, and topped with whipped cream." },
-    { "topic": "history", "text": "For about 400 years, this land was part of the Ottoman Empire, which is why so many towns have graceful mosques, stone bridges, bazaars, and fountains in the old Turkish style." },
-    { "topic": "history", "text": "Sarajevo was one of the first cities in Europe to have electric streetcars, more than 130 years ago. Trams still rattle along the main streets of the city." },
-    { "topic": "sports", "text": "Sarajevo hosted the Winter Olympics in 1984. Skiers raced down the nearby mountains of Jahorina and Bjelasnica, and the games had a friendly cartoon wolf named Vucko as a mascot." },
-    { "topic": "sports", "text": "Soccer is the most popular sport, and children kick balls around in every neighborhood. Basketball and handball are also big, and in winter many families go skiing in the mountains." },
-    { "topic": "animals", "text": "Brown bears, wolves, and lynx roam the deep forests of Bosnia and Herzegovina. In Sutjeska National Park there is an ancient forest called Perucica with trees that have never been cut down." },
-    { "topic": "music", "text": "Sevdalinka are slow, heartfelt folk songs that Bosnians have sung for hundreds of years, often with an accordion. The word sevdah means a sweet feeling of love and longing." },
-    { "topic": "geography", "text": "The highest mountain in Bosnia and Herzegovina is Maglic, about 7,800 feet tall, on the border with Montenegro. Hikers climb it to see a clear mountain lake far below." },
-    { "topic": "people", "text": "The writer Ivo Andric, who was born in the town of Travnik, won the Nobel Prize in Literature for his stories about the bridges, rivers, and people of Bosnia." },
-    { "topic": "holidays", "text": "Because neighbors here follow different faiths, there are lots of holidays. Families celebrate the Muslim feast of Bajram, Catholic Christmas in December, and Orthodox Christmas in January, often sharing sweets." },
-    { "topic": "fun", "text": "There is a legend about the wooden Sebilj fountain in Sarajevo. Anyone who drinks its water, the story says, is sure to come back to Sarajevo one day." }
+    {
+      "topic": "geography",
+      "text": "Bosnia and Herzegovina is a mountainous country in southeastern Europe. Bosnia is the larger northern part, named after the Bosna River, and Herzegovina is the sunny, rocky southern part.",
+      "levels": {
+        "starter": "Bosnia and Herzegovina has lots of mountains. It has two parts!",
+        "early": "Bosnia and Herzegovina is a land of mountains in Europe. Bosnia is the north part. Herzegovina is the sunny south.",
+        "growing": "Bosnia and Herzegovina is a mountainous country in southeastern Europe. Bosnia is the larger northern part, named after the Bosna River. Herzegovina is the sunny, rocky south."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The country has only about 12 miles of seacoast, at a little town called Neum on the Adriatic Sea. It is one of the shortest coastlines of any country in the world.",
+      "levels": {
+        "starter": "The coast here is very short. It is at a town called Neum.",
+        "early": "The country has only about 12 miles of coast. It is at a little town called Neum!",
+        "growing": "The country has only about 12 miles of coast on the Adriatic Sea. It is at a little town called Neum. That is one of the shortest coastlines of any country!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 3 million people live in Bosnia and Herzegovina. The biggest city is Sarajevo, the capital, which lies in a long valley surrounded by mountains.",
+      "levels": {
+        "starter": "Sarajevo is the biggest city. Mountains are all around it!",
+        "early": "More than 3 million people live here. Sarajevo is the biggest city. Mountains are all around it.",
+        "growing": "More than 3 million people live in Bosnia and Herzegovina. Sarajevo, the capital, is the biggest city. It lies in a long valley ringed by mountains."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People here speak Bosnian, Croatian, and Serbian, three languages so alike that everyone understands each other. They can be written in both the Latin alphabet and the Cyrillic alphabet.",
+      "levels": {
+        "starter": "People here speak three languages. They are so alike!",
+        "early": "People here speak Bosnian, Croatian, and Serbian. They are so alike that everyone understands each other!",
+        "growing": "People here speak Bosnian, Croatian, and Serbian. These three languages are so alike that everyone understands each other. They can be written in both Latin and Cyrillic letters!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "To say hello in Sarajevo, you can say zdravo, and to say thank you, you say hvala. Children often greet their friends with a simple hey, just like in English.",
+      "levels": {
+        "starter": "Zdravo means hello. Hvala means thank you!",
+        "early": "In Sarajevo, you say zdravo to say hello. To say thank you, you say hvala!",
+        "growing": "In Sarajevo, zdravo means hello and hvala means thank you. Children often greet their friends with a simple hey, just like in English!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "People of many faiths live together in Bosnia and Herzegovina, including Muslims, Orthodox Christians, and Catholics. In Sarajevo, a mosque, a cathedral, an Orthodox church, and a synagogue all stand within a short walk of each other.",
+      "levels": {
+        "starter": "Sarajevo has people of many faiths. Their places to pray are close!",
+        "early": "People of many faiths live in Bosnia and Herzegovina. In Sarajevo, a mosque, churches, and a synagogue stand close!",
+        "growing": "People of many faiths live in Bosnia and Herzegovina. In Sarajevo, a mosque, a cathedral, an Orthodox church, and a synagogue stand close together. They are only a short walk apart!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Old Bridge in Mostar is a tall stone arch that curves high over the green Neretva River. It was first built more than 400 years ago, and brave divers leap from it into the water about 70 feet below.",
+      "levels": {
+        "starter": "Mostar has an old stone bridge. Divers jump off it!",
+        "early": "The Old Bridge in Mostar is a tall stone arch. Brave divers leap about 70 feet into the river!",
+        "growing": "The Old Bridge in Mostar curves high over the green Neretva River. It was first built over 400 years ago. Brave divers leap about 70 feet from it into the water!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Bascarsija is the old bazaar of Sarajevo, with narrow lanes full of coppersmiths hammering shiny trays and coffee pots. In the middle stands a wooden fountain surrounded by pigeons.",
+      "levels": {
+        "starter": "Sarajevo has an old market. People hammer shiny pots there!",
+        "early": "Bascarsija is the old market in Sarajevo. Workers hammer shiny copper trays and pots. Pigeons crowd around a wooden fountain!",
+        "growing": "Bascarsija is the old bazaar of Sarajevo. Its narrow lanes are full of coppersmiths hammering shiny trays and coffee pots. In the middle, pigeons gather around a wooden fountain."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Near the town of Blagaj, the Buna River gushes right out of a cave at the bottom of a cliff more than 600 feet tall. A white house for prayer and rest has stood beside the spring for about 600 years.",
+      "levels": {
+        "starter": "A river gushes out of a cave! An old white house is by it.",
+        "early": "Near Blagaj, the Buna River gushes out of a cave. The cave sits at the bottom of a giant cliff!",
+        "growing": "Near Blagaj, the Buna River gushes out of a cave. Above it rises a cliff over 600 feet tall. A white house for prayer has stood there for about 600 years."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Kravica is a horseshoe of waterfalls where the Trebizat River tumbles about 80 feet over mossy cliffs into a cool green pool. On hot days, families swim right below the falls.",
+      "levels": {
+        "starter": "Kravica has lots of waterfalls. Families swim below them!",
+        "early": "At Kravica, waterfalls make a shape like a horseshoe. On hot days, families swim in the green pool below!",
+        "growing": "Kravica is a horseshoe of waterfalls. The Trebizat River tumbles about 80 feet over mossy cliffs into a cool green pool. On hot days, families swim right below the falls!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "In the town of Jajce, a river plunges over a waterfall about 70 feet tall right in the middle of town, one of the few big waterfalls in the world that is in a city center.",
+      "levels": {
+        "starter": "Jajce has a big waterfall. It is right in the town!",
+        "early": "Jajce has a waterfall right in the middle of town! It is about 70 feet tall.",
+        "growing": "In Jajce, a river plunges over a waterfall about 70 feet tall. It is right in the middle of town! Few big waterfalls in the world sit in a city center."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Bosnian coffee is a tradition. It is brewed in a long-handled copper pot called a dzezva and served in tiny cups with a sugar cube. People sip it slowly while chatting with friends for hours.",
+      "levels": {
+        "starter": "People sip coffee from tiny cups. They chat for hours!",
+        "early": "Bosnian coffee is made in a pot called a dzezva. People sip it slowly with friends for hours!",
+        "growing": "Bosnian coffee is brewed in a long-handled copper pot called a dzezva. It comes in tiny cups with a sugar cube. Friends sip it slowly and chat for hours!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Cevapi are the favorite food of Bosnia and Herzegovina. These little grilled sausages are tucked into a fluffy flatbread with chopped onions and a soft, creamy cheese called kajmak.",
+      "levels": {
+        "starter": "Cevapi are little sausages. They go in soft bread!",
+        "early": "Cevapi are the favorite food here. These little grilled sausages come in fluffy bread with onions!",
+        "growing": "Cevapi are the favorite food of Bosnia and Herzegovina. These little grilled sausages come tucked in fluffy flatbread. They are served with chopped onions and a creamy cheese called kajmak."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Burek is a long roll of flaky, paper-thin pastry filled with meat and coiled into a spiral. Pastry shops sell it hot by the slice for breakfast, lunch, or a snack.",
+      "levels": {
+        "starter": "Burek is pastry filled with meat. It is rolled in a spiral!",
+        "early": "Burek is flaky pastry filled with meat. It is coiled into a spiral. Shops sell it hot by the slice!",
+        "growing": "Burek is a long roll of flaky, paper-thin pastry filled with meat. The roll is coiled into a spiral. Shops sell slices hot for breakfast, lunch, or a snack!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Tufahija is a special dessert from Bosnia. A whole apple is cooked in sweet syrup, stuffed with chopped walnuts, and topped with whipped cream.",
+      "levels": {
+        "starter": "Tufahija is a sweet apple treat. It has cream on top!",
+        "early": "Tufahija is a whole apple cooked in sweet syrup. It is stuffed with nuts and topped with cream!",
+        "growing": "Tufahija is a special dessert from Bosnia. A whole apple is cooked in sweet syrup and stuffed with chopped walnuts. Then it is topped with whipped cream!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "For about 400 years, this land was part of the Ottoman Empire, which is why so many towns have graceful mosques, stone bridges, bazaars, and fountains in the old Turkish style.",
+      "levels": {
+        "starter": "This land was once in an empire. Many towns have Turkish style bridges!",
+        "early": "It was in the Ottoman Empire for about 400 years. So many towns have Turkish-style mosques and bridges!",
+        "growing": "For about 400 years, this land was part of the Ottoman Empire. That is why many towns have mosques, stone bridges, bazaars, and fountains. They are built in the old Turkish style."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Sarajevo was one of the first cities in Europe to have electric streetcars, more than 130 years ago. Trams still rattle along the main streets of the city.",
+      "levels": {
+        "starter": "Sarajevo got electric trams very early! They still rattle down the streets.",
+        "early": "Sarajevo had electric streetcars more than 130 years ago! It was one of Europe's first cities with them. Trams still run there.",
+        "growing": "Sarajevo was one of the first cities in Europe to get electric streetcars. That was more than 130 years ago! Trams still rattle along its main streets."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Sarajevo hosted the Winter Olympics in 1984. Skiers raced down the nearby mountains of Jahorina and Bjelasnica, and the games had a friendly cartoon wolf named Vucko as a mascot.",
+      "levels": {
+        "starter": "Sarajevo had the Winter Olympics! A cartoon wolf was the mascot.",
+        "early": "Sarajevo hosted the Winter Olympics in 1984. Skiers raced down nearby mountains. The mascot was a cartoon wolf named Vucko!",
+        "growing": "In 1984, Sarajevo hosted the Winter Olympics. Skiers raced down the nearby mountains of Jahorina and Bjelasnica. The games had a friendly cartoon wolf named Vucko as a mascot!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the most popular sport, and children kick balls around in every neighborhood. Basketball and handball are also big, and in winter many families go skiing in the mountains.",
+      "levels": {
+        "starter": "Soccer is the top sport. Many families ski in winter!",
+        "early": "Soccer is the most popular sport here. Kids play it in every neighborhood! In winter, many families go skiing.",
+        "growing": "Soccer is the most popular sport, and kids play it in every neighborhood. Basketball and handball are big too. In winter, many families go skiing in the mountains."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Brown bears, wolves, and lynx roam the deep forests of Bosnia and Herzegovina. In Sutjeska National Park there is an ancient forest called Perucica with trees that have never been cut down.",
+      "levels": {
+        "starter": "Bears and wolves live in the woods. Some old trees were never cut down!",
+        "early": "Brown bears, wolves, and lynx roam the deep forests here. In Perucica, the trees have never been cut down!",
+        "growing": "Brown bears, wolves, and lynx roam the deep forests of Bosnia and Herzegovina. Sutjeska National Park has an ancient forest called Perucica. Its trees have never been cut down!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Sevdalinka are slow, heartfelt folk songs that Bosnians have sung for hundreds of years, often with an accordion. The word sevdah means a sweet feeling of love and longing.",
+      "levels": {
+        "starter": "Sevdalinka are slow songs of love. Some are played with an accordion!",
+        "early": "Sevdalinka are slow folk songs from long ago. They are often sung with an accordion. Sevdah means love and longing.",
+        "growing": "Sevdalinka are slow, heartfelt folk songs that Bosnians have sung for hundreds of years. An accordion often plays along. The word sevdah means a sweet feeling of love and longing."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The highest mountain in Bosnia and Herzegovina is Maglic, about 7,800 feet tall, on the border with Montenegro. Hikers climb it to see a clear mountain lake far below.",
+      "levels": {
+        "starter": "Maglic is the tallest mountain here. Hikers see a lake below!",
+        "early": "Maglic is the highest mountain in Bosnia and Herzegovina. Hikers climb it to see a clear lake below!",
+        "growing": "Maglic is the highest mountain in Bosnia and Herzegovina, about 7,800 feet tall. It sits on the border with Montenegro. Hikers climb it to see a clear mountain lake far below."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "The writer Ivo Andric, who was born in the town of Travnik, won the Nobel Prize in Literature for his stories about the bridges, rivers, and people of Bosnia.",
+      "levels": {
+        "starter": "Ivo Andric wrote stories about Bosnia. He won a big prize!",
+        "early": "Ivo Andric was born in Travnik. He wrote stories about the bridges and rivers of Bosnia. He won the Nobel Prize!",
+        "growing": "The writer Ivo Andric was born in the town of Travnik. His stories told about the bridges, rivers, and people of Bosnia. They won him the Nobel Prize in Literature!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Because neighbors here follow different faiths, there are lots of holidays. Families celebrate the Muslim feast of Bajram, Catholic Christmas in December, and Orthodox Christmas in January, often sharing sweets.",
+      "levels": {
+        "starter": "Neighbors here have lots of holidays. They share sweets!",
+        "early": "Neighbors here follow different faiths. So there are lots of holidays! Families often share sweets.",
+        "growing": "Neighbors here follow different faiths, so there are lots of holidays. Families celebrate Bajram, Catholic Christmas in December, and Orthodox Christmas in January. They often share sweets!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "There is a legend about the wooden Sebilj fountain in Sarajevo. Anyone who drinks its water, the story says, is sure to come back to Sarajevo one day.",
+      "levels": {
+        "starter": "Drink from the Sebilj fountain. A story says you will come back!",
+        "early": "The Sebilj is a wooden fountain in Sarajevo. Drink its water, a story says, and you will return!",
+        "growing": "There is a legend about the wooden Sebilj fountain in Sarajevo. The story says anyone who drinks its water will surely return one day!"
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-ma",
   "facts": [
-    { "topic": "history", "text": "Boston was founded in 1630 by English settlers called Puritans, which makes it one of the oldest cities in the United States." },
-    { "topic": "history", "text": "In 1773, Boston colonists who were angry about a tax on tea climbed aboard ships in the harbor and dumped 342 chests of tea into the water, the famous Boston Tea Party." },
-    { "topic": "landmarks", "text": "The Freedom Trail is a red brick line about two and a half miles long that winds through Boston, leading walkers past 16 historic places." },
-    { "topic": "landmarks", "text": "Fenway Park, home of the Red Sox, opened in 1912 and is the oldest Major League Baseball stadium, with a giant green wall in left field called the Green Monster." },
-    { "topic": "landmarks", "text": "Boston Common is the oldest public park in America, set aside in 1634, and long ago cows grazed on its grass." },
-    { "topic": "landmarks", "text": "In the Boston Public Garden, kids ride the swan boats and visit bronze statues of a mother duck and her eight ducklings from the book Make Way for Ducklings." },
-    { "topic": "population", "text": "About 650,000 people live in Boston itself, and nearly 5 million live in the cities and towns around it." },
-    { "topic": "language", "text": "Bostonians have a famous accent where they often drop the r sound, so park the car sounds like pahk the cah, and the word wicked means very." },
-    { "topic": "food", "text": "Boston cream pie, a yellow cake filled with custard and topped with chocolate, was invented at a Boston hotel and is the official dessert of Massachusetts." },
-    { "topic": "food", "text": "New England clam chowder, a creamy white soup with clams and potatoes, is served in bowls and even inside hollowed-out bread all over Boston." },
-    { "topic": "food", "text": "Boston is nicknamed Beantown because of baked beans, which colonists slow-cooked with molasses, a sweet syrup that arrived by ship in the harbor." },
-    { "topic": "religion", "text": "Many Bostonians are Catholic, and the city also has famous old churches like the Old North Church, whose white steeple has stood over the North End since 1723." },
-    { "topic": "fun", "text": "Inside a library in Boston is the Mapparium, a glass globe three stories tall that you walk through on a bridge, seeing the whole world from the inside." },
-    { "topic": "culture", "text": "The Boston Marathon is the oldest yearly marathon in the world, run every April since 1897, with crowds cheering the runners for all 26 miles." },
-    { "topic": "music", "text": "Every Fourth of July, the Boston Pops orchestra plays a free concert beside the Charles River, ending with ringing bells and a huge fireworks show." },
-    { "topic": "science", "text": "Boston's Museum of Science has a giant machine that makes real indoor lightning bolts, crackling and booming for amazed visitors." },
-    { "topic": "science", "text": "Alexander Graham Bell made the very first telephone call in Boston in 1876, speaking to his helper in the next room." },
-    { "topic": "science", "text": "America's very first subway opened in Boston in 1897, and trains still rumble through those same tunnels under the city." },
-    { "topic": "geography", "text": "Boston sits on a harbor on the Atlantic Ocean, and much of the city stands on land that was once marsh and water, filled in with dirt and gravel long ago." },
-    { "topic": "geography", "text": "The Charles River separates Boston from Cambridge, and on sunny days it is dotted with white sailboats and long, skinny rowing boats." },
-    { "topic": "geography", "text": "Boston Harbor has 34 islands that make up a national park, and ferries carry visitors out to explore old forts, beaches and a lighthouse." },
-    { "topic": "animals", "text": "Boats leave Boston Harbor to watch humpback whales leap and splash in the ocean nearby, and the city aquarium has a four-story tank full of sea turtles and sharks." },
-    { "topic": "sports", "text": "Boston is a sports-crazy city where the Red Sox play baseball, the Celtics play basketball and the Bruins play hockey, and fans cheer for them all." },
-    { "topic": "people", "text": "Benjamin Franklin, the inventor and printer who helped start the United States, was born in Boston in 1706." },
-    { "topic": "government", "text": "The Massachusetts State House on Beacon Hill in Boston has a dome covered in real gold leaf that gleams in the sun." }
+    {
+      "topic": "history",
+      "text": "Boston was founded in 1630 by English settlers called Puritans, which makes it one of the oldest cities in the United States.",
+      "levels": {
+        "starter": "Boston is a very old city! English settlers started it.",
+        "early": "Boston was started in 1630 by English settlers. It is one of the oldest American cities!",
+        "growing": "Boston was founded in 1630 by English settlers called Puritans. That makes it one of the oldest cities in the United States."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1773, Boston colonists who were angry about a tax on tea climbed aboard ships in the harbor and dumped 342 chests of tea into the water, the famous Boston Tea Party.",
+      "levels": {
+        "starter": "A tax on tea made Boston mad. They dumped tea into the water!",
+        "early": "Boston colonists were angry about a tax on tea. So they dumped tea into the harbor! It was the Boston Tea Party.",
+        "growing": "In 1773, Boston colonists were angry about a tax on tea. They climbed aboard ships and dumped 342 chests of tea into the harbor. It was the famous Boston Tea Party!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Freedom Trail is a red brick line about two and a half miles long that winds through Boston, leading walkers past 16 historic places.",
+      "levels": {
+        "starter": "A red line runs through Boston. Walk it to see old places!",
+        "early": "The Freedom Trail is a red brick line in Boston. It leads walkers past 16 historic places!",
+        "growing": "The Freedom Trail is a red brick line that winds through Boston. It is about two and a half miles long. It leads walkers past 16 historic places!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Fenway Park, home of the Red Sox, opened in 1912 and is the oldest Major League Baseball stadium, with a giant green wall in left field called the Green Monster.",
+      "levels": {
+        "starter": "Fenway Park is a very old ballpark! It has a big green wall.",
+        "early": "Fenway Park is the oldest Major League Baseball stadium. Its giant green wall is called the Green Monster!",
+        "growing": "Fenway Park, home of the Red Sox, opened in 1912. It is the oldest Major League Baseball stadium. A giant green wall in left field is called the Green Monster!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Boston Common is the oldest public park in America, set aside in 1634, and long ago cows grazed on its grass.",
+      "levels": {
+        "starter": "Boston Common is a very old park. Long ago, cows ate its grass!",
+        "early": "Boston Common is the oldest public park in America. Long ago, cows grazed on its grass!",
+        "growing": "Boston Common is the oldest public park in America. It was set aside in 1634, and long ago cows grazed on its grass."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the Boston Public Garden, kids ride the swan boats and visit bronze statues of a mother duck and her eight ducklings from the book Make Way for Ducklings.",
+      "levels": {
+        "starter": "Kids ride swan boats in Boston! They see duck statues too.",
+        "early": "In the Boston Public Garden, kids ride the swan boats. They visit statues of a mother duck and her ducklings!",
+        "growing": "In the Boston Public Garden, kids ride the swan boats. Bronze statues there show the mother duck and eight ducklings from Make Way for Ducklings."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 650,000 people live in Boston itself, and nearly 5 million live in the cities and towns around it.",
+      "levels": {
+        "starter": "Lots of people live in Boston. Even more live close by!",
+        "early": "About 650,000 people live in Boston. Nearly 5 million live in the towns around it!",
+        "growing": "About 650,000 people live in Boston itself. Nearly 5 million people live in the cities and towns around it."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Bostonians have a famous accent where they often drop the r sound, so park the car sounds like pahk the cah, and the word wicked means very.",
+      "levels": {
+        "starter": "People in Boston say pahk the cah! That means park the car.",
+        "early": "Bostonians often drop the r sound. So park the car sounds like pahk the cah! Wicked means very.",
+        "growing": "Bostonians have a famous accent where they often drop the r sound. Park the car sounds like pahk the cah, and wicked means very!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Boston cream pie, a yellow cake filled with custard and topped with chocolate, was invented at a Boston hotel and is the official dessert of Massachusetts.",
+      "levels": {
+        "starter": "Boston cream pie is really a cake! It has chocolate on top.",
+        "early": "Boston cream pie is a yellow cake filled with custard. It has chocolate on top! It was invented at a Boston hotel.",
+        "growing": "Boston cream pie is a yellow cake filled with custard and topped with chocolate. It was invented at a Boston hotel. It is the official dessert of Massachusetts!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "New England clam chowder, a creamy white soup with clams and potatoes, is served in bowls and even inside hollowed-out bread all over Boston.",
+      "levels": {
+        "starter": "Clam chowder is a white soup. It can come in a bread bowl!",
+        "early": "Clam chowder is a creamy soup with clams and potatoes. All over Boston, it is even served inside bread!",
+        "growing": "New England clam chowder is a creamy white soup with clams and potatoes. All over Boston, it is served in bowls and even inside hollowed-out bread!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Boston is nicknamed Beantown because of baked beans, which colonists slow-cooked with molasses, a sweet syrup that arrived by ship in the harbor.",
+      "levels": {
+        "starter": "Boston is called Beantown. It is named for baked beans!",
+        "early": "Boston is nicknamed Beantown because of baked beans! Long ago, people cooked them with sweet molasses.",
+        "growing": "Boston is nicknamed Beantown because of baked beans. Colonists slow-cooked them with molasses, a sweet syrup that arrived by ship in the harbor."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many Bostonians are Catholic, and the city also has famous old churches like the Old North Church, whose white steeple has stood over the North End since 1723.",
+      "levels": {
+        "starter": "Boston has old churches. Old North Church has a white steeple!",
+        "early": "Many people in Boston are Catholic. The Old North Church has a white steeple from 1723!",
+        "growing": "Many Bostonians are Catholic, and the city has famous old churches too. The Old North Church's white steeple has stood over the North End since 1723."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Inside a library in Boston is the Mapparium, a glass globe three stories tall that you walk through on a bridge, seeing the whole world from the inside.",
+      "levels": {
+        "starter": "A big glass globe is in Boston! You walk inside it.",
+        "early": "The Mapparium is a glass globe in Boston. You walk through it on a bridge! You see the whole world from inside.",
+        "growing": "Inside a library in Boston is the Mapparium, a glass globe three stories tall. You walk through it on a bridge, seeing the world from inside!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Boston Marathon is the oldest yearly marathon in the world, run every April since 1897, with crowds cheering the runners for all 26 miles.",
+      "levels": {
+        "starter": "Boston has a very old race! People cheer for the runners.",
+        "early": "The Boston Marathon is the world's oldest yearly marathon! Runners go 26 miles while crowds cheer.",
+        "growing": "The Boston Marathon is the oldest yearly marathon in the world. It has been run every April since 1897. Crowds cheer the runners for all 26 miles!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Every Fourth of July, the Boston Pops orchestra plays a free concert beside the Charles River, ending with ringing bells and a huge fireworks show.",
+      "levels": {
+        "starter": "The Boston Pops play on July Fourth. It is free! Then come fireworks.",
+        "early": "The Boston Pops play a free July Fourth concert! It is by the Charles River. It ends with bells and huge fireworks!",
+        "growing": "On July Fourth, the Boston Pops orchestra plays a free concert beside the Charles River. It ends with ringing bells and a huge fireworks show!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Boston's Museum of Science has a giant machine that makes real indoor lightning bolts, crackling and booming for amazed visitors.",
+      "levels": {
+        "starter": "A big machine in Boston makes lightning! It cracks and booms.",
+        "early": "Boston's Museum of Science has a giant machine. It makes real lightning bolts indoors!",
+        "growing": "Boston's Museum of Science has a giant machine that makes real indoor lightning bolts. They crackle and boom for amazed visitors!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Alexander Graham Bell made the very first telephone call in Boston in 1876, speaking to his helper in the next room.",
+      "levels": {
+        "starter": "The first phone call was in Boston! It went to the next room.",
+        "early": "Alexander Graham Bell made the first telephone call in Boston. He spoke to his helper in the next room!",
+        "growing": "Alexander Graham Bell made the very first telephone call in Boston in 1876. He was speaking to his helper in the next room!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "America's very first subway opened in Boston in 1897, and trains still rumble through those same tunnels under the city.",
+      "levels": {
+        "starter": "America's first subway was in Boston! Trains still run under the city.",
+        "early": "America's first subway opened in Boston in 1897. Trains still rumble through the same tunnels!",
+        "growing": "In 1897, America's very first subway opened in Boston. Trains still rumble through those same tunnels under the city!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Boston sits on a harbor on the Atlantic Ocean, and much of the city stands on land that was once marsh and water, filled in with dirt and gravel long ago.",
+      "levels": {
+        "starter": "Much of Boston was once water! People filled it in with dirt.",
+        "early": "Much of Boston was once marsh and water! Long ago, it was filled in with dirt and gravel.",
+        "growing": "Boston sits on an Atlantic Ocean harbor. Much of the city stands on land that was once marsh and water. It was filled in with dirt and gravel long ago."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Charles River separates Boston from Cambridge, and on sunny days it is dotted with white sailboats and long, skinny rowing boats.",
+      "levels": {
+        "starter": "The Charles River is next to Boston. White sailboats float on it!",
+        "early": "The Charles River separates Boston from Cambridge. On sunny days, it has white sailboats and rowing boats!",
+        "growing": "The Charles River separates Boston from Cambridge. On sunny days, it is dotted with white sailboats and long, skinny rowing boats."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Boston Harbor has 34 islands that make up a national park, and ferries carry visitors out to explore old forts, beaches and a lighthouse.",
+      "levels": {
+        "starter": "Boston Harbor has lots of islands! Ferries take you there.",
+        "early": "Boston Harbor has 34 islands in a national park. Ferries take visitors to see old forts and beaches!",
+        "growing": "Boston Harbor has 34 islands that make up a national park. Ferries carry visitors out to explore old forts, beaches, and a lighthouse."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Boats leave Boston Harbor to watch humpback whales leap and splash in the ocean nearby, and the city aquarium has a four-story tank full of sea turtles and sharks.",
+      "levels": {
+        "starter": "Boats from Boston go see whales! Whales leap and splash in the sea.",
+        "early": "From Boston Harbor, boats go to watch humpback whales. The city aquarium has sharks and sea turtles!",
+        "growing": "Boats leave Boston Harbor to watch humpback whales leap and splash nearby. The city aquarium has a four-story tank full of sea turtles and sharks!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Boston is a sports-crazy city where the Red Sox play baseball, the Celtics play basketball and the Bruins play hockey, and fans cheer for them all.",
+      "levels": {
+        "starter": "Boston loves sports! Fans cheer for all its teams.",
+        "early": "Boston loves sports! The Red Sox play baseball. The Celtics play basketball, and the Bruins play hockey!",
+        "growing": "Boston is a sports-crazy city. The Red Sox play baseball, the Celtics play basketball, and the Bruins play hockey. Fans cheer for them all!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Benjamin Franklin, the inventor and printer who helped start the United States, was born in Boston in 1706.",
+      "levels": {
+        "starter": "Benjamin Franklin was born in Boston! He helped start the United States.",
+        "early": "Benjamin Franklin was born in Boston in 1706. He was an inventor and a printer! He helped start the United States.",
+        "growing": "Benjamin Franklin was born in Boston in 1706. He was an inventor and printer who helped start the United States."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The Massachusetts State House on Beacon Hill in Boston has a dome covered in real gold leaf that gleams in the sun.",
+      "levels": {
+        "starter": "Boston's State House has a gold dome! It shines in the sun.",
+        "early": "The Massachusetts State House is on Beacon Hill in Boston. Its dome is covered in real gold!",
+        "growing": "The Massachusetts State House stands on Beacon Hill in Boston. Its dome is covered in real gold leaf that gleams in the sun!"
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-uzb",
   "facts": [
-    { "topic": "geography", "text": "Tashkent is the capital of Uzbekistan and the biggest city in Central Asia, lying in a green river valley at the foot of the snow-topped Tian Shan mountains." },
-    { "topic": "geography", "text": "Summers in Tashkent are very hot and dry, often above 100 degrees Fahrenheit, so the city planted shady trees along its streets and dug canals of cool water through its parks." },
-    { "topic": "geography", "text": "Tashkent is about as far from the ocean as a city can be, because Uzbekistan is one of only two countries in the world surrounded entirely by other landlocked countries." },
-    { "topic": "language", "text": "The name Tashkent means stone city in the Uzbek language, and people in the city speak Uzbek, with many also speaking Russian." },
-    { "topic": "population", "text": "More than 2 million people live in Tashkent, more than in any other city in Central Asia." },
-    { "topic": "history", "text": "Tashkent is more than 2,000 years old, and for centuries camel caravans stopped here on the Silk Road, trading silk, spices, paper and horses between China and Europe." },
-    { "topic": "history", "text": "In 1966 a big earthquake shook Tashkent and knocked down many buildings, but the city was rebuilt with wide avenues, fountains and parks, and a monument with a clock stopped at the moment of the quake remembers that day." },
-    { "topic": "landmarks", "text": "Tashkent's subway was the first in Central Asia, and its stations look like underground palaces, with marble columns, sparkling chandeliers and colorful mosaics on the walls." },
-    { "topic": "landmarks", "text": "One subway station in Tashkent is decorated in deep blue to honor space travel, with portraits of the first cosmonauts floating along its walls." },
-    { "topic": "landmarks", "text": "Chorsu Bazaar is a giant market in old Tashkent under a huge blue-green dome, where piles of spices, dried apricots, melons and warm bread fill the air with delicious smells." },
-    { "topic": "religion", "text": "Most people in Tashkent are Muslim, and the city's old mosques and religious schools have turquoise domes and walls covered in blue and white tiles." },
-    { "topic": "religion", "text": "In Tashkent's Hazrati Imam complex sits one of the oldest copies of the Quran in the world, written about 1,300 years ago and treasured by visitors from many countries." },
-    { "topic": "food", "text": "Plov is the pride of Tashkent, a mountain of rice cooked with carrots, onions, meat and spices in a giant iron pot called a kazan, sometimes big enough to feed a thousand people." },
-    { "topic": "food", "text": "Round bread called non is baked in clay ovens in Tashkent and stamped with pretty patterns, and it is treated with such respect that it is never placed upside down." },
-    { "topic": "food", "text": "Uzbek melons from the fields around Tashkent are famous for being some of the sweetest in the world, and in autumn trucks piled high with melons line the roads." },
-    { "topic": "culture", "text": "In Tashkent, friends relax at teahouses on raised wooden platforms covered with cushions, sipping green tea from little bowls without handles." },
-    { "topic": "culture", "text": "Many men in Tashkent wear a doppi, a square black cap embroidered with white patterns, and women wear dresses sewn from bright ikat silk with zigzag designs." },
-    { "topic": "holidays", "text": "On March 21, Tashkent celebrates Navruz, the spring new year, when neighbors stir a sweet wheat-sprout pudding called sumalak in giant pots all night long and share it in the morning." },
-    { "topic": "music", "text": "At Tashkent weddings, musicians blow the karnay, a brass trumpet as long as a grown-up is tall, whose booming sound tells the whole neighborhood a celebration has begun." },
-    { "topic": "sports", "text": "Kurash is a traditional Uzbek wrestling sport loved in Tashkent, where two people in belted jackets try to throw each other onto the mat, and all the wrestling happens standing up." },
-    { "topic": "animals", "text": "Mulberry trees line many streets in Tashkent, and their leaves are the only food of silkworms, the caterpillars that spin the silk thread Uzbekistan has been famous for since Silk Road days." },
-    { "topic": "animals", "text": "In the mountains a short drive east of Tashkent live wild boars, foxes and mountain goats, and high up in the snowy peaks roams the rare snow leopard." },
-    { "topic": "science", "text": "Tashkent lies in an earthquake zone, so its subway was built close to the surface and its buildings are designed to sway gently rather than crack when the ground shakes." },
-    { "topic": "government", "text": "Tashkent is where Uzbekistan's president and parliament work, and at Independence Square stands a monument of a giant golden globe showing the outline of the country." },
-    { "topic": "people", "text": "Alisher Navoi, a poet who wrote in Uzbek more than 500 years ago, is so loved that Tashkent named its grand opera house, a park and the national library after him." }
+    {
+      "topic": "geography",
+      "text": "Tashkent is the capital of Uzbekistan and the biggest city in Central Asia, lying in a green river valley at the foot of the snow-topped Tian Shan mountains.",
+      "levels": {
+        "starter": "Tashkent is the capital of Uzbekistan. It is Central Asia's biggest city!",
+        "early": "Tashkent is the capital of Uzbekistan. It is Central Asia's biggest city. It sits below snowy mountains.",
+        "growing": "Tashkent is the capital of Uzbekistan and the biggest city in Central Asia. It lies in a green river valley below the snow-topped Tian Shan mountains."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Summers in Tashkent are very hot and dry, often above 100 degrees Fahrenheit, so the city planted shady trees along its streets and dug canals of cool water through its parks.",
+      "levels": {
+        "starter": "Tashkent summers are very hot! Shady trees line the streets.",
+        "early": "Tashkent summers are often over 100 degrees! So the city planted shady trees and dug cool canals.",
+        "growing": "Summers in Tashkent are very hot and dry, often above 100 degrees Fahrenheit. So the city planted shady trees on its streets and dug cool canals in parks."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Tashkent is about as far from the ocean as a city can be, because Uzbekistan is one of only two countries in the world surrounded entirely by other landlocked countries.",
+      "levels": {
+        "starter": "Tashkent is so far from the ocean!",
+        "early": "Tashkent is very far from any ocean. All the lands around Uzbekistan have no coast! Only two countries are like that.",
+        "growing": "Tashkent is about as far from the ocean as a city can be. Uzbekistan is surrounded only by landlocked countries. Only two countries in the world are like that!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Tashkent means stone city in the Uzbek language, and people in the city speak Uzbek, with many also speaking Russian.",
+      "levels": {
+        "starter": "Tashkent means stone city! People there speak Uzbek.",
+        "early": "In Uzbek, Tashkent means stone city. People speak Uzbek, and many also speak Russian!",
+        "growing": "In the Uzbek language, the name Tashkent means stone city. People in the city speak Uzbek, and many also speak Russian."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 2 million people live in Tashkent, more than in any other city in Central Asia.",
+      "levels": {
+        "starter": "Lots of people live in Tashkent. No Central Asian city has more!",
+        "early": "More than 2 million people live in Tashkent. That is more than any other Central Asian city!",
+        "growing": "More than 2 million people live in Tashkent. No other city in Central Asia has as many people."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Tashkent is more than 2,000 years old, and for centuries camel caravans stopped here on the Silk Road, trading silk, spices, paper and horses between China and Europe.",
+      "levels": {
+        "starter": "Tashkent is very old! Camels stopped here on the Silk Road.",
+        "early": "Tashkent is more than 2,000 years old. Camel caravans stopped here on the Silk Road!",
+        "growing": "Tashkent is more than 2,000 years old. For centuries, camel caravans stopped here on the Silk Road. They traded silk, spices, paper, and horses between China and Europe."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1966 a big earthquake shook Tashkent and knocked down many buildings, but the city was rebuilt with wide avenues, fountains and parks, and a monument with a clock stopped at the moment of the quake remembers that day.",
+      "levels": {
+        "starter": "Long ago, the ground shook in Tashkent. The city was built again!",
+        "early": "In 1966, a big earthquake shook Tashkent. The city was rebuilt with wide streets, fountains, and parks!",
+        "growing": "In 1966, a big earthquake shook Tashkent and knocked down many buildings. The city was rebuilt with wide avenues, fountains, and parks. A monument with a stopped clock remembers that day."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Tashkent's subway was the first in Central Asia, and its stations look like underground palaces, with marble columns, sparkling chandeliers and colorful mosaics on the walls.",
+      "levels": {
+        "starter": "Tashkent's subway looks like a palace! It has sparkly lights.",
+        "early": "Tashkent's subway was the first in Central Asia. Its stations look like underground palaces!",
+        "growing": "Tashkent's subway was the first in Central Asia. Its stations look like underground palaces, with marble columns, sparkling chandeliers, and colorful mosaics."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "One subway station in Tashkent is decorated in deep blue to honor space travel, with portraits of the first cosmonauts floating along its walls.",
+      "levels": {
+        "starter": "A Tashkent subway stop is about space! It is deep blue.",
+        "early": "One subway station in Tashkent is all about space travel. Its walls show the first cosmonauts!",
+        "growing": "One subway station in Tashkent is decorated in deep blue to honor space travel. Portraits of the first cosmonauts seem to float along its walls!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Chorsu Bazaar is a giant market in old Tashkent under a huge blue-green dome, where piles of spices, dried apricots, melons and warm bread fill the air with delicious smells.",
+      "levels": {
+        "starter": "Tashkent's big market has a huge dome! It smells so good.",
+        "early": "Chorsu Bazaar in Tashkent sits under a huge blue-green dome. Spices, melons, and warm bread smell delicious!",
+        "growing": "Chorsu Bazaar is a giant market in old Tashkent under a huge blue-green dome. Piles of spices, dried apricots, melons, and warm bread fill the air with delicious smells."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Tashkent are Muslim, and the city's old mosques and religious schools have turquoise domes and walls covered in blue and white tiles.",
+      "levels": {
+        "starter": "Most people in Tashkent are Muslim. Old mosques have blue domes!",
+        "early": "Most people in Tashkent are Muslim. Its old mosques have turquoise domes and blue tiles!",
+        "growing": "Most people in Tashkent are Muslim. The city's old mosques and religious schools have turquoise domes. Their walls are covered in blue and white tiles."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "In Tashkent's Hazrati Imam complex sits one of the oldest copies of the Quran in the world, written about 1,300 years ago and treasured by visitors from many countries.",
+      "levels": {
+        "starter": "Tashkent has a very old Quran! People come from far to see it.",
+        "early": "One of the world's oldest Qurans is in Tashkent! It was written about 1,300 years ago.",
+        "growing": "Tashkent's Hazrati Imam complex holds one of the world's oldest copies of the Quran. It was written about 1,300 years ago and is treasured by visitors from many countries."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Plov is the pride of Tashkent, a mountain of rice cooked with carrots, onions, meat and spices in a giant iron pot called a kazan, sometimes big enough to feed a thousand people.",
+      "levels": {
+        "starter": "Tashkent loves plov! It is rice in a giant pot.",
+        "early": "Plov is the pride of Tashkent. Rice, carrots, and meat cook in a giant pot! Some pots can feed 1,000 people.",
+        "growing": "Plov is the pride of Tashkent. A mountain of rice cooks with carrots, onions, meat, and spices in an iron pot. Some kazan pots can feed a thousand people!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Round bread called non is baked in clay ovens in Tashkent and stamped with pretty patterns, and it is treated with such respect that it is never placed upside down.",
+      "levels": {
+        "starter": "Non is round bread in Tashkent. It is never put upside down!",
+        "early": "In Tashkent, round bread called non has pretty stamped patterns. People never place it upside down!",
+        "growing": "Round bread called non is baked in clay ovens in Tashkent. Bakers stamp it with pretty patterns. It is so respected that it is never placed upside down!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Uzbek melons from the fields around Tashkent are famous for being some of the sweetest in the world, and in autumn trucks piled high with melons line the roads.",
+      "levels": {
+        "starter": "Melons near Tashkent are very sweet! Trucks are piled high with them.",
+        "early": "Melons from near Tashkent are some of the world's sweetest! In fall, trucks piled with melons line the roads.",
+        "growing": "Uzbek melons grown around Tashkent are famous as some of the world's sweetest. In autumn, trucks piled high with melons line the roads."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Tashkent, friends relax at teahouses on raised wooden platforms covered with cushions, sipping green tea from little bowls without handles.",
+      "levels": {
+        "starter": "Friends in Tashkent sip green tea! The cups have no handles.",
+        "early": "In Tashkent, friends relax at teahouses on cushions. They sip green tea from little bowls!",
+        "growing": "In Tashkent, friends relax at teahouses on raised wooden platforms covered with cushions. They sip green tea from little bowls without handles."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Many men in Tashkent wear a doppi, a square black cap embroidered with white patterns, and women wear dresses sewn from bright ikat silk with zigzag designs.",
+      "levels": {
+        "starter": "Many men in Tashkent wear square caps! Women wear bright silk.",
+        "early": "In Tashkent, many men wear a doppi. It is a square black cap. Women wear bright zigzag silk!",
+        "growing": "Many men in Tashkent wear a doppi, a square black cap with white embroidered patterns. Women wear dresses sewn from bright ikat silk with zigzag designs."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On March 21, Tashkent celebrates Navruz, the spring new year, when neighbors stir a sweet wheat-sprout pudding called sumalak in giant pots all night long and share it in the morning.",
+      "levels": {
+        "starter": "Tashkent has a spring new year! People stir sweet pudding all night.",
+        "early": "On March 21, Tashkent celebrates Navruz, the spring new year. Neighbors stir sweet pudding all night!",
+        "growing": "On March 21, Tashkent celebrates Navruz, the spring new year. Neighbors stir a sweet wheat-sprout pudding called sumalak in giant pots all night long. In the morning, they share it!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "At Tashkent weddings, musicians blow the karnay, a brass trumpet as long as a grown-up is tall, whose booming sound tells the whole neighborhood a celebration has begun.",
+      "levels": {
+        "starter": "Tashkent weddings have a giant horn! It is as tall as a grown-up!",
+        "early": "At Tashkent weddings, musicians blow the karnay. This brass horn is as long as a grown-up!",
+        "growing": "At Tashkent weddings, musicians blow the karnay. This brass trumpet is as long as a grown-up is tall! Its booming sound tells the whole neighborhood a celebration has begun."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Kurash is a traditional Uzbek wrestling sport loved in Tashkent, where two people in belted jackets try to throw each other onto the mat, and all the wrestling happens standing up.",
+      "levels": {
+        "starter": "Tashkent loves kurash wrestling! Wrestlers stay on their feet.",
+        "early": "Kurash is an Uzbek wrestling sport loved in Tashkent. Wrestlers try to throw each other onto the mat!",
+        "growing": "Kurash is a traditional Uzbek wrestling sport loved in Tashkent. Two people in belted jackets try to throw each other onto the mat. All the wrestling happens standing up!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Mulberry trees line many streets in Tashkent, and their leaves are the only food of silkworms, the caterpillars that spin the silk thread Uzbekistan has been famous for since Silk Road days.",
+      "levels": {
+        "starter": "Mulberry trees grow in Tashkent. Silkworms eat only their leaves!",
+        "early": "Mulberry trees line many streets in Tashkent. Their leaves are the only food of silkworms!",
+        "growing": "Mulberry trees line many streets in Tashkent. Their leaves are the only food of silkworms. These caterpillars spin the silk Uzbekistan has been famous for since Silk Road days."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In the mountains a short drive east of Tashkent live wild boars, foxes and mountain goats, and high up in the snowy peaks roams the rare snow leopard.",
+      "levels": {
+        "starter": "Foxes live near Tashkent! Rare snow leopards roam up high.",
+        "early": "Wild boars, foxes, and goats live in mountains near Tashkent. Up high roams the rare snow leopard!",
+        "growing": "Wild boars, foxes, and mountain goats live in the mountains just east of Tashkent. High up in the snowy peaks roams the rare snow leopard."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Tashkent lies in an earthquake zone, so its subway was built close to the surface and its buildings are designed to sway gently rather than crack when the ground shakes.",
+      "levels": {
+        "starter": "The ground can shake in Tashkent. Its buildings sway, not crack!",
+        "early": "Tashkent is in an earthquake zone. Its buildings are made to sway gently instead of crack!",
+        "growing": "Tashkent lies in an earthquake zone, so its subway was built close to the surface. Its buildings are designed to sway gently, not crack, when the ground shakes."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Tashkent is where Uzbekistan's president and parliament work, and at Independence Square stands a monument of a giant golden globe showing the outline of the country.",
+      "levels": {
+        "starter": "Uzbekistan's leaders work in Tashkent. A giant gold globe stands there!",
+        "early": "Uzbekistan's president works in Tashkent. A giant golden globe stands in Independence Square!",
+        "growing": "Tashkent is where Uzbekistan's president and parliament work. In Independence Square stands a giant golden globe showing the outline of the country."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Alisher Navoi, a poet who wrote in Uzbek more than 500 years ago, is so loved that Tashkent named its grand opera house, a park and the national library after him.",
+      "levels": {
+        "starter": "Alisher Navoi was a poet long ago. Tashkent loves him!",
+        "early": "Alisher Navoi wrote poems in Uzbek over 500 years ago. Tashkent named its opera house after him!",
+        "growing": "Alisher Navoi wrote poems in Uzbek over 500 years ago. He is so loved that Tashkent named its opera house after him. A park and the national library have his name too!"
+      }
+    }
   ]
 }

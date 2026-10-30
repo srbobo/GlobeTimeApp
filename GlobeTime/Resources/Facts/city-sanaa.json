@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-yem",
   "facts": [
-    { "topic": "history", "text": "Sanaa is one of the oldest cities on Earth where people have lived without stopping, and families have called it home for more than 2,500 years." },
-    { "topic": "history", "text": "An old legend says Sanaa was founded by Shem, one of the sons of Noah, after the great flood, which is why people call it one of the oldest cities in the world." },
-    { "topic": "landmarks", "text": "The Old City of Sanaa is full of tower houses six to eight stories tall, built from mud bricks and stone hundreds of years ago, long before modern skyscrapers." },
-    { "topic": "landmarks", "text": "The houses of Sanaa are decorated with white patterns around every window and edge, so the city looks like it is made of gingerbread houses covered in frosting." },
-    { "topic": "landmarks", "text": "The Great Mosque of Sanaa is one of the oldest mosques in the whole world, built about 1,400 years ago, and it has beautiful old wooden ceilings." },
-    { "topic": "landmarks", "text": "Bab al-Yemen is a grand old gate in Sanaa's city wall, and walking through it takes you straight into the winding lanes of the ancient market." },
-    { "topic": "culture", "text": "Many houses in Sanaa have half-moon windows called qamariya, made of colored glass set in white plaster, that throw red, blue and green light across the floors." },
-    { "topic": "culture", "text": "In the old market of Sanaa, each lane sells one kind of thing, so there is a street for spices, a street for silver, a street for raisins and a street for cloth." },
-    { "topic": "geography", "text": "Sanaa sits in a high mountain valley about 7,500 feet above sea level, making it one of the highest capital cities anywhere in the world." },
-    { "topic": "geography", "text": "Even though Sanaa is in hot Arabia, it is so high in the mountains that nights can get chilly, and in winter there is sometimes frost on the rooftops." },
-    { "topic": "geography", "text": "Rocky mountains rise on both sides of Sanaa, and the biggest one, Jabal Nuqum, stands guard over the old city like a giant stone wall." },
-    { "topic": "food", "text": "The favorite lunch in Sanaa is saltah, a bubbling hot stew topped with a fluffy green foam made from fenugreek, scooped up with warm flatbread." },
-    { "topic": "food", "text": "A special treat in Sanaa is bint al-sahn, a soft bread made of many thin layers that is drizzled with honey and melted butter." },
-    { "topic": "food", "text": "Yemen was one of the first places in the world to grow coffee, and the port that shipped it was called Mocha, which is why we still call chocolatey coffee a mocha." },
-    { "topic": "food", "text": "Bakers in Sanaa slap round flatbreads onto the hot walls of clay ovens, where they puff up and bake in just a minute or two." },
-    { "topic": "population", "text": "More than 2 million people live in Sanaa, making it by far the biggest city in Yemen." },
-    { "topic": "language", "text": "People in Sanaa speak Arabic, and they greet each other with the words salaam alaikum, which means peace be upon you." },
-    { "topic": "religion", "text": "Almost everyone in Sanaa is Muslim, and the city has more than 100 mosques, so five times a day the call to prayer echoes from tall towers called minarets." },
-    { "topic": "science", "text": "The thick mud-brick walls of Sanaa's old houses soak up heat during the day and let it out slowly at night, keeping rooms cool in summer and warm in winter." },
-    { "topic": "animals", "text": "In the old days, long camel caravans carried coffee, spices and sweet-smelling frankincense through the gates of Sanaa to markets far away." },
-    { "topic": "sports", "text": "Soccer is the favorite game in Sanaa, and kids kick balls around in the narrow alleys and open squares between the tall old houses." },
-    { "topic": "music", "text": "Sanaa has its own special style of singing, performed with an instrument like a guitar called an oud, and it is so treasured that it is on a world heritage list." },
-    { "topic": "fun", "text": "Just outside Sanaa is the Rock Palace, a tall house built right on top of a giant boulder, so it looks like it is growing out of the rock itself." },
-    { "topic": "holidays", "text": "At the end of the fasting month of Ramadan, children in Sanaa put on brand-new clothes for the holiday of Eid and visit relatives who give them sweets and coins." },
-    { "topic": "government", "text": "Sanaa is the capital city of Yemen, a country at the southern tip of the Arabian Peninsula." }
+    {
+      "topic": "history",
+      "text": "Sanaa is one of the oldest cities on Earth where people have lived without stopping, and families have called it home for more than 2,500 years.",
+      "levels": {
+        "starter": "Sanaa is very old. Families have lived there for ages!",
+        "early": "Families have called Sanaa home for over 2,500 years! People have lived there without stopping.",
+        "growing": "Sanaa is one of the oldest cities on Earth where people have lived without stopping. Families have called it home for more than 2,500 years."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "An old legend says Sanaa was founded by Shem, one of the sons of Noah, after the great flood, which is why people call it one of the oldest cities in the world.",
+      "levels": {
+        "starter": "A legend says Noah's son started Sanaa! People call it very old.",
+        "early": "A legend says Shem, a son of Noah, founded Sanaa. In the story, this was after the great flood.",
+        "growing": "An old legend says Shem, one of Noah's sons, founded Sanaa after the great flood. That is why people call it one of the oldest cities in the world."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Old City of Sanaa is full of tower houses six to eight stories tall, built from mud bricks and stone hundreds of years ago, long before modern skyscrapers.",
+      "levels": {
+        "starter": "Sanaa has tall mud brick houses! They are very old.",
+        "early": "The Old City of Sanaa has tall tower houses. Some are eight stories tall! They are made of mud bricks and stone.",
+        "growing": "The Old City of Sanaa is full of tower houses six to eight stories tall. They were built from mud bricks and stone hundreds of years ago, long before skyscrapers."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The houses of Sanaa are decorated with white patterns around every window and edge, so the city looks like it is made of gingerbread houses covered in frosting.",
+      "levels": {
+        "starter": "Sanaa looks like gingerbread houses! The white trim looks like icing.",
+        "early": "The houses of Sanaa have white patterns around every window. They look like gingerbread houses with frosting!",
+        "growing": "The houses of Sanaa have white patterns around every window and edge. The whole city looks like gingerbread houses covered in frosting!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Great Mosque of Sanaa is one of the oldest mosques in the whole world, built about 1,400 years ago, and it has beautiful old wooden ceilings.",
+      "levels": {
+        "starter": "The Great Mosque is very, very old! It is in Sanaa.",
+        "early": "Sanaa's Great Mosque is one of the world's oldest mosques! It was built about 1,400 years ago.",
+        "growing": "The Great Mosque of Sanaa is one of the oldest mosques in the whole world. It was built about 1,400 years ago and has beautiful old wooden ceilings."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Bab al-Yemen is a grand old gate in Sanaa's city wall, and walking through it takes you straight into the winding lanes of the ancient market.",
+      "levels": {
+        "starter": "Bab al-Yemen is a big old gate. It leads to a market!",
+        "early": "Bab al-Yemen is a grand old gate in Sanaa's wall. It leads into an old market!",
+        "growing": "Bab al-Yemen is a grand old gate in Sanaa's city wall. Walk through it, and you are in the winding lanes of the ancient market!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Many houses in Sanaa have half-moon windows called qamariya, made of colored glass set in white plaster, that throw red, blue and green light across the floors.",
+      "levels": {
+        "starter": "Sanaa has half-moon windows! They make colored light on the floor.",
+        "early": "Many houses in Sanaa have half-moon windows of colored glass. They throw red, blue, and green light!",
+        "growing": "Many Sanaa houses have half-moon windows called qamariya, made of colored glass in white plaster. They throw red, blue, and green light across the floors."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In the old market of Sanaa, each lane sells one kind of thing, so there is a street for spices, a street for silver, a street for raisins and a street for cloth.",
+      "levels": {
+        "starter": "Sanaa's market has a spice street! It has a silver street too.",
+        "early": "Sanaa has an old market. Each lane sells just one kind of thing! There is a spice street.",
+        "growing": "In the old market of Sanaa, each lane sells one kind of thing. There are streets for spices, silver, raisins, and cloth!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Sanaa sits in a high mountain valley about 7,500 feet above sea level, making it one of the highest capital cities anywhere in the world.",
+      "levels": {
+        "starter": "Sanaa is very high up! It is one of the highest capitals.",
+        "early": "Sanaa sits about 7,500 feet up in the mountains. It is one of the world's highest capital cities!",
+        "growing": "Sanaa sits in a high mountain valley about 7,500 feet above sea level. That makes it one of the highest capital cities anywhere in the world."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Even though Sanaa is in hot Arabia, it is so high in the mountains that nights can get chilly, and in winter there is sometimes frost on the rooftops.",
+      "levels": {
+        "starter": "Sanaa is high up. Nights can be cold! Sometimes there is frost.",
+        "early": "Sanaa is in hot Arabia. But it is so high that nights can get chilly! In winter, there is sometimes frost.",
+        "growing": "Sanaa is in hot Arabia, but it sits high in the mountains. So its nights can get chilly. In winter, there is sometimes frost on the rooftops!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Rocky mountains rise on both sides of Sanaa, and the biggest one, Jabal Nuqum, stands guard over the old city like a giant stone wall.",
+      "levels": {
+        "starter": "Mountains rise on both sides of Sanaa. The big one looks like a wall!",
+        "early": "Rocky mountains rise on both sides of Sanaa. The biggest one, Jabal Nuqum, guards the old city!",
+        "growing": "Rocky mountains rise on both sides of Sanaa. The biggest, Jabal Nuqum, stands guard over the old city like a giant stone wall."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The favorite lunch in Sanaa is saltah, a bubbling hot stew topped with a fluffy green foam made from fenugreek, scooped up with warm flatbread.",
+      "levels": {
+        "starter": "Sanaa loves saltah. It is hot stew with green foam!",
+        "early": "Sanaa's favorite lunch is saltah, a bubbling hot stew. Fluffy green foam goes on top!",
+        "growing": "The favorite lunch in Sanaa is saltah, a bubbling hot stew. It is topped with fluffy green foam made from fenugreek. People scoop it up with warm flatbread!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A special treat in Sanaa is bint al-sahn, a soft bread made of many thin layers that is drizzled with honey and melted butter.",
+      "levels": {
+        "starter": "Sanaa has a sweet layered bread! It is topped with honey and butter.",
+        "early": "Bint al-sahn is a special treat in Sanaa. This soft bread has many thin layers. It is drizzled with honey and butter!",
+        "growing": "In Sanaa, a special treat called bint al-sahn is soft bread with many thin layers. It is drizzled with honey and melted butter."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Yemen was one of the first places in the world to grow coffee, and the port that shipped it was called Mocha, which is why we still call chocolatey coffee a mocha.",
+      "levels": {
+        "starter": "Yemen grew coffee very early! Mocha coffee is named for its port.",
+        "early": "Yemen was one of the first places to grow coffee. Its coffee port was called Mocha. That is why we say mocha!",
+        "growing": "Yemen was one of the first places in the world to grow coffee. The port that shipped it was called Mocha. That is why we still call chocolatey coffee a mocha!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Bakers in Sanaa slap round flatbreads onto the hot walls of clay ovens, where they puff up and bake in just a minute or two.",
+      "levels": {
+        "starter": "Sanaa bakers slap bread on hot ovens! It puffs up fast.",
+        "early": "Bakers in Sanaa slap round flatbreads onto hot clay ovens. They puff up in a minute or two!",
+        "growing": "Bakers in Sanaa slap round flatbreads onto the hot walls of clay ovens. There, the breads puff up and bake in just a minute or two!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 2 million people live in Sanaa, making it by far the biggest city in Yemen.",
+      "levels": {
+        "starter": "Lots of people live in Sanaa. It is Yemen's biggest city!",
+        "early": "More than 2 million people live in Sanaa. It is the biggest city in Yemen by far!",
+        "growing": "More than 2 million people live in Sanaa. That makes it by far the biggest city in Yemen."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Sanaa speak Arabic, and they greet each other with the words salaam alaikum, which means peace be upon you.",
+      "levels": {
+        "starter": "People in Sanaa say salaam alaikum. It means peace be upon you!",
+        "early": "People in Sanaa speak Arabic. They greet each other with salaam alaikum. It means peace be upon you!",
+        "growing": "People in Sanaa speak Arabic. They greet each other with the words salaam alaikum, which means peace be upon you."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Almost everyone in Sanaa is Muslim, and the city has more than 100 mosques, so five times a day the call to prayer echoes from tall towers called minarets.",
+      "levels": {
+        "starter": "Sanaa has lots and lots of mosques! Almost everyone there is Muslim.",
+        "early": "Almost everyone in Sanaa is Muslim. The city has more than 100 mosques! The call to prayer echoes from minarets.",
+        "growing": "Almost everyone in Sanaa is Muslim, and the city has more than 100 mosques. Five times a day, the call to prayer echoes from tall towers called minarets."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The thick mud-brick walls of Sanaa's old houses soak up heat during the day and let it out slowly at night, keeping rooms cool in summer and warm in winter.",
+      "levels": {
+        "starter": "Mud walls keep homes cool in summer! In winter, they keep homes warm.",
+        "early": "Sanaa's old houses have thick mud-brick walls. They soak up heat by day. At night, they slowly let it out!",
+        "growing": "Sanaa's old houses have thick mud-brick walls that soak up heat during the day. At night, the walls let it out slowly. This keeps rooms cool in summer and warm in winter!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In the old days, long camel caravans carried coffee, spices and sweet-smelling frankincense through the gates of Sanaa to markets far away.",
+      "levels": {
+        "starter": "Long ago, camels carried coffee through Sanaa! They went far away.",
+        "early": "Long ago, camel caravans passed through Sanaa. They carried coffee and spices to markets far away!",
+        "growing": "In the old days, long camel caravans passed through the gates of Sanaa. They carried coffee, spices, and sweet-smelling frankincense to markets far away."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite game in Sanaa, and kids kick balls around in the narrow alleys and open squares between the tall old houses.",
+      "levels": {
+        "starter": "Sanaa loves soccer! Kids play in the narrow lanes.",
+        "early": "Soccer is the favorite game in Sanaa. Kids kick balls in narrow alleys between tall houses!",
+        "growing": "Soccer is the favorite game in Sanaa. Kids kick balls in the narrow alleys and open squares between the tall old houses."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Sanaa has its own special style of singing, performed with an instrument like a guitar called an oud, and it is so treasured that it is on a world heritage list.",
+      "levels": {
+        "starter": "Sanaa has its own way of singing! It is on a special world list.",
+        "early": "Sanaa has its own singing style. It goes with an oud, like a guitar. It is on a world heritage list!",
+        "growing": "Sanaa has its own special style of singing, performed with an oud. The oud is an instrument like a guitar. It is so treasured that it is on a world heritage list!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Just outside Sanaa is the Rock Palace, a tall house built right on top of a giant boulder, so it looks like it is growing out of the rock itself.",
+      "levels": {
+        "starter": "The Rock Palace is near Sanaa. It sits on a giant rock!",
+        "early": "Just outside Sanaa is the Rock Palace. This tall house is built on a giant boulder!",
+        "growing": "The Rock Palace, just outside Sanaa, is a tall house built on a giant boulder. It looks like it is growing out of the rock itself!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "At the end of the fasting month of Ramadan, children in Sanaa put on brand-new clothes for the holiday of Eid and visit relatives who give them sweets and coins.",
+      "levels": {
+        "starter": "On Eid, Sanaa kids wear new clothes! They get sweets and coins.",
+        "early": "Eid comes at the end of Ramadan. Kids in Sanaa wear brand-new clothes! Relatives give them sweets and coins.",
+        "growing": "At the end of the fasting month of Ramadan comes the holiday of Eid. Children in Sanaa put on brand-new clothes and visit relatives. They get sweets and coins!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Sanaa is the capital city of Yemen, a country at the southern tip of the Arabian Peninsula.",
+      "levels": {
+        "starter": "Sanaa is the capital of Yemen! Yemen is at the tip of Arabia.",
+        "early": "Sanaa is the capital city of Yemen. Yemen is at the southern tip of Arabia!",
+        "growing": "Sanaa is the capital city of Yemen. Yemen is a country at the southern tip of the Arabian Peninsula."
+      }
+    }
   ]
 }

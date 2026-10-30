@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-europe",
   "facts": [
-    { "topic": "geography", "text": "Denmark is made up of a peninsula called Jutland and more than 400 islands. No matter where you stand, the sea is never more than about 30 miles away." },
-    { "topic": "geography", "text": "Denmark is very flat. Its highest natural point is only about 560 feet above sea level, lower than many tall buildings." },
-    { "topic": "geography", "text": "Greenland, the biggest island in the world, and the Faroe Islands are both part of the Kingdom of Denmark, even though they are far away in the North Atlantic." },
-    { "topic": "language", "text": "People in Denmark speak Danish. It has three extra letters at the end of its alphabet, and the word for thank you is tak." },
-    { "topic": "population", "text": "About 6 million people live in Denmark. More than a million of them live in and around Copenhagen, the capital." },
-    { "topic": "landmarks", "text": "The Little Mermaid statue sits on a rock in Copenhagen's harbor. It honors the fairy tale by Hans Christian Andersen and is only about 4 feet tall." },
-    { "topic": "landmarks", "text": "Nyhavn is a canal in Copenhagen lined with tall houses painted red, yellow, orange, and blue, with old wooden sailing ships tied up along the water." },
-    { "topic": "landmarks", "text": "The Oresund Bridge connects Denmark to Sweden. It is about 5 miles long, and then the road dives into a tunnel under the sea for the rest of the way." },
-    { "topic": "landmarks", "text": "Kronborg Castle, a huge green-roofed castle by the sea, is the setting for Shakespeare's famous play Hamlet." },
-    { "topic": "culture", "text": "LEGO bricks were invented in Denmark. The name comes from the Danish words leg godt, which mean play well, and the first LEGOLAND park is in the town of Billund." },
-    { "topic": "culture", "text": "Danes love a cozy feeling they call hygge. It means being warm and snug with candles, blankets, hot drinks, and good friends on a dark winter evening." },
-    { "topic": "people", "text": "Hans Christian Andersen, who wrote The Little Mermaid, The Ugly Duckling, and The Emperor's New Clothes, was born in the Danish town of Odense." },
-    { "topic": "food", "text": "Smorrebrod is a Danish open-faced sandwich: one slice of dark rye bread piled high with toppings like fish, eggs, or cold meats, and pretty garnishes on top." },
-    { "topic": "food", "text": "The flaky pastries Americans call Danish are called Vienna bread in Denmark, because bakers from Austria helped invent them long ago." },
-    { "topic": "food", "text": "Danes eat lots of pork, potatoes, and rye bread. Little pan-fried meatballs called frikadeller are a favorite family dinner." },
-    { "topic": "religion", "text": "Most Danes belong to the Lutheran Christian church. Village churches with white walls and red roofs dot the countryside all over Denmark." },
-    { "topic": "history", "text": "More than 1,000 years ago, Denmark was the home of Vikings. They sailed long wooden ships with dragon heads across the seas to explore and trade." },
-    { "topic": "history", "text": "Denmark has one of the oldest flags in the world, a white cross on red called the Dannebrog. A legend says it fell from the sky about 800 years ago." },
-    { "topic": "government", "text": "Denmark is a kingdom with one of the oldest royal families in the world, going back more than 1,000 years." },
-    { "topic": "animals", "text": "Seals rest on Denmark's beaches, and in the west, millions of starlings swirl together at sunset in huge clouds the Danes call the black sun." },
-    { "topic": "science", "text": "Niels Bohr, a scientist from Copenhagen, helped figure out how atoms are built. The Danish astronomer Tycho Brahe mapped the stars more than 400 years ago." },
-    { "topic": "sports", "text": "Soccer and handball are Denmark's favorite team sports, and Danes also love to ride bicycles. In Copenhagen there are more bicycles than cars!" },
-    { "topic": "music", "text": "Carl Nielsen, Denmark's most famous composer, grew up in a poor family on the island of Funen and learned to play the violin as a small boy." },
-    { "topic": "holidays", "text": "On Christmas Eve, Danish families hold hands and dance in a circle around the Christmas tree, singing carols before they open presents." },
-    { "topic": "fun", "text": "Tivoli Gardens in Copenhagen is one of the oldest amusement parks in the world. It opened in 1843 and still has rides, gardens, and concerts every summer night." }
+    {
+      "topic": "geography",
+      "text": "Denmark is made up of a peninsula called Jutland and more than 400 islands. No matter where you stand, the sea is never more than about 30 miles away.",
+      "levels": {
+        "starter": "Denmark has lots of islands. The sea is always close!",
+        "early": "Denmark has more than 400 islands. The sea is never more than about 30 miles away!",
+        "growing": "Denmark is made up of a peninsula called Jutland and more than 400 islands. Wherever you stand, the sea is never more than about 30 miles away."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Denmark is very flat. Its highest natural point is only about 560 feet above sea level, lower than many tall buildings.",
+      "levels": {
+        "starter": "Denmark is very flat. Its highest spot is not very high.",
+        "early": "Denmark is very flat. Its highest point is only about 560 feet high!",
+        "growing": "Denmark is very flat. Its highest natural point is only about 560 feet above sea level. That is lower than many tall buildings!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Greenland, the biggest island in the world, and the Faroe Islands are both part of the Kingdom of Denmark, even though they are far away in the North Atlantic.",
+      "levels": {
+        "starter": "Greenland is in the Kingdom of Denmark. It is the world's biggest island!",
+        "early": "Greenland is the world's biggest island. It is far away, but it belongs to Denmark's kingdom!",
+        "growing": "Greenland, the biggest island in the world, is part of the Kingdom of Denmark. So are the Faroe Islands. Both are far away in the North Atlantic."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Denmark speak Danish. It has three extra letters at the end of its alphabet, and the word for thank you is tak.",
+      "levels": {
+        "starter": "People in Denmark say tak. It means thank you!",
+        "early": "People in Denmark speak Danish. Its alphabet has three extra letters! Tak means thank you.",
+        "growing": "People in Denmark speak Danish. Its alphabet has three extra letters at the end. The Danish word for thank you is tak!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 6 million people live in Denmark. More than a million of them live in and around Copenhagen, the capital.",
+      "levels": {
+        "starter": "Lots of people live in Copenhagen. It is the capital!",
+        "early": "About 6 million people live in Denmark. Over a million live in or near the capital, Copenhagen.",
+        "growing": "About 6 million people live in Denmark. More than a million of them live in and around the capital, Copenhagen."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Little Mermaid statue sits on a rock in Copenhagen's harbor. It honors the fairy tale by Hans Christian Andersen and is only about 4 feet tall.",
+      "levels": {
+        "starter": "The Little Mermaid sits on a rock. She is very small!",
+        "early": "The Little Mermaid statue sits on a rock in Copenhagen. It is only about 4 feet tall!",
+        "growing": "The Little Mermaid statue sits on a rock in Copenhagen's harbor. It honors the fairy tale by Hans Christian Andersen. The statue is only about 4 feet tall!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Nyhavn is a canal in Copenhagen lined with tall houses painted red, yellow, orange, and blue, with old wooden sailing ships tied up along the water.",
+      "levels": {
+        "starter": "Nyhavn has red and blue houses. Old ships sit by them!",
+        "early": "Nyhavn is a canal in Copenhagen. Its tall houses are red, yellow, orange, and blue! Old ships are tied up there.",
+        "growing": "Nyhavn is a canal in Copenhagen lined with tall houses. They are painted red, yellow, orange, and blue. Old wooden sailing ships are tied up along the water."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Oresund Bridge connects Denmark to Sweden. It is about 5 miles long, and then the road dives into a tunnel under the sea for the rest of the way.",
+      "levels": {
+        "starter": "A bridge links Denmark and Sweden. Then the road dives under the sea!",
+        "early": "The Oresund Bridge goes from Denmark to Sweden. Then the road dives into a tunnel under the sea!",
+        "growing": "The Oresund Bridge connects Denmark to Sweden. The bridge is about 5 miles long. For the rest of the way, the road dives into a tunnel under the sea!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Kronborg Castle, a huge green-roofed castle by the sea, is the setting for Shakespeare's famous play Hamlet.",
+      "levels": {
+        "starter": "Kronborg Castle is by the sea. A famous play is set there!",
+        "early": "Kronborg Castle is a huge castle by the sea. Shakespeare set his famous play Hamlet there!",
+        "growing": "Kronborg Castle is a huge castle by the sea with a green roof. It is the setting for Shakespeare's famous play Hamlet."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "LEGO bricks were invented in Denmark. The name comes from the Danish words leg godt, which mean play well, and the first LEGOLAND park is in the town of Billund.",
+      "levels": {
+        "starter": "LEGO bricks come from Denmark. LEGO means play well!",
+        "early": "LEGO bricks were invented in Denmark. The name comes from Danish words that mean play well!",
+        "growing": "LEGO bricks were invented in Denmark. Their name comes from the Danish words leg godt, which mean play well. The first LEGOLAND park is in the town of Billund."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Danes love a cozy feeling they call hygge. It means being warm and snug with candles, blankets, hot drinks, and good friends on a dark winter evening.",
+      "levels": {
+        "starter": "Danes love to feel cozy. They call it hygge!",
+        "early": "Danes love a cozy feeling called hygge. It means candles, blankets, and hot drinks with friends!",
+        "growing": "Danes love a cozy feeling they call hygge. It means being warm and snug on a dark winter evening. Think of candles, blankets, hot drinks, and good friends!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Hans Christian Andersen, who wrote The Little Mermaid, The Ugly Duckling, and The Emperor's New Clothes, was born in the Danish town of Odense.",
+      "levels": {
+        "starter": "Hans Christian Andersen wrote The Ugly Duckling. He was born in Denmark!",
+        "early": "Hans Christian Andersen wrote The Ugly Duckling. He was born in the Danish town of Odense.",
+        "growing": "Hans Christian Andersen was born in the Danish town of Odense. He wrote The Little Mermaid, The Ugly Duckling, and The Emperor's New Clothes."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Smorrebrod is a Danish open-faced sandwich: one slice of dark rye bread piled high with toppings like fish, eggs, or cold meats, and pretty garnishes on top.",
+      "levels": {
+        "starter": "Smorrebrod is a Danish sandwich. It has no top bread!",
+        "early": "Smorrebrod is a Danish open-faced sandwich. Dark rye bread is piled high with fish or eggs!",
+        "growing": "Smorrebrod is a Danish open-faced sandwich. One slice of dark rye bread is piled high with fish, eggs, or cold meats. Pretty garnishes go on top."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The flaky pastries Americans call Danish are called Vienna bread in Denmark, because bakers from Austria helped invent them long ago.",
+      "levels": {
+        "starter": "Americans call a pastry Danish. In Denmark it is Vienna bread!",
+        "early": "Americans call these flaky pastries Danish. In Denmark, they are called Vienna bread!",
+        "growing": "The flaky pastries Americans call Danish have another name in Denmark: Vienna bread. That is because bakers from Austria helped invent them long ago."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Danes eat lots of pork, potatoes, and rye bread. Little pan-fried meatballs called frikadeller are a favorite family dinner.",
+      "levels": {
+        "starter": "Danes eat lots of pork. They love little meatballs too!",
+        "early": "Danes eat lots of pork, potatoes, and rye bread. Little meatballs called frikadeller are a family favorite!",
+        "growing": "Danes eat lots of pork, potatoes, and rye bread. A favorite family dinner is frikadeller, which are little pan-fried meatballs."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most Danes belong to the Lutheran Christian church. Village churches with white walls and red roofs dot the countryside all over Denmark.",
+      "levels": {
+        "starter": "Most Danes are Lutheran Christians. Churches have white walls and red roofs.",
+        "early": "Most Danes belong to the Lutheran church. Village churches have white walls and red roofs!",
+        "growing": "Most Danes belong to the Lutheran Christian church. You can see village churches with white walls and red roofs all over Denmark."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "More than 1,000 years ago, Denmark was the home of Vikings. They sailed long wooden ships with dragon heads across the seas to explore and trade.",
+      "levels": {
+        "starter": "Vikings lived in Denmark long ago. Their ships had dragon heads!",
+        "early": "Vikings lived in Denmark more than 1,000 years ago. They sailed wooden ships with dragon heads!",
+        "growing": "More than 1,000 years ago, Vikings lived in Denmark. They sailed long wooden ships with dragon heads across the seas to explore and trade."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Denmark has one of the oldest flags in the world, a white cross on red called the Dannebrog. A legend says it fell from the sky about 800 years ago.",
+      "levels": {
+        "starter": "Denmark has a very old flag. It has a white cross on red.",
+        "early": "Denmark's flag is one of the oldest in the world. A story says it fell from the sky!",
+        "growing": "Denmark's flag, the Dannebrog, is one of the oldest in the world. It is a white cross on red. A legend says it fell from the sky about 800 years ago."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Denmark is a kingdom with one of the oldest royal families in the world, going back more than 1,000 years.",
+      "levels": {
+        "starter": "Denmark is a kingdom. Its royal family is very old!",
+        "early": "Denmark is a kingdom. Its royal family goes back more than 1,000 years!",
+        "growing": "Denmark is a kingdom, and its royal family is one of the world's oldest. It goes back more than 1,000 years!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Seals rest on Denmark's beaches, and in the west, millions of starlings swirl together at sunset in huge clouds the Danes call the black sun.",
+      "levels": {
+        "starter": "Seals rest on Denmark's beaches. Lots of birds swirl at sunset!",
+        "early": "Seals rest on Denmark's beaches. At sunset, millions of birds swirl together. Danes call it the black sun!",
+        "growing": "Seals rest on Denmark's beaches. In the west, millions of starlings swirl together at sunset. Danes call these huge clouds of birds the black sun!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Niels Bohr, a scientist from Copenhagen, helped figure out how atoms are built. The Danish astronomer Tycho Brahe mapped the stars more than 400 years ago.",
+      "levels": {
+        "starter": "Niels Bohr was from Copenhagen. He studied tiny atoms!",
+        "early": "Niels Bohr was a scientist from Copenhagen. He helped figure out how atoms are built!",
+        "growing": "Niels Bohr, a scientist from Copenhagen, helped figure out how atoms are built. Tycho Brahe, a Danish astronomer, mapped the stars more than 400 years ago."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer and handball are Denmark's favorite team sports, and Danes also love to ride bicycles. In Copenhagen there are more bicycles than cars!",
+      "levels": {
+        "starter": "Danes love to ride bikes. Copenhagen has more bikes than cars!",
+        "early": "Danes love soccer, handball, and riding bikes. Copenhagen has more bicycles than cars!",
+        "growing": "Soccer and handball are Denmark's favorite team sports. Danes also love to ride bicycles. In Copenhagen, there are more bicycles than cars!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Carl Nielsen, Denmark's most famous composer, grew up in a poor family on the island of Funen and learned to play the violin as a small boy.",
+      "levels": {
+        "starter": "Carl Nielsen made music. He played the violin as a boy!",
+        "early": "Carl Nielsen is Denmark's most famous composer. He learned to play the violin as a small boy!",
+        "growing": "Carl Nielsen is Denmark's most famous composer. He grew up in a poor family on the island of Funen. As a small boy, he learned to play the violin."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Christmas Eve, Danish families hold hands and dance in a circle around the Christmas tree, singing carols before they open presents.",
+      "levels": {
+        "starter": "Danes dance around the Christmas tree. They hold hands and sing!",
+        "early": "On Christmas Eve, Danish families dance around the tree. They hold hands and sing before opening presents!",
+        "growing": "On Christmas Eve, Danish families dance in a circle around the tree. They hold hands and sing carols before opening presents!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Tivoli Gardens in Copenhagen is one of the oldest amusement parks in the world. It opened in 1843 and still has rides, gardens, and concerts every summer night.",
+      "levels": {
+        "starter": "Tivoli is a very old fun park. It has rides!",
+        "early": "Tivoli Gardens in Copenhagen opened in 1843. It is one of the world's oldest amusement parks!",
+        "growing": "Tivoli Gardens in Copenhagen is one of the oldest amusement parks in the world. It opened in 1843. It still has rides, gardens, and concerts every summer night!"
+      }
+    }
   ]
 }

@@ -6,103 +6,228 @@
   "facts": [
     {
       "topic": "geography",
-      "text": "Morocco sits at the top left corner of Africa, so close to Spain that on a clear day you can see Europe across the water."
+      "text": "Morocco sits at the top left corner of Africa, so close to Spain that on a clear day you can see Europe across the water.",
+      "levels": {
+        "starter": "Morocco is in Africa. On clear days, you can see Europe!",
+        "early": "Morocco is at the top left of Africa. On a clear day, you can see Europe!",
+        "growing": "Morocco sits at the top left corner of Africa. It is very close to Spain. On a clear day, you can see Europe across the water!"
+      }
     },
     {
       "topic": "geography",
-      "text": "The Atlas Mountains stretch across Morocco, and their highest peak, Toubkal, rises more than 13,000 feet, so it is often snowy on top."
+      "text": "The Atlas Mountains stretch across Morocco, and their highest peak, Toubkal, rises more than 13,000 feet, so it is often snowy on top.",
+      "levels": {
+        "starter": "Toubkal is a very tall mountain. It often has snow on top!",
+        "early": "The Atlas Mountains stretch across Morocco. Their highest peak, Toubkal, is often snowy on top!",
+        "growing": "The Atlas Mountains stretch across Morocco. Their highest peak, Toubkal, rises more than 13,000 feet. That is why it is often snowy on top!"
+      }
     },
     {
       "topic": "geography",
-      "text": "Part of the huge Sahara Desert lies in Morocco, where golden sand dunes rise taller than a 30-story building."
+      "text": "Part of the huge Sahara Desert lies in Morocco, where golden sand dunes rise taller than a 30-story building.",
+      "levels": {
+        "starter": "Part of the Sahara is in Morocco. Some sand hills are very tall!",
+        "early": "Part of the huge Sahara Desert is in Morocco. Its dunes can be taller than a 30-story building!",
+        "growing": "Part of the huge Sahara Desert lies in Morocco. There, golden sand dunes rise taller than a 30-story building!"
+      }
     },
     {
       "topic": "population",
-      "text": "About 37 million people live in Morocco, and the biggest city is Casablanca, a busy port on the Atlantic Ocean."
+      "text": "About 37 million people live in Morocco, and the biggest city is Casablanca, a busy port on the Atlantic Ocean.",
+      "levels": {
+        "starter": "Lots of people live in Morocco. Casablanca is the biggest city!",
+        "early": "About 37 million people live in Morocco. The biggest city is Casablanca, a busy port!",
+        "growing": "About 37 million people live in Morocco. Its biggest city is Casablanca, a busy port on the Atlantic Ocean."
+      }
     },
     {
       "topic": "landmarks",
-      "text": "Marrakesh has a huge open square called Jemaa el Fna, where storytellers, musicians, and juice sellers gather every evening."
+      "text": "Marrakesh has a huge open square called Jemaa el Fna, where storytellers, musicians, and juice sellers gather every evening.",
+      "levels": {
+        "starter": "Marrakesh has a big square. Storytellers come every evening!",
+        "early": "Marrakesh has a huge square called Jemaa el Fna. Every evening, storytellers and musicians gather there!",
+        "growing": "Marrakesh has a huge open square called Jemaa el Fna. Every evening, storytellers, musicians, and juice sellers gather there!"
+      }
     },
     {
       "topic": "landmarks",
-      "text": "The Hassan the Second Mosque in Casablanca has a tower about 690 feet tall, one of the tallest in the world, and part of the mosque is built over the ocean."
+      "text": "The Hassan the Second Mosque in Casablanca has a tower about 690 feet tall, one of the tallest in the world, and part of the mosque is built over the ocean.",
+      "levels": {
+        "starter": "This mosque has a very tall tower! Part of it sits over the ocean.",
+        "early": "This Casablanca mosque's tower is about 690 feet tall! Part of the mosque is built over the ocean.",
+        "growing": "The Hassan the Second Mosque in Casablanca has a tower about 690 feet tall. It is one of the tallest in the world! Part of the mosque sits over the ocean."
+      }
     },
     {
       "topic": "language",
-      "text": "Morocco's official languages are Arabic and Berber, also called Amazigh, and many people also speak French."
+      "text": "Morocco's official languages are Arabic and Berber, also called Amazigh, and many people also speak French.",
+      "levels": {
+        "starter": "People in Morocco speak Arabic. Many speak French too!",
+        "early": "Morocco's official languages are Arabic and Berber. Many people also speak French!",
+        "growing": "Morocco has two official languages, Arabic and Berber. Berber is also called Amazigh. Many people speak French as well!"
+      }
     },
     {
       "topic": "food",
-      "text": "Couscous is a favorite Moroccan meal, made of tiny steamed grains piled high with vegetables and meat, and often eaten together on Fridays."
+      "text": "Couscous is a favorite Moroccan meal, made of tiny steamed grains piled high with vegetables and meat, and often eaten together on Fridays.",
+      "levels": {
+        "starter": "Couscous is tiny grains! People often share it on Fridays.",
+        "early": "Couscous is a favorite Moroccan meal. It is tiny grains with vegetables and meat on top!",
+        "growing": "Couscous is a favorite Moroccan meal of tiny steamed grains. It is piled high with vegetables and meat. People often eat it together on Fridays!"
+      }
     },
     {
       "topic": "food",
-      "text": "Moroccans cook stews called tagines in clay pots with cone-shaped lids, and the pot and the meal share the same name."
+      "text": "Moroccans cook stews called tagines in clay pots with cone-shaped lids, and the pot and the meal share the same name.",
+      "levels": {
+        "starter": "A tagine is a clay pot. The stew has the same name!",
+        "early": "Moroccans cook stews in clay pots with pointy lids. The pot and the stew are both called tagines!",
+        "growing": "Moroccans cook stews called tagines in clay pots with cone-shaped lids. The pot and the meal even share the same name!"
+      }
     },
     {
       "topic": "culture",
-      "text": "Moroccan mint tea is poured from high above the glass to make it bubbly, and serving it to guests is a sign of friendship."
+      "text": "Moroccan mint tea is poured from high above the glass to make it bubbly, and serving it to guests is a sign of friendship.",
+      "levels": {
+        "starter": "Mint tea is poured from up high. It gets bubbly!",
+        "early": "Moroccans pour mint tea from high up. It makes the tea bubbly! Serving it to guests shows friendship.",
+        "growing": "Moroccans pour mint tea from high above the glass, which makes it bubbly. Offering this tea to guests is a sign of friendship!"
+      }
     },
     {
       "topic": "religion",
-      "text": "Most people in Morocco are Muslim, and five times a day the call to prayer rings out from the towers of the mosques."
+      "text": "Most people in Morocco are Muslim, and five times a day the call to prayer rings out from the towers of the mosques.",
+      "levels": {
+        "starter": "Most people in Morocco are Muslim. Mosque towers call people to pray!",
+        "early": "Most people in Morocco are Muslim. Five times a day, a call to prayer rings out!",
+        "growing": "Most people in Morocco are Muslim. Five times a day, the call to prayer rings out from mosque towers."
+      }
     },
     {
       "topic": "culture",
-      "text": "Morocco's old walled city neighborhoods are called medinas, with narrow twisting alleys, busy markets, and doors painted bright colors."
+      "text": "Morocco's old walled city neighborhoods are called medinas, with narrow twisting alleys, busy markets, and doors painted bright colors.",
+      "levels": {
+        "starter": "Old parts of towns are called medinas. They have bright doors!",
+        "early": "Morocco's old walled neighborhoods are called medinas. They have twisty alleys, busy markets, and bright doors!",
+        "growing": "Morocco's old walled city neighborhoods are called medinas. They have narrow, twisting alleys and busy markets. Many doors are painted in bright colors!"
+      }
     },
     {
       "topic": "landmarks",
-      "text": "The town of Chefchaouen is painted almost entirely in shades of blue, from its walls to its stairways, so it glows like the sky."
+      "text": "The town of Chefchaouen is painted almost entirely in shades of blue, from its walls to its stairways, so it glows like the sky.",
+      "levels": {
+        "starter": "Chefchaouen is a blue town! It looks like the sky.",
+        "early": "The town of Chefchaouen is painted almost all blue. Even the stairs are blue!",
+        "growing": "The town of Chefchaouen is painted almost entirely in shades of blue. From its walls to its stairways, it glows like the sky!"
+      }
     },
     {
       "topic": "history",
-      "text": "The city of Fez has one of the oldest universities in the world, started more than 1,100 years ago."
+      "text": "The city of Fez has one of the oldest universities in the world, started more than 1,100 years ago.",
+      "levels": {
+        "starter": "Fez has a very old university! It started long, long ago.",
+        "early": "Fez has one of the oldest universities in the world! It started over 1,100 years ago.",
+        "growing": "The city of Fez has one of the oldest universities in the world. It was started more than 1,100 years ago!"
+      }
     },
     {
       "topic": "history",
-      "text": "Long ago, Morocco was home to the ancient Roman city of Volubilis, and you can still see its stone columns and mosaic floors."
+      "text": "Long ago, Morocco was home to the ancient Roman city of Volubilis, and you can still see its stone columns and mosaic floors.",
+      "levels": {
+        "starter": "Long ago, Romans built a city here. You can still see it!",
+        "early": "Long ago, the Roman city of Volubilis was in Morocco. You can still see its stone columns!",
+        "growing": "Long ago, Morocco was home to the ancient Roman city of Volubilis. You can still see its stone columns and mosaic floors!"
+      }
     },
     {
       "topic": "animals",
-      "text": "Barbary macaques, the only wild monkeys in North Africa, live in the cedar forests of Morocco's Atlas Mountains."
+      "text": "Barbary macaques, the only wild monkeys in North Africa, live in the cedar forests of Morocco's Atlas Mountains.",
+      "levels": {
+        "starter": "Wild monkeys live in Morocco's mountains! They live in forests there.",
+        "early": "Barbary macaques are the only wild monkeys in North Africa. They live in Morocco's mountain forests!",
+        "growing": "Barbary macaques are the only wild monkeys in North Africa. They live in the cedar forests of Morocco's Atlas Mountains!"
+      }
     },
     {
       "topic": "animals",
-      "text": "Dromedary camels with one hump carry travelers across the Moroccan desert, and they can go for days without a drink of water."
+      "text": "Dromedary camels with one hump carry travelers across the Moroccan desert, and they can go for days without a drink of water.",
+      "levels": {
+        "starter": "Camels carry people in the desert. They can go days without water!",
+        "early": "Camels with one hump carry travelers across the desert. They can go days without a drink!",
+        "growing": "Dromedary camels, which have one hump, carry travelers across the Moroccan desert. They can go for days without drinking any water!"
+      }
     },
     {
       "topic": "animals",
-      "text": "In Morocco, goats sometimes climb right up into argan trees to munch on the fruit, standing on the branches like acrobats."
+      "text": "In Morocco, goats sometimes climb right up into argan trees to munch on the fruit, standing on the branches like acrobats.",
+      "levels": {
+        "starter": "In Morocco, goats sometimes climb trees! They eat the fruit.",
+        "early": "In Morocco, goats sometimes climb up argan trees. They stand on branches like acrobats!",
+        "growing": "In Morocco, goats sometimes climb right up into argan trees to munch on the fruit. They stand on the branches like acrobats!"
+      }
     },
     {
       "topic": "science",
-      "text": "Argan oil comes from the nuts of a tree that grows almost only in Morocco, and it is used in cooking and to make skin and hair soft."
+      "text": "Argan oil comes from the nuts of a tree that grows almost only in Morocco, and it is used in cooking and to make skin and hair soft.",
+      "levels": {
+        "starter": "Argan oil comes from a tree's nuts. It makes hair soft!",
+        "early": "Argan oil comes from tree nuts. The tree grows almost only in Morocco! People cook with it.",
+        "growing": "Argan oil comes from the nuts of a tree that grows almost only in Morocco. People cook with it and use it to make skin and hair soft."
+      }
     },
     {
       "topic": "sports",
-      "text": "Soccer is the most loved sport in Morocco, and kids play on beaches, in alleys, and in dusty fields all over the country."
+      "text": "Soccer is the most loved sport in Morocco, and kids play on beaches, in alleys, and in dusty fields all over the country.",
+      "levels": {
+        "starter": "Soccer is the top sport in Morocco! Kids play it on beaches.",
+        "early": "Soccer is the most loved sport in Morocco. Kids play on beaches, in alleys, and in fields!",
+        "growing": "Soccer is the most loved sport in Morocco. Kids play it on beaches, in alleys, and in dusty fields all over the country!"
+      }
     },
     {
       "topic": "music",
-      "text": "Gnawa music from Morocco uses a three-stringed bass instrument and big iron castanets, and the songs can last all night long."
+      "text": "Gnawa music from Morocco uses a three-stringed bass instrument and big iron castanets, and the songs can last all night long.",
+      "levels": {
+        "starter": "Gnawa songs can last all night!",
+        "early": "Gnawa music uses a three-stringed bass and big iron castanets. The songs can last all night!",
+        "growing": "Gnawa music from Morocco is played on a three-stringed bass instrument and big iron castanets. The songs can go on all night long!"
+      }
     },
     {
       "topic": "holidays",
-      "text": "During the holy month of Ramadan, Moroccan families break their daytime fast each evening with dates, milk, and a soup called harira."
+      "text": "During the holy month of Ramadan, Moroccan families break their daytime fast each evening with dates, milk, and a soup called harira.",
+      "levels": {
+        "starter": "During Ramadan, families eat in the evening. They have dates and soup!",
+        "early": "During Ramadan, families do not eat in the daytime. Each evening, they eat dates, milk, and harira soup!",
+        "growing": "During the holy month of Ramadan, Moroccan families fast during the day. Each evening, they break the fast with dates, milk, and a soup called harira."
+      }
     },
     {
       "topic": "people",
-      "text": "Ibn Battuta, one of the greatest travelers in history, was born in Morocco and journeyed about 75,000 miles across Africa and Asia in the 1300s."
+      "text": "Ibn Battuta, one of the greatest travelers in history, was born in Morocco and journeyed about 75,000 miles across Africa and Asia in the 1300s.",
+      "levels": {
+        "starter": "Ibn Battuta was born in Morocco. He traveled very far!",
+        "early": "Ibn Battuta was born in Morocco. He traveled about 75,000 miles across Africa and Asia!",
+        "growing": "Ibn Battuta, one of the greatest travelers in history, was born in Morocco. In the 1300s, he journeyed about 75,000 miles across Africa and Asia!"
+      }
     },
     {
       "topic": "government",
-      "text": "Morocco is a kingdom, and its capital city is Rabat, on the Atlantic coast."
+      "text": "Morocco is a kingdom, and its capital city is Rabat, on the Atlantic coast.",
+      "levels": {
+        "starter": "Morocco has a king. The capital is Rabat!",
+        "early": "Morocco is a kingdom. Its capital city is Rabat, by the Atlantic Ocean.",
+        "growing": "Morocco is a kingdom. Its capital city, Rabat, sits right on the Atlantic coast."
+      }
     },
     {
       "topic": "fun",
-      "text": "Craftspeople in Fez make leather in open-air tanneries, dipping hides into dozens of round stone vats filled with colored dyes."
+      "text": "Craftspeople in Fez make leather in open-air tanneries, dipping hides into dozens of round stone vats filled with colored dyes.",
+      "levels": {
+        "starter": "In Fez, people make leather. They dip it in colored dyes!",
+        "early": "Workers in Fez make leather outdoors. They dip animal skins into stone tubs of colored dye!",
+        "growing": "Craftspeople in Fez make leather in open-air tanneries. They dip animal hides into dozens of round stone vats filled with colored dyes!"
+      }
     }
   ]
 }

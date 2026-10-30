@@ -4,30 +4,230 @@
   "level": "continent",
   "parentId": null,
   "facts": [
-    { "topic": "geography", "text": "Asia is the biggest continent on Earth. It covers about one third of all the land in the world, and it stretches from the frozen Arctic all the way down to the warm equator." },
-    { "topic": "geography", "text": "The ten tallest mountains in the world are all in Asia. Most of them are in the Himalaya mountains, a range so high it is sometimes called the roof of the world." },
-    { "topic": "geography", "text": "The Dead Sea, between Israel and Jordan, is the lowest spot on dry land anywhere on Earth. Its water is so salty that people float on top of it like corks!" },
-    { "topic": "landmarks", "text": "Mount Everest, on the border of Nepal and China, is the tallest mountain on Earth, about 29,000 feet (8,800 meters) high. That is more than five miles up in the sky." },
-    { "topic": "landmarks", "text": "The Great Wall of China was built over many hundreds of years to protect the country. If you add up all of its pieces, it stretches for more than 13,000 miles." },
-    { "topic": "landmarks", "text": "The Taj Mahal in India is a building made of gleaming white marble. An emperor built it about 400 years ago in memory of his wife, and it seems to change color as the sun moves." },
-    { "topic": "animals", "text": "Giant pandas live only in the bamboo forests of China. A panda spends about 12 hours a day eating and can munch through more than 25 pounds of bamboo." },
-    { "topic": "animals", "text": "Tigers are the biggest cats in the world, and in the wild they live only in Asia. No two tigers have exactly the same stripes, just like no two people have the same fingerprints." },
-    { "topic": "animals", "text": "Orangutans live only on two islands in Southeast Asia, Borneo and Sumatra. Their name comes from Malay words that mean person of the forest." },
-    { "topic": "animals", "text": "The Komodo dragon is the biggest lizard in the world, and it lives on a few islands in Indonesia. It can grow to be 10 feet long, longer than a couch." },
-    { "topic": "population", "text": "More than 4 billion people live in Asia. Out of every ten people on Earth, about six of them live on this one continent." },
-    { "topic": "population", "text": "China and India each have more than a billion people. They are the only two countries in the world with that many." },
-    { "topic": "language", "text": "People in Asia speak more than 2,000 different languages. Mandarin Chinese is the first language of more people than any other language in the world." },
-    { "topic": "language", "text": "Chinese writing does not use an alphabet. Instead, each word is written with its own special character, and children learn thousands of them to read a book." },
-    { "topic": "culture", "text": "In many Asian homes, people take off their shoes at the door before stepping inside. It keeps the floors clean, and it is a way of showing respect." },
-    { "topic": "culture", "text": "Billions of people in Asia eat with chopsticks instead of forks. Children in China, Japan, Korea and Vietnam learn to use two thin sticks to pick up even a single grain of rice." },
-    { "topic": "food", "text": "Rice is the most important food for billions of people in Asia. It grows in flooded fields called paddies, which shine like mirrors when the sun hits them." },
-    { "topic": "food", "text": "Tea was first grown in China thousands of years ago. Now it is the most popular drink in the world after water, and many Asian countries have special tea traditions." },
-    { "topic": "religion", "text": "Many of the world's major religions began in Asia, including Hinduism, Buddhism, Judaism, Christianity and Islam. Asia is a continent of many faiths." },
-    { "topic": "religion", "text": "Buddhism began in Asia about 2,500 years ago. Many countries have beautiful temples with giant statues of the Buddha, and monks often wear bright orange robes." },
-    { "topic": "history", "text": "Paper, printing, the compass and fireworks were all invented in China a very long time ago. Those inventions changed the whole world." },
-    { "topic": "history", "text": "Long ago, traders traveled on camels along a path called the Silk Road, carrying silk, spices and ideas thousands of miles between China and Europe." },
-    { "topic": "holidays", "text": "Lunar New Year is one of the biggest holidays in Asia. Families hang red decorations, watch dragon dances and give children red envelopes with lucky money inside." },
-    { "topic": "sports", "text": "Cricket is a hugely popular sport in India, Pakistan, Bangladesh and Sri Lanka. Many of the world's favorite martial arts, like karate, judo and taekwondo, also come from Asia." },
-    { "topic": "fun", "text": "Indonesia is a country made of more than 17,000 islands. If you visited one island every day, it would take you more than 45 years to see them all!" }
+    {
+      "topic": "geography",
+      "text": "Asia is the biggest continent on Earth. It covers about one third of all the land in the world, and it stretches from the frozen Arctic all the way down to the warm equator.",
+      "levels": {
+        "starter": "Asia is the biggest continent! It goes from ice to warm lands.",
+        "early": "Asia is the biggest continent on Earth. It has about one third of all the land!",
+        "growing": "Asia is the biggest continent on Earth, with about one third of all the land. It stretches from the frozen Arctic to the warm equator."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The ten tallest mountains in the world are all in Asia. Most of them are in the Himalaya mountains, a range so high it is sometimes called the roof of the world.",
+      "levels": {
+        "starter": "The ten tallest peaks are in Asia! They are so high.",
+        "early": "The world's ten tallest mountains are all in Asia! Most are in the Himalaya.",
+        "growing": "All ten of the tallest mountains in the world are in Asia. Most are in the Himalaya, sometimes called the roof of the world."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Dead Sea, between Israel and Jordan, is the lowest spot on dry land anywhere on Earth. Its water is so salty that people float on top of it like corks!",
+      "levels": {
+        "starter": "The Dead Sea is so salty. People float on it!",
+        "early": "The Dead Sea is the lowest spot on dry land. Its water is so salty that people float!",
+        "growing": "The Dead Sea sits between Israel and Jordan. It is the lowest spot on dry land on Earth. Its water is so salty that people float like corks!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Mount Everest, on the border of Nepal and China, is the tallest mountain on Earth, about 29,000 feet (8,800 meters) high. That is more than five miles up in the sky.",
+      "levels": {
+        "starter": "Mount Everest is the tallest mountain. It is very, very high!",
+        "early": "Mount Everest is the tallest mountain on Earth. It is more than five miles high!",
+        "growing": "Mount Everest sits on the border of Nepal and China. It is the tallest mountain on Earth, about 29,000 feet high. That is more than five miles up!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Great Wall of China was built over many hundreds of years to protect the country. If you add up all of its pieces, it stretches for more than 13,000 miles.",
+      "levels": {
+        "starter": "China has the Great Wall. It is very long!",
+        "early": "The Great Wall of China is very long. All its pieces add up to more than 13,000 miles!",
+        "growing": "People built the Great Wall of China over many hundreds of years. It was made to protect the country. Added up, its pieces stretch more than 13,000 miles!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Taj Mahal in India is a building made of gleaming white marble. An emperor built it about 400 years ago in memory of his wife, and it seems to change color as the sun moves.",
+      "levels": {
+        "starter": "The Taj Mahal is white. It seems to change color!",
+        "early": "The Taj Mahal in India is made of white marble. It seems to change color as the sun moves!",
+        "growing": "The Taj Mahal in India is made of white marble. An emperor built it about 400 years ago in memory of his wife. It seems to change color as the sun moves."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Giant pandas live only in the bamboo forests of China. A panda spends about 12 hours a day eating and can munch through more than 25 pounds of bamboo.",
+      "levels": {
+        "starter": "Giant pandas live only in China. They eat lots of bamboo!",
+        "early": "Giant pandas live only in China. They eat for about 12 hours a day!",
+        "growing": "Giant pandas live only in the bamboo forests of China. A panda eats for about 12 hours a day. It can munch more than 25 pounds of bamboo!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Tigers are the biggest cats in the world, and in the wild they live only in Asia. No two tigers have exactly the same stripes, just like no two people have the same fingerprints.",
+      "levels": {
+        "starter": "Tigers are the biggest cats. No two have the same stripes!",
+        "early": "Tigers are the biggest cats in the world. No two tigers have the same stripes!",
+        "growing": "Tigers are the biggest cats in the world, and wild tigers live only in Asia. No two tigers have the same stripes, just like people's fingerprints!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Orangutans live only on two islands in Southeast Asia, Borneo and Sumatra. Their name comes from Malay words that mean person of the forest.",
+      "levels": {
+        "starter": "Orangutans live on just two islands. Their name means person of the forest!",
+        "early": "Orangutans live only on Borneo and Sumatra. Their name means person of the forest!",
+        "growing": "Orangutans live only on two islands in Southeast Asia, Borneo and Sumatra. Their name comes from Malay words meaning person of the forest."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Komodo dragon is the biggest lizard in the world, and it lives on a few islands in Indonesia. It can grow to be 10 feet long, longer than a couch.",
+      "levels": {
+        "starter": "The Komodo dragon is the biggest lizard. It can be longer than a couch!",
+        "early": "The Komodo dragon is the biggest lizard in the world. It can grow 10 feet long!",
+        "growing": "The Komodo dragon is the biggest lizard in the world. It lives on a few islands in Indonesia. It can grow 10 feet long, longer than a couch!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 4 billion people live in Asia. Out of every ten people on Earth, about six of them live on this one continent.",
+      "levels": {
+        "starter": "So many people live in Asia! Most people on Earth live there.",
+        "early": "More than 4 billion people live in Asia. About six out of ten people on Earth live there!",
+        "growing": "More than 4 billion people live in Asia. Out of every ten people on Earth, about six live on this one continent!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "China and India each have more than a billion people. They are the only two countries in the world with that many.",
+      "levels": {
+        "starter": "China and India have so many people! No other country has that many.",
+        "early": "China and India each have more than a billion people. No other country has that many!",
+        "growing": "More than a billion people live in China. More than a billion live in India too. No other countries in the world have that many."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Asia speak more than 2,000 different languages. Mandarin Chinese is the first language of more people than any other language in the world.",
+      "levels": {
+        "starter": "People in Asia speak lots of languages! Many people speak Mandarin.",
+        "early": "People in Asia speak more than 2,000 languages! More people grow up speaking Mandarin than any other language.",
+        "growing": "People in Asia speak more than 2,000 different languages. More people in the world learn Mandarin Chinese as their first language than any other."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Chinese writing does not use an alphabet. Instead, each word is written with its own special character, and children learn thousands of them to read a book.",
+      "levels": {
+        "starter": "Chinese writing has no ABCs! Each word has its own sign.",
+        "early": "Chinese writing does not use an alphabet. Each word has its own character. Kids learn thousands of them!",
+        "growing": "Chinese writing does not use an alphabet. Instead, each word has its own special character. Children learn thousands of them to read a book!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In many Asian homes, people take off their shoes at the door before stepping inside. It keeps the floors clean, and it is a way of showing respect.",
+      "levels": {
+        "starter": "In Asia, many people take off shoes. It keeps the floor clean!",
+        "early": "In many Asian homes, shoes come off at the door. It keeps floors clean and shows respect.",
+        "growing": "In many Asian homes, people take off their shoes before stepping inside. It keeps the floors clean, and it is a way to show respect."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Billions of people in Asia eat with chopsticks instead of forks. Children in China, Japan, Korea and Vietnam learn to use two thin sticks to pick up even a single grain of rice.",
+      "levels": {
+        "starter": "Many people in Asia use chopsticks. Kids can lift one grain of rice!",
+        "early": "Billions of people in Asia eat with chopsticks. Kids learn to pick up a single grain of rice!",
+        "growing": "Billions of people in Asia eat with chopsticks instead of forks. Kids in China, Japan, Korea and Vietnam learn to lift even one grain of rice!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Rice is the most important food for billions of people in Asia. It grows in flooded fields called paddies, which shine like mirrors when the sun hits them.",
+      "levels": {
+        "starter": "Rice grows in fields full of water. They shine like mirrors!",
+        "early": "Rice is the main food for billions in Asia. It grows in flooded fields that shine like mirrors!",
+        "growing": "Rice is the most important food for billions of people in Asia. It grows in flooded fields called paddies. They shine like mirrors when the sun hits them!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Tea was first grown in China thousands of years ago. Now it is the most popular drink in the world after water, and many Asian countries have special tea traditions.",
+      "levels": {
+        "starter": "People first grew tea in China. Only water is more popular!",
+        "early": "Tea was first grown in China long ago. It is the most popular drink after water!",
+        "growing": "Tea was first grown in China thousands of years ago. Now it is the world's most popular drink after water. Many Asian countries have special tea traditions."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many of the world's major religions began in Asia, including Hinduism, Buddhism, Judaism, Christianity and Islam. Asia is a continent of many faiths.",
+      "levels": {
+        "starter": "Many big faiths began in Asia. It is a land of many faiths.",
+        "early": "Many of the world's big religions began in Asia. Asia is a continent of many faiths.",
+        "growing": "Many of the world's major religions began in Asia. They include Hinduism, Buddhism, Judaism, Christianity and Islam. Asia is a continent of many faiths."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Buddhism began in Asia about 2,500 years ago. Many countries have beautiful temples with giant statues of the Buddha, and monks often wear bright orange robes.",
+      "levels": {
+        "starter": "Buddhism began in Asia long ago. Monks often wear orange robes!",
+        "early": "Buddhism began in Asia about 2,500 years ago. Many temples have giant Buddha statues!",
+        "growing": "Buddhism began in Asia about 2,500 years ago. Many countries have beautiful temples with giant statues of the Buddha. Monks often wear bright orange robes."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Paper, printing, the compass and fireworks were all invented in China a very long time ago. Those inventions changed the whole world.",
+      "levels": {
+        "starter": "China made the first paper and fireworks! They changed the world.",
+        "early": "Paper, printing, the compass and fireworks were invented in China. They changed the whole world!",
+        "growing": "Long ago, people in China invented paper, printing, the compass and fireworks. Those inventions changed the whole world!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, traders traveled on camels along a path called the Silk Road, carrying silk, spices and ideas thousands of miles between China and Europe.",
+      "levels": {
+        "starter": "On the Silk Road, traders rode camels. They took silk far away!",
+        "early": "Long ago, traders rode camels along the Silk Road. They carried silk and spices between China and Europe!",
+        "growing": "Long ago, traders traveled on camels along a path called the Silk Road. They carried silk, spices and ideas thousands of miles between China and Europe."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Lunar New Year is one of the biggest holidays in Asia. Families hang red decorations, watch dragon dances and give children red envelopes with lucky money inside.",
+      "levels": {
+        "starter": "Lunar New Year is a big holiday! Kids get red envelopes with money.",
+        "early": "Lunar New Year is one of Asia's biggest holidays. Kids get red envelopes with lucky money!",
+        "growing": "Lunar New Year is one of the biggest holidays in Asia. Families hang red decorations and watch dragon dances. Kids get red envelopes with lucky money inside!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Cricket is a hugely popular sport in India, Pakistan, Bangladesh and Sri Lanka. Many of the world's favorite martial arts, like karate, judo and taekwondo, also come from Asia.",
+      "levels": {
+        "starter": "Cricket is big in India! Karate comes from Asia too.",
+        "early": "Cricket is very popular in India and Pakistan. Karate and judo come from Asia too!",
+        "growing": "Cricket is hugely popular in India, Pakistan, Bangladesh and Sri Lanka. Many favorite martial arts also come from Asia, like karate, judo and taekwondo!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Indonesia is a country made of more than 17,000 islands. If you visited one island every day, it would take you more than 45 years to see them all!",
+      "levels": {
+        "starter": "Indonesia has so many islands! It would take years to see them.",
+        "early": "Indonesia has more than 17,000 islands! Seeing one a day would take over 45 years.",
+        "growing": "Indonesia is made of more than 17,000 islands. Visiting one island a day would take you more than 45 years!"
+      }
+    }
   ]
 }

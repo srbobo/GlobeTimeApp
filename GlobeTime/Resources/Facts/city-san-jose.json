@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-cri",
   "facts": [
-    { "topic": "geography", "text": "San Jose is the capital of Costa Rica, and it sits in a wide green valley about 3,800 feet above the sea, with mountains and volcanoes all around it." },
-    { "topic": "geography", "text": "The weather in San Jose feels like a mild spring day almost all year, so people there do not need heavy winter coats or air conditioners." },
-    { "topic": "geography", "text": "From the hills around San Jose you can see volcanoes like Poas and Irazu, and on a very clear day people say the view from the top of Irazu reaches both oceans." },
-    { "topic": "landmarks", "text": "The National Theater in San Jose is a fancy building with marble stairs, gold decorations and painted ceilings, and coffee farmers helped pay to build it long ago." },
-    { "topic": "landmarks", "text": "Underneath a busy plaza in San Jose is the Gold Museum, where you can see hundreds of tiny golden frogs, birds and other animals made by ancient peoples." },
-    { "topic": "landmarks", "text": "San Jose's Jade Museum holds the biggest collection of ancient jade carvings in the Americas, with green pendants shaped like birds and people." },
-    { "topic": "culture", "text": "The Central Market in San Jose has been open since 1880, and its narrow aisles are packed with flowers, fruit, spices, leather goods and tiny lunch counters." },
-    { "topic": "culture", "text": "People in San Jose call themselves Ticos, a friendly nickname that comes from their habit of adding a little tico sound to the end of words to make them cute." },
-    { "topic": "food", "text": "A favorite breakfast in San Jose is gallo pinto, which means spotted rooster, but it is really rice and black beans cooked together with onions and peppers." },
-    { "topic": "food", "text": "For lunch, many people in San Jose eat a casado, a plate with rice, beans, salad, fried plantains and meat, all served together like a little feast." },
-    { "topic": "food", "text": "Coffee grows on the hillsides all around San Jose, and Costa Ricans call the coffee bean their golden grain because it made the city rich." },
-    { "topic": "population", "text": "About 350,000 people live inside San Jose itself, but more than 2 million live in the valley around it, which is almost half of everyone in Costa Rica." },
-    { "topic": "language", "text": "People in San Jose speak Spanish, and their favorite saying is pura vida, which means pure life and can mean hello, goodbye, thank you or everything is great." },
-    { "topic": "religion", "text": "Most people in San Jose are Catholic, and the Metropolitan Cathedral stands in the heart of the city next to a shady park." },
-    { "topic": "history", "text": "Costa Rica decided to have no army at all, and the old army fort in San Jose was turned into the National Museum, where kids learn about history instead." },
-    { "topic": "history", "text": "In 1884, San Jose became one of the very first cities in the whole world to light up its streets with electric lights." },
-    { "topic": "science", "text": "Hundreds of mysterious stone balls, some as big as a car, were carved by ancient people in Costa Rica, and you can see some of them at the National Museum in San Jose." },
-    { "topic": "animals", "text": "Hummingbirds and bright green parakeets zip through the parks of San Jose, and a brown bird called the yiguirro sings its heart out just before the rainy season begins." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in San Jose, and the National Stadium stands in La Sabana, a huge park that used to be the city's airport." },
-    { "topic": "music", "text": "The National Symphony Orchestra of Costa Rica plays concerts in San Jose's National Theater, and the wooden marimba is a favorite traditional instrument." },
-    { "topic": "holidays", "text": "Every December, San Jose holds the Festival of Light, a nighttime parade with floats covered in thousands of twinkling lights and marching bands." },
-    { "topic": "holidays", "text": "The day after Christmas, thousands of riders on horseback parade through San Jose in an event called the Tope, with horses prancing to music." },
-    { "topic": "fun", "text": "San Jose's Children's Museum is inside an old prison that looks like a yellow castle, and now it is full of games, experiments and things to climb on." },
-    { "topic": "government", "text": "San Jose is where Costa Rica's government meets, and the president works in a building in a neighborhood called Zapote." },
-    { "topic": "people", "text": "Street artists and musicians perform along Avenida Central, a long walking street in San Jose where no cars are allowed and shoppers stroll all day." }
+    {
+      "topic": "geography",
+      "text": "San Jose is the capital of Costa Rica, and it sits in a wide green valley about 3,800 feet above the sea, with mountains and volcanoes all around it.",
+      "levels": {
+        "starter": "San Jose is Costa Rica's capital. Volcanoes are all around it!",
+        "early": "San Jose is the capital of Costa Rica. It sits in a green valley. Mountains and volcanoes are all around!",
+        "growing": "San Jose is the capital of Costa Rica. It sits in a wide green valley about 3,800 feet above the sea. Mountains and volcanoes are all around it."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The weather in San Jose feels like a mild spring day almost all year, so people there do not need heavy winter coats or air conditioners.",
+      "levels": {
+        "starter": "San Jose is mild like spring. People do not need big coats!",
+        "early": "In San Jose, it feels like spring almost all year! People do not need heavy coats or air conditioners.",
+        "growing": "The weather in San Jose feels like a mild spring day almost all year. People there do not need heavy winter coats or air conditioners."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "From the hills around San Jose you can see volcanoes like Poas and Irazu, and on a very clear day people say the view from the top of Irazu reaches both oceans.",
+      "levels": {
+        "starter": "You can see volcanoes from San Jose! One is called Irazu.",
+        "early": "From the hills around San Jose, you can see volcanoes. People say you can see both oceans from Irazu!",
+        "growing": "From the hills around San Jose, you can see volcanoes like Poas and Irazu. On a very clear day, people say you can see both oceans from Irazu's top!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The National Theater in San Jose is a fancy building with marble stairs, gold decorations and painted ceilings, and coffee farmers helped pay to build it long ago.",
+      "levels": {
+        "starter": "San Jose has a fancy theater. Coffee farmers helped pay for it!",
+        "early": "The National Theater in San Jose is very fancy. It has marble stairs and gold! Coffee farmers helped pay for it.",
+        "growing": "The National Theater in San Jose is a fancy building. It has marble stairs, gold decorations, and painted ceilings. Long ago, coffee farmers helped pay to build it."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Underneath a busy plaza in San Jose is the Gold Museum, where you can see hundreds of tiny golden frogs, birds and other animals made by ancient peoples.",
+      "levels": {
+        "starter": "San Jose has a Gold Museum. It has tiny gold frogs!",
+        "early": "The Gold Museum is under a plaza in San Jose. It has hundreds of tiny golden frogs and birds!",
+        "growing": "Underneath a busy plaza in San Jose is the Gold Museum. There you can see hundreds of tiny golden frogs, birds, and other animals. Ancient peoples made them!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "San Jose's Jade Museum holds the biggest collection of ancient jade carvings in the Americas, with green pendants shaped like birds and people.",
+      "levels": {
+        "starter": "San Jose has a Jade Museum. It has green carved birds!",
+        "early": "San Jose has a Jade Museum. No museum in the Americas has more old jade carvings!",
+        "growing": "San Jose's Jade Museum holds the biggest collection of ancient jade carvings in the Americas. Some are green pendants shaped like birds and people."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Central Market in San Jose has been open since 1880, and its narrow aisles are packed with flowers, fruit, spices, leather goods and tiny lunch counters.",
+      "levels": {
+        "starter": "San Jose has a very old market. It is packed with flowers and fruit!",
+        "early": "The Central Market in San Jose opened in 1880. Its narrow aisles are packed with flowers, fruit, and spices!",
+        "growing": "San Jose's Central Market has been open since 1880. Flowers, fruit, spices, leather goods, and tiny lunch counters pack its narrow aisles!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "People in San Jose call themselves Ticos, a friendly nickname that comes from their habit of adding a little tico sound to the end of words to make them cute.",
+      "levels": {
+        "starter": "People in San Jose call themselves Ticos! It is a cute name.",
+        "early": "People in San Jose call themselves Ticos. They add a little tico sound to make words cute!",
+        "growing": "People in San Jose call themselves Ticos, a friendly nickname. It comes from their habit of adding a tico sound to the end of words. That makes the words cute!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite breakfast in San Jose is gallo pinto, which means spotted rooster, but it is really rice and black beans cooked together with onions and peppers.",
+      "levels": {
+        "starter": "Gallo pinto means spotted rooster! But it is rice and beans.",
+        "early": "A favorite breakfast in San Jose is gallo pinto. Its name means spotted rooster! It is really rice and black beans.",
+        "growing": "A favorite breakfast in San Jose is gallo pinto, which means spotted rooster. But it is really rice and black beans cooked together with onions and peppers!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "For lunch, many people in San Jose eat a casado, a plate with rice, beans, salad, fried plantains and meat, all served together like a little feast.",
+      "levels": {
+        "starter": "Many people in San Jose eat casados. Each one is like a little feast!",
+        "early": "For lunch, many people in San Jose eat a casado. It has rice, beans, salad, plantains, and meat!",
+        "growing": "For lunch, many people in San Jose eat a casado. This plate has rice, beans, salad, fried plantains, and meat. It is all served together like a little feast!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Coffee grows on the hillsides all around San Jose, and Costa Ricans call the coffee bean their golden grain because it made the city rich.",
+      "levels": {
+        "starter": "Coffee grows on hills by San Jose. People call it golden grain!",
+        "early": "Coffee grows on the hills around San Jose. Costa Ricans call the coffee bean their golden grain! It made the city rich.",
+        "growing": "Coffee grows on the hillsides all around San Jose. Costa Ricans call the coffee bean their golden grain, because it made the city rich."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 350,000 people live inside San Jose itself, but more than 2 million live in the valley around it, which is almost half of everyone in Costa Rica.",
+      "levels": {
+        "starter": "Lots of people live around San Jose. They are almost half of Costa Rica!",
+        "early": "Over 2 million people live in San Jose's valley. That is almost half of everyone in Costa Rica!",
+        "growing": "About 350,000 people live inside San Jose itself. But more than 2 million live in the valley around it. That is almost half of everyone in Costa Rica!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in San Jose speak Spanish, and their favorite saying is pura vida, which means pure life and can mean hello, goodbye, thank you or everything is great.",
+      "levels": {
+        "starter": "People in San Jose say pura vida! It means pure life.",
+        "early": "People in San Jose love to say pura vida. It means pure life! It can mean hello or thank you.",
+        "growing": "People in San Jose speak Spanish, and their favorite saying is pura vida. It means pure life. It can also mean hello, goodbye, thank you, or everything is great!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in San Jose are Catholic, and the Metropolitan Cathedral stands in the heart of the city next to a shady park.",
+      "levels": {
+        "starter": "Most people in San Jose are Catholic. A big church is by a park!",
+        "early": "Most people in San Jose are Catholic. The Metropolitan Cathedral stands by a shady park!",
+        "growing": "Most people in San Jose are Catholic. The Metropolitan Cathedral stands in the heart of the city, next to a shady park."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Costa Rica decided to have no army at all, and the old army fort in San Jose was turned into the National Museum, where kids learn about history instead.",
+      "levels": {
+        "starter": "Costa Rica has no army! San Jose's old fort is a museum.",
+        "early": "Costa Rica chose to have no army at all! The old fort in San Jose became a museum. Kids learn history there.",
+        "growing": "Costa Rica decided to have no army at all. The old army fort in San Jose became the National Museum. Now kids learn about history there instead!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1884, San Jose became one of the very first cities in the whole world to light up its streets with electric lights.",
+      "levels": {
+        "starter": "San Jose lit its streets very early. It was one of the first!",
+        "early": "In 1884, San Jose lit its streets with electric lights. It was one of the first cities in the world!",
+        "growing": "In 1884, San Jose lit up its streets with electric lights. It was one of the very first cities in the whole world to do that!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Hundreds of mysterious stone balls, some as big as a car, were carved by ancient people in Costa Rica, and you can see some of them at the National Museum in San Jose.",
+      "levels": {
+        "starter": "San Jose has old stone balls! Some are as big as a car.",
+        "early": "Long ago, people in Costa Rica carved stone balls. Some are as big as a car! See some in San Jose.",
+        "growing": "Ancient people in Costa Rica carved hundreds of mysterious stone balls. Some are as big as a car! You can see some of them at the National Museum in San Jose."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Hummingbirds and bright green parakeets zip through the parks of San Jose, and a brown bird called the yiguirro sings its heart out just before the rainy season begins.",
+      "levels": {
+        "starter": "Birds zip through parks in San Jose. One sings when rains are near!",
+        "early": "Hummingbirds and parakeets zip through San Jose's parks. The yiguirro sings just before the rainy season!",
+        "growing": "Hummingbirds and bright green parakeets zip through the parks of San Jose. A brown bird called the yiguirro sings its heart out before the rainy season."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in San Jose, and the National Stadium stands in La Sabana, a huge park that used to be the city's airport.",
+      "levels": {
+        "starter": "San Jose loves soccer! The stadium's park was once an airport!",
+        "early": "Soccer is San Jose's favorite sport. The National Stadium is in La Sabana, a huge park. It used to be the airport!",
+        "growing": "Soccer is the favorite sport in San Jose. The National Stadium stands in La Sabana, a huge park. That park used to be the city's airport!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The National Symphony Orchestra of Costa Rica plays concerts in San Jose's National Theater, and the wooden marimba is a favorite traditional instrument.",
+      "levels": {
+        "starter": "Big concerts play in San Jose. People love the wooden marimba!",
+        "early": "The National Symphony Orchestra plays in San Jose's National Theater. The wooden marimba is a favorite too!",
+        "growing": "The National Symphony Orchestra of Costa Rica plays concerts in San Jose's National Theater. The wooden marimba is a favorite traditional instrument there."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every December, San Jose holds the Festival of Light, a nighttime parade with floats covered in thousands of twinkling lights and marching bands.",
+      "levels": {
+        "starter": "San Jose has a parade of lights! Floats twinkle at night.",
+        "early": "Every December, San Jose holds the Festival of Light. It is a nighttime parade with twinkling floats!",
+        "growing": "Every December, San Jose holds the Festival of Light. It is a nighttime parade with marching bands. Its floats are covered in thousands of twinkling lights!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "The day after Christmas, thousands of riders on horseback parade through San Jose in an event called the Tope, with horses prancing to music.",
+      "levels": {
+        "starter": "Lots of horses parade in San Jose! They prance to music.",
+        "early": "The day after Christmas, San Jose has the Tope. Thousands of riders parade on horseback! Horses prance to music.",
+        "growing": "The day after Christmas, thousands of riders on horseback parade through San Jose. This event is called the Tope, and the horses prance to music!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "San Jose's Children's Museum is inside an old prison that looks like a yellow castle, and now it is full of games, experiments and things to climb on.",
+      "levels": {
+        "starter": "San Jose has a kids' museum. It looks like a castle!",
+        "early": "San Jose's Children's Museum is inside an old prison. It looks like a yellow castle! It has games and things to climb.",
+        "growing": "San Jose's Children's Museum is inside an old prison that looks like a yellow castle. Now it is full of games, experiments, and things to climb on!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "San Jose is where Costa Rica's government meets, and the president works in a building in a neighborhood called Zapote.",
+      "levels": {
+        "starter": "Costa Rica's leaders meet in San Jose. The president works there too!",
+        "early": "Costa Rica's leaders meet in San Jose. The president works in Zapote, a part of the city.",
+        "growing": "San Jose is where Costa Rica's government meets. The president works in a building in a San Jose neighborhood called Zapote."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Street artists and musicians perform along Avenida Central, a long walking street in San Jose where no cars are allowed and shoppers stroll all day.",
+      "levels": {
+        "starter": "A San Jose street has no cars! Musicians play there.",
+        "early": "Avenida Central is a long walking street in San Jose. No cars are allowed! Artists and musicians perform there.",
+        "growing": "Street artists and musicians perform along Avenida Central, a long walking street in San Jose. No cars are allowed, and shoppers stroll there all day!"
+      }
+    }
   ]
 }

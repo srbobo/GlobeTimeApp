@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-slv",
   "facts": [
-    { "topic": "geography", "text": "San Salvador is the capital of El Salvador, and it sits in a valley about 2,200 feet above the sea, right at the foot of a big volcano." },
-    { "topic": "geography", "text": "The San Salvador Volcano looms over the city, and its crater, called El Boqueron, is nearly a mile wide with a tiny baby volcano cone sitting inside it." },
-    { "topic": "geography", "text": "Just east of San Salvador is Lake Ilopango, a huge blue lake that fills the hole left behind by an ancient volcano, where families go to swim and boat." },
-    { "topic": "geography", "text": "San Salvador's valley has a nickname, the Valley of the Hammocks, because the ground there wobbles and sways during earthquakes." },
-    { "topic": "landmarks", "text": "A statue of Jesus standing on top of a big blue globe rises above a busy traffic circle in San Salvador, and it is the most famous symbol of the whole city." },
-    { "topic": "landmarks", "text": "The National Theater in San Salvador is the oldest theater in Central America, with red velvet seats and a painted ceiling, and it still hosts plays and concerts." },
-    { "topic": "landmarks", "text": "The El Rosario church in San Salvador looks like a plain concrete arch from outside, but inside, rainbows of colored light pour through its stained glass." },
-    { "topic": "culture", "text": "In the heart of San Salvador, the old National Palace stands on a square with shady trees and benches, and flocks of green parakeets chatter in the trees at sunset." },
-    { "topic": "culture", "text": "The region around San Salvador was called Cuscatlan by the Nahua people long ago, a name that means land of precious things, and people still use it proudly." },
-    { "topic": "food", "text": "The favorite food in San Salvador is the pupusa, a thick corn tortilla stuffed with melted cheese, beans or pork and served with tangy pickled cabbage." },
-    { "topic": "food", "text": "People in San Salvador drink horchata made from ground morro seeds and spices, and they snack on a sweet, cheesy cake called quesadilla that is nothing like a Mexican one." },
-    { "topic": "food", "text": "Coffee bushes grow on the cool slopes of the volcano above San Salvador, and the city's cafes serve coffee from beans picked just up the mountain." },
-    { "topic": "population", "text": "About half a million people live inside San Salvador, and more than 1.5 million live in the towns packed around it, making it the busiest place in El Salvador." },
-    { "topic": "language", "text": "People in San Salvador speak Spanish, and like all Salvadorans they have the friendly nickname guanacos, which they use for themselves with a smile." },
-    { "topic": "religion", "text": "Most people in San Salvador are Catholic, and the city's name means Holy Savior, because it was named for Jesus when Spanish settlers founded it." },
-    { "topic": "history", "text": "San Salvador was first founded by Spanish settlers in 1525, making it one of the oldest capital cities in all of Central America." },
-    { "topic": "history", "text": "A short drive from San Salvador is Joya de Ceren, an ancient Maya farming village that was buried in volcanic ash about 1,400 years ago and preserved like a time capsule." },
-    { "topic": "science", "text": "San Salvador sits where giant pieces of the Earth's crust push against each other, so buildings there are designed to bend and sway instead of break when the ground shakes." },
-    { "topic": "animals", "text": "El Salvador's national bird, the torogoz, has a turquoise eyebrow and a long tail with little racket shapes at the end, and it lives in the forests near San Salvador." },
-    { "topic": "sports", "text": "Soccer is the number one sport in San Salvador, and the Cuscatlan Stadium there is the biggest stadium in all of Central America." },
-    { "topic": "music", "text": "At parties in San Salvador, people dance to cumbia, and traditional bands play the marimba, a big wooden xylophone that several musicians can play at once." },
-    { "topic": "holidays", "text": "Every August, San Salvador celebrates its patron saint with a week of fairs, carnival rides, parades and a procession carrying the statue of the Holy Savior." },
-    { "topic": "holidays", "text": "On September 15, the streets of San Salvador fill with marching bands and students in uniforms parading to celebrate Central America's independence day." },
-    { "topic": "government", "text": "San Salvador is where El Salvador's president and lawmakers work, and the country's blue and white flag flies over the government buildings downtown." },
-    { "topic": "fun", "text": "The Tin Marin Children's Museum in San Salvador lets kids climb into a real airplane, walk through a giant model of the human body and pretend to be a TV reporter." }
+    {
+      "topic": "geography",
+      "text": "San Salvador is the capital of El Salvador, and it sits in a valley about 2,200 feet above the sea, right at the foot of a big volcano.",
+      "levels": {
+        "starter": "San Salvador is a capital city. It sits by a big volcano!",
+        "early": "San Salvador is the capital of El Salvador. It sits in a valley below a big volcano!",
+        "growing": "San Salvador is the capital of El Salvador. It sits in a valley about 2,200 feet above the sea. The city lies at the foot of a big volcano."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The San Salvador Volcano looms over the city, and its crater, called El Boqueron, is nearly a mile wide with a tiny baby volcano cone sitting inside it.",
+      "levels": {
+        "starter": "A volcano is by San Salvador. A baby volcano sits inside it!",
+        "early": "The San Salvador Volcano has a huge crater. It is nearly a mile wide! A tiny baby volcano sits inside it.",
+        "growing": "The San Salvador Volcano looms over the city. Its crater, called El Boqueron, is nearly a mile wide. A tiny baby volcano cone sits inside it!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Just east of San Salvador is Lake Ilopango, a huge blue lake that fills the hole left behind by an ancient volcano, where families go to swim and boat.",
+      "levels": {
+        "starter": "Lake Ilopango is a big blue lake. It fills an old volcano hole!",
+        "early": "Lake Ilopango is just east of San Salvador. It fills the hole left by an old volcano!",
+        "growing": "Just east of San Salvador is Lake Ilopango, a huge blue lake. It fills the hole left behind by an ancient volcano. Families go there to swim and boat."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "San Salvador's valley has a nickname, the Valley of the Hammocks, because the ground there wobbles and sways during earthquakes.",
+      "levels": {
+        "starter": "San Salvador's valley sways in earthquakes. It is the Valley of the Hammocks!",
+        "early": "San Salvador's valley is called the Valley of the Hammocks. The ground sways during earthquakes!",
+        "growing": "San Salvador's valley has a nickname, the Valley of the Hammocks. That is because the ground there wobbles and sways during earthquakes."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A statue of Jesus standing on top of a big blue globe rises above a busy traffic circle in San Salvador, and it is the most famous symbol of the whole city.",
+      "levels": {
+        "starter": "A statue of Jesus tops a globe! It is the symbol of San Salvador.",
+        "early": "A statue of Jesus stands on a big blue globe. It is the most famous symbol of San Salvador!",
+        "growing": "In San Salvador, a statue of Jesus stands on top of a big blue globe. It rises above a busy traffic circle. It is the city's most famous symbol."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The National Theater in San Salvador is the oldest theater in Central America, with red velvet seats and a painted ceiling, and it still hosts plays and concerts.",
+      "levels": {
+        "starter": "San Salvador has a very old theater. It has red seats!",
+        "early": "San Salvador's National Theater is the oldest in Central America! It has red velvet seats.",
+        "growing": "The National Theater in San Salvador is the oldest theater in Central America. It has red velvet seats and a painted ceiling. Plays and concerts are still held there."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The El Rosario church in San Salvador looks like a plain concrete arch from outside, but inside, rainbows of colored light pour through its stained glass.",
+      "levels": {
+        "starter": "This church looks plain outside. Inside, rainbow light pours in!",
+        "early": "The El Rosario church in San Salvador looks plain outside. Inside, colored glass makes rainbows of light!",
+        "growing": "From outside, the El Rosario church in San Salvador looks like a plain concrete arch. Inside, rainbows of colored light pour through its stained glass!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In the heart of San Salvador, the old National Palace stands on a square with shady trees and benches, and flocks of green parakeets chatter in the trees at sunset.",
+      "levels": {
+        "starter": "An old palace is in San Salvador. Green parakeets chatter at sunset!",
+        "early": "The old National Palace stands on a shady square. At sunset, green parakeets chatter in the trees!",
+        "growing": "The old National Palace stands in the heart of San Salvador. Its square has shady trees and benches. At sunset, flocks of green parakeets chatter in the trees!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The region around San Salvador was called Cuscatlan by the Nahua people long ago, a name that means land of precious things, and people still use it proudly.",
+      "levels": {
+        "starter": "Long ago, this land was called Cuscatlan. It means land of precious things!",
+        "early": "Long ago, the Nahua people called this land Cuscatlan. It means land of precious things!",
+        "growing": "Long ago, the Nahua people called the region around San Salvador Cuscatlan. The name means land of precious things, and people still use it proudly."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The favorite food in San Salvador is the pupusa, a thick corn tortilla stuffed with melted cheese, beans or pork and served with tangy pickled cabbage.",
+      "levels": {
+        "starter": "San Salvador loves the pupusa! It is corn with cheese inside.",
+        "early": "The favorite food in San Salvador is the pupusa. It is a thick corn tortilla stuffed with cheese!",
+        "growing": "The favorite food in San Salvador is the pupusa. It is a thick corn tortilla stuffed with melted cheese, beans, or pork. It comes with tangy pickled cabbage."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "People in San Salvador drink horchata made from ground morro seeds and spices, and they snack on a sweet, cheesy cake called quesadilla that is nothing like a Mexican one.",
+      "levels": {
+        "starter": "Here, a quesadilla is a sweet cake! It is not like the Mexican one.",
+        "early": "In San Salvador, a quesadilla is a sweet, cheesy cake! It is nothing like a Mexican one.",
+        "growing": "People in San Salvador drink horchata made from ground morro seeds and spices. They also snack on a sweet, cheesy cake called quesadilla. It is nothing like a Mexican quesadilla!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Coffee bushes grow on the cool slopes of the volcano above San Salvador, and the city's cafes serve coffee from beans picked just up the mountain.",
+      "levels": {
+        "starter": "Coffee grows up on the volcano! San Salvador cafes serve it.",
+        "early": "Coffee bushes grow on the volcano above San Salvador. The city's cafes serve coffee from those beans!",
+        "growing": "Coffee bushes grow on the cool slopes of the volcano above San Salvador. The city's cafes serve coffee made from beans picked just up the mountain."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About half a million people live inside San Salvador, and more than 1.5 million live in the towns packed around it, making it the busiest place in El Salvador.",
+      "levels": {
+        "starter": "Lots of people live in San Salvador. It is El Salvador's busiest place!",
+        "early": "About half a million people live in San Salvador. It is the busiest place in El Salvador!",
+        "growing": "About half a million people live inside San Salvador. More than 1.5 million live in the towns packed around it. That makes it the busiest place in El Salvador."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in San Salvador speak Spanish, and like all Salvadorans they have the friendly nickname guanacos, which they use for themselves with a smile.",
+      "levels": {
+        "starter": "People in San Salvador speak Spanish. They happily call each other guanacos!",
+        "early": "People in San Salvador speak Spanish. Salvadorans have a friendly nickname, guanacos!",
+        "growing": "People in San Salvador speak Spanish. Like all Salvadorans, they have the friendly nickname guanacos. They use it for themselves with a smile."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in San Salvador are Catholic, and the city's name means Holy Savior, because it was named for Jesus when Spanish settlers founded it.",
+      "levels": {
+        "starter": "San Salvador means Holy Savior. Most people there are Catholic.",
+        "early": "Most people in San Salvador are Catholic. The city's name means Holy Savior, for Jesus!",
+        "growing": "Most people in San Salvador are Catholic. The city's name means Holy Savior. Spanish settlers named it for Jesus when they founded it."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "San Salvador was first founded by Spanish settlers in 1525, making it one of the oldest capital cities in all of Central America.",
+      "levels": {
+        "starter": "San Salvador is a very old capital. Spanish settlers started it.",
+        "early": "Spanish settlers founded San Salvador in 1525. It is one of the oldest capitals in Central America!",
+        "growing": "Spanish settlers first founded San Salvador in 1525. It is one of the oldest capital cities in all of Central America."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "A short drive from San Salvador is Joya de Ceren, an ancient Maya farming village that was buried in volcanic ash about 1,400 years ago and preserved like a time capsule.",
+      "levels": {
+        "starter": "Ash covered an old village long ago. It was saved like a time capsule!",
+        "early": "Joya de Ceren is near San Salvador. It is an old Maya village buried in volcano ash! The ash kept it safe.",
+        "growing": "A short drive from San Salvador is Joya de Ceren, an ancient Maya farming village. About 1,400 years ago, it was buried in volcanic ash. It was kept like a time capsule!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "San Salvador sits where giant pieces of the Earth's crust push against each other, so buildings there are designed to bend and sway instead of break when the ground shakes.",
+      "levels": {
+        "starter": "The ground can shake here. Buildings are made to bend, not break!",
+        "early": "Big pieces of the Earth push together under San Salvador. Buildings there are made to bend instead of break!",
+        "growing": "San Salvador sits where giant pieces of the Earth's crust push against each other. So its buildings are made to bend and sway instead of break."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "El Salvador's national bird, the torogoz, has a turquoise eyebrow and a long tail with little racket shapes at the end, and it lives in the forests near San Salvador.",
+      "levels": {
+        "starter": "The torogoz has a long tail. It is the national bird!",
+        "early": "The torogoz is El Salvador's national bird. It has a turquoise eyebrow and a long tail!",
+        "growing": "El Salvador's national bird, the torogoz, lives in the forests near San Salvador. It has a turquoise eyebrow. Its long tail ends in little racket shapes!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the number one sport in San Salvador, and the Cuscatlan Stadium there is the biggest stadium in all of Central America.",
+      "levels": {
+        "starter": "Soccer is number one in San Salvador! Its stadium is very, very big.",
+        "early": "Soccer is the number one sport in San Salvador. Its stadium is the biggest in Central America!",
+        "growing": "Soccer is the top sport in San Salvador. The Cuscatlan Stadium there is the biggest stadium in all of Central America!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "At parties in San Salvador, people dance to cumbia, and traditional bands play the marimba, a big wooden xylophone that several musicians can play at once.",
+      "levels": {
+        "starter": "The marimba is a big wooden xylophone. A few people play it at once!",
+        "early": "At parties in San Salvador, people dance to cumbia. Bands play the marimba, a big wooden xylophone!",
+        "growing": "At parties in San Salvador, people dance to cumbia. Traditional bands play the marimba, a big wooden xylophone. Several musicians can play it at once!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every August, San Salvador celebrates its patron saint with a week of fairs, carnival rides, parades and a procession carrying the statue of the Holy Savior.",
+      "levels": {
+        "starter": "Every August, San Salvador has a fair! There are rides and parades.",
+        "early": "Every August, San Salvador honors its patron saint. There is a week of fairs, rides, and parades!",
+        "growing": "Every August, San Salvador celebrates its patron saint for a whole week. There are fairs, carnival rides, and parades. People carry a statue of the Holy Savior in a procession."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On September 15, the streets of San Salvador fill with marching bands and students in uniforms parading to celebrate Central America's independence day.",
+      "levels": {
+        "starter": "In September, kids march in San Salvador! Bands play too.",
+        "early": "On September 15, San Salvador celebrates independence. Bands and students march through the streets!",
+        "growing": "On September 15, marching bands and students in uniforms parade through San Salvador. They are celebrating Central America's independence day!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "San Salvador is where El Salvador's president and lawmakers work, and the country's blue and white flag flies over the government buildings downtown.",
+      "levels": {
+        "starter": "The president works in San Salvador. The flag is blue and white!",
+        "early": "El Salvador's president and lawmakers work in San Salvador. A blue and white flag flies downtown!",
+        "growing": "San Salvador is where El Salvador's president and lawmakers work. The country's blue and white flag flies over the government buildings downtown."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The Tin Marin Children's Museum in San Salvador lets kids climb into a real airplane, walk through a giant model of the human body and pretend to be a TV reporter.",
+      "levels": {
+        "starter": "Kids can climb into a real airplane! It is at a museum.",
+        "early": "Tin Marin is a children's museum in San Salvador. Kids can climb into a real airplane there!",
+        "growing": "Kids at San Salvador's Tin Marin Children's Museum can climb into a real airplane. They can walk through a giant model of the human body. They can even play TV reporter!"
+      }
+    }
   ]
 }

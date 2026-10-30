@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-south-america",
   "facts": [
-    { "topic": "geography", "text": "Peru is on the west coast of South America, with the Pacific Ocean on one side and the Andes Mountains running down the middle like a spine." },
-    { "topic": "geography", "text": "Peru has three very different regions: a dry desert coast, the high Andes mountains, and the steamy Amazon rainforest, which covers more than half the country." },
-    { "topic": "geography", "text": "Lake Titicaca, shared by Peru and Bolivia, is the highest lake in the world that big boats can sail on. It sits more than 12,500 feet above the sea." },
-    { "topic": "landmarks", "text": "Machu Picchu is an ancient Inca city perched high on a mountain ridge. Its stones fit together so tightly that you cannot slide a sheet of paper between them." },
-    { "topic": "landmarks", "text": "The Nazca Lines are giant drawings of a monkey, a hummingbird, and a spider scratched into the desert floor about 2,000 years ago. They are best seen from an airplane." },
-    { "topic": "landmarks", "text": "Cusco, the old capital of the Inca Empire, sits more than 11,000 feet up in the Andes. Many of its streets still have walls built by the Inca." },
-    { "topic": "history", "text": "The Inca built one of the biggest empires in the Americas, with about 25,000 miles of stone roads through the mountains. Runners called chaskis carried messages along them." },
-    { "topic": "history", "text": "The Inca never used writing. Instead they kept records with bundles of knotted strings called quipus." },
-    { "topic": "culture", "text": "In Peru's mountain villages, people wear bright woven clothes and hats, and women often carry babies in colorful cloth bundles on their backs." },
-    { "topic": "food", "text": "Peru has more than 3,000 kinds of potatoes! The potato was first grown in the Andes thousands of years ago, long before it reached the rest of the world." },
-    { "topic": "food", "text": "Ceviche, Peru's national dish, is fresh fish soaked in lime juice with onions and chili until it turns white and tender." },
-    { "topic": "food", "text": "Quinoa, the tiny seed that is cooked like rice, has grown in the Andes for thousands of years. The Inca called it the mother grain." },
-    { "topic": "religion", "text": "Most Peruvians are Catholic, and many also honor Pachamama, the Earth Mother from ancient Andean beliefs, with small offerings of thanks." },
-    { "topic": "language", "text": "Spanish is Peru's main language, but Quechua, the language of the Inca, is still spoken by millions of people and is also an official language in many areas." },
-    { "topic": "language", "text": "Some English words come from Quechua, like condor, puma, llama, and jerky!" },
-    { "topic": "population", "text": "About 33 million people live in Peru, and about one in every three of them lives in Lima, the capital." },
-    { "topic": "population", "text": "Lima is one of the biggest cities in the world built in a desert. It almost never rains there. Instead, a misty fog rolls in from the ocean." },
-    { "topic": "animals", "text": "Llamas and alpacas have carried loads and given wool to people in Peru for thousands of years. Their wild cousins, vicunas, have some of the finest wool in the world." },
-    { "topic": "animals", "text": "The Andean condor, with wings stretching about 10 feet, soars over Peru's deep canyons. It is one of the largest flying birds on Earth." },
-    { "topic": "animals", "text": "Pink river dolphins swim in the Amazon rivers of Peru. Their skin really can look pink!" },
-    { "topic": "sports", "text": "Soccer is the most popular sport in Peru. In the mountains, kids play on fields more than two miles above sea level, where the air is thin." },
-    { "topic": "music", "text": "Peruvian music uses pan flutes, drums, and a small guitar called a charango, which was traditionally made with an armadillo shell." },
-    { "topic": "holidays", "text": "Inti Raymi, the Festival of the Sun, is celebrated in Cusco each June with costumes, music, and dancing, just as the Inca did long ago." },
-    { "topic": "fun", "text": "Paddington Bear, the storybook bear in the blue coat who loves marmalade, came all the way from darkest Peru!" },
-    { "topic": "government", "text": "Peru's capital is Lima, founded by Spanish settlers in 1535 and nicknamed the City of Kings." }
+    {
+      "topic": "geography",
+      "text": "Peru is on the west coast of South America, with the Pacific Ocean on one side and the Andes Mountains running down the middle like a spine.",
+      "levels": {
+        "starter": "Peru is in South America. Big mountains run down the middle!",
+        "early": "Peru is on the west coast of South America. The Andes Mountains run down the middle like a spine!",
+        "growing": "Peru sits on the west coast of South America, beside the Pacific Ocean. The Andes Mountains run down the middle of the country like a spine!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Peru has three very different regions: a dry desert coast, the high Andes mountains, and the steamy Amazon rainforest, which covers more than half the country.",
+      "levels": {
+        "starter": "Peru has a desert and tall peaks. It has a big jungle too!",
+        "early": "Peru has three regions. There is a dry desert coast and high mountains. There is a steamy rainforest too!",
+        "growing": "Peru has three very different regions. There is a dry desert coast and the high Andes mountains. The steamy Amazon rainforest covers more than half the country!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Lake Titicaca, shared by Peru and Bolivia, is the highest lake in the world that big boats can sail on. It sits more than 12,500 feet above the sea.",
+      "levels": {
+        "starter": "Lake Titicaca is up very high! Big boats sail on it.",
+        "early": "Lake Titicaca sits more than 12,500 feet up. Big boats sail on it! No higher lake in the world has them.",
+        "growing": "Lake Titicaca is shared by Peru and Bolivia. It is the highest lake in the world that big boats can sail on. Its water sits more than 12,500 feet above sea level!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Machu Picchu is an ancient Inca city perched high on a mountain ridge. Its stones fit together so tightly that you cannot slide a sheet of paper between them.",
+      "levels": {
+        "starter": "Machu Picchu is a city up high! Its stones fit very tight.",
+        "early": "Machu Picchu is an old Inca city on a mountain. Its stones fit so tightly that paper cannot slip between!",
+        "growing": "High on a mountain ridge sits Machu Picchu, an ancient Inca city. Its stones fit together so tightly that not even paper slides between them!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Nazca Lines are giant drawings of a monkey, a hummingbird, and a spider scratched into the desert floor about 2,000 years ago. They are best seen from an airplane.",
+      "levels": {
+        "starter": "The Nazca Lines are giant pictures. See them from a plane!",
+        "early": "The Nazca Lines are giant drawings in the desert. There is a monkey, a bird, and a spider!",
+        "growing": "The Nazca Lines are giant drawings of a monkey, a hummingbird, and a spider. They were scratched into the desert floor about 2,000 years ago. They look best from an airplane!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Cusco, the old capital of the Inca Empire, sits more than 11,000 feet up in the Andes. Many of its streets still have walls built by the Inca.",
+      "levels": {
+        "starter": "Cusco is a city up high! Some walls there are very old.",
+        "early": "Cusco was the old capital of the Inca. It sits more than 11,000 feet up! Inca walls still line many streets.",
+        "growing": "Cusco was once the capital of the Inca Empire. It sits more than 11,000 feet up in the Andes. Many of its streets still have walls the Inca built!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The Inca built one of the biggest empires in the Americas, with about 25,000 miles of stone roads through the mountains. Runners called chaskis carried messages along them.",
+      "levels": {
+        "starter": "The Inca built lots of stone roads. Runners carried messages on them!",
+        "early": "The Inca built about 25,000 miles of stone roads. Runners called chaskis carried messages on them!",
+        "growing": "The Inca built one of the biggest empires in the Americas. Its stone roads ran about 25,000 miles through the mountains! Runners called chaskis carried messages along them."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The Inca never used writing. Instead they kept records with bundles of knotted strings called quipus.",
+      "levels": {
+        "starter": "The Inca did not write. They tied knots in strings!",
+        "early": "The Inca never used writing. They kept records with knotted strings called quipus!",
+        "growing": "The Inca had no writing at all. Instead, they kept their records with bundles of knotted strings, called quipus."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Peru's mountain villages, people wear bright woven clothes and hats, and women often carry babies in colorful cloth bundles on their backs.",
+      "levels": {
+        "starter": "People here wear bright clothes and hats! Women carry babies on their backs.",
+        "early": "In Peru's mountain villages, people wear bright woven clothes. Women often carry babies on their backs in cloth!",
+        "growing": "People in Peru's mountain villages wear bright woven clothes and hats. Women often carry babies on their backs, wrapped in colorful cloth bundles."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Peru has more than 3,000 kinds of potatoes! The potato was first grown in the Andes thousands of years ago, long before it reached the rest of the world.",
+      "levels": {
+        "starter": "Peru has so many kinds of potatoes! Potatoes were first grown here.",
+        "early": "Peru has more than 3,000 kinds of potatoes! The potato was first grown in the Andes.",
+        "growing": "Peru has more than 3,000 kinds of potatoes! Potatoes were first grown in the Andes thousands of years ago. That was long before they reached the rest of the world."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Ceviche, Peru's national dish, is fresh fish soaked in lime juice with onions and chili until it turns white and tender.",
+      "levels": {
+        "starter": "Ceviche is fish soaked in lime juice! It turns white.",
+        "early": "Ceviche is Peru's national dish. Fresh fish soaks in lime juice until it turns white!",
+        "growing": "Peru's national dish is ceviche. Fresh fish is soaked in lime juice with onions and chili. It soaks until it turns white and tender!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Quinoa, the tiny seed that is cooked like rice, has grown in the Andes for thousands of years. The Inca called it the mother grain.",
+      "levels": {
+        "starter": "Quinoa is a tiny seed. The Inca called it the mother grain!",
+        "early": "Quinoa is a tiny seed cooked like rice. It has grown in the Andes for thousands of years!",
+        "growing": "Quinoa is a tiny seed that people cook like rice. It has grown in the Andes for thousands of years. The Inca called it the mother grain!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most Peruvians are Catholic, and many also honor Pachamama, the Earth Mother from ancient Andean beliefs, with small offerings of thanks.",
+      "levels": {
+        "starter": "Most people in Peru are Catholic. Many also thank Mother Earth!",
+        "early": "Most Peruvians are Catholic. Many also give thanks to Pachamama, the Earth Mother!",
+        "growing": "Most Peruvians are Catholic. Many also honor Pachamama, the Earth Mother from ancient Andean beliefs. They give her small offerings of thanks."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Spanish is Peru's main language, but Quechua, the language of the Inca, is still spoken by millions of people and is also an official language in many areas.",
+      "levels": {
+        "starter": "Most people in Peru speak Spanish. Lots speak the Inca language too!",
+        "early": "Spanish is Peru's main language. Millions still speak Quechua, the Inca language!",
+        "growing": "Spanish is the main language of Peru. But millions of people still speak Quechua, the language of the Inca. It is an official language in many areas too!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Some English words come from Quechua, like condor, puma, llama, and jerky!",
+      "levels": {
+        "starter": "Some English words come from Quechua! Llama and jerky are two.",
+        "early": "Some English words come from Quechua. Condor, puma, llama, and jerky are a few!",
+        "growing": "A few English words actually come from Quechua. They include condor, puma, llama, and even jerky!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 33 million people live in Peru, and about one in every three of them lives in Lima, the capital.",
+      "levels": {
+        "starter": "Lots of people live in Lima! It is the capital.",
+        "early": "About 33 million people live in Peru. About one in three of them lives in Lima!",
+        "growing": "About 33 million people live in Peru. About one out of every three Peruvians lives in Lima, the capital city!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Lima is one of the biggest cities in the world built in a desert. It almost never rains there. Instead, a misty fog rolls in from the ocean.",
+      "levels": {
+        "starter": "It almost never rains in Lima! Fog comes in from the sea.",
+        "early": "Lima is a big city built in a desert. It almost never rains there! Instead, fog rolls in from the ocean.",
+        "growing": "Of all the world's cities built in deserts, Lima is one of the biggest. Rain almost never falls there. A misty fog drifts in from the ocean instead!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Llamas and alpacas have carried loads and given wool to people in Peru for thousands of years. Their wild cousins, vicunas, have some of the finest wool in the world.",
+      "levels": {
+        "starter": "Llamas and alpacas give wool. They carry loads too!",
+        "early": "For thousands of years, llamas and alpacas have carried loads. They give wool too! Wild vicunas have very fine wool.",
+        "growing": "For thousands of years, llamas and alpacas have carried loads for people in Peru. They give wool too! Their wild cousins, vicunas, have some of the world's finest wool."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Andean condor, with wings stretching about 10 feet, soars over Peru's deep canyons. It is one of the largest flying birds on Earth.",
+      "levels": {
+        "starter": "The condor is a huge bird! Its wings are very wide.",
+        "early": "The Andean condor has wings about 10 feet wide! It is one of Earth's largest flying birds.",
+        "growing": "The Andean condor soars over Peru's deep canyons on wings that stretch about 10 feet. It is one of the largest flying birds on Earth!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Pink river dolphins swim in the Amazon rivers of Peru. Their skin really can look pink!",
+      "levels": {
+        "starter": "Pink dolphins swim in Peru's rivers! They really can look pink.",
+        "early": "Peru's Amazon rivers are home to pink river dolphins. Yes, their skin can really look pink!",
+        "growing": "In the Amazon rivers of Peru, you can find pink river dolphins. It is true: their skin really can look pink!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the most popular sport in Peru. In the mountains, kids play on fields more than two miles above sea level, where the air is thin.",
+      "levels": {
+        "starter": "Kids in Peru love soccer! Some play way up high.",
+        "early": "Soccer is the most popular sport in Peru. In the mountains, some fields are over two miles high!",
+        "growing": "Soccer is the most popular sport in Peru. In the mountains, kids play on fields more than two miles above sea level. Up there, the air is thin!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Peruvian music uses pan flutes, drums, and a small guitar called a charango, which was traditionally made with an armadillo shell.",
+      "levels": {
+        "starter": "Peruvian music uses flutes and drums! A small guitar is called a charango.",
+        "early": "Peruvian music uses pan flutes and drums. The charango is a small guitar. It was traditionally made with an armadillo shell!",
+        "growing": "Peruvian music uses pan flutes, drums, and a small guitar called a charango. By tradition, the charango was made with an armadillo shell!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Inti Raymi, the Festival of the Sun, is celebrated in Cusco each June with costumes, music, and dancing, just as the Inca did long ago.",
+      "levels": {
+        "starter": "Cusco has a Sun party each June! People dance and play music.",
+        "early": "Inti Raymi is the Festival of the Sun. Each June, Cusco celebrates it with music and dancing!",
+        "growing": "Inti Raymi, the Festival of the Sun, is celebrated in Cusco each June. There are costumes, music, and dancing, just as the Inca did long ago!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Paddington Bear, the storybook bear in the blue coat who loves marmalade, came all the way from darkest Peru!",
+      "levels": {
+        "starter": "Paddington Bear is from Peru! He loves marmalade.",
+        "early": "Paddington Bear wears a blue coat and loves marmalade. In the story, he came all the way from Peru!",
+        "growing": "Paddington Bear is the storybook bear in the blue coat who loves marmalade. He came all the way from darkest Peru!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Peru's capital is Lima, founded by Spanish settlers in 1535 and nicknamed the City of Kings.",
+      "levels": {
+        "starter": "Lima is the capital of Peru. It is called the City of Kings!",
+        "early": "Lima is the capital of Peru. Spanish settlers started it in 1535. It is called the City of Kings!",
+        "growing": "Lima, the capital of Peru, was founded by Spanish settlers in 1535. Its nickname is the City of Kings!"
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-ben",
   "facts": [
-    { "topic": "government", "text": "Porto-Novo is the official capital of Benin, a country in West Africa. Benin's lawmakers meet here, but many other government offices are in the bigger city of Cotonou nearby." },
-    { "topic": "language", "text": "The name Porto-Novo means New Port in Portuguese, because Portuguese sailors gave the town that name long ago. Local people also call it Hogbonu." },
-    { "topic": "language", "text": "French is the official language in Porto-Novo, but at home most families speak Gun or Yoruba, two African languages that have been spoken here for centuries." },
-    { "topic": "population", "text": "About 300,000 people live in Porto-Novo. It is quieter and smaller than Cotonou, the busy city about 20 miles to the west." },
-    { "topic": "geography", "text": "Porto-Novo sits on the shore of a wide, shallow lagoon that connects to a big lake and then to the Atlantic Ocean. Fishing canoes glide across it every morning." },
-    { "topic": "geography", "text": "The city is only about 15 miles from the border with Nigeria, Africa's most populated country, so traders and families cross back and forth all the time." },
-    { "topic": "geography", "text": "Porto-Novo is in a warm, wet part of Benin with two rainy seasons a year, one long and one short, so the land around it stays green." },
-    { "topic": "landmarks", "text": "The Great Mosque of Porto-Novo does not look like most mosques. It is painted in bright yellow, green, and red and was built to look like churches in Brazil." },
-    { "topic": "landmarks", "text": "The old palace of King Toffa is now a museum in Porto-Novo. Visitors can walk through the courtyards where the king once greeted his people." },
-    { "topic": "landmarks", "text": "Porto-Novo's museum of masks shows wooden masks carved with faces, animals, and whole scenes on top. Some are worn at special dances held at night." },
-    { "topic": "history", "text": "Porto-Novo was once its own kingdom, ruled by kings for hundreds of years. Later, it became the capital when Benin was known by its old name, Dahomey." },
-    { "topic": "history", "text": "Long ago, some families who had been taken to Brazil returned to Porto-Novo. They brought back Brazilian building styles, foods, and Portuguese last names that many families still have." },
-    { "topic": "culture", "text": "At night in Porto-Novo, tall spinning figures called Zangbeto come out. Their costumes look like giant haystacks, and they are said to guard the neighborhoods while people sleep." },
-    { "topic": "culture", "text": "The Yoruba people around Porto-Novo perform Gelede, a dance with colorful carved masks that honors mothers and grandmothers for all they do." },
-    { "topic": "culture", "text": "People in Porto-Novo love bright cloth. Tailors sew wax-print fabric with bold patterns into dresses, shirts, and matching outfits for the whole family." },
-    { "topic": "religion", "text": "Benin is the birthplace of Vodun, a religion that honors spirits of nature and ancestors. In Porto-Novo, Vodun followers live alongside Christians and Muslims." },
-    { "topic": "holidays", "text": "Every January 10, Benin celebrates Vodun Day, a national holiday. In Porto-Novo, there are drumming, dancing, and ceremonies in white and colorful robes." },
-    { "topic": "food", "text": "A favorite meal in Porto-Novo is pate, a soft mound of corn mash eaten with your fingers and dipped into spicy tomato or peanut sauce with fish from the lagoon." },
-    { "topic": "food", "text": "Street cooks in Porto-Novo fry akara, crispy bean fritters, and aloko, sweet fried plantain slices, that kids buy for a snack on the way to school." },
-    { "topic": "animals", "text": "Herons, egrets, and bright blue kingfishers hunt for fish along the lagoon at Porto-Novo, standing still in the shallows until a fish swims by." },
-    { "topic": "fun", "text": "Motorcycle taxis called zemidjans zip all over Porto-Novo. The name means take me quickly, and that is just what they do!" },
-    { "topic": "fun", "text": "Not far from Porto-Novo, a whole village called Ganvie is built on stilts in the middle of a lake. Kids there paddle canoes to school instead of walking." },
-    { "topic": "sports", "text": "Soccer is the favorite game in Porto-Novo. Benin's national team is called the Squirrels, and kids play barefoot on sandy fields all over town." },
-    { "topic": "music", "text": "Drums are the heart of music in Porto-Novo. In a market town just outside the city, craftsmen carve and sell drums of every size, from tiny to taller than a child." },
-    { "topic": "people", "text": "King Toffa ruled Porto-Novo more than 100 years ago and is still remembered here. Statues and paintings of him appear around the city." }
+    {
+      "topic": "government",
+      "text": "Porto-Novo is the official capital of Benin, a country in West Africa. Benin's lawmakers meet here, but many other government offices are in the bigger city of Cotonou nearby.",
+      "levels": {
+        "starter": "Porto-Novo is the official capital of Benin! Benin is in Africa.",
+        "early": "Porto-Novo is the official capital of Benin. Benin's lawmakers meet here! Many other offices are in Cotonou.",
+        "growing": "Porto-Novo is the official capital of Benin, a country in West Africa. Benin's lawmakers meet here. Many other government offices are in Cotonou, a bigger city nearby."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Porto-Novo means New Port in Portuguese, because Portuguese sailors gave the town that name long ago. Local people also call it Hogbonu.",
+      "levels": {
+        "starter": "Porto-Novo means New Port! Sailors gave it that name.",
+        "early": "Porto-Novo means New Port in Portuguese. Sailors from Portugal named it long ago! Local people also call it Hogbonu.",
+        "growing": "In Portuguese, Porto-Novo means New Port. Portuguese sailors gave the town that name long ago. Local people also call it Hogbonu!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "French is the official language in Porto-Novo, but at home most families speak Gun or Yoruba, two African languages that have been spoken here for centuries.",
+      "levels": {
+        "starter": "People in Porto-Novo speak French. At home, most speak Gun or Yoruba!",
+        "early": "French is the official language in Porto-Novo. At home, most families speak Gun or Yoruba!",
+        "growing": "French is the official language in Porto-Novo. But at home, most families speak Gun or Yoruba. These African languages have been spoken here for centuries!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 300,000 people live in Porto-Novo. It is quieter and smaller than Cotonou, the busy city about 20 miles to the west.",
+      "levels": {
+        "starter": "Porto-Novo is quieter than Cotonou. Cotonou is bigger and busy!",
+        "early": "About 300,000 people live in Porto-Novo. It is quieter and smaller than busy Cotonou!",
+        "growing": "About 300,000 people live in Porto-Novo. It is quieter and smaller than Cotonou. That busy city is about 20 miles to the west."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Porto-Novo sits on the shore of a wide, shallow lagoon that connects to a big lake and then to the Atlantic Ocean. Fishing canoes glide across it every morning.",
+      "levels": {
+        "starter": "Porto-Novo is by a lagoon. Canoes glide on it each morning!",
+        "early": "Porto-Novo sits by a wide, shallow lagoon. Fishing canoes glide across it every morning!",
+        "growing": "Porto-Novo sits on the shore of a wide, shallow lagoon. It connects to a big lake and then to the Atlantic Ocean. Fishing canoes glide across it every morning!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The city is only about 15 miles from the border with Nigeria, Africa's most populated country, so traders and families cross back and forth all the time.",
+      "levels": {
+        "starter": "Nigeria is very close to Porto-Novo! People cross back and forth.",
+        "early": "Porto-Novo is only about 15 miles from Nigeria. People cross back and forth all the time!",
+        "growing": "Porto-Novo is only about 15 miles from the border with Nigeria, Africa's most populated country. Traders and families cross back and forth all the time!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Porto-Novo is in a warm, wet part of Benin with two rainy seasons a year, one long and one short, so the land around it stays green.",
+      "levels": {
+        "starter": "Porto-Novo has two rainy seasons! The land stays green.",
+        "early": "Porto-Novo is warm and wet. It has two rainy seasons each year. So the land stays green!",
+        "growing": "Porto-Novo is in a warm, wet part of Benin. It has two rainy seasons a year, one long and one short. That keeps the land around it green!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Great Mosque of Porto-Novo does not look like most mosques. It is painted in bright yellow, green, and red and was built to look like churches in Brazil.",
+      "levels": {
+        "starter": "The Great Mosque is bright yellow! It looks like churches in Brazil.",
+        "early": "Porto-Novo's Great Mosque is yellow, green, and red! It was built to look like churches in Brazil.",
+        "growing": "The Great Mosque of Porto-Novo does not look like most mosques. It is painted bright yellow, green, and red. It was built to look like churches in Brazil!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The old palace of King Toffa is now a museum in Porto-Novo. Visitors can walk through the courtyards where the king once greeted his people.",
+      "levels": {
+        "starter": "A king's palace is now a museum! You can walk through it.",
+        "early": "King Toffa's old palace in Porto-Novo is now a museum. Visitors walk where the king met his people!",
+        "growing": "In Porto-Novo, the old palace of King Toffa is now a museum. Visitors can walk through the courtyards where the king once greeted his people!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Porto-Novo's museum of masks shows wooden masks carved with faces, animals, and whole scenes on top. Some are worn at special dances held at night.",
+      "levels": {
+        "starter": "Porto-Novo has a mask museum! Some masks have animals on top.",
+        "early": "Porto-Novo has a museum of wooden masks. Some have faces, animals, or whole scenes carved on top!",
+        "growing": "Porto-Novo's museum of masks shows wooden masks carved with faces and animals. Some have whole scenes on top! A few are worn at special dances held at night."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Porto-Novo was once its own kingdom, ruled by kings for hundreds of years. Later, it became the capital when Benin was known by its old name, Dahomey.",
+      "levels": {
+        "starter": "Porto-Novo was once a kingdom! Kings ruled it long ago.",
+        "early": "Porto-Novo was once its own kingdom. Kings ruled it for hundreds of years! Benin was once called Dahomey.",
+        "growing": "Porto-Novo was once its own kingdom, ruled by kings for hundreds of years. Later, it became the capital when Benin was still called Dahomey."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, some families who had been taken to Brazil returned to Porto-Novo. They brought back Brazilian building styles, foods, and Portuguese last names that many families still have.",
+      "levels": {
+        "starter": "Some families came back from Brazil. They brought new foods!",
+        "early": "Long ago, some families came back to Porto-Novo from Brazil. They brought foods, building styles, and last names!",
+        "growing": "Long ago, some families who had been taken to Brazil returned to Porto-Novo. They brought back Brazilian building styles and foods. Many still have the Portuguese last names they brought."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "At night in Porto-Novo, tall spinning figures called Zangbeto come out. Their costumes look like giant haystacks, and they are said to guard the neighborhoods while people sleep.",
+      "levels": {
+        "starter": "Zangbeto look like big haystacks! They spin at night. People say they guard homes.",
+        "early": "At night in Porto-Novo, the Zangbeto come out. They look like spinning haystacks! People say they keep watch.",
+        "growing": "At night in Porto-Novo, tall spinning figures called Zangbeto come out. Their costumes look like giant haystacks. They are said to guard the neighborhoods while people sleep."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Yoruba people around Porto-Novo perform Gelede, a dance with colorful carved masks that honors mothers and grandmothers for all they do.",
+      "levels": {
+        "starter": "Gelede is a mask dance. It honors moms and grandmas!",
+        "early": "The Yoruba people perform Gelede, a dance with carved masks. It honors mothers and grandmothers!",
+        "growing": "The Yoruba people around Porto-Novo perform Gelede, a dance with colorful carved masks. It honors mothers and grandmothers for all they do!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "People in Porto-Novo love bright cloth. Tailors sew wax-print fabric with bold patterns into dresses, shirts, and matching outfits for the whole family.",
+      "levels": {
+        "starter": "People in Porto-Novo love bright cloth. Whole families can match!",
+        "early": "People in Porto-Novo love bright cloth. Tailors sew it into matching outfits for the whole family!",
+        "growing": "People in Porto-Novo love bright cloth. Tailors sew wax-print fabric with bold patterns into dresses and shirts. They even make matching outfits for the whole family!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Benin is the birthplace of Vodun, a religion that honors spirits of nature and ancestors. In Porto-Novo, Vodun followers live alongside Christians and Muslims.",
+      "levels": {
+        "starter": "Vodun began in Benin. It honors nature and ancestors.",
+        "early": "Benin is where the Vodun religion began. In Porto-Novo, Vodun followers live beside Christians and Muslims!",
+        "growing": "Benin is the birthplace of Vodun, a religion that honors spirits of nature and ancestors. In Porto-Novo, Vodun followers live side by side with Christians and Muslims."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every January 10, Benin celebrates Vodun Day, a national holiday. In Porto-Novo, there are drumming, dancing, and ceremonies in white and colorful robes.",
+      "levels": {
+        "starter": "Vodun Day is in January. People drum and dance!",
+        "early": "Every January 10, Benin celebrates Vodun Day. In Porto-Novo, people drum and dance!",
+        "growing": "Every January 10, Benin celebrates Vodun Day, a national holiday. Porto-Novo fills with drumming and dancing. People hold ceremonies in white and colorful robes!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite meal in Porto-Novo is pate, a soft mound of corn mash eaten with your fingers and dipped into spicy tomato or peanut sauce with fish from the lagoon.",
+      "levels": {
+        "starter": "Pate is soft corn mash. You eat it with your fingers!",
+        "early": "Pate is a soft mound of corn mash. You dip it in spicy sauce with your fingers!",
+        "growing": "A favorite meal in Porto-Novo is pate, a soft mound of corn mash. You eat it with your fingers! Dip it in spicy tomato or peanut sauce with lagoon fish."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Street cooks in Porto-Novo fry akara, crispy bean fritters, and aloko, sweet fried plantain slices, that kids buy for a snack on the way to school.",
+      "levels": {
+        "starter": "Street cooks fry bean balls and plantains. Kids buy them before school!",
+        "early": "Street cooks fry crispy bean fritters and sweet plantain slices. Kids buy them on the way to school!",
+        "growing": "Street cooks in Porto-Novo fry akara, crispy bean fritters, and aloko, sweet fried plantain slices. Kids buy them for a snack on the way to school!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Herons, egrets, and bright blue kingfishers hunt for fish along the lagoon at Porto-Novo, standing still in the shallows until a fish swims by.",
+      "levels": {
+        "starter": "Birds hunt fish in the lagoon. They stand very still!",
+        "early": "Herons and blue kingfishers hunt for fish in the lagoon. They stand still until a fish swims by!",
+        "growing": "Herons, egrets, and bright blue kingfishers hunt for fish along the lagoon at Porto-Novo. They stand still in the shallows until a fish swims by!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Motorcycle taxis called zemidjans zip all over Porto-Novo. The name means take me quickly, and that is just what they do!",
+      "levels": {
+        "starter": "Motorcycle taxis zip all over Porto-Novo! Their name means take me quickly.",
+        "early": "Motorcycle taxis called zemidjans zip around Porto-Novo. The name means take me quickly!",
+        "growing": "In Porto-Novo, motorcycle taxis called zemidjans zip all over the city. Their name means take me quickly, and that is just what they do!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Not far from Porto-Novo, a whole village called Ganvie is built on stilts in the middle of a lake. Kids there paddle canoes to school instead of walking.",
+      "levels": {
+        "starter": "Ganvie sits on stilts in a lake! Kids paddle to school.",
+        "early": "Ganvie is a village built on stilts in a lake. Kids there paddle canoes to school!",
+        "growing": "Not far from Porto-Novo is Ganvie, a whole village built on stilts. It sits in the middle of a lake! Kids there paddle canoes to school instead of walking."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite game in Porto-Novo. Benin's national team is called the Squirrels, and kids play barefoot on sandy fields all over town.",
+      "levels": {
+        "starter": "Kids play soccer in the sand! Benin's team is the Squirrels.",
+        "early": "Soccer is the favorite game in Porto-Novo. Benin's team is called the Squirrels! Kids play barefoot on sandy fields.",
+        "growing": "Soccer is the favorite game in Porto-Novo. Benin's national team is called the Squirrels. All over town, kids play barefoot on sandy fields!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Drums are the heart of music in Porto-Novo. In a market town just outside the city, craftsmen carve and sell drums of every size, from tiny to taller than a child.",
+      "levels": {
+        "starter": "Drums are the heart of music here. Some are taller than a kid!",
+        "early": "Drums are the heart of music in Porto-Novo. Some drums made nearby are taller than a child!",
+        "growing": "Drums are the heart of music in Porto-Novo. Craftsmen in a nearby market town carve and sell drums of every size. Some are tiny, and some are taller than a child!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "King Toffa ruled Porto-Novo more than 100 years ago and is still remembered here. Statues and paintings of him appear around the city.",
+      "levels": {
+        "starter": "King Toffa ruled long ago. People still remember him!",
+        "early": "King Toffa ruled Porto-Novo more than 100 years ago. You can see statues of him around the city!",
+        "growing": "King Toffa ruled Porto-Novo more than 100 years ago, and he is still remembered here. Statues and paintings of him appear all around the city!"
+      }
+    }
   ]
 }

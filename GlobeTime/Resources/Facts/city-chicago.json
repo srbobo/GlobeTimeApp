@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-il",
   "facts": [
-    { "topic": "geography", "text": "Chicago sits on the southwest shore of Lake Michigan, in the northeast corner of Illinois. The lake is so big that you cannot see the other side, just like an ocean." },
-    { "topic": "geography", "text": "The city has about 26 miles of lakefront with sandy beaches, bike paths, and parks, so people can swim in a Great Lake with skyscrapers right behind them." },
-    { "topic": "science", "text": "The Chicago River used to flow into Lake Michigan. More than 100 years ago, engineers dug canals and made the river flow backward, away from the lake, to keep the drinking water clean." },
-    { "topic": "science", "text": "In the 1850s, Chicago was so muddy that workers raised whole buildings and streets several feet into the air with giant jacks, while people kept living and shopping inside." },
-    { "topic": "population", "text": "About 2.7 million people live in Chicago, making it the third biggest city in the United States, after New York and Los Angeles." },
-    { "topic": "landmarks", "text": "Willis Tower in Chicago is about 1,450 feet tall with 110 floors. For almost 25 years it was the tallest building in the whole world." },
-    { "topic": "landmarks", "text": "Near the top of Willis Tower, glass boxes stick out from the side of the building. You can stand on the clear floor and look straight down more than 1,300 feet to the street." },
-    { "topic": "landmarks", "text": "Cloud Gate, nicknamed the Bean, is a giant shiny sculpture in Millennium Park. Its curved mirror surface reflects the skyline and the faces of everyone who walks underneath." },
-    { "topic": "landmarks", "text": "At the Field Museum in Chicago, you can meet Sue, one of the largest and most complete Tyrannosaurus rex skeletons ever found, about 40 feet long." },
-    { "topic": "landmarks", "text": "Navy Pier stretches out into Lake Michigan with a tall Ferris wheel, a carousel, and boat rides. The world's very first Ferris wheel was built in Chicago for a fair in 1893." },
-    { "topic": "history", "text": "In 1871, a great fire burned down much of Chicago. The people rebuilt their city bigger and stronger, and soon it had the tallest buildings anywhere." },
-    { "topic": "history", "text": "The world's first skyscraper was built in Chicago in 1885. It was only 10 stories tall, but its steel frame was a brand new idea that changed cities everywhere." },
-    { "topic": "language", "text": "The name Chicago comes from a Native American word for a wild onion plant that grew along the riverbanks, so the city is really named after a smelly vegetable." },
-    { "topic": "language", "text": "People in Chicago speak English, and you will hear many other languages too. The city has one of the largest Polish communities anywhere outside of Poland." },
-    { "topic": "people", "text": "The first person to settle where Chicago now stands was Jean Baptiste Point du Sable, a Black trader who built a farm and trading post by the river more than 200 years ago." },
-    { "topic": "people", "text": "Walt Disney, who created Mickey Mouse, was born in Chicago. So was Michelle Obama, who grew up on the city's South Side before becoming First Lady." },
-    { "topic": "food", "text": "Deep dish pizza was invented in Chicago. It is baked in a deep pan with a thick, buttery crust, piles of cheese, and the tomato sauce spooned on top." },
-    { "topic": "food", "text": "A Chicago style hot dog comes on a poppy seed bun with mustard, onions, bright green relish, a pickle, tomato, peppers, and celery salt, but never ketchup!" },
-    { "topic": "food", "text": "Chicago is famous for a popcorn mix of sweet caramel corn and cheesy cheddar corn in the same bag. Popcorn is the official state snack of Illinois." },
-    { "topic": "culture", "text": "Chicago's flag has four red stars on a white and blue background. Each star stands for an important event in the city's story, and you see the flag everywhere, even on T-shirts." },
-    { "topic": "culture", "text": "Chicago is nicknamed the Windy City. Some say it is because of the breeze off the lake, and others say it is because its politicians long ago were full of hot air." },
-    { "topic": "religion", "text": "Chicago has grand old churches, synagogues, mosques, and temples. Just north of the city stands a Baha'i temple with nine sides and a lacy white dome." },
-    { "topic": "government", "text": "Chicago is the biggest city in Illinois, but the state capital is Springfield. Chicago is run by a mayor and a city council with 50 members, one for each neighborhood area." },
-    { "topic": "sports", "text": "The Chicago Cubs play baseball at Wrigley Field, a ballpark more than 100 years old where the outfield walls are covered in green ivy." },
-    { "topic": "holidays", "text": "Every year around Saint Patrick's Day, the Chicago River is dyed bright green for the parade. The color is safe for the fish and fades away after a few hours." }
+    {
+      "topic": "geography",
+      "text": "Chicago sits on the southwest shore of Lake Michigan, in the northeast corner of Illinois. The lake is so big that you cannot see the other side, just like an ocean.",
+      "levels": {
+        "starter": "Chicago is by Lake Michigan. You cannot see across it!",
+        "early": "Chicago sits on the shore of Lake Michigan. The lake is so big, it looks like an ocean!",
+        "growing": "Chicago sits on the shore of Lake Michigan in the northeast corner of Illinois. The lake is so big that you cannot see the other side, like an ocean."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The city has about 26 miles of lakefront with sandy beaches, bike paths, and parks, so people can swim in a Great Lake with skyscrapers right behind them.",
+      "levels": {
+        "starter": "Chicago has lots of beaches! You can swim near tall buildings.",
+        "early": "Chicago has about 26 miles of lakefront. People swim in a Great Lake with skyscrapers behind them!",
+        "growing": "Chicago has about 26 miles of lakefront, with sandy beaches, bike paths, and parks. People can swim in a Great Lake with skyscrapers right behind them!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Chicago River used to flow into Lake Michigan. More than 100 years ago, engineers dug canals and made the river flow backward, away from the lake, to keep the drinking water clean.",
+      "levels": {
+        "starter": "The Chicago River flows backward! People made it go the other way.",
+        "early": "The Chicago River used to flow into Lake Michigan. Engineers made it flow backward! This kept the drinking water clean.",
+        "growing": "The Chicago River used to flow into Lake Michigan. More than 100 years ago, engineers dug canals to make it flow backward. This kept the drinking water clean."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "In the 1850s, Chicago was so muddy that workers raised whole buildings and streets several feet into the air with giant jacks, while people kept living and shopping inside.",
+      "levels": {
+        "starter": "Chicago was very muddy. Workers lifted whole buildings up! People stayed inside.",
+        "early": "Long ago, Chicago was very muddy. Workers lifted whole buildings and streets with giant jacks! People still lived and shopped inside.",
+        "growing": "In the 1850s, Chicago was very muddy. So workers used giant jacks to raise whole buildings and streets several feet! People kept living and shopping inside."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 2.7 million people live in Chicago, making it the third biggest city in the United States, after New York and Los Angeles.",
+      "levels": {
+        "starter": "Lots of people live in Chicago. It is a very big city!",
+        "early": "Almost 3 million people live in Chicago. Only New York and Los Angeles are bigger!",
+        "growing": "About 2.7 million people live in Chicago. It is the third biggest city in the country, after New York and Los Angeles."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Willis Tower in Chicago is about 1,450 feet tall with 110 floors. For almost 25 years it was the tallest building in the whole world.",
+      "levels": {
+        "starter": "Willis Tower is very tall. It was once the world's tallest!",
+        "early": "Willis Tower in Chicago has 110 floors! It was the world's tallest building for almost 25 years.",
+        "growing": "Willis Tower in Chicago is about 1,450 feet tall, with 110 floors. For almost 25 years, it was the tallest building in the whole world!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Near the top of Willis Tower, glass boxes stick out from the side of the building. You can stand on the clear floor and look straight down more than 1,300 feet to the street.",
+      "levels": {
+        "starter": "Willis Tower has glass boxes up high. You can look straight down!",
+        "early": "Glass boxes stick out near the top of Willis Tower. You can stand on the clear floor and look down!",
+        "growing": "Near the top of Willis Tower, glass boxes stick out from the building. You can stand on the clear floor and look down more than 1,300 feet!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Cloud Gate, nicknamed the Bean, is a giant shiny sculpture in Millennium Park. Its curved mirror surface reflects the skyline and the faces of everyone who walks underneath.",
+      "levels": {
+        "starter": "The Bean is big and shiny. You can see your face in it!",
+        "early": "Cloud Gate is a giant shiny sculpture called the Bean. It reflects the city and the faces of people below!",
+        "growing": "Cloud Gate, nicknamed the Bean, is a giant shiny sculpture in Millennium Park. Its curved mirror surface reflects the skyline and everyone who walks underneath."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "At the Field Museum in Chicago, you can meet Sue, one of the largest and most complete Tyrannosaurus rex skeletons ever found, about 40 feet long.",
+      "levels": {
+        "starter": "Sue was a big Tyrannosaurus rex. See her bones in Chicago!",
+        "early": "At the Field Museum, you can meet Sue. She is a Tyrannosaurus rex skeleton about 40 feet long!",
+        "growing": "At the Field Museum in Chicago, you can meet Sue. She is one of the largest and most complete Tyrannosaurus rex skeletons ever found! Sue is about 40 feet long."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Navy Pier stretches out into Lake Michigan with a tall Ferris wheel, a carousel, and boat rides. The world's very first Ferris wheel was built in Chicago for a fair in 1893.",
+      "levels": {
+        "starter": "Navy Pier has a big Ferris wheel! The first one was in Chicago.",
+        "early": "Navy Pier has a tall Ferris wheel and boat rides. The world's first Ferris wheel was built in Chicago!",
+        "growing": "Navy Pier stretches into Lake Michigan with a Ferris wheel, a carousel, and boat rides. The world's very first Ferris wheel was built in Chicago for a fair in 1893!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1871, a great fire burned down much of Chicago. The people rebuilt their city bigger and stronger, and soon it had the tallest buildings anywhere.",
+      "levels": {
+        "starter": "Long ago, a big fire hit Chicago. People built it back bigger!",
+        "early": "A great fire burned much of Chicago. People rebuilt it bigger and stronger! Soon it had the tallest buildings anywhere.",
+        "growing": "In 1871, a great fire burned down much of Chicago. The people rebuilt their city bigger and stronger. Soon it had the tallest buildings anywhere!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The world's first skyscraper was built in Chicago in 1885. It was only 10 stories tall, but its steel frame was a brand new idea that changed cities everywhere.",
+      "levels": {
+        "starter": "The first skyscraper was in Chicago! It had a steel frame.",
+        "early": "The world's first skyscraper was built in Chicago. It was only 10 stories tall! Its steel frame was a new idea.",
+        "growing": "The world's first skyscraper was built in Chicago in 1885. It was only 10 stories tall, but its steel frame was a brand new idea. That idea changed cities everywhere!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Chicago comes from a Native American word for a wild onion plant that grew along the riverbanks, so the city is really named after a smelly vegetable.",
+      "levels": {
+        "starter": "Chicago is named for a wild onion! Onions are smelly.",
+        "early": "Chicago's name comes from a word for wild onion. The city is named after a smelly plant!",
+        "growing": "The name Chicago comes from a Native American word for a wild onion plant. It grew along the riverbanks, so the city is really named after a smelly vegetable!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Chicago speak English, and you will hear many other languages too. The city has one of the largest Polish communities anywhere outside of Poland.",
+      "levels": {
+        "starter": "People in Chicago speak English. Lots of other languages are heard too.",
+        "early": "People in Chicago speak English and many other languages. The city has a huge Polish community!",
+        "growing": "People in Chicago speak English, and you will hear many other languages too. The city has one of the biggest Polish communities outside of Poland!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "The first person to settle where Chicago now stands was Jean Baptiste Point du Sable, a Black trader who built a farm and trading post by the river more than 200 years ago.",
+      "levels": {
+        "starter": "Jean Baptiste Point du Sable came first! He built a farm by the river.",
+        "early": "Chicago's first settler was Jean Baptiste Point du Sable. He was a Black trader. He built a farm by the river!",
+        "growing": "Chicago's first settler was Jean Baptiste Point du Sable, a Black trader. More than 200 years ago, he built a farm and trading post by the river."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Walt Disney, who created Mickey Mouse, was born in Chicago. So was Michelle Obama, who grew up on the city's South Side before becoming First Lady.",
+      "levels": {
+        "starter": "Walt Disney made Mickey Mouse. He was born in Chicago!",
+        "early": "Walt Disney, who made Mickey Mouse, was born in Chicago. So was Michelle Obama! She later became First Lady.",
+        "growing": "Walt Disney, who created Mickey Mouse, was born in Chicago. So was Michelle Obama. She grew up on the city's South Side and later became First Lady."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Deep dish pizza was invented in Chicago. It is baked in a deep pan with a thick, buttery crust, piles of cheese, and the tomato sauce spooned on top.",
+      "levels": {
+        "starter": "Deep dish pizza is from Chicago! The sauce goes on top.",
+        "early": "Deep dish pizza was invented in Chicago. It has a thick crust and piles of cheese. The sauce goes on top!",
+        "growing": "Deep dish pizza was invented in Chicago. It bakes in a deep pan with a thick, buttery crust and piles of cheese. The tomato sauce is spooned on top!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A Chicago style hot dog comes on a poppy seed bun with mustard, onions, bright green relish, a pickle, tomato, peppers, and celery salt, but never ketchup!",
+      "levels": {
+        "starter": "Chicago hot dogs have lots on top! They never have ketchup.",
+        "early": "A Chicago hot dog has mustard, relish, and a pickle. But it never has ketchup!",
+        "growing": "A Chicago style hot dog comes on a poppy seed bun. It has mustard, onions, bright green relish, a pickle, tomato, peppers, and celery salt. But never ketchup!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Chicago is famous for a popcorn mix of sweet caramel corn and cheesy cheddar corn in the same bag. Popcorn is the official state snack of Illinois.",
+      "levels": {
+        "starter": "Chicago is famous for a popcorn mix! It is sweet and cheesy.",
+        "early": "Chicago is famous for a popcorn mix. It has sweet caramel corn and cheesy cheddar corn! Popcorn is the Illinois state snack.",
+        "growing": "Chicago is famous for mixing sweet caramel corn and cheesy cheddar corn in one bag. Popcorn is even the official state snack of Illinois!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Chicago's flag has four red stars on a white and blue background. Each star stands for an important event in the city's story, and you see the flag everywhere, even on T-shirts.",
+      "levels": {
+        "starter": "Chicago's flag has four red stars. You see it everywhere!",
+        "early": "Chicago's flag has four red stars on white and blue. Each star stands for an important event!",
+        "growing": "Chicago's flag has four red stars on a white and blue background. Each star stands for an important event in the city's story. You see the flag everywhere, even on T-shirts!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Chicago is nicknamed the Windy City. Some say it is because of the breeze off the lake, and others say it is because its politicians long ago were full of hot air.",
+      "levels": {
+        "starter": "Chicago is the Windy City! It may be the lake breeze.",
+        "early": "Chicago is the Windy City. Some say it is the lake breeze. Others say its old leaders were full of hot air!",
+        "growing": "Chicago is nicknamed the Windy City. Some say it is because of the breeze off the lake. Others say its politicians long ago were full of hot air!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Chicago has grand old churches, synagogues, mosques, and temples. Just north of the city stands a Baha'i temple with nine sides and a lacy white dome.",
+      "levels": {
+        "starter": "Chicago has many places to pray. Close by, a temple has nine sides!",
+        "early": "Chicago has old churches, synagogues, mosques, and temples. Nearby, a Baha'i temple has nine sides! Its white dome looks lacy.",
+        "growing": "Chicago has grand old churches, synagogues, mosques, and temples. Just north of the city, a Baha'i temple has nine sides. It has a lacy white dome!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Chicago is the biggest city in Illinois, but the state capital is Springfield. Chicago is run by a mayor and a city council with 50 members, one for each neighborhood area.",
+      "levels": {
+        "starter": "Chicago is the biggest city in Illinois. But it is not the capital!",
+        "early": "Chicago is the biggest city in Illinois. But Springfield is the capital! Chicago has a mayor and a city council.",
+        "growing": "Chicago is the biggest city in Illinois, but the state capital is Springfield. Chicago is run by a mayor and a city council with 50 members."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The Chicago Cubs play baseball at Wrigley Field, a ballpark more than 100 years old where the outfield walls are covered in green ivy.",
+      "levels": {
+        "starter": "The Cubs play at Wrigley Field. Its walls are covered in ivy!",
+        "early": "The Chicago Cubs play baseball at Wrigley Field. It is over 100 years old! The outfield walls are covered in green ivy.",
+        "growing": "The Chicago Cubs play baseball at Wrigley Field, a ballpark more than 100 years old. Its outfield walls are covered in green ivy!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every year around Saint Patrick's Day, the Chicago River is dyed bright green for the parade. The color is safe for the fish and fades away after a few hours.",
+      "levels": {
+        "starter": "The Chicago River turns bright green! It is for a parade.",
+        "early": "For Saint Patrick's Day, the Chicago River is dyed green! The color is safe for the fish.",
+        "growing": "Around Saint Patrick's Day, the Chicago River is dyed bright green for the parade. The color is safe for the fish and fades after a few hours."
+      }
+    }
   ]
 }

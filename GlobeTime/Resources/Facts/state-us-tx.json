@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "Texas is the second biggest state in the country. It is so large that the whole country of France could fit inside it." },
-    { "topic": "geography", "text": "Driving across Texas from east to west takes more than 12 hours, even on the highway without stopping!" },
-    { "topic": "geography", "text": "The Rio Grande is a long river that forms the border between Texas and Mexico. In Big Bend National Park, it curves through deep canyons." },
-    { "topic": "geography", "text": "Padre Island is the longest barrier island in the world, stretching about 113 miles along the Gulf of Mexico." },
-    { "topic": "population", "text": "About 30 million people live in Texas, more than in any state except California. Houston is the biggest city, and Austin is the capital." },
-    { "topic": "language", "text": "Many Texans speak both English and Spanish. Lots of city names are Spanish too, like San Antonio, El Paso, and Amarillo, which means yellow." },
-    { "topic": "culture", "text": "Cowboy boots and wide-brimmed hats are a proud part of Texas life, and the rodeo in Houston is one of the largest in the world." },
-    { "topic": "culture", "text": "Texans say that everything is bigger in Texas. One ranch, the King Ranch, covers more land than the entire state of Rhode Island!" },
-    { "topic": "food", "text": "Texas barbecue means beef brisket smoked slowly over wood for many hours until it is tender enough to pull apart with your fingers." },
-    { "topic": "food", "text": "Chili is the official state dish of Texas. Texas is also the home of Tex-Mex food, a tasty mix of Texan and Mexican cooking, like sizzling fajitas and cheesy enchiladas." },
-    { "topic": "food", "text": "The pecan is the state tree of Texas, and pecan pie is a favorite dessert at Thanksgiving tables all across the state." },
-    { "topic": "religion", "text": "Many Texans are Christian. In San Antonio, five stone missions built by Spanish priests about 300 years ago still stand, and some still hold Sunday services." },
-    { "topic": "history", "text": "Texas was once its own country! For about ten years, it was called the Republic of Texas before it joined the United States." },
-    { "topic": "history", "text": "In 1901, drillers near Beaumont struck oil at a place called Spindletop, and a fountain of oil shot more than 100 feet into the air for nine days." },
-    { "topic": "landmarks", "text": "The Alamo in San Antonio is an old stone building that began as a church built by Spanish missionaries almost 300 years ago." },
-    { "topic": "landmarks", "text": "The River Walk in San Antonio is a winding path along the river, one level below the streets, lined with cafes and colorful umbrellas." },
-    { "topic": "landmarks", "text": "The Texas State Capitol in Austin is made of pink granite and stands taller than the United States Capitol in Washington." },
-    { "topic": "science", "text": "Mission Control in Houston talks to astronauts in space. When people first landed on the Moon, the first word they spoke back to Earth was Houston." },
-    { "topic": "animals", "text": "Texas longhorn cattle have enormous horns that can stretch more than six feet from tip to tip, wider than a car." },
-    { "topic": "animals", "text": "Every summer evening, more than a million bats fly out from under the Congress Avenue Bridge in Austin to hunt for insects." },
-    { "topic": "animals", "text": "The armadillo is the small state mammal of Texas. It wears a shell like armor and can roll up when it feels scared." },
-    { "topic": "sports", "text": "Football is a very big deal in Texas. Some small towns have high school stadiums that hold more fans than the town has people!" },
-    { "topic": "music", "text": "Austin calls itself the Live Music Capital of the World, with hundreds of places to hear bands play on any night of the week." },
-    { "topic": "holidays", "text": "Juneteenth, a holiday that celebrates freedom, began in Galveston, Texas. It is now celebrated across the country with parades, music, and picnics." },
-    { "topic": "government", "text": "The Texas flag has one big white star, which is why Texas is called the Lone Star State." }
+    {
+      "topic": "geography",
+      "text": "Texas is the second biggest state in the country. It is so large that the whole country of France could fit inside it.",
+      "levels": {
+        "starter": "Texas is very, very big!",
+        "early": "Texas is the second biggest state. The whole country of France could fit inside!",
+        "growing": "Texas is the second biggest state in the country. It is so big that the whole country of France could fit inside it!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Driving across Texas from east to west takes more than 12 hours, even on the highway without stopping!",
+      "levels": {
+        "starter": "Crossing Texas by car takes so long!",
+        "early": "Driving across Texas takes more than 12 hours. That is without stopping!",
+        "growing": "Driving across Texas from east to west takes more than 12 hours. That is even on the highway without stopping!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Rio Grande is a long river that forms the border between Texas and Mexico. In Big Bend National Park, it curves through deep canyons.",
+      "levels": {
+        "starter": "A long river runs by Texas. Mexico is on the other side!",
+        "early": "The Rio Grande is a long river. It is the border between Texas and Mexico.",
+        "growing": "The Rio Grande is a long river between Texas and Mexico. In Big Bend National Park, it curves through deep canyons."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Padre Island is the longest barrier island in the world, stretching about 113 miles along the Gulf of Mexico.",
+      "levels": {
+        "starter": "Padre Island is so long! It sits by the sea.",
+        "early": "Padre Island is the longest barrier island in the world. It is over 100 miles long!",
+        "growing": "Padre Island is the longest barrier island in the world. It stretches about 113 miles along the Gulf of Mexico."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 30 million people live in Texas, more than in any state except California. Houston is the biggest city, and Austin is the capital.",
+      "levels": {
+        "starter": "So many people live in Texas!",
+        "early": "About 30 million people live in Texas. Houston is the biggest city. Austin is the capital.",
+        "growing": "About 30 million people live in Texas, more than any state except California. Houston is the biggest city, and Austin is the capital."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Many Texans speak both English and Spanish. Lots of city names are Spanish too, like San Antonio, El Paso, and Amarillo, which means yellow.",
+      "levels": {
+        "starter": "Many Texans speak English and Spanish. Amarillo means yellow!",
+        "early": "Many Texans speak English and Spanish. Lots of city names are Spanish too!",
+        "growing": "Many Texans speak both English and Spanish. Lots of city names are Spanish, like San Antonio and El Paso. Amarillo means yellow!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Cowboy boots and wide-brimmed hats are a proud part of Texas life, and the rodeo in Houston is one of the largest in the world.",
+      "levels": {
+        "starter": "People in Texas love cowboy boots. Houston has a huge rodeo!",
+        "early": "Cowboy boots and wide hats are part of Texas life. The Houston rodeo is very big!",
+        "growing": "Cowboy boots and wide-brimmed hats are a proud part of Texas life. The rodeo in Houston is one of the largest in the world."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Texans say that everything is bigger in Texas. One ranch, the King Ranch, covers more land than the entire state of Rhode Island!",
+      "levels": {
+        "starter": "Everything is bigger in Texas! One ranch is so big.",
+        "early": "Texans say everything is bigger in Texas. The King Ranch is bigger than Rhode Island!",
+        "growing": "Texans say that everything is bigger in Texas. One ranch, the King Ranch, covers more land than the whole state of Rhode Island!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Texas barbecue means beef brisket smoked slowly over wood for many hours until it is tender enough to pull apart with your fingers.",
+      "levels": {
+        "starter": "Texas beef cooks a long time. It gets so soft!",
+        "early": "Texas barbecue is beef smoked over wood for hours. It gets soft enough to pull apart!",
+        "growing": "Texas barbecue means beef brisket smoked slowly over wood for many hours. It gets tender enough to pull apart with your fingers!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Chili is the official state dish of Texas. Texas is also the home of Tex-Mex food, a tasty mix of Texan and Mexican cooking, like sizzling fajitas and cheesy enchiladas.",
+      "levels": {
+        "starter": "Chili is the state dish. Texas has Tex-Mex food too!",
+        "early": "Chili is the state dish of Texas. Texas is also home to Tex-Mex food, like fajitas!",
+        "growing": "Chili is the official state dish of Texas. Texas is also home to Tex-Mex food, a mix of Texan and Mexican cooking."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The pecan is the state tree of Texas, and pecan pie is a favorite dessert at Thanksgiving tables all across the state.",
+      "levels": {
+        "starter": "The pecan is the state tree. People love pecan pie!",
+        "early": "The pecan is the state tree of Texas. Pecan pie is a Thanksgiving favorite!",
+        "growing": "The pecan is the state tree of Texas. Pecan pie is a favorite dessert at Thanksgiving tables all across the state."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many Texans are Christian. In San Antonio, five stone missions built by Spanish priests about 300 years ago still stand, and some still hold Sunday services.",
+      "levels": {
+        "starter": "Many Texans are Christian. Some old churches still stand!",
+        "early": "Many Texans are Christian. In San Antonio, five old stone missions still stand. Some still hold services.",
+        "growing": "Many Texans are Christian. Spanish priests built five stone missions in San Antonio about 300 years ago. They still stand, and some still hold Sunday services."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Texas was once its own country! For about ten years, it was called the Republic of Texas before it joined the United States.",
+      "levels": {
+        "starter": "Texas was once its own country!",
+        "early": "Texas was once its own country! It was called the Republic of Texas.",
+        "growing": "Texas was once its own country! For about ten years, it was the Republic of Texas. Then it joined the United States."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1901, drillers near Beaumont struck oil at a place called Spindletop, and a fountain of oil shot more than 100 feet into the air for nine days.",
+      "levels": {
+        "starter": "Oil shot up out of the ground. It went so high!",
+        "early": "Long ago, workers struck oil near Beaumont. Oil shot up for nine days!",
+        "growing": "In 1901, drillers struck oil near Beaumont at a place called Spindletop. A fountain of oil shot over 100 feet high for nine days!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Alamo in San Antonio is an old stone building that began as a church built by Spanish missionaries almost 300 years ago.",
+      "levels": {
+        "starter": "The Alamo is very old. It began as a church.",
+        "early": "The Alamo in San Antonio is an old stone building. It began as a church!",
+        "growing": "The Alamo in San Antonio is an old stone building. It began as a church built by Spanish missionaries almost 300 years ago."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The River Walk in San Antonio is a winding path along the river, one level below the streets, lined with cafes and colorful umbrellas.",
+      "levels": {
+        "starter": "A river path winds through San Antonio! It has bright umbrellas.",
+        "early": "The River Walk winds along a river in San Antonio. It is below the streets!",
+        "growing": "The River Walk in San Antonio is a winding path along the river. It sits one level below the streets, lined with cafes and colorful umbrellas."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Texas State Capitol in Austin is made of pink granite and stands taller than the United States Capitol in Washington.",
+      "levels": {
+        "starter": "The Texas capitol is pink. It is very tall!",
+        "early": "The Texas Capitol in Austin is made of pink stone. It is taller than the Capitol in Washington!",
+        "growing": "The Texas State Capitol in Austin is made of pink granite. It is even taller than the United States Capitol in Washington!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Mission Control in Houston talks to astronauts in space. When people first landed on the Moon, the first word they spoke back to Earth was Houston.",
+      "levels": {
+        "starter": "Mission Control is in Houston. It talks to astronauts!",
+        "early": "Mission Control in Houston talks to astronauts. The first word from the Moon was Houston!",
+        "growing": "Mission Control in Houston talks to astronauts in space. When people first landed on the Moon, their first word back to Earth was Houston!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Texas longhorn cattle have enormous horns that can stretch more than six feet from tip to tip, wider than a car.",
+      "levels": {
+        "starter": "Longhorn cows have very big horns. They are wider than a car!",
+        "early": "Texas longhorn cattle have huge horns. They can stretch over six feet wide!",
+        "growing": "Texas longhorn cattle have enormous horns. They can stretch more than six feet from tip to tip, wider than a car!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Every summer evening, more than a million bats fly out from under the Congress Avenue Bridge in Austin to hunt for insects.",
+      "levels": {
+        "starter": "Lots of bats live under a bridge. They fly out each summer evening!",
+        "early": "Over a million bats live under a bridge in Austin. Each summer evening, they fly out to hunt bugs!",
+        "growing": "More than a million bats fly out from under the Congress Avenue Bridge in Austin. They do it every summer evening, hunting for insects."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The armadillo is the small state mammal of Texas. It wears a shell like armor and can roll up when it feels scared.",
+      "levels": {
+        "starter": "The armadillo has a shell. It can roll up!",
+        "early": "The armadillo is the state mammal of Texas. It can roll up when scared!",
+        "growing": "The armadillo is the small state mammal of Texas. It has a shell like armor, and it can roll up when it feels scared."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Football is a very big deal in Texas. Some small towns have high school stadiums that hold more fans than the town has people!",
+      "levels": {
+        "starter": "Texas loves football! Small towns have big games. More fans come than live there!",
+        "early": "Football is a big deal in Texas. Some town stadiums hold more people than the town!",
+        "growing": "Football is a very big deal in Texas. Some small Texas towns have high school stadiums with more seats than people in town!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Austin calls itself the Live Music Capital of the World, with hundreds of places to hear bands play on any night of the week.",
+      "levels": {
+        "starter": "Austin loves music. You can hear bands every night!",
+        "early": "Austin calls itself the Live Music Capital of the World. Bands play every night!",
+        "growing": "Austin calls itself the Live Music Capital of the World. There are hundreds of places to hear bands on any night of the week."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Juneteenth, a holiday that celebrates freedom, began in Galveston, Texas. It is now celebrated across the country with parades, music, and picnics.",
+      "levels": {
+        "starter": "Juneteenth began in Texas. It is a day for freedom!",
+        "early": "Juneteenth is a holiday for freedom. It began in Galveston, Texas. Now people all over celebrate it!",
+        "growing": "Juneteenth is a holiday that celebrates freedom, and it began in Galveston, Texas. People across the country celebrate it with parades, music, and picnics."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The Texas flag has one big white star, which is why Texas is called the Lone Star State.",
+      "levels": {
+        "starter": "The Texas flag has one big star!",
+        "early": "The Texas flag has one big white star. Texas is the Lone Star State!",
+        "growing": "The Texas flag has one big white star. That is why Texas is called the Lone Star State."
+      }
+    }
   ]
 }

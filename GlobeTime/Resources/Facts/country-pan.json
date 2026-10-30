@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-north-america",
   "facts": [
-    { "topic": "geography", "text": "Panama is a thin, S-shaped strip of land that connects North America and South America. In some spots it is only about 30 miles wide." },
-    { "topic": "geography", "text": "Because Panama bends like the letter S, the Pacific Ocean is actually to the south of Panama City and the Caribbean Sea is to the north, not west and east as you might expect." },
-    { "topic": "landmarks", "text": "The Panama Canal is a giant waterway cut across the country so ships can sail between the Atlantic and Pacific Oceans instead of going all the way around South America." },
-    { "topic": "science", "text": "Ships in the Panama Canal are lifted about 85 feet by giant water elevators called locks, then gently lowered again on the other side." },
-    { "topic": "history", "text": "The Panama Canal took about ten years to build and opened in 1914. Before it existed, a ship sailing from New York to San Francisco had to travel about 8,000 extra miles." },
-    { "topic": "history", "text": "Panama was the first place in the Americas where Europeans saw the Pacific Ocean, when the explorer Balboa crossed the jungle in 1513." },
-    { "topic": "culture", "text": "The pollera is Panama's beautiful traditional dress, a white gown covered with colorful embroidery, worn with sparkling hair ornaments called tembleques." },
-    { "topic": "culture", "text": "The Guna people of Panama's islands sew colorful cloth pictures called molas, layering fabric to make birds, fish, and patterns." },
-    { "topic": "food", "text": "Sancocho, a hearty chicken soup with root vegetables and herbs, is Panama's beloved national dish." },
-    { "topic": "food", "text": "Patacones are slices of green plantain that are fried, smashed flat, and fried again until crispy. Kids eat them like french fries." },
-    { "topic": "food", "text": "Panama grows some of the finest coffee in the world on the cool slopes of Volcan Baru. One kind, called Geisha, is among the most expensive coffee anywhere." },
-    { "topic": "religion", "text": "Most Panamanians are Christian, and many are Catholic. Towns celebrate their patron saints with parades, music, and fireworks." },
-    { "topic": "language", "text": "Spanish is the official language of Panama. Because of the canal and the country's history, many people also speak English." },
-    { "topic": "language", "text": "Several Indigenous peoples in Panama, like the Guna and the Embera, still speak their own languages along with Spanish." },
-    { "topic": "population", "text": "About 4.4 million people live in Panama, and almost half of them live in and around Panama City." },
-    { "topic": "landmarks", "text": "Panama City is one of the only capital cities in the world with a rainforest inside its city limits, where sloths and toucans live minutes from skyscrapers." },
-    { "topic": "animals", "text": "Panama is home to sloths, howler monkeys, toucans, and nearly 1,000 kinds of birds, even though the whole country is smaller than South Carolina." },
-    { "topic": "animals", "text": "The harpy eagle, Panama's national bird, is one of the most powerful eagles on Earth, with talons as big as a grizzly bear's claws." },
-    { "topic": "science", "text": "Barro Colorado Island became an island when the canal flooded the land around it. Scientists have studied its rainforest animals and plants for about 100 years." },
-    { "topic": "sports", "text": "Baseball is a favorite sport in Panama, and the country has sent many star players to the big leagues in the United States." },
-    { "topic": "music", "text": "Panama's folk music, called tipico, features the accordion and lively drums, and people dance to it at fairs and festivals all over the country." },
-    { "topic": "holidays", "text": "Carnival in Panama is a four-day party with parades and costumes. Big trucks called culecos spray the dancing crowds with water to cool them down." },
-    { "topic": "fun", "text": "Panama shares its name with a famous straw hat, but Panama hats are actually made in Ecuador!" },
-    { "topic": "government", "text": "Panama uses the United States dollar as its paper money, along with its own coins called balboas, named after the explorer." },
-    { "topic": "geography", "text": "Volcan Baru is Panama's highest point at about 11,400 feet. On a clear day you can see both the Pacific Ocean and the Caribbean Sea from the top." }
+    {
+      "topic": "geography",
+      "text": "Panama is a thin, S-shaped strip of land that connects North America and South America. In some spots it is only about 30 miles wide.",
+      "levels": {
+        "starter": "Panama is a thin strip of land. It links North and South America!",
+        "early": "Panama is a thin, S-shaped strip of land. It joins North and South America!",
+        "growing": "Panama is a thin, S-shaped strip of land that connects North and South America. In some spots, it is only about 30 miles wide!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Because Panama bends like the letter S, the Pacific Ocean is actually to the south of Panama City and the Caribbean Sea is to the north, not west and east as you might expect.",
+      "levels": {
+        "starter": "Panama bends like an S. The Pacific is south of Panama City!",
+        "early": "Panama bends like the letter S. So the Pacific is south of Panama City! The Caribbean is north.",
+        "growing": "Because Panama bends like the letter S, the Pacific Ocean is south of Panama City. The Caribbean Sea is north. You might expect west and east instead!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Panama Canal is a giant waterway cut across the country so ships can sail between the Atlantic and Pacific Oceans instead of going all the way around South America.",
+      "levels": {
+        "starter": "The Panama Canal cuts across the land. Big ships sail through it!",
+        "early": "The Panama Canal is a giant waterway. Ships use it to sail between two oceans!",
+        "growing": "The Panama Canal is a giant waterway cut across the country. Ships use it to sail between the Atlantic and Pacific Oceans. They do not have to go around South America!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Ships in the Panama Canal are lifted about 85 feet by giant water elevators called locks, then gently lowered again on the other side.",
+      "levels": {
+        "starter": "Water lifts ships up in the canal! Then they go back down.",
+        "early": "Ships in the Panama Canal go up about 85 feet! Water elevators called locks lift them.",
+        "growing": "Giant water elevators called locks lift ships in the Panama Canal about 85 feet. Then the ships are gently lowered on the other side."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The Panama Canal took about ten years to build and opened in 1914. Before it existed, a ship sailing from New York to San Francisco had to travel about 8,000 extra miles.",
+      "levels": {
+        "starter": "Building the canal took years. Now ships take a shorter trip!",
+        "early": "The Panama Canal took about ten years to build. Before it, ships had to sail much farther!",
+        "growing": "The Panama Canal took about ten years to build and opened in 1914. Before it, a ship from New York to San Francisco sailed about 8,000 extra miles!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Panama was the first place in the Americas where Europeans saw the Pacific Ocean, when the explorer Balboa crossed the jungle in 1513.",
+      "levels": {
+        "starter": "Balboa crossed a jungle in Panama. Then he saw the Pacific!",
+        "early": "Balboa crossed the jungle in Panama in 1513. There, Europeans first saw the Pacific from the Americas!",
+        "growing": "Panama was the first place in the Americas where Europeans saw the Pacific Ocean. It happened when the explorer Balboa crossed the jungle in 1513."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The pollera is Panama's beautiful traditional dress, a white gown covered with colorful embroidery, worn with sparkling hair ornaments called tembleques.",
+      "levels": {
+        "starter": "The pollera is a white dress. It has bright stitches!",
+        "early": "The pollera is the traditional dress of Panama. It is white with colorful stitches!",
+        "growing": "The pollera is Panama's beautiful traditional dress. It is a white gown covered with colorful embroidery. Sparkling hair ornaments called tembleques go with it!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Guna people of Panama's islands sew colorful cloth pictures called molas, layering fabric to make birds, fish, and patterns.",
+      "levels": {
+        "starter": "The Guna people sew cloth pictures. They make birds and fish!",
+        "early": "The Guna people sew bright cloth pictures called molas. They show birds, fish, and patterns!",
+        "growing": "The Guna people of Panama's islands sew colorful cloth pictures called molas. They layer fabric to make birds, fish, and patterns."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Sancocho, a hearty chicken soup with root vegetables and herbs, is Panama's beloved national dish.",
+      "levels": {
+        "starter": "Sancocho is a chicken soup. People in Panama love it!",
+        "early": "Sancocho is the national dish of Panama. It is a hearty chicken soup with vegetables!",
+        "growing": "Panama's beloved national dish is sancocho. It is a hearty chicken soup with root vegetables and herbs."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Patacones are slices of green plantain that are fried, smashed flat, and fried again until crispy. Kids eat them like french fries.",
+      "levels": {
+        "starter": "Patacones are fried two times! Kids eat them like fries.",
+        "early": "Patacones are slices of green plantain. They are fried, smashed flat, and fried again!",
+        "growing": "Patacones are slices of green plantain. They are fried, smashed flat, and fried again until crispy. Kids eat them like french fries!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Panama grows some of the finest coffee in the world on the cool slopes of Volcan Baru. One kind, called Geisha, is among the most expensive coffee anywhere.",
+      "levels": {
+        "starter": "Panama grows very good coffee! It grows on a volcano.",
+        "early": "Panama grows some of the best coffee in the world. One kind costs a lot!",
+        "growing": "Some of the world's finest coffee grows on the slopes of Volcan Baru in Panama. One kind, called Geisha, is among the most expensive coffees anywhere."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most Panamanians are Christian, and many are Catholic. Towns celebrate their patron saints with parades, music, and fireworks.",
+      "levels": {
+        "starter": "Towns in Panama honor their saints. They have parades and fireworks!",
+        "early": "Most people in Panama are Christian. Towns have parades and fireworks for their patron saints!",
+        "growing": "Most Panamanians are Christian, and many of them are Catholic. Each town honors its patron saint with parades, music, and fireworks!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Spanish is the official language of Panama. Because of the canal and the country's history, many people also speak English.",
+      "levels": {
+        "starter": "People in Panama speak Spanish. Many speak English too!",
+        "early": "Spanish is the main language of Panama. Many people also speak English because of the canal!",
+        "growing": "Spanish is the official language of Panama. Many people also speak English because of the canal and the country's history."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Several Indigenous peoples in Panama, like the Guna and the Embera, still speak their own languages along with Spanish.",
+      "levels": {
+        "starter": "The Guna have their own language. They speak Spanish too.",
+        "early": "The Guna and Embera speak their own languages. They speak Spanish too!",
+        "growing": "Several Indigenous peoples in Panama, like the Guna and Embera, still speak their own languages. They speak Spanish too."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 4.4 million people live in Panama, and almost half of them live in and around Panama City.",
+      "levels": {
+        "starter": "Many people live in Panama City!",
+        "early": "More than 4 million people live in Panama. Almost half live in or near Panama City!",
+        "growing": "About 4.4 million people live in Panama. Almost half of them live in and around Panama City."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Panama City is one of the only capital cities in the world with a rainforest inside its city limits, where sloths and toucans live minutes from skyscrapers.",
+      "levels": {
+        "starter": "Panama City has a rainforest! Sloths live there.",
+        "early": "Panama City has a rainforest inside the city! Sloths and toucans live near skyscrapers.",
+        "growing": "Panama City has a rainforest inside its city limits. Few other capitals in the world do! Sloths and toucans live minutes from skyscrapers."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Panama is home to sloths, howler monkeys, toucans, and nearly 1,000 kinds of birds, even though the whole country is smaller than South Carolina.",
+      "levels": {
+        "starter": "Panama has sloths and monkeys. It has so many birds!",
+        "early": "Panama has nearly 1,000 kinds of birds! But it is smaller than South Carolina.",
+        "growing": "Panama is home to sloths, howler monkeys, toucans, and nearly 1,000 kinds of birds. Yet the whole country is smaller than South Carolina!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The harpy eagle, Panama's national bird, is one of the most powerful eagles on Earth, with talons as big as a grizzly bear's claws.",
+      "levels": {
+        "starter": "The harpy eagle is very strong. Its claws are so big!",
+        "early": "The harpy eagle is the national bird of Panama. Its claws are as big as a bear's!",
+        "growing": "The harpy eagle is Panama's national bird. It is one of the most powerful eagles on Earth. Its talons are as big as a grizzly bear's claws!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Barro Colorado Island became an island when the canal flooded the land around it. Scientists have studied its rainforest animals and plants for about 100 years.",
+      "levels": {
+        "starter": "Barro Colorado became an island! Water flooded the land around it.",
+        "early": "The canal flooded the land around Barro Colorado. It became an island! Scientists study it.",
+        "growing": "When the canal flooded the land around it, Barro Colorado became an island. For about 100 years, scientists have studied its rainforest animals and plants."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Baseball is a favorite sport in Panama, and the country has sent many star players to the big leagues in the United States.",
+      "levels": {
+        "starter": "Panama loves baseball! Many star players come from there.",
+        "early": "Baseball is a favorite sport in Panama. Many Panama stars have played in the big leagues!",
+        "growing": "Baseball is a favorite sport in Panama. The country has sent many star players to the big leagues in the United States."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Panama's folk music, called tipico, features the accordion and lively drums, and people dance to it at fairs and festivals all over the country.",
+      "levels": {
+        "starter": "Panama has fun folk music. People dance at fairs!",
+        "early": "Panama's folk music is called tipico. It has an accordion and lively drums!",
+        "growing": "Panama's folk music, called tipico, features the accordion and lively drums. People dance to it at fairs and festivals all over the country."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Carnival in Panama is a four-day party with parades and costumes. Big trucks called culecos spray the dancing crowds with water to cool them down.",
+      "levels": {
+        "starter": "Carnival in Panama is a big party! Trucks spray water on dancers.",
+        "early": "Carnival in Panama lasts four days. Big trucks spray water on dancers to cool them down!",
+        "growing": "Panama's Carnival is a four-day party with parades and costumes. To cool everyone down, big trucks called culecos spray the dancing crowds with water!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Panama shares its name with a famous straw hat, but Panama hats are actually made in Ecuador!",
+      "levels": {
+        "starter": "Panama hats are not made in Panama! They come from Ecuador.",
+        "early": "A famous straw hat is called a Panama hat. But Panama hats are made in Ecuador!",
+        "growing": "Panama shares its name with a famous straw hat. But Panama hats are actually made in Ecuador, not Panama!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Panama uses the United States dollar as its paper money, along with its own coins called balboas, named after the explorer.",
+      "levels": {
+        "starter": "Panama uses American dollars. It has its own coins too!",
+        "early": "Panama uses the United States dollar for paper money. Its own coins are called balboas!",
+        "growing": "Panama uses the United States dollar as its paper money. It also has its own coins called balboas, named after the explorer."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Volcan Baru is Panama's highest point at about 11,400 feet. On a clear day you can see both the Pacific Ocean and the Caribbean Sea from the top.",
+      "levels": {
+        "starter": "Volcan Baru is Panama's top spot. It shows an ocean and a sea!",
+        "early": "Volcan Baru is the highest point in Panama. On clear days, you see the Pacific and Caribbean!",
+        "growing": "Volcan Baru is Panama's highest point, at about 11,400 feet. On a clear day, the top shows both the Pacific Ocean and the Caribbean Sea!"
+      }
+    }
   ]
 }

@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-dc",
   "facts": [
-    { "topic": "government", "text": "Washington is the capital of the United States, where the president lives and works in the White House and Congress makes laws in the Capitol building." },
-    { "topic": "government", "text": "The city is not part of any state. It is a special area called the District of Columbia, which is what the letters D.C. stand for." },
-    { "topic": "landmarks", "text": "The Washington Monument is a tall white stone obelisk about 555 feet high, built to honor George Washington, and for a few years it was the tallest building in the world." },
-    { "topic": "landmarks", "text": "The Lincoln Memorial has a giant marble statue of Abraham Lincoln sitting in a chair. It is about 19 feet tall, and if Lincoln stood up he would be about 28 feet tall." },
-    { "topic": "landmarks", "text": "The Capitol, where Congress meets, has a huge white dome topped by a bronze statue called Freedom, and the dome is made of nearly nine million pounds of iron." },
-    { "topic": "landmarks", "text": "The White House has 132 rooms, 35 bathrooms, a movie theater, a bowling alley, and a swimming pool, and every president since John Adams in 1800 has lived there." },
-    { "topic": "landmarks", "text": "The Smithsonian is a group of free museums in Washington, and its Air and Space Museum holds the Wright brothers' first airplane and a moon rock you can touch." },
-    { "topic": "culture", "text": "The Library of Congress in Washington is the biggest library in the world, with more than 170 million books, maps, photos, and recordings on about 838 miles of shelves." },
-    { "topic": "culture", "text": "Every spring, about 3,000 cherry trees around the Tidal Basin burst into pink and white blossoms. They were a gift from Tokyo, Japan, in 1912, and the city holds a festival." },
-    { "topic": "food", "text": "Washington's favorite local food is the half-smoke, a smoky sausage on a bun covered with chili, mustard, and onions, famous at a diner called Ben's Chili Bowl." },
-    { "topic": "food", "text": "Washington has its own special sauce called mumbo sauce, sweet, tangy, and red, which people pour over fried chicken wings and french fries." },
-    { "topic": "food", "text": "The Senate restaurant inside the Capitol has served the same navy bean soup every single day for more than 100 years, because of an old rule that it must stay on the menu." },
-    { "topic": "language", "text": "Most people in Washington speak English, but because embassies from nearly every country in the world are in the city, you can hear dozens of languages on its streets." },
-    { "topic": "population", "text": "About 700,000 people live in Washington, and every weekday hundreds of thousands more pour in from Maryland and Virginia to work." },
-    { "topic": "religion", "text": "The Washington National Cathedral took 83 years to build, and high on one of its towers is a carved stone head of Darth Vader, designed by a kid who won a contest." },
-    { "topic": "religion", "text": "People of many faiths worship in Washington, from the Basilica of the National Shrine, the largest Catholic church in North America, to the Islamic Center with its tall minaret." },
-    { "topic": "geography", "text": "Washington sits on the Potomac River, between the states of Maryland and Virginia, and the river flows on to the Chesapeake Bay and then the Atlantic Ocean." },
-    { "topic": "geography", "text": "The city was first drawn as a diamond ten miles on each side, but the part on the Virginia side was later given back, so it is now about 68 square miles." },
-    { "topic": "history", "text": "George Washington picked the spot for the capital in 1791, and a French engineer named Pierre L'Enfant planned wide avenues spreading out like the spokes of a wheel." },
-    { "topic": "history", "text": "In 1963, Martin Luther King Junior stood on the steps of the Lincoln Memorial and gave his famous I Have a Dream speech to a crowd of about 250,000 people." },
-    { "topic": "animals", "text": "The National Zoo in Washington is free to visit, and it has been famous for giant pandas since 1972, when China sent two of them as a gift." },
-    { "topic": "sports", "text": "At Washington Nationals baseball games, giant foam-headed mascots of presidents like George Washington and Abe Lincoln race around the field in the fourth inning." },
-    { "topic": "music", "text": "Two famous musicians were born in Washington: John Philip Sousa, who wrote rousing marches for bands, and Duke Ellington, one of the greatest jazz composers ever." },
-    { "topic": "science", "text": "The Hope Diamond, a deep blue gem about the size of a walnut, sits in Washington's Natural History Museum, and it is one of the most famous jewels in the world." },
-    { "topic": "fun", "text": "Washington has almost no skyscrapers, because an old law says buildings cannot be much taller than the street is wide, so the monuments stand out against the sky." }
+    {
+      "topic": "government",
+      "text": "Washington is the capital of the United States, where the president lives and works in the White House and Congress makes laws in the Capitol building.",
+      "levels": {
+        "starter": "The president lives in the White House! It is in Washington.",
+        "early": "Washington is the capital of the United States. The president lives and works in the White House!",
+        "growing": "Washington is the capital of the United States. The president lives and works in the White House. Congress makes laws in the Capitol building."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The city is not part of any state. It is a special area called the District of Columbia, which is what the letters D.C. stand for.",
+      "levels": {
+        "starter": "Washington is not in any state! It is a special place.",
+        "early": "Washington is not part of any state. It is a special area called the District of Columbia!",
+        "growing": "The city is not part of any state. It is a special area called the District of Columbia. That is what the letters stand for in Washington, D.C."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Washington Monument is a tall white stone obelisk about 555 feet high, built to honor George Washington, and for a few years it was the tallest building in the world.",
+      "levels": {
+        "starter": "The Washington Monument is very tall! It honors George Washington.",
+        "early": "The Washington Monument is about 555 feet tall! It honors George Washington. Once, it was the tallest building in the world!",
+        "growing": "The Washington Monument is a white stone obelisk about 555 feet high. It was built to honor George Washington. For a few years, it was the tallest building in the world!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Lincoln Memorial has a giant marble statue of Abraham Lincoln sitting in a chair. It is about 19 feet tall, and if Lincoln stood up he would be about 28 feet tall.",
+      "levels": {
+        "starter": "A giant Lincoln sits in a chair! Standing up, he would be huge.",
+        "early": "The Lincoln Memorial has a giant statue of Lincoln sitting. Standing up, he would be about 28 feet tall!",
+        "growing": "The Lincoln Memorial has a giant marble statue of Abraham Lincoln sitting in a chair. It is about 19 feet tall. If Lincoln stood up, he would be about 28 feet tall!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Capitol, where Congress meets, has a huge white dome topped by a bronze statue called Freedom, and the dome is made of nearly nine million pounds of iron.",
+      "levels": {
+        "starter": "The Capitol has a huge white dome! A statue stands on top.",
+        "early": "The Capitol has a huge white dome. A statue called Freedom stands on top! The dome is made of iron.",
+        "growing": "The Capitol, where Congress meets, has a huge white dome. A bronze statue called Freedom stands on top. The dome is made of nearly nine million pounds of iron!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The White House has 132 rooms, 35 bathrooms, a movie theater, a bowling alley, and a swimming pool, and every president since John Adams in 1800 has lived there.",
+      "levels": {
+        "starter": "The White House has a pool! It has a bowling alley too.",
+        "early": "The White House has 132 rooms and 35 bathrooms! It even has a movie theater and a bowling alley.",
+        "growing": "The White House has 132 rooms and 35 bathrooms. It even has a movie theater, a bowling alley, and a pool! Every president since John Adams has lived there."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Smithsonian is a group of free museums in Washington, and its Air and Space Museum holds the Wright brothers' first airplane and a moon rock you can touch.",
+      "levels": {
+        "starter": "The museums in Washington are free! You can touch a moon rock.",
+        "early": "The Smithsonian museums in Washington are free! One has the Wright brothers' first airplane. You can touch a moon rock there!",
+        "growing": "The Smithsonian is a group of free museums in Washington. Its Air and Space Museum holds the Wright brothers' first airplane. It also has a moon rock you can touch!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Library of Congress in Washington is the biggest library in the world, with more than 170 million books, maps, photos, and recordings on about 838 miles of shelves.",
+      "levels": {
+        "starter": "The Library of Congress is so big! No library in the world is bigger.",
+        "early": "The Library of Congress is the world's biggest library! It holds over 170 million books, maps, and more.",
+        "growing": "The Library of Congress in Washington is the biggest library in the world. It has more than 170 million books, maps, photos, and recordings. They sit on about 838 miles of shelves!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every spring, about 3,000 cherry trees around the Tidal Basin burst into pink and white blossoms. They were a gift from Tokyo, Japan, in 1912, and the city holds a festival.",
+      "levels": {
+        "starter": "Cherry trees bloom pink in Washington! They were a gift from Japan.",
+        "early": "Every spring, about 3,000 cherry trees bloom in Washington. They were a gift from Japan! The city holds a festival.",
+        "growing": "Every spring, about 3,000 cherry trees by the Tidal Basin bloom pink and white. They were a gift from Tokyo, Japan, in 1912. The city holds a festival!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Washington's favorite local food is the half-smoke, a smoky sausage on a bun covered with chili, mustard, and onions, famous at a diner called Ben's Chili Bowl.",
+      "levels": {
+        "starter": "Washington loves the half-smoke! It is a sausage with chili.",
+        "early": "Washington's favorite local food is the half-smoke. It is a smoky sausage covered with chili! It is famous at Ben's Chili Bowl.",
+        "growing": "Washington's favorite local food is the half-smoke. It is a smoky sausage on a bun covered with chili, mustard, and onions. A diner called Ben's Chili Bowl is famous for it!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Washington has its own special sauce called mumbo sauce, sweet, tangy, and red, which people pour over fried chicken wings and french fries.",
+      "levels": {
+        "starter": "Washington has mumbo sauce! It is sweet and red.",
+        "early": "Washington has its own mumbo sauce. It is sweet, tangy, and red! People pour it on wings and fries.",
+        "growing": "Washington has its own special sauce called mumbo sauce. It is sweet, tangy, and red. People pour it over fried chicken wings and french fries!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The Senate restaurant inside the Capitol has served the same navy bean soup every single day for more than 100 years, because of an old rule that it must stay on the menu.",
+      "levels": {
+        "starter": "The Capitol serves bean soup every day! It is an old rule.",
+        "early": "A restaurant in the Capitol serves bean soup every day! It has for more than 100 years. An old rule says so.",
+        "growing": "The Senate restaurant inside the Capitol serves navy bean soup every single day. It has done this for more than 100 years. An old rule says it must stay on the menu!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most people in Washington speak English, but because embassies from nearly every country in the world are in the city, you can hear dozens of languages on its streets.",
+      "levels": {
+        "starter": "In Washington, you hear many languages! Almost every country has an embassy there.",
+        "early": "Most people in Washington speak English. But nearly every country has an embassy there! So you hear dozens of languages.",
+        "growing": "Most people in Washington speak English. Embassies from nearly every country in the world are in the city. So you can hear dozens of languages on its streets!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 700,000 people live in Washington, and every weekday hundreds of thousands more pour in from Maryland and Virginia to work.",
+      "levels": {
+        "starter": "Lots of people live in Washington! Even more come to work.",
+        "early": "About 700,000 people live in Washington. Every weekday, many more come in to work!",
+        "growing": "About 700,000 people live in Washington. Every weekday, hundreds of thousands more pour in from Maryland and Virginia to work!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "The Washington National Cathedral took 83 years to build, and high on one of its towers is a carved stone head of Darth Vader, designed by a kid who won a contest.",
+      "levels": {
+        "starter": "The cathedral has a Darth Vader head! A kid drew it for a contest.",
+        "early": "The National Cathedral took 83 years to build! One tower has a stone head of Darth Vader. A kid designed it.",
+        "growing": "The Washington National Cathedral took 83 years to build. High on one of its towers is a carved stone head of Darth Vader. A kid who won a contest designed it!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "People of many faiths worship in Washington, from the Basilica of the National Shrine, the largest Catholic church in North America, to the Islamic Center with its tall minaret.",
+      "levels": {
+        "starter": "People of many faiths pray in Washington! There are churches and a mosque.",
+        "early": "People of many faiths worship in Washington. It has the largest Catholic church in North America! It also has an Islamic Center.",
+        "growing": "People of many faiths worship in Washington. The Basilica of the National Shrine is the largest Catholic church in North America. The Islamic Center has a tall minaret."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Washington sits on the Potomac River, between the states of Maryland and Virginia, and the river flows on to the Chesapeake Bay and then the Atlantic Ocean.",
+      "levels": {
+        "starter": "Washington is on a river! It flows to the ocean.",
+        "early": "Washington sits on the Potomac River, between Maryland and Virginia. The river flows on to the ocean!",
+        "growing": "Washington sits on the Potomac River, between Maryland and Virginia. The river flows on to the Chesapeake Bay and then the Atlantic Ocean."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The city was first drawn as a diamond ten miles on each side, but the part on the Virginia side was later given back, so it is now about 68 square miles.",
+      "levels": {
+        "starter": "Washington was first a diamond shape! Later, part was given back.",
+        "early": "Washington was first drawn as a diamond! Each side was ten miles long. Later, the Virginia part was given back.",
+        "growing": "The city was first drawn as a diamond ten miles on each side. Later, the Virginia part was given back. Now the city is about 68 square miles."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "George Washington picked the spot for the capital in 1791, and a French engineer named Pierre L'Enfant planned wide avenues spreading out like the spokes of a wheel.",
+      "levels": {
+        "starter": "George Washington picked the capital's spot! Wide streets spread out like a wheel.",
+        "early": "George Washington picked the spot for the capital. Pierre L'Enfant planned its wide avenues. They spread out like spokes of a wheel!",
+        "growing": "George Washington picked the spot for the capital in 1791. A French engineer named Pierre L'Enfant planned the city. Its wide avenues spread out like the spokes of a wheel!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1963, Martin Luther King Junior stood on the steps of the Lincoln Memorial and gave his famous I Have a Dream speech to a crowd of about 250,000 people.",
+      "levels": {
+        "starter": "Doctor King spoke at the Lincoln Memorial! His speech was I Have a Dream.",
+        "early": "Martin Luther King Junior spoke at the Lincoln Memorial. He gave his famous I Have a Dream speech! About 250,000 people came.",
+        "growing": "In 1963, Martin Luther King Junior stood on the steps of the Lincoln Memorial. He gave his famous I Have a Dream speech to about 250,000 people!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The National Zoo in Washington is free to visit, and it has been famous for giant pandas since 1972, when China sent two of them as a gift.",
+      "levels": {
+        "starter": "The zoo in Washington is free! It is famous for pandas.",
+        "early": "The National Zoo in Washington is free! It has been famous for giant pandas since 1972.",
+        "growing": "The National Zoo in Washington is free to visit. It has been famous for giant pandas since 1972. That year, China sent two of them as a gift!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "At Washington Nationals baseball games, giant foam-headed mascots of presidents like George Washington and Abe Lincoln race around the field in the fourth inning.",
+      "levels": {
+        "starter": "Giant foam presidents race at Nationals games! George Washington runs too.",
+        "early": "At Washington Nationals games, president mascots race! They have giant foam heads. George Washington and Abe Lincoln run too!",
+        "growing": "At Washington Nationals baseball games, giant foam-headed mascots of presidents race around the field. George Washington and Abe Lincoln run in the fourth inning!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Two famous musicians were born in Washington: John Philip Sousa, who wrote rousing marches for bands, and Duke Ellington, one of the greatest jazz composers ever.",
+      "levels": {
+        "starter": "Duke Ellington was born in Washington! He made great jazz.",
+        "early": "John Philip Sousa and Duke Ellington were born in Washington! Sousa wrote marches, and Ellington wrote jazz.",
+        "growing": "Two famous musicians were born in Washington. John Philip Sousa wrote rousing marches for bands. Duke Ellington was one of the greatest jazz composers ever!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Hope Diamond, a deep blue gem about the size of a walnut, sits in Washington's Natural History Museum, and it is one of the most famous jewels in the world.",
+      "levels": {
+        "starter": "The Hope Diamond is deep blue! It is the size of a walnut.",
+        "early": "The Hope Diamond is a deep blue gem! It is about the size of a walnut. It sits in a Washington museum.",
+        "growing": "The Hope Diamond is a deep blue gem about the size of a walnut. It sits in Washington's Natural History Museum. It is one of the most famous jewels in the world!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Washington has almost no skyscrapers, because an old law says buildings cannot be much taller than the street is wide, so the monuments stand out against the sky.",
+      "levels": {
+        "starter": "Washington has almost no tall towers! So the monuments stand out.",
+        "early": "Washington has almost no skyscrapers. An old law keeps buildings from being too tall!",
+        "growing": "Washington has almost no skyscrapers. An old law says buildings cannot be much taller than the street is wide. So the monuments stand out against the sky!"
+      }
+    }
   ]
 }

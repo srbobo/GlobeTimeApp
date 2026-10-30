@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-europe",
   "facts": [
-    { "topic": "geography", "text": "Norway's coast is cut by hundreds of fjords, long narrow arms of the sea with steep cliffs on both sides. Glaciers carved them during the ice ages." },
-    { "topic": "geography", "text": "Far up north in Norway, the sun does not set at all for weeks in summer. People call it the midnight sun. In winter, it stays dark for weeks instead." },
-    { "topic": "geography", "text": "Galdhopiggen is the highest mountain in Norway and in all of northern Europe, about 8,100 feet tall. Snow covers its top even in summer." },
-    { "topic": "geography", "text": "The Svalbard islands belong to Norway and lie halfway between the mainland and the North Pole. Polar bears roam there, and there are about as many bears as people." },
-    { "topic": "landmarks", "text": "Sognefjord, the longest fjord in Norway, reaches more than 120 miles inland. It is also one of the deepest, more than 4,000 feet down." },
-    { "topic": "landmarks", "text": "Preikestolen, or Pulpit Rock, is a flat-topped cliff that stands about 1,980 feet straight above a fjord. Hikers sit at the edge with their legs dangling." },
-    { "topic": "population", "text": "More than 5 million people live in Norway, spread along the coast and fjords. The country is long and thin, so it has lots of room for mountains and forests." },
-    { "topic": "language", "text": "People in Norway speak Norwegian. To say thank you, you say takk. In the far north, the Sami people speak their own Sami languages." },
-    { "topic": "religion", "text": "Most people in Norway belong to the Lutheran Church of Norway. Some of its wooden stave churches are more than 800 years old and have carved dragon heads on the roof." },
-    { "topic": "food", "text": "Norway's cold, clean waters are full of salmon. Norwegians eat it smoked, grilled, and raw, and ship it to dinner tables all over the world." },
-    { "topic": "food", "text": "Brunost is a sweet brown cheese that tastes a little like caramel. Norwegians slice it thin and eat it on waffles and bread." },
-    { "topic": "animals", "text": "Reindeer roam the mountains and tundra of northern Norway. The Sami people have herded them for hundreds of years." },
-    { "topic": "animals", "text": "Puffins nest on sea cliffs in Norway. These little black and white birds with bright orange beaks can carry many small fish in their mouths at once." },
-    { "topic": "culture", "text": "The Sami are the native people of northern Norway. They wear bright blue and red clothing called gakti and sing a special kind of song called a joik." },
-    { "topic": "culture", "text": "On special days, Norwegians wear traditional outfits called bunads, with embroidered wool, silver buttons, and brooches. Each region has its own design." },
-    { "topic": "history", "text": "More than 1,000 years ago, Viking sailors set out from Norway in long wooden ships. They reached Iceland, Greenland, and even North America." },
-    { "topic": "history", "text": "Roald Amundsen from Norway led the first team ever to reach the South Pole, in 1911. His team traveled by dog sled across the ice." },
-    { "topic": "government", "text": "Norway is a kingdom with a king and a parliament. Its capital, Oslo, sits at the end of a long fjord, and the Nobel Peace Prize is handed out there every year." },
-    { "topic": "science", "text": "Deep inside a frozen mountain on Svalbard, the Global Seed Vault stores seeds from crops all over the world, keeping them safe for the future." },
-    { "topic": "science", "text": "On dark winter nights, the northern lights dance across the sky over northern Norway in ribbons of green, pink, and purple." },
-    { "topic": "sports", "text": "Norwegians say children are born with skis on their feet! Norway has won more Winter Olympic medals than any other country." },
-    { "topic": "music", "text": "The Norwegian composer Edvard Grieg wrote In the Hall of the Mountain King, a piece that starts soft and sneaky and ends in a wild rush." },
-    { "topic": "holidays", "text": "On May 17, Norway celebrates Constitution Day. Children march in parades waving flags, and they are allowed to eat as much ice cream and hot dogs as they want!" },
-    { "topic": "people", "text": "The painter Edvard Munch, from Norway, created The Scream, a famous picture of a person holding their face under a swirling orange sky." },
-    { "topic": "fun", "text": "Norway is full of troll stories. A twisting mountain road with 11 hairpin turns is called Trollstigen, the Troll's Ladder." }
+    {
+      "topic": "geography",
+      "text": "Norway's coast is cut by hundreds of fjords, long narrow arms of the sea with steep cliffs on both sides. Glaciers carved them during the ice ages.",
+      "levels": {
+        "starter": "Norway has lots of fjords! Ice cut them long ago.",
+        "early": "Norway's coast has hundreds of fjords. They are long, thin arms of the sea! Glaciers carved them.",
+        "growing": "Hundreds of fjords cut into Norway's coast. These long, narrow arms of the sea have steep cliffs on both sides. Glaciers carved them during the ice ages."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Far up north in Norway, the sun does not set at all for weeks in summer. People call it the midnight sun. In winter, it stays dark for weeks instead.",
+      "levels": {
+        "starter": "Up north, summer nights stay light! Winter days stay dark!",
+        "early": "Up north, the summer sun does not set for weeks! It is called the midnight sun. Winter stays dark for weeks.",
+        "growing": "In Norway's far north, the summer sun stays in the sky for weeks without setting. This is called the midnight sun! In winter, weeks of darkness come instead."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Galdhopiggen is the highest mountain in Norway and in all of northern Europe, about 8,100 feet tall. Snow covers its top even in summer.",
+      "levels": {
+        "starter": "Galdhopiggen is Norway's tallest mountain! Snow sits on top all summer.",
+        "early": "Galdhopiggen is the highest mountain in northern Europe. Its top has snow even in summer!",
+        "growing": "At about 8,100 feet, Galdhopiggen is the highest mountain in all of northern Europe. Even in summer, snow covers its top!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Svalbard islands belong to Norway and lie halfway between the mainland and the North Pole. Polar bears roam there, and there are about as many bears as people.",
+      "levels": {
+        "starter": "Polar bears roam Svalbard! It has about one bear per person.",
+        "early": "The Svalbard islands belong to Norway. Polar bears roam there! There are about as many bears as people.",
+        "growing": "Norway's Svalbard islands lie halfway between the mainland and the North Pole. Polar bears roam there, and there are about as many bears as people!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Sognefjord, the longest fjord in Norway, reaches more than 120 miles inland. It is also one of the deepest, more than 4,000 feet down.",
+      "levels": {
+        "starter": "Sognefjord is the longest fjord in Norway! It is very deep too.",
+        "early": "Sognefjord is the longest fjord in Norway. It reaches more than 120 miles inland! It is one of the deepest too.",
+        "growing": "Sognefjord, Norway's longest fjord, stretches more than 120 miles inland. It is also one of the deepest, plunging more than 4,000 feet down!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Preikestolen, or Pulpit Rock, is a flat-topped cliff that stands about 1,980 feet straight above a fjord. Hikers sit at the edge with their legs dangling.",
+      "levels": {
+        "starter": "Pulpit Rock is a very high cliff! Hikers dangle their legs off it.",
+        "early": "Pulpit Rock is a flat cliff high above a fjord. Hikers sit at the edge with legs dangling!",
+        "growing": "Preikestolen, or Pulpit Rock, is a flat-topped cliff about 1,980 feet straight above a fjord. Hikers sit right at its edge and let their legs dangle!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 5 million people live in Norway, spread along the coast and fjords. The country is long and thin, so it has lots of room for mountains and forests.",
+      "levels": {
+        "starter": "Norway is long and thin. It has lots of mountains and forests!",
+        "early": "More than 5 million people live in Norway. It is long and thin, with many forests!",
+        "growing": "More than 5 million people live in Norway, spread along the coast and fjords. The long, thin country has plenty of room for mountains and forests."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Norway speak Norwegian. To say thank you, you say takk. In the far north, the Sami people speak their own Sami languages.",
+      "levels": {
+        "starter": "People in Norway say takk for thanks! The Sami have their own languages.",
+        "early": "People in Norway speak Norwegian. To say thank you, you say takk! The Sami speak their own languages.",
+        "growing": "Norwegian is the language of Norway, and takk means thank you. In the far north, the Sami people speak their own Sami languages."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Norway belong to the Lutheran Church of Norway. Some of its wooden stave churches are more than 800 years old and have carved dragon heads on the roof.",
+      "levels": {
+        "starter": "Some wood churches have dragon heads! They are very old.",
+        "early": "Most people in Norway belong to the Lutheran Church. Some wooden churches have carved dragon heads on top!",
+        "growing": "Most people in Norway belong to the Lutheran Church of Norway. Some of its wooden stave churches are more than 800 years old. Carved dragon heads sit on their roofs!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Norway's cold, clean waters are full of salmon. Norwegians eat it smoked, grilled, and raw, and ship it to dinner tables all over the world.",
+      "levels": {
+        "starter": "Norway's water is full of salmon! Norway sends it all over.",
+        "early": "Norway's cold, clean waters are full of salmon. Norway ships it all over the world!",
+        "growing": "Norway's cold, clean waters are full of salmon. Norwegians eat it smoked, grilled, and raw. They also ship it to dinner tables around the world!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Brunost is a sweet brown cheese that tastes a little like caramel. Norwegians slice it thin and eat it on waffles and bread.",
+      "levels": {
+        "starter": "Brunost is a sweet brown cheese! People eat it on waffles.",
+        "early": "Brunost is a sweet brown cheese. It tastes a little like caramel! It goes on waffles and bread.",
+        "growing": "Brunost is a sweet brown cheese with a taste a little like caramel. Norwegians slice it thin and put it on waffles and bread."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Reindeer roam the mountains and tundra of northern Norway. The Sami people have herded them for hundreds of years.",
+      "levels": {
+        "starter": "Reindeer roam in the north of Norway. The Sami herd them!",
+        "early": "Reindeer roam the mountains of northern Norway. The Sami people have herded them for hundreds of years!",
+        "growing": "In northern Norway, reindeer roam across the mountains and tundra. For hundreds of years, the Sami people have herded them."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Puffins nest on sea cliffs in Norway. These little black and white birds with bright orange beaks can carry many small fish in their mouths at once.",
+      "levels": {
+        "starter": "Puffins nest on sea cliffs! Their beaks hold lots of fish.",
+        "early": "Puffins nest on sea cliffs in Norway. They can hold many fish in their beaks at once!",
+        "growing": "Puffins are little black and white birds with bright orange beaks. In Norway, they nest on sea cliffs. They can carry many small fish in their mouths at once!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Sami are the native people of northern Norway. They wear bright blue and red clothing called gakti and sing a special kind of song called a joik.",
+      "levels": {
+        "starter": "The Sami wear bright blue and red! They sing songs called joiks.",
+        "early": "The Sami are the native people of northern Norway. They wear bright clothes called gakti! They sing a song called a joik.",
+        "growing": "The Sami are the native people of northern Norway. They wear bright blue and red clothing called gakti. They also sing a special song called a joik."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "On special days, Norwegians wear traditional outfits called bunads, with embroidered wool, silver buttons, and brooches. Each region has its own design.",
+      "levels": {
+        "starter": "Norwegians dress up on special days! The outfits have silver buttons.",
+        "early": "On special days, Norwegians wear outfits called bunads. Each part of Norway has its own design!",
+        "growing": "On special days, Norwegians wear traditional outfits called bunads. They have embroidered wool, silver buttons, and brooches, and each region has its own design."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "More than 1,000 years ago, Viking sailors set out from Norway in long wooden ships. They reached Iceland, Greenland, and even North America.",
+      "levels": {
+        "starter": "Vikings sailed from Norway long ago. They even reached North America!",
+        "early": "Long ago, Vikings sailed from Norway in wooden ships. They reached Iceland, Greenland, and North America!",
+        "growing": "More than 1,000 years ago, Viking sailors left Norway in long wooden ships. They reached Iceland, Greenland, and even North America!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Roald Amundsen from Norway led the first team ever to reach the South Pole, in 1911. His team traveled by dog sled across the ice.",
+      "levels": {
+        "starter": "Amundsen was first at the South Pole! Dogs pulled his sled.",
+        "early": "Roald Amundsen led the first team to the South Pole! They traveled by dog sled across the ice.",
+        "growing": "Norway's Roald Amundsen led the first team ever to reach the South Pole, in 1911. His team crossed the ice by dog sled!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Norway is a kingdom with a king and a parliament. Its capital, Oslo, sits at the end of a long fjord, and the Nobel Peace Prize is handed out there every year.",
+      "levels": {
+        "starter": "Norway has a king! Oslo gives out a big peace prize.",
+        "early": "Norway has a king and a parliament. Its capital is Oslo. The Nobel Peace Prize is given there each year!",
+        "growing": "Norway is a kingdom with a king and a parliament. Its capital, Oslo, sits at the end of a long fjord. Every year, the Nobel Peace Prize is handed out there!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Deep inside a frozen mountain on Svalbard, the Global Seed Vault stores seeds from crops all over the world, keeping them safe for the future.",
+      "levels": {
+        "starter": "A frozen mountain keeps seeds safe! They come from all over the world.",
+        "early": "On Svalbard, seeds are stored deep inside a frozen mountain. They come from crops all over the world!",
+        "growing": "Deep inside a frozen mountain on Svalbard is the Global Seed Vault. It stores seeds from crops all over the world, keeping them safe for the future."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "On dark winter nights, the northern lights dance across the sky over northern Norway in ribbons of green, pink, and purple.",
+      "levels": {
+        "starter": "The northern lights dance in the sky! They are green, pink, and purple.",
+        "early": "In winter, the northern lights dance across the sky! They glow green, pink, and purple.",
+        "growing": "On dark winter nights, the northern lights dance across the sky above northern Norway. They shine in ribbons of green, pink, and purple!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Norwegians say children are born with skis on their feet! Norway has won more Winter Olympic medals than any other country.",
+      "levels": {
+        "starter": "Norwegians say kids are born on skis! No land has won more winter medals.",
+        "early": "Norwegians say kids are born with skis on their feet! Norway has won the most Winter Olympic medals.",
+        "growing": "In Norway, people say children are born with skis on their feet! No other country has won as many Winter Olympic medals."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The Norwegian composer Edvard Grieg wrote In the Hall of the Mountain King, a piece that starts soft and sneaky and ends in a wild rush.",
+      "levels": {
+        "starter": "Edvard Grieg wrote sneaky music! It ends in a wild rush.",
+        "early": "Edvard Grieg wrote In the Hall of the Mountain King. It starts soft and sneaky, then gets wild!",
+        "growing": "The Norwegian composer Edvard Grieg wrote In the Hall of the Mountain King. The music starts soft and sneaky, then ends in a wild rush!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On May 17, Norway celebrates Constitution Day. Children march in parades waving flags, and they are allowed to eat as much ice cream and hot dogs as they want!",
+      "levels": {
+        "starter": "On May 17, kids march with flags! They eat lots of ice cream.",
+        "early": "On May 17, Norway celebrates Constitution Day. Kids march and wave flags. They can eat as much ice cream as they want!",
+        "growing": "Norway celebrates Constitution Day on May 17. Children march in parades and wave flags. They may eat as much ice cream and as many hot dogs as they want!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "The painter Edvard Munch, from Norway, created The Scream, a famous picture of a person holding their face under a swirling orange sky.",
+      "levels": {
+        "starter": "Edvard Munch painted The Scream! It has a swirly orange sky.",
+        "early": "Edvard Munch from Norway painted The Scream. It shows a person holding their face! The sky swirls orange.",
+        "growing": "Norway's Edvard Munch painted The Scream, a famous picture. It shows a person holding their face under a swirling orange sky."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Norway is full of troll stories. A twisting mountain road with 11 hairpin turns is called Trollstigen, the Troll's Ladder.",
+      "levels": {
+        "starter": "Trolls are in lots of Norway stories! One road is the Troll's Ladder.",
+        "early": "Norway is full of troll stories. A twisty mountain road is called the Troll's Ladder!",
+        "growing": "Norway is full of stories about trolls. One twisting mountain road has 11 hairpin turns. Its name, Trollstigen, means the Troll's Ladder!"
+      }
+    }
   ]
 }

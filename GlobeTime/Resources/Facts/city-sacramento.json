@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-ca",
   "facts": [
-    { "topic": "geography", "text": "Sacramento is the capital of California, and it sits where the Sacramento River and the American River flow together in the middle of the state." },
-    { "topic": "geography", "text": "Sacramento is nicknamed the City of Trees because its streets are shaded by so many leafy trees, more than almost any other city in America." },
-    { "topic": "geography", "text": "Sacramento is about 90 miles from San Francisco, and in about two hours you can drive from the city up into the snowy mountains around Lake Tahoe." },
-    { "topic": "geography", "text": "Summers in Sacramento are hot and dry, but most evenings a cool wind called the Delta breeze blows in from the bay and cools everything down." },
-    { "topic": "population", "text": "About 525,000 people live in Sacramento, and it is one of the most diverse cities in the United States, with neighbors from all over the world." },
-    { "topic": "landmarks", "text": "The California State Capitol in Sacramento has a shining white dome, and the park around it has trees from every corner of the world." },
-    { "topic": "landmarks", "text": "Old Sacramento has wooden sidewalks and buildings from the Gold Rush days, and the whole area was raised about 10 feet long ago to stop it from flooding." },
-    { "topic": "landmarks", "text": "The California State Railroad Museum in Sacramento is one of the biggest train museums anywhere, and you can climb aboard giant old steam locomotives." },
-    { "topic": "landmarks", "text": "Tower Bridge in Sacramento is painted gold, and its middle section lifts straight up like an elevator so tall boats can pass underneath." },
-    { "topic": "landmarks", "text": "Sutter's Fort in Sacramento is an old adobe fort built before California was a state, and it was the first non-native settlement in the valley." },
-    { "topic": "culture", "text": "Sacramento calls itself the Farm-to-Fork Capital, and every September the city throws a huge food festival with a long dinner table set right on Tower Bridge." },
-    { "topic": "culture", "text": "Sacramento has a round theater where summer musicals have been performed for more than 70 years, with the audience sitting all the way around the stage." },
-    { "topic": "food", "text": "Farms around Sacramento grow a huge share of the tomatoes used to make ketchup and pizza sauce in America, along with rice and almonds." },
-    { "topic": "food", "text": "Because so many farms surround Sacramento, restaurants there love to serve fruits and vegetables picked just that morning." },
-    { "topic": "language", "text": "People in Sacramento speak English and Spanish, and students in its schools speak dozens of different languages at home, including Hmong and Russian." },
-    { "topic": "religion", "text": "Sacramento's name is Spanish for a holy ceremony, and the city has a grand cathedral downtown along with temples, mosques, and synagogues." },
-    { "topic": "history", "text": "When gold was found in the hills near Sacramento, thousands of people rushed to California, and the little river town boomed into a busy city." },
-    { "topic": "history", "text": "Sacramento was the western end of the Pony Express, where riders on fast horses delivered mail that had crossed nearly 2,000 miles of wilderness." },
-    { "topic": "history", "text": "The first railroad to cross the whole United States started being built in Sacramento, with tracks heading east over the mountains." },
-    { "topic": "animals", "text": "Every fall, salmon swim up the American River through Sacramento, and kids can watch them leap up a fish ladder at the hatchery." },
-    { "topic": "sports", "text": "Sacramento's basketball team is the Kings, and the city also cheers for a baseball team called the River Cats." },
-    { "topic": "people", "text": "Leland Stanford, who started Stanford University, lived in a big mansion in Sacramento while he was governor of California." },
-    { "topic": "science", "text": "Rocket engines built just outside Sacramento helped power the spacecraft that carried astronauts to the Moon." },
-    { "topic": "government", "text": "California's lawmakers meet in Sacramento, and they make rules for more people than any other state in the country." },
-    { "topic": "fun", "text": "A bike trail runs about 32 miles along the American River in Sacramento, and in summer families float down the river on rafts and inner tubes." }
+    {
+      "topic": "geography",
+      "text": "Sacramento is the capital of California, and it sits where the Sacramento River and the American River flow together in the middle of the state.",
+      "levels": {
+        "starter": "Sacramento is the capital of California. Two rivers meet there!",
+        "early": "Sacramento is the capital of California. It is where two rivers flow together!",
+        "growing": "Sacramento is the capital of California. It sits in the middle of the state. The Sacramento River and the American River flow together there."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Sacramento is nicknamed the City of Trees because its streets are shaded by so many leafy trees, more than almost any other city in America.",
+      "levels": {
+        "starter": "So many trees! Sacramento is the City of Trees.",
+        "early": "Sacramento is called the City of Trees. Few American cities have more trees!",
+        "growing": "Sacramento is nicknamed the City of Trees. Few cities in America have more leafy trees shading their streets."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Sacramento is about 90 miles from San Francisco, and in about two hours you can drive from the city up into the snowy mountains around Lake Tahoe.",
+      "levels": {
+        "starter": "Snowy mountains are close to Sacramento! You can drive there in two hours.",
+        "early": "Sacramento is about 90 miles from San Francisco. In two hours, you can drive up to snowy mountains!",
+        "growing": "Sacramento is about 90 miles from San Francisco. In about two hours, you can drive up into the snowy mountains around Lake Tahoe."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Summers in Sacramento are hot and dry, but most evenings a cool wind called the Delta breeze blows in from the bay and cools everything down.",
+      "levels": {
+        "starter": "Sacramento summers are hot and dry. A cool wind comes most evenings!",
+        "early": "Summers in Sacramento are hot and dry. Most evenings, the cool Delta breeze blows in!",
+        "growing": "Summers in Sacramento are hot and dry. But most evenings, a cool wind called the Delta breeze blows in from the bay. It cools everything down!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 525,000 people live in Sacramento, and it is one of the most diverse cities in the United States, with neighbors from all over the world.",
+      "levels": {
+        "starter": "Lots of people live in Sacramento. Their families come from all over!",
+        "early": "About 525,000 people live in Sacramento. It has neighbors from all over the world!",
+        "growing": "About 525,000 people live in Sacramento. It is one of the most diverse cities in the United States. Its neighbors come from all over the world!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The California State Capitol in Sacramento has a shining white dome, and the park around it has trees from every corner of the world.",
+      "levels": {
+        "starter": "The capitol has a shiny white dome! Its park has trees from all over.",
+        "early": "The California State Capitol has a shining white dome. Its park has trees from every corner of the world!",
+        "growing": "The California State Capitol in Sacramento has a shining white dome. The park around it has trees from every corner of the world."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Old Sacramento has wooden sidewalks and buildings from the Gold Rush days, and the whole area was raised about 10 feet long ago to stop it from flooding.",
+      "levels": {
+        "starter": "Old Sacramento has wooden sidewalks. It was lifted up to stop floods!",
+        "early": "Old Sacramento has wooden sidewalks and Gold Rush buildings. Long ago, the whole area was raised about 10 feet!",
+        "growing": "Old Sacramento has wooden sidewalks and buildings from the Gold Rush days. Long ago, the whole area was raised about 10 feet to stop it from flooding."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The California State Railroad Museum in Sacramento is one of the biggest train museums anywhere, and you can climb aboard giant old steam locomotives.",
+      "levels": {
+        "starter": "Climb on old trains in Sacramento! It has a big train museum.",
+        "early": "Sacramento's railroad museum is one of the biggest anywhere! You can climb aboard giant old steam trains.",
+        "growing": "The California State Railroad Museum in Sacramento is one of the biggest train museums anywhere. You can climb aboard giant old steam locomotives!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Tower Bridge in Sacramento is painted gold, and its middle section lifts straight up like an elevator so tall boats can pass underneath.",
+      "levels": {
+        "starter": "Tower Bridge is painted gold! Its middle lifts up for boats.",
+        "early": "Tower Bridge in Sacramento is painted gold. Its middle lifts straight up so tall boats can pass!",
+        "growing": "Tower Bridge in Sacramento is painted gold. Its middle section lifts straight up like an elevator, so tall boats can pass underneath!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Sutter's Fort in Sacramento is an old adobe fort built before California was a state, and it was the first non-native settlement in the valley.",
+      "levels": {
+        "starter": "Sutter's Fort is very old! It is older than the state.",
+        "early": "Sutter's Fort in Sacramento is an old adobe fort. It was built before California became a state!",
+        "growing": "Sutter's Fort in Sacramento is an old adobe fort, built before California was a state. It was the first non-native settlement in the valley."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Sacramento calls itself the Farm-to-Fork Capital, and every September the city throws a huge food festival with a long dinner table set right on Tower Bridge.",
+      "levels": {
+        "starter": "Dinner is set on Tower Bridge! Sacramento has a big food party.",
+        "early": "Sacramento calls itself the Farm-to-Fork Capital. Each September, a long dinner table sits on Tower Bridge!",
+        "growing": "Sacramento calls itself the Farm-to-Fork Capital. Every September, the city throws a huge food festival. A long dinner table is set right on Tower Bridge!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Sacramento has a round theater where summer musicals have been performed for more than 70 years, with the audience sitting all the way around the stage.",
+      "levels": {
+        "starter": "Sacramento has a round theater! People sit all around the stage.",
+        "early": "Sacramento has a round theater for summer musicals. The audience sits all the way around the stage!",
+        "growing": "Sacramento has a round theater with summer musicals. They have been performed there for more than 70 years. The audience sits all the way around the stage!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Farms around Sacramento grow a huge share of the tomatoes used to make ketchup and pizza sauce in America, along with rice and almonds.",
+      "levels": {
+        "starter": "Farms near Sacramento grow lots of tomatoes! They become ketchup.",
+        "early": "Farms near Sacramento grow tomatoes for ketchup and pizza sauce! They grow rice and almonds too.",
+        "growing": "Farms around Sacramento grow a huge share of America's tomatoes for ketchup and pizza sauce. They also grow rice and almonds."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Because so many farms surround Sacramento, restaurants there love to serve fruits and vegetables picked just that morning.",
+      "levels": {
+        "starter": "Lots of farms are near Sacramento. Cooks use food picked that morning!",
+        "early": "So many farms surround Sacramento! Restaurants there love to serve food picked that very morning.",
+        "growing": "Many farms surround Sacramento. So restaurants there love to serve fruits and vegetables picked just that morning!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Sacramento speak English and Spanish, and students in its schools speak dozens of different languages at home, including Hmong and Russian.",
+      "levels": {
+        "starter": "People in Sacramento speak English and Spanish. Kids speak many more at home!",
+        "early": "People in Sacramento speak English and Spanish. Students there speak dozens of languages at home!",
+        "growing": "People in Sacramento speak English and Spanish. Students in its schools speak dozens of languages at home, including Hmong and Russian."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Sacramento's name is Spanish for a holy ceremony, and the city has a grand cathedral downtown along with temples, mosques, and synagogues.",
+      "levels": {
+        "starter": "Sacramento's name is Spanish. It means a holy ceremony!",
+        "early": "Sacramento's name is Spanish for a holy ceremony. The city has a cathedral, temples, mosques, and synagogues!",
+        "growing": "Sacramento's name is Spanish for a holy ceremony. The city has a grand cathedral downtown, along with temples, mosques, and synagogues."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "When gold was found in the hills near Sacramento, thousands of people rushed to California, and the little river town boomed into a busy city.",
+      "levels": {
+        "starter": "Gold was found in the hills! Sacramento grew into a busy city.",
+        "early": "Gold was found in the hills near Sacramento! Thousands of people rushed in, and the town grew busy.",
+        "growing": "When gold was found in the hills near Sacramento, thousands of people rushed to California. The little river town boomed into a busy city!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Sacramento was the western end of the Pony Express, where riders on fast horses delivered mail that had crossed nearly 2,000 miles of wilderness.",
+      "levels": {
+        "starter": "Pony Express riders came to Sacramento! They brought the mail fast.",
+        "early": "The Pony Express ended in Sacramento. Riders on fast horses carried mail nearly 2,000 miles!",
+        "growing": "Sacramento was the western end of the Pony Express. Riders on fast horses delivered mail that had crossed nearly 2,000 miles of wilderness!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The first railroad to cross the whole United States started being built in Sacramento, with tracks heading east over the mountains.",
+      "levels": {
+        "starter": "A big railroad began in Sacramento! Its tracks went east.",
+        "early": "Building the first railroad across the country started in Sacramento. Its tracks headed east over the mountains!",
+        "growing": "The first railroad to cross the whole United States started being built in Sacramento. Its tracks headed east over the mountains."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Every fall, salmon swim up the American River through Sacramento, and kids can watch them leap up a fish ladder at the hatchery.",
+      "levels": {
+        "starter": "Salmon swim through Sacramento each fall! They leap up a fish ladder.",
+        "early": "Every fall, salmon swim up the American River. Kids can watch them leap up a fish ladder!",
+        "growing": "Every fall, salmon swim up the American River through Sacramento. At the hatchery, kids can watch them leap up a fish ladder!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Sacramento's basketball team is the Kings, and the city also cheers for a baseball team called the River Cats.",
+      "levels": {
+        "starter": "The Kings play basketball in Sacramento! The River Cats play ball too.",
+        "early": "Sacramento's basketball team is the Kings. Fans also cheer for the River Cats baseball team!",
+        "growing": "Sacramento's basketball team is called the Kings. The city also cheers for a baseball team called the River Cats."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Leland Stanford, who started Stanford University, lived in a big mansion in Sacramento while he was governor of California.",
+      "levels": {
+        "starter": "Leland Stanford lived in Sacramento. He had a big mansion there!",
+        "early": "Leland Stanford started Stanford University. As governor, he lived in a big Sacramento mansion!",
+        "growing": "Leland Stanford, who started Stanford University, was once governor of California. He lived in a big mansion in Sacramento while he was governor."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Rocket engines built just outside Sacramento helped power the spacecraft that carried astronauts to the Moon.",
+      "levels": {
+        "starter": "Rocket engines were built near Sacramento! They helped astronauts go to the Moon.",
+        "early": "Rocket engines were built just outside Sacramento. They helped carry astronauts to the Moon!",
+        "growing": "Rocket engines were built just outside Sacramento. They helped power the spacecraft that carried astronauts to the Moon!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "California's lawmakers meet in Sacramento, and they make rules for more people than any other state in the country.",
+      "levels": {
+        "starter": "California's lawmakers meet in Sacramento. They make rules for lots of people!",
+        "early": "California's lawmakers meet in Sacramento. They make rules for more people than any other state!",
+        "growing": "California's lawmakers meet in Sacramento. They make rules for more people than lawmakers in any other state in the country."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "A bike trail runs about 32 miles along the American River in Sacramento, and in summer families float down the river on rafts and inner tubes.",
+      "levels": {
+        "starter": "A bike trail runs by the river! Families float on rafts in summer.",
+        "early": "A 32-mile bike trail runs along the American River. In summer, families float down the river on rafts!",
+        "growing": "A bike trail runs about 32 miles along the American River in Sacramento. In summer, families float down the river on rafts and inner tubes."
+      }
+    }
   ]
 }

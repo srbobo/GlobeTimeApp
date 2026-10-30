@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-uga",
   "facts": [
-    { "topic": "geography", "text": "Kampala is built on a cluster of green hills near the northern shore of Lake Victoria, the largest lake in Africa. People say the city began on seven hills, just like Rome." },
-    { "topic": "geography", "text": "Kampala sits only about 20 miles north of the equator, yet it is never too hot. The city is about 3,900 feet above sea level, so the weather stays warm and springlike all year." },
-    { "topic": "population", "text": "More than 1.5 million people live in Kampala, and many more pour in from the suburbs each day for work and school, making it a busy, bustling place." },
-    { "topic": "history", "text": "Kampala's name comes from impala antelopes. Long ago the king of Buganda hunted impala on these grassy hills, so the place was called the hill of the impala." },
-    { "topic": "history", "text": "Kampala became Uganda's capital in 1962, when the country gained independence. Before that, Kampala was already the royal city of the kingdom of Buganda." },
-    { "topic": "landmarks", "text": "The Kasubi Tombs, where kings of Buganda are laid to rest, is a giant round house with a thatched grass roof. It is one of the largest grass-roofed buildings in the world." },
-    { "topic": "landmarks", "text": "The Uganda National Mosque on Old Kampala hill has a tall minaret with hundreds of steps. Climb to the top and you can see the whole city spread out over its hills." },
-    { "topic": "landmarks", "text": "The Uganda Museum in Kampala is the oldest museum in East Africa, opened more than 100 years ago. It is full of drums, spears, ancient tools, and musical instruments you can try." },
-    { "topic": "landmarks", "text": "The Bahai House of Worship in Kampala, with its green dome on a quiet hilltop, is the only Bahai temple on the whole continent of Africa." },
-    { "topic": "culture", "text": "Kampala is the heart of the Buganda kingdom, which has had a king, called the Kabaka, for hundreds of years. The Kabaka's palace sits on Mengo hill in the city." },
-    { "topic": "culture", "text": "Zipping through Kampala traffic are thousands of motorcycle taxis called boda-bodas. The name comes from bicycle taxis that once carried people from border to border." },
-    { "topic": "food", "text": "Matoke is Kampala's favorite food. Green bananas are peeled, wrapped in banana leaves, and steamed until soft, then mashed and served with peanut sauce or beans." },
-    { "topic": "food", "text": "A Kampala Rolex is not a watch! It is a hot chapati flatbread rolled around a fried egg with tomatoes and cabbage, and it is the city's favorite street snack." },
-    { "topic": "food", "text": "In Kampala, people roast crunchy grasshoppers called nsenene as a special treat when the big swarms arrive during the rainy season." },
-    { "topic": "language", "text": "Most people in Kampala speak Luganda, the language of the Baganda people, and English, which is used in schools. In Luganda, you say oli otya to ask how someone is doing." },
-    { "topic": "religion", "text": "Kampala's hills are topped with houses of worship. Namirembe Cathedral stands on one hill, Rubaga Cathedral on another, and a grand mosque on a third." },
-    { "topic": "religion", "text": "Christians and Muslims live side by side in Kampala. On Fridays the mosques fill with worshippers, and on Sundays church choirs sing with drums and clapping." },
-    { "topic": "animals", "text": "Giant marabou storks, as tall as a kindergartner and with wings wider than a car, stand on rooftops and treetops all over Kampala like feathered statues." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Kampala. Kids play in every open space, sometimes with balls made from rolled-up banana leaves and plastic bags tied with string." },
-    { "topic": "music", "text": "Drums are the heartbeat of Kampala. The kings of Buganda have a set of royal drums, and traditional dancers at the Ndere Centre shake their hips so fast you can barely see them move." },
-    { "topic": "holidays", "text": "At Christmas, Kampala gets quiet because so many families travel to their home villages. On Independence Day in October, the city celebrates with parades and music." },
-    { "topic": "government", "text": "A straight, tree-lined road about a mile long connects the Kabaka's palace to the Bulange, where the Buganda kingdom's own parliament meets. The road's name means the king loves me." },
-    { "topic": "science", "text": "Because Kampala is right near the equator, the sun rises around 7 in the morning and sets around 7 at night every single day of the year, in every season." },
-    { "topic": "people", "text": "In 1875, the explorer Henry Morton Stanley visited the Kabaka of Buganda near the spot where Kampala later grew, and he wrote about the king's enormous, orderly court." },
-    { "topic": "fun", "text": "Each of Kampala's old hills has its own job: Mengo for the king's palace, Namirembe for the cathedral, Old Kampala for the mosque, and Makerere for a famous university." }
+    {
+      "topic": "geography",
+      "text": "Kampala is built on a cluster of green hills near the northern shore of Lake Victoria, the largest lake in Africa. People say the city began on seven hills, just like Rome.",
+      "levels": {
+        "starter": "Kampala is on green hills. Africa's biggest lake is near Kampala!",
+        "early": "Kampala is built on green hills near Lake Victoria. That is the largest lake in Africa!",
+        "growing": "Kampala sits on green hills by the north shore of Lake Victoria. That lake is the largest in Africa! People say the city began on seven hills, just like Rome!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Kampala sits only about 20 miles north of the equator, yet it is never too hot. The city is about 3,900 feet above sea level, so the weather stays warm and springlike all year.",
+      "levels": {
+        "starter": "Kampala is near the equator. But it is never too hot!",
+        "early": "Kampala is only about 20 miles north of the equator. It is high up, so it is never too hot!",
+        "growing": "Kampala is only about 20 miles north of the equator. Yet it is never too hot! It sits about 3,900 feet up, so the weather stays springlike all year."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 1.5 million people live in Kampala, and many more pour in from the suburbs each day for work and school, making it a busy, bustling place.",
+      "levels": {
+        "starter": "Lots of people live in Kampala! It is a busy place.",
+        "early": "More than 1.5 million people live in Kampala. Many more come in each day for work and school!",
+        "growing": "More than 1.5 million people live in Kampala. Each day, many more pour in from the suburbs for work and school. It is a busy, bustling place!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Kampala's name comes from impala antelopes. Long ago the king of Buganda hunted impala on these grassy hills, so the place was called the hill of the impala.",
+      "levels": {
+        "starter": "Kampala got its name from impalas! It means hill of the impala.",
+        "early": "Kampala's name comes from impala antelopes. Long ago, a king hunted impala here. It was called the hill of the impala!",
+        "growing": "Kampala's name comes from impala antelopes. Long ago, the king of Buganda hunted impala on these grassy hills. So the place was called the hill of the impala!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Kampala became Uganda's capital in 1962, when the country gained independence. Before that, Kampala was already the royal city of the kingdom of Buganda.",
+      "levels": {
+        "starter": "Kampala is the capital of Uganda. It was a royal city first!",
+        "early": "Kampala became Uganda's capital in 1962. Before that, it was already the royal city of Buganda!",
+        "growing": "In 1962, Uganda became independent, and Kampala became its capital. Before that, Kampala was already the royal city of the kingdom of Buganda."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Kasubi Tombs, where kings of Buganda are laid to rest, is a giant round house with a thatched grass roof. It is one of the largest grass-roofed buildings in the world.",
+      "levels": {
+        "starter": "Kampala has a giant round house. Its roof is made of grass!",
+        "early": "Kings of Buganda rest at the Kasubi Tombs. It is a giant round house with a grass roof!",
+        "growing": "Kings of Buganda are laid to rest at the Kasubi Tombs, a giant round house. It has a thatched grass roof. It is one of the largest grass-roofed buildings in the world!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Uganda National Mosque on Old Kampala hill has a tall minaret with hundreds of steps. Climb to the top and you can see the whole city spread out over its hills.",
+      "levels": {
+        "starter": "The Uganda National Mosque is in Kampala. Climb its tower to see it all!",
+        "early": "The Uganda National Mosque has a tall minaret. It has hundreds of steps! From the top, you can see all of Kampala.",
+        "growing": "On Old Kampala hill, the Uganda National Mosque has a tall minaret. It has hundreds of steps! From the top, you can see the whole city spread over its hills!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Uganda Museum in Kampala is the oldest museum in East Africa, opened more than 100 years ago. It is full of drums, spears, ancient tools, and musical instruments you can try.",
+      "levels": {
+        "starter": "Kampala has a very old museum. It is full of drums!",
+        "early": "The Uganda Museum in Kampala is East Africa's oldest museum. It opened more than 100 years ago.",
+        "growing": "The Uganda Museum in Kampala opened more than 100 years ago. It is the oldest museum in East Africa! Inside are drums, ancient tools, and instruments you can try."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Bahai House of Worship in Kampala, with its green dome on a quiet hilltop, is the only Bahai temple on the whole continent of Africa.",
+      "levels": {
+        "starter": "Kampala has a Bahai temple. It is the only one in Africa!",
+        "early": "Kampala's Bahai House of Worship has a green dome. It is the only Bahai temple in Africa!",
+        "growing": "The Bahai House of Worship in Kampala has a green dome on a quiet hilltop. It is the only Bahai temple on the whole continent of Africa!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Kampala is the heart of the Buganda kingdom, which has had a king, called the Kabaka, for hundreds of years. The Kabaka's palace sits on Mengo hill in the city.",
+      "levels": {
+        "starter": "The Buganda kingdom has a king. His palace is in Kampala!",
+        "early": "Kampala is the heart of the Buganda kingdom. Its king is called the Kabaka. His palace is on Mengo hill!",
+        "growing": "Kampala is the heart of the Buganda kingdom. For hundreds of years, it has had a king called the Kabaka. His palace sits on Mengo hill in the city."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Zipping through Kampala traffic are thousands of motorcycle taxis called boda-bodas. The name comes from bicycle taxis that once carried people from border to border.",
+      "levels": {
+        "starter": "Kampala has lots of boda-bodas! They are motor bike taxis.",
+        "early": "Thousands of motorcycle taxis zip through Kampala. They are called boda-bodas! The name comes from border to border.",
+        "growing": "Thousands of motorcycle taxis called boda-bodas zip through Kampala traffic. The name comes from bicycle taxis that once carried people from border to border!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Matoke is Kampala's favorite food. Green bananas are peeled, wrapped in banana leaves, and steamed until soft, then mashed and served with peanut sauce or beans.",
+      "levels": {
+        "starter": "Matoke is Kampala's favorite food. It is mashed green bananas!",
+        "early": "Matoke is Kampala's favorite food. Green bananas are steamed in banana leaves, then mashed!",
+        "growing": "Matoke is Kampala's favorite food. Green bananas are peeled, wrapped in banana leaves, and steamed until soft. Then they are mashed and served with peanut sauce or beans!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A Kampala Rolex is not a watch! It is a hot chapati flatbread rolled around a fried egg with tomatoes and cabbage, and it is the city's favorite street snack.",
+      "levels": {
+        "starter": "A Kampala Rolex is not a watch! It is egg rolled in bread.",
+        "early": "In Kampala, a Rolex is not a watch! It is flatbread rolled around an egg. It is the city's favorite street snack.",
+        "growing": "A Kampala Rolex is not a watch! It is hot chapati flatbread rolled around a fried egg, tomatoes, and cabbage. It is the city's favorite street snack."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "In Kampala, people roast crunchy grasshoppers called nsenene as a special treat when the big swarms arrive during the rainy season.",
+      "levels": {
+        "starter": "People in Kampala eat grasshoppers! They are a crunchy treat.",
+        "early": "In Kampala, people roast crunchy grasshoppers called nsenene. They are a treat in the rainy season!",
+        "growing": "In Kampala, people roast crunchy grasshoppers called nsenene as a special treat. They do this when big swarms arrive in the rainy season!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most people in Kampala speak Luganda, the language of the Baganda people, and English, which is used in schools. In Luganda, you say oli otya to ask how someone is doing.",
+      "levels": {
+        "starter": "Most people in Kampala speak Luganda. They speak English too!",
+        "early": "Most people in Kampala speak Luganda and English. To ask how someone is, say oli otya!",
+        "growing": "Most people in Kampala speak Luganda, the language of the Baganda people. They also speak English, which is used in schools. To ask how someone is doing, say oli otya!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Kampala's hills are topped with houses of worship. Namirembe Cathedral stands on one hill, Rubaga Cathedral on another, and a grand mosque on a third.",
+      "levels": {
+        "starter": "Kampala's hills have churches on top. A mosque is on one too!",
+        "early": "Kampala's hills have houses of worship on top. Two have big cathedrals, and one has a grand mosque!",
+        "growing": "On top of Kampala's hills are houses of worship. Namirembe Cathedral and Rubaga Cathedral each sit on a hill. A grand mosque tops a third hill!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Christians and Muslims live side by side in Kampala. On Fridays the mosques fill with worshippers, and on Sundays church choirs sing with drums and clapping.",
+      "levels": {
+        "starter": "Christians and Muslims live in Kampala. They live side by side!",
+        "early": "Christians and Muslims live side by side in Kampala. Mosques fill on Fridays. Church choirs sing on Sundays!",
+        "growing": "In Kampala, Christians and Muslims live side by side. On Fridays the mosques fill with worshippers. On Sundays, church choirs sing with drums and clapping!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Giant marabou storks, as tall as a kindergartner and with wings wider than a car, stand on rooftops and treetops all over Kampala like feathered statues.",
+      "levels": {
+        "starter": "Giant birds stand on roofs in Kampala! They are as tall as a kid.",
+        "early": "Giant marabou storks stand on roofs all over Kampala. Their wings are wider than a car!",
+        "growing": "Giant marabou storks stand on rooftops and treetops all over Kampala, like feathered statues. They are as tall as a kindergartner, with wings wider than a car!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Kampala. Kids play in every open space, sometimes with balls made from rolled-up banana leaves and plastic bags tied with string.",
+      "levels": {
+        "starter": "Kids in Kampala love soccer! Some balls are made of banana leaves!",
+        "early": "Soccer is the favorite sport in Kampala. Kids play anywhere there is space! Some use balls made from banana leaves.",
+        "growing": "Soccer is Kampala's favorite sport, and kids play in every open space. Some make balls from rolled-up banana leaves and plastic bags tied with string!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Drums are the heartbeat of Kampala. The kings of Buganda have a set of royal drums, and traditional dancers at the Ndere Centre shake their hips so fast you can barely see them move.",
+      "levels": {
+        "starter": "Drums are the heart of Kampala! Dancers there shake their hips so fast!",
+        "early": "Drums are the heartbeat of Kampala. The kings of Buganda have royal drums! Dancers at the Ndere Centre shake their hips fast.",
+        "growing": "Drums are the heartbeat of Kampala. The kings of Buganda even have a set of royal drums! At the Ndere Centre, dancers shake their hips almost too fast to see."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "At Christmas, Kampala gets quiet because so many families travel to their home villages. On Independence Day in October, the city celebrates with parades and music.",
+      "levels": {
+        "starter": "Kampala gets quiet at Christmas. Many go home to their villages!",
+        "early": "At Christmas, Kampala gets quiet. Many families travel to their home villages. In October, the city has parades for Independence Day!",
+        "growing": "At Christmas, Kampala gets quiet because so many families travel to their home villages. On Independence Day in October, the city celebrates with parades and music!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "A straight, tree-lined road about a mile long connects the Kabaka's palace to the Bulange, where the Buganda kingdom's own parliament meets. The road's name means the king loves me.",
+      "levels": {
+        "starter": "A road runs from the king's palace. Its name means the king loves me!",
+        "early": "A Kampala road links the king's palace and the Bulange. The road's name means the king loves me!",
+        "growing": "A straight, tree-lined road about a mile long joins the Kabaka's palace to the Bulange. The Buganda kingdom's own parliament meets there. The road's name means the king loves me!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Because Kampala is right near the equator, the sun rises around 7 in the morning and sets around 7 at night every single day of the year, in every season.",
+      "levels": {
+        "starter": "Kampala's sun rises around 7 every day! It sets around 7 at night too.",
+        "early": "Kampala is near the equator. The sun rises around 7 in the morning. It sets around 7 at night, all year!",
+        "growing": "Kampala is right near the equator. So every day of the year, the sun rises around 7 in the morning. It sets around 7 at night, in every season!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "In 1875, the explorer Henry Morton Stanley visited the Kabaka of Buganda near the spot where Kampala later grew, and he wrote about the king's enormous, orderly court.",
+      "levels": {
+        "starter": "Long ago, an explorer met Buganda's king. The king had a huge court!",
+        "early": "In 1875, Henry Morton Stanley visited the Kabaka of Buganda. He wrote about the king's huge, orderly court!",
+        "growing": "In 1875, the explorer Henry Morton Stanley visited the Kabaka of Buganda. They met near the spot where Kampala later grew. Stanley wrote about the king's enormous, orderly court."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Each of Kampala's old hills has its own job: Mengo for the king's palace, Namirembe for the cathedral, Old Kampala for the mosque, and Makerere for a famous university.",
+      "levels": {
+        "starter": "Kampala's old hills each have a job! One is for the king.",
+        "early": "Each of Kampala's old hills has its own job. Mengo has the king's palace. Makerere has a university!",
+        "growing": "Each of Kampala's old hills has its own job. Mengo is for the king's palace, and Namirembe is for the cathedral. Old Kampala has the mosque, and Makerere has a famous university!"
+      }
+    }
   ]
 }

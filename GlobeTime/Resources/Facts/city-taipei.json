@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-twn",
   "facts": [
-    { "topic": "geography", "text": "Taipei is the capital of Taiwan, and it lies in a bowl-shaped basin in the north of the island, surrounded on all sides by green mountains." },
-    { "topic": "geography", "text": "Just north of Taipei rise the Yangmingshan mountains, old volcanoes where steam puffs from the ground and warm water bubbles up into natural hot springs." },
-    { "topic": "landmarks", "text": "Taipei 101 is a skyscraper with 101 floors that stands about 1,670 feet tall, and it was the tallest building in the whole world when it opened in 2004." },
-    { "topic": "science", "text": "Inside the top of Taipei 101 hangs a giant steel ball weighing about 660 tons, which swings gently to steady the tower during earthquakes and typhoons." },
-    { "topic": "landmarks", "text": "The National Palace Museum in Taipei holds hundreds of thousands of ancient Chinese treasures, including a famous piece of jade carved to look exactly like a head of cabbage with tiny insects on its leaves." },
-    { "topic": "landmarks", "text": "Longshan Temple in Taipei was built in 1738, and its roofs are covered with colorful carved dragons, phoenixes and flowers made from bits of glass and pottery." },
-    { "topic": "religion", "text": "Many people in Taipei follow Buddhist and Taoist traditions, and they visit temples to light incense sticks, bow and ask the gods for good luck on tests and in health." },
-    { "topic": "population", "text": "About 2.5 million people live in the city of Taipei, and around 7 million live in the wider area, which includes the ring of towns called New Taipei." },
-    { "topic": "language", "text": "People in Taipei speak Mandarin Chinese, and many families also speak Taiwanese, a language that came with settlers from China hundreds of years ago." },
-    { "topic": "language", "text": "Writing in Taipei uses traditional Chinese characters, which have more strokes than the simplified ones used in mainland China, so school children practice them carefully with brushes and pens." },
-    { "topic": "food", "text": "Taipei is famous for its night markets, where stalls sell oyster omelets, grilled squid, stinky tofu and sweet shaved ice piled with fresh mango until late at night." },
-    { "topic": "food", "text": "Bubble tea, a sweet milky tea with chewy tapioca balls that you slurp through a fat straw, was invented in Taiwan and is sold on nearly every street in Taipei." },
-    { "topic": "food", "text": "Soup dumplings called xiaolongbao are a Taipei specialty, little pleated pockets of dough that hold hot broth and pork inside, so you have to nibble carefully." },
-    { "topic": "culture", "text": "In Taipei, garbage trucks play classical music as they drive through neighborhoods, so people know it is time to run outside with their trash bags." },
-    { "topic": "culture", "text": "Early each morning, Taipei's parks fill with people slowly moving through tai chi exercises, while others dance, stretch or practice with swords and fans." },
-    { "topic": "history", "text": "Beginning more than 100 years ago, Japan ruled Taipei for about 50 years, and many of the city's grand old brick buildings, including the Presidential Office, were built during that time." },
-    { "topic": "history", "text": "Long ago Taipei was surrounded by a stone wall with five gates, and the old North Gate still stands in the middle of the modern city with cars zooming around it." },
-    { "topic": "government", "text": "Taipei is where Taiwan's president works, in a red-brick building with a tall central tower, and the island's lawmakers also meet in the city." },
-    { "topic": "animals", "text": "The Taipei Zoo is one of the biggest zoos in Asia, and its most famous residents are the giant pandas, along with the Formosan black bear, which has a white V shape on its chest." },
-    { "topic": "animals", "text": "In the hills around Taipei you might spot the Taiwan blue magpie, a bright blue bird with a long tail, or a troop of Formosan macaque monkeys." },
-    { "topic": "sports", "text": "Baseball is the favorite sport in Taipei, and at games the fans cheer along with dancers and bang noisemakers for the whole nine innings." },
-    { "topic": "holidays", "text": "During the Dragon Boat Festival, teams in Taipei race long, narrow boats painted with dragon heads on the river while everyone eats sticky rice dumplings wrapped in bamboo leaves." },
-    { "topic": "holidays", "text": "For Lunar New Year, families in Taipei shop for dried fruit, candy and red decorations on old Dihua Street, and children receive red envelopes with money inside for good luck." },
-    { "topic": "music", "text": "Taipei is a capital of Chinese pop music, and families and friends love to rent rooms at karaoke parlors called KTV to sing their favorite songs late into the night." },
-    { "topic": "fun", "text": "Taipei has a cable car called the Maokong Gondola that carries riders over the forest to hilltop tea farms, and some cabins have glass floors so you can see the treetops right under your feet." }
+    {
+      "topic": "geography",
+      "text": "Taipei is the capital of Taiwan, and it lies in a bowl-shaped basin in the north of the island, surrounded on all sides by green mountains.",
+      "levels": {
+        "starter": "Taipei is the capital of Taiwan. Green mountains are all around!",
+        "early": "Taipei is the capital of Taiwan. It sits in a bowl-shaped basin. Green mountains surround it!",
+        "growing": "Taipei is the capital of Taiwan. It lies in a bowl-shaped basin in the north of the island. Green mountains surround it on all sides."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Just north of Taipei rise the Yangmingshan mountains, old volcanoes where steam puffs from the ground and warm water bubbles up into natural hot springs.",
+      "levels": {
+        "starter": "Old volcanoes sit near Taipei. Steam puffs from the ground!",
+        "early": "The Yangmingshan mountains are old volcanoes near Taipei. Steam puffs from the ground! Warm water bubbles up into hot springs.",
+        "growing": "Just north of Taipei rise the Yangmingshan mountains, which are old volcanoes. Steam puffs from the ground there, and warm water bubbles up into natural hot springs."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Taipei 101 is a skyscraper with 101 floors that stands about 1,670 feet tall, and it was the tallest building in the whole world when it opened in 2004.",
+      "levels": {
+        "starter": "Taipei 101 is very, very tall! It was once the tallest of all.",
+        "early": "Taipei 101 is about 1,670 feet tall. It has 101 floors! In 2004, it was the world's tallest building.",
+        "growing": "Taipei 101 is a skyscraper with 101 floors, about 1,670 feet tall. When it opened in 2004, it was the tallest building in the whole world!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Inside the top of Taipei 101 hangs a giant steel ball weighing about 660 tons, which swings gently to steady the tower during earthquakes and typhoons.",
+      "levels": {
+        "starter": "A giant ball hangs in Taipei 101. It keeps the tower steady!",
+        "early": "A giant steel ball hangs inside Taipei 101. It swings gently to steady the tower! It helps during earthquakes and storms.",
+        "growing": "A giant steel ball weighing about 660 tons hangs inside the top of Taipei 101. It swings gently to steady the tower during earthquakes and typhoons."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The National Palace Museum in Taipei holds hundreds of thousands of ancient Chinese treasures, including a famous piece of jade carved to look exactly like a head of cabbage with tiny insects on its leaves.",
+      "levels": {
+        "starter": "Taipei has a cabbage made of jade! It even has tiny bugs on it.",
+        "early": "The National Palace Museum is in Taipei. One famous treasure is jade carved like a cabbage! It has tiny insects too.",
+        "growing": "Taipei's National Palace Museum holds hundreds of thousands of ancient Chinese treasures. One famous piece of jade looks exactly like a head of cabbage. It even has tiny insects on its leaves!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Longshan Temple in Taipei was built in 1738, and its roofs are covered with colorful carved dragons, phoenixes and flowers made from bits of glass and pottery.",
+      "levels": {
+        "starter": "Longshan Temple is very old. Its roof has bright dragons!",
+        "early": "Longshan Temple in Taipei was built in 1738. Its roofs have colorful dragons made from bits of glass!",
+        "growing": "Longshan Temple in Taipei was built in 1738. Its roofs are covered with colorful carved dragons, phoenixes, and flowers. They are made from bits of glass and pottery."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Taipei follow Buddhist and Taoist traditions, and they visit temples to light incense sticks, bow and ask the gods for good luck on tests and in health.",
+      "levels": {
+        "starter": "Many people in Taipei visit temples. They ask for good luck!",
+        "early": "Many people in Taipei visit temples to light incense. They ask the gods for good luck!",
+        "growing": "Many people in Taipei follow Buddhist and Taoist traditions. They visit temples to light incense sticks and bow. They ask the gods for good luck on tests and in health."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 2.5 million people live in the city of Taipei, and around 7 million live in the wider area, which includes the ring of towns called New Taipei.",
+      "levels": {
+        "starter": "Lots of people live in Taipei! Even more live around it.",
+        "early": "About 2.5 million people live in Taipei. Around 7 million live in the wider area!",
+        "growing": "About 2.5 million people live in the city of Taipei. Around 7 million live in the wider area. That includes the ring of towns called New Taipei."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Taipei speak Mandarin Chinese, and many families also speak Taiwanese, a language that came with settlers from China hundreds of years ago.",
+      "levels": {
+        "starter": "People in Taipei speak Mandarin. Many speak Taiwanese too!",
+        "early": "People in Taipei speak Mandarin Chinese. Many families also speak Taiwanese! It came from China long ago.",
+        "growing": "People in Taipei speak Mandarin Chinese, and many families also speak Taiwanese. That language came with settlers from China hundreds of years ago."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Writing in Taipei uses traditional Chinese characters, which have more strokes than the simplified ones used in mainland China, so school children practice them carefully with brushes and pens.",
+      "levels": {
+        "starter": "Chinese writing in Taipei has many strokes. Kids practice with care!",
+        "early": "Writing in Taipei uses traditional Chinese characters. They have extra strokes! Kids practice them with care.",
+        "growing": "Writing in Taipei uses traditional Chinese characters. They have more strokes than the simplified ones used in mainland China. So school children practice them carefully with brushes and pens."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Taipei is famous for its night markets, where stalls sell oyster omelets, grilled squid, stinky tofu and sweet shaved ice piled with fresh mango until late at night.",
+      "levels": {
+        "starter": "Taipei has night markets! They sell squid and shaved ice.",
+        "early": "Taipei is famous for its night markets. Stalls sell grilled squid, stinky tofu, and mango shaved ice!",
+        "growing": "Taipei is famous for its night markets. Stalls sell oyster omelets, grilled squid, and stinky tofu until late at night. There is also sweet shaved ice piled with fresh mango!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Bubble tea, a sweet milky tea with chewy tapioca balls that you slurp through a fat straw, was invented in Taiwan and is sold on nearly every street in Taipei.",
+      "levels": {
+        "starter": "Bubble tea was made in Taiwan! It has chewy balls.",
+        "early": "Bubble tea was invented in Taiwan. It is sweet, milky tea with chewy balls! It is sold all over Taipei.",
+        "growing": "Bubble tea is sweet, milky tea with chewy tapioca balls. You slurp it through a fat straw! It was invented in Taiwan and is sold on nearly every street in Taipei."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Soup dumplings called xiaolongbao are a Taipei specialty, little pleated pockets of dough that hold hot broth and pork inside, so you have to nibble carefully.",
+      "levels": {
+        "starter": "Soup dumplings have hot soup inside! Take small bites.",
+        "early": "Soup dumplings called xiaolongbao are a Taipei favorite. They hold hot broth and pork! Take small bites.",
+        "growing": "Soup dumplings called xiaolongbao are a Taipei specialty. These little pleated pockets of dough hold hot broth and pork. You have to nibble carefully!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Taipei, garbage trucks play classical music as they drive through neighborhoods, so people know it is time to run outside with their trash bags.",
+      "levels": {
+        "starter": "Trash trucks in Taipei play music! People run out with their trash.",
+        "early": "In Taipei, garbage trucks play classical music. That tells people to run outside with their trash!",
+        "growing": "In Taipei, garbage trucks play classical music as they drive through neighborhoods. That way, people know it is time to run outside with their trash bags!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Early each morning, Taipei's parks fill with people slowly moving through tai chi exercises, while others dance, stretch or practice with swords and fans.",
+      "levels": {
+        "starter": "Taipei parks fill up each morning. People move slowly in tai chi!",
+        "early": "Each morning, Taipei's parks fill with people doing tai chi. Others dance, stretch, or use swords and fans!",
+        "growing": "Early each morning, people fill Taipei's parks to do slow tai chi exercises. Others dance, stretch, or practice with swords and fans."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Beginning more than 100 years ago, Japan ruled Taipei for about 50 years, and many of the city's grand old brick buildings, including the Presidential Office, were built during that time.",
+      "levels": {
+        "starter": "Japan once ruled Taipei. Many old brick buildings are from then.",
+        "early": "Japan ruled Taipei for about 50 years. Many grand brick buildings were built then! One is the Presidential Office.",
+        "growing": "Starting more than 100 years ago, Japan ruled Taipei for about 50 years. Many of the city's grand old brick buildings were built then, including the Presidential Office."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago Taipei was surrounded by a stone wall with five gates, and the old North Gate still stands in the middle of the modern city with cars zooming around it.",
+      "levels": {
+        "starter": "Taipei once had a stone wall. Its old North Gate still stands!",
+        "early": "Long ago, a stone wall with five gates circled Taipei. The old North Gate still stands! Cars zoom around it.",
+        "growing": "Long ago, Taipei was surrounded by a stone wall with five gates. The old North Gate still stands in the middle of the modern city. Cars zoom all around it!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Taipei is where Taiwan's president works, in a red-brick building with a tall central tower, and the island's lawmakers also meet in the city.",
+      "levels": {
+        "starter": "Taiwan's president works in Taipei. The office has a tall tower!",
+        "early": "Taiwan's president works in Taipei. The red-brick building has a tall tower! The island's lawmakers meet in Taipei too.",
+        "growing": "Taiwan's president works in Taipei, in a red-brick building with a tall central tower. The island's lawmakers also meet in the city."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Taipei Zoo is one of the biggest zoos in Asia, and its most famous residents are the giant pandas, along with the Formosan black bear, which has a white V shape on its chest.",
+      "levels": {
+        "starter": "The Taipei Zoo has giant pandas! It also has a black bear.",
+        "early": "The Taipei Zoo is one of Asia's biggest zoos. Its giant pandas are very famous! The Formosan black bear lives there too.",
+        "growing": "The Taipei Zoo is one of the biggest zoos in Asia. Its most famous animals are the giant pandas. The Formosan black bear there has a white V on its chest."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In the hills around Taipei you might spot the Taiwan blue magpie, a bright blue bird with a long tail, or a troop of Formosan macaque monkeys.",
+      "levels": {
+        "starter": "Blue birds and monkeys live near Taipei! The magpie has a long tail.",
+        "early": "Near Taipei, you might spot a bright blue magpie. It has a long tail! You might see monkeys too.",
+        "growing": "In the hills around Taipei, you might spot the Taiwan blue magpie. This bright blue bird has a long tail. You might also see a troop of Formosan macaque monkeys!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Baseball is the favorite sport in Taipei, and at games the fans cheer along with dancers and bang noisemakers for the whole nine innings.",
+      "levels": {
+        "starter": "Taipei loves baseball! Fans cheer and make lots of noise.",
+        "early": "Baseball is the favorite sport in Taipei. At games, fans cheer with dancers and bang noisemakers!",
+        "growing": "Baseball is the favorite sport in Taipei. At games, the fans cheer along with dancers and bang noisemakers for all nine innings!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "During the Dragon Boat Festival, teams in Taipei race long, narrow boats painted with dragon heads on the river while everyone eats sticky rice dumplings wrapped in bamboo leaves.",
+      "levels": {
+        "starter": "Boats with dragon heads race in Taipei! People eat sticky rice.",
+        "early": "At the Dragon Boat Festival, Taipei teams race long boats. The boats have dragon heads! People eat sticky rice dumplings.",
+        "growing": "During the Dragon Boat Festival, teams in Taipei race long, narrow boats with dragon heads. Meanwhile, everyone eats sticky rice dumplings wrapped in bamboo leaves."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "For Lunar New Year, families in Taipei shop for dried fruit, candy and red decorations on old Dihua Street, and children receive red envelopes with money inside for good luck.",
+      "levels": {
+        "starter": "Kids get red envelopes at New Year! There is money inside for luck.",
+        "early": "For Lunar New Year, Taipei families shop on Dihua Street. Children get red envelopes with money inside!",
+        "growing": "For Lunar New Year, families in Taipei shop on old Dihua Street. They buy dried fruit, candy, and red decorations. Children get red envelopes with money inside for good luck!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Taipei is a capital of Chinese pop music, and families and friends love to rent rooms at karaoke parlors called KTV to sing their favorite songs late into the night.",
+      "levels": {
+        "starter": "Taipei loves pop music! Friends sing in rooms called KTV.",
+        "early": "Taipei is a capital of Chinese pop music. Families and friends rent rooms at KTV to sing late!",
+        "growing": "Taipei is a capital of Chinese pop music. Families and friends love to rent rooms at karaoke parlors called KTV. They sing their favorite songs late into the night!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Taipei has a cable car called the Maokong Gondola that carries riders over the forest to hilltop tea farms, and some cabins have glass floors so you can see the treetops right under your feet.",
+      "levels": {
+        "starter": "The Maokong Gondola goes over the forest! Some cars have glass floors.",
+        "early": "The Maokong Gondola in Taipei goes over the forest. It takes riders to hilltop tea farms. Some cabins have glass floors!",
+        "growing": "Taipei's Maokong Gondola carries riders over the forest to hilltop tea farms. Some cabins have glass floors. You can see the treetops right under your feet!"
+      }
+    }
   ]
 }

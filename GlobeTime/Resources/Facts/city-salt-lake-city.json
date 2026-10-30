@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-ut",
   "facts": [
-    { "topic": "geography", "text": "Salt Lake City is the capital of Utah and sits in a wide valley about 4,300 feet above sea level, with tall mountains on both sides." },
-    { "topic": "geography", "text": "The city is named for the Great Salt Lake nearby, the biggest salty lake in the Western Hemisphere, where the water is so salty that people float like corks." },
-    { "topic": "geography", "text": "The Wasatch Mountains rise right behind Salt Lake City, and within an hour's drive you can be skiing on some of the fluffiest snow in the world." },
-    { "topic": "geography", "text": "The streets of Salt Lake City were made extra wide, about 130 feet across, so a wagon pulled by oxen could turn all the way around." },
-    { "topic": "population", "text": "About 200,000 people live in Salt Lake City itself, and more than a million live in the valley around it." },
-    { "topic": "landmarks", "text": "The Salt Lake Temple took 40 years to build out of granite, and it has six tall spires with a golden statue of an angel blowing a trumpet on top." },
-    { "topic": "landmarks", "text": "The Utah State Capitol sits on a hill above Salt Lake City with a copper dome, and from its steps you can see across the whole valley." },
-    { "topic": "landmarks", "text": "The Tabernacle in Salt Lake City has a rounded roof shaped like a turtle shell, and a pin dropped at the front can be heard clearly at the very back." },
-    { "topic": "landmarks", "text": "The Natural History Museum of Utah in Salt Lake City is covered in copper and filled with dinosaur skeletons dug up in the Utah desert." },
-    { "topic": "landmarks", "text": "Salt Lake City has a huge library where people search for their great-great-grandparents, the biggest family history library in the world." },
-    { "topic": "culture", "text": "On the twenty-fourth of July, Salt Lake City celebrates Pioneer Day with one of the biggest parades in the country, plus fireworks and rodeos." },
-    { "topic": "culture", "text": "A famous choir of about 360 singers performs in Salt Lake City, and its weekly radio show has been on the air for more than 90 years." },
-    { "topic": "food", "text": "Fry sauce, a mix of ketchup and mayonnaise for dipping french fries, was invented in Utah, and people in Salt Lake City put it on nearly everything." },
-    { "topic": "food", "text": "A Utah scone is not a crumbly biscuit but a puffy piece of fried dough drizzled with honey butter, and kids in Salt Lake City love them warm." },
-    { "topic": "language", "text": "People in Salt Lake City speak English, and many grown-ups also speak a second language because they lived in other countries when they were young." },
-    { "topic": "religion", "text": "Salt Lake City is the world headquarters of the Church of Jesus Christ of Latter-day Saints, and it also has Catholic, Greek Orthodox, and many other churches." },
-    { "topic": "history", "text": "Pioneers pulling handcarts and driving wagons arrived in the Salt Lake Valley in 1847, and their leader said, this is the right place, so they stayed." },
-    { "topic": "history", "text": "About 80 miles north of Salt Lake City, the first railroad to cross America was finished when a golden spike was hammered into the last tie." },
-    { "topic": "animals", "text": "A herd of hundreds of wild bison roams Antelope Island in the Great Salt Lake, just a short drive from Salt Lake City." },
-    { "topic": "animals", "text": "A monument in Salt Lake City honors seagulls, because a story says flocks of gulls once saved the pioneers' crops by gobbling up swarms of hungry crickets." },
-    { "topic": "sports", "text": "Salt Lake City hosted the Winter Olympics in 2002, and skiers, skaters, and bobsledders from all over the world competed in its mountains and arenas." },
-    { "topic": "music", "text": "The giant organ in the Salt Lake Tabernacle has more than 11,000 pipes, some as tall as a house and some as small as a pencil." },
-    { "topic": "people", "text": "Philo Farnsworth, a Utah farm boy who grew up to invent the first working electronic television, has a statue inside the Utah State Capitol." },
-    { "topic": "science", "text": "Doctors at the university in Salt Lake City were the first to place a permanent artificial heart inside a living person." },
-    { "topic": "fun", "text": "A real creek runs right through the middle of a downtown shopping center in Salt Lake City, with little bridges and trout swimming past the stores." }
+    {
+      "topic": "geography",
+      "text": "Salt Lake City is the capital of Utah and sits in a wide valley about 4,300 feet above sea level, with tall mountains on both sides.",
+      "levels": {
+        "starter": "Salt Lake City is Utah's capital. Tall mountains are on both sides!",
+        "early": "Salt Lake City is the capital of Utah. It sits in a valley between tall mountains! It is about 4,300 feet up.",
+        "growing": "Salt Lake City is the capital of Utah. It sits in a wide valley about 4,300 feet above sea level. Tall mountains rise on both sides!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The city is named for the Great Salt Lake nearby, the biggest salty lake in the Western Hemisphere, where the water is so salty that people float like corks.",
+      "levels": {
+        "starter": "The Great Salt Lake is very salty! People float like corks.",
+        "early": "Salt Lake City is named for the Great Salt Lake. The water is so salty that people float like corks!",
+        "growing": "Salt Lake City is named for the Great Salt Lake nearby. It is the biggest salty lake in the Western Hemisphere! The water is so salty that people float like corks."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Wasatch Mountains rise right behind Salt Lake City, and within an hour's drive you can be skiing on some of the fluffiest snow in the world.",
+      "levels": {
+        "starter": "Big mountains rise behind Salt Lake City. The snow there is so fluffy!",
+        "early": "The Wasatch Mountains rise right behind Salt Lake City. In an hour, you can be skiing on fluffy snow!",
+        "growing": "The Wasatch Mountains rise right behind Salt Lake City. Within an hour's drive, you can be skiing. The snow there is some of the fluffiest in the world!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The streets of Salt Lake City were made extra wide, about 130 feet across, so a wagon pulled by oxen could turn all the way around.",
+      "levels": {
+        "starter": "Salt Lake City has very wide streets! Ox wagons could turn around.",
+        "early": "Salt Lake City's streets are extra wide. They are about 130 feet across! That way, an ox wagon could turn around.",
+        "growing": "The streets of Salt Lake City were made extra wide, about 130 feet across. That way, a wagon pulled by oxen could turn all the way around!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 200,000 people live in Salt Lake City itself, and more than a million live in the valley around it.",
+      "levels": {
+        "starter": "Many people live in Salt Lake City! Even more live in the valley.",
+        "early": "About 200,000 people live in Salt Lake City. More than a million live in the valley around it!",
+        "growing": "About 200,000 people live in Salt Lake City itself. More than a million people live in the whole valley around it."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Salt Lake Temple took 40 years to build out of granite, and it has six tall spires with a golden statue of an angel blowing a trumpet on top.",
+      "levels": {
+        "starter": "The Salt Lake Temple has six spires. A golden angel is on top!",
+        "early": "The Salt Lake Temple took 40 years to build! It has six tall spires. A gold angel is on top.",
+        "growing": "The Salt Lake Temple took 40 years to build out of granite. It has six tall spires. On top is a golden statue of an angel blowing a trumpet!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Utah State Capitol sits on a hill above Salt Lake City with a copper dome, and from its steps you can see across the whole valley.",
+      "levels": {
+        "starter": "Utah's capitol sits on a hill! It has a copper dome.",
+        "early": "The Utah State Capitol sits on a hill. It has a copper dome! From its steps, you can see the whole valley.",
+        "growing": "The Utah State Capitol sits on a hill above Salt Lake City. It has a copper dome! From its steps, you can see across the whole valley."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Tabernacle in Salt Lake City has a rounded roof shaped like a turtle shell, and a pin dropped at the front can be heard clearly at the very back.",
+      "levels": {
+        "starter": "The Tabernacle has a turtle-shell roof! You can hear a pin drop inside.",
+        "early": "The Tabernacle has a roof like a turtle shell. Drop a pin up front. People in back can hear it!",
+        "growing": "The Tabernacle in Salt Lake City has a rounded roof shaped like a turtle shell. A pin dropped at the front can be heard clearly at the very back!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Natural History Museum of Utah in Salt Lake City is covered in copper and filled with dinosaur skeletons dug up in the Utah desert.",
+      "levels": {
+        "starter": "A museum is covered in copper! It is full of dinosaur bones.",
+        "early": "The Natural History Museum of Utah is covered in copper. It is filled with dinosaur skeletons from the Utah desert!",
+        "growing": "The Natural History Museum of Utah in Salt Lake City is covered in copper. It is filled with dinosaur skeletons dug up in the Utah desert!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Salt Lake City has a huge library where people search for their great-great-grandparents, the biggest family history library in the world.",
+      "levels": {
+        "starter": "Salt Lake City has a huge library! People look for family from long ago.",
+        "early": "Salt Lake City has a huge library. It is the world's biggest family history library! People search for their great-great-grandparents there.",
+        "growing": "Salt Lake City has a huge library where people search for their great-great-grandparents. It is the biggest family history library in the world!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "On the twenty-fourth of July, Salt Lake City celebrates Pioneer Day with one of the biggest parades in the country, plus fireworks and rodeos.",
+      "levels": {
+        "starter": "Pioneer Day is in July! Salt Lake City has a big parade.",
+        "early": "On July 24, Salt Lake City celebrates Pioneer Day. It has one of the biggest parades in the country!",
+        "growing": "On the twenty-fourth of July, Salt Lake City celebrates Pioneer Day. There is one of the biggest parades in the country, plus fireworks and rodeos!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "A famous choir of about 360 singers performs in Salt Lake City, and its weekly radio show has been on the air for more than 90 years.",
+      "levels": {
+        "starter": "Salt Lake City has a famous choir! Its radio show has run so long.",
+        "early": "Salt Lake City has a choir of about 360 singers! Its radio show has been on for over 90 years.",
+        "growing": "A famous choir of about 360 singers performs in Salt Lake City. Its weekly radio show has been on the air for more than 90 years!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fry sauce, a mix of ketchup and mayonnaise for dipping french fries, was invented in Utah, and people in Salt Lake City put it on nearly everything.",
+      "levels": {
+        "starter": "Fry sauce is ketchup and mayo! People dip fries in it.",
+        "early": "Fry sauce is ketchup mixed with mayonnaise. It was invented in Utah! People in Salt Lake City put it on almost everything.",
+        "growing": "Fry sauce is a mix of ketchup and mayonnaise for dipping french fries. It was invented in Utah. People in Salt Lake City put it on nearly everything!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A Utah scone is not a crumbly biscuit but a puffy piece of fried dough drizzled with honey butter, and kids in Salt Lake City love them warm.",
+      "levels": {
+        "starter": "A Utah scone is puffy fried dough! Kids love it warm.",
+        "early": "A Utah scone is not a crumbly biscuit. It is puffy fried dough with honey butter! Kids love them warm.",
+        "growing": "A Utah scone is not a crumbly biscuit. It is a puffy piece of fried dough drizzled with honey butter. Kids in Salt Lake City love them warm!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Salt Lake City speak English, and many grown-ups also speak a second language because they lived in other countries when they were young.",
+      "levels": {
+        "starter": "People in Salt Lake City speak English. Many adults speak two languages!",
+        "early": "People in Salt Lake City speak English. Many grown-ups also speak a second language. They lived in other countries when young!",
+        "growing": "People in Salt Lake City speak English. Many grown-ups also speak a second language. That is because they lived in other countries when they were young!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Salt Lake City is the world headquarters of the Church of Jesus Christ of Latter-day Saints, and it also has Catholic, Greek Orthodox, and many other churches.",
+      "levels": {
+        "starter": "Salt Lake City has many churches! One church has its main home there.",
+        "early": "Salt Lake City has many churches. One is the Church of Jesus Christ of Latter-day Saints. Its world headquarters is there!",
+        "growing": "Salt Lake City is the world headquarters of one church. It is the Church of Jesus Christ of Latter-day Saints. The city also has Catholic, Greek Orthodox, and many other churches."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Pioneers pulling handcarts and driving wagons arrived in the Salt Lake Valley in 1847, and their leader said, this is the right place, so they stayed.",
+      "levels": {
+        "starter": "Pioneers came with wagons long ago. Their leader said this is the place!",
+        "early": "In 1847, pioneers came to the Salt Lake Valley. They pulled handcarts and drove wagons. Their leader said, this is the place!",
+        "growing": "Pioneers pulling handcarts and driving wagons arrived in the Salt Lake Valley in 1847. Their leader said, this is the right place, so they stayed."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "About 80 miles north of Salt Lake City, the first railroad to cross America was finished when a golden spike was hammered into the last tie.",
+      "levels": {
+        "starter": "A golden spike joined the train tracks! It was north of Salt Lake City.",
+        "early": "America's first cross-country railroad was finished in Utah. It was north of Salt Lake City. A golden spike went in last!",
+        "growing": "The first railroad to cross America was finished in Utah. It was about 80 miles north of Salt Lake City. A golden spike was hammered into the last tie!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "A herd of hundreds of wild bison roams Antelope Island in the Great Salt Lake, just a short drive from Salt Lake City.",
+      "levels": {
+        "starter": "Wild bison live on Antelope Island! It is in the Great Salt Lake.",
+        "early": "Hundreds of wild bison roam Antelope Island. It is in the Great Salt Lake! It is near Salt Lake City.",
+        "growing": "A herd of hundreds of wild bison roams Antelope Island in the Great Salt Lake. It is just a short drive from Salt Lake City!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "A monument in Salt Lake City honors seagulls, because a story says flocks of gulls once saved the pioneers' crops by gobbling up swarms of hungry crickets.",
+      "levels": {
+        "starter": "Salt Lake City honors seagulls! A story says gulls saved the crops.",
+        "early": "A monument in Salt Lake City honors seagulls. A story says gulls once saved the pioneers' crops! They gobbled up hungry crickets.",
+        "growing": "A monument in Salt Lake City honors seagulls. A story says flocks of gulls once saved the pioneers' crops. They gobbled up swarms of hungry crickets!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Salt Lake City hosted the Winter Olympics in 2002, and skiers, skaters, and bobsledders from all over the world competed in its mountains and arenas.",
+      "levels": {
+        "starter": "Salt Lake City had the Winter Olympics! Skiers came from all over.",
+        "early": "Salt Lake City hosted the Winter Olympics in 2002. Skiers and skaters came from all over the world!",
+        "growing": "Salt Lake City hosted the Winter Olympics in 2002. Skiers, skaters, and bobsledders from all over the world competed in its mountains and arenas."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The giant organ in the Salt Lake Tabernacle has more than 11,000 pipes, some as tall as a house and some as small as a pencil.",
+      "levels": {
+        "starter": "The Tabernacle organ has so many pipes! Some are as tall as a house.",
+        "early": "The Tabernacle organ has more than 11,000 pipes! Some are as tall as a house. Some are as small as a pencil.",
+        "growing": "The giant organ in the Salt Lake Tabernacle has more than 11,000 pipes. Some are as tall as a house, and some are as small as a pencil!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Philo Farnsworth, a Utah farm boy who grew up to invent the first working electronic television, has a statue inside the Utah State Capitol.",
+      "levels": {
+        "starter": "Philo Farnsworth was a Utah farm boy. He made the first working TV!",
+        "early": "Philo Farnsworth was a Utah farm boy. He invented the first working electronic TV! His statue is in the Utah State Capitol.",
+        "growing": "Philo Farnsworth was a Utah farm boy. He grew up to invent the first working electronic television! His statue stands inside the Utah State Capitol."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Doctors at the university in Salt Lake City were the first to place a permanent artificial heart inside a living person.",
+      "levels": {
+        "starter": "Salt Lake City doctors did a first! A person got a machine heart.",
+        "early": "In Salt Lake City, doctors made history. They gave a person the first lasting man-made heart!",
+        "growing": "Doctors at the university in Salt Lake City did something no one had done before. They placed a permanent artificial heart inside a living person!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "A real creek runs right through the middle of a downtown shopping center in Salt Lake City, with little bridges and trout swimming past the stores.",
+      "levels": {
+        "starter": "A creek runs through a shopping center! Fish swim past the stores.",
+        "early": "A real creek runs through a Salt Lake City mall! Trout swim past the stores. It has little bridges.",
+        "growing": "In downtown Salt Lake City, a real creek runs right through a shopping center. There are little bridges, and trout swim right past the stores!"
+      }
+    }
   ]
 }

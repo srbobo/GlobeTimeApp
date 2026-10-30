@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-swz",
   "facts": [
-    { "topic": "geography", "text": "Mbabane is the capital of Eswatini, a tiny kingdom in southern Africa that is a little smaller than the state of New Jersey." },
-    { "topic": "geography", "text": "Mbabane sits high in the hills about 3,800 feet above sea level, so mornings are often cool and misty, with clouds drifting through the valleys below." },
-    { "topic": "population", "text": "Mbabane is one of the smallest capital cities in the world, with fewer than 100,000 people living there." },
-    { "topic": "language", "text": "People in Mbabane speak siSwati and English. In siSwati, you greet one person by saying sawubona, which means I see you." },
-    { "topic": "language", "text": "The city is named after a chief called Mbabane Kunene, who lived in the area long ago, and the country's name, Eswatini, means land of the Swazi people." },
-    { "topic": "history", "text": "Mbabane became a town in 1902, when officials chose the cool hills as a good place to set up offices, away from the hotter, lower land." },
-    { "topic": "history", "text": "For many years the country was known as Swaziland, but its king gave it back its old name in the Swazi language, Eswatini, to celebrate 50 years of independence." },
-    { "topic": "landmarks", "text": "Near Mbabane rises Sibebe Rock, a huge dome of bare granite that is one of the biggest single rocks in the world, and brave hikers climb its steep gray slopes." },
-    { "topic": "landmarks", "text": "The Swazi Market in the middle of Mbabane is full of stalls selling wooden carvings, woven baskets, bright printed cloth, and fresh fruit." },
-    { "topic": "food", "text": "A common breakfast in Mbabane is sishwala, a thick corn porridge, or emasi, which is sour milk poured over porridge or corn." },
-    { "topic": "food", "text": "Sidvudvu is a favorite Swazi dish made by cooking pumpkin together with corn meal into a soft, sweet, orange porridge." },
-    { "topic": "food", "text": "Roasted corn on the cob, called mealies, is sold on street corners in Mbabane, cooked over charcoal until it is smoky and a little bit crunchy." },
-    { "topic": "culture", "text": "Every year, thousands of young women in bright beaded skirts carry tall reeds to the royal village near Mbabane for the Umhlanga Reed Dance, singing and dancing for days." },
-    { "topic": "culture", "text": "Traditional Swazi clothing includes a colorful printed cloth called an emahiya, which is tied over one shoulder, and men often carry a wooden walking stick." },
-    { "topic": "religion", "text": "Most people in Mbabane are Christian, and many belong to Zionist churches that blend Christian worship with African songs and drumming." },
-    { "topic": "animals", "text": "At Mlilwane Wildlife Sanctuary near Mbabane, warthogs trot around freely, zebras graze beside the paths, and you can even ride a horse or a bike among the animals." },
-    { "topic": "animals", "text": "The purple-crested turaco, a beautiful bird with a purple crest and red wing feathers, is the national bird of Eswatini, and only the royal family may wear its feathers." },
-    { "topic": "sports", "text": "Soccer is the most popular sport in Mbabane, and Eswatini's national team is called Sihlangu Semnikati, which means the King's Shield." },
-    { "topic": "music", "text": "Swazi men perform a powerful dance called sibhaca, stomping and kicking high in the air to the beat of drums and deep singing." },
-    { "topic": "science", "text": "Sibebe Rock near Mbabane is made of granite that formed about 3 billion years ago, making it some of the oldest rock anywhere on Earth." },
-    { "topic": "holidays", "text": "On September 6th, Independence Day, Mbabane celebrates with parades, music, and dancing to remember when Eswatini became its own country in 1968." },
-    { "topic": "holidays", "text": "Around the end of each year, Swazis celebrate Incwala, the festival of first fruits, when the king tastes the new harvest and people dance in traditional dress near Mbabane." },
-    { "topic": "government", "text": "Eswatini has two capitals! Mbabane is where the government offices are, and the nearby town of Lobamba is where the king's royal village and the parliament are." },
-    { "topic": "people", "text": "King Sobhuza the Second ruled Eswatini for more than 80 years, longer than any other king or queen in recorded history, and he is remembered with a big memorial park in Lobamba." },
-    { "topic": "fun", "text": "Eswatini's flag shows a black and white shield with two spears, and the shield's black and white stand for people of different colors living together peacefully." }
+    {
+      "topic": "geography",
+      "text": "Mbabane is the capital of Eswatini, a tiny kingdom in southern Africa that is a little smaller than the state of New Jersey.",
+      "levels": {
+        "starter": "Mbabane is the capital of Eswatini. Eswatini is a tiny kingdom!",
+        "early": "Mbabane is the capital of Eswatini. Eswatini is a tiny kingdom in southern Africa!",
+        "growing": "Mbabane is the capital of Eswatini, a tiny kingdom in southern Africa. The whole country is a little smaller than the state of New Jersey!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Mbabane sits high in the hills about 3,800 feet above sea level, so mornings are often cool and misty, with clouds drifting through the valleys below.",
+      "levels": {
+        "starter": "Mbabane is high in the hills. Mornings are cool and misty!",
+        "early": "Mbabane sits high in the hills. Mornings are often cool and misty, with clouds below!",
+        "growing": "Mbabane sits high in the hills, about 3,800 feet above sea level. Mornings are often cool and misty. Clouds drift through the valleys below!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Mbabane is one of the smallest capital cities in the world, with fewer than 100,000 people living there.",
+      "levels": {
+        "starter": "Mbabane is a very small capital! Few capitals in the world are smaller.",
+        "early": "Mbabane is one of the world's smallest capital cities. Fewer than 100,000 people live there!",
+        "growing": "Mbabane is one of the smallest capital cities in the world. Fewer than 100,000 people live there!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Mbabane speak siSwati and English. In siSwati, you greet one person by saying sawubona, which means I see you.",
+      "levels": {
+        "starter": "In Mbabane, hello is sawubona. It means I see you!",
+        "early": "People in Mbabane speak siSwati and English. To greet one person, say sawubona. It means I see you!",
+        "growing": "People in Mbabane speak siSwati and English. In siSwati, you greet one person by saying sawubona. That means I see you!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The city is named after a chief called Mbabane Kunene, who lived in the area long ago, and the country's name, Eswatini, means land of the Swazi people.",
+      "levels": {
+        "starter": "Mbabane is named for a chief. He lived long ago!",
+        "early": "Mbabane is named after a chief who lived long ago. Eswatini means land of the Swazi people!",
+        "growing": "The city is named after Mbabane Kunene, a chief who lived long ago. The country's name, Eswatini, means land of the Swazi people!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Mbabane became a town in 1902, when officials chose the cool hills as a good place to set up offices, away from the hotter, lower land.",
+      "levels": {
+        "starter": "Mbabane became a town long ago. People picked its cool hills for offices!",
+        "early": "Mbabane became a town in 1902. Officials chose its cool hills for their offices!",
+        "growing": "Mbabane became a town in 1902. Officials chose its cool hills as a good place for offices. It was away from the hotter, lower land!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "For many years the country was known as Swaziland, but its king gave it back its old name in the Swazi language, Eswatini, to celebrate 50 years of independence.",
+      "levels": {
+        "starter": "Eswatini used to be called Swaziland. The king gave back its old name!",
+        "early": "For many years, Eswatini was called Swaziland. The king gave it back its old Swazi name!",
+        "growing": "For many years, the country was known as Swaziland. Then its king gave it back its old name in the Swazi language, Eswatini. It was to celebrate 50 years of independence!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Near Mbabane rises Sibebe Rock, a huge dome of bare granite that is one of the biggest single rocks in the world, and brave hikers climb its steep gray slopes.",
+      "levels": {
+        "starter": "Sibebe Rock is huge! It is near Mbabane. People climb it.",
+        "early": "Sibebe Rock is one of the world's biggest single rocks. Brave hikers climb it!",
+        "growing": "Near Mbabane rises Sibebe Rock, a huge dome of bare granite. It is one of the biggest single rocks in the world. Brave hikers climb its steep gray slopes!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Swazi Market in the middle of Mbabane is full of stalls selling wooden carvings, woven baskets, bright printed cloth, and fresh fruit.",
+      "levels": {
+        "starter": "The Swazi Market sells baskets and fruit! It is in Mbabane.",
+        "early": "The Swazi Market is in the middle of Mbabane. It sells carvings, baskets, cloth, and fruit!",
+        "growing": "The Swazi Market sits in the middle of Mbabane. Its stalls sell wooden carvings, woven baskets, bright printed cloth, and fresh fruit!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A common breakfast in Mbabane is sishwala, a thick corn porridge, or emasi, which is sour milk poured over porridge or corn.",
+      "levels": {
+        "starter": "Breakfast in Mbabane can be corn porridge! Some eat sour milk on it.",
+        "early": "In Mbabane, breakfast is often sishwala. It is a thick corn porridge! Emasi is sour milk poured over it.",
+        "growing": "A common breakfast in Mbabane is sishwala, a thick corn porridge. Another is emasi, which is sour milk poured over porridge or corn."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Sidvudvu is a favorite Swazi dish made by cooking pumpkin together with corn meal into a soft, sweet, orange porridge.",
+      "levels": {
+        "starter": "Sidvudvu is made with pumpkin. It is soft and sweet!",
+        "early": "Sidvudvu is a favorite Swazi dish. Pumpkin and corn meal cook into a sweet, orange porridge!",
+        "growing": "Sidvudvu is a favorite Swazi dish. It is made by cooking pumpkin together with corn meal. That makes a soft, sweet, orange porridge!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Roasted corn on the cob, called mealies, is sold on street corners in Mbabane, cooked over charcoal until it is smoky and a little bit crunchy.",
+      "levels": {
+        "starter": "Roasted corn is sold in Mbabane. It tastes smoky!",
+        "early": "Roasted corn on the cob is called mealies. It is sold on street corners in Mbabane!",
+        "growing": "In Mbabane, roasted corn on the cob is sold on street corners. It is called mealies. It is cooked over charcoal until smoky and a little bit crunchy!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every year, thousands of young women in bright beaded skirts carry tall reeds to the royal village near Mbabane for the Umhlanga Reed Dance, singing and dancing for days.",
+      "levels": {
+        "starter": "Young women carry tall reeds. They sing and dance for days!",
+        "early": "Each year, thousands of young women carry tall reeds. They sing and dance for days at the Reed Dance!",
+        "growing": "Every year, thousands of young women carry tall reeds to the royal village near Mbabane. They wear bright beaded skirts. At the Umhlanga Reed Dance, they sing and dance for days!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Traditional Swazi clothing includes a colorful printed cloth called an emahiya, which is tied over one shoulder, and men often carry a wooden walking stick.",
+      "levels": {
+        "starter": "Swazi clothes can be a bright cloth. It is tied on one shoulder!",
+        "early": "Swazi clothing includes a bright cloth called an emahiya. It is tied over one shoulder! Men often carry a wooden walking stick.",
+        "growing": "Traditional Swazi clothing includes a colorful printed cloth called an emahiya. It is tied over one shoulder. Men often carry a wooden walking stick!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Mbabane are Christian, and many belong to Zionist churches that blend Christian worship with African songs and drumming.",
+      "levels": {
+        "starter": "Most people in Mbabane are Christian. Many churches have drums!",
+        "early": "Most people in Mbabane are Christian. Many go to churches with African songs and drums!",
+        "growing": "Most people in Mbabane are Christian. Many belong to Zionist churches. These churches blend Christian worship with African songs and drumming!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "At Mlilwane Wildlife Sanctuary near Mbabane, warthogs trot around freely, zebras graze beside the paths, and you can even ride a horse or a bike among the animals.",
+      "levels": {
+        "starter": "Warthogs and zebras roam near Mbabane! You can ride a bike there.",
+        "early": "At a park near Mbabane, warthogs trot around freely. Zebras graze right beside the paths!",
+        "growing": "At Mlilwane Wildlife Sanctuary near Mbabane, warthogs trot around freely. Zebras graze beside the paths. You can even ride a horse or a bike among the animals!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The purple-crested turaco, a beautiful bird with a purple crest and red wing feathers, is the national bird of Eswatini, and only the royal family may wear its feathers.",
+      "levels": {
+        "starter": "Eswatini's bird is purple and red. Only royals may wear its feathers!",
+        "early": "The purple-crested turaco is the national bird of Eswatini. Only the royal family may wear its feathers!",
+        "growing": "The purple-crested turaco has a purple crest and red wing feathers. It is the national bird of Eswatini. Only the royal family may wear its feathers!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the most popular sport in Mbabane, and Eswatini's national team is called Sihlangu Semnikati, which means the King's Shield.",
+      "levels": {
+        "starter": "Soccer is big in Mbabane. The team name means the King's Shield!",
+        "early": "Soccer is the most popular sport in Mbabane. Eswatini's team name means the King's Shield!",
+        "growing": "Soccer is the most popular sport in Mbabane. Eswatini's national team is called Sihlangu Semnikati. That means the King's Shield!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Swazi men perform a powerful dance called sibhaca, stomping and kicking high in the air to the beat of drums and deep singing.",
+      "levels": {
+        "starter": "Swazi men stomp and kick high! They dance to drums.",
+        "early": "Swazi men do a powerful dance called sibhaca. They stomp and kick high to the drums!",
+        "growing": "Swazi men perform a powerful dance called sibhaca. They stomp and kick high in the air. Drums and deep singing keep the beat!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Sibebe Rock near Mbabane is made of granite that formed about 3 billion years ago, making it some of the oldest rock anywhere on Earth.",
+      "levels": {
+        "starter": "Sibebe Rock is super old! Few rocks on Earth are older.",
+        "early": "Sibebe Rock formed about 3 billion years ago. It is some of the oldest rock on Earth!",
+        "growing": "The granite of Sibebe Rock near Mbabane formed about 3 billion years ago. That makes it some of the oldest rock anywhere on Earth!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On September 6th, Independence Day, Mbabane celebrates with parades, music, and dancing to remember when Eswatini became its own country in 1968.",
+      "levels": {
+        "starter": "Mbabane has a big party in September. There is music and dancing!",
+        "early": "Every September 6, Mbabane has parades and music! It is Independence Day. Eswatini became its own country in 1968.",
+        "growing": "On September 6, Mbabane celebrates Independence Day with parades, music, and dancing. It is a time to remember when Eswatini became its own country in 1968!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Around the end of each year, Swazis celebrate Incwala, the festival of first fruits, when the king tastes the new harvest and people dance in traditional dress near Mbabane.",
+      "levels": {
+        "starter": "At Incwala, the king tastes new food! People dance in special clothes.",
+        "early": "Each year, Swazis celebrate Incwala, the festival of first fruits. The king tastes the new harvest!",
+        "growing": "Around the end of each year, Swazis celebrate Incwala, the festival of first fruits. The king tastes the new harvest. People dance in traditional dress near Mbabane!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Eswatini has two capitals! Mbabane is where the government offices are, and the nearby town of Lobamba is where the king's royal village and the parliament are.",
+      "levels": {
+        "starter": "Eswatini has two capitals! Mbabane is one. Lobamba is the other.",
+        "early": "Eswatini has two capitals! Mbabane has the government offices. Lobamba has the king's royal village.",
+        "growing": "Eswatini has two capitals! Mbabane is where the government offices are. The nearby town of Lobamba has the king's royal village and the parliament."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "King Sobhuza the Second ruled Eswatini for more than 80 years, longer than any other king or queen in recorded history, and he is remembered with a big memorial park in Lobamba.",
+      "levels": {
+        "starter": "King Sobhuza ruled for so long! No known king or queen ruled longer.",
+        "early": "King Sobhuza the Second ruled for more than 80 years! No king or queen in history ruled longer.",
+        "growing": "King Sobhuza the Second ruled Eswatini for more than 80 years. That is longer than any other king or queen in recorded history! A big memorial park in Lobamba remembers him."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Eswatini's flag shows a black and white shield with two spears, and the shield's black and white stand for people of different colors living together peacefully.",
+      "levels": {
+        "starter": "Eswatini's flag has a shield and spears. Black and white mean living in peace!",
+        "early": "Eswatini's flag has a black and white shield. It means people of different colors living in peace!",
+        "growing": "Eswatini's flag shows a shield with two spears. The shield is black and white. Those colors stand for people of different colors living together in peace!"
+      }
+    }
   ]
 }

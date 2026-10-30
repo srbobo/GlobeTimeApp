@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-europe",
   "facts": [
-    { "topic": "geography", "text": "Spain shares a big chunk of land called the Iberian Peninsula with Portugal, and it has beaches on both the Atlantic Ocean and the Mediterranean Sea." },
-    { "topic": "geography", "text": "The Pyrenees Mountains form a tall rocky wall between Spain and France, and some peaks are more than 11,000 feet high." },
-    { "topic": "geography", "text": "Spain's highest mountain is not on the mainland at all. It is a volcano called Teide on the island of Tenerife, about 12,000 feet tall." },
-    { "topic": "geography", "text": "The Canary Islands belong to Spain, but they sit way out in the Atlantic Ocean, much closer to Africa than to Spain itself." },
-    { "topic": "landmarks", "text": "The Sagrada Familia church in Barcelona has been under construction for more than 100 years, and its towers look like giant dripping sandcastles." },
-    { "topic": "landmarks", "text": "The Alhambra in Granada is a palace with fountains, gardens, and walls carved so finely they look like lace." },
-    { "topic": "landmarks", "text": "In the city of Segovia, a stone bridge built by the Romans almost 2,000 years ago still stands, and it once carried water into town." },
-    { "topic": "landmarks", "text": "The Royal Palace in Madrid has more than 3,000 rooms, making it one of the biggest palaces in all of Europe." },
-    { "topic": "food", "text": "Paella is a famous Spanish dish of yellow rice cooked in a wide, flat pan with vegetables, chicken, or seafood." },
-    { "topic": "food", "text": "Spanish families love tapas, which are little plates of food meant for sharing, so you can taste lots of different things in one meal." },
-    { "topic": "food", "text": "A favorite breakfast treat in Spain is churros, which are long fried dough sticks dipped in thick, warm chocolate." },
-    { "topic": "food", "text": "Spain grows more olives than any other country in the world, and its golden olive oil is sold all over the planet." },
-    { "topic": "language", "text": "Spanish is spoken by about 500 million people around the world, which makes it one of the most spoken languages on Earth." },
-    { "topic": "language", "text": "Besides Spanish, people in different parts of Spain also speak Catalan, Basque, and Galician, and children learn them in school." },
-    { "topic": "culture", "text": "Flamenco is a passionate Spanish dance with stomping feet, clapping hands, and swirling dresses, usually with a guitar playing along." },
-    { "topic": "culture", "text": "Many Spanish families eat dinner very late, often at nine or ten o'clock at night, long after bedtime for many kids!" },
-    { "topic": "culture", "text": "Did you know that in Spain a little mouse named Ratoncito Perez collects children's lost teeth instead of a tooth fairy?" },
-    { "topic": "religion", "text": "Most people in Spain are Catholic, and for hundreds of years travelers have walked a long path called the Camino de Santiago to reach a special cathedral." },
-    { "topic": "population", "text": "About 47 million people live in Spain, and the biggest cities are Madrid, the capital, and Barcelona by the sea." },
-    { "topic": "history", "text": "A long time ago, the explorer Christopher Columbus sailed from Spain with three ships and crossed the Atlantic Ocean." },
-    { "topic": "animals", "text": "The Iberian lynx is a spotted wild cat with tufted ears that lives only in Spain and Portugal, and people work hard to protect it." },
-    { "topic": "sports", "text": "Soccer is the most popular sport in Spain, and the stadium of the Barcelona team is one of the largest in all of Europe." },
-    { "topic": "people", "text": "The famous painter Pablo Picasso was born in the Spanish city of Malaga, and he started drawing when he was a very little boy." },
-    { "topic": "holidays", "text": "At midnight on New Year's Eve, people in Spain eat twelve grapes, one for each ring of the clock bell, to bring good luck for the year ahead." },
-    { "topic": "holidays", "text": "Every August in a town called Bunol, thousands of people throw ripe tomatoes at each other in a giant, squishy festival called La Tomatina." }
+    {
+      "topic": "geography",
+      "text": "Spain shares a big chunk of land called the Iberian Peninsula with Portugal, and it has beaches on both the Atlantic Ocean and the Mediterranean Sea.",
+      "levels": {
+        "starter": "Spain has beaches on two big waters! It shares its land with Portugal.",
+        "early": "Spain shares a big chunk of land with Portugal. It has beaches on an ocean and a sea!",
+        "growing": "Spain shares the Iberian Peninsula with Portugal. It has beaches on both the Atlantic Ocean and the Mediterranean Sea!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Pyrenees Mountains form a tall rocky wall between Spain and France, and some peaks are more than 11,000 feet high.",
+      "levels": {
+        "starter": "Tall mountains sit between Spain and France. They are like a wall!",
+        "early": "The Pyrenees Mountains are like a tall rocky wall. They sit between Spain and France!",
+        "growing": "The Pyrenees Mountains make a tall, rocky wall between Spain and France. Some of the peaks are more than 11,000 feet high!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Spain's highest mountain is not on the mainland at all. It is a volcano called Teide on the island of Tenerife, about 12,000 feet tall.",
+      "levels": {
+        "starter": "Spain's tallest mountain is a volcano! It is on an island.",
+        "early": "Spain's highest mountain is a volcano called Teide. It is on the island of Tenerife!",
+        "growing": "Spain's highest mountain is not on the mainland at all! It is Teide, a volcano on the island of Tenerife, about 12,000 feet tall."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Canary Islands belong to Spain, but they sit way out in the Atlantic Ocean, much closer to Africa than to Spain itself.",
+      "levels": {
+        "starter": "The Canary Islands are part of Spain. But they are near Africa!",
+        "early": "The Canary Islands belong to Spain. But they are much closer to Africa than to Spain!",
+        "growing": "The Canary Islands belong to Spain, but they sit far out in the Atlantic Ocean. They are much closer to Africa than to Spain itself!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Sagrada Familia church in Barcelona has been under construction for more than 100 years, and its towers look like giant dripping sandcastles.",
+      "levels": {
+        "starter": "The Sagrada Familia is still being built! Its towers look like sandcastles.",
+        "early": "This church has been under construction for over 100 years! The Sagrada Familia's towers look like dripping sandcastles.",
+        "growing": "The Sagrada Familia church in Barcelona has been under construction for more than 100 years. Its towers look like giant, dripping sandcastles!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Alhambra in Granada is a palace with fountains, gardens, and walls carved so finely they look like lace.",
+      "levels": {
+        "starter": "The Alhambra is a palace. Its walls look like lace!",
+        "early": "The Alhambra is a palace in Granada with fountains. Its walls are carved so finely they look like lace!",
+        "growing": "The Alhambra in Granada is a palace with fountains and gardens. Its walls are carved so finely that they look like lace!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the city of Segovia, a stone bridge built by the Romans almost 2,000 years ago still stands, and it once carried water into town.",
+      "levels": {
+        "starter": "Segovia has a very old stone bridge. It once brought water!",
+        "early": "In Segovia, a bridge built by the Romans still stands. It once carried water into town!",
+        "growing": "Romans built a stone bridge in Segovia almost 2,000 years ago, and it still stands. It once carried water into town!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Royal Palace in Madrid has more than 3,000 rooms, making it one of the biggest palaces in all of Europe.",
+      "levels": {
+        "starter": "The Royal Palace in Madrid is huge! It has lots and lots of rooms.",
+        "early": "The Royal Palace in Madrid has more than 3,000 rooms! It is one of the biggest in Europe.",
+        "growing": "The Royal Palace in Madrid has more than 3,000 rooms. That makes it one of the biggest palaces in all of Europe!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Paella is a famous Spanish dish of yellow rice cooked in a wide, flat pan with vegetables, chicken, or seafood.",
+      "levels": {
+        "starter": "Paella is yellow rice. It cooks in a wide flat pan!",
+        "early": "Paella is a famous Spanish dish of yellow rice. It is cooked in a wide, flat pan!",
+        "growing": "Paella is a famous Spanish dish of yellow rice. It is cooked in a wide, flat pan with vegetables, chicken, or seafood."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Spanish families love tapas, which are little plates of food meant for sharing, so you can taste lots of different things in one meal.",
+      "levels": {
+        "starter": "Tapas are little plates of food. Families share them!",
+        "early": "Spanish families love tapas, little plates of food for sharing. You get to taste lots of things!",
+        "growing": "Spanish families love tapas, little plates of food meant for sharing. That way, you can taste lots of different things in one meal!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite breakfast treat in Spain is churros, which are long fried dough sticks dipped in thick, warm chocolate.",
+      "levels": {
+        "starter": "Churros are long fried dough sticks. Dip them in chocolate!",
+        "early": "In Spain, churros are a favorite breakfast treat. They are dipped in warm chocolate!",
+        "growing": "A favorite breakfast treat in Spain is churros. These long fried dough sticks are dipped in thick, warm chocolate!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Spain grows more olives than any other country in the world, and its golden olive oil is sold all over the planet.",
+      "levels": {
+        "starter": "No country grows more olives than Spain! Its olive oil goes everywhere.",
+        "early": "Spain grows more olives than any other country! Its olive oil is sold all over the world.",
+        "growing": "Spain grows more olives than any other country in the world. Its golden olive oil is sold all over the planet!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Spanish is spoken by about 500 million people around the world, which makes it one of the most spoken languages on Earth.",
+      "levels": {
+        "starter": "Lots and lots of people speak Spanish! It is spoken all over the world.",
+        "early": "About 500 million people speak Spanish. It is one of the most spoken languages on Earth!",
+        "growing": "About 500 million people around the world speak Spanish. That makes it one of the most spoken languages on Earth!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Besides Spanish, people in different parts of Spain also speak Catalan, Basque, and Galician, and children learn them in school.",
+      "levels": {
+        "starter": "Spain has other languages too! Kids learn them in school.",
+        "early": "In parts of Spain, people speak Catalan, Basque, or Galician. Kids learn them in school!",
+        "growing": "Besides Spanish, people in different parts of Spain also speak Catalan, Basque, and Galician. Children learn these languages in school."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Flamenco is a passionate Spanish dance with stomping feet, clapping hands, and swirling dresses, usually with a guitar playing along.",
+      "levels": {
+        "starter": "Flamenco is a dance from Spain. Dancers stomp and clap!",
+        "early": "Flamenco is a Spanish dance. Dancers stomp their feet and clap their hands! A guitar usually plays along.",
+        "growing": "Flamenco is a passionate Spanish dance with stomping feet, clapping hands, and swirling dresses. A guitar usually plays along!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Many Spanish families eat dinner very late, often at nine or ten o'clock at night, long after bedtime for many kids!",
+      "levels": {
+        "starter": "Many in Spain eat dinner very late! That is past bedtime for many kids.",
+        "early": "Many families in Spain eat dinner very late. It is often at nine or ten at night!",
+        "growing": "Many Spanish families eat dinner very late, often at nine or ten o'clock at night. That is long after bedtime for many kids!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Did you know that in Spain a little mouse named Ratoncito Perez collects children's lost teeth instead of a tooth fairy?",
+      "levels": {
+        "starter": "In Spain, a mouse takes lost teeth! His name is Ratoncito Perez.",
+        "early": "In Spain, a little mouse collects lost teeth. His name is Ratoncito Perez!",
+        "growing": "Did you know that in Spain, a little mouse collects children's lost teeth? His name is Ratoncito Perez, and he comes instead of a tooth fairy!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Spain are Catholic, and for hundreds of years travelers have walked a long path called the Camino de Santiago to reach a special cathedral.",
+      "levels": {
+        "starter": "People walk a long path in Spain. It goes to a special church!",
+        "early": "Most people in Spain are Catholic. Travelers walk a long path called the Camino de Santiago!",
+        "growing": "Most people in Spain are Catholic. For hundreds of years, travelers have walked a long path called the Camino de Santiago. It leads to a special cathedral."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 47 million people live in Spain, and the biggest cities are Madrid, the capital, and Barcelona by the sea.",
+      "levels": {
+        "starter": "Madrid is the capital of Spain. Barcelona is by the sea!",
+        "early": "About 47 million people live in Spain. The biggest cities are Madrid and Barcelona!",
+        "growing": "About 47 million people live in Spain. Its biggest cities are Madrid, the capital, and Barcelona by the sea."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "A long time ago, the explorer Christopher Columbus sailed from Spain with three ships and crossed the Atlantic Ocean.",
+      "levels": {
+        "starter": "Long ago, Columbus sailed from Spain. He had three ships!",
+        "early": "Long ago, Christopher Columbus sailed from Spain with three ships. He crossed the Atlantic Ocean!",
+        "growing": "A long time ago, the explorer Christopher Columbus set sail from Spain with three ships. He crossed the Atlantic Ocean!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Iberian lynx is a spotted wild cat with tufted ears that lives only in Spain and Portugal, and people work hard to protect it.",
+      "levels": {
+        "starter": "The lynx is a spotted wild cat! It lives only in Spain and Portugal.",
+        "early": "The Iberian lynx is a wild cat with tufted ears. It lives only in Spain and Portugal!",
+        "growing": "The Iberian lynx is a spotted wild cat with tufted ears. It lives nowhere but Spain and Portugal, and people work hard to protect it."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the most popular sport in Spain, and the stadium of the Barcelona team is one of the largest in all of Europe.",
+      "levels": {
+        "starter": "Soccer is the top sport in Spain! Barcelona has a huge stadium.",
+        "early": "Soccer is the most popular sport in Spain. Barcelona's stadium is one of the biggest in Europe!",
+        "growing": "In Spain, soccer is the most popular sport. The Barcelona team plays in one of the largest stadiums in all of Europe!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "The famous painter Pablo Picasso was born in the Spanish city of Malaga, and he started drawing when he was a very little boy.",
+      "levels": {
+        "starter": "Picasso was born in Malaga. He drew when he was very little!",
+        "early": "The famous painter Pablo Picasso was born in Malaga. He started drawing as a little boy!",
+        "growing": "Pablo Picasso, the famous painter, was born in the Spanish city of Malaga. He started drawing when he was a very little boy!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "At midnight on New Year's Eve, people in Spain eat twelve grapes, one for each ring of the clock bell, to bring good luck for the year ahead.",
+      "levels": {
+        "starter": "At New Year, people eat twelve grapes! It is for good luck.",
+        "early": "In Spain, people eat twelve grapes on New Year's Eve. They eat one for each ring of the clock bell!",
+        "growing": "At midnight on New Year's Eve, people in Spain eat twelve grapes. They eat one for each ring of the clock bell. It is meant to bring luck for the year ahead!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every August in a town called Bunol, thousands of people throw ripe tomatoes at each other in a giant, squishy festival called La Tomatina.",
+      "levels": {
+        "starter": "At La Tomatina, people throw tomatoes! It is big and squishy.",
+        "early": "Every August, people in Bunol throw tomatoes at each other! The squishy festival is called La Tomatina.",
+        "growing": "Every August in Bunol, thousands of people throw ripe tomatoes at each other. This giant, squishy festival is called La Tomatina!"
+      }
+    }
   ]
 }

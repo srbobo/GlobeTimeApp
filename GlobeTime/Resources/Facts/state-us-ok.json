@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "Oklahoma has a long thin strip of land sticking out to the west called the Panhandle, because the state looks a bit like a cooking pan." },
-    { "topic": "geography", "text": "Oklahoma has more than 200 man-made lakes, more than any other state, and more miles of shoreline than the Atlantic and Gulf coasts combined." },
-    { "topic": "geography", "text": "Oklahoma has mountains, forests, prairies, mesas, and sand dunes, giving it more different kinds of land than almost any other state." },
-    { "topic": "landmarks", "text": "The Golden Driller in Tulsa, Oklahoma, is a 75-foot statue of an oil worker, one of the tallest statues in the United States." },
-    { "topic": "landmarks", "text": "The Blue Whale of Catoosa is a big smiling concrete whale beside old Route 66 in Oklahoma that families have stopped to see for decades." },
-    { "topic": "landmarks", "text": "The Wichita Mountains Wildlife Refuge in Oklahoma has ancient granite mountains, bison, longhorn cattle, and prairie dogs." },
-    { "topic": "animals", "text": "The scissor-tailed flycatcher, Oklahoma's state bird, has a long forked tail that opens and closes like scissors when it flies." },
-    { "topic": "animals", "text": "American bison, armadillos, roadrunners, and bald eagles can all be found in Oklahoma, and the bison is the state animal." },
-    { "topic": "population", "text": "About 4 million people live in Oklahoma, and its two biggest cities are Oklahoma City, the capital, and Tulsa." },
-    { "topic": "culture", "text": "Oklahoma has one of the largest Native American populations in the country, with 39 tribal nations that have headquarters in the state." },
-    { "topic": "culture", "text": "Oklahoma is nicknamed the Sooner State, after settlers who rushed in sooner than they were supposed to during a famous land run long ago." },
-    { "topic": "food", "text": "Oklahoma's official state meal is a feast of fried okra, cornbread, barbecue pork, biscuits, sausage and gravy, grits, and pecan pie." },
-    { "topic": "food", "text": "Fried onion burgers were invented in El Reno, Oklahoma, where cooks smash thin onion slices right into the meat as it cooks." },
-    { "topic": "food", "text": "Oklahoma farmers grow lots of wheat and raise cattle, so fresh bread and beef are big parts of family dinners there." },
-    { "topic": "religion", "text": "Many people in Oklahoma are Christian, and the state has a great many churches, which is why it is sometimes called part of the Bible Belt." },
-    { "topic": "language", "text": "English is the main language in Oklahoma, and Native American languages like Cherokee, Choctaw, and Kiowa are spoken and taught there too." },
-    { "topic": "history", "text": "Long ago, the Cherokee, Choctaw, Chickasaw, Creek, and Seminole nations were moved to the land that is now Oklahoma, and their nations are still strong there." },
-    { "topic": "history", "text": "Route 66, the famous old highway from Chicago to California, runs for about 400 miles across Oklahoma, more than any other state." },
-    { "topic": "science", "text": "Oklahoma gets more tornadoes than almost anywhere in the world, so scientists at the National Weather Center in Norman study storms there." },
-    { "topic": "science", "text": "The shopping cart was invented in Oklahoma City by a grocery store owner who wanted to help customers carry more food." },
-    { "topic": "government", "text": "Oklahoma City is the capital of Oklahoma, and for many years there were working oil wells on the grounds of the state capitol building." },
-    { "topic": "sports", "text": "Oklahoma loves rodeo, and the National Cowboy and Western Heritage Museum in Oklahoma City celebrates cowboys and rodeo champions." },
-    { "topic": "people", "text": "Will Rogers, a famous cowboy, movie star, and funny speaker who said he never met a man he did not like, was born in Oklahoma." },
-    { "topic": "music", "text": "A famous Broadway musical named Oklahoma! is all about the state, and its title song is Oklahoma's official state song." },
-    { "topic": "fun", "text": "Did you know the parking meter was invented in Oklahoma City, where the very first one was installed on a downtown street?" }
+    {
+      "topic": "geography",
+      "text": "Oklahoma has a long thin strip of land sticking out to the west called the Panhandle, because the state looks a bit like a cooking pan.",
+      "levels": {
+        "starter": "Oklahoma looks a bit like a pan! The handle is called the Panhandle.",
+        "early": "A thin strip of Oklahoma sticks out west. It is called the Panhandle! The state looks a bit like a pan.",
+        "growing": "Oklahoma has a long, thin strip of land sticking out to the west. It is called the Panhandle, because the state looks a bit like a cooking pan."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Oklahoma has more than 200 man-made lakes, more than any other state, and more miles of shoreline than the Atlantic and Gulf coasts combined.",
+      "levels": {
+        "starter": "People made lots of lakes in Oklahoma. No state has more!",
+        "early": "Oklahoma has more than 200 man-made lakes. That is more than any other state!",
+        "growing": "Oklahoma has more than 200 man-made lakes, more than any other state. Together, their shorelines are longer than the Atlantic and Gulf coasts combined!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Oklahoma has mountains, forests, prairies, mesas, and sand dunes, giving it more different kinds of land than almost any other state.",
+      "levels": {
+        "starter": "Oklahoma has mountains and sand dunes. It has lots of kinds of land!",
+        "early": "Oklahoma has mountains, forests, prairies, mesas, and sand dunes. Few states have so many kinds of land!",
+        "growing": "Oklahoma has mountains, forests, prairies, mesas, and sand dunes. It has more different kinds of land than almost any other state!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Golden Driller in Tulsa, Oklahoma, is a 75-foot statue of an oil worker, one of the tallest statues in the United States.",
+      "levels": {
+        "starter": "The Golden Driller is a giant statue. It is an oil worker!",
+        "early": "The Golden Driller in Tulsa is a giant statue. It is 75 feet tall! It shows an oil worker.",
+        "growing": "The Golden Driller in Tulsa, Oklahoma, is a 75-foot statue of an oil worker. It is one of the tallest statues in the United States!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Blue Whale of Catoosa is a big smiling concrete whale beside old Route 66 in Oklahoma that families have stopped to see for decades.",
+      "levels": {
+        "starter": "A smiling whale sits by Route 66. Families stop to see it!",
+        "early": "The Blue Whale of Catoosa is a big smiling whale. It is made of concrete! It sits by old Route 66.",
+        "growing": "The Blue Whale of Catoosa is a big smiling concrete whale beside old Route 66. Families have stopped to see it for decades!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Wichita Mountains Wildlife Refuge in Oklahoma has ancient granite mountains, bison, longhorn cattle, and prairie dogs.",
+      "levels": {
+        "starter": "Bison live in the Wichita Mountains. So do prairie dogs!",
+        "early": "Oklahoma's Wichita Mountains are very old. Bison, longhorn cattle, and prairie dogs live there!",
+        "growing": "The Wichita Mountains Wildlife Refuge in Oklahoma has ancient granite mountains. Bison, longhorn cattle, and prairie dogs live there too."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The scissor-tailed flycatcher, Oklahoma's state bird, has a long forked tail that opens and closes like scissors when it flies.",
+      "levels": {
+        "starter": "Oklahoma's state bird has a long tail. It opens and shuts like scissors!",
+        "early": "The scissor-tailed flycatcher is Oklahoma's state bird. Its long tail opens and closes like scissors!",
+        "growing": "The scissor-tailed flycatcher is Oklahoma's state bird. It has a long forked tail that opens and closes like scissors when it flies!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "American bison, armadillos, roadrunners, and bald eagles can all be found in Oklahoma, and the bison is the state animal.",
+      "levels": {
+        "starter": "Bison and eagles live in Oklahoma. The bison is the state animal!",
+        "early": "Bison, armadillos, roadrunners, and bald eagles live in Oklahoma. The bison is the state animal!",
+        "growing": "American bison, armadillos, roadrunners, and bald eagles can all be found in Oklahoma. The bison is the state animal!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 4 million people live in Oklahoma, and its two biggest cities are Oklahoma City, the capital, and Tulsa.",
+      "levels": {
+        "starter": "Lots of people live in Oklahoma. Tulsa is a big city!",
+        "early": "About 4 million people live in Oklahoma. Its two biggest cities are Oklahoma City and Tulsa.",
+        "growing": "About 4 million people live in Oklahoma. Its two biggest cities are Tulsa and Oklahoma City, which is the capital."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Oklahoma has one of the largest Native American populations in the country, with 39 tribal nations that have headquarters in the state.",
+      "levels": {
+        "starter": "Many Native American people live in Oklahoma. They are from many tribes!",
+        "early": "Many Native American people live in Oklahoma. It is home base for 39 tribal nations!",
+        "growing": "Oklahoma has one of the largest Native American populations in the country. There are 39 tribal nations with headquarters in the state."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Oklahoma is nicknamed the Sooner State, after settlers who rushed in sooner than they were supposed to during a famous land run long ago.",
+      "levels": {
+        "starter": "Oklahoma is the Sooner State. Some people came too soon!",
+        "early": "Oklahoma is called the Sooner State. Long ago, there was a big land run. Some settlers rushed in too soon!",
+        "growing": "Oklahoma is nicknamed the Sooner State. It is named after settlers who rushed in sooner than they were allowed. This happened during a famous land run long ago."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Oklahoma's official state meal is a feast of fried okra, cornbread, barbecue pork, biscuits, sausage and gravy, grits, and pecan pie.",
+      "levels": {
+        "starter": "Oklahoma has a state meal. It has cornbread and pie!",
+        "early": "Oklahoma's state meal is a big feast! It has fried okra, cornbread, biscuits, grits, and pecan pie.",
+        "growing": "Oklahoma's official state meal is a feast. It has fried okra, cornbread, barbecue pork, biscuits, sausage and gravy, grits, and pecan pie!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fried onion burgers were invented in El Reno, Oklahoma, where cooks smash thin onion slices right into the meat as it cooks.",
+      "levels": {
+        "starter": "Onion burgers come from El Reno. Cooks smash onions into the meat!",
+        "early": "Fried onion burgers were invented in El Reno, Oklahoma. Cooks smash thin onion slices into the meat!",
+        "growing": "Fried onion burgers were first made in El Reno, Oklahoma. Cooks there smash thin onion slices right into the meat as it cooks!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Oklahoma farmers grow lots of wheat and raise cattle, so fresh bread and beef are big parts of family dinners there.",
+      "levels": {
+        "starter": "Oklahoma farms grow wheat and raise cows. Families eat lots of bread and beef!",
+        "early": "Oklahoma farmers grow wheat and raise cattle. Bread and beef are big parts of dinner there!",
+        "growing": "Oklahoma farmers grow lots of wheat and raise cattle. That is why fresh bread and beef are big parts of family dinners there."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Oklahoma are Christian, and the state has a great many churches, which is why it is sometimes called part of the Bible Belt.",
+      "levels": {
+        "starter": "Many people in Oklahoma are Christian. There are lots of churches!",
+        "early": "Many people in Oklahoma are Christian. The state has a great many churches!",
+        "growing": "Many people in Oklahoma are Christian, and the state has a great many churches. That is why it is sometimes called part of the Bible Belt."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is the main language in Oklahoma, and Native American languages like Cherokee, Choctaw, and Kiowa are spoken and taught there too.",
+      "levels": {
+        "starter": "People speak English in Oklahoma. Some speak Cherokee too!",
+        "early": "English is the main language in Oklahoma. Cherokee, Choctaw, and Kiowa are spoken and taught there too!",
+        "growing": "English is the main language in Oklahoma. Native American languages like Cherokee, Choctaw, and Kiowa are also spoken and taught there."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, the Cherokee, Choctaw, Chickasaw, Creek, and Seminole nations were moved to the land that is now Oklahoma, and their nations are still strong there.",
+      "levels": {
+        "starter": "Five Native nations were moved to Oklahoma. They are still strong there!",
+        "early": "Long ago, five nations were moved to Oklahoma. Two were the Cherokee and the Choctaw. These nations are still strong there!",
+        "growing": "Long ago, five nations were moved to the land that is now Oklahoma. They were the Cherokee, Choctaw, Chickasaw, Creek, and Seminole. Their nations are still strong there!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Route 66, the famous old highway from Chicago to California, runs for about 400 miles across Oklahoma, more than any other state.",
+      "levels": {
+        "starter": "Route 66 is a famous old road. Lots of it is in Oklahoma!",
+        "early": "Route 66 is a famous old highway. It runs about 400 miles across Oklahoma! No other state has more.",
+        "growing": "Route 66 is the famous old highway from Chicago to California. It runs for about 400 miles across Oklahoma, more than any other state!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Oklahoma gets more tornadoes than almost anywhere in the world, so scientists at the National Weather Center in Norman study storms there.",
+      "levels": {
+        "starter": "Oklahoma gets lots of tornadoes. Scientists study storms there!",
+        "early": "Oklahoma gets more tornadoes than almost anywhere! Scientists in Norman study storms there.",
+        "growing": "Oklahoma gets more tornadoes than almost anywhere in the world. Scientists at the National Weather Center in Norman study storms there."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The shopping cart was invented in Oklahoma City by a grocery store owner who wanted to help customers carry more food.",
+      "levels": {
+        "starter": "The shopping cart was made in Oklahoma. It helps you carry food!",
+        "early": "The shopping cart was invented in Oklahoma City! A store owner wanted to help people carry more food.",
+        "growing": "The shopping cart was invented in Oklahoma City. A grocery store owner made it to help customers carry more food!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Oklahoma City is the capital of Oklahoma, and for many years there were working oil wells on the grounds of the state capitol building.",
+      "levels": {
+        "starter": "Oklahoma City is the capital. Oil wells once pumped by the capitol!",
+        "early": "Oklahoma City is the capital of Oklahoma. For many years, oil wells pumped on the capitol grounds!",
+        "growing": "Oklahoma City is the capital of Oklahoma. For many years, working oil wells stood on the grounds of its state capitol building!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Oklahoma loves rodeo, and the National Cowboy and Western Heritage Museum in Oklahoma City celebrates cowboys and rodeo champions.",
+      "levels": {
+        "starter": "Oklahoma loves rodeo! A big museum is all about cowboys.",
+        "early": "Oklahoma loves rodeo! A museum in Oklahoma City celebrates cowboys and rodeo champions.",
+        "growing": "Oklahoma loves rodeo. The National Cowboy and Western Heritage Museum in Oklahoma City celebrates cowboys and rodeo champions!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Will Rogers, a famous cowboy, movie star, and funny speaker who said he never met a man he did not like, was born in Oklahoma.",
+      "levels": {
+        "starter": "Will Rogers was a funny cowboy. He was born in Oklahoma!",
+        "early": "Will Rogers was a funny cowboy and movie star. He was born in Oklahoma! He said he liked every man he met.",
+        "growing": "Will Rogers was a famous cowboy, movie star, and funny speaker from Oklahoma. He said he never met a man he did not like!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "A famous Broadway musical named Oklahoma! is all about the state, and its title song is Oklahoma's official state song.",
+      "levels": {
+        "starter": "There is a show called Oklahoma! Its song is the state song.",
+        "early": "A famous Broadway musical is named Oklahoma! It is all about the state. Its title song is the state song!",
+        "growing": "A famous Broadway musical about the state is named Oklahoma! Its title song is also Oklahoma's official state song."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Did you know the parking meter was invented in Oklahoma City, where the very first one was installed on a downtown street?",
+      "levels": {
+        "starter": "Oklahoma City made the first parking meter! It was on a street downtown.",
+        "early": "The parking meter was invented in Oklahoma City! The very first one stood on a downtown street.",
+        "growing": "Did you know the parking meter was invented in Oklahoma City? The very first one was put on a downtown street there!"
+      }
+    }
   ]
 }

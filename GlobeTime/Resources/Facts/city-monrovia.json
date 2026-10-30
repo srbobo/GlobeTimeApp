@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-lbr",
   "facts": [
-    { "topic": "geography", "text": "Monrovia sits on the Atlantic coast of West Africa, where the Mesurado River pours into the ocean. Part of the city is on a rocky cape, and part is on an island in the river." },
-    { "topic": "geography", "text": "Monrovia is one of the rainiest capital cities in the world. In a single year, more than 15 feet of rain can fall, most of it during the long rainy season in the summer months." },
-    { "topic": "geography", "text": "The city's main port is on Bushrod Island, connected to downtown by bridges. Big ships from around the world tie up there to unload goods and load rubber and iron ore." },
-    { "topic": "population", "text": "More than a million people live in Monrovia, which is about one out of every four people in Liberia. The city has grown fast as families moved there from villages." },
-    { "topic": "history", "text": "Monrovia was founded about 200 years ago by free Black Americans who sailed across the Atlantic Ocean to start a new home in Africa. They landed on a small island in the river." },
-    { "topic": "history", "text": "Monrovia is named after James Monroe, a president of the United States. Only one other capital city in the world is named after an American president, and that is Washington." },
-    { "topic": "landmarks", "text": "Providence Island, in the river near downtown Monrovia, is where the very first settlers came ashore. Now it is a quiet park with a giant old cotton tree." },
-    { "topic": "landmarks", "text": "Waterside Market is a huge, busy market along the river in Monrovia. Stalls overflow with bright printed cloth, fresh fish, rice, peppers, and shoes, and sellers call out their prices." },
-    { "topic": "landmarks", "text": "The Capitol Building in Monrovia, where Liberia's lawmakers meet, has a dome a bit like the one in Washington Nearby stands the Executive Mansion, home of the president." },
-    { "topic": "culture", "text": "Liberia's flag looks a lot like the American flag, with red and white stripes and a single white star on blue. It flies over Monrovia as a reminder of the settlers who came from America." },
-    { "topic": "culture", "text": "People in Monrovia greet each other with a special handshake that ends with a snap. As the hands pull apart, both friends snap their middle fingers together with a loud click!" },
-    { "topic": "culture", "text": "Women in Monrovia wear lappa, long pieces of colorful printed cloth wrapped around the waist as skirts. The patterns are bold and bright, with swirls, flowers, and shapes." },
-    { "topic": "language", "text": "English is the official language of Monrovia, but people speak a lively local version called Liberian English with its own special words. Many families also speak Kpelle or Bassa." },
-    { "topic": "religion", "text": "Most people in Monrovia are Christian, and on Sunday mornings the city fills with the sound of singing from its many churches. Muslim families also live in the city and pray at mosques." },
-    { "topic": "food", "text": "Rice is eaten almost every day in Monrovia. It is often served with cassava leaf stew or palm butter, a rich orange sauce made from the fruit of palm trees." },
-    { "topic": "food", "text": "Food in Monrovia is often very spicy because cooks love hot peppers. Sweet treats include kala, little fried dough balls, and ripe plantains fried until golden and caramelized." },
-    { "topic": "food", "text": "Groundnut soup is a favorite in Monrovia. It is a thick, creamy stew made from peanuts, which Liberians call groundnuts because they grow under the ground." },
-    { "topic": "animals", "text": "Deep in the forests outside Monrovia lives the pygmy hippo, a shy little hippopotamus only about as big as a large pig. Liberia is one of the few places on Earth where it lives." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Monrovia. A boy from the city named George Weah grew up to be named the best soccer player in the whole world, the first African to win that honor." },
-    { "topic": "sports", "text": "Girls and women in Monrovia play a sport called kickball, which is like baseball but you kick a soccer ball instead of hitting with a bat. It is one of Liberia's most popular games." },
-    { "topic": "music", "text": "In Monrovia, drums are the heartbeat of celebrations, and young musicians rap in Liberian English in a style called Hipco. Church choirs fill the city with gospel songs." },
-    { "topic": "holidays", "text": "Liberia celebrates Thanksgiving every November, just like the United States, because of the settlers who came from America. In Monrovia, families gather for feasts and church services." },
-    { "topic": "people", "text": "Ellen Johnson Sirleaf was born in Monrovia and became the first woman ever elected to lead a country in Africa. She also won the Nobel Peace Prize." },
-    { "topic": "science", "text": "Not far from Monrovia is one of the largest rubber tree farms in the world. Workers cut a shallow groove in each tree, and milky sap drips into a cup to be made into tires and gloves." },
-    { "topic": "government", "text": "Monrovia is the capital of Liberia, the oldest republic in Africa. Liberia's name means land of the free, and the country's leaders work in Monrovia." }
+    {
+      "topic": "geography",
+      "text": "Monrovia sits on the Atlantic coast of West Africa, where the Mesurado River pours into the ocean. Part of the city is on a rocky cape, and part is on an island in the river.",
+      "levels": {
+        "starter": "Monrovia is by the sea. Part of it is on an island!",
+        "early": "Monrovia is on the coast of West Africa. Part of it is on a rocky cape. Part is on an island!",
+        "growing": "Monrovia sits on the Atlantic coast of West Africa. There, the Mesurado River pours into the ocean. The city sits partly on a rocky cape and partly on a river island."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Monrovia is one of the rainiest capital cities in the world. In a single year, more than 15 feet of rain can fall, most of it during the long rainy season in the summer months.",
+      "levels": {
+        "starter": "It rains a lot in Monrovia! Most rain falls in summer.",
+        "early": "Monrovia is one of the world's rainiest capitals. Over 15 feet of rain can fall in one year!",
+        "growing": "Monrovia is one of the world's rainiest capital cities. More than 15 feet of rain can fall in a single year. Most of it comes in the long summer rainy season."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The city's main port is on Bushrod Island, connected to downtown by bridges. Big ships from around the world tie up there to unload goods and load rubber and iron ore.",
+      "levels": {
+        "starter": "Big ships come to Monrovia. They take rubber away!",
+        "early": "Monrovia's main port is on Bushrod Island. Big ships load rubber and iron ore there!",
+        "growing": "Monrovia's main port is on Bushrod Island, linked to downtown by bridges. Big ships from around the world tie up there. They unload goods and load rubber and iron ore."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than a million people live in Monrovia, which is about one out of every four people in Liberia. The city has grown fast as families moved there from villages.",
+      "levels": {
+        "starter": "Lots of people live in Monrovia. Many came from villages!",
+        "early": "More than a million people live in Monrovia. That is about one in four people in Liberia!",
+        "growing": "More than a million people live in Monrovia. That is about one out of every four people in Liberia! The city grew fast as families moved in from villages."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Monrovia was founded about 200 years ago by free Black Americans who sailed across the Atlantic Ocean to start a new home in Africa. They landed on a small island in the river.",
+      "levels": {
+        "starter": "People sailed from America to start Monrovia! They landed on a small island.",
+        "early": "About 200 years ago, free Black Americans sailed to Africa. They started Monrovia as a new home!",
+        "growing": "Monrovia was founded about 200 years ago by free Black Americans. They sailed across the Atlantic to start a new home in Africa. They landed on a small island in the river."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Monrovia is named after James Monroe, a president of the United States. Only one other capital city in the world is named after an American president, and that is Washington.",
+      "levels": {
+        "starter": "Monrovia is named for an American president! Only one other capital is too.",
+        "early": "Monrovia is named after James Monroe, an American president. Only one other capital is too: Washington!",
+        "growing": "Monrovia is named after James Monroe, a president of the United States. Only one other capital city in the world is named after an American president. That city is Washington!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Providence Island, in the river near downtown Monrovia, is where the very first settlers came ashore. Now it is a quiet park with a giant old cotton tree.",
+      "levels": {
+        "starter": "The first settlers landed on Providence Island. Now it is a quiet park!",
+        "early": "Providence Island is near downtown Monrovia. The first settlers came ashore there! Now it is a park with a giant cotton tree.",
+        "growing": "Providence Island sits in the river near downtown Monrovia. The very first settlers came ashore there. Now it is a quiet park with a giant old cotton tree."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Waterside Market is a huge, busy market along the river in Monrovia. Stalls overflow with bright printed cloth, fresh fish, rice, peppers, and shoes, and sellers call out their prices.",
+      "levels": {
+        "starter": "Monrovia has a huge market. Sellers call out prices!",
+        "early": "Waterside Market is a huge, busy market in Monrovia. Stalls are full of cloth, fish, and shoes!",
+        "growing": "Waterside Market is a huge, busy market along the river in Monrovia. Its stalls overflow with bright cloth, fresh fish, rice, peppers, and shoes. Sellers call out their prices!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Capitol Building in Monrovia, where Liberia's lawmakers meet, has a dome a bit like the one in Washington. Nearby stands the Executive Mansion, home of the president.",
+      "levels": {
+        "starter": "Monrovia's Capitol has a dome. It is a bit like Washington's!",
+        "early": "Liberia's lawmakers meet in the Capitol Building in Monrovia. Its dome looks a bit like Washington's!",
+        "growing": "Liberia's lawmakers meet in the Capitol Building in Monrovia. Its dome looks a bit like the one in Washington. Nearby is the Executive Mansion, where the president lives."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Liberia's flag looks a lot like the American flag, with red and white stripes and a single white star on blue. It flies over Monrovia as a reminder of the settlers who came from America.",
+      "levels": {
+        "starter": "Liberia's flag looks like the American flag! It has just one star.",
+        "early": "Liberia's flag looks a lot like the American flag. It has red and white stripes and one star!",
+        "growing": "Liberia's flag looks a lot like the American flag. It has red and white stripes and one white star on blue. It flies over Monrovia to remind people of the American settlers."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "People in Monrovia greet each other with a special handshake that ends with a snap. As the hands pull apart, both friends snap their middle fingers together with a loud click!",
+      "levels": {
+        "starter": "Monrovia handshakes end with a snap! Both friends snap fingers.",
+        "early": "People in Monrovia greet with a special handshake. It ends with a loud finger snap!",
+        "growing": "In Monrovia, friends greet each other with a special handshake. As their hands pull apart, both snap their middle fingers together with a loud click!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Women in Monrovia wear lappa, long pieces of colorful printed cloth wrapped around the waist as skirts. The patterns are bold and bright, with swirls, flowers, and shapes.",
+      "levels": {
+        "starter": "Women in Monrovia wear lappa skirts. They are bright and bold!",
+        "early": "Women in Monrovia wear lappa, a bright cloth skirt. The patterns are bold and bright!",
+        "growing": "In Monrovia, women wrap lappa around their waists as skirts. Lappa are long pieces of colorful printed cloth. Their bold, bright patterns have swirls, flowers, and shapes."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is the official language of Monrovia, but people speak a lively local version called Liberian English with its own special words. Many families also speak Kpelle or Bassa.",
+      "levels": {
+        "starter": "People in Monrovia speak English. It has its own special words!",
+        "early": "English is the official language of Monrovia. People speak Liberian English, with its own special words!",
+        "growing": "English is the official language of Monrovia. People speak a lively local version called Liberian English, with its own special words. Many families also speak Kpelle or Bassa."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Monrovia are Christian, and on Sunday mornings the city fills with the sound of singing from its many churches. Muslim families also live in the city and pray at mosques.",
+      "levels": {
+        "starter": "Most people in Monrovia are Christian. Sundays are full of singing!",
+        "early": "Most people in Monrovia are Christian. On Sunday mornings, singing fills the city! Muslim families pray at mosques.",
+        "growing": "Most people in Monrovia are Christian. On Sunday mornings, singing from its many churches fills the city. Muslim families also live there and pray at mosques."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Rice is eaten almost every day in Monrovia. It is often served with cassava leaf stew or palm butter, a rich orange sauce made from the fruit of palm trees.",
+      "levels": {
+        "starter": "In Monrovia, rice is eaten most days! It may come with orange sauce.",
+        "early": "Rice is eaten almost every day in Monrovia. It may come with palm butter, a rich orange sauce!",
+        "growing": "Rice is eaten almost every day in Monrovia. It is often served with cassava leaf stew or palm butter. Palm butter is a rich orange sauce made from palm fruit."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Food in Monrovia is often very spicy because cooks love hot peppers. Sweet treats include kala, little fried dough balls, and ripe plantains fried until golden and caramelized.",
+      "levels": {
+        "starter": "Food in Monrovia is often very spicy! Cooks love hot peppers.",
+        "early": "Food in Monrovia is often very spicy. A sweet treat is kala, little fried dough balls!",
+        "growing": "Food in Monrovia is often very spicy, because cooks love hot peppers. Sweet treats include kala, little fried dough balls, and ripe plantains fried until golden."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Groundnut soup is a favorite in Monrovia. It is a thick, creamy stew made from peanuts, which Liberians call groundnuts because they grow under the ground.",
+      "levels": {
+        "starter": "In Monrovia, peanuts are called groundnuts. They grow in the ground!",
+        "early": "Groundnut soup is a favorite in Monrovia. It is a thick, creamy stew made from peanuts!",
+        "growing": "Groundnut soup is a favorite in Monrovia. This thick, creamy stew is made from peanuts. Liberians call them groundnuts because they grow under the ground!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Deep in the forests outside Monrovia lives the pygmy hippo, a shy little hippopotamus only about as big as a large pig. Liberia is one of the few places on Earth where it lives.",
+      "levels": {
+        "starter": "A little hippo lives near Monrovia! It is as big as a pig.",
+        "early": "The pygmy hippo lives in forests near Monrovia. It is only about as big as a large pig!",
+        "growing": "The shy pygmy hippo lives deep in the forests outside Monrovia. It is about as big as a large pig! Liberia is one of the few places on Earth where it lives."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Monrovia. A boy from the city named George Weah grew up to be named the best soccer player in the whole world, the first African to win that honor.",
+      "levels": {
+        "starter": "George Weah is from Monrovia. He was named the world's best player!",
+        "early": "Soccer is the favorite sport in Monrovia. George Weah grew up there. He was named the world's best soccer player!",
+        "growing": "Soccer is the favorite sport in Monrovia. George Weah grew up there and was named the world's best soccer player. He was the first African to win that honor!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Girls and women in Monrovia play a sport called kickball, which is like baseball but you kick a soccer ball instead of hitting with a bat. It is one of Liberia's most popular games.",
+      "levels": {
+        "starter": "Girls in Monrovia play kickball! They kick a soccer ball.",
+        "early": "Girls and women in Monrovia play kickball. It is like baseball, but you kick a ball!",
+        "growing": "Girls and women in Monrovia play kickball. It is like baseball, but you kick a soccer ball instead of swinging a bat. It is one of Liberia's most popular games."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "In Monrovia, drums are the heartbeat of celebrations, and young musicians rap in Liberian English in a style called Hipco. Church choirs fill the city with gospel songs.",
+      "levels": {
+        "starter": "Monrovia loves drums! Young musicians rap in Hipco.",
+        "early": "In Monrovia, drums are the heartbeat of celebrations! Young people rap in a style called Hipco.",
+        "growing": "In Monrovia, drums are the heartbeat of celebrations. Young musicians rap in Liberian English in a style called Hipco. Church choirs fill the city with gospel songs."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Liberia celebrates Thanksgiving every November, just like the United States, because of the settlers who came from America. In Monrovia, families gather for feasts and church services.",
+      "levels": {
+        "starter": "Liberia has Thanksgiving in November! Families in Monrovia have feasts.",
+        "early": "Liberia celebrates Thanksgiving every November, just like the United States! Families in Monrovia gather for feasts.",
+        "growing": "Liberia celebrates Thanksgiving every November, just like the United States. That is because of the settlers who came from America. In Monrovia, families gather for feasts and church services."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Ellen Johnson Sirleaf was born in Monrovia and became the first woman ever elected to lead a country in Africa. She also won the Nobel Peace Prize.",
+      "levels": {
+        "starter": "Ellen Johnson Sirleaf is from Monrovia. She won the Nobel Peace Prize!",
+        "early": "Ellen Johnson Sirleaf was born in Monrovia. She was Africa's first woman elected to lead a country!",
+        "growing": "Ellen Johnson Sirleaf was born in Monrovia. She became the first woman ever elected to lead a country in Africa. She also won the Nobel Peace Prize."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Not far from Monrovia is one of the largest rubber tree farms in the world. Workers cut a shallow groove in each tree, and milky sap drips into a cup to be made into tires and gloves.",
+      "levels": {
+        "starter": "Rubber trees grow near Monrovia. Their sap makes tires!",
+        "early": "One of the world's biggest rubber farms is near Monrovia. Milky sap from the trees becomes tires and gloves!",
+        "growing": "One of the world's largest rubber tree farms is near Monrovia. Workers cut a groove in each tree. Milky sap drips into a cup, then becomes tires and gloves."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Monrovia is the capital of Liberia, the oldest republic in Africa. Liberia's name means land of the free, and the country's leaders work in Monrovia.",
+      "levels": {
+        "starter": "Monrovia is the capital of Liberia. Liberia means land of the free!",
+        "early": "Monrovia is the capital of Liberia. Liberia is Africa's oldest republic. Its name means land of the free!",
+        "growing": "Monrovia is the capital of Liberia, which is the oldest republic in Africa. The name Liberia means land of the free. The country's leaders work in Monrovia."
+      }
+    }
   ]
 }

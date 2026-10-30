@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-bol",
   "facts": [
-    { "topic": "geography", "text": "La Paz sits about 11,900 feet (3,600 meters) above sea level in the Andes Mountains. That is higher than the tops of most ski resorts, which makes it one of the highest big cities on Earth." },
-    { "topic": "government", "text": "Bolivia has two capital cities. Sucre is the official capital, but the president and the lawmakers do their work in La Paz, so many people call La Paz the capital too." },
-    { "topic": "geography", "text": "The city is built inside a giant bowl-shaped canyon. Houses climb up the steep walls, and the lower down you go, the warmer the air feels." },
-    { "topic": "geography", "text": "Snow-capped Mount Illimani watches over La Paz. It has three peaks, stands about 21,000 feet tall, and can be seen from almost everywhere in the city." },
-    { "topic": "landmarks", "text": "La Paz has one of the biggest cable car systems in the world. Instead of only buses, people ride gondolas high above the rooftops to get to school and work!" },
-    { "topic": "population", "text": "About 900,000 people live in La Paz, and close to 2 million when you count El Alto, the neighboring city perched on the rim of the canyon above." },
-    { "topic": "geography", "text": "El Alto sits above La Paz at about 13,300 feet. Its airport is one of the highest in the world, so planes need extra-long runways to take off in the thin air." },
-    { "topic": "science", "text": "The air is so thin in La Paz that water boils at a lower temperature than it does at the beach. Cooking potatoes takes longer, and visitors often feel out of breath climbing stairs." },
-    { "topic": "culture", "text": "Many women in La Paz, called cholitas, wear bowler hats, long braids, and big, colorful layered skirts called polleras. Some cholitas even perform as wrestlers in shows that draw huge crowds." },
-    { "topic": "language", "text": "People in La Paz speak Spanish, and many also speak Aymara, a language that was spoken in these mountains long before the Spanish arrived." },
-    { "topic": "religion", "text": "Most people in La Paz are Roman Catholic. Many also give thanks to Pachamama, or Mother Earth, with small offerings during special celebrations." },
-    { "topic": "food", "text": "A favorite snack is the salteña, a baked pastry filled with juicy meat, potatoes, and peas. You have to eat it carefully so the yummy filling does not drip out." },
-    { "topic": "food", "text": "On chilly mornings, people sip api, a warm, sweet drink made from purple corn, often with a crispy fried pastry on the side." },
-    { "topic": "food", "text": "Potatoes come in hundreds of kinds here. One special kind, called chuño, is left outside to freeze on cold nights and then dried in the sun so it can last for years." },
-    { "topic": "landmarks", "text": "The Witches' Market in the old town sells dried herbs, sweets, and little charms that people use to wish for good luck." },
-    { "topic": "landmarks", "text": "Just outside the city is Moon Valley, where wind and rain have carved the clay into tall, pointy spires that make it look like another planet." },
-    { "topic": "landmarks", "text": "Plaza Murillo is the heart of the city, with the government palace, the cathedral, and flocks of pigeons that love to be fed by children." },
-    { "topic": "history", "text": "La Paz was founded by Spanish settlers in the 1500s. Its full name, Nuestra Señora de La Paz, means Our Lady of Peace." },
-    { "topic": "history", "text": "Long before La Paz was built, the ancient people of Tiwanaku raised stone temples and a famous carved gateway nearby, more than a thousand years ago." },
-    { "topic": "geography", "text": "Lake Titicaca, a huge lake high in the mountains and one of the highest big lakes in the world, is only a couple of hours away from La Paz by car." },
-    { "topic": "sports", "text": "Soccer is the favorite sport. The city's stadium is so high up that visiting teams from sea level get tired quickly, which gives the home teams a big advantage." },
-    { "topic": "animals", "text": "Llamas and alpacas graze on the high plains around La Paz. Up in the mountains, giant Andean condors soar on wings that stretch about 10 feet across." },
-    { "topic": "holidays", "text": "Every January at the Alasitas fair, people buy tiny toy-sized versions of things they hope for, like little houses, cars, and bags of rice, and wish for them to come true." },
-    { "topic": "music", "text": "Street musicians play the zampoña, a set of pan pipes, and the charango, a tiny guitar with a bright, twinkly sound." },
-    { "topic": "fun", "text": "Did you know that people dressed in zebra costumes help children cross busy streets in La Paz? The dancing zebras remind drivers to stop at the crosswalks." }
+    {
+      "topic": "geography",
+      "text": "La Paz sits about 11,900 feet (3,600 meters) above sea level in the Andes Mountains. That is higher than the tops of most ski resorts, which makes it one of the highest big cities on Earth.",
+      "levels": {
+        "starter": "La Paz is very high up! It sits in the Andes Mountains.",
+        "early": "La Paz is about 11,900 feet up in the Andes. That is higher than the tops of most ski resorts!",
+        "growing": "La Paz sits about 11,900 feet above sea level in the Andes Mountains. That is higher than most ski resort tops! It is one of the highest big cities on Earth."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Bolivia has two capital cities. Sucre is the official capital, but the president and the lawmakers do their work in La Paz, so many people call La Paz the capital too.",
+      "levels": {
+        "starter": "Bolivia has two capitals! La Paz is one of them.",
+        "early": "Bolivia has two capital cities. Sucre is the official one. But the president works in La Paz!",
+        "growing": "Bolivia has two capital cities. Sucre is the official capital, but the president and lawmakers work in La Paz. So many people call La Paz the capital too."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The city is built inside a giant bowl-shaped canyon. Houses climb up the steep walls, and the lower down you go, the warmer the air feels.",
+      "levels": {
+        "starter": "La Paz is in a giant bowl! Houses climb up the sides.",
+        "early": "La Paz sits in a giant bowl-shaped canyon. Houses climb up its steep walls! The lower you go, the warmer it feels.",
+        "growing": "La Paz is built inside a giant canyon shaped like a bowl. Houses climb up the steep walls. The lower down you go, the warmer the air feels!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Snow-capped Mount Illimani watches over La Paz. It has three peaks, stands about 21,000 feet tall, and can be seen from almost everywhere in the city.",
+      "levels": {
+        "starter": "Mount Illimani has snow on top. It has three peaks!",
+        "early": "Snowy Mount Illimani watches over La Paz. It is about 21,000 feet tall, with three peaks!",
+        "growing": "Snow-capped Mount Illimani watches over La Paz. It has three peaks and stands about 21,000 feet tall. You can see it from almost everywhere in the city!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "La Paz has one of the biggest cable car systems in the world. Instead of only buses, people ride gondolas high above the rooftops to get to school and work!",
+      "levels": {
+        "starter": "La Paz has lots of cable cars. People ride them to school!",
+        "early": "La Paz has a huge cable car system. People ride gondolas high above the rooftops! They go to school and work.",
+        "growing": "La Paz has one of the world's biggest cable car systems. Instead of only buses, people ride gondolas high above the rooftops. They use them to get to school and work!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 900,000 people live in La Paz, and close to 2 million when you count El Alto, the neighboring city perched on the rim of the canyon above.",
+      "levels": {
+        "starter": "Lots of people live in La Paz. El Alto sits up above it!",
+        "early": "About 900,000 people live in La Paz. Add El Alto, and it is close to 2 million!",
+        "growing": "About 900,000 people live in La Paz. Counting El Alto, the city on the rim above, it is close to 2 million."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "El Alto sits above La Paz at about 13,300 feet. Its airport is one of the highest in the world, so planes need extra-long runways to take off in the thin air.",
+      "levels": {
+        "starter": "El Alto is way up high. Planes need long runways there!",
+        "early": "El Alto sits above La Paz at about 13,300 feet. Its airport is one of the highest in the world!",
+        "growing": "El Alto sits above La Paz at about 13,300 feet. Its airport is one of the highest in the world. Planes need extra-long runways to take off in the thin air."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The air is so thin in La Paz that water boils at a lower temperature than it does at the beach. Cooking potatoes takes longer, and visitors often feel out of breath climbing stairs.",
+      "levels": {
+        "starter": "The air is thin in La Paz. Potatoes take longer to cook!",
+        "early": "The air in La Paz is very thin. Water boils at a lower heat there! So potatoes take longer to cook.",
+        "growing": "The air in La Paz is so thin that water boils at a lower temperature. Cooking potatoes takes longer there. Visitors often feel out of breath climbing stairs."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Many women in La Paz, called cholitas, wear bowler hats, long braids, and big, colorful layered skirts called polleras. Some cholitas even perform as wrestlers in shows that draw huge crowds.",
+      "levels": {
+        "starter": "Many La Paz women wear bowler hats. Some even wrestle in shows!",
+        "early": "Many La Paz women wear bowler hats and long braids. They are called cholitas. Some even wrestle in big shows!",
+        "growing": "In La Paz, many women called cholitas wear bowler hats and long braids. Their big, colorful layered skirts are called polleras. Some cholitas even wrestle in shows that draw huge crowds!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in La Paz speak Spanish, and many also speak Aymara, a language that was spoken in these mountains long before the Spanish arrived.",
+      "levels": {
+        "starter": "People in La Paz speak Spanish. Many speak Aymara too!",
+        "early": "People in La Paz speak Spanish. Many also speak Aymara. It was spoken here before the Spanish came!",
+        "growing": "People in La Paz speak Spanish, and many also speak Aymara. Aymara was spoken in these mountains long before the Spanish arrived."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in La Paz are Roman Catholic. Many also give thanks to Pachamama, or Mother Earth, with small offerings during special celebrations.",
+      "levels": {
+        "starter": "Most people in La Paz are Catholic. Many thank Mother Earth too!",
+        "early": "Most people in La Paz are Roman Catholic. Many also thank Pachamama, or Mother Earth, with small gifts!",
+        "growing": "Most people in La Paz are Roman Catholic. During special celebrations, many also give thanks to Pachamama, or Mother Earth, with small offerings."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite snack is the salteña, a baked pastry filled with juicy meat, potatoes, and peas. You have to eat it carefully so the yummy filling does not drip out.",
+      "levels": {
+        "starter": "A salteña is full of juicy meat. Eat it with care!",
+        "early": "Salteñas are a favorite snack. This baked pastry has juicy meat, potatoes, and peas. Eat it carefully so it does not drip!",
+        "growing": "The salteña is a favorite snack. It is a baked pastry filled with juicy meat, potatoes, and peas. Eat it carefully so the yummy filling does not drip out!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "On chilly mornings, people sip api, a warm, sweet drink made from purple corn, often with a crispy fried pastry on the side.",
+      "levels": {
+        "starter": "Api is a warm drink. It is made from purple corn!",
+        "early": "On chilly mornings, people sip api. It is a warm, sweet drink made from purple corn!",
+        "growing": "On chilly mornings, people sip api, a warm, sweet drink made from purple corn. They often have a crispy fried pastry on the side."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Potatoes come in hundreds of kinds here. One special kind, called chuño, is left outside to freeze on cold nights and then dried in the sun so it can last for years.",
+      "levels": {
+        "starter": "Potatoes come in lots of kinds here! Chuño can last for years.",
+        "early": "Potatoes come in hundreds of kinds here. Chuño is frozen at night, then dried in the sun. It can last for years!",
+        "growing": "Potatoes come in hundreds of kinds here. One special kind, chuño, is left outside to freeze on cold nights. Then it is dried in the sun so it can last for years!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Witches' Market in the old town sells dried herbs, sweets, and little charms that people use to wish for good luck.",
+      "levels": {
+        "starter": "The Witches' Market sells good luck charms! It has herbs and sweets too.",
+        "early": "The Witches' Market is in the old town. It sells herbs, sweets, and little charms for good luck!",
+        "growing": "In the old town, the Witches' Market sells dried herbs, sweets, and little charms. People use the charms to wish for good luck."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Just outside the city is Moon Valley, where wind and rain have carved the clay into tall, pointy spires that make it look like another planet.",
+      "levels": {
+        "starter": "Moon Valley looks like another planet! Wind and rain made it.",
+        "early": "Moon Valley is just outside La Paz. Wind and rain carved its clay into tall spires. It looks like another planet!",
+        "growing": "Just outside the city is Moon Valley. Wind and rain have carved its clay into tall, pointy spires. It looks like another planet!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Plaza Murillo is the heart of the city, with the government palace, the cathedral, and flocks of pigeons that love to be fed by children.",
+      "levels": {
+        "starter": "Plaza Murillo is the city's heart. Kids feed the pigeons there!",
+        "early": "Plaza Murillo is the heart of La Paz. It has the government palace and a cathedral. Pigeons love when kids feed them!",
+        "growing": "Plaza Murillo is the heart of La Paz. It holds the government palace and the cathedral. Flocks of pigeons there love to be fed by children!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "La Paz was founded by Spanish settlers in the 1500s. Its full name, Nuestra Señora de La Paz, means Our Lady of Peace.",
+      "levels": {
+        "starter": "Spanish settlers started La Paz. Its full name is about peace!",
+        "early": "Spanish settlers founded La Paz in the 1500s. Its full name means Our Lady of Peace!",
+        "growing": "Spanish settlers founded La Paz in the 1500s. Its full name is Nuestra Señora de La Paz, which means Our Lady of Peace."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long before La Paz was built, the ancient people of Tiwanaku raised stone temples and a famous carved gateway nearby, more than a thousand years ago.",
+      "levels": {
+        "starter": "The Tiwanaku people built stone temples. That was long, long ago!",
+        "early": "The Tiwanaku people built stone temples near La Paz. That was long before the city! They also made a famous carved gateway.",
+        "growing": "More than a thousand years ago, the people of Tiwanaku built stone temples nearby. They also made a famous carved gateway, long before La Paz was built."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Lake Titicaca, a huge lake high in the mountains and one of the highest big lakes in the world, is only a couple of hours away from La Paz by car.",
+      "levels": {
+        "starter": "Lake Titicaca is huge and high up. It is a drive from La Paz!",
+        "early": "Lake Titicaca is a huge lake high in the mountains. La Paz is a couple of hours away by car!",
+        "growing": "Lake Titicaca is a huge lake high in the mountains. It is one of the highest big lakes in the world! It is a couple of hours from La Paz by car."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport. The city's stadium is so high up that visiting teams from sea level get tired quickly, which gives the home teams a big advantage.",
+      "levels": {
+        "starter": "The city stadium is very high up. Visiting teams get tired fast!",
+        "early": "The stadium in La Paz is very high up. Teams from sea level get tired fast! That helps the home teams.",
+        "growing": "Soccer is the favorite sport in La Paz. The stadium is so high that visiting teams from sea level tire quickly. That gives the home teams a big advantage!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Llamas and alpacas graze on the high plains around La Paz. Up in the mountains, giant Andean condors soar on wings that stretch about 10 feet across.",
+      "levels": {
+        "starter": "Llamas and alpacas live near La Paz. Big condors fly up high!",
+        "early": "Llamas and alpacas graze near La Paz. Giant Andean condors soar in the mountains. Their wings stretch about 10 feet!",
+        "growing": "Llamas and alpacas graze on the high plains around La Paz. Up in the mountains, giant Andean condors soar on wings about 10 feet across."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every January at the Alasitas fair, people buy tiny toy-sized versions of things they hope for, like little houses, cars, and bags of rice, and wish for them to come true.",
+      "levels": {
+        "starter": "People buy tiny toys at Alasitas. They wish for the real thing!",
+        "early": "January brings the Alasitas fair. People buy tiny toy houses, cars, and bags of rice. They wish for them to come true!",
+        "growing": "Every January at the Alasitas fair, people buy toy-sized versions of things they hope for. These include little houses, cars, and bags of rice. Then they wish for them to come true!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Street musicians play the zampoña, a set of pan pipes, and the charango, a tiny guitar with a bright, twinkly sound.",
+      "levels": {
+        "starter": "Musicians play pan pipes on the street. They also play a tiny guitar!",
+        "early": "Street musicians play the zampoña, a set of pan pipes. They also play the charango, a tiny guitar!",
+        "growing": "Street musicians play the zampoña, a set of pan pipes. They also play the charango, a tiny guitar with a bright, twinkly sound."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Did you know that people dressed in zebra costumes help children cross busy streets in La Paz? The dancing zebras remind drivers to stop at the crosswalks.",
+      "levels": {
+        "starter": "Zebras help kids cross the street! They are people in zebra suits.",
+        "early": "In La Paz, people dress up as zebras. They help children cross busy streets! The dancing zebras remind drivers to stop.",
+        "growing": "In La Paz, people dressed in zebra costumes help children cross busy streets. These dancing zebras remind drivers to stop at crosswalks!"
+      }
+    }
   ]
 }

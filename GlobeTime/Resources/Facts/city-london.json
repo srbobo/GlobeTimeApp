@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-gbr",
   "facts": [
-    { "topic": "population", "text": "About 9 million people live in London, more than in any other city in the United Kingdom. People from every corner of the world call London home." },
-    { "topic": "geography", "text": "The River Thames winds through the middle of London for about 40 miles. The river rises and falls with the ocean tides, even though the sea is about 50 miles away." },
-    { "topic": "language", "text": "English is spoken in London, but more than 300 different languages can be heard on its streets. Some Londoners use rhyming slang, where apples and pears means stairs!" },
-    { "topic": "landmarks", "text": "Big Ben is not the clock tower itself but the giant bell inside it. The bell weighs more than 13 tons, about as much as two elephants, and its deep bong has rung out for more than 150 years." },
-    { "topic": "landmarks", "text": "The Tower of London is a castle almost 1,000 years old. The Crown Jewels are kept inside, guarded by soldiers in red and black uniforms called Beefeaters." },
-    { "topic": "landmarks", "text": "Tower Bridge has two tall towers and a road in the middle that splits and lifts up so tall ships can pass underneath. It opens hundreds of times a year." },
-    { "topic": "landmarks", "text": "Buckingham Palace, the official London home of Britain's kings and queens, has 775 rooms. Guards in red coats and tall black bearskin hats stand watch outside." },
-    { "topic": "landmarks", "text": "The London Eye is a giant wheel on the river about 443 feet tall. Its glass pods turn so slowly that one ride around takes half an hour." },
-    { "topic": "history", "text": "London was founded by the ancient Romans almost 2,000 years ago. They called it Londinium and built a wall around it, and pieces of that wall can still be seen." },
-    { "topic": "history", "text": "In 1666, a fire that started in a bakery on Pudding Lane burned down most of London. The city was rebuilt, and a tall stone column called the Monument marks where the fire began." },
-    { "topic": "religion", "text": "Westminster Abbey is a church where English kings and queens have been crowned for almost 1,000 years. London also has mosques, synagogues, Hindu temples, and Sikh temples for its many faiths." },
-    { "topic": "religion", "text": "Saint Paul's Cathedral has a famous dome with a Whispering Gallery inside. If you whisper against the wall, a friend on the far side of the dome can hear you clearly." },
-    { "topic": "culture", "text": "London's Underground, called the Tube, is the oldest subway in the world. Its first trains ran in 1863, pulled by steam engines! Up above, red double-decker buses and black taxis fill the streets." },
-    { "topic": "culture", "text": "London's West End has dozens of theaters, and some plays and musicals have run every night for decades. Shakespeare's Globe, a rebuilt wooden theater, still puts on his plays." },
-    { "topic": "food", "text": "Fish and chips is a classic London meal: crispy battered fish with thick fries, sprinkled with salt and vinegar. Afternoon tea comes with tiny sandwiches and scones with jam and cream." },
-    { "topic": "science", "text": "A line marked on the ground at the Royal Observatory in Greenwich, London, is the Prime Meridian, where east meets west. You can stand with one foot in each half of the world!" },
-    { "topic": "science", "text": "The Natural History Museum in London has a giant blue whale skeleton hanging from its ceiling, and the Science Museum next door has real rockets and old steam engines." },
-    { "topic": "animals", "text": "Ravens live at the Tower of London, cared for by a special keeper. An old legend says that if the ravens ever leave, the kingdom will fall, so the keeper makes sure they are happy to stay." },
-    { "topic": "animals", "text": "Pelicans have lived in Saint James's Park in London since 1664, when a Russian ambassador gave some as a gift. Bright green parakeets also fly wild in the city's parks." },
-    { "topic": "sports", "text": "London has more professional soccer clubs than any other city in England, and it was the first city ever to host the Summer Olympic Games three times." },
-    { "topic": "sports", "text": "Wimbledon in London is the oldest tennis tournament in the world, played on grass courts since 1877. Fans famously eat strawberries and cream while they watch." },
-    { "topic": "government", "text": "London is the capital of the United Kingdom. The country's lawmakers meet in the Palace of Westminster beside the Thames, and the Prime Minister lives at 10 Downing Street." },
-    { "topic": "holidays", "text": "On the fifth of November, Londoners light bonfires and set off fireworks for Guy Fawkes Night, and on New Year's Eve, fireworks explode over the Thames beside the London Eye." },
-    { "topic": "music", "text": "The Beatles were photographed walking across a zebra crossing on Abbey Road in London for a famous album cover, and fans still line up to copy the picture." },
-    { "topic": "people", "text": "Paddington Bear, Peter Pan, and Sherlock Holmes are all storybook characters who live in London. You can visit a statue of Paddington at the train station he was named after." }
+    {
+      "topic": "population",
+      "text": "About 9 million people live in London, more than in any other city in the United Kingdom. People from every corner of the world call London home.",
+      "levels": {
+        "starter": "People from all over live in London! It is a very big city.",
+        "early": "About 9 million people live in London. No other city in the United Kingdom has more!",
+        "growing": "About 9 million people live in London. That is more than any other city in the United Kingdom. People from every corner of the world call London home."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The River Thames winds through the middle of London for about 40 miles. The river rises and falls with the ocean tides, even though the sea is about 50 miles away.",
+      "levels": {
+        "starter": "The Thames in London has tides! But the sea is far away.",
+        "early": "The River Thames winds through London. It rises and falls with the ocean tides! Yet the sea is about 50 miles away.",
+        "growing": "The River Thames winds through the middle of London for about 40 miles. It rises and falls with the ocean tides. Yet the sea is about 50 miles away!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is spoken in London, but more than 300 different languages can be heard on its streets. Some Londoners use rhyming slang, where apples and pears means stairs!",
+      "levels": {
+        "starter": "London has lots of languages. In slang, apples and pears means stairs!",
+        "early": "More than 300 languages can be heard in London! In rhyming slang, apples and pears means stairs.",
+        "growing": "English is spoken in London. But more than 300 languages can be heard on its streets! Some Londoners use rhyming slang, where apples and pears means stairs."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Big Ben is not the clock tower itself but the giant bell inside it. The bell weighs more than 13 tons, about as much as two elephants, and its deep bong has rung out for more than 150 years.",
+      "levels": {
+        "starter": "Big Ben is not a tower. It is a giant bell inside!",
+        "early": "Big Ben is not the clock tower. It is the giant bell inside! It weighs about as much as two elephants.",
+        "growing": "Big Ben is the giant bell inside the clock tower, not the tower itself. It weighs about as much as two elephants. Its deep bong has rung for more than 150 years!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Tower of London is a castle almost 1,000 years old. The Crown Jewels are kept inside, guarded by soldiers in red and black uniforms called Beefeaters.",
+      "levels": {
+        "starter": "This old castle holds the Crown Jewels! It is the Tower of London.",
+        "early": "The Tower of London is almost 1,000 years old. The Crown Jewels are kept inside! Guards called Beefeaters watch them.",
+        "growing": "The Tower of London is a castle almost 1,000 years old. The Crown Jewels are kept inside. They are guarded by soldiers in red and black uniforms called Beefeaters."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Tower Bridge has two tall towers and a road in the middle that splits and lifts up so tall ships can pass underneath. It opens hundreds of times a year.",
+      "levels": {
+        "starter": "Tower Bridge can open up! Tall ships go under it.",
+        "early": "Tower Bridge has two tall towers. Its road lifts up to let tall ships pass!",
+        "growing": "Tower Bridge has two tall towers. The road in the middle splits and lifts up so tall ships can pass underneath. It opens hundreds of times a year!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Buckingham Palace, the official London home of Britain's kings and queens, has 775 rooms. Guards in red coats and tall black bearskin hats stand watch outside.",
+      "levels": {
+        "starter": "Buckingham Palace has so many rooms! Guards wear tall black hats.",
+        "early": "Buckingham Palace is a home of Britain's kings and queens. It has 775 rooms! Guards wear tall black hats.",
+        "growing": "Buckingham Palace, with 775 rooms, is the official London home of Britain's kings and queens. Outside, guards stand watch in red coats and tall black bearskin hats."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The London Eye is a giant wheel on the river about 443 feet tall. Its glass pods turn so slowly that one ride around takes half an hour.",
+      "levels": {
+        "starter": "The London Eye is a giant wheel. It turns very slowly!",
+        "early": "The London Eye is a giant wheel by the river. One slow ride around takes half an hour!",
+        "growing": "The London Eye is a giant wheel on the river. It is about 443 feet tall! Its glass pods move so slowly that one full ride takes half an hour."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "London was founded by the ancient Romans almost 2,000 years ago. They called it Londinium and built a wall around it, and pieces of that wall can still be seen.",
+      "levels": {
+        "starter": "Romans built London long ago. They called it Londinium!",
+        "early": "The Romans founded London almost 2,000 years ago. They called it Londinium! You can still see parts of their wall.",
+        "growing": "The ancient Romans founded London almost 2,000 years ago and called it Londinium. They built a wall around it, and pieces of that wall can still be seen."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1666, a fire that started in a bakery on Pudding Lane burned down most of London. The city was rebuilt, and a tall stone column called the Monument marks where the fire began.",
+      "levels": {
+        "starter": "A big fire started in a bakery. Then London was built again!",
+        "early": "In 1666, a bakery fire burned most of London. The city was rebuilt! A column marks where it began.",
+        "growing": "In 1666, a fire in a Pudding Lane bakery burned down most of London. The city was rebuilt. A stone column called the Monument marks where the fire began."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Westminster Abbey is a church where English kings and queens have been crowned for almost 1,000 years. London also has mosques, synagogues, Hindu temples, and Sikh temples for its many faiths.",
+      "levels": {
+        "starter": "Westminster Abbey is a church. Kings and queens are crowned there!",
+        "early": "Westminster Abbey is a church in London. Kings and queens are crowned there! London also has mosques and temples.",
+        "growing": "English kings and queens have been crowned in Westminster Abbey for almost 1,000 years. London also has mosques, synagogues, Hindu temples, and Sikh temples for its many faiths."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Saint Paul's Cathedral has a famous dome with a Whispering Gallery inside. If you whisper against the wall, a friend on the far side of the dome can hear you clearly.",
+      "levels": {
+        "starter": "Whisper in Saint Paul's dome. A friend far away can hear you!",
+        "early": "Saint Paul's Cathedral has a Whispering Gallery in its dome. A friend on the far side can hear you whisper!",
+        "growing": "Saint Paul's Cathedral has a famous dome with a Whispering Gallery inside. Whisper against the wall, and a friend on the far side can hear you clearly!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "London's Underground, called the Tube, is the oldest subway in the world. Its first trains ran in 1863, pulled by steam engines! Up above, red double-decker buses and black taxis fill the streets.",
+      "levels": {
+        "starter": "The Tube is the world's oldest subway. Its first trains ran on steam!",
+        "early": "London's Tube is the oldest subway in the world. Its first trains were pulled by steam engines!",
+        "growing": "London's Underground, called the Tube, is the oldest subway in the world. Its first trains ran in 1863, pulled by steam engines! Red double-decker buses and black taxis fill the streets above."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "London's West End has dozens of theaters, and some plays and musicals have run every night for decades. Shakespeare's Globe, a rebuilt wooden theater, still puts on his plays.",
+      "levels": {
+        "starter": "London has lots of theaters. Some shows run for years and years!",
+        "early": "London's West End has dozens of theaters. Some shows have run every night for decades!",
+        "growing": "London's West End has dozens of theaters. Some of its plays and musicals have run every night for decades! Shakespeare's plays still run at the Globe, a rebuilt wooden theater."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fish and chips is a classic London meal: crispy battered fish with thick fries, sprinkled with salt and vinegar. Afternoon tea comes with tiny sandwiches and scones with jam and cream.",
+      "levels": {
+        "starter": "Fish and chips is a London meal. Chips are thick fries!",
+        "early": "Fish and chips is a classic London meal. It is crispy fish with thick fries! Afternoon tea has tiny sandwiches.",
+        "growing": "Fish and chips is a classic London meal. It is crispy battered fish with thick fries, sprinkled with salt and vinegar. Afternoon tea comes with tiny sandwiches and scones!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A line marked on the ground at the Royal Observatory in Greenwich, London, is the Prime Meridian, where east meets west. You can stand with one foot in each half of the world!",
+      "levels": {
+        "starter": "A line in London splits the world! Stand with a foot on each side.",
+        "early": "A line in Greenwich, London, marks where east meets west. You can stand with one foot in each half!",
+        "growing": "The Prime Meridian is a line at the Royal Observatory in Greenwich, London. It marks where east meets west. You can stand with one foot in each half of the world!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Natural History Museum in London has a giant blue whale skeleton hanging from its ceiling, and the Science Museum next door has real rockets and old steam engines.",
+      "levels": {
+        "starter": "Whale bones hang in a London museum! Next door, see real rockets.",
+        "early": "A blue whale skeleton hangs in a London museum. The museum next door has real rockets!",
+        "growing": "In London's Natural History Museum, a giant blue whale skeleton hangs from the ceiling. Next door, the Science Museum has real rockets and old steam engines."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Ravens live at the Tower of London, cared for by a special keeper. An old legend says that if the ravens ever leave, the kingdom will fall, so the keeper makes sure they are happy to stay.",
+      "levels": {
+        "starter": "Ravens live at the Tower of London. A keeper takes care of them!",
+        "early": "Ravens live at the Tower of London. An old tale says the kingdom needs them! A keeper keeps them happy.",
+        "growing": "Ravens live at the Tower of London with a special keeper. A legend says the kingdom will fall if they ever leave. So the keeper keeps them happy!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Pelicans have lived in Saint James's Park in London since 1664, when a Russian ambassador gave some as a gift. Bright green parakeets also fly wild in the city's parks.",
+      "levels": {
+        "starter": "Pelicans live in a London park! Green parakeets fly wild too.",
+        "early": "Pelicans have lived in a London park since 1664! They were a gift from a Russian ambassador.",
+        "growing": "Pelicans have lived in Saint James's Park in London since 1664. A Russian ambassador gave some as a gift. Bright green parakeets also fly wild in the city's parks!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "London has more professional soccer clubs than any other city in England, and it was the first city ever to host the Summer Olympic Games three times.",
+      "levels": {
+        "starter": "London has had the Olympics three times! No city did that before.",
+        "early": "London has the most pro soccer clubs in England! It was the first city to host three Summer Olympics.",
+        "growing": "London has more professional soccer clubs than any other city in England. It was also the first city ever to host the Summer Olympic Games three times!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Wimbledon in London is the oldest tennis tournament in the world, played on grass courts since 1877. Fans famously eat strawberries and cream while they watch.",
+      "levels": {
+        "starter": "Wimbledon is the world's oldest tennis event! Fans eat strawberries.",
+        "early": "Wimbledon is the world's oldest tennis tournament! It is played on grass. Fans eat strawberries and cream!",
+        "growing": "Wimbledon in London is the oldest tennis tournament in the world. It has been played on grass courts since 1877. Fans famously eat strawberries and cream while they watch!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "London is the capital of the United Kingdom. The country's lawmakers meet in the Palace of Westminster beside the Thames, and the Prime Minister lives at 10 Downing Street.",
+      "levels": {
+        "starter": "London is the capital of the UK! The Prime Minister lives on Downing Street.",
+        "early": "London is the capital of the United Kingdom. Lawmakers meet in a palace by the Thames!",
+        "growing": "London is the capital of the United Kingdom. The country's lawmakers meet in the Palace of Westminster, beside the Thames. The Prime Minister lives at 10 Downing Street."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On the fifth of November, Londoners light bonfires and set off fireworks for Guy Fawkes Night, and on New Year's Eve, fireworks explode over the Thames beside the London Eye.",
+      "levels": {
+        "starter": "In November, London has bonfires! Fireworks light up the sky.",
+        "early": "On Guy Fawkes Night, Londoners light bonfires and fireworks! Fireworks also fill the sky on New Year's Eve.",
+        "growing": "Guy Fawkes Night is on the fifth of November. Londoners light bonfires and set off fireworks! On New Year's Eve, fireworks burst over the Thames by the London Eye."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The Beatles were photographed walking across a zebra crossing on Abbey Road in London for a famous album cover, and fans still line up to copy the picture.",
+      "levels": {
+        "starter": "The Beatles crossed Abbey Road. Fans copy that photo!",
+        "early": "The Beatles were photographed crossing Abbey Road in London. Fans still line up to copy the picture!",
+        "growing": "The Beatles were photographed walking across a zebra crossing on Abbey Road in London. It was for a famous album cover. Fans still line up to copy it!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Paddington Bear, Peter Pan, and Sherlock Holmes are all storybook characters who live in London. You can visit a statue of Paddington at the train station he was named after.",
+      "levels": {
+        "starter": "Paddington Bear lives in London! You can visit his statue.",
+        "early": "In storybooks, Paddington Bear and Peter Pan live in London! You can visit a statue of Paddington.",
+        "growing": "Three storybook characters who live in London are Paddington Bear, Peter Pan, and Sherlock Holmes. Paddington was named after a train station, and you can visit his statue there!"
+      }
+    }
   ]
 }

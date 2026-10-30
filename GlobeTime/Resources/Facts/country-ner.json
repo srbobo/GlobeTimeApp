@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-africa",
   "facts": [
-    { "topic": "geography", "text": "Niger is a big country in West Africa with no coastline, and more than three quarters of it is covered by the Sahara Desert." },
-    { "topic": "geography", "text": "The Niger River flows through the green southwestern corner of the country. The capital city, Niamey, sits right on its banks." },
-    { "topic": "landmarks", "text": "The Grand Mosque of Agadez is built from mud bricks and has a tower about 90 feet tall. Wooden beams poke out of its sides so workers can climb up to repair it." },
-    { "topic": "landmarks", "text": "The Air Mountains rise out of the desert in northern Niger, and next to them lies the Tenere, a sea of sand with dunes that seem to go on forever." },
-    { "topic": "landmarks", "text": "For many years, a lone acacia called the Tree of Tenere was the loneliest tree on Earth, with no other tree for 250 miles. A metal sculpture now marks the spot." },
-    { "topic": "population", "text": "More than 25 million people live in Niger, and about half of them are children under 15. It is one of the youngest countries in the world!" },
-    { "topic": "language", "text": "French is the official language of Niger, but most people speak Hausa at home. Others speak Zarma, Tamasheq, Fulfulde, or Kanuri." },
-    { "topic": "religion", "text": "Nearly everyone in Niger is Muslim. Beautiful mosques made of mud bricks stand in towns and villages across the country." },
-    { "topic": "food", "text": "Millet is the most important food in Niger. It is pounded into flour and made into a thick porridge or rolled into balls and eaten with milk." },
-    { "topic": "food", "text": "Kilishi is a famous snack from Niger. Thin slices of beef are dried in the sun, coated with spicy peanut paste, and grilled until crispy, like jerky." },
-    { "topic": "animals", "text": "The last wild herd of West African giraffes lives near the village of Koure, not far from Niamey. These giraffes have lighter spots than other giraffes." },
-    { "topic": "animals", "text": "W National Park gets its name from the W-shaped bends in the Niger River. Elephants, lions, hippos, and baboons live there." },
-    { "topic": "animals", "text": "The addax is a pale antelope with twisted horns that lives in Niger's desert. It almost never needs to drink, getting water from the plants it eats." },
-    { "topic": "animals", "text": "Camels still carry salt across the desert from the oasis of Bilma, just as they have for hundreds of years. The caravans can stretch for miles." },
-    { "topic": "culture", "text": "The Tuareg people of Niger wear long robes and turbans dyed deep blue, so blue that the dye can rub off onto their skin. They travel the desert by camel." },
-    { "topic": "culture", "text": "Every year after the rains, Tuareg and Wodaabe herders gather for a festival called the Cure Salee. They race camels, dance, and let their animals eat salty grass." },
-    { "topic": "history", "text": "Hundreds of years ago, Agadez was a busy stop for camel caravans crossing the Sahara. Traders rested there with loads of salt and gold." },
-    { "topic": "history", "text": "Niger became an independent country in 1960 after being ruled by France." },
-    { "topic": "science", "text": "Niger is a treasure chest of dinosaur bones. Scientists found Nigersaurus there, a dinosaur with a wide mouth like a vacuum cleaner and more than 500 teeth!" },
-    { "topic": "science", "text": "A giant crocodile called Sarcosuchus, nicknamed SuperCroc, once lived in Niger. It was about 40 feet long, longer than a school bus." },
-    { "topic": "government", "text": "The capital of Niger is Niamey, a city on the Niger River where people cross the water on wooden boats and a long bridge." },
-    { "topic": "sports", "text": "Traditional wrestling is the national sport of Niger. Champions from every region compete in big tournaments, and the winner gets a special sword." },
-    { "topic": "music", "text": "Tuareg musicians in Niger play electric guitars in a style sometimes called desert blues. A guitarist named Bombino from Agadez is famous around the world." },
-    { "topic": "holidays", "text": "On August 3, Independence Day, people in Niger plant trees all over the country. The holiday is also called the Festival of the Tree." },
-    { "topic": "fun", "text": "The name Niger is usually said nee-ZHAIR, with a soft j sound like in the word measure. The country is named after the Niger River." }
+    {
+      "topic": "geography",
+      "text": "Niger is a big country in West Africa with no coastline, and more than three quarters of it is covered by the Sahara Desert.",
+      "levels": {
+        "starter": "Niger is a big country. Most of it is the Sahara!",
+        "early": "Niger is a big country in West Africa. Most of it is covered by the Sahara Desert!",
+        "growing": "Niger is a big country in West Africa with no coastline. More than three quarters of it is covered by the Sahara Desert!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Niger River flows through the green southwestern corner of the country. The capital city, Niamey, sits right on its banks.",
+      "levels": {
+        "starter": "The Niger River flows through Niger. Niamey sits by it!",
+        "early": "The Niger River flows through the green southwest corner. The capital, Niamey, sits on its banks!",
+        "growing": "The Niger River flows through the green southwestern corner of the country. Niger's capital city, Niamey, sits right on the river's banks."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Grand Mosque of Agadez is built from mud bricks and has a tower about 90 feet tall. Wooden beams poke out of its sides so workers can climb up to repair it.",
+      "levels": {
+        "starter": "The Agadez mosque is made of mud! Wood beams poke out of it.",
+        "early": "The Grand Mosque of Agadez is made of mud bricks. Wooden beams help workers climb up to fix it!",
+        "growing": "The Grand Mosque of Agadez is built from mud bricks. Its tower is about 90 feet tall! Wooden beams poke out so workers can climb up to repair it."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Air Mountains rise out of the desert in northern Niger, and next to them lies the Tenere, a sea of sand with dunes that seem to go on forever.",
+      "levels": {
+        "starter": "The Tenere is a sea of sand! Its dunes seem to never end.",
+        "early": "The Air Mountains rise out of the desert. Next to them is the Tenere, a sea of sand!",
+        "growing": "The Air Mountains rise out of the desert in northern Niger. Beside them lies the Tenere, a sea of sand. Its dunes seem to go on forever!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "For many years, a lone acacia called the Tree of Tenere was the loneliest tree on Earth, with no other tree for 250 miles. A metal sculpture now marks the spot.",
+      "levels": {
+        "starter": "The Tree of Tenere stood all alone! No other tree was near.",
+        "early": "The Tree of Tenere was the loneliest tree on Earth! No other tree grew for 250 miles.",
+        "growing": "A lone acacia called the Tree of Tenere was once the loneliest tree on Earth. No other tree grew for 250 miles! A metal sculpture now marks the spot."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 25 million people live in Niger, and about half of them are children under 15. It is one of the youngest countries in the world!",
+      "levels": {
+        "starter": "About half of Niger's people are kids!",
+        "early": "More than 25 million people live in Niger. About half of them are children!",
+        "growing": "Niger has more than 25 million people. About half of them are kids under 15! That makes it one of the youngest countries in the world."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "French is the official language of Niger, but most people speak Hausa at home. Others speak Zarma, Tamasheq, Fulfulde, or Kanuri.",
+      "levels": {
+        "starter": "At home, most people speak Hausa! Some speak Zarma or Kanuri.",
+        "early": "French is Niger's official language. But most people speak Hausa at home!",
+        "growing": "Niger's official language is French. Still, most people speak Hausa at home. Other languages there include Zarma, Tamasheq, Fulfulde, and Kanuri."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Nearly everyone in Niger is Muslim. Beautiful mosques made of mud bricks stand in towns and villages across the country.",
+      "levels": {
+        "starter": "Almost everyone in Niger is Muslim. Many mosques are made of mud!",
+        "early": "Nearly everyone in Niger is Muslim. Pretty mosques made of mud bricks stand all over!",
+        "growing": "Nearly everyone in Niger is Muslim. Beautiful mud-brick mosques stand in towns and villages across the country."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Millet is the most important food in Niger. It is pounded into flour and made into a thick porridge or rolled into balls and eaten with milk.",
+      "levels": {
+        "starter": "Millet is the top food in Niger! Some is eaten with milk.",
+        "early": "Millet is the most important food in Niger. It is made into porridge or balls with milk!",
+        "growing": "Millet is the most important food in Niger. It is pounded into flour. Then it becomes a thick porridge, or balls eaten with milk!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Kilishi is a famous snack from Niger. Thin slices of beef are dried in the sun, coated with spicy peanut paste, and grilled until crispy, like jerky.",
+      "levels": {
+        "starter": "Kilishi is a spicy meat snack! It is like jerky.",
+        "early": "Kilishi is a famous snack from Niger. Sun-dried beef gets a spicy peanut coating! It is like crispy jerky.",
+        "growing": "Kilishi is a famous snack from Niger. Thin slices of beef are dried in the sun and coated with spicy peanut paste. Then they are grilled until crispy, like jerky!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The last wild herd of West African giraffes lives near the village of Koure, not far from Niamey. These giraffes have lighter spots than other giraffes.",
+      "levels": {
+        "starter": "Wild giraffes live near Koure! They have light spots.",
+        "early": "The last wild West African giraffes live near Koure. These giraffes have lighter spots than others!",
+        "growing": "Near the village of Koure lives the last wild herd of West African giraffes. Koure is not far from Niamey. These giraffes have lighter spots than other giraffes!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "W National Park gets its name from the W-shaped bends in the Niger River. Elephants, lions, hippos, and baboons live there.",
+      "levels": {
+        "starter": "The river bends like the letter W! W National Park has lions and hippos.",
+        "early": "W National Park gets its name from W-shaped river bends. Elephants, lions, and hippos live there!",
+        "growing": "The Niger River bends in the shape of a W there. That is how W National Park got its name! Elephants, lions, hippos, and baboons live in the park."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The addax is a pale antelope with twisted horns that lives in Niger's desert. It almost never needs to drink, getting water from the plants it eats.",
+      "levels": {
+        "starter": "The addax lives in the desert. It almost never needs a drink!",
+        "early": "The addax is a pale antelope with twisted horns. It gets water from the plants it eats!",
+        "growing": "The addax is a pale antelope with twisted horns that lives in Niger's desert. It almost never needs to drink, because it gets water from the plants it eats."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Camels still carry salt across the desert from the oasis of Bilma, just as they have for hundreds of years. The caravans can stretch for miles.",
+      "levels": {
+        "starter": "Camels carry salt across the desert! Their lines can be miles long!",
+        "early": "Camels still carry salt from the oasis of Bilma. They have done this for hundreds of years!",
+        "growing": "Camels still carry salt across the desert from the oasis of Bilma. They have done this for hundreds of years. The caravans can stretch for miles!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Tuareg people of Niger wear long robes and turbans dyed deep blue, so blue that the dye can rub off onto their skin. They travel the desert by camel.",
+      "levels": {
+        "starter": "The Tuareg wear deep blue robes! The blue can rub onto their skin.",
+        "early": "The Tuareg people wear robes and turbans dyed deep blue. The dye can even rub off onto their skin!",
+        "growing": "The Tuareg people of Niger wear long robes and turbans dyed deep blue. The dye is so blue that it can rub off onto their skin! They travel the desert by camel."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every year after the rains, Tuareg and Wodaabe herders gather for a festival called the Cure Salee. They race camels, dance, and let their animals eat salty grass.",
+      "levels": {
+        "starter": "Herders meet for a big festival! They race camels and dance.",
+        "early": "After the rains, herders gather for the Cure Salee. They race camels and dance!",
+        "growing": "After the rains each year, Tuareg and Wodaabe herders gather for the Cure Salee festival. They race camels, dance, and let their animals eat salty grass!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Hundreds of years ago, Agadez was a busy stop for camel caravans crossing the Sahara. Traders rested there with loads of salt and gold.",
+      "levels": {
+        "starter": "Long ago, camel trains stopped in Agadez! Traders brought salt and gold.",
+        "early": "Long ago, Agadez was a busy stop for camel caravans. Traders rested there with salt and gold!",
+        "growing": "Hundreds of years ago, camel caravans crossing the Sahara made busy stops in Agadez. Traders rested there with their loads of salt and gold!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Niger became an independent country in 1960 after being ruled by France.",
+      "levels": {
+        "starter": "France ruled Niger long ago. Then Niger became free!",
+        "early": "France once ruled Niger. In 1960, Niger became its own country!",
+        "growing": "Niger was once ruled by France. In 1960, it became an independent country."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Niger is a treasure chest of dinosaur bones. Scientists found Nigersaurus there, a dinosaur with a wide mouth like a vacuum cleaner and more than 500 teeth!",
+      "levels": {
+        "starter": "Niger has lots of dinosaur bones! One had a mouth like a vacuum.",
+        "early": "Scientists found a dinosaur called Nigersaurus in Niger. It had a mouth like a vacuum cleaner!",
+        "growing": "Niger is a treasure chest of dinosaur bones. Scientists found Nigersaurus there. This dinosaur had a wide mouth like a vacuum cleaner and more than 500 teeth!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A giant crocodile called Sarcosuchus, nicknamed SuperCroc, once lived in Niger. It was about 40 feet long, longer than a school bus.",
+      "levels": {
+        "starter": "SuperCroc once lived in Niger! It was longer than a bus.",
+        "early": "A giant crocodile called SuperCroc once lived in Niger. It was longer than a school bus!",
+        "growing": "A giant crocodile called Sarcosuchus once lived in Niger. Its nickname is SuperCroc! It was about 40 feet long, longer than a school bus."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The capital of Niger is Niamey, a city on the Niger River where people cross the water on wooden boats and a long bridge.",
+      "levels": {
+        "starter": "Niamey is the capital of Niger. People cross the river by boat!",
+        "early": "Niamey, the capital, sits on the Niger River. People cross on wooden boats or a long bridge!",
+        "growing": "Niamey, Niger's capital, is a city on the Niger River. To cross the water, people ride wooden boats or use a long bridge!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Traditional wrestling is the national sport of Niger. Champions from every region compete in big tournaments, and the winner gets a special sword.",
+      "levels": {
+        "starter": "Wrestling is Niger's top sport! The winner gets a special prize.",
+        "early": "Traditional wrestling is Niger's national sport. Champions from every region compete in big contests!",
+        "growing": "Traditional wrestling is the national sport of Niger. Champions from every region compete in big tournaments. The winner gets a special sword!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Tuareg musicians in Niger play electric guitars in a style sometimes called desert blues. A guitarist named Bombino from Agadez is famous around the world.",
+      "levels": {
+        "starter": "Some music here is called desert blues! It uses electric guitars.",
+        "early": "Tuareg musicians play electric guitars. Their music is sometimes called desert blues! Bombino from Agadez is famous.",
+        "growing": "Tuareg musicians in Niger play electric guitars in a style sometimes called desert blues. A guitarist named Bombino, from Agadez, is famous around the world!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On August 3, Independence Day, people in Niger plant trees all over the country. The holiday is also called the Festival of the Tree.",
+      "levels": {
+        "starter": "People plant trees on Independence Day! It is a tree festival too.",
+        "early": "On August 3, Niger celebrates Independence Day by planting trees! It is also called the Festival of the Tree.",
+        "growing": "On August 3, Independence Day, people in Niger plant trees all over the country. The holiday is also known as the Festival of the Tree!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The name Niger is usually said nee-ZHAIR, with a soft j sound like in the word measure. The country is named after the Niger River.",
+      "levels": {
+        "starter": "Niger is named after a river! It is usually said nee-ZHAIR.",
+        "early": "The name Niger is usually said nee-ZHAIR. The country is named after the Niger River!",
+        "growing": "Niger is usually said nee-ZHAIR, with a soft j sound as in measure. The country takes its name from the Niger River."
+      }
+    }
   ]
 }

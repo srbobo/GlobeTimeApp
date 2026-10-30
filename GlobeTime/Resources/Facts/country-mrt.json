@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-africa",
   "facts": [
-    { "topic": "geography", "text": "Mauritania is a big country in northwest Africa, and most of it is covered by the Sahara Desert. Golden sand dunes stretch for hundreds of miles." },
-    { "topic": "geography", "text": "The Atlantic Ocean washes the western edge of Mauritania, while the Senegal River forms its southern border, where the land turns green." },
-    { "topic": "geography", "text": "Mauritania is huge, about one and a half times the size of Texas, but much of it is empty desert where very few people live." },
-    { "topic": "landmarks", "text": "The Richat Structure, nicknamed the Eye of the Sahara, is a giant bull's-eye of rock rings about 25 miles across. Astronauts can spot it from space!" },
-    { "topic": "landmarks", "text": "The ancient desert town of Chinguetti keeps old family libraries full of handwritten books that are hundreds of years old." },
-    { "topic": "landmarks", "text": "Banc d'Arguin National Park, on the coast, is a resting place for millions of birds that fly between Europe and Africa every year." },
-    { "topic": "population", "text": "More than 4 million people live in Mauritania. Many of their grandparents were nomads who moved from place to place with camels and goats." },
-    { "topic": "language", "text": "Arabic is the official language of Mauritania, and many people also speak French, Pulaar, Soninke, or Wolof. Children often grow up speaking two or three languages." },
-    { "topic": "religion", "text": "Nearly everyone in Mauritania is Muslim. The call to prayer rings out from mosques five times a day, and the country's full name is the Islamic Republic of Mauritania." },
-    { "topic": "food", "text": "A favorite meal in Mauritania is thieboudienne, a tasty plate of fish, rice, and vegetables cooked together in a tomato sauce." },
-    { "topic": "food", "text": "Sweet green mint tea is poured three times in a row for guests. The first glass is strong, and each one after that gets a little sweeter." },
-    { "topic": "food", "text": "Dates from desert palm trees and fresh camel milk are everyday foods in Mauritania. Camel milk is a little salty and very good for you." },
-    { "topic": "animals", "text": "Camels are everywhere in Mauritania. They can walk for days across the hot sand without a drink of water, so people call them ships of the desert." },
-    { "topic": "animals", "text": "Rare monk seals rest on the beaches near Cap Blanc in northern Mauritania. This is one of the last big groups of these seals left in the world." },
-    { "topic": "animals", "text": "Fishermen of the Imraguen people have long told of wild dolphins that help them by chasing fish toward their nets in the shallow water." },
-    { "topic": "culture", "text": "Many families in Mauritania still love the big cloth tents their nomad ancestors lived in. Some city families set one up for parties and holidays." },
-    { "topic": "culture", "text": "Women in Mauritania wear a long, flowing cloth called a melhfa, wrapped around the body and head in bright colors and patterns." },
-    { "topic": "music", "text": "Musicians called griots sing songs about history and family. They play a stringed instrument called the tidinit and a harp called the ardin." },
-    { "topic": "history", "text": "Long ago, camel caravans crossed the Sahara carrying salt, gold, and books. Chinguetti was an important stop where travelers rested and prayed." },
-    { "topic": "history", "text": "Mauritania became an independent country in 1960 after being ruled by France. Its name comes from an ancient kingdom called Mauretania." },
-    { "topic": "government", "text": "The capital of Mauritania is Nouakchott, on the Atlantic coast. It grew from a small fishing village into one of the biggest cities in the Sahara." },
-    { "topic": "science", "text": "One of the longest trains in the world runs across Mauritania. It can stretch more than a mile and a half and carries iron ore from the desert to the sea." },
-    { "topic": "sports", "text": "Soccer is the most popular sport in Mauritania, and kids play on sandy fields in every town. Camel races are also an exciting tradition." },
-    { "topic": "fun", "text": "The name Nouakchott is often said to mean place of the winds. Strong breezes blow in from the ocean and the desert, sometimes carrying sand." },
-    { "topic": "holidays", "text": "On November 28, Mauritania celebrates Independence Day with parades, flags, and music in the capital." }
+    {
+      "topic": "geography",
+      "text": "Mauritania is a big country in northwest Africa, and most of it is covered by the Sahara Desert. Golden sand dunes stretch for hundreds of miles.",
+      "levels": {
+        "starter": "Mauritania is a big land in Africa. Most of it is desert!",
+        "early": "Mauritania is a big country in Africa. The Sahara Desert covers most of it! Golden dunes stretch for miles.",
+        "growing": "Mauritania is a big country in northwest Africa. Most of it is covered by the Sahara Desert. Golden sand dunes stretch for hundreds of miles!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Atlantic Ocean washes the western edge of Mauritania, while the Senegal River forms its southern border, where the land turns green.",
+      "levels": {
+        "starter": "Mauritania has an ocean to the west. The south is green!",
+        "early": "The Atlantic Ocean is on the west side of Mauritania. By the Senegal River, the land turns green!",
+        "growing": "The Atlantic Ocean washes the western edge of Mauritania. The Senegal River forms its southern border. There, the land turns green!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Mauritania is huge, about one and a half times the size of Texas, but much of it is empty desert where very few people live.",
+      "levels": {
+        "starter": "Mauritania is huge! Not many people live in the desert.",
+        "early": "Mauritania is huge, bigger than Texas! But few people live in its empty desert.",
+        "growing": "Mauritania is huge, about one and a half times the size of Texas. Very few people live in its empty desert, which covers much of the land."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Richat Structure, nicknamed the Eye of the Sahara, is a giant bull's-eye of rock rings about 25 miles across. Astronauts can spot it from space!",
+      "levels": {
+        "starter": "Rings of rock make a giant eye! You can see it from space.",
+        "early": "The Eye of the Sahara is a giant rock bull's-eye. Astronauts can spot it from space!",
+        "growing": "The Richat Structure is a giant bull's-eye of rock rings, about 25 miles across. People call it the Eye of the Sahara. Astronauts can spot it from space!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The ancient desert town of Chinguetti keeps old family libraries full of handwritten books that are hundreds of years old.",
+      "levels": {
+        "starter": "Chinguetti has old libraries. The books were written by hand!",
+        "early": "The desert town of Chinguetti has old family libraries. Their books are handwritten and hundreds of years old!",
+        "growing": "Chinguetti is an ancient town in the desert. Its old family libraries are full of handwritten books that are hundreds of years old!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Banc d'Arguin National Park, on the coast, is a resting place for millions of birds that fly between Europe and Africa every year.",
+      "levels": {
+        "starter": "Lots of birds rest at Banc d'Arguin! They fly very far.",
+        "early": "Banc d'Arguin National Park is on the coast. Millions of birds rest there each year. They fly between Europe and Africa!",
+        "growing": "Banc d'Arguin National Park lies on the coast of Mauritania. Every year, millions of birds rest there as they fly between Europe and Africa!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 4 million people live in Mauritania. Many of their grandparents were nomads who moved from place to place with camels and goats.",
+      "levels": {
+        "starter": "Many grandparents here were nomads. They moved with camels and goats!",
+        "early": "More than 4 million people live in Mauritania. Many of their grandparents were nomads. They moved with camels and goats!",
+        "growing": "More than 4 million people live in Mauritania. Many of their grandparents were nomads, moving from place to place with camels and goats."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Arabic is the official language of Mauritania, and many people also speak French, Pulaar, Soninke, or Wolof. Children often grow up speaking two or three languages.",
+      "levels": {
+        "starter": "People here speak Arabic. Kids often speak two or three languages!",
+        "early": "Arabic is the official language of Mauritania. Many kids grow up speaking two or three languages!",
+        "growing": "Mauritania's official language is Arabic, but many people also speak French, Pulaar, Soninke, or Wolof. Lots of children grow up speaking two or three languages!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Nearly everyone in Mauritania is Muslim. The call to prayer rings out from mosques five times a day, and the country's full name is the Islamic Republic of Mauritania.",
+      "levels": {
+        "starter": "Almost everyone here is Muslim. Mosques call out five times a day!",
+        "early": "Nearly everyone in Mauritania is Muslim. The call to prayer rings out five times a day!",
+        "growing": "Nearly everyone in Mauritania is Muslim. Five times a day, the call to prayer rings out from mosques. The country's full name is the Islamic Republic of Mauritania."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite meal in Mauritania is thieboudienne, a tasty plate of fish, rice, and vegetables cooked together in a tomato sauce.",
+      "levels": {
+        "starter": "Thieboudienne is fish and rice. It is cooked in tomato sauce!",
+        "early": "Thieboudienne is a favorite meal in Mauritania. It is fish, rice, and vegetables in tomato sauce!",
+        "growing": "A favorite meal in Mauritania is thieboudienne. Fish, rice, and vegetables are cooked together in a tomato sauce."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Sweet green mint tea is poured three times in a row for guests. The first glass is strong, and each one after that gets a little sweeter.",
+      "levels": {
+        "starter": "Guests get three glasses of mint tea! Each one after is sweeter.",
+        "early": "Guests get sweet mint tea three times in a row. The first glass is strong. Each next one is sweeter!",
+        "growing": "For guests, sweet green mint tea is poured three times in a row. The first glass is strong. Each one after that gets a little sweeter!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Dates from desert palm trees and fresh camel milk are everyday foods in Mauritania. Camel milk is a little salty and very good for you.",
+      "levels": {
+        "starter": "People here eat dates. They drink camel milk too!",
+        "early": "Dates and fresh camel milk are everyday foods in Mauritania. Camel milk is a little salty!",
+        "growing": "People in Mauritania often eat dates from desert palm trees and drink fresh camel milk. Camel milk is a little salty and very good for you!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Camels are everywhere in Mauritania. They can walk for days across the hot sand without a drink of water, so people call them ships of the desert.",
+      "levels": {
+        "starter": "Camels can go days with no water! They are called ships of the desert.",
+        "early": "Camels are everywhere in Mauritania. They can walk for days without water! People call them ships of the desert.",
+        "growing": "You can find camels all over Mauritania. They can walk across the hot sand for days without a drink of water. That is why people call them ships of the desert!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Rare monk seals rest on the beaches near Cap Blanc in northern Mauritania. This is one of the last big groups of these seals left in the world.",
+      "levels": {
+        "starter": "Rare monk seals nap on beaches here! Few groups this big are left.",
+        "early": "Rare monk seals rest on beaches near Cap Blanc. It is one of the last big groups left!",
+        "growing": "Rare monk seals rest on the beaches near Cap Blanc, in northern Mauritania. They form one of the last big groups of these seals in the world."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Fishermen of the Imraguen people have long told of wild dolphins that help them by chasing fish toward their nets in the shallow water.",
+      "levels": {
+        "starter": "Fishermen tell of dolphins that help! They chase fish to the nets.",
+        "early": "Imraguen fishermen tell stories about wild dolphins. They say the dolphins chase fish into their nets!",
+        "growing": "Fishermen of the Imraguen people have long told of wild dolphins that help them. They say the dolphins chase fish toward their nets in the shallow water!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Many families in Mauritania still love the big cloth tents their nomad ancestors lived in. Some city families set one up for parties and holidays.",
+      "levels": {
+        "starter": "Many families love big cloth tents! Some set one up for parties.",
+        "early": "Long ago, nomads in Mauritania lived in big cloth tents. Some city families still set one up for parties!",
+        "growing": "Long ago, nomad families lived in big cloth tents. Many Mauritanians still love these tents! Some city families put one up for parties and holidays."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Women in Mauritania wear a long, flowing cloth called a melhfa, wrapped around the body and head in bright colors and patterns.",
+      "levels": {
+        "starter": "Women here wrap up in bright cloth! It goes over the head too.",
+        "early": "Women in Mauritania wear a melhfa. This long cloth wraps the body and head! It comes in bright colors.",
+        "growing": "Women in Mauritania wear a long, flowing cloth called a melhfa. It wraps around the body and head in bright colors and patterns."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Musicians called griots sing songs about history and family. They play a stringed instrument called the tidinit and a harp called the ardin.",
+      "levels": {
+        "starter": "Griots sing songs about the past! They play a harp too.",
+        "early": "Musicians called griots sing about history and family. They play the tidinit and a harp called the ardin!",
+        "growing": "In Mauritania, singers called griots tell about history and family in their songs. They play the tidinit, which has strings, and a harp called the ardin."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, camel caravans crossed the Sahara carrying salt, gold, and books. Chinguetti was an important stop where travelers rested and prayed.",
+      "levels": {
+        "starter": "Long ago camels carried salt and gold! They crossed the desert.",
+        "early": "Long ago, camel caravans carried salt, gold, and books. Travelers rested and prayed in Chinguetti!",
+        "growing": "Long ago, camel caravans carried salt, gold, and books across the Sahara. Chinguetti was an important stop where travelers rested and prayed."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Mauritania became an independent country in 1960 after being ruled by France. Its name comes from an ancient kingdom called Mauretania.",
+      "levels": {
+        "starter": "Mauritania is named after an old kingdom! It was once ruled by France.",
+        "early": "Mauritania became its own country in 1960. Its name comes from an old kingdom called Mauretania!",
+        "growing": "France once ruled Mauritania, but it became an independent country in 1960. Its name comes from an ancient kingdom called Mauretania."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The capital of Mauritania is Nouakchott, on the Atlantic coast. It grew from a small fishing village into one of the biggest cities in the Sahara.",
+      "levels": {
+        "starter": "Nouakchott is the capital. It was once a small fishing town!",
+        "early": "Nouakchott is the capital, on the Atlantic coast. It grew from a fishing village into a big city!",
+        "growing": "The capital of Mauritania, Nouakchott, sits on the Atlantic coast. It grew from a small fishing village into one of the Sahara's biggest cities!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "One of the longest trains in the world runs across Mauritania. It can stretch more than a mile and a half and carries iron ore from the desert to the sea.",
+      "levels": {
+        "starter": "A very long train goes across Mauritania! It carries iron ore to the sea.",
+        "early": "One of the world's longest trains runs across Mauritania. It can stretch over a mile and a half!",
+        "growing": "One of the longest trains in the world runs across Mauritania. It can stretch more than a mile and a half. It carries iron ore from the desert to the sea!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the most popular sport in Mauritania, and kids play on sandy fields in every town. Camel races are also an exciting tradition.",
+      "levels": {
+        "starter": "Kids here play soccer on sand! Camel races are fun too.",
+        "early": "Soccer is the most popular sport in Mauritania. Kids play on sandy fields! Camel races are exciting too.",
+        "growing": "Soccer is the most popular sport in Mauritania. Kids in every town play on sandy fields. Camel racing is another exciting tradition!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The name Nouakchott is often said to mean place of the winds. Strong breezes blow in from the ocean and the desert, sometimes carrying sand.",
+      "levels": {
+        "starter": "Nouakchott may mean place of the winds. It is very windy!",
+        "early": "People often say Nouakchott means place of the winds. Strong winds blow in, sometimes carrying sand!",
+        "growing": "The name Nouakchott is often said to mean place of the winds. Strong breezes blow in from the ocean and the desert. Sometimes they carry sand!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On November 28, Mauritania celebrates Independence Day with parades, flags, and music in the capital.",
+      "levels": {
+        "starter": "November 28 is Independence Day! There are parades and flags.",
+        "early": "Mauritania celebrates Independence Day on November 28. There are parades, flags, and music!",
+        "growing": "Every November 28, Mauritania celebrates its Independence Day. The capital fills with parades, flags, and music!"
+      }
+    }
   ]
 }

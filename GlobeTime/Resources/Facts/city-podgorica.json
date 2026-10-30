@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-mne",
   "facts": [
-    { "topic": "government", "text": "Podgorica is the capital and biggest city of Montenegro, a small country on the Adriatic Sea. The country's parliament and most government offices are here." },
-    { "topic": "language", "text": "The name Podgorica means under the little hill, because the city grew up at the foot of a small forested hill called Gorica." },
-    { "topic": "language", "text": "People in Podgorica speak Montenegrin, and they can write it two ways, with the same letters we use or with the Cyrillic alphabet. Street signs often show both." },
-    { "topic": "population", "text": "Nearly 200,000 people live in and around Podgorica. That is almost one out of every three people in the whole country of Montenegro." },
-    { "topic": "history", "text": "For about 45 years, this city had a different name, Titograd, after a leader named Tito. Later the people chose to bring back the old name, Podgorica." },
-    { "topic": "history", "text": "At the edge of Podgorica are the ruins of Doclea, a town built by the ancient Romans almost 2,000 years ago. You can still walk among its old stone walls." },
-    { "topic": "geography", "text": "Podgorica lies in a flat, sunny valley with mountains rising all around it. Montenegro means black mountain, and you can see why from the city streets." },
-    { "topic": "geography", "text": "Several rivers flow through Podgorica. The clear green Moraca River and the little Ribnica River meet right in the middle of town." },
-    { "topic": "geography", "text": "From Podgorica, you can drive to the beaches of the Adriatic Sea in under an hour, or head the other way to snowy ski slopes in the mountains." },
-    { "topic": "landmarks", "text": "The Millennium Bridge is Podgorica's most famous modern landmark. Its tall white tower and cables stretch over the Moraca River like the strings of a giant harp." },
-    { "topic": "landmarks", "text": "In the old part of town stands a stone clock tower built hundreds of years ago, when the Ottoman Empire ruled here. It is one of the few old buildings left in the city." },
-    { "topic": "landmarks", "text": "A tiny stone bridge crosses the Ribnica River near where it joins the Moraca. It has stood for centuries, and people still stroll across it every day." },
-    { "topic": "landmarks", "text": "On top of Gorica hill sits the little Church of Saint George, which is about 1,000 years old. The hill around it is a shady park where families hike and picnic." },
-    { "topic": "religion", "text": "Most people in Podgorica are Orthodox Christians. The city's huge Cathedral of the Resurrection has golden domes and glowing painted walls inside." },
-    { "topic": "religion", "text": "Podgorica is also home to Muslims and Catholics, so you can hear church bells and the call to prayer in the same city." },
-    { "topic": "food", "text": "A favorite dish in Podgorica is kacamak, a warm mash of cornmeal and potatoes stirred with lots of cheese and cream. It is the perfect food for a cold day." },
-    { "topic": "food", "text": "Kids in Podgorica love priganice, little balls of fried dough drizzled with honey or served with soft cheese." },
-    { "topic": "food", "text": "Fishers bring carp and eels from nearby Lake Skadar to Podgorica's markets, and smoky dried ham from the mountain villages is a special treat." },
-    { "topic": "animals", "text": "Lake Skadar, just south of Podgorica, is the largest lake in southern Europe. More than 270 kinds of birds live there, including rare Dalmatian pelicans with huge orange pouches." },
-    { "topic": "science", "text": "Podgorica is one of the hottest cities in Europe in summer. Temperatures can climb above 100 degrees Fahrenheit, so people rest in the shade in the afternoon." },
-    { "topic": "culture", "text": "At celebrations, Montenegrins dance the oro. Dancers form a circle, and then some climb onto the shoulders of others to make a tall human tower!" },
-    { "topic": "music", "text": "Traditional Montenegrin music is played on the gusle, an instrument with just one string. Singers use it while telling long stories about heroes of old." },
-    { "topic": "sports", "text": "Podgorica's sports teams are called Buducnost, which means the future. Basketball and soccer fans fill the city's arenas, and water polo is a national favorite." },
-    { "topic": "holidays", "text": "Many families in Podgorica celebrate Christmas on January 7. The night before, they bring home an oak branch called a badnjak and burn it for good luck." },
-    { "topic": "fun", "text": "A train from Podgorica heads north over the Mala Rijeka bridge, one of the highest railway bridges in the world. It soars about 650 feet above the river below!" }
+    {
+      "topic": "government",
+      "text": "Podgorica is the capital and biggest city of Montenegro, a small country on the Adriatic Sea. The country's parliament and most government offices are here.",
+      "levels": {
+        "starter": "Podgorica is the capital of Montenegro! It is the biggest city there.",
+        "early": "Podgorica is the capital and biggest city of Montenegro. Montenegro is a small country by the sea!",
+        "growing": "Montenegro is a small country on the Adriatic Sea. Podgorica is its capital and biggest city. The parliament and most government offices are here."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Podgorica means under the little hill, because the city grew up at the foot of a small forested hill called Gorica.",
+      "levels": {
+        "starter": "Podgorica means under the little hill! A hill named Gorica is there.",
+        "early": "Podgorica means under the little hill. The city grew at the foot of Gorica hill!",
+        "growing": "The name Podgorica means under the little hill. The city grew up at the foot of a small, forested hill called Gorica."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Podgorica speak Montenegrin, and they can write it two ways, with the same letters we use or with the Cyrillic alphabet. Street signs often show both.",
+      "levels": {
+        "starter": "People in Podgorica write two ways! Signs often show both.",
+        "early": "People in Podgorica speak Montenegrin. They can write it in two different alphabets! Street signs often show both.",
+        "growing": "People in Podgorica speak Montenegrin. They can write it with the same letters we use, or with the Cyrillic alphabet. Street signs often show both!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Nearly 200,000 people live in and around Podgorica. That is almost one out of every three people in the whole country of Montenegro.",
+      "levels": {
+        "starter": "Many people in Montenegro live in Podgorica! It is almost one in three.",
+        "early": "Nearly 200,000 people live in and around Podgorica. That is almost one in three people in Montenegro!",
+        "growing": "Nearly 200,000 people live in and around Podgorica. That is almost one out of every three people in all of Montenegro!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "For about 45 years, this city had a different name, Titograd, after a leader named Tito. Later the people chose to bring back the old name, Podgorica.",
+      "levels": {
+        "starter": "Podgorica once had a different name! It was called Titograd.",
+        "early": "For about 45 years, the city was called Titograd. Then people brought back the old name, Podgorica!",
+        "growing": "For about 45 years, the city was called Titograd, after a leader named Tito. Later, the people chose to bring back its old name, Podgorica."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "At the edge of Podgorica are the ruins of Doclea, a town built by the ancient Romans almost 2,000 years ago. You can still walk among its old stone walls.",
+      "levels": {
+        "starter": "Old Roman ruins are near Podgorica! You can walk by the stone walls.",
+        "early": "The ruins of Doclea are at the edge of Podgorica. Romans built this town almost 2,000 years ago!",
+        "growing": "The ruins of Doclea, an ancient Roman town, sit at the edge of Podgorica. It was built almost 2,000 years ago. You can still walk among its old stone walls!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Podgorica lies in a flat, sunny valley with mountains rising all around it. Montenegro means black mountain, and you can see why from the city streets.",
+      "levels": {
+        "starter": "Mountains rise all around Podgorica! Montenegro means black mountain.",
+        "early": "Podgorica sits in a flat, sunny valley. Mountains rise all around it! Montenegro means black mountain.",
+        "growing": "Podgorica lies in a flat, sunny valley ringed by mountains. Montenegro means black mountain, and from the city streets you can see why!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Several rivers flow through Podgorica. The clear green Moraca River and the little Ribnica River meet right in the middle of town.",
+      "levels": {
+        "starter": "Rivers flow through Podgorica! Two of them meet in the middle.",
+        "early": "Several rivers flow through Podgorica. Two of them meet right in the middle of town!",
+        "growing": "Several rivers flow through Podgorica. The clear green Moraca River meets the little Ribnica River in the middle of town!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "From Podgorica, you can drive to the beaches of the Adriatic Sea in under an hour, or head the other way to snowy ski slopes in the mountains.",
+      "levels": {
+        "starter": "Podgorica is near beaches and ski hills! Pick sand or snow.",
+        "early": "Podgorica is less than an hour from the beach. Snowy ski slopes are the other way!",
+        "growing": "From Podgorica, the beaches of the Adriatic Sea are under an hour's drive away. Head the other way, and you reach snowy ski slopes in the mountains!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Millennium Bridge is Podgorica's most famous modern landmark. Its tall white tower and cables stretch over the Moraca River like the strings of a giant harp.",
+      "levels": {
+        "starter": "Podgorica has a famous bridge! Its cables look like harp strings.",
+        "early": "The Millennium Bridge is a famous bridge in Podgorica. Its cables look like giant harp strings!",
+        "growing": "The Millennium Bridge is Podgorica's most famous modern landmark. Its tall white tower and cables stretch over the Moraca River. They look like the strings of a giant harp!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the old part of town stands a stone clock tower built hundreds of years ago, when the Ottoman Empire ruled here. It is one of the few old buildings left in the city.",
+      "levels": {
+        "starter": "Podgorica has an old stone clock tower! Few old buildings like it are left.",
+        "early": "An old stone clock tower stands in Podgorica. It was built when the Ottoman Empire ruled here!",
+        "growing": "A stone clock tower stands in the old part of Podgorica. It was built long ago, when the Ottoman Empire ruled. It is one of the few old buildings left!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A tiny stone bridge crosses the Ribnica River near where it joins the Moraca. It has stood for centuries, and people still stroll across it every day.",
+      "levels": {
+        "starter": "Podgorica has a tiny old stone bridge! People still walk on it every day.",
+        "early": "A tiny stone bridge crosses the Ribnica River. It is centuries old, and people still walk across it!",
+        "growing": "Near where the Ribnica River joins the Moraca, a tiny stone bridge crosses it. The bridge is centuries old, yet people still walk across it every day!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "On top of Gorica hill sits the little Church of Saint George, which is about 1,000 years old. The hill around it is a shady park where families hike and picnic.",
+      "levels": {
+        "starter": "A little church sits on Gorica hill! It is very, very old.",
+        "early": "The little Church of Saint George sits on Gorica hill. It is about 1,000 years old!",
+        "growing": "The little Church of Saint George, about 1,000 years old, sits on Gorica hill. Around it is a shady park where families hike and picnic."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Podgorica are Orthodox Christians. The city's huge Cathedral of the Resurrection has golden domes and glowing painted walls inside.",
+      "levels": {
+        "starter": "Podgorica has a huge church! It has golden domes.",
+        "early": "Most people in Podgorica are Orthodox Christians. The city's huge cathedral has golden domes and painted walls!",
+        "growing": "Most people in Podgorica are Orthodox Christians. The city's huge Cathedral of the Resurrection has golden domes. Inside, its painted walls glow!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Podgorica is also home to Muslims and Catholics, so you can hear church bells and the call to prayer in the same city.",
+      "levels": {
+        "starter": "In Podgorica, you can hear church bells. The call to prayer rings out too!",
+        "early": "Muslims and Catholics live in Podgorica too. You can hear church bells and the call to prayer!",
+        "growing": "Muslims and Catholics also live in Podgorica. So in the same city, you can hear church bells and the call to prayer."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite dish in Podgorica is kacamak, a warm mash of cornmeal and potatoes stirred with lots of cheese and cream. It is the perfect food for a cold day.",
+      "levels": {
+        "starter": "Kacamak is warm mash with cheese! It is good on cold days.",
+        "early": "Kacamak is a warm mash of corn and potatoes. It has lots of cheese and cream!",
+        "growing": "A favorite dish in Podgorica is kacamak, a warm mash of cornmeal and potatoes. It is stirred with lots of cheese and cream, perfect for a cold day!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Kids in Podgorica love priganice, little balls of fried dough drizzled with honey or served with soft cheese.",
+      "levels": {
+        "starter": "Kids in Podgorica love fried dough balls! They come with honey or cheese.",
+        "early": "Kids in Podgorica love priganice. These little fried dough balls come with honey or cheese!",
+        "growing": "Kids in Podgorica love priganice, which are little balls of fried dough. They are drizzled with honey or served with soft cheese."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fishers bring carp and eels from nearby Lake Skadar to Podgorica's markets, and smoky dried ham from the mountain villages is a special treat.",
+      "levels": {
+        "starter": "Podgorica markets sell lake fish! Smoky ham is a special treat.",
+        "early": "Fishers bring carp and eels from Lake Skadar to Podgorica. Smoky dried ham is a special treat!",
+        "growing": "Fishers bring carp and eels from nearby Lake Skadar to Podgorica's markets. Smoky dried ham from the mountain villages is a special treat!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Lake Skadar, just south of Podgorica, is the largest lake in southern Europe. More than 270 kinds of birds live there, including rare Dalmatian pelicans with huge orange pouches.",
+      "levels": {
+        "starter": "A big lake is near Podgorica! Pelicans with orange pouches live there.",
+        "early": "Lake Skadar is just south of Podgorica. It is the largest lake in southern Europe! Rare pelicans with orange pouches live there.",
+        "growing": "Lake Skadar, just south of Podgorica, is the largest lake in southern Europe. Over 270 kinds of birds live there, like rare Dalmatian pelicans with huge orange pouches."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Podgorica is one of the hottest cities in Europe in summer. Temperatures can climb above 100 degrees Fahrenheit, so people rest in the shade in the afternoon.",
+      "levels": {
+        "starter": "Podgorica gets very hot in summer! People rest in the shade.",
+        "early": "Podgorica is one of Europe's hottest cities in summer. It can get hotter than 100 degrees!",
+        "growing": "In summer, Podgorica is one of the hottest cities in Europe. Temperatures can top 100 degrees Fahrenheit, so people rest in the afternoon shade."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "At celebrations, Montenegrins dance the oro. Dancers form a circle, and then some climb onto the shoulders of others to make a tall human tower!",
+      "levels": {
+        "starter": "Dancers make a circle. Some climb onto shoulders. They make a tall tower!",
+        "early": "In the oro dance, Montenegrins form a circle. Then some climb onto others' shoulders to make a tower!",
+        "growing": "At celebrations, Montenegrins dance the oro. First, the dancers form a circle. Then some climb onto others' shoulders to build a tall human tower!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Traditional Montenegrin music is played on the gusle, an instrument with just one string. Singers use it while telling long stories about heroes of old.",
+      "levels": {
+        "starter": "The gusle has just one string! Singers tell hero stories with it.",
+        "early": "Montenegrin music is played on the gusle. It has just one string! Singers use it to tell hero stories.",
+        "growing": "Traditional Montenegrin music is played on the gusle, which has just one string. Singers play it while telling long stories about heroes of old."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Podgorica's sports teams are called Buducnost, which means the future. Basketball and soccer fans fill the city's arenas, and water polo is a national favorite.",
+      "levels": {
+        "starter": "Podgorica's teams are named Buducnost. It means the future!",
+        "early": "Podgorica's sports teams are called Buducnost, which means the future. Basketball and soccer fans fill the arenas!",
+        "growing": "Podgorica's sports teams are called Buducnost, meaning the future. Basketball and soccer fans pack the city's arenas. Water polo is a national favorite too!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Many families in Podgorica celebrate Christmas on January 7. The night before, they bring home an oak branch called a badnjak and burn it for good luck.",
+      "levels": {
+        "starter": "Many families have Christmas in January! They burn an oak branch for luck.",
+        "early": "Many families in Podgorica celebrate Christmas on January 7. The night before, they burn an oak branch for luck!",
+        "growing": "Many families in Podgorica celebrate Christmas on January 7. On the night before, they bring home an oak branch called a badnjak. They burn it for good luck!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "A train from Podgorica heads north over the Mala Rijeka bridge, one of the highest railway bridges in the world. It soars about 650 feet above the river below!",
+      "levels": {
+        "starter": "Podgorica trains cross a very high bridge! It is far above a river.",
+        "early": "A train from Podgorica crosses the Mala Rijeka bridge. It is one of the world's highest railway bridges!",
+        "growing": "Heading north from Podgorica, a train crosses the Mala Rijeka bridge. It is one of the highest railway bridges in the world. It soars about 650 feet above the river below!"
+      }
+    }
   ]
 }

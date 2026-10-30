@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-zaf",
   "facts": [
-    { "topic": "government", "text": "South Africa has three capital cities, and Pretoria is one of them. The president and the government offices are here, while the lawmakers meet in Cape Town." },
-    { "topic": "landmarks", "text": "The Union Buildings sit on a hill above Pretoria with long gardens rolling down in front. They are made of golden sandstone and have two matching towers." },
-    { "topic": "landmarks", "text": "In the gardens of the Union Buildings stands a bronze statue of Nelson Mandela about 30 feet tall, with his arms stretched wide as if hugging the whole city." },
-    { "topic": "people", "text": "Nelson Mandela became South Africa's president at a ceremony at the Union Buildings in Pretoria, with people cheering from the lawns below." },
-    { "topic": "culture", "text": "Pretoria is called the Jacaranda City. Every October, about 70,000 jacaranda trees burst into purple flowers, and the streets look like they are carpeted in lavender." },
-    { "topic": "fun", "text": "Students in Pretoria say that if a jacaranda flower falls on your head during exams, you are sure to pass your tests!" },
-    { "topic": "population", "text": "Pretoria and the city area around it, which is called Tshwane, are home to about 3 million people from many different cultures." },
-    { "topic": "geography", "text": "Pretoria lies in a warm, sheltered valley about 4,500 feet above sea level, with the Magaliesberg hills to the north. Those hills are some of the oldest mountains on Earth." },
-    { "topic": "geography", "text": "Pretoria is only about 35 miles north of Johannesburg, South Africa's biggest city. A fast train called the Gautrain connects the two in about 40 minutes." },
-    { "topic": "geography", "text": "Summers in Pretoria are hot with big afternoon thunderstorms, while winters are sunny, dry, and cool, with chilly nights but almost never any snow." },
-    { "topic": "language", "text": "People in Pretoria speak many languages, including Afrikaans, English, Sepedi, Setswana, and Zulu. South Africa has more official languages than almost any other country." },
-    { "topic": "language", "text": "In Setswana and Sepedi, two languages you hear all over Pretoria, you greet someone by saying dumela." },
-    { "topic": "history", "text": "Pretoria was founded more than 160 years ago and named after Andries Pretorius, a leader of Dutch-speaking settlers whose son started the town." },
-    { "topic": "history", "text": "The Voortrekker Monument is a huge stone building on a hill outside Pretoria. At noon on one special day each December, a sunbeam shines through a hole in the roof onto a stone inside." },
-    { "topic": "religion", "text": "Most people in Pretoria are Christians, and the city has hundreds of churches. There are also mosques, Hindu temples, and synagogues in its neighborhoods." },
-    { "topic": "food", "text": "Families in Pretoria love a braai, which is a barbecue. They grill boerewors, a long spiral sausage, and eat it with pap, a soft corn porridge, and tomato sauce." },
-    { "topic": "food", "text": "A favorite sweet in Pretoria is the koeksister, a twisted braid of fried dough soaked in cold sugar syrup until it is sticky and crunchy." },
-    { "topic": "food", "text": "Biltong is a popular snack here. It is dried, spiced meat, a bit like beef jerky, that people nibble while watching rugby on the weekend." },
-    { "topic": "animals", "text": "Pretoria's National Zoological Gardens is one of the largest zoos in the world. A cable car carries visitors over the animals to the top of a hill." },
-    { "topic": "animals", "text": "Inside the city of Pretoria is a nature reserve where rhinos, zebras, and cheetahs roam free. You can drive through it on a Saturday morning and be home for lunch." },
-    { "topic": "animals", "text": "Big gray birds called hadedas live all over Pretoria. They are famous for their loud, honking call that sounds like ha-ha-ha-de-da, often early in the morning." },
-    { "topic": "science", "text": "A museum in Pretoria keeps a famous fossil skull nicknamed Mrs. Ples. It belonged to a relative of humans who lived about 2 million years ago, found in caves not far from the city." },
-    { "topic": "sports", "text": "Rugby is huge in Pretoria. The home team is the Blue Bulls, and on game days fans paint their faces blue and pack the Loftus Versfeld stadium." },
-    { "topic": "culture", "text": "The Ndebele people of the Pretoria region paint their houses with bold shapes in bright colors. The patterns are so famous that they are copied on clothes and art around the world." },
-    { "topic": "holidays", "text": "On Heritage Day in September, people in Pretoria wear traditional clothes from their own culture, and many families light up the grill for what they call National Braai Day." }
+    {
+      "topic": "government",
+      "text": "South Africa has three capital cities, and Pretoria is one of them. The president and the government offices are here, while the lawmakers meet in Cape Town.",
+      "levels": {
+        "starter": "South Africa has three capitals! Pretoria is one.",
+        "early": "South Africa has three capital cities, and Pretoria is one! The president works here. Lawmakers meet in Cape Town.",
+        "growing": "South Africa has three capital cities, and Pretoria is one of them. The president and the government offices are here. The lawmakers meet in Cape Town."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Union Buildings sit on a hill above Pretoria with long gardens rolling down in front. They are made of golden sandstone and have two matching towers.",
+      "levels": {
+        "starter": "The Union Buildings sit on a hill. They have two towers!",
+        "early": "The Union Buildings sit on a hill above Pretoria. They are made of golden stone! They have two matching towers.",
+        "growing": "The Union Buildings sit on a hill above Pretoria. Long gardens roll down in front. They are made of golden sandstone and have two matching towers!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the gardens of the Union Buildings stands a bronze statue of Nelson Mandela about 30 feet tall, with his arms stretched wide as if hugging the whole city.",
+      "levels": {
+        "starter": "Pretoria has a huge Mandela statue! His arms are wide open.",
+        "early": "A huge statue of Nelson Mandela stands in Pretoria. His arms stretch wide, like he is hugging the city!",
+        "growing": "A bronze statue of Nelson Mandela stands in the gardens of the Union Buildings. It is about 30 feet tall. His arms stretch wide as if he is hugging the whole city!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Nelson Mandela became South Africa's president at a ceremony at the Union Buildings in Pretoria, with people cheering from the lawns below.",
+      "levels": {
+        "starter": "Nelson Mandela became president in Pretoria! People cheered.",
+        "early": "Nelson Mandela became South Africa's president in Pretoria. People cheered from the lawns below!",
+        "growing": "Nelson Mandela became South Africa's president at a ceremony at the Union Buildings in Pretoria. People cheered from the lawns below!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Pretoria is called the Jacaranda City. Every October, about 70,000 jacaranda trees burst into purple flowers, and the streets look like they are carpeted in lavender.",
+      "levels": {
+        "starter": "Pretoria is the Jacaranda City. Trees turn purple in October!",
+        "early": "Pretoria is called the Jacaranda City. Every October, about 70,000 trees burst into purple flowers!",
+        "growing": "Pretoria is called the Jacaranda City. Every October, about 70,000 jacaranda trees burst into purple flowers. The streets look like they are carpeted in lavender!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Students in Pretoria say that if a jacaranda flower falls on your head during exams, you are sure to pass your tests!",
+      "levels": {
+        "starter": "A flower falls on your head. Pretoria students say you will pass!",
+        "early": "Students in Pretoria have a fun saying. A jacaranda flower on your head means you will pass!",
+        "growing": "Students in Pretoria have a saying about jacaranda flowers. If one falls on your head during exams, you are sure to pass your tests!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Pretoria and the city area around it, which is called Tshwane, are home to about 3 million people from many different cultures.",
+      "levels": {
+        "starter": "Lots of people live in Pretoria! They come from many cultures.",
+        "early": "About 3 million people live in and around Pretoria. They come from many different cultures!",
+        "growing": "About 3 million people live in Pretoria and the area around it, called Tshwane. They come from many different cultures!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Pretoria lies in a warm, sheltered valley about 4,500 feet above sea level, with the Magaliesberg hills to the north. Those hills are some of the oldest mountains on Earth.",
+      "levels": {
+        "starter": "Pretoria is in a warm valley. The hills nearby are very old!",
+        "early": "Pretoria lies in a warm valley. The Magaliesberg hills are to the north. They are some of the oldest mountains on Earth!",
+        "growing": "Pretoria lies in a warm, sheltered valley about 4,500 feet above sea level. The Magaliesberg hills rise to the north. They are some of the oldest mountains on Earth!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Pretoria is only about 35 miles north of Johannesburg, South Africa's biggest city. A fast train called the Gautrain connects the two in about 40 minutes.",
+      "levels": {
+        "starter": "Pretoria is near Johannesburg. A fast train goes there!",
+        "early": "Pretoria is about 35 miles from Johannesburg. A fast train links the two in about 40 minutes!",
+        "growing": "Pretoria is only about 35 miles north of Johannesburg, South Africa's biggest city. A fast train called the Gautrain connects the two in about 40 minutes!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Summers in Pretoria are hot with big afternoon thunderstorms, while winters are sunny, dry, and cool, with chilly nights but almost never any snow.",
+      "levels": {
+        "starter": "Summers in Pretoria are hot! It almost never snows.",
+        "early": "Pretoria has hot summers with big thunderstorms. Winters are sunny, dry, and cool. It almost never snows!",
+        "growing": "Summers in Pretoria are hot, with big afternoon thunderstorms. Winters are sunny, dry, and cool. The nights get chilly, but there is almost never any snow!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Pretoria speak many languages, including Afrikaans, English, Sepedi, Setswana, and Zulu. South Africa has more official languages than almost any other country.",
+      "levels": {
+        "starter": "People in Pretoria speak lots of languages! Zulu is one.",
+        "early": "In Pretoria, people speak English, Zulu, and more! South Africa has more official languages than almost any country.",
+        "growing": "People in Pretoria speak many languages, including Afrikaans, English, Sepedi, Setswana, and Zulu. South Africa has more official languages than almost any other country!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "In Setswana and Sepedi, two languages you hear all over Pretoria, you greet someone by saying dumela.",
+      "levels": {
+        "starter": "Many in Pretoria say dumela for hello!",
+        "early": "Setswana and Sepedi are two languages heard all over Pretoria. In both, you say dumela to greet someone!",
+        "growing": "You hear Setswana and Sepedi all over Pretoria. In both of these languages, you greet someone by saying dumela!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Pretoria was founded more than 160 years ago and named after Andries Pretorius, a leader of Dutch-speaking settlers whose son started the town.",
+      "levels": {
+        "starter": "Pretoria is named for a man! His son started the town.",
+        "early": "Pretoria was founded more than 160 years ago. It is named after Andries Pretorius! His son started the town.",
+        "growing": "Pretoria was founded more than 160 years ago. It was named after Andries Pretorius, a leader of Dutch-speaking settlers. His son started the town!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The Voortrekker Monument is a huge stone building on a hill outside Pretoria. At noon on one special day each December, a sunbeam shines through a hole in the roof onto a stone inside.",
+      "levels": {
+        "starter": "A big stone building is near Pretoria. Each year, a sunbeam hits a stone!",
+        "early": "The Voortrekker Monument is a huge stone building near Pretoria. On one day each December, a sunbeam hits a stone!",
+        "growing": "The Voortrekker Monument is a huge stone building near Pretoria. On one special day each December, a sunbeam shines through the roof. At noon, it lands on a stone inside!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Pretoria are Christians, and the city has hundreds of churches. There are also mosques, Hindu temples, and synagogues in its neighborhoods.",
+      "levels": {
+        "starter": "Pretoria has lots of churches! It has mosques and temples too.",
+        "early": "Most people in Pretoria are Christians. The city has hundreds of churches! It also has mosques, temples, and synagogues.",
+        "growing": "Most people in Pretoria are Christians, and the city has hundreds of churches. Its neighborhoods also have mosques, Hindu temples, and synagogues."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Families in Pretoria love a braai, which is a barbecue. They grill boerewors, a long spiral sausage, and eat it with pap, a soft corn porridge, and tomato sauce.",
+      "levels": {
+        "starter": "Families in Pretoria love a braai. It is a barbecue!",
+        "early": "Families in Pretoria love a braai, which is a barbecue! They grill a long spiral sausage called boerewors.",
+        "growing": "Families in Pretoria love a braai, which is a barbecue. They grill boerewors, a long spiral sausage. They eat it with pap, a soft corn porridge, and tomato sauce."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite sweet in Pretoria is the koeksister, a twisted braid of fried dough soaked in cold sugar syrup until it is sticky and crunchy.",
+      "levels": {
+        "starter": "Koeksisters are sweet fried dough. They are so sticky!",
+        "early": "A favorite sweet in Pretoria is the koeksister. It is fried dough soaked in cold sugar syrup!",
+        "growing": "A favorite sweet in Pretoria is the koeksister, a twisted braid of fried dough. It is soaked in cold sugar syrup until it is sticky and crunchy!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Biltong is a popular snack here. It is dried, spiced meat, a bit like beef jerky, that people nibble while watching rugby on the weekend.",
+      "levels": {
+        "starter": "Biltong is dried meat. People eat it while they watch rugby!",
+        "early": "Biltong is a popular snack in Pretoria. It is dried, spiced meat, a bit like jerky! People nibble it during rugby games.",
+        "growing": "Biltong is a popular snack in Pretoria. It is dried, spiced meat, a bit like beef jerky. People nibble it while watching rugby on the weekend!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Pretoria's National Zoological Gardens is one of the largest zoos in the world. A cable car carries visitors over the animals to the top of a hill.",
+      "levels": {
+        "starter": "Pretoria has a very big zoo! A cable car goes over the animals.",
+        "early": "Pretoria has one of the biggest zoos in the world! A cable car carries people over the animals.",
+        "growing": "Pretoria's National Zoological Gardens is one of the largest zoos in the world. A cable car carries visitors over the animals to the top of a hill!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Inside the city of Pretoria is a nature reserve where rhinos, zebras, and cheetahs roam free. You can drive through it on a Saturday morning and be home for lunch.",
+      "levels": {
+        "starter": "Rhinos and zebras roam free in Pretoria! You can drive by them.",
+        "early": "Inside Pretoria is a nature reserve with rhinos and zebras! You can drive through it and be home for lunch.",
+        "growing": "Pretoria has a nature reserve right inside the city. Rhinos, zebras, and cheetahs roam free there! You can drive through on a Saturday morning and be home for lunch."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Big gray birds called hadedas live all over Pretoria. They are famous for their loud, honking call that sounds like ha-ha-ha-de-da, often early in the morning.",
+      "levels": {
+        "starter": "Big gray birds live in Pretoria. They honk so loud!",
+        "early": "Big gray birds called hadedas live all over Pretoria. Their loud call sounds like ha-ha-ha-de-da!",
+        "growing": "Big gray birds called hadedas live all over Pretoria. They are famous for their loud, honking call that sounds like ha-ha-ha-de-da. You often hear it early in the morning!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A museum in Pretoria keeps a famous fossil skull nicknamed Mrs. Ples. It belonged to a relative of humans who lived about 2 million years ago, found in caves not far from the city.",
+      "levels": {
+        "starter": "A Pretoria museum has an old skull! Its name is Mrs. Ples.",
+        "early": "A museum in Pretoria keeps a famous fossil skull. It is nicknamed Mrs. Ples! It is about 2 million years old.",
+        "growing": "A museum in Pretoria keeps a famous fossil skull nicknamed Mrs. Ples. It came from a human relative who lived about 2 million years ago. It was found in nearby caves!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Rugby is huge in Pretoria. The home team is the Blue Bulls, and on game days fans paint their faces blue and pack the Loftus Versfeld stadium.",
+      "levels": {
+        "starter": "Rugby is huge in Pretoria! Fans paint their faces blue.",
+        "early": "Rugby is huge in Pretoria. The home team is the Blue Bulls! On game days, fans paint their faces blue.",
+        "growing": "Rugby is huge in Pretoria, and the home team is the Blue Bulls. On game days, fans paint their faces blue and pack the Loftus Versfeld stadium!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Ndebele people of the Pretoria region paint their houses with bold shapes in bright colors. The patterns are so famous that they are copied on clothes and art around the world.",
+      "levels": {
+        "starter": "Ndebele houses have bright shapes! People all over copy them.",
+        "early": "The Ndebele people paint their houses with bold shapes! The patterns are copied around the world.",
+        "growing": "The Ndebele people of the Pretoria region paint their houses with bold, bright shapes. These famous patterns are copied on clothes and art around the world!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Heritage Day in September, people in Pretoria wear traditional clothes from their own culture, and many families light up the grill for what they call National Braai Day.",
+      "levels": {
+        "starter": "On Heritage Day, people wear special clothes! Many families grill too.",
+        "early": "On Heritage Day, people in Pretoria wear traditional clothes. Many families also light up the grill!",
+        "growing": "On Heritage Day in September, people in Pretoria wear traditional clothes from their own culture. Many families also light up the grill and call it National Braai Day!"
+      }
+    }
   ]
 }

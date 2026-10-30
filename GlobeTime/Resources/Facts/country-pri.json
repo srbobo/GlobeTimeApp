@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-north-america",
   "facts": [
-    { "topic": "geography", "text": "Puerto Rico is an island in the Caribbean Sea, about 1,000 miles southeast of Florida. It is about 100 miles long and 35 miles wide." },
-    { "topic": "government", "text": "Puerto Rico is part of the United States, and its people are American citizens, even though the island is not a state." },
-    { "topic": "geography", "text": "El Yunque is the only tropical rainforest in the United States national forest system, with waterfalls, giant ferns, and misty mountain peaks." },
-    { "topic": "landmarks", "text": "El Morro is a huge stone fort at the edge of San Juan, built by the Spanish about 500 years ago to guard the harbor. Its walls are up to 18 feet thick." },
-    { "topic": "landmarks", "text": "Old San Juan has narrow streets paved with blue-gray cobblestones and houses painted pink, yellow, and turquoise." },
-    { "topic": "culture", "text": "Puerto Ricans often call their island Borinquen, the name the Taino people gave it long before the Spanish arrived." },
-    { "topic": "culture", "text": "Vejigante masks, with horns and bright colors, are worn at festivals in towns like Ponce and Loiza." },
-    { "topic": "food", "text": "Mofongo is a favorite Puerto Rican dish made by mashing fried green plantains with garlic into a tasty mound." },
-    { "topic": "food", "text": "Arroz con gandules, rice cooked with pigeon peas and pork, is Puerto Rico's national dish and a must at every holiday party." },
-    { "topic": "religion", "text": "Most Puerto Ricans are Christian, and many are Catholic. Towns celebrate their patron saints with festivals of music and food." },
-    { "topic": "language", "text": "Spanish and English are both official languages in Puerto Rico, and most people speak Spanish at home." },
-    { "topic": "language", "text": "Some English words come from the Taino language of Puerto Rico and nearby islands, like hammock, hurricane, barbecue, and canoe." },
-    { "topic": "population", "text": "About 3.2 million people live in Puerto Rico. Even more Puerto Ricans live on the United States mainland, especially in New York and Florida." },
-    { "topic": "animals", "text": "The coqui is a tiny tree frog that sings ko-KEE all night long. It is the beloved symbol of Puerto Rico." },
-    { "topic": "science", "text": "Mosquito Bay on the island of Vieques glows at night. Tiny creatures in the water light up blue whenever the water is stirred, making it one of the brightest glowing bays on Earth." },
-    { "topic": "animals", "text": "Leatherback sea turtles, the largest turtles in the world, come to Puerto Rico's beaches to lay their eggs." },
-    { "topic": "history", "text": "Christopher Columbus reached Puerto Rico in 1493, on his second voyage across the Atlantic." },
-    { "topic": "history", "text": "Puerto Rico means rich port in Spanish. Long ago the island and its capital swapped names: the city was first called Puerto Rico and the island was San Juan!" },
-    { "topic": "sports", "text": "Baseball is hugely popular in Puerto Rico, and Roberto Clemente, one of baseball's greatest players, came from the town of Carolina." },
-    { "topic": "music", "text": "Salsa, bomba, and plena music fill Puerto Rico's streets. Reggaeton, the dance music loved around the world, grew up in Puerto Rico." },
-    { "topic": "music", "text": "The cuatro, a small guitar with ten strings, is Puerto Rico's national instrument." },
-    { "topic": "holidays", "text": "On Three Kings Day, January 6, children leave grass in shoeboxes under their beds for the kings' camels and wake up to find presents." },
-    { "topic": "holidays", "text": "Puerto Rico's Christmas season is one of the longest anywhere, stretching from Thanksgiving to mid-January, with surprise late-night caroling visits called parrandas." },
-    { "topic": "fun", "text": "Puerto Rico is also called La Isla del Encanto, which means the Island of Enchantment." },
-    { "topic": "geography", "text": "Puerto Rico includes smaller islands too, like Vieques and Culebra, which have some of the most beautiful white sand beaches in the Caribbean." }
+    {
+      "topic": "geography",
+      "text": "Puerto Rico is an island in the Caribbean Sea, about 1,000 miles southeast of Florida. It is about 100 miles long and 35 miles wide.",
+      "levels": {
+        "starter": "Puerto Rico is an island! It is in the Caribbean Sea.",
+        "early": "Puerto Rico is an island in the Caribbean Sea. It is about 100 miles long!",
+        "growing": "Puerto Rico is an island in the Caribbean Sea, about 1,000 miles southeast of Florida. The island is about 100 miles long and 35 miles wide."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Puerto Rico is part of the United States, and its people are American citizens, even though the island is not a state.",
+      "levels": {
+        "starter": "Puerto Rico belongs to the United States! It is not a state.",
+        "early": "Puerto Rico is part of the United States. Its people are American citizens! But it is not a state.",
+        "growing": "Puerto Rico is part of the United States, and its people are American citizens. But the island is not a state!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "El Yunque is the only tropical rainforest in the United States national forest system, with waterfalls, giant ferns, and misty mountain peaks.",
+      "levels": {
+        "starter": "El Yunque is a rainforest! It has giant ferns.",
+        "early": "El Yunque is a tropical rainforest in Puerto Rico. It has waterfalls and giant ferns!",
+        "growing": "El Yunque is the only tropical rainforest in the United States national forest system. It has waterfalls, giant ferns, and misty mountain peaks!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "El Morro is a huge stone fort at the edge of San Juan, built by the Spanish about 500 years ago to guard the harbor. Its walls are up to 18 feet thick.",
+      "levels": {
+        "starter": "El Morro is a huge stone fort! Its walls are very thick.",
+        "early": "El Morro is a huge stone fort in San Juan. Its walls are up to 18 feet thick!",
+        "growing": "El Morro is a huge stone fort in San Juan. The Spanish built it about 500 years ago to guard the harbor. Its walls are up to 18 feet thick!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Old San Juan has narrow streets paved with blue-gray cobblestones and houses painted pink, yellow, and turquoise.",
+      "levels": {
+        "starter": "Old San Juan has blue stone streets! Houses are pink and yellow.",
+        "early": "Old San Juan has narrow streets of blue-gray stones. The houses are pink, yellow, and blue-green!",
+        "growing": "Old San Juan has narrow streets paved with blue-gray cobblestones. The houses are painted pink, yellow, and turquoise!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Puerto Ricans often call their island Borinquen, the name the Taino people gave it long before the Spanish arrived.",
+      "levels": {
+        "starter": "Puerto Ricans call their island Borinquen! It is a very old name.",
+        "early": "Puerto Ricans often call their island Borinquen. The Taino people gave it that name!",
+        "growing": "Puerto Ricans often call their island Borinquen. The Taino people gave it that name long before the Spanish arrived."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Vejigante masks, with horns and bright colors, are worn at festivals in towns like Ponce and Loiza.",
+      "levels": {
+        "starter": "Vejigante masks have horns! They are very bright.",
+        "early": "Vejigante masks have horns and bright colors. People wear them at festivals!",
+        "growing": "Vejigante masks have horns and bright colors. People wear them at festivals in towns like Ponce and Loiza."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Mofongo is a favorite Puerto Rican dish made by mashing fried green plantains with garlic into a tasty mound.",
+      "levels": {
+        "starter": "Mofongo is mashed green plantains! It has garlic too.",
+        "early": "Mofongo is a favorite Puerto Rican dish. It is fried green plantains mashed with garlic!",
+        "growing": "Mofongo is a favorite Puerto Rican dish. Cooks mash fried green plantains with garlic into a tasty mound!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Arroz con gandules, rice cooked with pigeon peas and pork, is Puerto Rico's national dish and a must at every holiday party.",
+      "levels": {
+        "starter": "Rice and peas is the national dish! It is at every holiday party.",
+        "early": "Arroz con gandules is rice with pigeon peas and pork. It is a must at every holiday party!",
+        "growing": "Arroz con gandules is rice cooked with pigeon peas and pork. It is Puerto Rico's national dish and a must at every holiday party!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most Puerto Ricans are Christian, and many are Catholic. Towns celebrate their patron saints with festivals of music and food.",
+      "levels": {
+        "starter": "Most Puerto Ricans are Christian. Towns hold parties for their saints!",
+        "early": "Most Puerto Ricans are Christian, and many are Catholic. Towns hold festivals with music and food!",
+        "growing": "Most Puerto Ricans are Christian, and many are Catholic. Each town celebrates its patron saint with a festival of music and food."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Spanish and English are both official languages in Puerto Rico, and most people speak Spanish at home.",
+      "levels": {
+        "starter": "People here speak Spanish and English! Most speak Spanish at home.",
+        "early": "Spanish and English are both official languages here. Most people speak Spanish at home!",
+        "growing": "Puerto Rico has two official languages, Spanish and English. At home, most people speak Spanish."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Some English words come from the Taino language of Puerto Rico and nearby islands, like hammock, hurricane, barbecue, and canoe.",
+      "levels": {
+        "starter": "Hammock is a Taino word! So is canoe.",
+        "early": "Some English words come from the Taino language. Hammock and canoe are two of them!",
+        "growing": "Some English words come from the Taino language of Puerto Rico and nearby islands. Hammock, hurricane, barbecue, and canoe are a few of them!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 3.2 million people live in Puerto Rico. Even more Puerto Ricans live on the United States mainland, especially in New York and Florida.",
+      "levels": {
+        "starter": "Lots of people live in Puerto Rico. Even more live on the mainland!",
+        "early": "About 3.2 million people live in Puerto Rico. Even more Puerto Ricans live on the United States mainland!",
+        "growing": "About 3.2 million people live in Puerto Rico. Even more Puerto Ricans live on the United States mainland. Many live in New York and Florida."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The coqui is a tiny tree frog that sings ko-KEE all night long. It is the beloved symbol of Puerto Rico.",
+      "levels": {
+        "starter": "The coqui is a tiny frog! It sings all night long.",
+        "early": "The coqui is a tiny tree frog. It sings ko-KEE all night long!",
+        "growing": "The coqui is a tiny tree frog that sings ko-KEE all night long. This little frog is the beloved symbol of Puerto Rico!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Mosquito Bay on the island of Vieques glows at night. Tiny creatures in the water light up blue whenever the water is stirred, making it one of the brightest glowing bays on Earth.",
+      "levels": {
+        "starter": "Mosquito Bay glows blue at night! Tiny things in the water light up.",
+        "early": "Mosquito Bay on Vieques glows at night. Tiny creatures light up blue when the water moves!",
+        "growing": "Mosquito Bay on the island of Vieques glows at night. Tiny creatures light up blue whenever the water is stirred. It is one of the brightest glowing bays on Earth!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Leatherback sea turtles, the largest turtles in the world, come to Puerto Rico's beaches to lay their eggs.",
+      "levels": {
+        "starter": "Giant sea turtles lay eggs here! They are the biggest turtles.",
+        "early": "Leatherback sea turtles are the largest turtles in the world. They lay eggs on Puerto Rico's beaches!",
+        "growing": "Leatherback sea turtles are the largest turtles in the world. They come to Puerto Rico's beaches to lay their eggs."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Christopher Columbus reached Puerto Rico in 1493, on his second voyage across the Atlantic.",
+      "levels": {
+        "starter": "Columbus came to Puerto Rico long ago! It was his second trip.",
+        "early": "Christopher Columbus reached Puerto Rico in 1493. It was his second trip across the Atlantic!",
+        "growing": "Christopher Columbus reached Puerto Rico in 1493. He was on his second voyage across the Atlantic Ocean."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Puerto Rico means rich port in Spanish. Long ago the island and its capital swapped names: the city was first called Puerto Rico and the island was San Juan!",
+      "levels": {
+        "starter": "Puerto Rico means rich port! The island and city swapped names.",
+        "early": "Puerto Rico means rich port in Spanish. Long ago, the island and its capital swapped names!",
+        "growing": "Puerto Rico means rich port in Spanish. Long ago, the island and its capital swapped names. The city was first called Puerto Rico, and the island was San Juan!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Baseball is hugely popular in Puerto Rico, and Roberto Clemente, one of baseball's greatest players, came from the town of Carolina.",
+      "levels": {
+        "starter": "Puerto Rico loves baseball! Roberto Clemente came from here.",
+        "early": "Baseball is hugely popular in Puerto Rico. Roberto Clemente, a great player, came from here!",
+        "growing": "Baseball is hugely popular in Puerto Rico. Roberto Clemente, one of the greatest baseball players ever, came from the town of Carolina."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Salsa, bomba, and plena music fill Puerto Rico's streets. Reggaeton, the dance music loved around the world, grew up in Puerto Rico.",
+      "levels": {
+        "starter": "Music fills the streets of Puerto Rico! Reggaeton began here.",
+        "early": "Salsa, bomba, and plena music fill the streets. Reggaeton, loved around the world, grew up here!",
+        "growing": "Salsa, bomba, and plena music fill Puerto Rico's streets. Reggaeton, the dance music loved around the world, also grew up in Puerto Rico!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The cuatro, a small guitar with ten strings, is Puerto Rico's national instrument.",
+      "levels": {
+        "starter": "The cuatro is a small guitar! It has ten strings.",
+        "early": "The cuatro is a small guitar with ten strings. It is Puerto Rico's national instrument!",
+        "growing": "Puerto Rico's national instrument is the cuatro. It is a small guitar with ten strings!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Three Kings Day, January 6, children leave grass in shoeboxes under their beds for the kings' camels and wake up to find presents.",
+      "levels": {
+        "starter": "Kids leave grass for the camels! They wake up to presents.",
+        "early": "On Three Kings Day, kids leave grass under their beds. It is for the kings' camels!",
+        "growing": "On Three Kings Day, January 6, children leave grass in shoeboxes under their beds. It is for the kings' camels! In the morning, they wake up to presents."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Puerto Rico's Christmas season is one of the longest anywhere, stretching from Thanksgiving to mid-January, with surprise late-night caroling visits called parrandas.",
+      "levels": {
+        "starter": "Christmas here lasts a long time! Friends sing late at night.",
+        "early": "Puerto Rico's Christmas season is one of the longest anywhere. It goes from Thanksgiving to mid-January!",
+        "growing": "Puerto Rico's Christmas season is one of the longest anywhere, from Thanksgiving to mid-January. People make surprise late-night caroling visits called parrandas!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Puerto Rico is also called La Isla del Encanto, which means the Island of Enchantment.",
+      "levels": {
+        "starter": "Puerto Rico has a special name. It means the Island of Enchantment!",
+        "early": "Puerto Rico is also called La Isla del Encanto. That means the Island of Enchantment!",
+        "growing": "People also call Puerto Rico La Isla del Encanto. In English, that means the Island of Enchantment!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Puerto Rico includes smaller islands too, like Vieques and Culebra, which have some of the most beautiful white sand beaches in the Caribbean.",
+      "levels": {
+        "starter": "Puerto Rico has small islands too! They have white sand beaches.",
+        "early": "Puerto Rico also includes small islands like Vieques and Culebra. They have lovely white sand beaches!",
+        "growing": "Puerto Rico includes smaller islands too, like Vieques and Culebra. They have some of the most beautiful white sand beaches in the Caribbean!"
+      }
+    }
   ]
 }

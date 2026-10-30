@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-oceania",
   "facts": [
-    { "topic": "geography", "text": "New Caledonia is a group of islands in the South Pacific Ocean, about 750 miles east of Australia. The main island is long and skinny, like a baguette." },
-    { "topic": "geography", "text": "The Loyalty Islands of Lifou, Mare, and Ouvea are made of old coral lifted out of the sea. Ouvea has a white sand beach that goes on for about 15 miles." },
-    { "topic": "landmarks", "text": "The lagoon around New Caledonia is one of the largest in the world. A coral reef more than 900 miles long surrounds it like a necklace." },
-    { "topic": "landmarks", "text": "Near the town of Voh, a patch of mangrove trees grows in the shape of a perfect heart. It is famous from photos taken from airplanes." },
-    { "topic": "landmarks", "text": "The Isle of Pines is named for its tall, skinny pine trees that stand like columns along the beaches. Explorer James Cook gave the island its name." },
-    { "topic": "population", "text": "About 270,000 people live in New Caledonia. Nearly two out of three of them live in or around the capital city, Noumea." },
-    { "topic": "language", "text": "French is the official language of New Caledonia, and the Kanak people speak about 28 different languages of their own, such as Drehu and Paici." },
-    { "topic": "religion", "text": "Most people in New Caledonia are Christian. Churches built long ago by missionaries stand in villages across the islands." },
-    { "topic": "food", "text": "Bougna is a special Kanak feast dish. Yams, sweet potatoes, bananas, and chicken or fish are soaked in coconut milk, wrapped in banana leaves, and cooked over hot stones in the ground." },
-    { "topic": "food", "text": "Because New Caledonia is part of France, bakeries sell fresh baguettes and croissants every morning, right next to tropical fruit stands." },
-    { "topic": "animals", "text": "The kagu is a gray bird with a crest that lives only in New Caledonia. It can barely fly, and it makes a barking sound like a puppy!" },
-    { "topic": "animals", "text": "New Caledonian crows are some of the smartest birds in the world. They bend twigs into hooks to pull grubs out of holes in trees." },
-    { "topic": "animals", "text": "Sea turtles, dugongs, and striped sea snakes called tricot raye swim in the warm lagoon. The sea snakes are shy and usually leave swimmers alone." },
-    { "topic": "culture", "text": "The Kanak people are the first people of New Caledonia. They build round houses called grande cases with tall pointed roofs topped by a carved wooden spear." },
-    { "topic": "culture", "text": "When visitors arrive at a Kanak village, they offer a small gift, like cloth or food, in a tradition called la coutume. It is a way of showing respect." },
-    { "topic": "history", "text": "The British explorer James Cook sailed past these islands in 1774. The mountains reminded him of Scotland, so he named them New Caledonia, an old name for Scotland." },
-    { "topic": "history", "text": "New Caledonia became part of France in 1853, and it is still a French territory. That is why the people there are French citizens." },
-    { "topic": "government", "text": "The capital of New Caledonia is Noumea, a city of beaches and sailboats on the main island. The local money is the Pacific franc." },
-    { "topic": "science", "text": "The red soil of New Caledonia is full of a metal called nickel, used to make stainless steel. The islands have one of the biggest nickel supplies in the world." },
-    { "topic": "science", "text": "A small shrub called amborella grows only in New Caledonia. Scientists believe it is the closest living relative of the very first flowering plants." },
-    { "topic": "sports", "text": "Soccer is popular, and so is outrigger canoe racing on the lagoon. Many Kanak women also play cricket in colorful dresses, a tradition more than 100 years old." },
-    { "topic": "people", "text": "Christian Karembeu, a soccer player born on the island of Lifou, helped France win the World Cup in 1998." },
-    { "topic": "music", "text": "Kaneka is a modern music style created by Kanak musicians. It mixes traditional drums and chants with guitars and reggae rhythms." },
-    { "topic": "holidays", "text": "Every March, Kanak villages hold yam festivals to celebrate the first harvest. Yams are so important in Kanak culture that they are shared with great respect." },
-    { "topic": "fun", "text": "People in New Caledonia nickname their main island Le Caillou, which means the pebble in French, even though it is about 250 miles long." }
+    {
+      "topic": "geography",
+      "text": "New Caledonia is a group of islands in the South Pacific Ocean, about 750 miles east of Australia. The main island is long and skinny, like a baguette.",
+      "levels": {
+        "starter": "New Caledonia is a group of islands! The main one looks like a baguette.",
+        "early": "New Caledonia is a group of South Pacific islands. The main island is long and skinny, like a baguette!",
+        "growing": "New Caledonia is a group of islands in the South Pacific Ocean. It is about 750 miles east of Australia. The main island is long and skinny, like a baguette!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Loyalty Islands of Lifou, Mare, and Ouvea are made of old coral lifted out of the sea. Ouvea has a white sand beach that goes on for about 15 miles.",
+      "levels": {
+        "starter": "Ouvea has a very long white beach!",
+        "early": "The Loyalty Islands are made of old coral. Ouvea has a white beach about 15 miles long!",
+        "growing": "Lifou, Mare, and Ouvea are the Loyalty Islands. They are made of old coral lifted out of the sea. Ouvea has a white sand beach about 15 miles long!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The lagoon around New Caledonia is one of the largest in the world. A coral reef more than 900 miles long surrounds it like a necklace.",
+      "levels": {
+        "starter": "A big reef goes around the lagoon! It is like a necklace.",
+        "early": "New Caledonia's lagoon is one of the world's largest! A coral reef circles it like a necklace.",
+        "growing": "New Caledonia's lagoon is one of the largest in the world. It is surrounded by a coral reef more than 900 miles long, like a necklace!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Near the town of Voh, a patch of mangrove trees grows in the shape of a perfect heart. It is famous from photos taken from airplanes.",
+      "levels": {
+        "starter": "Some trees grow in a heart shape! You can see it from a plane.",
+        "early": "Near Voh, mangrove trees grow in a perfect heart shape! Photos from airplanes made it famous.",
+        "growing": "Near the town of Voh, mangrove trees grow in a perfect heart shape. Photos taken from airplanes made it famous!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Isle of Pines is named for its tall, skinny pine trees that stand like columns along the beaches. Explorer James Cook gave the island its name.",
+      "levels": {
+        "starter": "The Isle of Pines has tall pines! James Cook gave it its name.",
+        "early": "The Isle of Pines has tall, skinny pine trees. Explorer James Cook gave it its name!",
+        "growing": "The Isle of Pines is named for its tall, skinny pine trees. They stand like columns along the beaches. Explorer James Cook gave the island its name."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 270,000 people live in New Caledonia. Nearly two out of three of them live in or around the capital city, Noumea.",
+      "levels": {
+        "starter": "Most people here live near Noumea! It is the capital.",
+        "early": "About 270,000 people live in New Caledonia. Most live in or near Noumea, the capital!",
+        "growing": "About 270,000 people live in New Caledonia. Nearly two out of three live in or around Noumea, the capital city!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "French is the official language of New Caledonia, and the Kanak people speak about 28 different languages of their own, such as Drehu and Paici.",
+      "levels": {
+        "starter": "People here speak French. The Kanak people speak lots of languages!",
+        "early": "French is the official language here. The Kanak people speak about 28 languages of their own!",
+        "growing": "French is the official language of New Caledonia. The Kanak people also speak about 28 languages of their own, like Drehu and Paici."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in New Caledonia are Christian. Churches built long ago by missionaries stand in villages across the islands.",
+      "levels": {
+        "starter": "Most people here are Christian. Old churches dot the islands.",
+        "early": "Most people in New Caledonia are Christian. Old churches stand in villages across the islands.",
+        "growing": "Most people in New Caledonia are Christian. Missionaries built churches long ago, and they still stand in villages across the islands."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Bougna is a special Kanak feast dish. Yams, sweet potatoes, bananas, and chicken or fish are soaked in coconut milk, wrapped in banana leaves, and cooked over hot stones in the ground.",
+      "levels": {
+        "starter": "Bougna is a Kanak feast dish! It cooks under the ground.",
+        "early": "Bougna is a special Kanak feast dish. Food wrapped in banana leaves cooks on hot stones!",
+        "growing": "Bougna is a special Kanak feast dish. Yams, bananas, and chicken or fish soak in coconut milk. Wrapped in banana leaves, they cook over hot stones in the ground."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Because New Caledonia is part of France, bakeries sell fresh baguettes and croissants every morning, right next to tropical fruit stands.",
+      "levels": {
+        "starter": "New Caledonia is part of France. Bakers sell fresh bread each morning!",
+        "early": "New Caledonia is part of France. Bakeries sell fresh baguettes every morning!",
+        "growing": "New Caledonia is part of France, so bakeries sell fresh baguettes and croissants every morning. They are right next to tropical fruit stands!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The kagu is a gray bird with a crest that lives only in New Caledonia. It can barely fly, and it makes a barking sound like a puppy!",
+      "levels": {
+        "starter": "The kagu is a gray bird. It barks like a puppy!",
+        "early": "The kagu lives only in New Caledonia. It can barely fly, and it barks like a puppy!",
+        "growing": "The kagu is a gray, crested bird found only in New Caledonia. It can barely fly. It makes a barking sound, just like a puppy!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "New Caledonian crows are some of the smartest birds in the world. They bend twigs into hooks to pull grubs out of holes in trees.",
+      "levels": {
+        "starter": "Crows here are very smart! They make hooks from twigs.",
+        "early": "New Caledonian crows are some of the smartest birds! They bend twigs into hooks to catch grubs.",
+        "growing": "New Caledonian crows are among the smartest birds in the world. They make hooks by bending twigs, then pull grubs out of holes in trees!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Sea turtles, dugongs, and striped sea snakes called tricot raye swim in the warm lagoon. The sea snakes are shy and usually leave swimmers alone.",
+      "levels": {
+        "starter": "Sea turtles swim in the warm lagoon! Shy sea snakes do too.",
+        "early": "Sea turtles and dugongs swim in the warm lagoon. Striped sea snakes swim there too, but they are shy.",
+        "growing": "Sea turtles and dugongs swim in the warm lagoon. So do striped sea snakes called tricot raye. The snakes are shy and usually leave swimmers alone."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Kanak people are the first people of New Caledonia. They build round houses called grande cases with tall pointed roofs topped by a carved wooden spear.",
+      "levels": {
+        "starter": "The Kanak people were here first! They build round houses.",
+        "early": "The Kanak people are the first people of New Caledonia. They build round houses with tall pointed roofs!",
+        "growing": "The Kanak people are the first people of New Caledonia. Their round houses, called grande cases, have tall pointed roofs. A carved wooden spear sits on top!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "When visitors arrive at a Kanak village, they offer a small gift, like cloth or food, in a tradition called la coutume. It is a way of showing respect.",
+      "levels": {
+        "starter": "Visitors bring Kanak villages a gift. It shows respect.",
+        "early": "Visitors to a Kanak village offer a small gift. It is called la coutume, and it shows respect!",
+        "growing": "Visitors to a Kanak village offer a small gift, like cloth or food. This tradition, la coutume, is a way of showing respect."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The British explorer James Cook sailed past these islands in 1774. The mountains reminded him of Scotland, so he named them New Caledonia, an old name for Scotland.",
+      "levels": {
+        "starter": "James Cook named these islands. The mountains looked like Scotland to him.",
+        "early": "James Cook sailed past these islands in 1774. The mountains reminded him of Scotland!",
+        "growing": "The British explorer James Cook sailed past these islands in 1774. The mountains reminded him of Scotland. So he named them New Caledonia, an old name for Scotland!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "New Caledonia became part of France in 1853, and it is still a French territory. That is why the people there are French citizens.",
+      "levels": {
+        "starter": "This land is part of France! The people here are French.",
+        "early": "New Caledonia became part of France in 1853. It is still a French territory!",
+        "growing": "New Caledonia became part of France in 1853. It is still a French territory, so the people there are French citizens."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The capital of New Caledonia is Noumea, a city of beaches and sailboats on the main island. The local money is the Pacific franc.",
+      "levels": {
+        "starter": "Noumea is the capital! It has beaches and sailboats.",
+        "early": "Noumea is the capital of New Caledonia. It is a city of beaches and sailboats!",
+        "growing": "Noumea, the capital, is a city of beaches and sailboats on the main island. The local money is the Pacific franc."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The red soil of New Caledonia is full of a metal called nickel, used to make stainless steel. The islands have one of the biggest nickel supplies in the world.",
+      "levels": {
+        "starter": "The red soil has lots of nickel! Nickel is a metal.",
+        "early": "The red soil of New Caledonia is full of nickel. This metal is used to make stainless steel!",
+        "growing": "The red soil of New Caledonia is full of a metal called nickel. Nickel is used to make stainless steel. The islands have one of the world's biggest nickel supplies!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "A small shrub called amborella grows only in New Caledonia. Scientists believe it is the closest living relative of the very first flowering plants.",
+      "levels": {
+        "starter": "Amborella is a small bush. It grows only in New Caledonia!",
+        "early": "A small shrub called amborella grows only in New Caledonia. It may be the closest cousin of the first flowers!",
+        "growing": "Amborella is a small shrub that grows only in New Caledonia. Scientists believe it is the closest living relative of the very first flowering plants!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is popular, and so is outrigger canoe racing on the lagoon. Many Kanak women also play cricket in colorful dresses, a tradition more than 100 years old.",
+      "levels": {
+        "starter": "Many Kanak women play cricket! They wear bright dresses.",
+        "early": "Soccer and canoe racing are popular here. Many Kanak women play cricket in colorful dresses!",
+        "growing": "Soccer is popular, and so is outrigger canoe racing on the lagoon. Many Kanak women also play cricket in colorful dresses. This tradition is more than 100 years old!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Christian Karembeu, a soccer player born on the island of Lifou, helped France win the World Cup in 1998.",
+      "levels": {
+        "starter": "Christian Karembeu was born on Lifou. He helped France win the World Cup!",
+        "early": "Christian Karembeu is a soccer player from Lifou. He helped France win the World Cup in 1998!",
+        "growing": "Christian Karembeu was born on the island of Lifou. This soccer player helped France win the World Cup in 1998!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Kaneka is a modern music style created by Kanak musicians. It mixes traditional drums and chants with guitars and reggae rhythms.",
+      "levels": {
+        "starter": "Kaneka is Kanak music! It mixes drums and guitars.",
+        "early": "Kaneka is a modern music style made by Kanak musicians. It mixes drums and chants with guitars!",
+        "growing": "Kaneka is a modern kind of music created by Kanak musicians. It mixes traditional drums and chants with guitars and reggae rhythms!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every March, Kanak villages hold yam festivals to celebrate the first harvest. Yams are so important in Kanak culture that they are shared with great respect.",
+      "levels": {
+        "starter": "Every March, there is a yam festival! Yams are very special to the Kanak.",
+        "early": "Every March, Kanak villages hold yam festivals. Yams are very important in Kanak culture!",
+        "growing": "Kanak villages hold yam festivals every March to celebrate the first harvest. Yams matter so much in Kanak culture that people share them with great respect."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "People in New Caledonia nickname their main island Le Caillou, which means the pebble in French, even though it is about 250 miles long.",
+      "levels": {
+        "starter": "The main island is called the pebble! But it is very long.",
+        "early": "People call the main island Le Caillou. It means the pebble in French! But it is about 250 miles long.",
+        "growing": "People nickname the main island Le Caillou, which means the pebble in French. But the island is about 250 miles long!"
+      }
+    }
   ]
 }

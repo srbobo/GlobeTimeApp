@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "Nebraska is in the middle of the United States, and the Platte River flows across the whole state from west to east." },
-    { "topic": "geography", "text": "The Sandhills of Nebraska are grassy sand dunes that cover about a quarter of the state, the biggest area of sand dunes in North America." },
-    { "topic": "geography", "text": "Nebraska has more miles of river than any other state, and much of its water comes from a giant underground lake of sandy rock called the Ogallala Aquifer." },
-    { "topic": "landmarks", "text": "Chimney Rock in Nebraska is a tall, pointy rock that pioneers in covered wagons looked for as a landmark on their long journey west." },
-    { "topic": "landmarks", "text": "Carhenge in Alliance, Nebraska, is a copy of England's famous Stonehenge, but it is made out of old gray cars standing on end!" },
-    { "topic": "landmarks", "text": "The state capitol in Lincoln, Nebraska, is a tower about 400 feet tall, topped with a statue of a farmer planting seeds." },
-    { "topic": "animals", "text": "Every spring, hundreds of thousands of sandhill cranes gather along the Platte River in Nebraska, one of the greatest bird gatherings on Earth." },
-    { "topic": "animals", "text": "Omaha's Henry Doorly Zoo in Nebraska has one of the biggest indoor rainforests and one of the largest indoor deserts in the world." },
-    { "topic": "population", "text": "About two million people live in Nebraska, and most of them live in the eastern part of the state near Omaha and Lincoln." },
-    { "topic": "culture", "text": "Nebraska is called the Cornhusker State, and its university football games bring so many fans that the stadium becomes the third biggest city in the state." },
-    { "topic": "culture", "text": "Many Nebraska towns have Czech, German, and Swedish roots, and the little town of Wilber calls itself the Czech Capital of the USA and throws a big festival every summer." },
-    { "topic": "food", "text": "A Runza is a Nebraska favorite, a warm bread pocket stuffed with beef, cabbage, and onions that you can hold in your hand." },
-    { "topic": "food", "text": "Nebraska grows huge amounts of corn, and it is also one of the top beef states, so steak dinners are a proud tradition there." },
-    { "topic": "food", "text": "Kool-Aid, the sweet fruity drink, was invented in Hastings, Nebraska, and the town throws a Kool-Aid festival every summer." },
-    { "topic": "religion", "text": "Many people in Nebraska are Christian, and small towns often have a church at the center with a steeple you can see across the fields." },
-    { "topic": "language", "text": "English is the main language in Nebraska, and Spanish is spoken in many communities, along with Native American languages like Omaha and Ponca." },
-    { "topic": "history", "text": "Long ago, thousands of pioneers crossed Nebraska in covered wagons on the Oregon Trail, and you can still see their wagon ruts in the ground." },
-    { "topic": "history", "text": "Many of Nebraska's early settlers built their homes out of blocks of prairie sod because there were almost no trees for lumber." },
-    { "topic": "science", "text": "Nebraska has some of the best mammoth fossils in the world, and a huge mammoth skeleton called Archie stands in the state museum in Lincoln." },
-    { "topic": "government", "text": "Nebraska is the only state with a legislature that has just one house instead of two, and its members do not run as members of political parties." },
-    { "topic": "sports", "text": "Every June, the College World Series baseball championship is played in Omaha, Nebraska, and fans come from all over the country." },
-    { "topic": "people", "text": "Buffalo Bill Cody, who put on famous Wild West shows, lived on a ranch in North Platte, Nebraska, which you can still visit." },
-    { "topic": "music", "text": "Nebraska has its own state song called Beautiful Nebraska, and polka music is still played at dances in towns with Czech and German roots." },
-    { "topic": "holidays", "text": "Arbor Day, a holiday for planting trees, was started in Nebraska City by a man who loved trees, and now people all over the world plant trees on Arbor Day each spring." },
-    { "topic": "fun", "text": "Did you know Nebraska used to be nicknamed the Tree Planters State before it became the Cornhusker State?" }
+    {
+      "topic": "geography",
+      "text": "Nebraska is in the middle of the United States, and the Platte River flows across the whole state from west to east.",
+      "levels": {
+        "starter": "Nebraska is in the middle of America. A river runs all the way across!",
+        "early": "Nebraska is in the middle of the United States. The Platte River flows all the way across it!",
+        "growing": "Nebraska is in the middle of the United States. The Platte River flows across the whole state, from west to east."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Sandhills of Nebraska are grassy sand dunes that cover about a quarter of the state, the biggest area of sand dunes in North America.",
+      "levels": {
+        "starter": "Nebraska has big hills made of sand. Grass grows on them!",
+        "early": "The Sandhills of Nebraska are sand dunes covered in grass. They cover about a quarter of the state!",
+        "growing": "The Sandhills are grassy sand dunes that cover about a quarter of Nebraska. They are the biggest area of sand dunes in North America!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Nebraska has more miles of river than any other state, and much of its water comes from a giant underground lake of sandy rock called the Ogallala Aquifer.",
+      "levels": {
+        "starter": "Nebraska has so many miles of rivers! Lots of water is underground too.",
+        "early": "Nebraska has more miles of river than any other state! Much of its water comes from under the ground.",
+        "growing": "Nebraska has more miles of river than any other state. Much of its water comes from the Ogallala Aquifer. It is a giant underground lake of sandy rock."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Chimney Rock in Nebraska is a tall, pointy rock that pioneers in covered wagons looked for as a landmark on their long journey west.",
+      "levels": {
+        "starter": "Chimney Rock is tall and pointy. People in wagons looked for it!",
+        "early": "Chimney Rock in Nebraska is a tall, pointy rock. Pioneers in wagons looked for it on their way west!",
+        "growing": "Chimney Rock in Nebraska is a tall, pointy rock. Pioneers in covered wagons looked for it as a landmark on their long journey west."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Carhenge in Alliance, Nebraska, is a copy of England's famous Stonehenge, but it is made out of old gray cars standing on end!",
+      "levels": {
+        "starter": "Carhenge is made of old cars. They stand on their ends!",
+        "early": "Carhenge in Nebraska is a copy of Stonehenge in England. It is made of old cars standing on end!",
+        "growing": "Carhenge in Alliance, Nebraska, is a copy of England's famous Stonehenge. But it is made out of old gray cars standing on end!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The state capitol in Lincoln, Nebraska, is a tower about 400 feet tall, topped with a statue of a farmer planting seeds.",
+      "levels": {
+        "starter": "Nebraska's capitol is a tall tower. A farmer statue is on top!",
+        "early": "Lincoln's capitol is a tower about 400 feet tall. On top is a statue of a farmer planting seeds!",
+        "growing": "The state capitol in Lincoln, Nebraska, is a tower about 400 feet tall. At the very top stands a statue of a farmer planting seeds!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Every spring, hundreds of thousands of sandhill cranes gather along the Platte River in Nebraska, one of the greatest bird gatherings on Earth.",
+      "levels": {
+        "starter": "Cranes come to Nebraska each spring. There are so many birds!",
+        "early": "Every spring, sandhill cranes gather by the Platte River. Hundreds of thousands of them come!",
+        "growing": "Every spring, hundreds of thousands of sandhill cranes gather along the Platte River in Nebraska. It is one of the greatest bird gatherings on Earth!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Omaha's Henry Doorly Zoo in Nebraska has one of the biggest indoor rainforests and one of the largest indoor deserts in the world.",
+      "levels": {
+        "starter": "An Omaha zoo has a rainforest inside! It has a desert inside too.",
+        "early": "The zoo in Omaha has a giant indoor rainforest! It has a giant indoor desert too.",
+        "growing": "Omaha's Henry Doorly Zoo has one of the biggest indoor rainforests in the world. It also has one of the largest indoor deserts!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About two million people live in Nebraska, and most of them live in the eastern part of the state near Omaha and Lincoln.",
+      "levels": {
+        "starter": "Lots of people live in Nebraska. Most live in the east!",
+        "early": "About two million people live in Nebraska. Most live in the east, near Omaha and Lincoln.",
+        "growing": "About two million people live in Nebraska. Most of them live in the eastern part of the state, near Omaha and Lincoln."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Nebraska is called the Cornhusker State, and its university football games bring so many fans that the stadium becomes the third biggest city in the state.",
+      "levels": {
+        "starter": "Football games here get so many fans! The stadium is like a big city.",
+        "early": "Nebraska is called the Cornhusker State. Its football games draw huge crowds. The stadium becomes the state's third biggest city!",
+        "growing": "Nebraska is called the Cornhusker State. Its university football games bring huge crowds of fans. On game day, the stadium becomes the third biggest city in the state!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Many Nebraska towns have Czech, German, and Swedish roots, and the little town of Wilber calls itself the Czech Capital of the USA and throws a big festival every summer.",
+      "levels": {
+        "starter": "Many towns in Nebraska have Czech roots. Wilber has a big party each summer!",
+        "early": "Many Nebraska towns have Czech, German, and Swedish roots. Wilber calls itself the Czech Capital of the USA!",
+        "growing": "Many Nebraska towns have Czech, German, and Swedish roots. The little town of Wilber calls itself the Czech Capital of the USA. It throws a big festival every summer!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A Runza is a Nebraska favorite, a warm bread pocket stuffed with beef, cabbage, and onions that you can hold in your hand.",
+      "levels": {
+        "starter": "A Runza is a warm bread pocket. It has beef inside!",
+        "early": "A Runza is a Nebraska favorite. This warm bread pocket is stuffed with beef and cabbage!",
+        "growing": "A Runza is a Nebraska favorite. It is a warm bread pocket stuffed with beef, cabbage, and onions. You can hold it in your hand!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Nebraska grows huge amounts of corn, and it is also one of the top beef states, so steak dinners are a proud tradition there.",
+      "levels": {
+        "starter": "Nebraska grows lots of corn. It has lots of beef too!",
+        "early": "Nebraska grows huge amounts of corn. It is also one of the top beef states!",
+        "growing": "Nebraska grows huge amounts of corn. It is also one of the top beef states. Steak dinners are a proud tradition there!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Kool-Aid, the sweet fruity drink, was invented in Hastings, Nebraska, and the town throws a Kool-Aid festival every summer.",
+      "levels": {
+        "starter": "Kool-Aid was first made in Nebraska! The town has a party for it.",
+        "early": "Kool-Aid was invented in Hastings, Nebraska! The town throws a Kool-Aid festival every summer.",
+        "growing": "Kool-Aid, the sweet and fruity drink, was invented in Hastings, Nebraska. Every summer, the town throws a Kool-Aid festival!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Nebraska are Christian, and small towns often have a church at the center with a steeple you can see across the fields.",
+      "levels": {
+        "starter": "Many people in Nebraska are Christian. Small towns often have a tall church!",
+        "early": "Many people in Nebraska are Christian. Small towns often have a church in the center. You see its steeple across the fields!",
+        "growing": "Many people in Nebraska are Christian. Small towns often have a church at their center. You can see its steeple from across the fields!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is the main language in Nebraska, and Spanish is spoken in many communities, along with Native American languages like Omaha and Ponca.",
+      "levels": {
+        "starter": "People in Nebraska speak English. Many speak Spanish too!",
+        "early": "English is the main language in Nebraska. Spanish is spoken in many towns. Some people speak Native languages like Omaha and Ponca.",
+        "growing": "English is the main language in Nebraska, and Spanish is spoken in many communities. Some people speak Native American languages too, like Omaha and Ponca."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, thousands of pioneers crossed Nebraska in covered wagons on the Oregon Trail, and you can still see their wagon ruts in the ground.",
+      "levels": {
+        "starter": "Long ago, wagons rolled across Nebraska. You can still see their tracks!",
+        "early": "Long ago, pioneers rode wagons on the Oregon Trail. You can still see wagon tracks in Nebraska!",
+        "growing": "Long ago, thousands of pioneers crossed Nebraska in covered wagons on the Oregon Trail. You can still see their wagon ruts in the ground!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Many of Nebraska's early settlers built their homes out of blocks of prairie sod because there were almost no trees for lumber.",
+      "levels": {
+        "starter": "Nebraska had very few trees. So people made homes from grassy dirt!",
+        "early": "Nebraska's early settlers built homes from sod blocks. There were almost no trees for wood!",
+        "growing": "Many of Nebraska's early settlers built homes out of blocks of prairie sod. There were almost no trees to use for lumber!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Nebraska has some of the best mammoth fossils in the world, and a huge mammoth skeleton called Archie stands in the state museum in Lincoln.",
+      "levels": {
+        "starter": "Archie is a huge mammoth skeleton! You can see it in Lincoln.",
+        "early": "Nebraska has some of the world's best mammoth fossils! A huge mammoth skeleton named Archie stands in Lincoln.",
+        "growing": "Nebraska has some of the best mammoth fossils in the world. A huge mammoth skeleton named Archie stands in the state museum in Lincoln!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Nebraska is the only state with a legislature that has just one house instead of two, and its members do not run as members of political parties.",
+      "levels": {
+        "starter": "Nebraska has one group that makes laws. Other states have two!",
+        "early": "Nebraska's lawmakers meet in just one house. Every other state has two! They also do not run as party members.",
+        "growing": "Nebraska is the only state whose legislature has just one house, not two. Its lawmakers do not run as members of political parties."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Every June, the College World Series baseball championship is played in Omaha, Nebraska, and fans come from all over the country.",
+      "levels": {
+        "starter": "Omaha has big baseball games in June. Fans come from all over!",
+        "early": "Every June, the College World Series is played in Omaha. Fans come from all over the country!",
+        "growing": "Every June, the College World Series baseball championship is played in Omaha, Nebraska. Fans come from all over the country to watch!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Buffalo Bill Cody, who put on famous Wild West shows, lived on a ranch in North Platte, Nebraska, which you can still visit.",
+      "levels": {
+        "starter": "Buffalo Bill put on big shows. You can visit his ranch!",
+        "early": "Buffalo Bill Cody put on famous Wild West shows. He lived on a ranch in North Platte, Nebraska!",
+        "growing": "Buffalo Bill Cody put on famous Wild West shows. He lived on a ranch in North Platte, Nebraska, and you can still visit it!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Nebraska has its own state song called Beautiful Nebraska, and polka music is still played at dances in towns with Czech and German roots.",
+      "levels": {
+        "starter": "Nebraska has its own song! Some towns dance the polka.",
+        "early": "Nebraska's state song is called Beautiful Nebraska. In some towns, people still dance to polka music!",
+        "growing": "Nebraska has its own state song, called Beautiful Nebraska. Polka music is still played at dances in towns with Czech and German roots!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Arbor Day, a holiday for planting trees, was started in Nebraska City by a man who loved trees, and now people all over the world plant trees on Arbor Day each spring.",
+      "levels": {
+        "starter": "Arbor Day began in Nebraska. People plant trees on that day!",
+        "early": "Arbor Day is a holiday for planting trees. It began in Nebraska City! Now people all over the world plant trees.",
+        "growing": "Arbor Day is a holiday for planting trees. A man who loved trees started it in Nebraska City. Now people all over the world plant trees on it each spring!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Did you know Nebraska used to be nicknamed the Tree Planters State before it became the Cornhusker State?",
+      "levels": {
+        "starter": "Nebraska was once the Tree Planters State! Now it is the Cornhusker State.",
+        "early": "Nebraska used to be called the Tree Planters State. Now it is called the Cornhusker State!",
+        "growing": "Nebraska used to be nicknamed the Tree Planters State. That was before it became the Cornhusker State!"
+      }
+    }
   ]
 }

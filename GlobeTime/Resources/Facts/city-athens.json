@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-grc",
   "facts": [
-    { "topic": "geography", "text": "Athens lies in a wide basin in southern Greece, with mountains on three sides and the sparkling blue Saronic Gulf on the fourth. Its port, Piraeus, is one of the busiest in Europe." },
-    { "topic": "geography", "text": "Lycabettus Hill is the highest point in Athens, about 900 feet tall. A tiny white chapel sits on top, and you can ride a little train through a tunnel to reach it." },
-    { "topic": "geography", "text": "Athens is sunny almost all year, with hot, dry summers. Rain is rare in summer, so the hills around the city are dotted with olive trees and pine trees that love dry weather." },
-    { "topic": "population", "text": "About three million people live in Athens and the towns around it, which is more than a third of all the people in Greece." },
-    { "topic": "landmarks", "text": "The Acropolis is a flat-topped rocky hill rising about 500 feet above Athens. On top stands the Parthenon, a marble temple built about 2,500 years ago for the goddess Athena." },
-    { "topic": "landmarks", "text": "The Parthenon's builders were clever. Its columns lean slightly inward and bulge a bit in the middle, tricks that make the temple look perfectly straight to our eyes." },
-    { "topic": "landmarks", "text": "The Panathenaic Stadium in Athens is made entirely of white marble and seats about 50,000 people. The very first modern Olympic Games were held there in 1896." },
-    { "topic": "landmarks", "text": "The Temple of Olympian Zeus took hundreds of years to finish. Only about 15 of its giant columns still stand, and each one is as tall as a five-story building." },
-    { "topic": "language", "text": "Athenians speak Greek, which has been spoken in the city for more than 3,000 years. The word alphabet comes from alpha and beta, the first two Greek letters." },
-    { "topic": "language", "text": "Many English words started in Greek, including democracy, theater, music, and mathematics, and many of those ideas got their start in Athens." },
-    { "topic": "food", "text": "A favorite Athens snack is souvlaki, grilled meat on a skewer, often wrapped in warm pita bread with tomatoes, onions, and a yogurt sauce called tzatziki." },
-    { "topic": "food", "text": "Every morning, street carts in Athens sell koulouri, crunchy bread rings covered in sesame seeds. Many kids grab one on the way to school." },
-    { "topic": "food", "text": "Loukoumades are little balls of fried dough drizzled with honey and sprinkled with cinnamon. People in Athens have enjoyed treats like these since ancient times." },
-    { "topic": "culture", "text": "Plays were born in Athens. About 2,500 years ago, crowds sat on the slope of the Acropolis to watch the very first comedies and tragedies at the Theater of Dionysus." },
-    { "topic": "culture", "text": "Outside Greece's parliament in Athens, guards called Evzones march in pleated skirts, white stockings, and red shoes topped with big black pom-poms. Kids love to watch the slow, high-kicking changing of the guard." },
-    { "topic": "religion", "text": "Most people in Athens are Greek Orthodox Christians. Tiny old churches sit tucked between modern shops, and the big cathedral is in the heart of the city." },
-    { "topic": "holidays", "text": "Easter is the biggest celebration in Athens. At midnight, everyone lights candles, and the next day families crack red eggs together and roast lamb." },
-    { "topic": "history", "text": "About 2,500 years ago, the people of Athens invented democracy. Citizens gathered on a hill to debate and vote on the city's laws themselves, instead of being told what to do by a king." },
-    { "topic": "history", "text": "Famous thinkers like Socrates, Plato, and Aristotle taught in Athens. Socrates liked to wander the marketplace asking people hard questions to make them think." },
-    { "topic": "animals", "text": "The little owl was the sacred bird of the goddess Athena, and ancient Athens stamped an owl on its silver coins. Owls still live in the city's parks and old ruins." },
-    { "topic": "sports", "text": "The marathon race got its name from a famous run to Athens long ago. The Athens marathon still finishes inside the marble Panathenaic Stadium every year." },
-    { "topic": "music", "text": "The bouzouki is a stringed instrument with a long neck and a bright, twangy sound. Its music, called rebetiko, grew up in the neighborhoods of Athens and its port." },
-    { "topic": "government", "text": "Athens is the capital of Greece. The parliament meets in a big building that was once the king's palace, on Syntagma Square, which means Constitution Square." },
-    { "topic": "science", "text": "In Athens' National Archaeological Museum you can see the Antikythera mechanism, a bronze machine with gears built more than 2,000 years ago to track the sun, moon, and planets. Some call it the world's first computer." },
-    { "topic": "fun", "text": "When workers dug Athens' subway, they found thousands of ancient treasures. Some stations are like little museums, with old pots and statues on display behind glass." }
+    {
+      "topic": "geography",
+      "text": "Athens lies in a wide basin in southern Greece, with mountains on three sides and the sparkling blue Saronic Gulf on the fourth. Its port, Piraeus, is one of the busiest in Europe.",
+      "levels": {
+        "starter": "Athens is in Greece. It has hills and a blue sea!",
+        "early": "Athens sits in a wide, low spot in Greece. Mountains are on three sides. A blue sea is on the fourth!",
+        "growing": "Athens lies in a basin in southern Greece, with mountains on three sides. The Saronic Gulf is on the fourth side. Its port, Piraeus, is one of the busiest in Europe."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Lycabettus Hill is the highest point in Athens, about 900 feet tall. A tiny white chapel sits on top, and you can ride a little train through a tunnel to reach it.",
+      "levels": {
+        "starter": "A hill in Athens is very tall. A train goes up it!",
+        "early": "Lycabettus Hill is the highest spot in Athens. A tiny white chapel sits on top. A little train goes up!",
+        "growing": "Lycabettus Hill is the highest point in Athens, about 900 feet tall. A tiny white chapel sits on top. You can ride a little train through a tunnel to reach it!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Athens is sunny almost all year, with hot, dry summers. Rain is rare in summer, so the hills around the city are dotted with olive trees and pine trees that love dry weather.",
+      "levels": {
+        "starter": "Athens is sunny. Summer is hot and dry!",
+        "early": "Athens is sunny almost all year. It rarely rains in summer. Olive trees and pine trees grow on the hills.",
+        "growing": "Athens is sunny almost all year, with hot, dry summers. Rain is rare in summer. So the hills around the city are dotted with olive and pine trees."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About three million people live in Athens and the towns around it, which is more than a third of all the people in Greece.",
+      "levels": {
+        "starter": "Lots of people live in Athens!",
+        "early": "About 3 million people live in and around Athens. That is more than a third of Greece!",
+        "growing": "About three million people live in Athens and the towns around it. That is more than a third of all the people in Greece!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Acropolis is a flat-topped rocky hill rising about 500 feet above Athens. On top stands the Parthenon, a marble temple built about 2,500 years ago for the goddess Athena.",
+      "levels": {
+        "starter": "The Acropolis is a big rock hill. An old temple sits on top!",
+        "early": "The Acropolis is a flat-topped rock hill in Athens. On top is the Parthenon, a very old temple!",
+        "growing": "The Acropolis is a flat-topped rocky hill about 500 feet above Athens. On top stands the Parthenon, a marble temple for the goddess Athena. It was built about 2,500 years ago!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Parthenon's builders were clever. Its columns lean slightly inward and bulge a bit in the middle, tricks that make the temple look perfectly straight to our eyes.",
+      "levels": {
+        "starter": "The Parthenon has a trick. It looks so straight!",
+        "early": "The Parthenon was built in a clever way. Its columns lean in a bit. That makes it look straight to us!",
+        "growing": "The Parthenon's builders were clever. Its columns lean slightly inward and bulge a bit in the middle. These tricks make the temple look perfectly straight to our eyes!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Panathenaic Stadium in Athens is made entirely of white marble and seats about 50,000 people. The very first modern Olympic Games were held there in 1896.",
+      "levels": {
+        "starter": "A big Athens stadium is all marble. The Olympics were there!",
+        "early": "A stadium in Athens is made all of white marble. The first modern Olympic Games were held there!",
+        "growing": "The Panathenaic Stadium in Athens is made entirely of white marble. It seats about 50,000 people. The very first modern Olympic Games were held there in 1896!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Temple of Olympian Zeus took hundreds of years to finish. Only about 15 of its giant columns still stand, and each one is as tall as a five-story building.",
+      "levels": {
+        "starter": "A temple in Athens took so long! Its columns are very tall.",
+        "early": "Building the Temple of Olympian Zeus took hundreds of years. About 15 of its giant columns still stand!",
+        "growing": "The Temple of Olympian Zeus took hundreds of years to finish. Only about 15 of its giant columns still stand. Each one is as tall as a five-story building!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Athenians speak Greek, which has been spoken in the city for more than 3,000 years. The word alphabet comes from alpha and beta, the first two Greek letters.",
+      "levels": {
+        "starter": "People in Athens speak Greek. It is a very old language!",
+        "early": "People in Athens speak Greek. It has been spoken there for more than 3,000 years! Alphabet comes from Greek.",
+        "growing": "Athenians speak Greek, which has been spoken in the city for more than 3,000 years. The word alphabet comes from alpha and beta, the first two Greek letters!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Many English words started in Greek, including democracy, theater, music, and mathematics, and many of those ideas got their start in Athens.",
+      "levels": {
+        "starter": "Lots of our words came from Greek. Music is one!",
+        "early": "Many English words came from Greek, like music and theater. Many of those ideas began in Athens!",
+        "growing": "Many English words started in Greek, like democracy, theater, music, and mathematics. Many of those ideas got their start in Athens!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite Athens snack is souvlaki, grilled meat on a skewer, often wrapped in warm pita bread with tomatoes, onions, and a yogurt sauce called tzatziki.",
+      "levels": {
+        "starter": "Souvlaki is meat on a stick. People in Athens love it!",
+        "early": "A favorite Athens snack is souvlaki. It is grilled meat on a stick. It often comes wrapped in warm bread!",
+        "growing": "A favorite Athens snack is souvlaki, grilled meat on a skewer. It is often wrapped in warm pita bread with tomatoes and onions. A yogurt sauce called tzatziki goes on too!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Every morning, street carts in Athens sell koulouri, crunchy bread rings covered in sesame seeds. Many kids grab one on the way to school.",
+      "levels": {
+        "starter": "Many kids in Athens get bread rings. They grab one before school!",
+        "early": "Each morning, carts in Athens sell crunchy bread rings. The rings have sesame seeds on them. Many kids grab one for school!",
+        "growing": "Every morning, street carts in Athens sell koulouri. These crunchy bread rings are covered in sesame seeds. Many kids grab one on the way to school!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Loukoumades are little balls of fried dough drizzled with honey and sprinkled with cinnamon. People in Athens have enjoyed treats like these since ancient times.",
+      "levels": {
+        "starter": "Fried dough balls get honey on top. Yum!",
+        "early": "Loukoumades are balls of fried dough. They get honey on top. Athens has had treats like these for ages!",
+        "growing": "Loukoumades are little balls of fried dough. They are drizzled with honey and sprinkled with cinnamon. People in Athens have enjoyed treats like these since ancient times."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Plays were born in Athens. About 2,500 years ago, crowds sat on the slope of the Acropolis to watch the very first comedies and tragedies at the Theater of Dionysus.",
+      "levels": {
+        "starter": "Plays began in Athens long ago!",
+        "early": "Plays were born in Athens long ago. Crowds sat on a hill to watch the first ones!",
+        "growing": "Plays were born in Athens about 2,500 years ago. Crowds sat on the slope of the Acropolis at the Theater of Dionysus. They watched the very first comedies and tragedies!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Outside Greece's parliament in Athens, guards called Evzones march in pleated skirts, white stockings, and red shoes topped with big black pom-poms. Kids love to watch the slow, high-kicking changing of the guard.",
+      "levels": {
+        "starter": "Athens guards wear shoes with pom-poms! Kids love to watch them.",
+        "early": "Guards in Athens wear red shoes with big black pom-poms. Kids love to watch them march with high kicks!",
+        "growing": "Outside Greece's parliament in Athens, guards called Evzones march in pleated skirts. Their red shoes are topped with big black pom-poms. Kids love to watch their slow, high-kicking march!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Athens are Greek Orthodox Christians. Tiny old churches sit tucked between modern shops, and the big cathedral is in the heart of the city.",
+      "levels": {
+        "starter": "Athens has lots of tiny old churches!",
+        "early": "Most people in Athens are Greek Orthodox Christians. Tiny old churches sit between new shops!",
+        "growing": "Most people in Athens are Greek Orthodox Christians. Tiny old churches are tucked between modern shops. The big cathedral sits in the heart of the city."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Easter is the biggest celebration in Athens. At midnight, everyone lights candles, and the next day families crack red eggs together and roast lamb.",
+      "levels": {
+        "starter": "Easter is big in Athens. People light candles at midnight!",
+        "early": "Easter is the biggest party in Athens. At midnight, everyone lights candles. The next day, families crack red eggs!",
+        "growing": "Easter is the biggest celebration in Athens. At midnight, everyone lights candles. The next day, families crack red eggs together and roast lamb."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "About 2,500 years ago, the people of Athens invented democracy. Citizens gathered on a hill to debate and vote on the city's laws themselves, instead of being told what to do by a king.",
+      "levels": {
+        "starter": "Long ago, Athens people voted on laws. No king was the boss!",
+        "early": "Long ago, the people of Athens made up democracy. They voted on their own laws, with no king!",
+        "growing": "About 2,500 years ago, the people of Athens invented democracy. Citizens met on a hill to debate and vote on laws themselves. No king told them what to do!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Famous thinkers like Socrates, Plato, and Aristotle taught in Athens. Socrates liked to wander the marketplace asking people hard questions to make them think.",
+      "levels": {
+        "starter": "Wise men taught in Athens. One asked lots of hard questions!",
+        "early": "Famous thinkers like Socrates and Plato taught in Athens. Socrates asked people hard questions to make them think!",
+        "growing": "Famous thinkers like Socrates, Plato, and Aristotle taught in Athens. Socrates liked to wander the marketplace, asking people hard questions to make them think."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The little owl was the sacred bird of the goddess Athena, and ancient Athens stamped an owl on its silver coins. Owls still live in the city's parks and old ruins.",
+      "levels": {
+        "starter": "Long ago, Athens put owls on coins. Owls still live there!",
+        "early": "Long ago, Athens put an owl on its silver coins. Owls still live in the city's parks!",
+        "growing": "The little owl was the sacred bird of the goddess Athena. Ancient Athens stamped an owl on its silver coins. Owls still live in the city's parks and old ruins!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The marathon race got its name from a famous run to Athens long ago. The Athens marathon still finishes inside the marble Panathenaic Stadium every year.",
+      "levels": {
+        "starter": "The marathon is a long race. Its name came from an Athens run!",
+        "early": "The marathon is named after a famous run to Athens. The Athens marathon ends in a marble stadium!",
+        "growing": "The marathon race got its name from a famous run to Athens long ago. Every year, the Athens marathon still finishes inside the marble Panathenaic Stadium."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The bouzouki is a stringed instrument with a long neck and a bright, twangy sound. Its music, called rebetiko, grew up in the neighborhoods of Athens and its port.",
+      "levels": {
+        "starter": "The bouzouki has strings. It makes a bright sound!",
+        "early": "The bouzouki has strings and a long neck. Its music grew up in the neighborhoods of Athens!",
+        "growing": "The bouzouki is a stringed instrument with a long neck and a bright, twangy sound. Its music, called rebetiko, grew up in Athens and its port."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Athens is the capital of Greece. The parliament meets in a big building that was once the king's palace, on Syntagma Square, which means Constitution Square.",
+      "levels": {
+        "starter": "Athens is the capital of Greece!",
+        "early": "Athens is the capital of Greece. Leaders meet in a building that was once a palace!",
+        "growing": "Athens is the capital of Greece. The parliament meets in a building that was once the king's palace, on Syntagma Square."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "In Athens' National Archaeological Museum you can see the Antikythera mechanism, a bronze machine with gears built more than 2,000 years ago to track the sun, moon, and planets. Some call it the world's first computer.",
+      "levels": {
+        "starter": "Athens has a very old machine. It has gears!",
+        "early": "An Athens museum has a very old bronze machine. It has gears that tracked the sun, moon, and planets!",
+        "growing": "An Athens museum has the Antikythera mechanism, a bronze machine with gears. It was built over 2,000 years ago to track the sun, moon, and planets. Some call it the first computer!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "When workers dug Athens' subway, they found thousands of ancient treasures. Some stations are like little museums, with old pots and statues on display behind glass.",
+      "levels": {
+        "starter": "Diggers in Athens found old treasures. Now you can see them!",
+        "early": "Workers digging the Athens subway found thousands of old treasures! Some stations show them like a museum.",
+        "growing": "When workers dug Athens' subway, they found thousands of ancient treasures. Some stations are like little museums, with old pots and statues behind glass."
+      }
+    }
   ]
 }

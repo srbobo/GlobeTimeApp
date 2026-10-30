@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "Maryland is on the East Coast of the United States. The Chesapeake Bay, the biggest bay in the country, reaches deep into the state and nearly splits it in two." },
-    { "topic": "geography", "text": "Maryland is so skinny in one spot near the town of Hancock that it is less than two miles wide. You could walk from Pennsylvania to West Virginia in under an hour!" },
-    { "topic": "population", "text": "About 6 million people live in Maryland. The biggest city is Baltimore, and many people also live near Washington, the nation's capital, which is right next door." },
-    { "topic": "culture", "text": "Maryland's flag is one of the most colorful in the country. It has a bold black and gold checkerboard pattern mixed with red and white crosses." },
-    { "topic": "food", "text": "Maryland is famous for blue crabs from the Chesapeake Bay. Families steam them with spicy seasoning, spread them on newspaper, and crack them open with little wooden mallets." },
-    { "topic": "food", "text": "The official state dessert of Maryland is Smith Island cake. It has eight to ten super thin layers of yellow cake with chocolate frosting between every one." },
-    { "topic": "language", "text": "Most people in Maryland speak English. The state was named almost 400 years ago after Queen Henrietta Maria, the wife of the king of England." },
-    { "topic": "religion", "text": "Maryland was started in 1634 as a place where Catholics could worship freely. It is now home to people of many faiths, and the Baltimore Basilica was the first Catholic cathedral in America." },
-    { "topic": "landmarks", "text": "Fort McHenry in Baltimore is an old brick fort shaped like a star. A huge American flag flies over it, just like the one that waved there during a famous night in 1814." },
-    { "topic": "landmarks", "text": "The United States Naval Academy in Annapolis is a school where young people train to become officers in the Navy. Its chapel has a big green dome." },
-    { "topic": "landmarks", "text": "The Chesapeake Bay Bridge stretches more than four miles across the water. Driving over it feels like flying above the bay!" },
-    { "topic": "history", "text": "Maryland was one of the first 13 colonies and became the seventh state in 1788." },
-    { "topic": "history", "text": "Washington, the capital of the United States, was built on land that Maryland gave to the country more than 200 years ago." },
-    { "topic": "people", "text": "Harriet Tubman was born in Maryland. She bravely helped many enslaved people escape to freedom along the secret routes of the Underground Railroad." },
-    { "topic": "animals", "text": "The Baltimore oriole is Maryland's state bird. Its bright orange and black feathers match the colors on the state flag." },
-    { "topic": "animals", "text": "Wild ponies live on Assateague Island off the coast of Maryland. They roam the beaches and marshes, and nobody knows for sure how they first got there." },
-    { "topic": "science", "text": "Scientists in Maryland help run the Hubble Space Telescope. NASA's Goddard center in Greenbelt sends it instructions and receives its pictures of faraway galaxies." },
-    { "topic": "fun", "text": "The National Aquarium in Baltimore has a glass pyramid on its roof with a steamy rainforest inside, plus sharks, dolphins, and thousands of colorful fish." },
-    { "topic": "sports", "text": "Lacrosse is Maryland's official team sport. It was first played by Native Americans, and kids all over Maryland play it with sticks that have little nets on the end." },
-    { "topic": "sports", "text": "Babe Ruth, one of the greatest baseball players ever, was born in Baltimore, Maryland. The house where he was born is now a museum." },
-    { "topic": "music", "text": "The Star-Spangled Banner, the national anthem of the United States, was written in Baltimore. The giant flag that inspired it is now kept in a museum in Washington." },
-    { "topic": "government", "text": "Maryland's capital is Annapolis. Its State House is the oldest state capitol still being used, and its big wooden dome was built without a single nail." },
-    { "topic": "holidays", "text": "Maryland Day, on March 25, remembers the day in 1634 when the first settlers from England landed on an island in the Chesapeake Bay." },
-    { "topic": "fun", "text": "Maryland's official state sport is jousting! Riders on horseback gallop at full speed and try to catch tiny rings on the tip of a long lance." },
-    { "topic": "culture", "text": "Maryland's state boat is the skipjack, a wooden sailboat that fishermen still use to gather oysters from the bottom of the Chesapeake Bay." }
+    {
+      "topic": "geography",
+      "text": "Maryland is on the East Coast of the United States. The Chesapeake Bay, the biggest bay in the country, reaches deep into the state and nearly splits it in two.",
+      "levels": {
+        "starter": "The Chesapeake Bay is very big. It almost cuts Maryland in two!",
+        "early": "The Chesapeake Bay is the biggest bay in the country. It nearly splits Maryland in two!",
+        "growing": "Maryland is on the East Coast. The Chesapeake Bay, the biggest bay in the country, reaches deep into the state. It nearly splits Maryland in two!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Maryland is so skinny in one spot near the town of Hancock that it is less than two miles wide. You could walk from Pennsylvania to West Virginia in under an hour!",
+      "levels": {
+        "starter": "One spot in Maryland is very thin. You could walk across it!",
+        "early": "Near Hancock, Maryland is less than two miles wide! You could walk across it in under an hour.",
+        "growing": "Near the town of Hancock, Maryland is less than two miles wide. You could walk from Pennsylvania to West Virginia in under an hour!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 6 million people live in Maryland. The biggest city is Baltimore, and many people also live near Washington, the nation's capital, which is right next door.",
+      "levels": {
+        "starter": "Lots of people live in Maryland. Baltimore is the biggest city!",
+        "early": "About 6 million people live in Maryland. The biggest city is Baltimore. The nation's capital is right next door!",
+        "growing": "About 6 million people live in Maryland, and Baltimore is the biggest city. Many people also live near Washington, the nation's capital, right next door."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Maryland's flag is one of the most colorful in the country. It has a bold black and gold checkerboard pattern mixed with red and white crosses.",
+      "levels": {
+        "starter": "Look at Maryland's flag! It has black and gold squares.",
+        "early": "Maryland has one of the most colorful flags! It has a black and gold checkerboard!",
+        "growing": "Maryland's flag is one of the most colorful in the country. It has a bold black and gold checkerboard, mixed with red and white crosses."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Maryland is famous for blue crabs from the Chesapeake Bay. Families steam them with spicy seasoning, spread them on newspaper, and crack them open with little wooden mallets.",
+      "levels": {
+        "starter": "Maryland is famous for blue crabs. Families crack them with little mallets!",
+        "early": "Maryland is famous for blue crabs. Families steam them with spicy seasoning. Then they crack them open with wooden mallets!",
+        "growing": "Maryland is famous for blue crabs from the Chesapeake Bay. Families steam them with spicy seasoning and spread them on newspaper. Then they crack them open with little wooden mallets!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The official state dessert of Maryland is Smith Island cake. It has eight to ten super thin layers of yellow cake with chocolate frosting between every one.",
+      "levels": {
+        "starter": "Smith Island cake is the Maryland cake. It has lots of thin layers!",
+        "early": "Smith Island cake is Maryland's state dessert. It has eight to ten thin layers with chocolate frosting!",
+        "growing": "Maryland's official state dessert is Smith Island cake. It has eight to ten super thin layers of yellow cake. Chocolate frosting goes between every one!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most people in Maryland speak English. The state was named almost 400 years ago after Queen Henrietta Maria, the wife of the king of England.",
+      "levels": {
+        "starter": "Maryland got its name from a queen. She was married to a king!",
+        "early": "Most people in Maryland speak English. The state is named after Queen Henrietta Maria. She was the wife of England's king.",
+        "growing": "Most people in Maryland speak English. The state was named almost 400 years ago after Queen Henrietta Maria. She was the wife of the king of England."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Maryland was started in 1634 as a place where Catholics could worship freely. It is now home to people of many faiths, and the Baltimore Basilica was the first Catholic cathedral in America.",
+      "levels": {
+        "starter": "Maryland began as a place for Catholics. They could worship freely there.",
+        "early": "Maryland began as a place where Catholics could worship freely. Now it has many faiths. Baltimore has America's first Catholic cathedral!",
+        "growing": "Maryland was started in 1634 as a place where Catholics could worship freely. Now it is home to people of many faiths. The Baltimore Basilica was America's first Catholic cathedral."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Fort McHenry in Baltimore is an old brick fort shaped like a star. A huge American flag flies over it, just like the one that waved there during a famous night in 1814.",
+      "levels": {
+        "starter": "Fort McHenry is shaped like a star! A big flag flies there.",
+        "early": "Fort McHenry in Baltimore is an old brick fort. It is shaped like a star! A huge flag flies over it.",
+        "growing": "Fort McHenry in Baltimore is a brick fort shaped like a star. A huge flag flies over it. It looks like the flag that waved there on a famous night in 1814."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The United States Naval Academy in Annapolis is a school where young people train to become officers in the Navy. Its chapel has a big green dome.",
+      "levels": {
+        "starter": "In Annapolis, students train for the Navy. The school chapel has a green dome!",
+        "early": "The Naval Academy in Annapolis trains Navy officers. Its chapel has a big green dome!",
+        "growing": "The United States Naval Academy in Annapolis trains young people to become Navy officers. Its chapel has a big green dome."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Chesapeake Bay Bridge stretches more than four miles across the water. Driving over it feels like flying above the bay!",
+      "levels": {
+        "starter": "The Chesapeake Bay Bridge is very long. It feels like flying!",
+        "early": "The Chesapeake Bay Bridge is more than four miles long! Driving over it feels like flying.",
+        "growing": "The Chesapeake Bay Bridge stretches more than four miles across the water. Driving over it feels like you are flying above the bay!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Maryland was one of the first 13 colonies and became the seventh state in 1788.",
+      "levels": {
+        "starter": "Long ago, Maryland was a colony. It became the seventh state!",
+        "early": "Maryland was one of the first 13 colonies. It became the seventh state in 1788!",
+        "growing": "Maryland was one of the first 13 colonies. In 1788, it became the seventh state to join the United States."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Washington, the capital of the United States, was built on land that Maryland gave to the country more than 200 years ago.",
+      "levels": {
+        "starter": "Washington was built on land from Maryland! Maryland gave that land to the country.",
+        "early": "Washington is the capital of the United States. It was built on land that Maryland gave!",
+        "growing": "Washington, the capital of the United States, was built on land from Maryland. Maryland gave that land to the country more than 200 years ago."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Harriet Tubman was born in Maryland. She bravely helped many enslaved people escape to freedom along the secret routes of the Underground Railroad.",
+      "levels": {
+        "starter": "Harriet Tubman was born in Maryland. She helped people get free!",
+        "early": "Harriet Tubman was born in Maryland. She bravely helped many enslaved people escape to freedom!",
+        "growing": "Harriet Tubman was born in Maryland. She bravely helped many enslaved people escape to freedom. They traveled along secret routes of the Underground Railroad."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Baltimore oriole is Maryland's state bird. Its bright orange and black feathers match the colors on the state flag.",
+      "levels": {
+        "starter": "The Baltimore oriole is Maryland's bird. It is orange and black!",
+        "early": "The Baltimore oriole is Maryland's state bird. Its orange and black feathers match the state flag!",
+        "growing": "The Baltimore oriole is Maryland's state bird. Its feathers are bright orange and black. They match the colors on the state flag!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Wild ponies live on Assateague Island off the coast of Maryland. They roam the beaches and marshes, and nobody knows for sure how they first got there.",
+      "levels": {
+        "starter": "Wild ponies live on Assateague Island. They roam the beaches.",
+        "early": "Wild ponies live on Assateague Island in Maryland. They roam the beaches and marshes. Nobody knows for sure how they got there!",
+        "growing": "Wild ponies live on Assateague Island, off the coast of Maryland. They roam the beaches and marshes. Nobody knows for sure how they first got there!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Scientists in Maryland help run the Hubble Space Telescope. NASA's Goddard center in Greenbelt sends it instructions and receives its pictures of faraway galaxies.",
+      "levels": {
+        "starter": "Scientists in Maryland help run Hubble. It is a space telescope!",
+        "early": "Scientists in Maryland help run the Hubble Space Telescope. It sends them pictures of faraway galaxies!",
+        "growing": "Scientists in Maryland help run the Hubble Space Telescope. NASA's Goddard center in Greenbelt sends it instructions. It sends back pictures of faraway galaxies!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The National Aquarium in Baltimore has a glass pyramid on its roof with a steamy rainforest inside, plus sharks, dolphins, and thousands of colorful fish.",
+      "levels": {
+        "starter": "The National Aquarium is in Baltimore. It has a rainforest inside!",
+        "early": "The National Aquarium in Baltimore has a glass pyramid roof. Inside is a steamy rainforest! It also has sharks and dolphins.",
+        "growing": "The National Aquarium in Baltimore has a glass pyramid on its roof. Inside it is a steamy rainforest! The aquarium also has sharks, dolphins, and thousands of colorful fish."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Lacrosse is Maryland's official team sport. It was first played by Native Americans, and kids all over Maryland play it with sticks that have little nets on the end.",
+      "levels": {
+        "starter": "Kids in Maryland play lacrosse. Their sticks have little nets!",
+        "early": "Lacrosse is Maryland's team sport. Native Americans played it first! Kids use sticks with little nets.",
+        "growing": "Lacrosse is Maryland's official team sport, and it was first played by Native Americans. Kids all over Maryland play it with sticks that have little nets."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Babe Ruth, one of the greatest baseball players ever, was born in Baltimore, Maryland. The house where he was born is now a museum.",
+      "levels": {
+        "starter": "Babe Ruth was born in Baltimore. He was great at baseball!",
+        "early": "Babe Ruth was one of the best baseball players ever. He was born in Baltimore, Maryland!",
+        "growing": "Babe Ruth, one of the greatest baseball players ever, was born in Baltimore, Maryland. The house where he was born is a museum now."
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The Star-Spangled Banner, the national anthem of the United States, was written in Baltimore. The giant flag that inspired it is now kept in a museum in Washington.",
+      "levels": {
+        "starter": "The Star-Spangled Banner was written in Baltimore! It is America's song.",
+        "early": "The Star-Spangled Banner is the national anthem. It was written in Baltimore! The flag that inspired it is in a museum now.",
+        "growing": "The Star-Spangled Banner, the national anthem of the United States, was written in Baltimore. The giant flag that inspired it is kept in a museum in Washington."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Maryland's capital is Annapolis. Its State House is the oldest state capitol still being used, and its big wooden dome was built without a single nail.",
+      "levels": {
+        "starter": "Annapolis is the capital. Its big wooden dome has no nails!",
+        "early": "Annapolis is Maryland's capital. Its State House is the oldest one still being used. Its wooden dome has no nails!",
+        "growing": "Annapolis is Maryland's capital. Its State House is the oldest state capitol still being used. Its big wooden dome was built without a single nail!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Maryland Day, on March 25, remembers the day in 1634 when the first settlers from England landed on an island in the Chesapeake Bay.",
+      "levels": {
+        "starter": "Maryland Day is in March. It marks the day settlers came!",
+        "early": "Maryland Day is on March 25. It remembers when settlers from England first landed. They came ashore on an island!",
+        "growing": "Maryland Day is on March 25. It remembers the day in 1634 when the first settlers from England landed. They came ashore on an island in the Chesapeake Bay."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Maryland's official state sport is jousting! Riders on horseback gallop at full speed and try to catch tiny rings on the tip of a long lance.",
+      "levels": {
+        "starter": "Maryland's state sport is jousting! Riders try to catch tiny rings.",
+        "early": "Jousting is Maryland's state sport! Riders on horses gallop fast. They try to catch tiny rings on a lance!",
+        "growing": "Maryland's official state sport is jousting! Riders on horseback gallop at full speed. They try to catch tiny rings on the tip of a long lance."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Maryland's state boat is the skipjack, a wooden sailboat that fishermen still use to gather oysters from the bottom of the Chesapeake Bay.",
+      "levels": {
+        "starter": "The skipjack is Maryland's boat. It is used to get oysters!",
+        "early": "The skipjack is Maryland's state boat. Fishermen still use this wooden sailboat to gather oysters!",
+        "growing": "Maryland's state boat is the skipjack, a wooden sailboat. Fishermen still use it to gather oysters from the bottom of the Chesapeake Bay."
+      }
+    }
   ]
 }

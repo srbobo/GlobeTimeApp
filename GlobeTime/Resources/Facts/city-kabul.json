@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-afg",
   "facts": [
-    { "topic": "geography", "text": "Kabul sits high in a mountain valley about 5,900 feet (1,800 meters) above sea level. That makes it one of the highest capital cities in the whole world." },
-    { "topic": "geography", "text": "Snowy peaks of the Hindu Kush mountains rise all around Kabul. In winter the mountaintops turn white, and sometimes the city streets fill with snow too." },
-    { "topic": "geography", "text": "The Kabul River flows right through the middle of the city. It starts in the mountains west of Kabul and travels east all the way into Pakistan." },
-    { "topic": "population", "text": "Kabul is by far the biggest city in Afghanistan, with more than 4 million people. The city has grown so fast that houses climb up the steep hillsides." },
-    { "topic": "history", "text": "Kabul is one of the oldest cities on Earth. People have lived here for more than 3,000 years, and it was a busy stop for traders on the ancient Silk Road." },
-    { "topic": "history", "text": "Kabul became the capital of Afghanistan in the 1770s, more than 200 years ago, when a king named Timur Shah moved his court here from the city of Kandahar." },
-    { "topic": "landmarks", "text": "The Gardens of Babur are a set of green terraces climbing a hillside in Kabul, with fountains, fruit trees, and a little marble mosque. The gardens are about 500 years old." },
-    { "topic": "landmarks", "text": "Bala Hissar is an ancient fortress on a hill above the old city of Kabul. Kings lived behind its thick walls for hundreds of years." },
-    { "topic": "landmarks", "text": "The bright yellow Shah-Do Shamshira Mosque stands beside the Kabul River in the middle of the city. Its name means King of Two Swords." },
-    { "topic": "culture", "text": "Kite flying is a favorite pastime in Kabul. On windy days the sky above the rooftops fills with paper kites, and fliers try to cut each other's strings in friendly battles." },
-    { "topic": "culture", "text": "Chicken Street is Kabul's most famous shopping street. Despite its name, it sells hand-knotted carpets, jewelry, and antiques instead of chickens." },
-    { "topic": "food", "text": "Kabuli pulao is named after the city. It is a mountain of fluffy rice topped with sweet carrots, raisins, and tender lamb, and it is Afghanistan's national dish." },
-    { "topic": "food", "text": "Fresh naan bread comes out of clay ovens all over Kabul. The long, flat loaves can be bigger than a pillow, and families buy them hot every morning." },
-    { "topic": "language", "text": "Most people in Kabul speak Dari, a kind of Persian, and many also speak Pashto. Both are official languages of Afghanistan, and a friendly hello is salaam." },
-    { "topic": "religion", "text": "Nearly everyone in Kabul is Muslim. Five times a day, the call to prayer rings out from mosques across the city, and people pause to pray." },
-    { "topic": "religion", "text": "The Pul-e Khishti Mosque, with its big blue dome, is the largest mosque in Kabul. It sits in the old city near the river and fills with thousands of people on Fridays." },
-    { "topic": "animals", "text": "The Ka Faroshi bird market is a narrow alley in old Kabul where sellers keep singing canaries, finches, and partridges in little cages, so the whole alley chirps." },
-    { "topic": "sports", "text": "Cricket is wildly popular in Kabul. Kids play with a bat and a tennis ball in alleys and parks, and the national team's big games bring the city to a standstill." },
-    { "topic": "sports", "text": "Buzkashi is Afghanistan's traditional horseback game, and big matches are played on the edge of Kabul in winter. Riders race to grab a heavy leather bundle and carry it to a goal circle." },
-    { "topic": "music", "text": "The rubab, a wooden stringed instrument with a warm plucked sound, is Afghanistan's national instrument. A neighborhood in old Kabul called Kharabat was famous for its musicians." },
-    { "topic": "holidays", "text": "Nowruz, the New Year, arrives in Kabul on the first day of spring. Families picnic outdoors and sip haft mewa, a sweet drink made from seven kinds of dried fruit and nuts." },
-    { "topic": "people", "text": "Babur, the prince who went on to found the Mughal Empire in India, loved Kabul more than any other city. He asked to be buried in his favorite garden there, and he was." },
-    { "topic": "science", "text": "Because Kabul is so high up, the air is thinner and the sunshine feels stronger. Visitors from low places sometimes feel a little out of breath climbing its hills." },
-    { "topic": "fun", "text": "A deep blue stone called lapis lazuli has been dug from Afghan mountains for thousands of years and sold in Kabul's shops. Even ancient Egyptian pharaohs wore jewelry made from it." },
-    { "topic": "government", "text": "As the capital, Kabul is where Afghanistan's national government does its work, and where many other countries keep their embassies." }
+    {
+      "topic": "geography",
+      "text": "Kabul sits high in a mountain valley about 5,900 feet (1,800 meters) above sea level. That makes it one of the highest capital cities in the whole world.",
+      "levels": {
+        "starter": "Kabul is high up in the mountains! It is a very high capital.",
+        "early": "Kabul sits high in a mountain valley. It is one of the highest capitals in the world!",
+        "growing": "Kabul sits high in a mountain valley, about 5,900 feet above sea level. That makes it one of the highest capital cities in the whole world!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Snowy peaks of the Hindu Kush mountains rise all around Kabul. In winter the mountaintops turn white, and sometimes the city streets fill with snow too.",
+      "levels": {
+        "starter": "Snowy mountains are all around Kabul! Sometimes snow fills the streets.",
+        "early": "The Hindu Kush mountains rise all around Kabul. In winter, the tops turn white. Sometimes snow fills the streets too!",
+        "growing": "Snowy peaks of the Hindu Kush mountains rise all around Kabul. In winter, the mountaintops turn white. Sometimes the city streets fill with snow too!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Kabul River flows right through the middle of the city. It starts in the mountains west of Kabul and travels east all the way into Pakistan.",
+      "levels": {
+        "starter": "A river runs through Kabul. It goes all the way to Pakistan!",
+        "early": "The Kabul River flows through the middle of the city. It goes east all the way into Pakistan!",
+        "growing": "The Kabul River flows right through the middle of the city. It starts in the mountains west of Kabul. Then it travels east all the way into Pakistan!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Kabul is by far the biggest city in Afghanistan, with more than 4 million people. The city has grown so fast that houses climb up the steep hillsides.",
+      "levels": {
+        "starter": "Kabul is the biggest city in Afghanistan! Houses climb up the hills.",
+        "early": "Kabul is by far the biggest city in Afghanistan! It grew so fast that houses climb steep hills.",
+        "growing": "Kabul is by far the biggest city in Afghanistan, with more than 4 million people. It has grown so fast that houses climb up the steep hillsides!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Kabul is one of the oldest cities on Earth. People have lived here for more than 3,000 years, and it was a busy stop for traders on the ancient Silk Road.",
+      "levels": {
+        "starter": "Kabul is a very old city! Traders came here long ago.",
+        "early": "Kabul is one of the oldest cities on Earth! People have lived there for more than 3,000 years.",
+        "growing": "Kabul is one of the oldest cities on Earth. People have lived there for more than 3,000 years. It was a busy stop for traders on the ancient Silk Road!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Kabul became the capital of Afghanistan in the 1770s, more than 200 years ago, when a king named Timur Shah moved his court here from the city of Kandahar.",
+      "levels": {
+        "starter": "A king made Kabul the capital. That was long ago!",
+        "early": "Kabul became the capital of Afghanistan over 200 years ago. A king named Timur Shah moved his court there!",
+        "growing": "Kabul became the capital of Afghanistan in the 1770s, more than 200 years ago. A king named Timur Shah moved his court there from Kandahar."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Gardens of Babur are a set of green terraces climbing a hillside in Kabul, with fountains, fruit trees, and a little marble mosque. The gardens are about 500 years old.",
+      "levels": {
+        "starter": "Kabul has old gardens on a hill. They have fountains and fruit trees!",
+        "early": "The Gardens of Babur climb a hill in Kabul. They have fountains and fruit trees! They are about 500 years old.",
+        "growing": "The Gardens of Babur are green terraces climbing a hillside in Kabul. They have fountains, fruit trees, and a little marble mosque. The gardens are about 500 years old!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Bala Hissar is an ancient fortress on a hill above the old city of Kabul. Kings lived behind its thick walls for hundreds of years.",
+      "levels": {
+        "starter": "An old fort sits above Kabul. Kings lived there!",
+        "early": "Bala Hissar is an old fort above Kabul. Kings lived behind its thick walls for ages!",
+        "growing": "Bala Hissar is an ancient fortress on a hill above the old city of Kabul. For hundreds of years, kings lived behind its thick walls!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The bright yellow Shah-Do Shamshira Mosque stands beside the Kabul River in the middle of the city. Its name means King of Two Swords.",
+      "levels": {
+        "starter": "A bright yellow mosque is in Kabul. Its name means King of Two Swords!",
+        "early": "A bright yellow mosque stands by the Kabul River. Its name means King of Two Swords!",
+        "growing": "The bright yellow Shah-Do Shamshira Mosque stands beside the Kabul River. It is in the middle of the city. Its name means King of Two Swords!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Kite flying is a favorite pastime in Kabul. On windy days the sky above the rooftops fills with paper kites, and fliers try to cut each other's strings in friendly battles.",
+      "levels": {
+        "starter": "People in Kabul love to fly kites! Kites fill the sky.",
+        "early": "People in Kabul love flying kites! On windy days, paper kites fill the sky. Fliers try to cut each other's strings!",
+        "growing": "Kite flying is a favorite pastime in Kabul. On windy days, paper kites fill the sky above the rooftops. Fliers try to cut each other's strings in friendly battles!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Chicken Street is Kabul's most famous shopping street. Despite its name, it sells hand-knotted carpets, jewelry, and antiques instead of chickens.",
+      "levels": {
+        "starter": "Chicken Street is in Kabul. It does not sell chickens!",
+        "early": "Chicken Street is Kabul's most famous shopping street. But it sells carpets and jewelry, not chickens!",
+        "growing": "Chicken Street is Kabul's most famous shopping street. Despite its name, it sells hand-knotted carpets, jewelry, and antiques, not chickens!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Kabuli pulao is named after the city. It is a mountain of fluffy rice topped with sweet carrots, raisins, and tender lamb, and it is Afghanistan's national dish.",
+      "levels": {
+        "starter": "Kabuli pulao is a rice dish. It is named for Kabul!",
+        "early": "Kabuli pulao is named after Kabul. It is rice topped with carrots, raisins, and lamb! It is Afghanistan's national dish.",
+        "growing": "Kabuli pulao is named after the city. It is a mountain of fluffy rice topped with sweet carrots, raisins, and tender lamb. It is Afghanistan's national dish!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fresh naan bread comes out of clay ovens all over Kabul. The long, flat loaves can be bigger than a pillow, and families buy them hot every morning.",
+      "levels": {
+        "starter": "Kabul has big flat bread. Some can be bigger than a pillow!",
+        "early": "Fresh naan bread comes out of clay ovens in Kabul. A loaf can be bigger than a pillow!",
+        "growing": "Fresh naan bread comes out of clay ovens all over Kabul. The long, flat loaves can be bigger than a pillow! Families buy them hot every morning."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most people in Kabul speak Dari, a kind of Persian, and many also speak Pashto. Both are official languages of Afghanistan, and a friendly hello is salaam.",
+      "levels": {
+        "starter": "In Kabul, people say salaam for hello! Many speak Dari.",
+        "early": "Most people in Kabul speak Dari, and many speak Pashto. A friendly hello is salaam!",
+        "growing": "Most people in Kabul speak Dari, a kind of Persian, and many also speak Pashto. Both are official languages of Afghanistan. A friendly hello is salaam!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Nearly everyone in Kabul is Muslim. Five times a day, the call to prayer rings out from mosques across the city, and people pause to pray.",
+      "levels": {
+        "starter": "Almost everyone in Kabul is Muslim. A prayer call rings five times daily!",
+        "early": "Nearly everyone in Kabul is Muslim. Five times a day, a call to prayer rings out! People pause to pray.",
+        "growing": "Nearly everyone in Kabul is Muslim. Five times a day, the call to prayer rings out from mosques across the city. Then people pause to pray."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "The Pul-e Khishti Mosque, with its big blue dome, is the largest mosque in Kabul. It sits in the old city near the river and fills with thousands of people on Fridays.",
+      "levels": {
+        "starter": "Kabul's biggest mosque has a blue dome! Lots of people go on Fridays.",
+        "early": "The biggest mosque in Kabul has a big blue dome. It fills with thousands of people on Fridays!",
+        "growing": "The Pul-e Khishti Mosque, with its big blue dome, is the largest mosque in Kabul. It sits in the old city near the river. On Fridays, it fills with thousands of people!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Ka Faroshi bird market is a narrow alley in old Kabul where sellers keep singing canaries, finches, and partridges in little cages, so the whole alley chirps.",
+      "levels": {
+        "starter": "In old Kabul, a whole alley chirps! Birds sing in little cages.",
+        "early": "Ka Faroshi is a bird market in old Kabul. Sellers keep singing birds in little cages. The whole alley chirps!",
+        "growing": "The Ka Faroshi bird market is a narrow alley in old Kabul. Sellers keep singing canaries, finches, and partridges in little cages. The whole alley chirps!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Cricket is wildly popular in Kabul. Kids play with a bat and a tennis ball in alleys and parks, and the national team's big games bring the city to a standstill.",
+      "levels": {
+        "starter": "Kids in Kabul play cricket! They use a tennis ball.",
+        "early": "Cricket is very popular in Kabul! Kids play with a bat and tennis ball in alleys. Big national games stop the city!",
+        "growing": "Cricket is wildly popular in Kabul. Kids play with a bat and a tennis ball in alleys and parks. The national team's big games bring the city to a standstill!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Buzkashi is Afghanistan's traditional horseback game, and big matches are played on the edge of Kabul in winter. Riders race to grab a heavy leather bundle and carry it to a goal circle.",
+      "levels": {
+        "starter": "Riders near Kabul play buzkashi. They grab a heavy bundle!",
+        "early": "Buzkashi is a horse game played near Kabul in winter. Riders race to grab a heavy leather bundle!",
+        "growing": "Buzkashi is Afghanistan's traditional horseback game. Big matches are played on the edge of Kabul in winter. Riders race to grab a heavy leather bundle and carry it to a goal circle!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The rubab, a wooden stringed instrument with a warm plucked sound, is Afghanistan's national instrument. A neighborhood in old Kabul called Kharabat was famous for its musicians.",
+      "levels": {
+        "starter": "The rubab has strings. It makes a warm sound!",
+        "early": "The rubab is Afghanistan's national instrument. It is made of wood and has strings. It has a warm, plucked sound!",
+        "growing": "The rubab is a wooden stringed instrument with a warm plucked sound. It is Afghanistan's national instrument. A neighborhood in old Kabul called Kharabat was famous for its musicians!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Nowruz, the New Year, arrives in Kabul on the first day of spring. Families picnic outdoors and sip haft mewa, a sweet drink made from seven kinds of dried fruit and nuts.",
+      "levels": {
+        "starter": "Nowruz is a spring New Year. Families in Kabul have picnics!",
+        "early": "Nowruz is the New Year in Kabul. It comes on the first day of spring! Families have picnics outside.",
+        "growing": "Nowruz, the New Year, arrives in Kabul on the first day of spring. Families picnic outdoors. They sip haft mewa, a sweet drink of seven kinds of dried fruit and nuts!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Babur, the prince who went on to found the Mughal Empire in India, loved Kabul more than any other city. He asked to be buried in his favorite garden there, and he was.",
+      "levels": {
+        "starter": "A prince loved Kabul the most! His favorite garden was there.",
+        "early": "Prince Babur loved Kabul more than any other city! He asked to be buried in his favorite garden there.",
+        "growing": "Babur was a prince who founded the Mughal Empire in India. He loved Kabul more than any other city. He asked to be buried in his favorite garden there, and he was!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Because Kabul is so high up, the air is thinner and the sunshine feels stronger. Visitors from low places sometimes feel a little out of breath climbing its hills.",
+      "levels": {
+        "starter": "Kabul is very high up. The air is thin. The sun feels strong!",
+        "early": "Kabul is very high up, so the air is thin. The sun feels stronger! Some visitors get a little out of breath.",
+        "growing": "Kabul is so high up that the air is thinner. The sunshine feels stronger there too. Visitors from low places sometimes get a little out of breath on its hills!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "A deep blue stone called lapis lazuli has been dug from Afghan mountains for thousands of years and sold in Kabul's shops. Even ancient Egyptian pharaohs wore jewelry made from it.",
+      "levels": {
+        "starter": "Kabul shops sell a deep blue stone. Kings in old Egypt wore it!",
+        "early": "Kabul shops sell lapis lazuli, a deep blue stone. Even pharaohs in old Egypt wore jewelry made from it!",
+        "growing": "Lapis lazuli is a deep blue stone dug from Afghan mountains for thousands of years. It has long been sold in Kabul's shops. Even ancient Egyptian pharaohs wore jewelry made from it!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "As the capital, Kabul is where Afghanistan's national government does its work, and where many other countries keep their embassies.",
+      "levels": {
+        "starter": "Kabul is the capital of Afghanistan! Leaders work there.",
+        "early": "Kabul is the capital of Afghanistan. The national government does its work there!",
+        "growing": "As the capital, Kabul is where Afghanistan's national government does its work. Many other countries keep their embassies there too."
+      }
+    }
   ]
 }

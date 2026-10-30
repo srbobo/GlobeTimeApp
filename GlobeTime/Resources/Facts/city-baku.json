@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-aze",
   "facts": [
-    { "topic": "geography", "text": "Baku sits on the shore of the Caspian Sea, the biggest lake in the world, so big and salty that everyone calls it a sea." },
-    { "topic": "geography", "text": "Baku is the lowest capital city in the world. It lies about 90 feet below sea level, because the Caspian Sea itself is lower than the oceans." },
-    { "topic": "geography", "text": "Baku is a windy city, and many people say its name comes from old Persian words meaning city of winds. Strong gusts blow in off the sea most days." },
-    { "topic": "population", "text": "More than two million people live in Baku, about one of every four people in Azerbaijan." },
-    { "topic": "landmarks", "text": "The Flame Towers are three curvy skyscrapers shaped like flames. At night, thousands of lights turn them into giant flickering fires that can be seen all over Baku." },
-    { "topic": "landmarks", "text": "The Maiden Tower in Baku's Old City is a round stone tower about 95 feet tall, built around 800 years ago. Nobody is completely sure why it was built, and there are many legends." },
-    { "topic": "landmarks", "text": "Baku's Old City is surrounded by ancient stone walls. Inside are narrow lanes, a palace where kings called Shirvanshahs once lived, and old inns where traveling merchants stayed." },
-    { "topic": "landmarks", "text": "The Heydar Aliyev Center in Baku is a huge white building with hardly a straight line anywhere. Its roof flows down to the ground like a wave." },
-    { "topic": "landmarks", "text": "Baku Boulevard is a park along the sea where families stroll, ride the Ferris wheel, and eat ice cream. It stretches for miles along the Caspian shore." },
-    { "topic": "language", "text": "People in Baku speak Azerbaijani, which is close to Turkish, and many also speak Russian. A friendly hello is salam." },
-    { "topic": "food", "text": "The favorite dish in Baku is plov, fluffy rice cooked with saffron and topped with meat, chestnuts, and dried fruits. There are dozens of different kinds." },
-    { "topic": "food", "text": "In Baku, tea is served in small pear-shaped glasses, often with a spoonful of fruit jam on the side instead of sugar. Friends can sit and sip tea for hours." },
-    { "topic": "food", "text": "Kutab is a popular street food in Baku, a thin pancake folded over fillings like herbs, pumpkin, or meat and cooked on a hot griddle." },
-    { "topic": "culture", "text": "Azerbaijan is famous for its handwoven carpets, and the Carpet Museum in Baku is shaped like a giant rolled-up carpet!" },
-    { "topic": "culture", "text": "Pomegranates are a symbol of Azerbaijan, and in Baku they appear in art, on carpets, and in sauces and juices." },
-    { "topic": "religion", "text": "Most people in Baku are Muslim, and the city has beautiful mosques by the sea. Baku is also home to Christian churches and a synagogue, and people of different faiths live side by side." },
-    { "topic": "religion", "text": "Near Baku is an ancient fire temple called Ateshgah, where flames once burned from natural gas rising out of the ground, and people came from far away to worship at the fire." },
-    { "topic": "history", "text": "Baku was one of the first places in the world to pump oil from the ground. Around the year 1900, about half of all the oil in the world came from Baku!" },
-    { "topic": "history", "text": "Camel caravans on the Silk Road stopped in Baku long ago, and the Old City still has caravanserais, old inns built around courtyards where merchants and their camels rested." },
-    { "topic": "science", "text": "Natural gas seeps out of the ground around Baku and sometimes catches fire. On a hillside called Yanar Dag, flames have been burning nonstop for more than 60 years. That is why Azerbaijan is called the Land of Fire." },
-    { "topic": "science", "text": "Out in the Caspian Sea near Baku is a town built on stilts and old ships, where oil workers live. It has miles of roads over the water." },
-    { "topic": "animals", "text": "The Caspian seal lives only in the Caspian Sea and nowhere else on Earth. Giant sturgeon, fish that can live 100 years, also swim in the sea near Baku." },
-    { "topic": "sports", "text": "Chess is hugely popular in Baku, and world chess champion Garry Kasparov was born there. Formula One race cars also zoom through the city's streets around the old walls." },
-    { "topic": "music", "text": "Azerbaijan's traditional music is called mugham, with singers and players of the tar, a long-necked stringed instrument. Baku's music center is shaped like a giant tar!" },
-    { "topic": "holidays", "text": "Novruz, the spring new year, is Baku's happiest holiday. Families grow trays of wheat sprouts, bake sweet pastries, and children jump over small bonfires for good luck." }
+    {
+      "topic": "geography",
+      "text": "Baku sits on the shore of the Caspian Sea, the biggest lake in the world, so big and salty that everyone calls it a sea.",
+      "levels": {
+        "starter": "Baku is by the Caspian Sea. It is the world's biggest lake!",
+        "early": "Baku sits by the Caspian Sea, the world's biggest lake. People call it a sea because it is so big!",
+        "growing": "Baku sits on the shore of the Caspian Sea, the biggest lake in the world. It is so big and salty that everyone calls it a sea!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Baku is the lowest capital city in the world. It lies about 90 feet below sea level, because the Caspian Sea itself is lower than the oceans.",
+      "levels": {
+        "starter": "Baku is the world's lowest capital. It sits below sea level!",
+        "early": "Baku is the lowest capital city in the world! It is about 90 feet below sea level.",
+        "growing": "Baku is the lowest capital city in the world, about 90 feet below sea level. That is because the Caspian Sea is lower than the oceans!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Baku is a windy city, and many people say its name comes from old Persian words meaning city of winds. Strong gusts blow in off the sea most days.",
+      "levels": {
+        "starter": "Baku is a windy city! Its name may mean city of winds.",
+        "early": "Baku is a windy city. Many people say its name means city of winds! Strong winds blow off the sea most days.",
+        "growing": "Baku is a windy city. Many people say its name comes from old Persian words meaning city of winds. Strong gusts blow in from the sea on most days."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than two million people live in Baku, about one of every four people in Azerbaijan.",
+      "levels": {
+        "starter": "So many people live in Baku!",
+        "early": "More than two million people live in Baku. That is about one of every four people in Azerbaijan!",
+        "growing": "Baku is home to more than two million people. That is about one of every four people in Azerbaijan!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Flame Towers are three curvy skyscrapers shaped like flames. At night, thousands of lights turn them into giant flickering fires that can be seen all over Baku.",
+      "levels": {
+        "starter": "The Flame Towers look like fire! They glow at night.",
+        "early": "The Flame Towers are three curvy skyscrapers shaped like flames. At night, lights make them look like fires!",
+        "growing": "The Flame Towers are three curvy skyscrapers shaped like flames. At night, thousands of lights turn them into giant flickering fires! You can see them all over Baku."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Maiden Tower in Baku's Old City is a round stone tower about 95 feet tall, built around 800 years ago. Nobody is completely sure why it was built, and there are many legends.",
+      "levels": {
+        "starter": "The Maiden Tower is very old. No one is sure why!",
+        "early": "The Maiden Tower in Baku is about 800 years old. Nobody is sure why it was built!",
+        "growing": "Baku's Maiden Tower is a round stone tower about 95 feet tall. It was built around 800 years ago. Nobody is completely sure why, and there are many legends."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Baku's Old City is surrounded by ancient stone walls. Inside are narrow lanes, a palace where kings called Shirvanshahs once lived, and old inns where traveling merchants stayed.",
+      "levels": {
+        "starter": "Old walls go around Baku's Old City. Inside is a palace!",
+        "early": "Baku's Old City has old stone walls around it. Inside are narrow lanes, a palace, and old inns!",
+        "growing": "Baku's Old City is surrounded by ancient stone walls. Inside are narrow lanes and a palace where kings called Shirvanshahs once lived. There are old inns where traveling merchants stayed."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Heydar Aliyev Center in Baku is a huge white building with hardly a straight line anywhere. Its roof flows down to the ground like a wave.",
+      "levels": {
+        "starter": "The Heydar Aliyev Center is white. Its roof is like a big wave!",
+        "early": "The Heydar Aliyev Center is a huge white building. It has hardly a straight line! Its roof flows down like a wave.",
+        "growing": "The Heydar Aliyev Center in Baku is a huge white building. It has hardly a straight line anywhere! Its roof flows down to the ground like a wave."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Baku Boulevard is a park along the sea where families stroll, ride the Ferris wheel, and eat ice cream. It stretches for miles along the Caspian shore.",
+      "levels": {
+        "starter": "Baku Boulevard is by the sea. Families walk and eat ice cream!",
+        "early": "Baku Boulevard is a park along the sea. Families stroll, ride the Ferris wheel, and eat ice cream!",
+        "growing": "Baku Boulevard is a park that stretches for miles along the Caspian shore. Families stroll there, ride the Ferris wheel, and eat ice cream!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Baku speak Azerbaijani, which is close to Turkish, and many also speak Russian. A friendly hello is salam.",
+      "levels": {
+        "starter": "In Baku, people say salam. It means hello!",
+        "early": "People in Baku speak Azerbaijani. Many also speak Russian. A friendly hello is salam!",
+        "growing": "People in Baku speak Azerbaijani, a language close to Turkish. Many also speak Russian. To say a friendly hello, you say salam!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The favorite dish in Baku is plov, fluffy rice cooked with saffron and topped with meat, chestnuts, and dried fruits. There are dozens of different kinds.",
+      "levels": {
+        "starter": "Baku's favorite food is plov. It is rice with meat and fruit!",
+        "early": "The favorite dish in Baku is plov. It is fluffy rice with meat, chestnuts, and dried fruit!",
+        "growing": "Plov is the favorite dish in Baku. It is fluffy rice cooked with saffron and topped with meat, chestnuts, and dried fruits. There are dozens of kinds!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "In Baku, tea is served in small pear-shaped glasses, often with a spoonful of fruit jam on the side instead of sugar. Friends can sit and sip tea for hours.",
+      "levels": {
+        "starter": "In Baku, tea comes in small glasses. Jam goes with it, not sugar!",
+        "early": "In Baku, tea comes in small pear-shaped glasses. People often have fruit jam with it instead of sugar!",
+        "growing": "In Baku, tea is served in small glasses shaped like pears. A spoonful of fruit jam often comes on the side instead of sugar. Friends can sip tea for hours!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Kutab is a popular street food in Baku, a thin pancake folded over fillings like herbs, pumpkin, or meat and cooked on a hot griddle.",
+      "levels": {
+        "starter": "Kutab is a thin pancake. It can have pumpkin inside!",
+        "early": "Kutab is a popular street food in Baku. It is a thin pancake filled with herbs or meat!",
+        "growing": "Kutab is a popular street food in Baku. Cooks fold a thin pancake over fillings like herbs, pumpkin, or meat. Then it cooks on a hot griddle."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Azerbaijan is famous for its handwoven carpets, and the Carpet Museum in Baku is shaped like a giant rolled-up carpet!",
+      "levels": {
+        "starter": "Baku has a carpet museum. It looks like a rolled-up carpet!",
+        "early": "Azerbaijan is famous for its handwoven carpets. The Carpet Museum in Baku looks like a rolled-up carpet!",
+        "growing": "Azerbaijan is famous for its carpets, which are woven by hand. In Baku, the Carpet Museum is shaped like a giant rolled-up carpet!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Pomegranates are a symbol of Azerbaijan, and in Baku they appear in art, on carpets, and in sauces and juices.",
+      "levels": {
+        "starter": "Pomegranates are a sign of Azerbaijan. Baku has them in art!",
+        "early": "Pomegranates are a symbol of Azerbaijan. In Baku, you see them in art and on carpets!",
+        "growing": "Pomegranates are a symbol of Azerbaijan. In Baku, they appear in art and on carpets. People also use them in sauces and juices!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Baku are Muslim, and the city has beautiful mosques by the sea. Baku is also home to Christian churches and a synagogue, and people of different faiths live side by side.",
+      "levels": {
+        "starter": "Most people in Baku are Muslim. Different faiths live side by side!",
+        "early": "Most people in Baku are Muslim. Baku also has churches and a synagogue. Different faiths live side by side!",
+        "growing": "Most people in Baku are Muslim, and the city has beautiful mosques by the sea. Baku also has Christian churches and a synagogue. People of different faiths live side by side."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Near Baku is an ancient fire temple called Ateshgah, where flames once burned from natural gas rising out of the ground, and people came from far away to worship at the fire.",
+      "levels": {
+        "starter": "Near Baku is an old fire temple. Flames came up from the ground!",
+        "early": "Near Baku is an ancient fire temple called Ateshgah. Flames once burned there from gas in the ground!",
+        "growing": "Near Baku is an ancient fire temple called Ateshgah. Flames once burned there from natural gas rising out of the ground. People came from far away to worship at the fire."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Baku was one of the first places in the world to pump oil from the ground. Around the year 1900, about half of all the oil in the world came from Baku!",
+      "levels": {
+        "starter": "Long ago, Baku pumped lots of oil. It was about half the world's!",
+        "early": "Baku was one of the first places to pump oil. Around 1900, about half the world's oil came from Baku!",
+        "growing": "Baku was one of the first places in the world to pump oil. Around the year 1900, about half of all the world's oil came from Baku!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Camel caravans on the Silk Road stopped in Baku long ago, and the Old City still has caravanserais, old inns built around courtyards where merchants and their camels rested.",
+      "levels": {
+        "starter": "Silk Road camels stopped in Baku! Old inns for them are still there.",
+        "early": "Camel caravans on the Silk Road stopped in Baku. The Old City still has their old inns!",
+        "growing": "Long ago, camel caravans on the Silk Road stopped in Baku. The Old City still has caravanserais, old inns built around courtyards. Merchants and their camels rested there."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Natural gas seeps out of the ground around Baku and sometimes catches fire. On a hillside called Yanar Dag, flames have been burning nonstop for more than 60 years. That is why Azerbaijan is called the Land of Fire.",
+      "levels": {
+        "starter": "A hill near Baku is on fire! It has burned a long time.",
+        "early": "Gas leaks from the ground near Baku. On Yanar Dag, flames have burned for over 60 years!",
+        "growing": "Natural gas seeps out of the ground around Baku. On a hill called Yanar Dag, flames have burned nonstop for over 60 years! So Azerbaijan is called the Land of Fire."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Out in the Caspian Sea near Baku is a town built on stilts and old ships, where oil workers live. It has miles of roads over the water.",
+      "levels": {
+        "starter": "Near Baku, a town sits on stilts. It is out in the sea!",
+        "early": "Near Baku, oil workers live in a town on stilts. It has miles of roads over the water!",
+        "growing": "Out in the Caspian Sea near Baku, a town stands on stilts and old ships. Oil workers live there. It has miles of roads over the water!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Caspian seal lives only in the Caspian Sea and nowhere else on Earth. Giant sturgeon, fish that can live 100 years, also swim in the sea near Baku.",
+      "levels": {
+        "starter": "Caspian seals live nowhere else on Earth! Big fish there can live very long.",
+        "early": "The Caspian seal lives only in the Caspian Sea. Giant sturgeon fish there can live 100 years!",
+        "growing": "The Caspian seal lives only in the Caspian Sea, and nowhere else on Earth. Giant sturgeon, fish that can live 100 years, also swim near Baku."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Chess is hugely popular in Baku, and world chess champion Garry Kasparov was born there. Formula One race cars also zoom through the city's streets around the old walls.",
+      "levels": {
+        "starter": "People in Baku love chess! Race cars zoom there too.",
+        "early": "Chess is very popular in Baku. Garry Kasparov, a world chess champion, was born there!",
+        "growing": "Chess is hugely popular in Baku, where world champion Garry Kasparov was born. Formula One race cars also zoom through the streets around the old walls!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Azerbaijan's traditional music is called mugham, with singers and players of the tar, a long-necked stringed instrument. Baku's music center is shaped like a giant tar!",
+      "levels": {
+        "starter": "The tar has strings. Baku's music center looks like one!",
+        "early": "Mugham music uses the tar, a long-necked string instrument. Baku's music center is shaped like a giant tar!",
+        "growing": "Azerbaijan's traditional music is called mugham. It has singers and players of the tar, a long-necked instrument with strings. Baku's music center is shaped like a giant tar!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Novruz, the spring new year, is Baku's happiest holiday. Families grow trays of wheat sprouts, bake sweet pastries, and children jump over small bonfires for good luck.",
+      "levels": {
+        "starter": "Novruz is the spring new year! Kids hop over small fires for luck.",
+        "early": "Novruz, the spring new year, is Baku's happiest holiday. Families grow wheat sprouts and bake sweet pastries!",
+        "growing": "Novruz, the spring new year, is the happiest holiday in Baku. Families grow trays of wheat sprouts and bake sweet pastries. Children jump over small bonfires for good luck!"
+      }
+    }
   ]
 }

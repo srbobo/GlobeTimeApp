@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-europe",
   "facts": [
-    { "topic": "geography", "text": "Germany is in the heart of Europe and shares borders with nine countries: Denmark, Poland, the Czech Republic, Austria, Switzerland, France, Luxembourg, Belgium, and the Netherlands." },
-    { "topic": "geography", "text": "Germany's highest mountain is the Zugspitze, about 9,700 feet tall, in the Alps on the border with Austria. Snow stays on top for most of the year." },
-    { "topic": "geography", "text": "The Rhine River flows through Germany past vineyards and dozens of castles perched on cliffs. It is one of the busiest rivers in Europe for boats and barges." },
-    { "topic": "geography", "text": "The Black Forest in southwest Germany is a land of dark, dense evergreen trees. Cuckoo clocks were first made there, and the Danube River begins there too." },
-    { "topic": "language", "text": "People in Germany speak German. German likes to glue words together, so a single word can be very long, like Streichholzschachtel, which means matchbox!" },
-    { "topic": "population", "text": "About 84 million people live in Germany, more than in any other country in the European Union." },
-    { "topic": "population", "text": "Berlin, the capital, is Germany's largest city, with about 3.7 million people. Hamburg, Munich, and Cologne are other big German cities." },
-    { "topic": "landmarks", "text": "The Brandenburg Gate in Berlin is a huge stone gateway topped by a statue of a chariot pulled by four horses." },
-    { "topic": "landmarks", "text": "Neuschwanstein Castle in Bavaria, with its white towers on a mountainside, looks like it came from a fairy tale. It helped inspire the Sleeping Beauty castle at Disneyland." },
-    { "topic": "landmarks", "text": "Cologne Cathedral took more than 600 years to finish. Its two towers are about 515 feet tall, and you can climb more than 500 steps to the top." },
-    { "topic": "culture", "text": "Germany is famous for its fairy tales. The Brothers Grimm collected stories like Cinderella, Hansel and Gretel, Snow White, and Rapunzel about 200 years ago." },
-    { "topic": "culture", "text": "Every autumn, Munich hosts Oktoberfest, the biggest folk festival in the world, with giant tents, brass bands, pretzels, and carnival rides. Millions of people come." },
-    { "topic": "culture", "text": "In Bavaria, people still wear traditional clothes for festivals: leather shorts called lederhosen for boys and men, and dresses called dirndls for girls and women." },
-    { "topic": "food", "text": "Germany makes more than 1,500 kinds of sausages, called wurst. Bratwurst are grilled, and they are often served with mustard in a crusty bun." },
-    { "topic": "food", "text": "Soft pretzels, dark rye bread, and hundreds of other kinds of bread come from Germany. Germans love bread so much that there is even a bread museum!" },
-    { "topic": "food", "text": "Black Forest cake is a chocolate cake with layers of whipped cream and cherries. Gummy bears were also invented in Germany, about 100 years ago." },
-    { "topic": "religion", "text": "Many Germans are Christian, some Catholic and some Protestant. The Protestant church began in Germany when Martin Luther posted his ideas on a church door more than 500 years ago." },
-    { "topic": "history", "text": "Johannes Gutenberg of Germany built a printing press with movable metal letters about 570 years ago. Before that, every book had to be copied by hand." },
-    { "topic": "history", "text": "Germany was once hundreds of little kingdoms and dukedoms, each with its own castle and ruler. They joined together to become one country in 1871." },
-    { "topic": "science", "text": "Albert Einstein, one of the greatest scientists ever, was born in Germany. German inventors also gave the world the automobile, the diesel engine, and the X-ray." },
-    { "topic": "animals", "text": "Germany's forests are home to red deer, wild boar, foxes, and badgers. White storks build huge nests on village rooftops and chimneys every summer." },
-    { "topic": "sports", "text": "Soccer is by far the favorite sport in Germany. Nearly every village has its own club, and the biggest stadiums hold more than 70,000 cheering fans." },
-    { "topic": "music", "text": "Some of the most famous composers in history were German, including Johann Sebastian Bach and Ludwig van Beethoven, who kept writing music even after he went deaf." },
-    { "topic": "holidays", "text": "Many Christmas traditions come from Germany, like decorating evergreen trees, opening Advent calendars, and visiting Christmas markets with gingerbread and twinkling lights." },
-    { "topic": "fun", "text": "Germany's highways are called the Autobahn, and on some stretches there is no speed limit at all. Cars zoom by faster than anywhere else in Europe." }
+    {
+      "topic": "geography",
+      "text": "Germany is in the heart of Europe and shares borders with nine countries: Denmark, Poland, the Czech Republic, Austria, Switzerland, France, Luxembourg, Belgium, and the Netherlands.",
+      "levels": {
+        "starter": "Germany is in the middle of Europe. It has nine neighbors!",
+        "early": "Germany is in the heart of Europe. It shares borders with nine countries!",
+        "growing": "Germany is in the heart of Europe. It shares borders with nine countries, including France, Poland, Austria, and Denmark."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Germany's highest mountain is the Zugspitze, about 9,700 feet tall, in the Alps on the border with Austria. Snow stays on top for most of the year.",
+      "levels": {
+        "starter": "Germany's tallest mountain is the Zugspitze. It has snow most of the year!",
+        "early": "The Zugspitze is Germany's highest mountain. It is about 9,700 feet tall! Snow stays on top most of the year.",
+        "growing": "Germany's highest mountain is the Zugspitze, in the Alps on the border with Austria. It is about 9,700 feet tall. Its top is snowy for most of the year."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Rhine River flows through Germany past vineyards and dozens of castles perched on cliffs. It is one of the busiest rivers in Europe for boats and barges.",
+      "levels": {
+        "starter": "The Rhine flows past lots of castles! Lots of boats go on it.",
+        "early": "The Rhine River flows past dozens of castles on cliffs! It is one of Europe's busiest rivers.",
+        "growing": "In Germany, the Rhine River flows past vineyards and dozens of castles perched on cliffs. Lots of boats and barges travel on it, making it one of Europe's busiest rivers."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Black Forest in southwest Germany is a land of dark, dense evergreen trees. Cuckoo clocks were first made there, and the Danube River begins there too.",
+      "levels": {
+        "starter": "The Black Forest is dark and thick. Cuckoo clocks were first made there!",
+        "early": "The Black Forest is full of dark evergreen trees. The first cuckoo clocks were made there!",
+        "growing": "The Black Forest, in southwest Germany, is thick with dark evergreen trees. Cuckoo clocks were first made there. The Danube River also begins there!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Germany speak German. German likes to glue words together, so a single word can be very long, like Streichholzschachtel, which means matchbox!",
+      "levels": {
+        "starter": "German words can be so long! They glue words together.",
+        "early": "People in Germany speak German. German likes to glue words together. One word can be very long!",
+        "growing": "People in Germany speak German, which likes to glue words together. A single word can be very long, like Streichholzschachtel, which means matchbox!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 84 million people live in Germany, more than in any other country in the European Union.",
+      "levels": {
+        "starter": "So many people live in Germany!",
+        "early": "About 84 million people live in Germany. That is the most in the European Union!",
+        "growing": "About 84 million people live in Germany. No other country in the European Union has more people!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Berlin, the capital, is Germany's largest city, with about 3.7 million people. Hamburg, Munich, and Cologne are other big German cities.",
+      "levels": {
+        "starter": "Berlin is the biggest city in Germany! It is the capital too.",
+        "early": "Berlin is Germany's capital and biggest city. Hamburg and Munich are big cities too!",
+        "growing": "Berlin is the capital and the largest city in Germany, with about 3.7 million people. Other big German cities include Hamburg, Munich, and Cologne."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Brandenburg Gate in Berlin is a huge stone gateway topped by a statue of a chariot pulled by four horses.",
+      "levels": {
+        "starter": "Berlin has the Brandenburg Gate. Its statue has four horses!",
+        "early": "The Brandenburg Gate in Berlin is a huge stone gate. On top, a statue shows four horses pulling a chariot!",
+        "growing": "The Brandenburg Gate in Berlin is a huge stone gateway. On top is a statue of a chariot pulled by four horses."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Neuschwanstein Castle in Bavaria, with its white towers on a mountainside, looks like it came from a fairy tale. It helped inspire the Sleeping Beauty castle at Disneyland.",
+      "levels": {
+        "starter": "Neuschwanstein Castle looks like a fairy tale! It has white towers.",
+        "early": "Neuschwanstein Castle has white towers on a mountain. It helped inspire a famous Disneyland castle!",
+        "growing": "Neuschwanstein Castle in Bavaria has white towers on a mountainside. It looks like it came from a fairy tale! It helped inspire the Sleeping Beauty castle at Disneyland."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Cologne Cathedral took more than 600 years to finish. Its two towers are about 515 feet tall, and you can climb more than 500 steps to the top.",
+      "levels": {
+        "starter": "Cologne Cathedral took so long to build! You can climb lots of steps.",
+        "early": "Cologne Cathedral took more than 600 years to finish! You can climb over 500 steps to the top.",
+        "growing": "Cologne Cathedral took more than 600 years to finish. Its two towers are about 515 feet tall. You can climb more than 500 steps to the top!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Germany is famous for its fairy tales. The Brothers Grimm collected stories like Cinderella, Hansel and Gretel, Snow White, and Rapunzel about 200 years ago.",
+      "levels": {
+        "starter": "Germany is famous for fairy tales! The Brothers Grimm collected many.",
+        "early": "Germany is famous for its fairy tales. The Brothers Grimm collected Cinderella and Snow White!",
+        "growing": "Germany is famous for fairy tales. About 200 years ago, the Brothers Grimm collected stories like Cinderella, Snow White, and Rapunzel."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Every autumn, Munich hosts Oktoberfest, the biggest folk festival in the world, with giant tents, brass bands, pretzels, and carnival rides. Millions of people come.",
+      "levels": {
+        "starter": "Munich has a giant party each fall! Lots of people come.",
+        "early": "Every fall, Munich has Oktoberfest. It is the biggest folk festival in the world!",
+        "growing": "Every autumn, Munich hosts Oktoberfest, the world's biggest folk festival. It has giant tents, brass bands, pretzels, and carnival rides. Millions of people come!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Bavaria, people still wear traditional clothes for festivals: leather shorts called lederhosen for boys and men, and dresses called dirndls for girls and women.",
+      "levels": {
+        "starter": "Bavarians dress up for festivals. Boys wear leather shorts!",
+        "early": "In Bavaria, people wear special clothes for festivals. Boys wear lederhosen and girls wear dirndls!",
+        "growing": "In Bavaria, people still wear traditional clothes for festivals. Boys and men wear leather shorts called lederhosen. Girls and women wear dresses called dirndls."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Germany makes more than 1,500 kinds of sausages, called wurst. Bratwurst are grilled, and they are often served with mustard in a crusty bun.",
+      "levels": {
+        "starter": "Germany has lots of kinds of sausage! Some come in a bun.",
+        "early": "Germany makes more than 1,500 kinds of sausages! Bratwurst are grilled and often eaten in a bun.",
+        "growing": "Germany makes more than 1,500 kinds of sausages, called wurst. Bratwurst are grilled and often served in a crusty bun with mustard."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Soft pretzels, dark rye bread, and hundreds of other kinds of bread come from Germany. Germans love bread so much that there is even a bread museum!",
+      "levels": {
+        "starter": "Germany has lots of bread. It even has a bread museum!",
+        "early": "Hundreds of kinds of bread come from Germany. There is even a bread museum!",
+        "growing": "Soft pretzels, dark rye bread, and hundreds of other breads come from Germany. Germans love bread so much that they even have a bread museum!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Black Forest cake is a chocolate cake with layers of whipped cream and cherries. Gummy bears were also invented in Germany, about 100 years ago.",
+      "levels": {
+        "starter": "Gummy bears were first made in Germany! Black Forest cake has cherries.",
+        "early": "Black Forest cake is chocolate cake with cream and cherries. Gummy bears come from Germany too!",
+        "growing": "Black Forest cake is a chocolate cake layered with whipped cream and cherries. Gummy bears were also invented in Germany, about 100 years ago!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many Germans are Christian, some Catholic and some Protestant. The Protestant church began in Germany when Martin Luther posted his ideas on a church door more than 500 years ago.",
+      "levels": {
+        "starter": "Many Germans are Christian. Some are Catholic. Some are Protestant.",
+        "early": "Many Germans are Christian. The Protestant church began in Germany long ago. Martin Luther posted his ideas on a church door!",
+        "growing": "Many Germans are Christian, some Catholic and some Protestant. More than 500 years ago, Martin Luther posted his ideas on a church door. That was the start of the Protestant church."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Johannes Gutenberg of Germany built a printing press with movable metal letters about 570 years ago. Before that, every book had to be copied by hand.",
+      "levels": {
+        "starter": "Long ago, books were copied by hand. Then Gutenberg built a press!",
+        "early": "Johannes Gutenberg of Germany built a printing press. Before that, every book was copied by hand!",
+        "growing": "About 570 years ago, Germany's Johannes Gutenberg built a printing press with movable metal letters. Before that, every book had to be copied by hand."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Germany was once hundreds of little kingdoms and dukedoms, each with its own castle and ruler. They joined together to become one country in 1871.",
+      "levels": {
+        "starter": "Germany was once lots of little lands. Then they joined into one!",
+        "early": "Germany was once hundreds of little kingdoms. Each had its own castle and ruler! They joined together in 1871.",
+        "growing": "Long ago, Germany was hundreds of little kingdoms and dukedoms. Each one had its own castle and ruler. In 1871, they joined together to become one country."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Albert Einstein, one of the greatest scientists ever, was born in Germany. German inventors also gave the world the automobile, the diesel engine, and the X-ray.",
+      "levels": {
+        "starter": "A great scientist was born in Germany. His name was Albert Einstein!",
+        "early": "Albert Einstein, a great scientist, was born in Germany. German inventors also gave us the car and the X-ray!",
+        "growing": "One of the greatest scientists ever, Albert Einstein, was born in Germany. The automobile, the diesel engine, and the X-ray were also invented by Germans."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Germany's forests are home to red deer, wild boar, foxes, and badgers. White storks build huge nests on village rooftops and chimneys every summer.",
+      "levels": {
+        "starter": "Foxes and deer live in German forests. Storks nest on roofs!",
+        "early": "Red deer, wild boar, and foxes live in Germany's forests. White storks build huge nests on rooftops!",
+        "growing": "Germany's forests are home to red deer, wild boar, foxes, and badgers. Every summer, white storks build huge nests on village rooftops and chimneys!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is by far the favorite sport in Germany. Nearly every village has its own club, and the biggest stadiums hold more than 70,000 cheering fans.",
+      "levels": {
+        "starter": "Germans love soccer the most! Almost every village has a team.",
+        "early": "Soccer is by far Germany's favorite sport. Nearly every village has its own club!",
+        "growing": "In Germany, soccer is by far the favorite sport. Almost every village has its own club. The biggest stadiums fit more than 70,000 cheering fans!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Some of the most famous composers in history were German, including Johann Sebastian Bach and Ludwig van Beethoven, who kept writing music even after he went deaf.",
+      "levels": {
+        "starter": "Beethoven was German. He wrote music after he went deaf!",
+        "early": "Bach and Beethoven were famous German composers. Beethoven kept writing music even after he went deaf!",
+        "growing": "Some of history's most famous composers were German, like Bach and Beethoven. Beethoven kept writing music even after he went deaf!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Many Christmas traditions come from Germany, like decorating evergreen trees, opening Advent calendars, and visiting Christmas markets with gingerbread and twinkling lights.",
+      "levels": {
+        "starter": "Christmas trees come from Germany! So do Christmas markets.",
+        "early": "Many Christmas traditions come from Germany. Advent calendars are one of them!",
+        "growing": "Many Christmas traditions come from Germany. Decorated evergreen trees and Advent calendars are two of them. So are Christmas markets with gingerbread and twinkling lights!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Germany's highways are called the Autobahn, and on some stretches there is no speed limit at all. Cars zoom by faster than anywhere else in Europe.",
+      "levels": {
+        "starter": "Some German roads have no speed limit! Cars zoom so fast.",
+        "early": "Germany's highways are called the Autobahn. Some parts have no speed limit at all!",
+        "growing": "Germany's highways are called the Autobahn. On some stretches, there is no speed limit. Cars zoom by faster than anywhere else in Europe!"
+      }
+    }
   ]
 }

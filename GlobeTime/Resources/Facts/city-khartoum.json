@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-sdn",
   "facts": [
-    { "topic": "geography", "text": "Khartoum is the capital of Sudan, and it sits at one of the most famous meeting places on Earth: the spot where the Blue Nile and the White Nile join to form the mighty Nile River." },
-    { "topic": "geography", "text": "Khartoum is really three cities in one. Khartoum, Khartoum North, and Omdurman sit on three sides of the rivers and are joined together by bridges." },
-    { "topic": "geography", "text": "Khartoum lies at the edge of the Sahara, and it is one of the hottest capital cities in the world. For months each year, afternoons climb above 100 degrees Fahrenheit (38 degrees Celsius)." },
-    { "topic": "population", "text": "More than 5 million people live in Khartoum and the two cities joined to it, making it one of the biggest urban areas in all of Africa." },
-    { "topic": "history", "text": "Khartoum grew up about 200 years ago as a trading town where the two Niles meet. Boats carried goods up and down the river to Egypt and far to the south." },
-    { "topic": "history", "text": "Many people say the name Khartoum comes from an Arabic word for elephant's trunk, because the narrow strip of land between the two rivers curves like a trunk." },
-    { "topic": "landmarks", "text": "At a spot in Khartoum called al-Mogran, you can watch the two Niles come together. The Blue Nile's darker water and the White Nile's paler water flow side by side before they slowly mix." },
-    { "topic": "landmarks", "text": "The Sudan National Museum in Khartoum has whole ancient temples in its garden! They were moved stone by stone from the north when a huge lake was created behind a dam." },
-    { "topic": "landmarks", "text": "The Omdurman market, across the river from downtown Khartoum, is one of the largest open-air markets in Africa, with lanes full of spices, gold, baskets, and bright cloth." },
-    { "topic": "culture", "text": "All over Khartoum, women called tea ladies set up tiny stools and charcoal stoves on the sidewalk. They brew sweet spiced tea and coffee for people to sip and chat." },
-    { "topic": "culture", "text": "Many men in Khartoum wear a long white robe called a jalabiya and a wrapped turban, while women wear a tobe, a long piece of bright, patterned cloth draped around the body." },
-    { "topic": "food", "text": "Breakfast in Khartoum often means ful, warm mashed fava beans drizzled with oil and eaten with bread. Friends share it from one big bowl." },
-    { "topic": "food", "text": "Kisra is a paper-thin bread made from sorghum grain, cooked on a hot plate. People in Khartoum tear off pieces to scoop up thick stews called mullah." },
-    { "topic": "language", "text": "Arabic is the main language in Khartoum, spoken with a Sudanese accent and flavor. Many people also speak English, and some families speak Nubian languages from the north." },
-    { "topic": "religion", "text": "Most people in Khartoum are Muslim, and the call to prayer sounds from mosques five times a day. The city also has Christian churches, including a cathedral downtown." },
-    { "topic": "religion", "text": "On Friday afternoons, Sufi worshippers gather at a tomb in Omdurman to drum, chant, and whirl in green and red robes until the sun goes down." },
-    { "topic": "animals", "text": "In Omdurman there is a camel market where hundreds of camels are bought and sold. Camels can go days without a drink, which is handy in the desert around Khartoum." },
-    { "topic": "sports", "text": "Soccer is the passion of Khartoum. Two famous teams from Omdurman, Al-Hilal and Al-Merreikh, have a rivalry that packs stadiums and gets the whole city talking." },
-    { "topic": "music", "text": "Music in Khartoum often features the oud, a pear-shaped stringed instrument, and the tambour, a small lyre. Wedding parties go late into the night with drumming and dancing." },
-    { "topic": "science", "text": "In late summer, heavy rains in the mountains of Ethiopia send a flood of water and dark soil down the Blue Nile, and the river in Khartoum rises and turns a muddy brown." },
-    { "topic": "science", "text": "Sometimes a towering wall of dust called a haboob rolls across Khartoum. The sky turns orange, and people hurry inside until the wind passes." },
-    { "topic": "holidays", "text": "During Ramadan, people in Khartoum set out food on mats by the roadside at sunset and wave down travelers and strangers to join them in breaking the day's fast." },
-    { "topic": "holidays", "text": "For the Mawlid holiday, squares in Khartoum fill with stalls selling colorful sugar candies, including pink sugar dolls and sugar horses that kids look forward to all year." },
-    { "topic": "government", "text": "Khartoum is where Sudan's national government has its offices. The Republican Palace, where the country's leaders work, stands on the bank of the Blue Nile." },
-    { "topic": "people", "text": "In 1863, the explorers John Speke and James Grant floated down the Nile into Khartoum after a long journey to find where the great river begins." }
+    {
+      "topic": "geography",
+      "text": "Khartoum is the capital of Sudan, and it sits at one of the most famous meeting places on Earth: the spot where the Blue Nile and the White Nile join to form the mighty Nile River.",
+      "levels": {
+        "starter": "Two rivers meet in Khartoum. They make the Nile!",
+        "early": "Khartoum is the capital of Sudan. There, the Blue Nile and White Nile join together! They form the Nile.",
+        "growing": "Khartoum is the capital of Sudan. There, the Blue Nile and White Nile join to form the mighty Nile. This is one of the most famous meeting places on Earth!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Khartoum is really three cities in one. Khartoum, Khartoum North, and Omdurman sit on three sides of the rivers and are joined together by bridges.",
+      "levels": {
+        "starter": "Khartoum is three cities in one! Bridges join them.",
+        "early": "Khartoum is really three cities in one! Bridges over the rivers join them together.",
+        "growing": "Khartoum is really three cities in one. Khartoum, Khartoum North, and Omdurman sit on three sides of the rivers. Bridges join them together."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Khartoum lies at the edge of the Sahara, and it is one of the hottest capital cities in the world. For months each year, afternoons climb above 100 degrees Fahrenheit (38 degrees Celsius).",
+      "levels": {
+        "starter": "Khartoum is by the Sahara. It gets very, very hot!",
+        "early": "Khartoum is one of the world's hottest capitals. For months, afternoons go above 100 degrees Fahrenheit!",
+        "growing": "Khartoum sits at the edge of the Sahara desert. It is one of the world's hottest capital cities. For months, afternoons there climb above 100 degrees Fahrenheit!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More than 5 million people live in Khartoum and the two cities joined to it, making it one of the biggest urban areas in all of Africa.",
+      "levels": {
+        "starter": "Lots of people live in Khartoum. It is a very big city!",
+        "early": "Over 5 million people live in Khartoum's three cities! It is one of the biggest city areas in Africa.",
+        "growing": "More than 5 million people live in Khartoum and the two cities joined to it. Together, they form one of the biggest urban areas in all of Africa."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Khartoum grew up about 200 years ago as a trading town where the two Niles meet. Boats carried goods up and down the river to Egypt and far to the south.",
+      "levels": {
+        "starter": "Khartoum began as a trading town. Boats carried goods on the river!",
+        "early": "About 200 years ago, Khartoum grew as a trading town. Boats carried goods up and down the river!",
+        "growing": "About 200 years ago, Khartoum grew as a trading town where the two Niles meet. Boats carried goods along the river to Egypt and far to the south."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Many people say the name Khartoum comes from an Arabic word for elephant's trunk, because the narrow strip of land between the two rivers curves like a trunk.",
+      "levels": {
+        "starter": "Many say Khartoum's name means elephant trunk! The land curves like one.",
+        "early": "Many people say Khartoum's name means elephant's trunk in Arabic. The land between the rivers curves like one!",
+        "growing": "Many people say the name Khartoum comes from an Arabic word for elephant's trunk. The narrow strip of land between the two rivers curves just like one!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "At a spot in Khartoum called al-Mogran, you can watch the two Niles come together. The Blue Nile's darker water and the White Nile's paler water flow side by side before they slowly mix.",
+      "levels": {
+        "starter": "See two rivers meet in Khartoum! One is dark and one is pale.",
+        "early": "In Khartoum, you can watch the two Niles meet. Their dark and pale waters flow side by side!",
+        "growing": "At a spot in Khartoum called al-Mogran, you can watch the two Niles come together. The Blue Nile's darker water flows beside the White Nile's paler water. Then they slowly mix."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Sudan National Museum in Khartoum has whole ancient temples in its garden! They were moved stone by stone from the north when a huge lake was created behind a dam.",
+      "levels": {
+        "starter": "Khartoum has a museum with old temples! They were moved stone by stone.",
+        "early": "Khartoum's national museum has whole ancient temples in its garden! They were moved there stone by stone.",
+        "growing": "Khartoum's Sudan National Museum has whole ancient temples in its garden! They were moved stone by stone from the north. That happened when a huge lake was made behind a dam."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Omdurman market, across the river from downtown Khartoum, is one of the largest open-air markets in Africa, with lanes full of spices, gold, baskets, and bright cloth.",
+      "levels": {
+        "starter": "Omdurman has a huge market. It sells spices and gold!",
+        "early": "The Omdurman market is across the river from downtown Khartoum. It is one of Africa's largest open-air markets!",
+        "growing": "The Omdurman market sits across the river from downtown Khartoum. It is one of the largest open-air markets in Africa. Its lanes are full of spices, gold, baskets, and bright cloth."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "All over Khartoum, women called tea ladies set up tiny stools and charcoal stoves on the sidewalk. They brew sweet spiced tea and coffee for people to sip and chat.",
+      "levels": {
+        "starter": "Tea ladies in Khartoum make sweet tea! People sit and chat.",
+        "early": "Tea ladies in Khartoum set up stools on the sidewalk. They brew sweet spiced tea and coffee!",
+        "growing": "All over Khartoum, tea ladies set up shop on the sidewalk. They bring tiny stools and charcoal stoves. They brew sweet spiced tea and coffee for people to sip and chat."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Many men in Khartoum wear a long white robe called a jalabiya and a wrapped turban, while women wear a tobe, a long piece of bright, patterned cloth draped around the body.",
+      "levels": {
+        "starter": "In Khartoum, many men wear white robes. Women wrap up in bright cloth!",
+        "early": "Many men in Khartoum wear a white robe and turban. Women drape a bright cloth called a tobe around them.",
+        "growing": "Many men in Khartoum wear a white robe called a jalabiya, plus a wrapped turban. Women wear a tobe, a long piece of bright, patterned cloth draped around the body."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Breakfast in Khartoum often means ful, warm mashed fava beans drizzled with oil and eaten with bread. Friends share it from one big bowl.",
+      "levels": {
+        "starter": "In Khartoum, breakfast is often beans! Friends share one big bowl.",
+        "early": "Breakfast in Khartoum is often ful, warm mashed beans. Friends share it from one big bowl!",
+        "growing": "Breakfast in Khartoum often means ful, warm mashed fava beans with a drizzle of oil. People eat it with bread, and friends share it from one big bowl."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Kisra is a paper-thin bread made from sorghum grain, cooked on a hot plate. People in Khartoum tear off pieces to scoop up thick stews called mullah.",
+      "levels": {
+        "starter": "Kisra is a very thin bread. People in Khartoum scoop stew with it!",
+        "early": "Kisra is a paper-thin bread. In Khartoum, people use pieces to scoop up stew!",
+        "growing": "In Khartoum, people cook kisra, a paper-thin bread of sorghum grain, on a hot plate. They tear off pieces to scoop up thick stews called mullah."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Arabic is the main language in Khartoum, spoken with a Sudanese accent and flavor. Many people also speak English, and some families speak Nubian languages from the north.",
+      "levels": {
+        "starter": "People in Khartoum speak Arabic. Many speak English too!",
+        "early": "Arabic is the main language in Khartoum. Many people speak English too. Some families speak Nubian languages!",
+        "growing": "Arabic is the main language in Khartoum, spoken with a Sudanese accent. Many people also speak English. Some families speak Nubian languages from the north."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Khartoum are Muslim, and the call to prayer sounds from mosques five times a day. The city also has Christian churches, including a cathedral downtown.",
+      "levels": {
+        "starter": "Most people in Khartoum are Muslim. Khartoum has churches too!",
+        "early": "Most people in Khartoum are Muslim. The call to prayer sounds five times a day! The city has churches too.",
+        "growing": "Most people in Khartoum are Muslim. Five times a day, the call to prayer sounds from mosques. The city also has Christian churches, including a cathedral downtown."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "On Friday afternoons, Sufi worshippers gather at a tomb in Omdurman to drum, chant, and whirl in green and red robes until the sun goes down.",
+      "levels": {
+        "starter": "Sufis in Omdurman spin on Fridays! They wear green and red robes.",
+        "early": "On Friday afternoons, Sufi worshippers gather in Omdurman. They drum, chant, and whirl until sunset!",
+        "growing": "On Friday afternoons, Sufi worshippers gather at a tomb in Omdurman. They drum, chant, and whirl in green and red robes until the sun goes down."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In Omdurman there is a camel market where hundreds of camels are bought and sold. Camels can go days without a drink, which is handy in the desert around Khartoum.",
+      "levels": {
+        "starter": "Omdurman has a camel market! Camels can go days with no drink.",
+        "early": "Omdurman has a camel market with hundreds of camels! Camels can go days without a drink.",
+        "growing": "In Omdurman, hundreds of camels are bought and sold at a camel market. Camels can go days without a drink, which is handy in the desert around Khartoum."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the passion of Khartoum. Two famous teams from Omdurman, Al-Hilal and Al-Merreikh, have a rivalry that packs stadiums and gets the whole city talking.",
+      "levels": {
+        "starter": "People in Khartoum love soccer! Two teams are big rivals.",
+        "early": "Soccer is the passion of Khartoum. Two famous teams, Al-Hilal and Al-Merreikh, are big rivals!",
+        "growing": "Soccer is the passion of Khartoum. Al-Hilal and Al-Merreikh are two famous teams from Omdurman. Their rivalry packs stadiums and gets the whole city talking!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Music in Khartoum often features the oud, a pear-shaped stringed instrument, and the tambour, a small lyre. Wedding parties go late into the night with drumming and dancing.",
+      "levels": {
+        "starter": "In Khartoum, people play the oud. Weddings go late into the night!",
+        "early": "Music in Khartoum often uses the oud, a pear-shaped instrument. Weddings go late into the night!",
+        "growing": "Music in Khartoum often features the oud, a pear-shaped instrument with strings. It also features the tambour, a small lyre. Wedding parties go late into the night with drumming and dancing."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "In late summer, heavy rains in the mountains of Ethiopia send a flood of water and dark soil down the Blue Nile, and the river in Khartoum rises and turns a muddy brown.",
+      "levels": {
+        "starter": "Khartoum's river rises in late summer. It turns muddy brown!",
+        "early": "In late summer, Ethiopian rain rushes down the Blue Nile. In Khartoum, the river rises and turns brown!",
+        "growing": "In late summer, heavy rains fall on Ethiopia's mountains. A flood of water and dark soil rushes down the Blue Nile. In Khartoum, the river rises and turns muddy brown."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Sometimes a towering wall of dust called a haboob rolls across Khartoum. The sky turns orange, and people hurry inside until the wind passes.",
+      "levels": {
+        "starter": "Khartoum gets big walls of dust! The sky turns orange.",
+        "early": "A haboob is a giant wall of dust. Sometimes one rolls over Khartoum! The sky turns orange.",
+        "growing": "A haboob is a towering wall of dust, and sometimes one rolls across Khartoum. Then the sky turns orange. People hurry inside until the wind passes."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "During Ramadan, people in Khartoum set out food on mats by the roadside at sunset and wave down travelers and strangers to join them in breaking the day's fast.",
+      "levels": {
+        "starter": "In Ramadan, people in Khartoum share food. They invite strangers to join!",
+        "early": "During Ramadan, people in Khartoum share food by the road. At sunset, they wave strangers over to join them!",
+        "growing": "During Ramadan, people in Khartoum set out food on mats by the roadside at sunset. They wave down travelers and strangers, inviting them to break the day's fast together."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "For the Mawlid holiday, squares in Khartoum fill with stalls selling colorful sugar candies, including pink sugar dolls and sugar horses that kids look forward to all year.",
+      "levels": {
+        "starter": "For Mawlid, stalls in Khartoum sell candy. Some are pink sugar dolls!",
+        "early": "For Mawlid, stalls in Khartoum sell colorful sugar candy. Kids wait all year for sugar dolls and horses!",
+        "growing": "For the Mawlid holiday, squares in Khartoum fill with stalls selling colorful sugar candies. Kids look forward all year to the pink sugar dolls and sugar horses!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Khartoum is where Sudan's national government has its offices. The Republican Palace, where the country's leaders work, stands on the bank of the Blue Nile.",
+      "levels": {
+        "starter": "Sudan's leaders work in Khartoum. Their palace is by the river!",
+        "early": "Sudan's government has its offices in Khartoum. Its leaders work in a palace by the Blue Nile!",
+        "growing": "Khartoum is where Sudan's national government has its offices. The country's leaders work in the Republican Palace. It stands on the bank of the Blue Nile."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "In 1863, the explorers John Speke and James Grant floated down the Nile into Khartoum after a long journey to find where the great river begins.",
+      "levels": {
+        "starter": "Two explorers floated into Khartoum. They looked for where the Nile begins.",
+        "early": "In 1863, two explorers floated down the Nile into Khartoum. They had searched for where the Nile begins!",
+        "growing": "In 1863, the explorers John Speke and James Grant floated down the Nile into Khartoum. They had made a long journey to find where the great river begins."
+      }
+    }
   ]
 }

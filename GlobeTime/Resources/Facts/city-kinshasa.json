@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-cod",
   "facts": [
-    { "topic": "geography", "text": "Kinshasa, the capital of the Democratic Republic of the Congo, stretches along the south bank of the Congo River, one of the mightiest rivers on Earth." },
-    { "topic": "geography", "text": "Right across the river from Kinshasa is Brazzaville, the capital of a different country, the Republic of the Congo. They are among the closest pairs of capital cities anywhere in the world." },
-    { "topic": "geography", "text": "At Kinshasa the Congo River widens into a calm, lake-like stretch called Malebo Pool, about 15 miles across. Just downstream, the river tumbles over a long series of rapids on its way to the ocean." },
-    { "topic": "population", "text": "Kinshasa is one of the biggest cities in Africa, with more than 15 million people. It has more people than Paris, making it one of the largest French-speaking cities in the world." },
-    { "topic": "history", "text": "Kinshasa began in 1881 as a trading post started by the explorer Henry Morton Stanley. For many years it was called Leopoldville, and in 1966 it was renamed after a village that once stood on the spot." },
-    { "topic": "history", "text": "In 1974, Kinshasa hosted one of the most famous boxing matches ever, when Muhammad Ali surprised the world by beating George Foreman. People called it the Rumble in the Jungle." },
-    { "topic": "landmarks", "text": "The Tower of Limete is a tall concrete tower, almost 700 feet high, that rises above a busy highway interchange in Kinshasa. You can spot it from all over the city." },
-    { "topic": "landmarks", "text": "Kinshasa's Grand Market is a sprawling sea of stalls where you can buy wax-print cloth, smoked fish, fresh fruit, radios, and nearly anything else you can imagine." },
-    { "topic": "landmarks", "text": "The Palace of the People is a giant building with wide steps and rows of columns in the heart of Kinshasa. It stands right next to one of the biggest stadiums in Africa." },
-    { "topic": "culture", "text": "Kinshasa is home to the sapeurs, men who dress in dazzling suits of bright pink, green, or yellow, with polished shoes and silk ties, and stroll through the streets like fashion kings." },
-    { "topic": "culture", "text": "People in Kinshasa lovingly call their city Kin la Belle, which means Kin the Beautiful. It is known across Africa for its music, its dancing, and its energy." },
-    { "topic": "food", "text": "Fufu is the everyday food of Kinshasa, a soft, stretchy dough made from cassava that you pinch off with your fingers and dip into stews like pondu, made from cassava leaves." },
-    { "topic": "food", "text": "Liboke is a Kinshasa favorite: fish or chicken wrapped in a banana leaf with spices and cooked over hot coals, so it steams in its own little green package." },
-    { "topic": "food", "text": "Moambe chicken, cooked in a rich red sauce made from palm nuts, is the national dish of the Congo, and families in Kinshasa serve it with rice or fufu on special days." },
-    { "topic": "language", "text": "French is the official language in Kinshasa, but on the streets most people speak Lingala, the language of Congolese music. Mbote means hello in Lingala." },
-    { "topic": "religion", "text": "Most people in Kinshasa are Christian. On Sundays, churches fill with huge choirs, drums, and dancing, and the services can last for hours." },
-    { "topic": "religion", "text": "The Kimbanguist Church, started in the Congo about 100 years ago by Simon Kimbangu, has many followers in Kinshasa. Its brass bands are famous for their joyful marching music." },
-    { "topic": "animals", "text": "Bonobos, gentle apes that live only in the Congo, have a safe home at a sanctuary on the edge of Kinshasa called Lola ya Bonobo, where orphaned babies are raised by caregivers." },
-    { "topic": "animals", "text": "The Congo River near Kinshasa is packed with fish. Scientists have counted more than 700 kinds in the river, including giant tigerfish with teeth like a shark's." },
-    { "topic": "sports", "text": "Soccer is king in Kinshasa. Two city teams, AS Vita Club and Motema Pembe, have a rivalry that fills the stadium with 80,000 roaring fans." },
-    { "topic": "music", "text": "Kinshasa is the home of Congolese rumba, a swaying guitar music that people dance to all over Africa. Famous singers like Papa Wemba came from the city, and the United Nations named rumba a world treasure." },
-    { "topic": "science", "text": "The Congo River is the deepest river in the world. Just downstream from Kinshasa it plunges more than 700 feet deep in places, deeper than most lakes." },
-    { "topic": "holidays", "text": "On June 30, Kinshasa celebrates Independence Day. One of the city's main streets, the Boulevard of June 30, is named for the day, and parades march along it." },
-    { "topic": "government", "text": "Kinshasa is the capital of the Democratic Republic of the Congo, so the country's lawmakers meet here in the Palace of the People, and the president's offices sit beside the river." },
-    { "topic": "people", "text": "Basketball star Dikembe Mutombo was born in Kinshasa. After becoming famous in America for blocking shots and wagging his finger, he built a hospital for his hometown." }
+    {
+      "topic": "geography",
+      "text": "Kinshasa, the capital of the Democratic Republic of the Congo, stretches along the south bank of the Congo River, one of the mightiest rivers on Earth.",
+      "levels": {
+        "starter": "Kinshasa is by a mighty river. It is the Congo River!",
+        "early": "Kinshasa is a capital city on the Congo River. It is one of the mightiest rivers on Earth!",
+        "growing": "Kinshasa is the capital of the Democratic Republic of the Congo. It stretches along the south bank of the Congo River. That is one of the mightiest rivers on Earth!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Right across the river from Kinshasa is Brazzaville, the capital of a different country, the Republic of the Congo. They are among the closest pairs of capital cities anywhere in the world.",
+      "levels": {
+        "starter": "Another capital is across the river! The two are very close.",
+        "early": "Brazzaville is right across the river from Kinshasa. It is the capital of a different country! Few capitals are closer together.",
+        "growing": "Across the river from Kinshasa is Brazzaville, the capital of the Republic of the Congo. They are among the closest pairs of capital cities in the world."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "At Kinshasa the Congo River widens into a calm, lake-like stretch called Malebo Pool, about 15 miles across. Just downstream, the river tumbles over a long series of rapids on its way to the ocean.",
+      "levels": {
+        "starter": "The river gets wide like a lake! Then it rushes down rapids.",
+        "early": "At Kinshasa, the Congo River gets wide like a lake. Then it tumbles over many rapids!",
+        "growing": "At Kinshasa, the river widens into a calm stretch called Malebo Pool. It is about 15 miles across, like a lake! Just downstream, it tumbles over a long line of rapids."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Kinshasa is one of the biggest cities in Africa, with more than 15 million people. It has more people than Paris, making it one of the largest French-speaking cities in the world.",
+      "levels": {
+        "starter": "Kinshasa has lots and lots of people! It has more than Paris.",
+        "early": "More than 15 million people live in Kinshasa! That is more than Paris. It is one of Africa's biggest cities.",
+        "growing": "Kinshasa, with more than 15 million people, is one of Africa's biggest cities. It has more people than Paris! That makes it one of the largest French-speaking cities in the world."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Kinshasa began in 1881 as a trading post started by the explorer Henry Morton Stanley. For many years it was called Leopoldville, and in 1966 it was renamed after a village that once stood on the spot.",
+      "levels": {
+        "starter": "Kinshasa used to have another name. It is named for an old village!",
+        "early": "Kinshasa began as a trading post long ago. For many years, it was called Leopoldville!",
+        "growing": "Kinshasa began in 1881 as a trading post started by Henry Morton Stanley. For many years it was called Leopoldville. In 1966, it was renamed after a village that once stood there."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1974, Kinshasa hosted one of the most famous boxing matches ever, when Muhammad Ali surprised the world by beating George Foreman. People called it the Rumble in the Jungle.",
+      "levels": {
+        "starter": "A famous boxing match was in Kinshasa! It was the Rumble in the Jungle.",
+        "early": "Muhammad Ali won a famous boxing match in Kinshasa! People called it the Rumble in the Jungle.",
+        "growing": "In 1974, Kinshasa hosted one of the most famous boxing matches ever. Muhammad Ali surprised the world by beating George Foreman. People called it the Rumble in the Jungle!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Tower of Limete is a tall concrete tower, almost 700 feet high, that rises above a busy highway interchange in Kinshasa. You can spot it from all over the city.",
+      "levels": {
+        "starter": "Kinshasa has a very tall tower. You can see it all over town!",
+        "early": "The Tower of Limete is almost 700 feet tall. You can spot it from all over Kinshasa!",
+        "growing": "The Tower of Limete is a concrete tower almost 700 feet high. It rises above a busy highway crossing in Kinshasa. You can spot it from all over the city!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Kinshasa's Grand Market is a sprawling sea of stalls where you can buy wax-print cloth, smoked fish, fresh fruit, radios, and nearly anything else you can imagine.",
+      "levels": {
+        "starter": "Kinshasa has a huge market. You can buy almost anything!",
+        "early": "Kinshasa's Grand Market has a sea of stalls. You can buy cloth, fish, fruit, and even radios!",
+        "growing": "Kinshasa's Grand Market is a sprawling sea of stalls. You can buy wax-print cloth, smoked fish, fresh fruit, radios, and nearly anything else!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Palace of the People is a giant building with wide steps and rows of columns in the heart of Kinshasa. It stands right next to one of the biggest stadiums in Africa.",
+      "levels": {
+        "starter": "The Palace of the People is huge! A big stadium is next to it.",
+        "early": "Kinshasa's Palace of the People is a giant building. It is next to one of Africa's biggest stadiums!",
+        "growing": "The Palace of the People is a giant building in central Kinshasa. It has wide steps and rows of columns. Next door is one of the biggest stadiums in Africa!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Kinshasa is home to the sapeurs, men who dress in dazzling suits of bright pink, green, or yellow, with polished shoes and silk ties, and stroll through the streets like fashion kings.",
+      "levels": {
+        "starter": "Some Kinshasa men wear bright pink suits! They walk like kings.",
+        "early": "Kinshasa is home to the sapeurs. These men wear dazzling suits of pink, green, or yellow!",
+        "growing": "Kinshasa is home to the sapeurs. These men dress in dazzling suits of bright pink, green, or yellow, with silk ties. They stroll through the streets like fashion kings!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "People in Kinshasa lovingly call their city Kin la Belle, which means Kin the Beautiful. It is known across Africa for its music, its dancing, and its energy.",
+      "levels": {
+        "starter": "Kinshasa is called Kin the Beautiful! It is known for music.",
+        "early": "People call Kinshasa Kin la Belle. That means Kin the Beautiful! It is known for music and dancing.",
+        "growing": "People in Kinshasa lovingly call their city Kin la Belle, or Kin the Beautiful. It is known all across Africa for its music, dancing, and energy!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Fufu is the everyday food of Kinshasa, a soft, stretchy dough made from cassava that you pinch off with your fingers and dip into stews like pondu, made from cassava leaves.",
+      "levels": {
+        "starter": "Fufu is a soft, stretchy dough. You eat it with your fingers!",
+        "early": "Fufu is everyday food in Kinshasa. You pinch some off and dip it in stew!",
+        "growing": "Fufu is the everyday food of Kinshasa. It is a soft, stretchy cassava dough that you pinch off with your fingers. You dip it into stews like pondu, made from cassava leaves!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Liboke is a Kinshasa favorite: fish or chicken wrapped in a banana leaf with spices and cooked over hot coals, so it steams in its own little green package.",
+      "levels": {
+        "starter": "Liboke is fish in a banana leaf. It cooks over hot coals!",
+        "early": "Liboke is fish or chicken wrapped in a banana leaf. It steams in its own green package!",
+        "growing": "Liboke is a Kinshasa favorite. Fish or chicken is wrapped in a banana leaf with spices. It cooks over hot coals and steams in its own little green package!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Moambe chicken, cooked in a rich red sauce made from palm nuts, is the national dish of the Congo, and families in Kinshasa serve it with rice or fufu on special days.",
+      "levels": {
+        "starter": "Moambe chicken has a rich red sauce. Families eat it on special days!",
+        "early": "Moambe chicken is cooked in a red palm nut sauce. It is the national dish of the Congo!",
+        "growing": "Moambe chicken cooks in a rich red sauce of palm nuts. It is the national dish of the Congo. Families in Kinshasa serve it with rice or fufu on special days!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "French is the official language in Kinshasa, but on the streets most people speak Lingala, the language of Congolese music. Mbote means hello in Lingala.",
+      "levels": {
+        "starter": "People in Kinshasa speak Lingala. Mbote means hello!",
+        "early": "French is the official language in Kinshasa. But on the streets, most people speak Lingala! Mbote means hello.",
+        "growing": "French is the official language in Kinshasa. But on the streets, most people speak Lingala, the language of Congolese music. In Lingala, mbote means hello!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Kinshasa are Christian. On Sundays, churches fill with huge choirs, drums, and dancing, and the services can last for hours.",
+      "levels": {
+        "starter": "Church in Kinshasa can last for hours! There are drums and dancing.",
+        "early": "Most people in Kinshasa are Christian. On Sundays, churches fill with big choirs, drums, and dancing!",
+        "growing": "Most people in Kinshasa are Christian. Sunday services are full of huge choirs, drums, and dancing. They can go on for hours!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "The Kimbanguist Church, started in the Congo about 100 years ago by Simon Kimbangu, has many followers in Kinshasa. Its brass bands are famous for their joyful marching music.",
+      "levels": {
+        "starter": "One church in Kinshasa has brass bands! They play happy marching music.",
+        "early": "The Kimbanguist Church has many followers in Kinshasa. Its brass bands play joyful marching music!",
+        "growing": "Simon Kimbangu started the Kimbanguist Church in the Congo about 100 years ago. It has many followers in Kinshasa. Its brass bands are famous for joyful marching music!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Bonobos, gentle apes that live only in the Congo, have a safe home at a sanctuary on the edge of Kinshasa called Lola ya Bonobo, where orphaned babies are raised by caregivers.",
+      "levels": {
+        "starter": "Bonobos are gentle apes. They have a safe home by Kinshasa!",
+        "early": "Bonobos are gentle apes that live only in the Congo. Babies are raised at a safe home near Kinshasa!",
+        "growing": "Bonobos are gentle apes that live only in the Congo. At Lola ya Bonobo, near Kinshasa, caregivers raise orphaned babies in a safe home."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Congo River near Kinshasa is packed with fish. Scientists have counted more than 700 kinds in the river, including giant tigerfish with teeth like a shark's.",
+      "levels": {
+        "starter": "The river has lots of fish! Some have teeth like a shark.",
+        "early": "The Congo River near Kinshasa is packed with fish. There are more than 700 kinds! Tigerfish have teeth like a shark's.",
+        "growing": "The Congo River near Kinshasa is packed with fish. Scientists have counted more than 700 kinds, including giant tigerfish with shark-like teeth!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is king in Kinshasa. Two city teams, AS Vita Club and Motema Pembe, have a rivalry that fills the stadium with 80,000 roaring fans.",
+      "levels": {
+        "starter": "Soccer is king in Kinshasa! Two big teams fill the stadium.",
+        "early": "Soccer is king in Kinshasa. When two city teams play, 80,000 fans fill the stadium!",
+        "growing": "In Kinshasa, soccer is king. Two city teams, AS Vita Club and Motema Pembe, are rivals. Their games fill the stadium with 80,000 roaring fans!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Kinshasa is the home of Congolese rumba, a swaying guitar music that people dance to all over Africa. Famous singers like Papa Wemba came from the city, and the United Nations named rumba a world treasure.",
+      "levels": {
+        "starter": "Rumba music comes from Kinshasa! People all over Africa dance to it.",
+        "early": "Kinshasa is the home of Congolese rumba. People dance to this guitar music all over Africa!",
+        "growing": "Kinshasa is the home of Congolese rumba, a swaying guitar music. Famous singers like Papa Wemba came from the city. The United Nations named rumba a world treasure!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Congo River is the deepest river in the world. Just downstream from Kinshasa it plunges more than 700 feet deep in places, deeper than most lakes.",
+      "levels": {
+        "starter": "The Congo is the world's deepest river! It is deeper than most lakes.",
+        "early": "The Congo is the deepest river in the world. Near Kinshasa, some spots are over 700 feet deep!",
+        "growing": "The Congo River is the deepest river in the world. Just downstream from Kinshasa, it is more than 700 feet deep in places. That is deeper than most lakes!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On June 30, Kinshasa celebrates Independence Day. One of the city's main streets, the Boulevard of June 30, is named for the day, and parades march along it.",
+      "levels": {
+        "starter": "Parades march in Kinshasa on Independence Day! A street is named for the day.",
+        "early": "Kinshasa celebrates Independence Day on June 30. A main street is named for the day!",
+        "growing": "On June 30, Kinshasa celebrates Independence Day. One of its main streets, the Boulevard of June 30, is named for the day. Parades march along it!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Kinshasa is the capital of the Democratic Republic of the Congo, so the country's lawmakers meet here in the Palace of the People, and the president's offices sit beside the river.",
+      "levels": {
+        "starter": "Kinshasa is a capital. Lawmakers meet in a palace there!",
+        "early": "Kinshasa is the capital of its country. Lawmakers meet in the Palace of the People! The president's offices are by the river.",
+        "growing": "Kinshasa is the capital of the Democratic Republic of the Congo. The country's lawmakers meet in the Palace of the People. The president's offices sit beside the river."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Basketball star Dikembe Mutombo was born in Kinshasa. After becoming famous in America for blocking shots and wagging his finger, he built a hospital for his hometown.",
+      "levels": {
+        "starter": "Dikembe Mutombo was born in Kinshasa. He built a hospital there!",
+        "early": "Basketball star Dikembe Mutombo was born in Kinshasa. Later, he built a hospital for his hometown!",
+        "growing": "Basketball star Dikembe Mutombo was born in Kinshasa. He became famous in America for blocking shots and wagging his finger. Then he built a hospital for his hometown!"
+      }
+    }
   ]
 }

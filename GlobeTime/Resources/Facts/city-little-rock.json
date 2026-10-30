@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-ar",
   "facts": [
-    { "topic": "language", "text": "Little Rock got its name from a small rock sticking out of the bank of the Arkansas River. In 1722, a French explorer called it la petite roche, which means the little rock." },
-    { "topic": "fun", "text": "The actual little rock that gave the city its name is still there by the river, and visitors are often surprised at how small it really is!" },
-    { "topic": "geography", "text": "Little Rock sits on the south bank of the Arkansas River in the very center of Arkansas, right where the hills and forests of the west meet the flat farmland of the east." },
-    { "topic": "population", "text": "About 200,000 people live in Little Rock, making it the biggest city in Arkansas. Around 750,000 people live in the whole area around the city." },
-    { "topic": "government", "text": "Little Rock is the capital of Arkansas. The State Capitol building looks like a smaller version of the United States Capitol, and it has even stood in for it in movies." },
-    { "topic": "landmarks", "text": "The front doors of the Arkansas State Capitol are made of solid bronze, stand 10 feet tall, and were made by the famous Tiffany company in New York more than 100 years ago." },
-    { "topic": "landmarks", "text": "The Big Dam Bridge in Little Rock is more than 4,000 feet long and was built just for walkers and bikers. It crosses the Arkansas River on top of a dam." },
-    { "topic": "landmarks", "text": "Pinnacle Mountain, a cone-shaped peak about 1,000 feet tall, rises just west of Little Rock. Families hike to the top for a view of the river winding through the trees." },
-    { "topic": "history", "text": "Little Rock became the capital of Arkansas in 1821, when Arkansas was still a territory and the town was just a few log cabins beside the river." },
-    { "topic": "history", "text": "In 1957, nine brave Black students walked into Little Rock's Central High School so that children of every color could go to school together. The school is now a national historic site." },
-    { "topic": "people", "text": "Bill Clinton was governor of Arkansas before he became president of the United States. His presidential library in Little Rock sticks out over the riverbank like a glass bridge." },
-    { "topic": "people", "text": "Douglas MacArthur, a famous American general, was born in Little Rock in 1880 in an old army building that is now a museum." },
-    { "topic": "landmarks", "text": "The Old State House in Little Rock was finished in 1842 and is the oldest surviving state capitol building west of the Mississippi River. It is a museum now." },
-    { "topic": "animals", "text": "The Little Rock Zoo is home to about 500 animals, from elephants and gorillas to penguins. It also has a merry-go-round from 1924 with hand-carved wooden animals." },
-    { "topic": "animals", "text": "In winter, bald eagles fly in to fish along the Arkansas River near Little Rock, and you can spot them perched in the tall trees along the banks." },
-    { "topic": "science", "text": "The Museum of Discovery in Little Rock is the oldest museum in Arkansas, opened in 1927. Kids can see giant electric sparks jump from a Tesla coil during science shows." },
-    { "topic": "science", "text": "Huge flat boats called barges travel on the Arkansas River past Little Rock. Thanks to a chain of locks and dams, they can float all the way to the Mississippi River and the Gulf of Mexico." },
-    { "topic": "food", "text": "Arkansas is famous for cheese dip, a warm, gooey dip for tortilla chips, and Little Rock hosts a yearly contest to find the best one. Fried catfish is another local favorite." },
-    { "topic": "culture", "text": "The River Market district in Little Rock has a farmers market, food stalls, and riverside parks where families picnic and watch the barges go by." },
-    { "topic": "culture", "text": "The Quapaw Quarter is Little Rock's oldest neighborhood, full of old houses with fancy porches and towers. It is named after the Quapaw people, who lived along the river long ago." },
-    { "topic": "religion", "text": "Little Rock has hundreds of churches of many kinds, including Baptist, Methodist, and Catholic, as well as a Jewish synagogue that is more than 150 years old and mosques." },
-    { "topic": "sports", "text": "The Arkansas Travelers baseball team plays right across the river from Little Rock, and the city's War Memorial Stadium has hosted the University of Arkansas Razorbacks." },
-    { "topic": "holidays", "text": "Every December, the Arkansas State Capitol in Little Rock is covered in hundreds of thousands of twinkling lights, and crowds gather for the big switch-on ceremony." },
-    { "topic": "music", "text": "The Arkansas Symphony Orchestra is based in Little Rock and plays free outdoor concerts in the city's parks, where families spread out blankets to listen under the stars." },
-    { "topic": "fun", "text": "The headquarters of Heifer International is in Little Rock. This charity gives cows, goats, and chickens to families around the world so they can feed themselves." }
+    {
+      "topic": "language",
+      "text": "Little Rock got its name from a small rock sticking out of the bank of the Arkansas River. In 1722, a French explorer called it la petite roche, which means the little rock.",
+      "levels": {
+        "starter": "Little Rock is named for a rock. It sits by a river.",
+        "early": "Little Rock is named for a small riverbank rock. A French explorer called it la petite roche! That means the little rock.",
+        "growing": "Little Rock is named for a small rock sticking out of the Arkansas River's bank. In 1722, a French explorer called it la petite roche, meaning the little rock."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The actual little rock that gave the city its name is still there by the river, and visitors are often surprised at how small it really is!",
+      "levels": {
+        "starter": "The real little rock is still there. It is so small!",
+        "early": "The real little rock is still by the river. Visitors are surprised at how small it is!",
+        "growing": "The actual little rock that named the city is still by the river. Visitors are often surprised at how small it really is!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Little Rock sits on the south bank of the Arkansas River in the very center of Arkansas, right where the hills and forests of the west meet the flat farmland of the east.",
+      "levels": {
+        "starter": "Little Rock is in central Arkansas. Hills meet flat farms there!",
+        "early": "Little Rock is in the very center of Arkansas. It is where hills meet flat farmland!",
+        "growing": "Little Rock sits on the Arkansas River's south bank, in the center of Arkansas. It is right where western hills and forests meet the flat farmland of the east."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 200,000 people live in Little Rock, making it the biggest city in Arkansas. Around 750,000 people live in the whole area around the city.",
+      "levels": {
+        "starter": "Lots of people live in Little Rock. It is Arkansas's biggest city!",
+        "early": "About 200,000 people live in Little Rock. It is the biggest city in Arkansas!",
+        "growing": "About 200,000 people live in Little Rock, the biggest city in Arkansas. Around 750,000 people live in the whole area around the city."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Little Rock is the capital of Arkansas. The State Capitol building looks like a smaller version of the United States Capitol, and it has even stood in for it in movies.",
+      "levels": {
+        "starter": "Little Rock is the capital of Arkansas. Its Capitol has been in movies!",
+        "early": "Little Rock is the capital of Arkansas. Its Capitol looks like a small United States Capitol! It has been in movies.",
+        "growing": "Little Rock is the capital of Arkansas. Its State Capitol looks like a smaller version of the United States Capitol. It has even stood in for it in movies!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The front doors of the Arkansas State Capitol are made of solid bronze, stand 10 feet tall, and were made by the famous Tiffany company in New York more than 100 years ago.",
+      "levels": {
+        "starter": "The Capitol has big bronze doors. They are very old!",
+        "early": "The Arkansas State Capitol has front doors of solid bronze. They are 10 feet tall! The famous Tiffany company made them.",
+        "growing": "The Arkansas State Capitol's front doors are solid bronze and stand 10 feet tall. The famous Tiffany company in New York made them more than 100 years ago!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Big Dam Bridge in Little Rock is more than 4,000 feet long and was built just for walkers and bikers. It crosses the Arkansas River on top of a dam.",
+      "levels": {
+        "starter": "The Big Dam Bridge is very long. It is for walkers and bikes!",
+        "early": "The Big Dam Bridge is over 4,000 feet long! It was built just for walkers and bikers.",
+        "growing": "The Big Dam Bridge in Little Rock is more than 4,000 feet long. It was built just for walkers and bikers! It crosses the Arkansas River on top of a dam."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Pinnacle Mountain, a cone-shaped peak about 1,000 feet tall, rises just west of Little Rock. Families hike to the top for a view of the river winding through the trees.",
+      "levels": {
+        "starter": "Pinnacle Mountain is shaped like a cone. Families hike to the top!",
+        "early": "Pinnacle Mountain is a cone-shaped peak near Little Rock. It is about 1,000 feet tall! Families hike to the top.",
+        "growing": "Pinnacle Mountain, a cone-shaped peak about 1,000 feet tall, rises just west of Little Rock. Families hike to the top to see the river winding through the trees!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Little Rock became the capital of Arkansas in 1821, when Arkansas was still a territory and the town was just a few log cabins beside the river.",
+      "levels": {
+        "starter": "Little Rock became the capital long ago. It was just a few cabins!",
+        "early": "Little Rock became the capital of Arkansas in 1821. Back then, it was just a few log cabins!",
+        "growing": "Little Rock became the capital of Arkansas in 1821, when Arkansas was still a territory. The town was just a few log cabins beside the river!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "In 1957, nine brave Black students walked into Little Rock's Central High School so that children of every color could go to school together. The school is now a national historic site.",
+      "levels": {
+        "starter": "Nine brave students went to Central High. They wanted all kids in one school!",
+        "early": "Nine brave Black students walked into Central High School. They wanted all children to go to school together!",
+        "growing": "In 1957, nine brave Black students walked into Little Rock's Central High School. They did it so children of every color could learn together. It is now a national historic site."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Bill Clinton was governor of Arkansas before he became president of the United States. His presidential library in Little Rock sticks out over the riverbank like a glass bridge.",
+      "levels": {
+        "starter": "Bill Clinton was a president! His library is in Little Rock.",
+        "early": "Bill Clinton was governor of Arkansas before becoming president. His library in Little Rock looks like a glass bridge!",
+        "growing": "Before he became president of the United States, Bill Clinton was governor of Arkansas. His presidential library in Little Rock hangs over the riverbank like a glass bridge!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Douglas MacArthur, a famous American general, was born in Little Rock in 1880 in an old army building that is now a museum.",
+      "levels": {
+        "starter": "Douglas MacArthur was born in Little Rock. He was a famous general!",
+        "early": "Douglas MacArthur was a famous American general. He was born in Little Rock! His birthplace is now a museum.",
+        "growing": "Douglas MacArthur, a famous American general, was born in Little Rock in 1880. The old army building where he was born is now a museum."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Old State House in Little Rock was finished in 1842 and is the oldest surviving state capitol building west of the Mississippi River. It is a museum now.",
+      "levels": {
+        "starter": "The Old State House is very old! Now it is a museum.",
+        "early": "Little Rock's Old State House was finished in 1842. It is now a museum!",
+        "growing": "Little Rock's Old State House was finished in 1842. It is the oldest surviving state capitol building west of the Mississippi River! Now it is a museum."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Little Rock Zoo is home to about 500 animals, from elephants and gorillas to penguins. It also has a merry-go-round from 1924 with hand-carved wooden animals.",
+      "levels": {
+        "starter": "Little Rock's zoo has lots of animals! It has a merry-go-round too.",
+        "early": "The Little Rock Zoo has about 500 animals! Elephants, gorillas, and penguins live there. Its old merry-go-round has hand-carved animals.",
+        "growing": "About 500 animals live at the Little Rock Zoo, from elephants and gorillas to penguins. Its merry-go-round, built in 1924, has hand-carved wooden animals!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "In winter, bald eagles fly in to fish along the Arkansas River near Little Rock, and you can spot them perched in the tall trees along the banks.",
+      "levels": {
+        "starter": "In winter, eagles come to Little Rock. They fish in the river!",
+        "early": "Bald eagles fish near Little Rock in winter. You can spot them in the tall trees!",
+        "growing": "In winter, bald eagles fly in to fish along the Arkansas River near Little Rock. You can spot them perched in the tall trees along the banks!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Museum of Discovery in Little Rock is the oldest museum in Arkansas, opened in 1927. Kids can see giant electric sparks jump from a Tesla coil during science shows.",
+      "levels": {
+        "starter": "Kids can see giant sparks jump! It is at the Museum of Discovery.",
+        "early": "The Museum of Discovery is the oldest museum in Arkansas. Kids can watch giant electric sparks jump!",
+        "growing": "The Museum of Discovery in Little Rock opened in 1927. It is the oldest museum in Arkansas! During science shows, kids see giant electric sparks jump from a Tesla coil."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Huge flat boats called barges travel on the Arkansas River past Little Rock. Thanks to a chain of locks and dams, they can float all the way to the Mississippi River and the Gulf of Mexico.",
+      "levels": {
+        "starter": "Big flat boats float past Little Rock. They can reach the Gulf of Mexico!",
+        "early": "Huge flat boats called barges float past Little Rock. Locks and dams help them reach the Mississippi River!",
+        "growing": "Huge flat boats called barges travel past Little Rock. A chain of locks and dams helps them along. They can float all the way to the Gulf of Mexico!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Arkansas is famous for cheese dip, a warm, gooey dip for tortilla chips, and Little Rock hosts a yearly contest to find the best one. Fried catfish is another local favorite.",
+      "levels": {
+        "starter": "Arkansas loves cheese dip! Little Rock holds a cheese dip contest.",
+        "early": "Arkansas is famous for warm, gooey cheese dip. Little Rock holds a contest to find the best one!",
+        "growing": "Arkansas is famous for cheese dip, a warm, gooey dip for tortilla chips. Each year, Little Rock holds a contest to find the best one! Fried catfish is another local favorite."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The River Market district in Little Rock has a farmers market, food stalls, and riverside parks where families picnic and watch the barges go by.",
+      "levels": {
+        "starter": "Families picnic in Little Rock's River Market! They watch big boats go by.",
+        "early": "Little Rock's River Market has food stalls and parks. Families picnic there and watch the barges go by!",
+        "growing": "The River Market in Little Rock has a farmers market, food stalls, and riverside parks. Families picnic there and watch the barges go by!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Quapaw Quarter is Little Rock's oldest neighborhood, full of old houses with fancy porches and towers. It is named after the Quapaw people, who lived along the river long ago.",
+      "levels": {
+        "starter": "The Quapaw Quarter is very old. Its houses have fancy porches!",
+        "early": "The Quapaw Quarter is Little Rock's oldest neighborhood. Its old houses have fancy porches and towers!",
+        "growing": "The Quapaw Quarter is Little Rock's oldest neighborhood. Its old houses have fancy porches and towers. It is named after the Quapaw people, who lived along the river long ago."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Little Rock has hundreds of churches of many kinds, including Baptist, Methodist, and Catholic, as well as a Jewish synagogue that is more than 150 years old and mosques.",
+      "levels": {
+        "starter": "Little Rock has many places to pray. One synagogue is very old!",
+        "early": "Little Rock has hundreds of churches of many kinds! It also has mosques and a very old synagogue.",
+        "growing": "Little Rock has hundreds of churches, including Baptist, Methodist, and Catholic ones. It also has mosques and a Jewish synagogue that is more than 150 years old."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The Arkansas Travelers baseball team plays right across the river from Little Rock, and the city's War Memorial Stadium has hosted the University of Arkansas Razorbacks.",
+      "levels": {
+        "starter": "A baseball team plays near Little Rock. It is the Travelers!",
+        "early": "The Arkansas Travelers play baseball across the river. The Razorbacks have played at the city's War Memorial Stadium.",
+        "growing": "The Arkansas Travelers baseball team plays right across the river from Little Rock. The city's War Memorial Stadium has hosted the University of Arkansas Razorbacks!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every December, the Arkansas State Capitol in Little Rock is covered in hundreds of thousands of twinkling lights, and crowds gather for the big switch-on ceremony.",
+      "levels": {
+        "starter": "The Capitol glows with lights in December! Crowds come to watch.",
+        "early": "Each December, twinkling lights cover the State Capitol! Crowds gather to see them turn on.",
+        "growing": "Every December, hundreds of thousands of twinkling lights cover the State Capitol in Little Rock. Crowds gather for the big switch-on ceremony!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "The Arkansas Symphony Orchestra is based in Little Rock and plays free outdoor concerts in the city's parks, where families spread out blankets to listen under the stars.",
+      "levels": {
+        "starter": "Families listen to music in the park. They sit under the stars!",
+        "early": "The Arkansas Symphony Orchestra plays free concerts in parks. Families listen on blankets under the stars!",
+        "growing": "The Arkansas Symphony Orchestra is based in Little Rock. It plays free outdoor concerts in the city's parks. Families spread out blankets to listen under the stars!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The headquarters of Heifer International is in Little Rock. This charity gives cows, goats, and chickens to families around the world so they can feed themselves.",
+      "levels": {
+        "starter": "Little Rock helpers give cows and goats! Families use them for food.",
+        "early": "Heifer International is based in Little Rock. It gives families cows, goats, and chickens! Then they can feed themselves.",
+        "growing": "The charity Heifer International has its headquarters in Little Rock. It gives cows, goats, and chickens to families around the world. That way, they can feed themselves!"
+      }
+    }
   ]
 }

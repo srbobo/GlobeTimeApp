@@ -32,8 +32,16 @@ the floor, and one new thing about the world every night.
   The flame on the header chip shows days in a row; the first activity each day shows a
   cheer. Tapping the chip opens the Explorer Log: current and best streak, the last seven
   days, days explored, facts heard, facts mastered, and a *Switch explorer* button.
-- **Grown-up controls.** Settings lists explorers (tap to rename or change avatar, swipe to
-  delete) and can reset the active explorer's stars.
+- **Reading levels.** Every fact comes in four versions so kids can read on their own:
+  Starter (about BR–100L), Early Reader (about 200L–400L), Growing Reader (about 450L–650L),
+  and Storyteller (the original read-aloud text, about 800L and up). Each explorer has a
+  level, chosen with sample sentences when the explorer is created or edited. *Easier* and
+  *Harder* on the fact card reword the fact on the spot and remember the new level. Newer
+  readers get bigger letters, and the quiz uses the same level. The bands are approximate
+  targets enforced by sentence and word limits, not official Lexile measures; see
+  [docs/READING_LEVELS_GUIDE.md](docs/READING_LEVELS_GUIDE.md).
+- **Grown-up controls.** Settings lists explorers (tap to rename or change avatar or reading
+  level, swipe to delete) and can reset the active explorer's stars.
 
 Water rule: landing in an ocean is allowed, but never twice in a row. If the previous
 landing was water, the next pin hops to the nearest coast.
@@ -81,8 +89,8 @@ GlobeTime/                 app target (Xcode 16+ synchronized folder)
   Resources/Facts/         one JSON file per place (<id>.json), 25 facts each
 GlobeTimeTests/            XCTest unit tests (geometry, physics, lookups, session rules, content validation)
 GlobeTimeUITests/          XCUITest end-to-end tests (spin, stop, land, pick, hear, water rule, settings)
-Scripts/                   build_geo_data.py, validate_facts.py, lint.swift, lint.sh, make_app_icon.swift
-docs/                      fact style guide
+Scripts/                   build_geo_data.py, validate_facts.py, merge_levels.py, lint.swift, lint.sh, make_app_icon.swift
+docs/                      fact style guide, reading levels guide
 ```
 
 ## Building and testing

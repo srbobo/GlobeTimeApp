@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-north-america",
   "facts": [
-    { "topic": "geography", "text": "El Salvador is the smallest country in Central America. It is about the size of the state of Massachusetts, but it is packed with volcanoes, lakes, and beaches." },
-    { "topic": "geography", "text": "El Salvador is the only country in Central America that does not touch the Caribbean Sea. All of its beaches are on the Pacific Ocean." },
-    { "topic": "geography", "text": "People call El Salvador the Land of Volcanoes. More than 20 volcanoes rise up across this small country, and a few of them still puff out steam." },
-    { "topic": "population", "text": "About 6 million people live in El Salvador. Even though it is small, it has more people packed into each square mile than any other country in Central America." },
-    { "topic": "language", "text": "People in El Salvador speak Spanish. A few people still speak Nahuat, an ancient language of the Pipil people who lived here long before the Spanish came." },
-    { "topic": "food", "text": "The favorite food in El Salvador is the pupusa, a thick corn tortilla stuffed with melted cheese, beans, or pork. People eat them with a crunchy pickled cabbage called curtido." },
-    { "topic": "holidays", "text": "El Salvador loves pupusas so much that it has a National Pupusa Day every November. Families line up at pupusa stands and eat them hot off the griddle." },
-    { "topic": "food", "text": "Coffee bushes grow on the cool slopes of El Salvador's volcanoes. The rich volcanic soil helps make some of the tastiest coffee beans in the world." },
-    { "topic": "religion", "text": "The name El Salvador means The Savior in Spanish. Many people here are Catholic or Protestant Christians, and the capital city is named San Salvador, which means Holy Savior." },
-    { "topic": "landmarks", "text": "A tall statue called the Monument to the Divine Savior of the World stands in San Salvador. It shows a figure standing on top of a big globe, and it is a symbol of the whole country." },
-    { "topic": "landmarks", "text": "Joya de Ceren is an ancient Maya farming village that was buried under volcanic ash about 1,400 years ago. The ash kept the houses and gardens so well that people call it the Pompeii of the Americas." },
-    { "topic": "landmarks", "text": "Santa Ana Volcano is the tallest volcano in El Salvador. Hikers who climb to the top can peek down at a bright green lake bubbling inside the crater." },
-    { "topic": "geography", "text": "Lake Coatepeque is a big round lake that sits inside the crater of an old volcano. Its water is deep blue, and families love to swim and paddle there." },
-    { "topic": "animals", "text": "The national bird of El Salvador is the torogoz, a colorful bird with a turquoise eyebrow and a long tail shaped like a tennis racket." },
-    { "topic": "animals", "text": "Sea turtles crawl onto El Salvador's Pacific beaches at night to lay their eggs in the sand. People help protect the nests until the tiny turtles hatch." },
-    { "topic": "holidays", "text": "Every August, San Salvador throws a big party called the Fiestas Agostinas, with parades, carnival rides, and fireworks to celebrate the city's patron, the Divine Savior." },
-    { "topic": "sports", "text": "The beaches of El Salvador have some of the best surfing waves in the world. Surfers travel from far away to ride the long waves at a beach town called El Tunco." },
-    { "topic": "history", "text": "Long ago, Maya people built stone pyramids in El Salvador. You can still visit the ruins of Tazumal, where a pyramid rises above a town called Chalchuapa." },
-    { "topic": "history", "text": "El Salvador became its own country in 1821, when it and its neighbors in Central America stopped being ruled by Spain." },
-    { "topic": "culture", "text": "In the mountain town of La Palma, artists paint bright, cheerful pictures of villages, birds, and flowers on wood and seeds. This colorful style was started by an artist named Fernando Llort." },
-    { "topic": "culture", "text": "People in El Salvador weave hammocks in bright colors, and many homes have one hanging in the yard or on the porch for a cool afternoon nap." },
-    { "topic": "music", "text": "At festivals in El Salvador, you might hear a marimba, a big wooden instrument like a xylophone that players hit with soft mallets to make a happy, bouncy sound." },
-    { "topic": "science", "text": "El Salvador uses the heat deep inside its volcanoes to make electricity. Hot steam from underground spins giant machines that power homes and schools." },
-    { "topic": "government", "text": "San Salvador is the capital city of El Salvador. The country is divided into 14 smaller areas called departments, a bit like states." },
-    { "topic": "fun", "text": "The national flower of El Salvador is the flor de izote, a white flower that grows on a yucca plant. People even cook the petals and eat them with eggs!" }
+    {
+      "topic": "geography",
+      "text": "El Salvador is the smallest country in Central America. It is about the size of the state of Massachusetts, but it is packed with volcanoes, lakes, and beaches.",
+      "levels": {
+        "starter": "El Salvador is a small country. It has lots of volcanoes!",
+        "early": "El Salvador is the smallest country in Central America. It is packed with volcanoes, lakes, and beaches!",
+        "growing": "El Salvador is the smallest country in Central America, about the size of Massachusetts. Still, it is packed with volcanoes, lakes, and beaches!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "El Salvador is the only country in Central America that does not touch the Caribbean Sea. All of its beaches are on the Pacific Ocean.",
+      "levels": {
+        "starter": "All its beaches are on the Pacific! It does not touch the Caribbean.",
+        "early": "El Salvador does not touch the Caribbean Sea. It is the only Central American country like that!",
+        "growing": "In Central America, only El Salvador does not touch the Caribbean Sea. All of its beaches are on the Pacific Ocean!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "People call El Salvador the Land of Volcanoes. More than 20 volcanoes rise up across this small country, and a few of them still puff out steam.",
+      "levels": {
+        "starter": "El Salvador is the Land of Volcanoes! A few still puff out steam.",
+        "early": "People call El Salvador the Land of Volcanoes. More than 20 volcanoes rise there! A few still puff steam.",
+        "growing": "People call El Salvador the Land of Volcanoes. More than 20 volcanoes rise across this small country. A few of them still puff out steam!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 6 million people live in El Salvador. Even though it is small, it has more people packed into each square mile than any other country in Central America.",
+      "levels": {
+        "starter": "El Salvador is small. But lots of people live there!",
+        "early": "About 6 million people live in El Salvador. It is the most crowded country in Central America!",
+        "growing": "About 6 million people live in El Salvador. It is small. Still, no other Central American country has more people packed into each square mile!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in El Salvador speak Spanish. A few people still speak Nahuat, an ancient language of the Pipil people who lived here long before the Spanish came.",
+      "levels": {
+        "starter": "People in El Salvador speak Spanish. A few speak Nahuat!",
+        "early": "People in El Salvador speak Spanish. A few still speak Nahuat, a very old language!",
+        "growing": "People in El Salvador speak Spanish. A few still speak Nahuat, an ancient language of the Pipil people. The Pipil lived here long before the Spanish came."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The favorite food in El Salvador is the pupusa, a thick corn tortilla stuffed with melted cheese, beans, or pork. People eat them with a crunchy pickled cabbage called curtido.",
+      "levels": {
+        "starter": "A pupusa is a thick corn tortilla. It can have cheese inside!",
+        "early": "The pupusa is El Salvador's favorite food. It is a corn tortilla stuffed with cheese or beans!",
+        "growing": "El Salvador's favorite food is the pupusa. It is a thick corn tortilla stuffed with melted cheese, beans, or pork. People eat pupusas with crunchy pickled cabbage called curtido."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "El Salvador loves pupusas so much that it has a National Pupusa Day every November. Families line up at pupusa stands and eat them hot off the griddle.",
+      "levels": {
+        "starter": "El Salvador has a Pupusa Day! People eat them hot.",
+        "early": "El Salvador has a National Pupusa Day every November! Families line up to eat them hot.",
+        "growing": "El Salvador loves pupusas so much that it has a National Pupusa Day every November. Families line up at pupusa stands to eat them hot off the griddle!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Coffee bushes grow on the cool slopes of El Salvador's volcanoes. The rich volcanic soil helps make some of the tastiest coffee beans in the world.",
+      "levels": {
+        "starter": "Coffee grows on the volcanoes here! The soil helps it taste good.",
+        "early": "Coffee grows on the cool slopes of El Salvador's volcanoes. The rich soil helps make very tasty beans!",
+        "growing": "In El Salvador, coffee bushes grow on cool volcano slopes. The rich volcanic soil helps them make some of the world's tastiest coffee beans!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "The name El Salvador means The Savior in Spanish. Many people here are Catholic or Protestant Christians, and the capital city is named San Salvador, which means Holy Savior.",
+      "levels": {
+        "starter": "El Salvador means The Savior in Spanish. Many people here are Christian.",
+        "early": "The name El Salvador means The Savior. Many people there are Christian. The capital is San Salvador!",
+        "growing": "In Spanish, the name El Salvador means The Savior. Many people here are Catholic or Protestant Christians. The capital's name, San Salvador, means Holy Savior."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "A tall statue called the Monument to the Divine Savior of the World stands in San Salvador. It shows a figure standing on top of a big globe, and it is a symbol of the whole country.",
+      "levels": {
+        "starter": "A tall statue stands in San Salvador. It has a big globe!",
+        "early": "A tall statue stands in San Salvador. It shows a figure on top of a big globe!",
+        "growing": "In San Salvador stands the Monument to the Divine Savior of the World. This tall statue shows a figure standing on a big globe. It is a symbol of the country!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Joya de Ceren is an ancient Maya farming village that was buried under volcanic ash about 1,400 years ago. The ash kept the houses and gardens so well that people call it the Pompeii of the Americas.",
+      "levels": {
+        "starter": "Volcano ash covered an old village. It kept the houses safe!",
+        "early": "Joya de Ceren is an old Maya village. Volcano ash buried it long ago. The ash kept the houses safe!",
+        "growing": "Joya de Ceren is an ancient Maya village. About 1,400 years ago, it was buried under volcanic ash. The ash kept it so well, people call it the Pompeii of the Americas!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Santa Ana Volcano is the tallest volcano in El Salvador. Hikers who climb to the top can peek down at a bright green lake bubbling inside the crater.",
+      "levels": {
+        "starter": "Santa Ana is a tall volcano. A green lake bubbles inside!",
+        "early": "Santa Ana Volcano is the tallest volcano in El Salvador. Hikers can see a green lake inside it!",
+        "growing": "Santa Ana Volcano is the tallest volcano in El Salvador. From the top, hikers can peek at a bright green lake bubbling in its crater!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Lake Coatepeque is a big round lake that sits inside the crater of an old volcano. Its water is deep blue, and families love to swim and paddle there.",
+      "levels": {
+        "starter": "Lake Coatepeque is inside an old volcano! Families swim there.",
+        "early": "Lake Coatepeque sits inside an old volcano. Its water is deep blue! Families love to swim there.",
+        "growing": "Lake Coatepeque is a big, round lake inside the crater of an old volcano. Families love to swim and paddle in its deep blue water!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The national bird of El Salvador is the torogoz, a colorful bird with a turquoise eyebrow and a long tail shaped like a tennis racket.",
+      "levels": {
+        "starter": "The torogoz is a bright bird. Its tail looks like a racket!",
+        "early": "The torogoz is El Salvador's national bird. Its long tail is shaped like a tennis racket!",
+        "growing": "The colorful torogoz is El Salvador's national bird. It has a turquoise eyebrow and a long tail shaped like a tennis racket!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Sea turtles crawl onto El Salvador's Pacific beaches at night to lay their eggs in the sand. People help protect the nests until the tiny turtles hatch.",
+      "levels": {
+        "starter": "Sea turtles lay eggs in the sand! People keep the nests safe.",
+        "early": "At night, sea turtles lay eggs on El Salvador's beaches. People protect the nests until tiny turtles hatch!",
+        "growing": "At night, sea turtles crawl onto El Salvador's Pacific beaches to lay eggs. People help guard the nests until the tiny turtles hatch!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Every August, San Salvador throws a big party called the Fiestas Agostinas, with parades, carnival rides, and fireworks to celebrate the city's patron, the Divine Savior.",
+      "levels": {
+        "starter": "San Salvador throws a party each August! There are rides and fireworks.",
+        "early": "Every August, San Salvador has the Fiestas Agostinas. There are parades, rides, and fireworks!",
+        "growing": "Every August, San Salvador throws a big party called the Fiestas Agostinas. There are parades, carnival rides, and fireworks to honor the city's patron, the Divine Savior."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The beaches of El Salvador have some of the best surfing waves in the world. Surfers travel from far away to ride the long waves at a beach town called El Tunco.",
+      "levels": {
+        "starter": "El Salvador has great waves for surfing! People come from far away.",
+        "early": "Some of the world's best surfing waves are here! Surfers come from far to ride them at El Tunco.",
+        "growing": "El Salvador's beaches have some of the best surfing waves in the world. Surfers come from far away to ride long waves at El Tunco!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Long ago, Maya people built stone pyramids in El Salvador. You can still visit the ruins of Tazumal, where a pyramid rises above a town called Chalchuapa.",
+      "levels": {
+        "starter": "The Maya built pyramids here long ago! You can still visit one!",
+        "early": "Long ago, Maya people built stone pyramids in El Salvador. You can still visit the ruins of Tazumal!",
+        "growing": "Long ago, Maya people built stone pyramids in El Salvador. At the ruins of Tazumal, a pyramid still rises above the town of Chalchuapa!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "El Salvador became its own country in 1821, when it and its neighbors in Central America stopped being ruled by Spain.",
+      "levels": {
+        "starter": "Long ago, Spain ruled El Salvador. Then it became free!",
+        "early": "El Salvador became its own country in 1821. Before that, Spain ruled it and its neighbors.",
+        "growing": "El Salvador became its own country in 1821. That year, it and its Central American neighbors stopped being ruled by Spain."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In the mountain town of La Palma, artists paint bright, cheerful pictures of villages, birds, and flowers on wood and seeds. This colorful style was started by an artist named Fernando Llort.",
+      "levels": {
+        "starter": "In La Palma, artists paint on wood. They paint birds and flowers!",
+        "early": "La Palma artists paint bright birds and flowers. They even paint on seeds!",
+        "growing": "In La Palma, a mountain town, artists paint cheerful pictures of villages, birds, and flowers. They paint on wood and even seeds! An artist named Fernando Llort started this colorful style."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "People in El Salvador weave hammocks in bright colors, and many homes have one hanging in the yard or on the porch for a cool afternoon nap.",
+      "levels": {
+        "starter": "Many homes have a bright hammock. It is for naps!",
+        "early": "People in El Salvador weave bright hammocks. Many homes have one for an afternoon nap!",
+        "growing": "People in El Salvador weave hammocks in bright colors. Many homes have one on the porch, ready for a cool afternoon nap!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "At festivals in El Salvador, you might hear a marimba, a big wooden instrument like a xylophone that players hit with soft mallets to make a happy, bouncy sound.",
+      "levels": {
+        "starter": "The marimba makes a happy sound! It is made of wood.",
+        "early": "At festivals, you might hear a marimba. It is like a big wooden xylophone! Players hit it with soft mallets.",
+        "growing": "At festivals in El Salvador, you might hear a marimba. It is a big wooden instrument like a xylophone. Players hit it with soft mallets to make a happy, bouncy sound!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "El Salvador uses the heat deep inside its volcanoes to make electricity. Hot steam from underground spins giant machines that power homes and schools.",
+      "levels": {
+        "starter": "Volcano heat makes power here! Hot steam spins big machines.",
+        "early": "El Salvador uses heat from its volcanoes to make electricity! Hot steam spins giant machines.",
+        "growing": "El Salvador makes electricity from the heat deep inside its volcanoes. Steam from underground spins giant machines, and they power homes and schools!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "San Salvador is the capital city of El Salvador. The country is divided into 14 smaller areas called departments, a bit like states.",
+      "levels": {
+        "starter": "San Salvador is the capital! The country has parts like states.",
+        "early": "San Salvador is the capital. The country has 14 departments, a bit like states.",
+        "growing": "El Salvador's capital city is San Salvador. The country has 14 smaller areas called departments. They are a bit like states!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The national flower of El Salvador is the flor de izote, a white flower that grows on a yucca plant. People even cook the petals and eat them with eggs!",
+      "levels": {
+        "starter": "The national flower is white. People cook it with eggs!",
+        "early": "El Salvador's national flower is the flor de izote. People cook its petals and eat them with eggs!",
+        "growing": "El Salvador's national flower is the flor de izote. This white flower grows on a yucca plant. People even cook its petals and eat them with eggs!"
+      }
+    }
   ]
 }

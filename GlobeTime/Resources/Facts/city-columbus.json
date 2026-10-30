@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "state-us-oh",
   "facts": [
-    { "topic": "geography", "text": "Columbus sits almost exactly in the middle of Ohio, where two rivers, the Scioto and the Olentangy, flow together." },
-    { "topic": "geography", "text": "The land around Columbus is mostly flat because giant sheets of ice called glaciers smoothed it out many thousands of years ago." },
-    { "topic": "government", "text": "Columbus is the capital of Ohio. The city was created on purpose in 1812 to be the capital, and it was named after the explorer Christopher Columbus." },
-    { "topic": "population", "text": "More people live in Columbus than in any other city in Ohio, more than 900,000, and the whole area around it holds more than 2 million." },
-    { "topic": "landmarks", "text": "The Ohio Statehouse in Columbus is unusual because it has no round dome on top. Instead it has a flat roof with a short, drum-shaped tower." },
-    { "topic": "landmarks", "text": "LeVeque Tower is a slender skyscraper in downtown Columbus that stands about 555 feet tall. It glows in different colors at night." },
-    { "topic": "landmarks", "text": "Topiary Park in Columbus has bushes trimmed into the shapes of people, boats, and dogs, copying a famous French painting of a Sunday in the park." },
-    { "topic": "landmarks", "text": "The Short North is a neighborhood in Columbus where big lighted metal arches stretch over the street, and the sidewalks are full of art galleries." },
-    { "topic": "culture", "text": "German Village is an old neighborhood in Columbus with brick streets, tiny brick houses, and a bookstore with 32 rooms full of books!" },
-    { "topic": "culture", "text": "Many food companies try out brand new menu items in Columbus first, so kids there sometimes get to taste snacks before the rest of the country." },
-    { "topic": "food", "text": "A buckeye is a Columbus favorite: a ball of peanut butter dipped in chocolate so it looks like the shiny brown nut of Ohio's buckeye tree." },
-    { "topic": "food", "text": "The hamburger restaurant Wendy's started in Columbus in 1969. Its founder, Dave Thomas, named it after his daughter." },
-    { "topic": "food", "text": "At the Ohio State Fair in Columbus every summer, artists carve a life-sized cow out of hundreds of pounds of butter, kept in a cold glass room." },
-    { "topic": "language", "text": "People in Columbus speak English, but many families also speak Somali, Spanish, or Nepali, because people from all over the world have moved there." },
-    { "topic": "religion", "text": "Columbus has churches of many kinds, including the tall stone Saint Joseph Cathedral downtown, as well as mosques, synagogues, and temples." },
-    { "topic": "sports", "text": "Ohio Stadium in Columbus is shaped like a giant horseshoe and holds more than 100,000 fans cheering for the Ohio State Buckeyes football team." },
-    { "topic": "sports", "text": "When the Columbus Blue Jackets hockey team scores a goal, a big cannon booms inside the arena to celebrate!" },
-    { "topic": "music", "text": "At Ohio State games in Columbus, the marching band spells the word Ohio in cursive on the field, and a tuba player gets the honor of dotting the i." },
-    { "topic": "animals", "text": "The Columbus Zoo is one of the biggest zoos in the United States, with polar bears, manatees, gorillas, and a water park right next door." },
-    { "topic": "science", "text": "COSI is a huge science museum in Columbus where kids can ride a unicycle on a high wire, explore an ocean room, and meet dinosaur skeletons." },
-    { "topic": "science", "text": "Franklin Park Conservatory in Columbus is a glass palace full of tropical plants, and every spring hundreds of butterflies fly free inside." },
-    { "topic": "people", "text": "Jack Nicklaus, one of the greatest golfers who ever lived, was born in Columbus and learned to play on the city's golf courses." },
-    { "topic": "people", "text": "James Thurber, who wrote funny stories and drew cartoons of floppy dogs, grew up in Columbus, and his old house is a museum you can visit." },
-    { "topic": "holidays", "text": "On the night of July 3rd, Columbus holds one of the biggest fireworks shows in the Midwest, called Red, White and Boom, over the Scioto River." },
-    { "topic": "fun", "text": "Did you know Columbus is the second biggest city in the whole Midwest? Only Chicago has more people." }
+    {
+      "topic": "geography",
+      "text": "Columbus sits almost exactly in the middle of Ohio, where two rivers, the Scioto and the Olentangy, flow together.",
+      "levels": {
+        "starter": "Columbus is in the middle of Ohio. Two rivers meet there!",
+        "early": "Columbus is almost right in the middle of Ohio. Two rivers flow together there!",
+        "growing": "Columbus sits almost exactly in the middle of Ohio. Two rivers, the Scioto and the Olentangy, flow together there."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The land around Columbus is mostly flat because giant sheets of ice called glaciers smoothed it out many thousands of years ago.",
+      "levels": {
+        "starter": "The land near Columbus is flat. Giant ice smoothed it out long ago.",
+        "early": "The land around Columbus is mostly flat. Glaciers smoothed it out long ago! They were giant sheets of ice.",
+        "growing": "The land around Columbus is mostly flat. Giant sheets of ice called glaciers smoothed it out many thousands of years ago."
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Columbus is the capital of Ohio. The city was created on purpose in 1812 to be the capital, and it was named after the explorer Christopher Columbus.",
+      "levels": {
+        "starter": "Columbus is the capital of Ohio. It was named for an explorer!",
+        "early": "Columbus is the capital of Ohio. It was built on purpose to be the capital! It is named after Christopher Columbus.",
+        "growing": "Columbus is the capital of Ohio. The city was created on purpose in 1812 to be the capital. It was named after the explorer Christopher Columbus."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "More people live in Columbus than in any other city in Ohio, more than 900,000, and the whole area around it holds more than 2 million.",
+      "levels": {
+        "starter": "Lots of people live in Columbus! It is Ohio's biggest city.",
+        "early": "More than 900,000 people live in Columbus. No other city in Ohio has more people!",
+        "growing": "More people live in Columbus than in any other Ohio city, more than 900,000. The whole area around it holds more than 2 million."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Ohio Statehouse in Columbus is unusual because it has no round dome on top. Instead it has a flat roof with a short, drum-shaped tower.",
+      "levels": {
+        "starter": "Ohio's Statehouse has no round dome! Its roof is flat.",
+        "early": "The Ohio Statehouse in Columbus has no round dome. It has a flat roof with a short tower!",
+        "growing": "The Ohio Statehouse in Columbus has no round dome on top, which is unusual. It has a flat roof with a short, drum-shaped tower instead."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "LeVeque Tower is a slender skyscraper in downtown Columbus that stands about 555 feet tall. It glows in different colors at night.",
+      "levels": {
+        "starter": "LeVeque Tower is very tall. It glows at night!",
+        "early": "LeVeque Tower in Columbus is about 555 feet tall. At night, it glows in different colors!",
+        "growing": "LeVeque Tower is a slender skyscraper in downtown Columbus. It stands about 555 feet tall and glows in different colors at night."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Topiary Park in Columbus has bushes trimmed into the shapes of people, boats, and dogs, copying a famous French painting of a Sunday in the park.",
+      "levels": {
+        "starter": "Topiary Park has bushes shaped like people! Some look like dogs.",
+        "early": "Topiary Park has bushes shaped like people and dogs! They copy a famous French painting.",
+        "growing": "Topiary Park in Columbus has bushes trimmed into the shapes of people, boats, and dogs. They copy a famous French painting of a Sunday in the park."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Short North is a neighborhood in Columbus where big lighted metal arches stretch over the street, and the sidewalks are full of art galleries.",
+      "levels": {
+        "starter": "The Short North has big lit arches. They go over the street!",
+        "early": "The Short North is a neighborhood in Columbus. Big lighted arches stretch over the street! It has lots of art galleries.",
+        "growing": "In the Short North neighborhood of Columbus, big lighted metal arches stretch over the street. Its sidewalks are full of art galleries."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "German Village is an old neighborhood in Columbus with brick streets, tiny brick houses, and a bookstore with 32 rooms full of books!",
+      "levels": {
+        "starter": "German Village has brick streets. Its bookstore has lots of rooms!",
+        "early": "German Village is an old neighborhood with brick streets. Its bookstore has 32 rooms full of books!",
+        "growing": "German Village is an old neighborhood in Columbus with brick streets and tiny brick houses. It even has a bookstore with 32 rooms full of books!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Many food companies try out brand new menu items in Columbus first, so kids there sometimes get to taste snacks before the rest of the country.",
+      "levels": {
+        "starter": "Columbus kids sometimes taste new snacks first! Food makers try them there.",
+        "early": "Many food companies try new menu items in Columbus first. Kids there may taste snacks before everyone else!",
+        "growing": "Many food companies try out brand new menu items in Columbus first. So kids there sometimes get to taste snacks before the rest of the country!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A buckeye is a Columbus favorite: a ball of peanut butter dipped in chocolate so it looks like the shiny brown nut of Ohio's buckeye tree.",
+      "levels": {
+        "starter": "A buckeye is a peanut butter ball. It is dipped in chocolate!",
+        "early": "A buckeye is a Columbus treat. It is peanut butter dipped in chocolate. It looks like a shiny brown nut!",
+        "growing": "A buckeye is a Columbus favorite. It is a ball of peanut butter dipped in chocolate. It looks like the shiny brown nut of Ohio's buckeye tree!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The hamburger restaurant Wendy's started in Columbus in 1969. Its founder, Dave Thomas, named it after his daughter.",
+      "levels": {
+        "starter": "Wendy's started in Columbus! Dave Thomas named it for his daughter.",
+        "early": "The burger place Wendy's started in Columbus. Dave Thomas named it after his daughter!",
+        "growing": "The hamburger restaurant Wendy's started in Columbus in 1969. The founder, Dave Thomas, named it after his own daughter."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "At the Ohio State Fair in Columbus every summer, artists carve a life-sized cow out of hundreds of pounds of butter, kept in a cold glass room.",
+      "levels": {
+        "starter": "Artists make a cow out of butter! It stays in a cold room.",
+        "early": "Artists at the Ohio State Fair carve a butter cow! It is life-sized and kept in a cold room.",
+        "growing": "At the Ohio State Fair in Columbus, artists carve a cow out of butter. It is life-sized and uses hundreds of pounds of butter! It is kept in a cold glass room."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Columbus speak English, but many families also speak Somali, Spanish, or Nepali, because people from all over the world have moved there.",
+      "levels": {
+        "starter": "People in Columbus speak English. Some speak Somali or Spanish too!",
+        "early": "People in Columbus speak English. Many families also speak Somali, Spanish, or Nepali! People came from all over the world.",
+        "growing": "People in Columbus speak English, but many families also speak Somali, Spanish, or Nepali. That is because people from all over the world have moved there."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Columbus has churches of many kinds, including the tall stone Saint Joseph Cathedral downtown, as well as mosques, synagogues, and temples.",
+      "levels": {
+        "starter": "Columbus has churches, mosques, and temples!",
+        "early": "Columbus has many kinds of churches, like Saint Joseph Cathedral. It also has mosques, synagogues, and temples.",
+        "growing": "Columbus has churches of many kinds, like the tall stone Saint Joseph Cathedral downtown. The city also has mosques, synagogues, and temples."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Ohio Stadium in Columbus is shaped like a giant horseshoe and holds more than 100,000 fans cheering for the Ohio State Buckeyes football team.",
+      "levels": {
+        "starter": "Ohio Stadium is shaped like a horseshoe! Lots of fans cheer there.",
+        "early": "Ohio Stadium in Columbus is shaped like a giant horseshoe. It holds more than 100,000 football fans!",
+        "growing": "Ohio Stadium in Columbus is shaped like a giant horseshoe. More than 100,000 fans fit inside to cheer for the Ohio State Buckeyes football team!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "When the Columbus Blue Jackets hockey team scores a goal, a big cannon booms inside the arena to celebrate!",
+      "levels": {
+        "starter": "The Blue Jackets play hockey. When they score, a cannon booms!",
+        "early": "The Columbus Blue Jackets are a hockey team. When they score, a big cannon booms inside!",
+        "growing": "The Columbus Blue Jackets are a hockey team. When they score a goal, a big cannon booms inside the arena to celebrate!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "At Ohio State games in Columbus, the marching band spells the word Ohio in cursive on the field, and a tuba player gets the honor of dotting the i.",
+      "levels": {
+        "starter": "The band spells Ohio on the field! A tuba player dots the i.",
+        "early": "At Ohio State games, the band spells Ohio in cursive. A tuba player gets to dot the i!",
+        "growing": "At Ohio State games in Columbus, the marching band spells Ohio in cursive. A tuba player gets the honor of dotting the i!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Columbus Zoo is one of the biggest zoos in the United States, with polar bears, manatees, gorillas, and a water park right next door.",
+      "levels": {
+        "starter": "The Columbus Zoo is very big! It has polar bears and gorillas.",
+        "early": "The Columbus Zoo is one of America's biggest zoos! It has polar bears, manatees, and gorillas.",
+        "growing": "The Columbus Zoo is one of the biggest zoos in the United States. It has polar bears, manatees, and gorillas, plus a water park right next door!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "COSI is a huge science museum in Columbus where kids can ride a unicycle on a high wire, explore an ocean room, and meet dinosaur skeletons.",
+      "levels": {
+        "starter": "COSI is a big science museum. Kids can ride a unicycle up high!",
+        "early": "COSI is a huge science museum in Columbus. Kids can ride a unicycle on a high wire!",
+        "growing": "COSI is a huge science museum in Columbus. Kids can ride a unicycle on a high wire and explore an ocean room. They can also meet dinosaur skeletons!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Franklin Park Conservatory in Columbus is a glass palace full of tropical plants, and every spring hundreds of butterflies fly free inside.",
+      "levels": {
+        "starter": "Franklin Park Conservatory is made of glass! Butterflies fly free inside.",
+        "early": "Franklin Park Conservatory is a glass palace full of plants. Every spring, hundreds of butterflies fly free inside!",
+        "growing": "Franklin Park Conservatory in Columbus is a glass palace full of tropical plants. Every spring, hundreds of butterflies fly free inside!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Jack Nicklaus, one of the greatest golfers who ever lived, was born in Columbus and learned to play on the city's golf courses.",
+      "levels": {
+        "starter": "Jack Nicklaus was born in Columbus. He was great at golf!",
+        "early": "Jack Nicklaus was one of the greatest golfers ever. He was born in Columbus and learned to play there!",
+        "growing": "Jack Nicklaus, one of the greatest golfers who ever lived, was born in Columbus. He learned to play on the city's golf courses."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "James Thurber, who wrote funny stories and drew cartoons of floppy dogs, grew up in Columbus, and his old house is a museum you can visit.",
+      "levels": {
+        "starter": "James Thurber drew floppy dogs! His Columbus house is a museum.",
+        "early": "James Thurber wrote funny stories and drew floppy dogs. He grew up in Columbus. His house is a museum now!",
+        "growing": "James Thurber wrote funny stories and drew cartoons of floppy dogs. He grew up in Columbus, and his old house is a museum you can visit."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On the night of July 3rd, Columbus holds one of the biggest fireworks shows in the Midwest, called Red, White and Boom, over the Scioto River.",
+      "levels": {
+        "starter": "Boom! Columbus has fireworks on July 3rd. The show is Red, White and Boom.",
+        "early": "On July 3rd, Columbus has a huge fireworks show! It is called Red, White and Boom.",
+        "growing": "On July 3rd, Columbus holds a huge fireworks show over the Scioto River. It is called Red, White and Boom, one of the biggest in the Midwest!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Did you know Columbus is the second biggest city in the whole Midwest? Only Chicago has more people.",
+      "levels": {
+        "starter": "Only Chicago is bigger in the Midwest! Columbus comes next.",
+        "early": "Columbus is the second biggest city in the Midwest. Only Chicago has more people!",
+        "growing": "In the whole Midwest, only Chicago has more people than Columbus. That makes Columbus the second biggest city there!"
+      }
+    }
   ]
 }

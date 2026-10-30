@@ -4,30 +4,230 @@
   "level": "country",
   "parentId": "continent-africa",
   "facts": [
-    { "topic": "geography", "text": "Malawi is a long, thin country in southeastern Africa with no coastline. It sits in the Great Rift Valley, a giant crack in the Earth's surface." },
-    { "topic": "geography", "text": "Lake Malawi covers about one fifth of the whole country. It is about 360 miles long, so it would take all day to drive from one end to the other." },
-    { "topic": "geography", "text": "The Shire River flows out of the southern end of Lake Malawi and winds its way south to join the great Zambezi River." },
-    { "topic": "landmarks", "text": "Mount Mulanje is the highest mountain in Malawi, rising about 9,800 feet. It is a huge block of rock that towers over tea farms below." },
-    { "topic": "landmarks", "text": "At Liwonde National Park, elephants splash in the Shire River while hippos snort and crocodiles sun themselves on the banks." },
-    { "topic": "population", "text": "About 20 million people live in Malawi. The country is nicknamed the Warm Heart of Africa because its people are known for being so friendly." },
-    { "topic": "language", "text": "People in Malawi speak English and Chichewa. To say hello in Chichewa, you say moni, and thank you is zikomo." },
-    { "topic": "religion", "text": "Most people in Malawi are Christian, and some are Muslim. On Sundays, churches fill with joyful singing and clapping." },
-    { "topic": "food", "text": "The main food in Malawi is nsima, a thick, smooth porridge made from corn flour. People roll it into a ball with their fingers and dip it in sauce." },
-    { "topic": "food", "text": "Chambo is a tasty fish from Lake Malawi, a bit like tilapia. Families love it grilled and served with nsima and tomatoes." },
-    { "topic": "food", "text": "Mandasi are puffy fried dough balls, like little doughnuts. Kids in Malawi love them as a snack with sweet tea." },
-    { "topic": "animals", "text": "Lake Malawi has more kinds of fish than any other lake on Earth. Hundreds of kinds of colorful little fish called cichlids live only there." },
-    { "topic": "animals", "text": "Majete Wildlife Reserve is home to Africa's Big Five: lions, leopards, elephants, rhinos, and buffalo, all living in one park." },
-    { "topic": "fun", "text": "Giant baobab trees grow in Malawi's warm lowlands. Their trunks are so fat that it would take many kids holding hands to circle one." },
-    { "topic": "culture", "text": "The Chewa people perform a famous masked dance called Gule Wamkulu. Dancers wear wild masks and costumes made of feathers, cloth, and animal skins." },
-    { "topic": "culture", "text": "Women in Malawi wear colorful cloth wraps called chitenje. The cloth is also used to carry babies snugly on their backs." },
-    { "topic": "music", "text": "Malawi's national anthem begins with the words Mulungu dalitsa Malawi, which means God bless Malawi in the Chichewa language." },
-    { "topic": "history", "text": "The explorer David Livingstone reached Lake Malawi in 1859. He called it the Lake of Stars because fishermen's lanterns twinkled on the water at night." },
-    { "topic": "history", "text": "Malawi used to be called Nyasaland and was ruled by Britain. It became an independent country in 1964." },
-    { "topic": "government", "text": "Lilongwe is the capital of Malawi. Another big city, Blantyre, is named after the Scottish town where David Livingstone was born." },
-    { "topic": "sports", "text": "Soccer is the favorite sport in Malawi. Netball is hugely popular too, and the national women's team, the Queens, is one of the best in Africa." },
-    { "topic": "people", "text": "A boy named William Kamkwamba built a windmill from scrap parts and bicycle pieces to bring electricity to his village in Malawi. His story became a famous book and movie." },
-    { "topic": "science", "text": "Lake Malawi is very deep, more than 2,300 feet in places. Scientists study its fish to learn how so many kinds could come from just a few." },
-    { "topic": "fun", "text": "The flag of Malawi shows a rising red sun with rays shining over black, red, and green stripes. The sun stands for a bright new day." },
-    { "topic": "holidays", "text": "Malawi celebrates Independence Day on July 6 with parades, dancing, and soccer matches." }
+    {
+      "topic": "geography",
+      "text": "Malawi is a long, thin country in southeastern Africa with no coastline. It sits in the Great Rift Valley, a giant crack in the Earth's surface.",
+      "levels": {
+        "starter": "Malawi is long and thin. It lies in a giant Earth crack!",
+        "early": "Malawi is a long, thin country with no coast. It sits in a giant crack in the Earth!",
+        "growing": "Malawi is a long, thin country in southeastern Africa, and it has no coastline. It lies in the Great Rift Valley, which is a giant crack in Earth's surface."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Lake Malawi covers about one fifth of the whole country. It is about 360 miles long, so it would take all day to drive from one end to the other.",
+      "levels": {
+        "starter": "Lake Malawi is very big! Driving along it takes all day.",
+        "early": "Lake Malawi covers about one fifth of the whole country. It is about 360 miles long!",
+        "growing": "Lake Malawi covers about one fifth of the whole country. It is about 360 miles long. Driving from one end to the other would take all day!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Shire River flows out of the southern end of Lake Malawi and winds its way south to join the great Zambezi River.",
+      "levels": {
+        "starter": "The Shire River leaves Lake Malawi. It joins a great big river!",
+        "early": "The Shire River flows out of Lake Malawi. It winds south to join the Zambezi River!",
+        "growing": "The Shire River flows out of the southern end of Lake Malawi. Then it winds south until it joins the great Zambezi River."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Mount Mulanje is the highest mountain in Malawi, rising about 9,800 feet. It is a huge block of rock that towers over tea farms below.",
+      "levels": {
+        "starter": "Mount Mulanje is a huge rock! Tea farms are below it.",
+        "early": "Mount Mulanje is the highest mountain in Malawi. It towers over tea farms below!",
+        "growing": "Mount Mulanje, the highest mountain in Malawi, rises about 9,800 feet. This huge block of rock towers over the tea farms below."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "At Liwonde National Park, elephants splash in the Shire River while hippos snort and crocodiles sun themselves on the banks.",
+      "levels": {
+        "starter": "At Liwonde, elephants splash in the river! Hippos snort.",
+        "early": "At Liwonde National Park, elephants splash in the Shire River. Hippos snort, and crocodiles sunbathe!",
+        "growing": "At Liwonde National Park, elephants splash in the Shire River. Meanwhile, hippos snort and crocodiles sun themselves on the banks!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 20 million people live in Malawi. The country is nicknamed the Warm Heart of Africa because its people are known for being so friendly.",
+      "levels": {
+        "starter": "People in Malawi are so friendly! It is the Warm Heart of Africa.",
+        "early": "About 20 million people live in Malawi. It is nicknamed the Warm Heart of Africa! People there are very friendly.",
+        "growing": "About 20 million people live in Malawi. It is nicknamed the Warm Heart of Africa. That is because its people are known for being so friendly!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Malawi speak English and Chichewa. To say hello in Chichewa, you say moni, and thank you is zikomo.",
+      "levels": {
+        "starter": "In Chichewa, moni means hello! Zikomo means thank you.",
+        "early": "People in Malawi speak English and Chichewa. In Chichewa, hello is moni and thank you is zikomo!",
+        "growing": "In Malawi, people speak English and Chichewa. To say hello in Chichewa, you say moni. To say thank you, you say zikomo!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Malawi are Christian, and some are Muslim. On Sundays, churches fill with joyful singing and clapping.",
+      "levels": {
+        "starter": "Most people in Malawi are Christian. Churches fill with singing!",
+        "early": "Most people in Malawi are Christian, and some are Muslim. On Sundays, churches fill with singing!",
+        "growing": "In Malawi, most people are Christian and some are Muslim. On Sundays, the churches fill with joyful singing and clapping!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The main food in Malawi is nsima, a thick, smooth porridge made from corn flour. People roll it into a ball with their fingers and dip it in sauce.",
+      "levels": {
+        "starter": "Nsima is a thick porridge. People roll it into balls!",
+        "early": "Nsima is a thick porridge made from corn flour. People roll it into a ball. Then they dip it in sauce!",
+        "growing": "Nsima, the main food in Malawi, is a thick, smooth porridge made from corn flour. People roll it into a ball with their fingers and dip it in sauce!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Chambo is a tasty fish from Lake Malawi, a bit like tilapia. Families love it grilled and served with nsima and tomatoes.",
+      "levels": {
+        "starter": "Chambo is a fish from Lake Malawi. Families love it grilled!",
+        "early": "Chambo is a tasty fish from Lake Malawi. Families love it grilled, with nsima and tomatoes!",
+        "growing": "From Lake Malawi comes chambo, a tasty fish a bit like tilapia. Families love eating it grilled, with nsima and tomatoes on the side!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Mandasi are puffy fried dough balls, like little doughnuts. Kids in Malawi love them as a snack with sweet tea.",
+      "levels": {
+        "starter": "Mandasi are like little doughnuts! Kids eat them with sweet tea.",
+        "early": "Mandasi are puffy fried dough balls. Kids in Malawi love them with sweet tea!",
+        "growing": "Mandasi are puffy balls of fried dough, a lot like little doughnuts. Kids in Malawi love them as a snack with sweet tea!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Lake Malawi has more kinds of fish than any other lake on Earth. Hundreds of kinds of colorful little fish called cichlids live only there.",
+      "levels": {
+        "starter": "Lots of fish live in Lake Malawi! No lake has more kinds.",
+        "early": "Lake Malawi has lots of colorful fish. No other lake on Earth has more kinds!",
+        "growing": "No other lake on Earth has as many kinds of fish as Lake Malawi. Hundreds of kinds of bright little fish called cichlids live nowhere else!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Majete Wildlife Reserve is home to Africa's Big Five: lions, leopards, elephants, rhinos, and buffalo, all living in one park.",
+      "levels": {
+        "starter": "Lions and elephants live at Majete! So do rhinos.",
+        "early": "Majete Wildlife Reserve has Africa's Big Five. Lions, leopards, elephants, rhinos, and buffalo all live there!",
+        "growing": "Majete Wildlife Reserve is home to Africa's Big Five. Lions, leopards, elephants, rhinos, and buffalo all live together in one park!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Giant baobab trees grow in Malawi's warm lowlands. Their trunks are so fat that it would take many kids holding hands to circle one.",
+      "levels": {
+        "starter": "Baobab trees are very fat! Lots of kids hold hands around one.",
+        "early": "Giant baobab trees grow in Malawi. It would take many kids holding hands to circle one!",
+        "growing": "In Malawi's warm lowlands grow giant baobab trees. Their trunks are so fat! It would take many kids holding hands to circle one."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Chewa people perform a famous masked dance called Gule Wamkulu. Dancers wear wild masks and costumes made of feathers, cloth, and animal skins.",
+      "levels": {
+        "starter": "Dancers wear wild masks for Gule Wamkulu! It is a famous dance.",
+        "early": "The Chewa people do a masked dance called Gule Wamkulu. Dancers wear wild masks and costumes!",
+        "growing": "Gule Wamkulu is a famous masked dance of the Chewa people. The dancers wear wild masks, with costumes of feathers, cloth, and animal skins!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Women in Malawi wear colorful cloth wraps called chitenje. The cloth is also used to carry babies snugly on their backs.",
+      "levels": {
+        "starter": "Women in Malawi wear bright cloth wraps. They use them to carry babies!",
+        "early": "Women in Malawi wear colorful cloth wraps called chitenje. The cloth can carry babies on their backs!",
+        "growing": "In Malawi, women wear colorful cloth wraps called chitenje. They also use the cloth to carry babies snugly on their backs!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Malawi's national anthem begins with the words Mulungu dalitsa Malawi, which means God bless Malawi in the Chichewa language.",
+      "levels": {
+        "starter": "Malawi has a national song. Its first words mean God bless Malawi!",
+        "early": "Malawi's national anthem starts with Mulungu dalitsa Malawi. That means God bless Malawi in Chichewa!",
+        "growing": "Malawi's national anthem begins with the words Mulungu dalitsa Malawi. In the Chichewa language, that means God bless Malawi."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "The explorer David Livingstone reached Lake Malawi in 1859. He called it the Lake of Stars because fishermen's lanterns twinkled on the water at night.",
+      "levels": {
+        "starter": "Lamps twinkled on Lake Malawi at night. It was called the Lake of Stars!",
+        "early": "David Livingstone reached Lake Malawi in 1859. He called it the Lake of Stars! Lanterns twinkled on the water at night.",
+        "growing": "The explorer David Livingstone reached Lake Malawi in 1859. At night, fishermen's lanterns twinkled on the water. So he called it the Lake of Stars!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Malawi used to be called Nyasaland and was ruled by Britain. It became an independent country in 1964.",
+      "levels": {
+        "starter": "Malawi was once called Nyasaland. Now it is its own country!",
+        "early": "Malawi was once called Nyasaland, and Britain ruled it. It became independent in 1964.",
+        "growing": "Malawi used to be called Nyasaland, and Britain ruled it. In 1964, it became an independent country!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Lilongwe is the capital of Malawi. Another big city, Blantyre, is named after the Scottish town where David Livingstone was born.",
+      "levels": {
+        "starter": "Lilongwe is the capital. Blantyre is named for a Scottish town!",
+        "early": "Lilongwe is the capital of Malawi. Blantyre is named after a town in Scotland!",
+        "growing": "Malawi's capital is Lilongwe. Blantyre, another big city, is named after David Livingstone's birthplace in Scotland!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the favorite sport in Malawi. Netball is hugely popular too, and the national women's team, the Queens, is one of the best in Africa.",
+      "levels": {
+        "starter": "Malawi loves soccer! Netball is big too. The netball team is the Queens!",
+        "early": "Soccer is the favorite sport in Malawi. Netball is popular too! The women's team is called the Queens.",
+        "growing": "Soccer is the favorite sport in Malawi, and netball is hugely popular too. The national women's netball team, the Queens, is one of the best in Africa!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "A boy named William Kamkwamba built a windmill from scrap parts and bicycle pieces to bring electricity to his village in Malawi. His story became a famous book and movie.",
+      "levels": {
+        "starter": "A boy in Malawi built a windmill! It made power for his village.",
+        "early": "A boy named William Kamkwamba built a windmill from scraps. It brought power to his village in Malawi!",
+        "growing": "A boy named William Kamkwamba built a windmill from scrap parts and bicycle pieces. It brought electricity to his village in Malawi! His story became a famous book and movie."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Lake Malawi is very deep, more than 2,300 feet in places. Scientists study its fish to learn how so many kinds could come from just a few.",
+      "levels": {
+        "starter": "Lake Malawi is very deep! Scientists study its fish.",
+        "early": "Lake Malawi is more than 2,300 feet deep in places! Scientists study its many kinds of fish.",
+        "growing": "In places, Lake Malawi is more than 2,300 feet deep! Scientists study its fish to learn how so many kinds could come from a few."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "The flag of Malawi shows a rising red sun with rays shining over black, red, and green stripes. The sun stands for a bright new day.",
+      "levels": {
+        "starter": "Malawi's flag has a red sun! It means a bright new day.",
+        "early": "Malawi's flag has black, red, and green stripes. The rising red sun stands for a bright new day!",
+        "growing": "Malawi's flag has black, red, and green stripes. A rising red sun shines its rays over them. The sun stands for a bright new day!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Malawi celebrates Independence Day on July 6 with parades, dancing, and soccer matches.",
+      "levels": {
+        "starter": "Malawi has a big party in July! People dance and play soccer.",
+        "early": "Malawi celebrates Independence Day on July 6. There are parades, dancing, and soccer games!",
+        "growing": "Every July 6, Malawi celebrates Independence Day. People enjoy parades, dancing, and soccer matches!"
+      }
+    }
   ]
 }

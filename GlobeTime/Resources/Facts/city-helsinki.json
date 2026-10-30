@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-fin",
   "facts": [
-    { "topic": "geography", "text": "Helsinki sits on the southern tip of Finland on the shore of the Baltic Sea. The city spreads over a rocky peninsula and about 300 small islands." },
-    { "topic": "geography", "text": "In the middle of winter, the sea around Helsinki often freezes. People walk, ski, and even ride bicycles out on the ice near the shore." },
-    { "topic": "science", "text": "Helsinki is one of the northernmost capital cities in the world. In June, the sun sets after ten at night and rises again before four in the morning." },
-    { "topic": "science", "text": "In December, Helsinki gets less than six hours of daylight. Candles and twinkling lights glow in windows to make the long, dark afternoons cozy." },
-    { "topic": "population", "text": "About 650,000 people live in Helsinki, making it Finland's biggest city. More than a million people live in the wider area with the nearby towns." },
-    { "topic": "landmarks", "text": "Helsinki Cathedral is a big white church with a green dome and four smaller domes. It stands at the top of a huge staircase overlooking Senate Square." },
-    { "topic": "landmarks", "text": "Suomenlinna is a sea fortress spread across several islands just off Helsinki. It was built more than 250 years ago, and a ferry takes visitors there in about 15 minutes." },
-    { "topic": "landmarks", "text": "The Rock Church in Helsinki was blasted and carved right into solid rock. Its roof is a giant copper dome, and sunlight pours in through skylights around the edge." },
-    { "topic": "culture", "text": "Saunas are a huge part of life in Helsinki. There are public saunas by the sea where people warm up until they are toasty, then jump into the chilly water!" },
-    { "topic": "culture", "text": "Helsinki is known around the world for beautiful design. Finnish designers in the city created the bright, bold flower prints of Marimekko fabrics." },
-    { "topic": "food", "text": "A favorite snack in Helsinki is a cinnamon bun called korvapuusti, which means slapped ear because of its funny squished shape." },
-    { "topic": "food", "text": "At the market square by Helsinki's harbor, people buy fresh fish, berries, and bowls of creamy salmon soup made with potatoes and dill." },
-    { "topic": "food", "text": "People in Finland drink more coffee per person than almost any country in the world, and Helsinki is full of cozy cafes where friends warm up with a cup." },
-    { "topic": "religion", "text": "Most people in Helsinki who belong to a church are Lutheran Christians. The city also has Uspenski Cathedral, a red brick Orthodox church with golden onion-shaped domes." },
-    { "topic": "language", "text": "People in Helsinki speak Finnish, and many also speak Swedish, which is Finland's other official language. Street signs show names in both languages." },
-    { "topic": "language", "text": "In Swedish, Helsinki is called Helsingfors. In Finnish, a simple way to say thank you is kiitos, which sounds like KEE-toss." },
-    { "topic": "history", "text": "Helsinki was founded in 1550 by the king of Sweden, who wanted a trading town to compete with Tallinn across the sea." },
-    { "topic": "history", "text": "Helsinki became Finland's capital in 1812, when Finland was ruled by the Russian emperor. Before that, the capital was the city of Turku." },
-    { "topic": "animals", "text": "Hares hop around Helsinki's parks right in the middle of the city, and in winter you might spot a mountain hare wearing its snowy white coat." },
-    { "topic": "sports", "text": "Helsinki hosted the Summer Olympics in 1952. The Olympic Stadium's slim white tower rises more than 230 feet, and people can ride up for a view of the city." },
-    { "topic": "music", "text": "Finland's great composer Jean Sibelius is honored in Helsinki with a monument made of about 600 steel pipes that look like a giant organ floating in the air." },
-    { "topic": "people", "text": "Tove Jansson, who created the Moomins, the gentle round creatures loved by children everywhere, lived and worked in Helsinki." },
-    { "topic": "holidays", "text": "On the first of May, Helsinki celebrates Vappu. Students wash the Havis Amanda statue by the harbor and place a white student cap on her head." },
-    { "topic": "government", "text": "Helsinki is the capital of Finland. The country's parliament meets in a big granite building with tall stone columns near the center of the city." },
-    { "topic": "fun", "text": "Helsinki's central library, called Oodi, lets kids borrow more than books. It has sewing machines, 3D printers, music studios, and rooms for playing video games." }
+    {
+      "topic": "geography",
+      "text": "Helsinki sits on the southern tip of Finland on the shore of the Baltic Sea. The city spreads over a rocky peninsula and about 300 small islands.",
+      "levels": {
+        "starter": "Helsinki is by the sea. It has lots of little islands!",
+        "early": "Helsinki sits on the south tip of Finland. It is by the Baltic Sea. The city spreads over about 300 islands!",
+        "growing": "Helsinki sits on the southern tip of Finland, on the shore of the Baltic Sea. It spreads over a rocky peninsula and about 300 small islands."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "In the middle of winter, the sea around Helsinki often freezes. People walk, ski, and even ride bicycles out on the ice near the shore.",
+      "levels": {
+        "starter": "The sea by Helsinki can freeze! People ski on the ice.",
+        "early": "In deep winter, the sea near Helsinki often freezes. People walk, ski, and even bike on the ice!",
+        "growing": "In midwinter, the sea around Helsinki often turns to ice. People walk, ski, and even ride bicycles out on it near the shore!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Helsinki is one of the northernmost capital cities in the world. In June, the sun sets after ten at night and rises again before four in the morning.",
+      "levels": {
+        "starter": "Helsinki is far north. In June, it is light very late!",
+        "early": "Helsinki is very far north. In June, the sun sets after ten at night! It rises before four in the morning.",
+        "growing": "Helsinki is one of the northernmost capital cities in the world. In June, the sun sets after ten at night. It rises again before four in the morning!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "In December, Helsinki gets less than six hours of daylight. Candles and twinkling lights glow in windows to make the long, dark afternoons cozy.",
+      "levels": {
+        "starter": "In December, Helsinki is dark a lot. Lights glow in windows!",
+        "early": "In December, Helsinki gets less than six hours of daylight! Candles and lights glow in the windows. It feels cozy!",
+        "growing": "In December, Helsinki gets less than six hours of daylight. Candles and twinkling lights glow in windows, making the long, dark afternoons cozy."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 650,000 people live in Helsinki, making it Finland's biggest city. More than a million people live in the wider area with the nearby towns.",
+      "levels": {
+        "starter": "Helsinki is the biggest city in Finland! Lots of people live there.",
+        "early": "About 650,000 people live in Helsinki. It is Finland's biggest city! More than a million live in the wider area.",
+        "growing": "About 650,000 people live in Helsinki, which is Finland's biggest city. With the nearby towns, more than a million people live in the wider area."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Helsinki Cathedral is a big white church with a green dome and four smaller domes. It stands at the top of a huge staircase overlooking Senate Square.",
+      "levels": {
+        "starter": "Helsinki has a big white church. It has a green dome!",
+        "early": "Helsinki Cathedral is a big white church. It has a green dome! It stands at the top of huge stairs.",
+        "growing": "Helsinki Cathedral is a big white church with a green dome and four smaller domes. It stands at the top of a huge staircase above Senate Square."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Suomenlinna is a sea fortress spread across several islands just off Helsinki. It was built more than 250 years ago, and a ferry takes visitors there in about 15 minutes.",
+      "levels": {
+        "starter": "Suomenlinna is a sea fort on islands! A ferry takes you there.",
+        "early": "Suomenlinna is a sea fort on islands near Helsinki. It is more than 250 years old! A ferry takes you there.",
+        "growing": "Suomenlinna is a sea fortress spread across several islands just off Helsinki. It was built more than 250 years ago. A ferry takes visitors there in about 15 minutes."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Rock Church in Helsinki was blasted and carved right into solid rock. Its roof is a giant copper dome, and sunlight pours in through skylights around the edge.",
+      "levels": {
+        "starter": "The Rock Church is in Helsinki. It is cut right into rock!",
+        "early": "The Rock Church in Helsinki is carved into solid rock! Its roof is a giant copper dome.",
+        "growing": "The Rock Church in Helsinki was blasted and carved right into solid rock. Its roof is a giant copper dome. Sunlight pours in through skylights around the edge!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Saunas are a huge part of life in Helsinki. There are public saunas by the sea where people warm up until they are toasty, then jump into the chilly water!",
+      "levels": {
+        "starter": "Saunas are big in Helsinki! People get hot. Then they jump in the sea!",
+        "early": "Saunas are huge in Helsinki. People warm up in saunas by the sea. Then they jump into the chilly water!",
+        "growing": "Saunas are a huge part of life in Helsinki. At public saunas by the sea, people warm up until they are toasty. Then they jump into the chilly water!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Helsinki is known around the world for beautiful design. Finnish designers in the city created the bright, bold flower prints of Marimekko fabrics.",
+      "levels": {
+        "starter": "Helsinki is known for design. Designers there made bright flower prints!",
+        "early": "Helsinki is known around the world for design. Its designers made the bright flower prints of Marimekko cloth!",
+        "growing": "People all over the world know Helsinki for its beautiful design. Designers there created Marimekko fabrics, with their bright, bold flower prints!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite snack in Helsinki is a cinnamon bun called korvapuusti, which means slapped ear because of its funny squished shape.",
+      "levels": {
+        "starter": "Helsinki has a cinnamon bun. Its name means slapped ear!",
+        "early": "Korvapuusti is a cinnamon bun in Helsinki. Its name means slapped ear, because of its squished shape!",
+        "growing": "A favorite snack in Helsinki is a cinnamon bun called korvapuusti. Its name means slapped ear, because of its funny squished shape!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "At the market square by Helsinki's harbor, people buy fresh fish, berries, and bowls of creamy salmon soup made with potatoes and dill.",
+      "levels": {
+        "starter": "Helsinki has a market by the sea. You can get fish soup!",
+        "early": "People buy fish and berries at Helsinki's harbor market. They eat creamy salmon soup too!",
+        "growing": "At the market square by Helsinki's harbor, people buy fresh fish and berries. They also buy bowls of creamy salmon soup with potatoes and dill."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "People in Finland drink more coffee per person than almost any country in the world, and Helsinki is full of cozy cafes where friends warm up with a cup.",
+      "levels": {
+        "starter": "Helsinki has lots of cozy cafes. People in Finland love coffee!",
+        "early": "Per person, Finland drinks more coffee than almost any country! Helsinki is full of cozy cafes.",
+        "growing": "People in Finland drink more coffee per person than almost any other country. Helsinki is full of cozy cafes where friends warm up with a cup."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Helsinki who belong to a church are Lutheran Christians. The city also has Uspenski Cathedral, a red brick Orthodox church with golden onion-shaped domes.",
+      "levels": {
+        "starter": "Helsinki has a red church. It has gold domes!",
+        "early": "Most church members in Helsinki are Lutheran. Uspenski Cathedral is a red brick church with golden domes!",
+        "growing": "In Helsinki, most church members are Lutheran Christians. Uspenski Cathedral is different. It is a red brick Orthodox church with golden onion-shaped domes!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Helsinki speak Finnish, and many also speak Swedish, which is Finland's other official language. Street signs show names in both languages.",
+      "levels": {
+        "starter": "People in Helsinki speak Finnish. Many speak Swedish too!",
+        "early": "People in Helsinki speak Finnish, and many speak Swedish too. Street signs show both languages!",
+        "growing": "People in Helsinki speak Finnish, and many also speak Swedish. Swedish is Finland's other official language. Street signs show names in both languages."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "In Swedish, Helsinki is called Helsingfors. In Finnish, a simple way to say thank you is kiitos, which sounds like KEE-toss.",
+      "levels": {
+        "starter": "Helsinki is Helsingfors in Swedish! Thank you is kiitos in Finnish.",
+        "early": "In Swedish, Helsinki is called Helsingfors. In Finnish, thank you is kiitos. It sounds like KEE-toss!",
+        "growing": "Helsinki's Swedish name is Helsingfors. A simple way to say thank you in Finnish is kiitos, which sounds like KEE-toss."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Helsinki was founded in 1550 by the king of Sweden, who wanted a trading town to compete with Tallinn across the sea.",
+      "levels": {
+        "starter": "A king started Helsinki long ago. He wanted a trading town!",
+        "early": "The king of Sweden started Helsinki in 1550. He wanted a trading town to compete with Tallinn!",
+        "growing": "Helsinki was founded in 1550 by the king of Sweden. He wanted a trading town to compete with Tallinn, across the sea."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Helsinki became Finland's capital in 1812, when Finland was ruled by the Russian emperor. Before that, the capital was the city of Turku.",
+      "levels": {
+        "starter": "Helsinki is the capital of Finland. Turku was the capital first!",
+        "early": "Helsinki became Finland's capital in 1812. Russia's emperor ruled Finland then. Before that, the capital was Turku!",
+        "growing": "Helsinki became Finland's capital in 1812, when the Russian emperor ruled Finland. Before that, the capital was the city of Turku."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Hares hop around Helsinki's parks right in the middle of the city, and in winter you might spot a mountain hare wearing its snowy white coat.",
+      "levels": {
+        "starter": "Hares hop in the parks of Helsinki! Some have white coats in winter.",
+        "early": "Hares hop around the parks in the middle of Helsinki. In winter, you might see one with a white coat!",
+        "growing": "Hares hop around Helsinki's parks, right in the middle of the city. In winter, you might spot a mountain hare in its snowy white coat!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Helsinki hosted the Summer Olympics in 1952. The Olympic Stadium's slim white tower rises more than 230 feet, and people can ride up for a view of the city.",
+      "levels": {
+        "starter": "Helsinki had the Olympics! Its stadium has a tall white tower.",
+        "early": "Helsinki hosted the Summer Olympics in 1952. Its stadium has a slim white tower. You can ride up for a view!",
+        "growing": "Helsinki hosted the Summer Olympics in 1952. The Olympic Stadium's slim white tower rises more than 230 feet. People can ride up for a view of the city!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Finland's great composer Jean Sibelius is honored in Helsinki with a monument made of about 600 steel pipes that look like a giant organ floating in the air.",
+      "levels": {
+        "starter": "Helsinki has art made of pipes. It looks like a giant organ!",
+        "early": "Helsinki honors the composer Jean Sibelius. His monument is made of about 600 steel pipes! It looks like a giant organ.",
+        "growing": "Finland's great composer Jean Sibelius is honored in Helsinki with a monument. It is made of about 600 steel pipes. They look like a giant organ floating in the air!"
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Tove Jansson, who created the Moomins, the gentle round creatures loved by children everywhere, lived and worked in Helsinki.",
+      "levels": {
+        "starter": "Tove Jansson made the Moomins! She lived in Helsinki.",
+        "early": "Tove Jansson created the Moomins, gentle round creatures kids love. She lived and worked in Helsinki!",
+        "growing": "Tove Jansson created the Moomins, the gentle round creatures loved by children everywhere. She lived and worked in Helsinki."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On the first of May, Helsinki celebrates Vappu. Students wash the Havis Amanda statue by the harbor and place a white student cap on her head.",
+      "levels": {
+        "starter": "Helsinki has a fun day in May. Students put a cap on a statue!",
+        "early": "On the first of May, Helsinki celebrates Vappu. Students wash a statue by the harbor. Then they give her a white cap!",
+        "growing": "On the first of May, Helsinki celebrates Vappu. Students wash the Havis Amanda statue by the harbor. Then they place a white student cap on her head!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Helsinki is the capital of Finland. The country's parliament meets in a big granite building with tall stone columns near the center of the city.",
+      "levels": {
+        "starter": "Helsinki is the capital of Finland. Leaders meet in a big stone hall!",
+        "early": "Helsinki is the capital of Finland. Its parliament meets in a big stone building. It has tall stone columns!",
+        "growing": "Helsinki is the capital of Finland. Its parliament meets near the city center. The big granite building has tall stone columns!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Helsinki's central library, called Oodi, lets kids borrow more than books. It has sewing machines, 3D printers, music studios, and rooms for playing video games.",
+      "levels": {
+        "starter": "Oodi is a library in Helsinki. Kids can borrow more than books!",
+        "early": "Oodi is Helsinki's central library. Kids can borrow more than books! It has sewing machines and 3D printers.",
+        "growing": "Oodi, Helsinki's central library, lets kids borrow more than books. It has sewing machines, 3D printers, music studios, and rooms for playing video games!"
+      }
+    }
   ]
 }

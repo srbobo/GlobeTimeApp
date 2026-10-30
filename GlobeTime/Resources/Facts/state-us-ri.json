@@ -4,30 +4,230 @@
   "level": "state",
   "parentId": "country-usa",
   "facts": [
-    { "topic": "geography", "text": "Rhode Island is the smallest state in the whole country. It is so little that you can drive from one end to the other in about an hour!" },
-    { "topic": "geography", "text": "Even though it is tiny, Rhode Island has about 400 miles of coastline, with sandy beaches, rocky shores, and quiet bays full of sailboats." },
-    { "topic": "geography", "text": "Narragansett Bay cuts deep into the middle of Rhode Island, and more than 30 islands dot its waters." },
-    { "topic": "fun", "text": "Rhode Island is not really an island! Most of the state sits on the mainland, but one big island in Narragansett Bay is also officially named Rhode Island." },
-    { "topic": "population", "text": "About one million people live in Rhode Island, and most of them live in or near Providence, the capital city." },
-    { "topic": "language", "text": "Most Rhode Islanders speak English, and in many neighborhoods you will also hear Spanish and Portuguese spoken at home." },
-    { "topic": "culture", "text": "Rhode Islanders have their own special words. A thick milkshake is called a cabinet, and a drinking fountain is called a bubbler!" },
-    { "topic": "food", "text": "The official state drink of Rhode Island is coffee milk, which is cold milk stirred together with sweet coffee syrup." },
-    { "topic": "food", "text": "At the beach in summer, Rhode Islanders love to eat crispy fried clam cakes dipped in a bowl of clam chowder." },
-    { "topic": "food", "text": "Johnnycakes are flat pancakes made from white cornmeal. People in Rhode Island have been cooking them for hundreds of years." },
-    { "topic": "religion", "text": "Rhode Island was founded as a place where people could follow any religion they chose. Newport has one of the oldest synagogues in the whole country." },
-    { "topic": "religion", "text": "Many people in Rhode Island are Catholic, and churches with tall steeples stand in towns and cities all across the state." },
-    { "topic": "people", "text": "Providence was started by a man named Roger Williams, who believed that everyone should be free to pray in their own way." },
-    { "topic": "history", "text": "Rhode Island was one of the first thirteen states. It was the very first of them to declare that it would no longer be ruled by the king of England." },
-    { "topic": "history", "text": "One of America's first factories, Slater Mill, was built in Pawtucket. Its machines used the power of a rushing river to spin cotton into thread." },
-    { "topic": "landmarks", "text": "In Newport, you can visit enormous old mansions built by very rich families more than a hundred years ago. One of them, The Breakers, has 70 rooms!" },
-    { "topic": "landmarks", "text": "The State House in Providence has a giant white marble dome. It is one of the biggest marble domes in the whole world." },
-    { "topic": "landmarks", "text": "On some summer evenings, Providence lights up with WaterFire, when dozens of crackling bonfires float on the downtown rivers while music plays." },
-    { "topic": "animals", "text": "The state bird of Rhode Island is a chicken! The Rhode Island Red has reddish-brown feathers and lays lots of brown eggs." },
-    { "topic": "animals", "text": "The quahog is a hard-shelled clam that lives in the muddy bottom of Narragansett Bay. People dig for them with rakes at low tide." },
-    { "topic": "sports", "text": "Newport is famous for sailing. For more than 50 years, the world's most famous sailboat race, the America's Cup, was held in the waters off its shore." },
-    { "topic": "sports", "text": "The International Tennis Hall of Fame is in Newport, and its grass tennis courts are more than a hundred years old." },
-    { "topic": "music", "text": "Every summer, musicians from around the world come to Newport to play big outdoor festivals of jazz and folk music by the sea." },
-    { "topic": "holidays", "text": "The town of Bristol has held a Fourth of July celebration every single year since 1785. It is the oldest one in the United States!" },
-    { "topic": "government", "text": "Rhode Island's state motto is just one word: Hope. You can see it written on the state flag under a golden anchor." }
+    {
+      "topic": "geography",
+      "text": "Rhode Island is the smallest state in the whole country. It is so little that you can drive from one end to the other in about an hour!",
+      "levels": {
+        "starter": "Rhode Island is the smallest state. You can drive across it fast!",
+        "early": "Rhode Island is the smallest state in the country. You can drive across it in about an hour!",
+        "growing": "Rhode Island is the smallest state in the whole country. It is so little that you can drive across it in about an hour!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Even though it is tiny, Rhode Island has about 400 miles of coastline, with sandy beaches, rocky shores, and quiet bays full of sailboats.",
+      "levels": {
+        "starter": "Rhode Island is tiny. But it has lots of beaches!",
+        "early": "Rhode Island is tiny. But it has about 400 miles of coast! It has sandy beaches and bays full of sailboats.",
+        "growing": "Even though it is tiny, Rhode Island has about 400 miles of coastline. There are sandy beaches, rocky shores, and quiet bays full of sailboats."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Narragansett Bay cuts deep into the middle of Rhode Island, and more than 30 islands dot its waters.",
+      "levels": {
+        "starter": "Rhode Island has a big bay. It has lots of little islands!",
+        "early": "Narragansett Bay cuts deep into the middle of Rhode Island. More than 30 islands dot its water!",
+        "growing": "Narragansett Bay cuts deep into the middle of Rhode Island. More than 30 islands are scattered across its waters!"
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Rhode Island is not really an island! Most of the state sits on the mainland, but one big island in Narragansett Bay is also officially named Rhode Island.",
+      "levels": {
+        "starter": "Rhode Island is not really an island! Most of it is on the mainland.",
+        "early": "Rhode Island is not really an island! Most of it is on the mainland. But one island has the same name!",
+        "growing": "Rhode Island is not really an island! Most of the state sits on the mainland. But one big island in Narragansett Bay is officially named Rhode Island too."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About one million people live in Rhode Island, and most of them live in or near Providence, the capital city.",
+      "levels": {
+        "starter": "Lots of people live in Rhode Island. Most live near Providence!",
+        "early": "About one million people live in Rhode Island. Most live in or near Providence, the capital!",
+        "growing": "About one million people live in Rhode Island. Most of them live in or near Providence, which is the capital city."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "Most Rhode Islanders speak English, and in many neighborhoods you will also hear Spanish and Portuguese spoken at home.",
+      "levels": {
+        "starter": "People in Rhode Island speak English. Some speak Spanish or Portuguese at home!",
+        "early": "Most people in Rhode Island speak English. In many neighborhoods, you will also hear Spanish and Portuguese!",
+        "growing": "Most Rhode Islanders speak English. In many neighborhoods, people also speak Spanish and Portuguese at home."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Rhode Islanders have their own special words. A thick milkshake is called a cabinet, and a drinking fountain is called a bubbler!",
+      "levels": {
+        "starter": "Rhode Island has its own words. A milkshake is a cabinet!",
+        "early": "Rhode Islanders have their own special words. A thick milkshake is called a cabinet! A water fountain is a bubbler.",
+        "growing": "People in Rhode Island have their own special words. A thick milkshake is a cabinet. A drinking fountain is a bubbler!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The official state drink of Rhode Island is coffee milk, which is cold milk stirred together with sweet coffee syrup.",
+      "levels": {
+        "starter": "The state drink is coffee milk! It is milk with sweet syrup.",
+        "early": "Rhode Island's state drink is coffee milk. It is cold milk mixed with sweet coffee syrup!",
+        "growing": "The official state drink of Rhode Island is coffee milk. It is cold milk stirred together with sweet coffee syrup!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "At the beach in summer, Rhode Islanders love to eat crispy fried clam cakes dipped in a bowl of clam chowder.",
+      "levels": {
+        "starter": "At the beach, people eat clam cakes. They dip them in soup!",
+        "early": "In summer, Rhode Islanders love clam cakes at the beach. They dip them in clam chowder!",
+        "growing": "At the beach in summer, Rhode Islanders love to eat crispy fried clam cakes. They dip them in a bowl of clam chowder!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Johnnycakes are flat pancakes made from white cornmeal. People in Rhode Island have been cooking them for hundreds of years.",
+      "levels": {
+        "starter": "Johnnycakes are flat pancakes. People made them long ago too!",
+        "early": "Johnnycakes are flat pancakes made from cornmeal. Rhode Islanders have cooked them for hundreds of years!",
+        "growing": "In Rhode Island, people have been cooking johnnycakes for hundreds of years. These flat pancakes are made from white cornmeal!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Rhode Island was founded as a place where people could follow any religion they chose. Newport has one of the oldest synagogues in the whole country.",
+      "levels": {
+        "starter": "Rhode Island let people choose any faith! Newport has a very old synagogue.",
+        "early": "Rhode Island began as a place to follow any faith. Newport has one of the oldest synagogues in the country!",
+        "growing": "Rhode Island was founded so that people could follow any religion they chose. Newport has one of the oldest synagogues in the whole country!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Many people in Rhode Island are Catholic, and churches with tall steeples stand in towns and cities all across the state.",
+      "levels": {
+        "starter": "Many people in Rhode Island are Catholic. Tall churches are all over!",
+        "early": "Many people in Rhode Island are Catholic. Churches with tall steeples stand all across the state!",
+        "growing": "Many people in Rhode Island are Catholic. In towns and cities all across the state, you can see churches with tall steeples."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Providence was started by a man named Roger Williams, who believed that everyone should be free to pray in their own way.",
+      "levels": {
+        "starter": "Roger Williams started Providence. He wanted everyone free to pray!",
+        "early": "Roger Williams started the city of Providence. He believed all people should be free to pray.",
+        "growing": "A man named Roger Williams started Providence. He believed that everyone should be free to pray in their own way."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Rhode Island was one of the first thirteen states. It was the very first of them to declare that it would no longer be ruled by the king of England.",
+      "levels": {
+        "starter": "Rhode Island did not want a king. It was the first to say so!",
+        "early": "Rhode Island was one of the first 13 states. It was the first to break away from the king!",
+        "growing": "Rhode Island was one of the first thirteen states. It was the first one to declare freedom from the king of England!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "One of America's first factories, Slater Mill, was built in Pawtucket. Its machines used the power of a rushing river to spin cotton into thread.",
+      "levels": {
+        "starter": "Slater Mill was a very old factory. A river made its machines go!",
+        "early": "Slater Mill was one of America's first factories. A rushing river powered its machines to spin thread!",
+        "growing": "Slater Mill in Pawtucket was one of America's first factories. Its machines used the power of a rushing river to spin cotton into thread."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In Newport, you can visit enormous old mansions built by very rich families more than a hundred years ago. One of them, The Breakers, has 70 rooms!",
+      "levels": {
+        "starter": "Newport has huge old houses. One has so many rooms!",
+        "early": "In Newport, you can visit huge old mansions. One of them, The Breakers, has 70 rooms!",
+        "growing": "In Newport, you can visit enormous old mansions built by very rich families long ago. One of them, The Breakers, has 70 rooms!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The State House in Providence has a giant white marble dome. It is one of the biggest marble domes in the whole world.",
+      "levels": {
+        "starter": "The State House has a huge dome. It is made of white marble!",
+        "early": "The State House in Providence has a giant marble dome. It is one of the biggest in the world!",
+        "growing": "The State House in Providence has a giant white marble dome. It is one of the biggest marble domes in the whole world!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "On some summer evenings, Providence lights up with WaterFire, when dozens of crackling bonfires float on the downtown rivers while music plays.",
+      "levels": {
+        "starter": "Bonfires float on the river in Providence! Music plays too.",
+        "early": "On some summer nights, Providence has WaterFire. Dozens of bonfires float on the rivers while music plays!",
+        "growing": "On some summer evenings, Providence lights up with WaterFire. Dozens of crackling bonfires float on the downtown rivers while music plays!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The state bird of Rhode Island is a chicken! The Rhode Island Red has reddish-brown feathers and lays lots of brown eggs.",
+      "levels": {
+        "starter": "The state bird is a chicken! It lays lots of brown eggs.",
+        "early": "Rhode Island's state bird is a chicken! The Rhode Island Red lays lots of brown eggs.",
+        "growing": "Rhode Island has a chicken for its state bird! The Rhode Island Red has reddish-brown feathers. It lays lots of brown eggs."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The quahog is a hard-shelled clam that lives in the muddy bottom of Narragansett Bay. People dig for them with rakes at low tide.",
+      "levels": {
+        "starter": "A quahog is a clam. People dig for them in the mud!",
+        "early": "The quahog is a clam with a hard shell. People dig for them with rakes at low tide!",
+        "growing": "The quahog is a hard-shelled clam that lives in the muddy bottom of Narragansett Bay. At low tide, people dig for them with rakes!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Newport is famous for sailing. For more than 50 years, the world's most famous sailboat race, the America's Cup, was held in the waters off its shore.",
+      "levels": {
+        "starter": "Newport is famous for sailing! A big boat race was held there.",
+        "early": "Newport is famous for sailing. The America's Cup was held there for over 50 years!",
+        "growing": "Newport is famous for sailing. For over 50 years, the world's most famous sailboat race was held off its shore. It is called the America's Cup!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "The International Tennis Hall of Fame is in Newport, and its grass tennis courts are more than a hundred years old.",
+      "levels": {
+        "starter": "Newport has tennis courts made of grass. They are very old!",
+        "early": "The International Tennis Hall of Fame is in Newport. Its grass tennis courts are over 100 years old!",
+        "growing": "The International Tennis Hall of Fame is in Newport, Rhode Island. Its grass tennis courts are more than a hundred years old!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Every summer, musicians from around the world come to Newport to play big outdoor festivals of jazz and folk music by the sea.",
+      "levels": {
+        "starter": "Every summer, Newport has big music parties! They are by the sea.",
+        "early": "Every summer, musicians come to Newport from around the world. They play jazz and folk music by the sea!",
+        "growing": "Every summer, musicians from around the world come to Newport. They play at big outdoor festivals of jazz and folk music by the sea!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "The town of Bristol has held a Fourth of July celebration every single year since 1785. It is the oldest one in the United States!",
+      "levels": {
+        "starter": "Bristol has a Fourth of July party. It is the oldest one in America!",
+        "early": "Bristol has had a Fourth of July party since 1785! It is the oldest in the United States.",
+        "growing": "The town of Bristol has held a Fourth of July celebration every year since 1785. It is the oldest one in the United States!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Rhode Island's state motto is just one word: Hope. You can see it written on the state flag under a golden anchor.",
+      "levels": {
+        "starter": "Rhode Island has a one word motto. It is Hope!",
+        "early": "Rhode Island's state motto is just one word: Hope. It is on the flag under a gold anchor!",
+        "growing": "Rhode Island's state motto is just one word, Hope. You can see it written on the state flag, under a golden anchor!"
+      }
+    }
   ]
 }

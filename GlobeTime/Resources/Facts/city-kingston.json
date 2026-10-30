@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-jam",
   "facts": [
-    { "topic": "geography", "text": "Kingston is the capital of Jamaica, on the island's southeast coast. It sits beside one of the largest natural harbors in the world, with the Blue Mountains rising up behind it." },
-    { "topic": "geography", "text": "A long, thin strip of sand called the Palisadoes curls around Kingston Harbour like a protecting arm. The city's airport and the old town of Port Royal sit right on it." },
-    { "topic": "population", "text": "Kingston is Jamaica's biggest city. About 1.2 million people live in the city and its surrounding area, more than a third of everyone in Jamaica." },
-    { "topic": "history", "text": "Kingston was founded in 1692, after a huge earthquake sank much of the nearby town of Port Royal into the sea. People from Port Royal moved across the harbor and started a new town." },
-    { "topic": "history", "text": "Before Kingston was founded, Port Royal across the harbor was a famous pirate town. Real pirates docked their ships there and spent their gold in its taverns." },
-    { "topic": "landmarks", "text": "Devon House is a grand white mansion built in 1881 by George Stiebel, Jamaica's first Black millionaire. Now it is famous for its ice cream shop, with flavors like rum raisin and grape nut." },
-    { "topic": "landmarks", "text": "The Bob Marley Museum is the reggae star's old home on Hope Road in Kingston. Visitors see his bedroom, his kitchen, and the little recording studio where he made music." },
-    { "topic": "landmarks", "text": "Hope Gardens in Kingston is one of the largest botanical gardens in the Caribbean, with palm avenues, orchid houses, a maze, and a zoo where rare Jamaican iguanas are raised." },
-    { "topic": "culture", "text": "Kingston is the birthplace of reggae music. The United Nations named it a Creative City of Music, and the beat of reggae and dancehall pours out of shops, buses, and street corners." },
-    { "topic": "culture", "text": "Playing dominoes is a favorite pastime in Kingston. Players slam the tiles down on the table with a loud smack, and the games get wonderfully noisy." },
-    { "topic": "food", "text": "Jerk chicken is Kingston's signature street food. The meat is rubbed with fiery scotch bonnet peppers and allspice, then grilled slowly over smoky pimento wood." },
-    { "topic": "food", "text": "Ackee and saltfish is Jamaica's national dish and a Kingston breakfast favorite. Ackee is a fruit that looks and tastes a bit like scrambled eggs when it is cooked." },
-    { "topic": "food", "text": "Jamaican patties are flaky yellow pastries filled with spicy beef, chicken, or vegetables. Kids in Kingston love to eat one tucked inside a soft coco bread roll." },
-    { "topic": "language", "text": "English is the official language in Kingston, but people also speak Jamaican Patois, a lively language of their own. Wah gwaan means how are you, and irie means everything is fine." },
-    { "topic": "religion", "text": "Most people in Kingston are Christian, and Sunday morning means dressing up in your best clothes and heading to a church filled with joyful singing." },
-    { "topic": "religion", "text": "Rastafari, a faith that began in Kingston in the 1930s, is known for its colors of red, gold, and green, its long dreadlocks, and its message of peace and love." },
-    { "topic": "religion", "text": "Kingston's synagogue, Shaare Shalom, is one of only a handful of synagogues in the world with a floor covered in sand instead of tile or wood." },
-    { "topic": "animals", "text": "Jamaica's national bird, the doctor bird, is a hummingbird with a shimmering green body and two long tail feathers that stream behind it. You can spot them sipping nectar in Kingston's gardens." },
-    { "topic": "sports", "text": "Every spring, Kingston's National Stadium is packed for Champs, a high school track meet so big and exciting that some call it the greatest school sports event in the world." },
-    { "topic": "music", "text": "Trench Town, a neighborhood in Kingston, is where Bob Marley grew up and learned to play guitar. Many of reggae's greatest songs were born on its streets." },
-    { "topic": "science", "text": "Underwater archaeologists study the sunken part of Port Royal near Kingston. They even found an old pocket watch whose hands stopped at 11:43, the exact minute the earthquake struck in 1692." },
-    { "topic": "holidays", "text": "On Christmas Eve, downtown Kingston holds Grand Market, when stores stay open all night and the streets fill with toys, music, sweets, and strings of colored lights." },
-    { "topic": "government", "text": "Jamaica's parliament meets at Gordon House in downtown Kingston. It is named after George William Gordon, one of Jamaica's national heroes." },
-    { "topic": "people", "text": "Olympic champion Usain Bolt, who ran faster than anyone before him, trained for years in Kingston. The track at the University of the West Indies is where he practiced his sprints." },
-    { "topic": "fun", "text": "At Port Royal near Kingston stands the Giddy House, a small brick building tilted by an earthquake long ago. Walk inside and the slanted floor makes you feel dizzy, like being on a ship." }
+    {
+      "topic": "geography",
+      "text": "Kingston is the capital of Jamaica, on the island's southeast coast. It sits beside one of the largest natural harbors in the world, with the Blue Mountains rising up behind it.",
+      "levels": {
+        "starter": "Kingston is the capital of Jamaica. The Blue Mountains rise behind it!",
+        "early": "Kingston is the capital of Jamaica. It has one of the world's largest natural harbors!",
+        "growing": "Kingston is the capital of Jamaica, on the island's southeast coast. It sits beside one of the largest natural harbors in the world. The Blue Mountains rise up behind it."
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "A long, thin strip of sand called the Palisadoes curls around Kingston Harbour like a protecting arm. The city's airport and the old town of Port Royal sit right on it.",
+      "levels": {
+        "starter": "A sand strip hugs Kingston Harbour. The airport is on it!",
+        "early": "The Palisadoes is a long, thin strip of sand. It curls around Kingston Harbour like an arm!",
+        "growing": "The Palisadoes is a long, thin strip of sand. It curls around Kingston Harbour like a protecting arm. Kingston's airport and old Port Royal sit right on it."
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Kingston is Jamaica's biggest city. About 1.2 million people live in the city and its surrounding area, more than a third of everyone in Jamaica.",
+      "levels": {
+        "starter": "Jamaica's biggest city is Kingston. Lots of people live there!",
+        "early": "Kingston is Jamaica's biggest city. Over 1 in 3 Jamaicans live in and around it!",
+        "growing": "Kingston is Jamaica's biggest city. About 1.2 million people live in the city and the area around it. That is more than a third of everyone in Jamaica!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Kingston was founded in 1692, after a huge earthquake sank much of the nearby town of Port Royal into the sea. People from Port Royal moved across the harbor and started a new town.",
+      "levels": {
+        "starter": "Long ago, people moved from Port Royal. They started a new town, Kingston!",
+        "early": "Kingston was founded in 1692, after a big earthquake. People from Port Royal moved there to start it.",
+        "growing": "In 1692, a huge earthquake sank much of Port Royal into the sea. People from Port Royal moved across the harbor and started a new town, Kingston."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Before Kingston was founded, Port Royal across the harbor was a famous pirate town. Real pirates docked their ships there and spent their gold in its taverns.",
+      "levels": {
+        "starter": "Port Royal was a pirate town! Real pirates came there.",
+        "early": "Before Kingston, Port Royal was a famous pirate town. Real pirates spent their gold there!",
+        "growing": "Port Royal, across the harbor, was a famous pirate town before Kingston was founded. Pirates docked their ships there and spent their gold in its taverns!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Devon House is a grand white mansion built in 1881 by George Stiebel, Jamaica's first Black millionaire. Now it is famous for its ice cream shop, with flavors like rum raisin and grape nut.",
+      "levels": {
+        "starter": "Devon House is a big white house. It has an ice cream shop!",
+        "early": "Devon House is a grand white mansion in Kingston. It is famous for its ice cream!",
+        "growing": "Devon House is a grand white mansion built in 1881 by George Stiebel. He was Jamaica's first Black millionaire. Now it is famous for its ice cream shop!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Bob Marley Museum is the reggae star's old home on Hope Road in Kingston. Visitors see his bedroom, his kitchen, and the little recording studio where he made music.",
+      "levels": {
+        "starter": "Bob Marley's old home is a museum! You can see his bedroom.",
+        "early": "Bob Marley's old home in Kingston is now a museum. You can see his little recording studio!",
+        "growing": "The Bob Marley Museum is the reggae star's old home on Hope Road in Kingston. Visitors see his bedroom, his kitchen, and the little studio where he made music."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "Hope Gardens in Kingston is one of the largest botanical gardens in the Caribbean, with palm avenues, orchid houses, a maze, and a zoo where rare Jamaican iguanas are raised.",
+      "levels": {
+        "starter": "Hope Gardens has a maze! Rare iguanas grow up there.",
+        "early": "Hope Gardens is one of the Caribbean's biggest gardens. It has a maze and a zoo with rare iguanas!",
+        "growing": "Hope Gardens in Kingston is one of the largest botanical gardens in the Caribbean. It has palm avenues, orchid houses, a maze, and a zoo. Rare Jamaican iguanas are raised there."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Kingston is the birthplace of reggae music. The United Nations named it a Creative City of Music, and the beat of reggae and dancehall pours out of shops, buses, and street corners.",
+      "levels": {
+        "starter": "Reggae music began in Kingston! You hear it all over.",
+        "early": "Kingston is where reggae music was born! Its beat pours out of shops and buses.",
+        "growing": "Kingston is the birthplace of reggae music. The United Nations named it a Creative City of Music. Reggae and dancehall beats pour out of shops, buses, and street corners!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Playing dominoes is a favorite pastime in Kingston. Players slam the tiles down on the table with a loud smack, and the games get wonderfully noisy.",
+      "levels": {
+        "starter": "People in Kingston love dominoes. They slam the tiles down!",
+        "early": "Playing dominoes is a favorite game in Kingston. Players slam the tiles down with a loud smack!",
+        "growing": "Dominoes is a favorite pastime in Kingston. Players slam the tiles down on the table with a loud smack. The games get wonderfully noisy!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Jerk chicken is Kingston's signature street food. The meat is rubbed with fiery scotch bonnet peppers and allspice, then grilled slowly over smoky pimento wood.",
+      "levels": {
+        "starter": "Kingston loves jerk chicken! It is hot and smoky.",
+        "early": "Jerk chicken is Kingston's famous street food. It is spicy and grilled over smoky wood!",
+        "growing": "Jerk chicken is Kingston's signature street food. The meat is rubbed with fiery scotch bonnet peppers and allspice. Then it is grilled slowly over smoky pimento wood."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Ackee and saltfish is Jamaica's national dish and a Kingston breakfast favorite. Ackee is a fruit that looks and tastes a bit like scrambled eggs when it is cooked.",
+      "levels": {
+        "starter": "Ackee is a fruit. Cooked ackee looks a bit like eggs!",
+        "early": "Ackee and saltfish is a Kingston breakfast favorite. Ackee is a fruit. Cooked, it looks a bit like scrambled eggs!",
+        "growing": "Ackee and saltfish is Jamaica's national dish and a favorite breakfast in Kingston. Ackee is a fruit. When it is cooked, it looks and tastes a bit like scrambled eggs!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "Jamaican patties are flaky yellow pastries filled with spicy beef, chicken, or vegetables. Kids in Kingston love to eat one tucked inside a soft coco bread roll.",
+      "levels": {
+        "starter": "Kids in Kingston love patties. They eat them in soft bread!",
+        "early": "Jamaican patties are flaky yellow pastries with spicy fillings. Kids in Kingston eat them in coco bread!",
+        "growing": "Jamaican patties are flaky yellow pastries. They are filled with spicy beef, chicken, or vegetables. Kids in Kingston love one tucked inside a soft roll of coco bread!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "English is the official language in Kingston, but people also speak Jamaican Patois, a lively language of their own. Wah gwaan means how are you, and irie means everything is fine.",
+      "levels": {
+        "starter": "People in Kingston speak English. Irie means all is fine!",
+        "early": "English is the official language in Kingston. People also speak Jamaican Patois. Wah gwaan means how are you!",
+        "growing": "English is the official language in Kingston, but people also speak Jamaican Patois. In Patois, wah gwaan means how are you, and irie means everything is fine!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Kingston are Christian, and Sunday morning means dressing up in your best clothes and heading to a church filled with joyful singing.",
+      "levels": {
+        "starter": "On Sunday, people dress up. They sing at church!",
+        "early": "Most people in Kingston are Christian. On Sundays, they dress up for church! Churches fill with happy singing.",
+        "growing": "Most people in Kingston are Christian. On Sunday mornings, many dress up in their best clothes. They head to churches filled with joyful singing!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Rastafari, a faith that began in Kingston in the 1930s, is known for its colors of red, gold, and green, its long dreadlocks, and its message of peace and love.",
+      "levels": {
+        "starter": "Rastafari began in Kingston. Its colors are red, gold, and green!",
+        "early": "The Rastafari faith began in Kingston. Its colors are red, gold, and green. It shares a message of peace and love!",
+        "growing": "Rastafari is a faith that began in Kingston in the 1930s. It is known for its colors of red, gold, and green, and for long dreadlocks. Its message is peace and love."
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Kingston's synagogue, Shaare Shalom, is one of only a handful of synagogues in the world with a floor covered in sand instead of tile or wood.",
+      "levels": {
+        "starter": "Kingston's synagogue has a sand floor! Only a few in the world do.",
+        "early": "Kingston's synagogue, Shaare Shalom, has a floor covered in sand! Only a handful in the world are like this.",
+        "growing": "Kingston's synagogue, Shaare Shalom, has a floor covered in sand instead of tile or wood. Only a handful of synagogues in the world have floors like this!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Jamaica's national bird, the doctor bird, is a hummingbird with a shimmering green body and two long tail feathers that stream behind it. You can spot them sipping nectar in Kingston's gardens.",
+      "levels": {
+        "starter": "The doctor bird is shiny and green. It has two long tail feathers!",
+        "early": "The doctor bird is Jamaica's national bird. It is a green hummingbird with two long tail feathers!",
+        "growing": "Jamaica's national bird, the doctor bird, is a hummingbird with a shimmering green body. Two long tail feathers stream behind it. You can spot them sipping nectar in Kingston's gardens!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Every spring, Kingston's National Stadium is packed for Champs, a high school track meet so big and exciting that some call it the greatest school sports event in the world.",
+      "levels": {
+        "starter": "At Champs, school kids race in Kingston. The stadium is packed!",
+        "early": "Every spring, Kingston's National Stadium is packed for Champs. It is a big high school track meet!",
+        "growing": "Every spring, Kingston's National Stadium is packed for Champs, a high school track meet. Some call it the greatest school sports event in the world!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Trench Town, a neighborhood in Kingston, is where Bob Marley grew up and learned to play guitar. Many of reggae's greatest songs were born on its streets.",
+      "levels": {
+        "starter": "Trench Town is in Kingston. Bob Marley grew up there!",
+        "early": "Bob Marley grew up in Trench Town, in Kingston. He learned to play guitar there!",
+        "growing": "Trench Town is a neighborhood in Kingston. Bob Marley grew up there and learned to play guitar. Many of reggae's greatest songs were born on its streets."
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Underwater archaeologists study the sunken part of Port Royal near Kingston. They even found an old pocket watch whose hands stopped at 11:43, the exact minute the earthquake struck in 1692.",
+      "levels": {
+        "starter": "Divers found an old watch near Kingston. It stopped when the earth shook!",
+        "early": "Scientists dive to study sunken Port Royal. They found a watch that stopped at the quake!",
+        "growing": "Underwater archaeologists study the sunken part of Port Royal, near Kingston. They found a pocket watch whose hands stopped at 11:43. That was the exact minute the earthquake struck in 1692!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Christmas Eve, downtown Kingston holds Grand Market, when stores stay open all night and the streets fill with toys, music, sweets, and strings of colored lights.",
+      "levels": {
+        "starter": "Kingston has Grand Market on Christmas Eve. Stores stay open all night!",
+        "early": "On Christmas Eve, Kingston holds Grand Market. Stores stay open all night, and streets fill with toys!",
+        "growing": "On Christmas Eve, downtown Kingston holds Grand Market. Stores stay open all night. The streets fill with toys, music, sweets, and strings of colored lights!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Jamaica's parliament meets at Gordon House in downtown Kingston. It is named after George William Gordon, one of Jamaica's national heroes.",
+      "levels": {
+        "starter": "Jamaica's leaders meet in Gordon House. It is named for a hero!",
+        "early": "Jamaica's parliament meets at Gordon House in Kingston. It is named after a national hero!",
+        "growing": "Jamaica's parliament meets at Gordon House in downtown Kingston. The building is named after George William Gordon, one of Jamaica's national heroes."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Olympic champion Usain Bolt, who ran faster than anyone before him, trained for years in Kingston. The track at the University of the West Indies is where he practiced his sprints.",
+      "levels": {
+        "starter": "Usain Bolt trained in Kingston. He ran faster than anyone before him!",
+        "early": "Usain Bolt ran faster than anyone before him. He trained for years in Kingston!",
+        "growing": "Olympic champion Usain Bolt ran faster than anyone before him. He trained for years in Kingston. He practiced his sprints on the track at the University of the West Indies."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "At Port Royal near Kingston stands the Giddy House, a small brick building tilted by an earthquake long ago. Walk inside and the slanted floor makes you feel dizzy, like being on a ship.",
+      "levels": {
+        "starter": "The Giddy House is tilted! It makes you feel dizzy.",
+        "early": "The Giddy House near Kingston leans to one side. Walk inside, and you feel dizzy, like on a ship!",
+        "growing": "The Giddy House is a brick building at Port Royal, near Kingston. An earthquake tilted it long ago. Inside, the slanted floor makes you feel dizzy, like being on a ship!"
+      }
+    }
   ]
 }

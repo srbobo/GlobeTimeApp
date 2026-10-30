@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-lso",
   "facts": [
-    { "topic": "geography", "text": "Maseru is the capital of Lesotho, a small mountain kingdom that is completely surrounded by the country of South Africa, like the hole in a donut." },
-    { "topic": "geography", "text": "Maseru sits right on the Caledon River, and the river is the border, so when you cross the bridge out of the city you are standing in South Africa." },
-    { "topic": "geography", "text": "Maseru is about 5,000 feet above sea level, almost a mile up, and the blue Maluti Mountains rise even higher to the east of the city." },
-    { "topic": "population", "text": "Maseru is Lesotho's biggest city, but it is small for a capital, with a few hundred thousand people. Most of the country's people live in villages in the countryside." },
-    { "topic": "language", "text": "People in Maseru speak Sesotho and English. In Sesotho, you say hello with the word lumela, which sounds like doo-MEH-lah." },
-    { "topic": "language", "text": "The name Maseru means place of red sandstone in Sesotho, because of the reddish rock that the city is built on and that many of its old buildings are made from." },
-    { "topic": "history", "text": "Maseru started in 1869 as a small police camp beside the river, and it grew into a trading town and then into the capital of the kingdom." },
-    { "topic": "history", "text": "Near Maseru is a flat-topped mountain called Thaba Bosiu, where King Moshoeshoe the First gathered his people about 200 years ago and started the Basotho nation." },
-    { "topic": "history", "text": "Legend says Thaba Bosiu, which means mountain at night, grows taller after dark, so no enemy could ever climb it. The Basotho were never defeated there." },
-    { "topic": "landmarks", "text": "In the middle of Maseru stands a building shaped like a giant straw hat. It is called the Basotho Hat, and inside, crafters sell woven baskets, blankets, and real Basotho hats." },
-    { "topic": "food", "text": "The everyday meal in Maseru is papa, a stiff white corn porridge, eaten with moroho, which is chopped greens cooked with onions, and sometimes meat or beans." },
-    { "topic": "food", "text": "A favorite snack in Maseru is makoenya, puffy balls of fried dough called fat cakes, sold warm by street sellers for breakfast or after school." },
-    { "topic": "culture", "text": "Many people in Maseru wear a thick, colorful Basotho blanket wrapped around their shoulders like a cloak, even on warm days, because it is a proud part of their culture." },
-    { "topic": "culture", "text": "The Basotho hat, called a mokorotlo, is a cone-shaped straw hat with a little knot on top, and it is so important in Lesotho that it appears on the country's flag." },
-    { "topic": "religion", "text": "Most people in Maseru are Christian, and the city has a large Catholic cathedral called Our Lady of Victories as well as many other churches." },
-    { "topic": "animals", "text": "The Basotho pony is a small, sure-footed horse bred in Lesotho's mountains, and around Maseru you can still see people riding them, wrapped in blankets, along the roads." },
-    { "topic": "animals", "text": "Sheep and goats graze on the hillsides around Maseru, and their soft wool and mohair are woven into warm blankets, rugs, and sweaters." },
-    { "topic": "sports", "text": "Soccer is the top sport in Maseru, and Lesotho's national team is called Likuena, which means the Crocodiles, after the animal on the country's coat of arms." },
-    { "topic": "music", "text": "Famo is Lesotho's most popular music, played on the accordion with a thumping drum, and in Maseru you can hear it blasting from taxis and shops." },
-    { "topic": "music", "text": "A traditional Basotho instrument called the lesiba is a long stick with a string and a feather. Herders blow on the feather to make a humming, whistling sound while watching their animals." },
-    { "topic": "science", "text": "Lesotho is the only country on Earth where every bit of land is more than 3,300 feet above sea level, and even Maseru, down in the lowlands, is about as high as Denver, Colorado." },
-    { "topic": "holidays", "text": "On Moshoeshoe Day, March 11th, people in Maseru remember the king who founded their nation with horse races, music, and traditional dancing." },
-    { "topic": "government", "text": "Lesotho is a kingdom with a king who lives in the Royal Palace in Maseru, and it also has a parliament that makes the laws, right in the capital." },
-    { "topic": "people", "text": "King Moshoeshoe the First was a wise leader who welcomed people from many different groups to join him, and the Basotho people see him as the father of their nation." },
-    { "topic": "fun", "text": "It snows in Lesotho! In winter the mountains east of Maseru get covered in white, and Lesotho is one of the only countries in Africa where you can go skiing." }
+    {
+      "topic": "geography",
+      "text": "Maseru is the capital of Lesotho, a small mountain kingdom that is completely surrounded by the country of South Africa, like the hole in a donut.",
+      "levels": {
+        "starter": "Maseru is the capital of Lesotho. South Africa wraps all around Lesotho!",
+        "early": "Maseru is the capital of Lesotho, a small mountain kingdom. South Africa surrounds it, like a donut hole!",
+        "growing": "Maseru is the capital of Lesotho, a small mountain kingdom. The country of South Africa surrounds Lesotho completely, like the hole in a donut!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Maseru sits right on the Caledon River, and the river is the border, so when you cross the bridge out of the city you are standing in South Africa.",
+      "levels": {
+        "starter": "A river runs by Maseru. Cross the bridge to South Africa!",
+        "early": "Maseru sits on the Caledon River. The river is the border! Across the bridge is South Africa.",
+        "growing": "Maseru sits right on the Caledon River, which is the border. When you cross the bridge out of the city, you are standing in South Africa!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Maseru is about 5,000 feet above sea level, almost a mile up, and the blue Maluti Mountains rise even higher to the east of the city.",
+      "levels": {
+        "starter": "Maseru is almost a mile up! Blue mountains rise even higher.",
+        "early": "Maseru is about 5,000 feet up, almost a mile high! The blue Maluti Mountains rise even higher.",
+        "growing": "Maseru is about 5,000 feet above sea level, which is almost a mile up. To the east, the blue Maluti Mountains rise even higher!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "Maseru is Lesotho's biggest city, but it is small for a capital, with a few hundred thousand people. Most of the country's people live in villages in the countryside.",
+      "levels": {
+        "starter": "Maseru is Lesotho's biggest city. But it is small for a capital!",
+        "early": "Maseru is the biggest city in Lesotho. But only a few hundred thousand people live there!",
+        "growing": "Maseru is Lesotho's biggest city, but it is small for a capital. Only a few hundred thousand people live there. Most of the country's people live in countryside villages."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Maseru speak Sesotho and English. In Sesotho, you say hello with the word lumela, which sounds like doo-MEH-lah.",
+      "levels": {
+        "starter": "People in Maseru say lumela. It means hello!",
+        "early": "People in Maseru speak Sesotho and English. In Sesotho, hello is lumela!",
+        "growing": "People in Maseru speak Sesotho and English. To say hello in Sesotho, you say lumela, which sounds like doo-MEH-lah."
+      }
+    },
+    {
+      "topic": "language",
+      "text": "The name Maseru means place of red sandstone in Sesotho, because of the reddish rock that the city is built on and that many of its old buildings are made from.",
+      "levels": {
+        "starter": "Maseru means place of red sandstone! The city sits on red rock.",
+        "early": "In Sesotho, Maseru means place of red sandstone. The city is built on reddish rock!",
+        "growing": "In Sesotho, the name Maseru means place of red sandstone. The city sits on reddish rock, and many old buildings are made of it."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Maseru started in 1869 as a small police camp beside the river, and it grew into a trading town and then into the capital of the kingdom.",
+      "levels": {
+        "starter": "Maseru began as a small police camp! Then it grew into the capital.",
+        "early": "Maseru started in 1869 as a small police camp. It grew into a trading town, then the capital!",
+        "growing": "Maseru started in 1869 as a small police camp beside the river. It grew into a trading town, and then into the capital of the kingdom."
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Near Maseru is a flat-topped mountain called Thaba Bosiu, where King Moshoeshoe the First gathered his people about 200 years ago and started the Basotho nation.",
+      "levels": {
+        "starter": "Thaba Bosiu is a mountain near Maseru. A king started a nation there!",
+        "early": "Near Maseru is a flat-topped mountain called Thaba Bosiu. King Moshoeshoe the First started the Basotho nation there!",
+        "growing": "Near Maseru is a flat-topped mountain called Thaba Bosiu. About 200 years ago, King Moshoeshoe the First gathered his people there. That is where the Basotho nation began!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Legend says Thaba Bosiu, which means mountain at night, grows taller after dark, so no enemy could ever climb it. The Basotho were never defeated there.",
+      "levels": {
+        "starter": "Legend says Thaba Bosiu grows at night! No enemy could climb it.",
+        "early": "Thaba Bosiu means mountain at night. A legend says it grows taller after dark! So no enemy could ever climb it.",
+        "growing": "Thaba Bosiu means mountain at night. Legend says it grows taller after dark, so no enemy could ever climb it. The Basotho were never defeated there!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In the middle of Maseru stands a building shaped like a giant straw hat. It is called the Basotho Hat, and inside, crafters sell woven baskets, blankets, and real Basotho hats.",
+      "levels": {
+        "starter": "This building looks like a giant hat! It is in Maseru.",
+        "early": "A building in Maseru looks like a giant straw hat! Inside, crafters sell baskets, blankets, and hats.",
+        "growing": "A building shaped like a giant straw hat stands in the middle of Maseru. It is called the Basotho Hat. Inside, crafters sell woven baskets, blankets, and real Basotho hats!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The everyday meal in Maseru is papa, a stiff white corn porridge, eaten with moroho, which is chopped greens cooked with onions, and sometimes meat or beans.",
+      "levels": {
+        "starter": "People in Maseru eat papa. It is a stiff corn porridge!",
+        "early": "Maseru's everyday meal is papa, a stiff corn porridge. It comes with cooked greens!",
+        "growing": "In Maseru, the everyday meal is papa, a stiff white corn porridge. People eat it with moroho, chopped greens cooked with onions, and sometimes meat or beans."
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite snack in Maseru is makoenya, puffy balls of fried dough called fat cakes, sold warm by street sellers for breakfast or after school.",
+      "levels": {
+        "starter": "People in Maseru love fat cakes! They are puffy balls of fried dough.",
+        "early": "A favorite snack in Maseru is fat cakes. They are puffy balls of fried dough, sold warm!",
+        "growing": "A favorite snack in Maseru is makoenya, puffy balls of fried dough called fat cakes. Street sellers offer them warm for breakfast or after school."
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "Many people in Maseru wear a thick, colorful Basotho blanket wrapped around their shoulders like a cloak, even on warm days, because it is a proud part of their culture.",
+      "levels": {
+        "starter": "Many people in Maseru wear bright blankets. They wear them like capes!",
+        "early": "Many people in Maseru wrap colorful blankets around their shoulders. They wear them even on warm days!",
+        "growing": "Many people in Maseru wear a thick, colorful Basotho blanket wrapped like a cloak. They wear it even on warm days. It is a proud part of their culture!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Basotho hat, called a mokorotlo, is a cone-shaped straw hat with a little knot on top, and it is so important in Lesotho that it appears on the country's flag.",
+      "levels": {
+        "starter": "The Basotho hat is a straw cone. It is on Lesotho's flag!",
+        "early": "The Basotho hat is made of straw. It is shaped like a cone. It is on Lesotho's flag!",
+        "growing": "The Basotho hat is called a mokorotlo. It is a cone-shaped straw hat with a little knot on top. It is so important that it appears on Lesotho's flag!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Maseru are Christian, and the city has a large Catholic cathedral called Our Lady of Victories as well as many other churches.",
+      "levels": {
+        "starter": "Most people in Maseru are Christian. The city has many churches!",
+        "early": "Most people in Maseru are Christian. It has a big cathedral called Our Lady of Victories!",
+        "growing": "Most people in Maseru are Christian. The city has many churches, including a large Catholic cathedral called Our Lady of Victories."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The Basotho pony is a small, sure-footed horse bred in Lesotho's mountains, and around Maseru you can still see people riding them, wrapped in blankets, along the roads.",
+      "levels": {
+        "starter": "Basotho ponies are small horses. People ride them near Maseru!",
+        "early": "The Basotho pony is a small, sure-footed horse. Near Maseru, people still ride them along roads!",
+        "growing": "The Basotho pony is a small, sure-footed horse bred in Lesotho's mountains. Around Maseru, you can still see people riding them along the roads, wrapped in blankets."
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "Sheep and goats graze on the hillsides around Maseru, and their soft wool and mohair are woven into warm blankets, rugs, and sweaters.",
+      "levels": {
+        "starter": "Sheep and goats eat grass near Maseru. Their wool makes warm blankets!",
+        "early": "Sheep and goats graze on the hills around Maseru. Their soft wool is made into warm blankets!",
+        "growing": "Sheep and goats graze on the hillsides around Maseru. Their soft wool and mohair are woven into warm blankets, rugs, and sweaters."
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Soccer is the top sport in Maseru, and Lesotho's national team is called Likuena, which means the Crocodiles, after the animal on the country's coat of arms.",
+      "levels": {
+        "starter": "Maseru loves soccer! Lesotho's team is called the Crocodiles.",
+        "early": "Soccer is the top sport in Maseru. Lesotho's team is called Likuena, which means the Crocodiles!",
+        "growing": "Soccer is the top sport in Maseru. Lesotho's national team is called Likuena, which means the Crocodiles. A crocodile is on the country's coat of arms!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Famo is Lesotho's most popular music, played on the accordion with a thumping drum, and in Maseru you can hear it blasting from taxis and shops.",
+      "levels": {
+        "starter": "Lesotho loves famo music! It blasts from taxis in Maseru.",
+        "early": "Famo is Lesotho's most popular music. It is played on the accordion with a drum. In Maseru, it blasts from taxis!",
+        "growing": "Famo is Lesotho's most popular music, played on the accordion with a thumping drum. In Maseru, you can hear it blasting from taxis and shops!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "A traditional Basotho instrument called the lesiba is a long stick with a string and a feather. Herders blow on the feather to make a humming, whistling sound while watching their animals.",
+      "levels": {
+        "starter": "The lesiba has a feather. Herders blow on it. It hums and whistles!",
+        "early": "A lesiba is a stick with a string and feather. Herders blow on the feather. It makes a humming, whistling sound!",
+        "growing": "The lesiba is a Basotho instrument, a long stick with a string and a feather. While watching their animals, herders blow on the feather. It makes a humming, whistling sound!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "Lesotho is the only country on Earth where every bit of land is more than 3,300 feet above sea level, and even Maseru, down in the lowlands, is about as high as Denver, Colorado.",
+      "levels": {
+        "starter": "All of Lesotho is very high up! It is the only country like that.",
+        "early": "All of Lesotho is over 3,300 feet high! It is the only country like that. Maseru is about as high as Denver!",
+        "growing": "In Lesotho, all land is more than 3,300 feet above sea level. It is the only country on Earth like that! Even low Maseru is about as high as Denver, Colorado."
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "On Moshoeshoe Day, March 11th, people in Maseru remember the king who founded their nation with horse races, music, and traditional dancing.",
+      "levels": {
+        "starter": "In Maseru, Moshoeshoe Day honors a king. There are horse races and music!",
+        "early": "Moshoeshoe Day is March 11. People in Maseru remember the king who founded their nation! There are horse races and dancing.",
+        "growing": "On Moshoeshoe Day, March 11th, people in Maseru remember the king who founded their nation. They celebrate with horse races, music, and traditional dancing!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "Lesotho is a kingdom with a king who lives in the Royal Palace in Maseru, and it also has a parliament that makes the laws, right in the capital.",
+      "levels": {
+        "starter": "Lesotho has a king! He lives in Maseru.",
+        "early": "Lesotho is a kingdom with a king. He lives in the Royal Palace in Maseru!",
+        "growing": "Lesotho is a kingdom, and its king lives in the Royal Palace in Maseru. The country also has a parliament that makes the laws, right in the capital."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "King Moshoeshoe the First was a wise leader who welcomed people from many different groups to join him, and the Basotho people see him as the father of their nation.",
+      "levels": {
+        "starter": "King Moshoeshoe was very wise. He welcomed all kinds of people!",
+        "early": "King Moshoeshoe the First was a wise leader. He welcomed many groups. The Basotho see him as their nation's father.",
+        "growing": "King Moshoeshoe the First was a wise leader. He welcomed people from many different groups to join him. The Basotho people see him as the father of their nation."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "It snows in Lesotho! In winter the mountains east of Maseru get covered in white, and Lesotho is one of the only countries in Africa where you can go skiing.",
+      "levels": {
+        "starter": "It snows in Lesotho! You can even ski there.",
+        "early": "It snows in Lesotho! In winter, the mountains east of Maseru turn white. You can even go skiing!",
+        "growing": "It snows in Lesotho! In winter, the mountains east of Maseru are covered in white. Lesotho is one of the only countries in Africa where you can go skiing."
+      }
+    }
   ]
 }

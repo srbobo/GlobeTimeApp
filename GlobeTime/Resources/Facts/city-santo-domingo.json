@@ -4,30 +4,230 @@
   "level": "city",
   "parentId": "country-dom",
   "facts": [
-    { "topic": "history", "text": "Santo Domingo was founded in the 1490s by Bartholomew Columbus, the brother of Christopher Columbus, and it is the oldest European city still standing in the Americas." },
-    { "topic": "history", "text": "Santo Domingo had the first cathedral, the first university, the first hospital and the first paved street in all of the Americas, so it is a city of firsts." },
-    { "topic": "landmarks", "text": "The Alcazar de Colon in Santo Domingo is a stone palace built for Diego Columbus, the son of Christopher Columbus, and you can still walk through its rooms." },
-    { "topic": "landmarks", "text": "The Ozama Fortress in Santo Domingo is the oldest European fort in the Americas, with a thick stone tower built in the early 1500s to watch the river for enemy ships." },
-    { "topic": "landmarks", "text": "The Columbus Lighthouse in Santo Domingo is a gigantic concrete monument shaped like a cross that can shine beams of light into the night sky in the shape of a cross." },
-    { "topic": "landmarks", "text": "In a park in Santo Domingo you can climb down into Los Tres Ojos, three cool, glowing underground lakes inside a cave whose roof fell in long ago." },
-    { "topic": "culture", "text": "The Colonial City of Santo Domingo has narrow streets, old stone churches and buildings painted in bright colors, and it was laid out in a grid that other Spanish cities copied." },
-    { "topic": "culture", "text": "In Santo Domingo, corner stores called colmados are gathering spots where neighbors chat, play dominoes and listen to music late into the warm evenings." },
-    { "topic": "geography", "text": "Santo Domingo sits on the south coast of the island of Hispaniola, where the Ozama River flows into the warm, blue Caribbean Sea." },
-    { "topic": "geography", "text": "The Malecon is a long seaside road in Santo Domingo where waves crash against the rocks and families stroll in the evening breeze from the Caribbean." },
-    { "topic": "food", "text": "A favorite breakfast in Santo Domingo is mangu, mashed green plantains topped with fried cheese, salami and eggs, a combo that people call the three hits." },
-    { "topic": "food", "text": "The everyday lunch in Santo Domingo is called la bandera, meaning the flag, and it is a plate of white rice, red beans and meat." },
-    { "topic": "food", "text": "At night, street carts in Santo Domingo sell chimis, juicy burgers with cabbage and a special sauce, while kids sip a drink called morir sonando made of orange juice and milk." },
-    { "topic": "population", "text": "About 1 million people live inside Santo Domingo, and more than 3 million live in the whole area, making it one of the biggest cities in the Caribbean." },
-    { "topic": "language", "text": "People in Santo Domingo speak Spanish quickly and musically, and friends greet each other by asking que lo que, which is like saying what's up." },
-    { "topic": "religion", "text": "Most people in Santo Domingo are Catholic, and the city's cathedral, finished in the 1540s, was the very first cathedral built in the Americas." },
-    { "topic": "music", "text": "Merengue, a fast dance music played with an accordion, a drum called a tambora and a scraper called a guira, was born in the Dominican Republic and fills Santo Domingo's streets." },
-    { "topic": "animals", "text": "The palmchat, the national bird of the Dominican Republic, builds huge shared nests high in the royal palm trees of Santo Domingo, with many families living in one nest." },
-    { "topic": "sports", "text": "Baseball is the heartbeat of Santo Domingo, where two rival teams share the Quisqueya Stadium and many kids dream of playing in the big leagues someday." },
-    { "topic": "holidays", "text": "During Carnival in Santo Domingo, dancers dress as diablos cojuelos, colorful limping devils in masks covered with mirrors, bells and ribbons." },
-    { "topic": "holidays", "text": "Around Christmas, people in Santo Domingo decorate with charamicos, which are bundles of twigs painted white and shaped into stars, reindeer and trees." },
-    { "topic": "science", "text": "The Dominican Republic is the only place on Earth where a sky-blue stone called larimar is found, and shops in Santo Domingo sell it polished into jewelry." },
-    { "topic": "government", "text": "The president of the Dominican Republic works in the National Palace in Santo Domingo, a grand building with a big dome and marble halls." },
-    { "topic": "fun", "text": "Santo Domingo's National Botanical Garden is so big that visitors ride a little train through it to see the orchids, palms and the peaceful Japanese garden." },
-    { "topic": "people", "text": "Juan Pablo Duarte, the founding father of the Dominican Republic, was born in Santo Domingo, and his birthday is celebrated across the city every January." }
+    {
+      "topic": "history",
+      "text": "Santo Domingo was founded in the 1490s by Bartholomew Columbus, the brother of Christopher Columbus, and it is the oldest European city still standing in the Americas.",
+      "levels": {
+        "starter": "Santo Domingo is a very old city! Columbus's brother started it.",
+        "early": "Santo Domingo was founded by the brother of Christopher Columbus. It is the Americas' oldest European city still standing!",
+        "growing": "Bartholomew Columbus, the brother of Christopher Columbus, founded Santo Domingo in the 1490s. It is the oldest European city still standing in the Americas!"
+      }
+    },
+    {
+      "topic": "history",
+      "text": "Santo Domingo had the first cathedral, the first university, the first hospital and the first paved street in all of the Americas, so it is a city of firsts.",
+      "levels": {
+        "starter": "Santo Domingo is a city of firsts! It had the Americas' first paved street.",
+        "early": "Santo Domingo is a city of firsts! It had the first hospital in the Americas. And the first university!",
+        "growing": "Santo Domingo is a city of firsts! It had the first cathedral, university, hospital, and paved street in all of the Americas."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Alcazar de Colon in Santo Domingo is a stone palace built for Diego Columbus, the son of Christopher Columbus, and you can still walk through its rooms.",
+      "levels": {
+        "starter": "Columbus's son had a stone palace! You can still walk through it.",
+        "early": "The Alcazar de Colon is a stone palace. It was built for Columbus's son. You can walk through its rooms!",
+        "growing": "The Alcazar de Colon in Santo Domingo is a stone palace. It was built for Diego Columbus, the son of Christopher Columbus. You can still walk through its rooms!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Ozama Fortress in Santo Domingo is the oldest European fort in the Americas, with a thick stone tower built in the early 1500s to watch the river for enemy ships.",
+      "levels": {
+        "starter": "The Ozama Fortress is very old! Its tower watched for ships.",
+        "early": "The Ozama Fortress is the Americas' oldest European fort. Its thick stone tower watched for enemy ships!",
+        "growing": "The Ozama Fortress is the oldest European fort in the Americas. Its thick stone tower was built in the early 1500s. It was built to watch the river for enemy ships."
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "The Columbus Lighthouse in Santo Domingo is a gigantic concrete monument shaped like a cross that can shine beams of light into the night sky in the shape of a cross.",
+      "levels": {
+        "starter": "The Columbus Lighthouse is a big cross! It can light up the night sky.",
+        "early": "The Columbus Lighthouse is a giant cross-shaped monument. Its beams can make a cross in the night sky!",
+        "growing": "The Columbus Lighthouse in Santo Domingo is a gigantic concrete monument shaped like a cross. Its beams can shine a cross of light into the night sky!"
+      }
+    },
+    {
+      "topic": "landmarks",
+      "text": "In a park in Santo Domingo you can climb down into Los Tres Ojos, three cool, glowing underground lakes inside a cave whose roof fell in long ago.",
+      "levels": {
+        "starter": "You can climb down into a cave! It has three lakes.",
+        "early": "In Santo Domingo, you can climb down into a cave! It holds three cool, glowing lakes called Los Tres Ojos.",
+        "growing": "In a park in Santo Domingo, you can climb down into Los Tres Ojos. These are three cool, glowing lakes inside a cave whose roof fell in long ago!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "The Colonial City of Santo Domingo has narrow streets, old stone churches and buildings painted in bright colors, and it was laid out in a grid that other Spanish cities copied.",
+      "levels": {
+        "starter": "Old Santo Domingo has bright buildings! Other cities copied its streets.",
+        "early": "Santo Domingo's Colonial City has narrow streets and bright buildings. Other Spanish cities copied its street grid!",
+        "growing": "Santo Domingo's Colonial City has narrow streets, old stone churches, and brightly painted buildings. It was laid out in a grid that other Spanish cities copied!"
+      }
+    },
+    {
+      "topic": "culture",
+      "text": "In Santo Domingo, corner stores called colmados are gathering spots where neighbors chat, play dominoes and listen to music late into the warm evenings.",
+      "levels": {
+        "starter": "Santo Domingo has corner stores. Neighbors chat and play games there!",
+        "early": "In Santo Domingo, corner stores are called colmados. Neighbors meet there to chat and play dominoes! They listen to music too.",
+        "growing": "In Santo Domingo, corner stores called colmados are gathering spots. Neighbors chat, play dominoes, and listen to music there late into the warm evenings!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "Santo Domingo sits on the south coast of the island of Hispaniola, where the Ozama River flows into the warm, blue Caribbean Sea.",
+      "levels": {
+        "starter": "Santo Domingo is on an island! A river meets the sea here.",
+        "early": "Santo Domingo is on the island of Hispaniola. There, the Ozama River flows into the Caribbean Sea!",
+        "growing": "Santo Domingo sits on the south coast of the island of Hispaniola. Here, the Ozama River flows into the warm, blue Caribbean Sea!"
+      }
+    },
+    {
+      "topic": "geography",
+      "text": "The Malecon is a long seaside road in Santo Domingo where waves crash against the rocks and families stroll in the evening breeze from the Caribbean.",
+      "levels": {
+        "starter": "The Malecon runs by the sea! Waves crash on the rocks there.",
+        "early": "The Malecon is a long seaside road in Santo Domingo. Waves crash against the rocks! Families stroll in the breeze.",
+        "growing": "The Malecon is a long seaside road in Santo Domingo. Waves crash against the rocks there. Families stroll in the evening breeze from the Caribbean!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "A favorite breakfast in Santo Domingo is mangu, mashed green plantains topped with fried cheese, salami and eggs, a combo that people call the three hits.",
+      "levels": {
+        "starter": "Mangu is mashed green plantains! People eat it in the morning.",
+        "early": "Mangu is a favorite breakfast in Santo Domingo. It is mashed plantains with cheese, salami, and eggs!",
+        "growing": "A favorite breakfast in Santo Domingo is mangu, mashed green plantains. It is topped with fried cheese, salami, and eggs. People call this combo the three hits!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "The everyday lunch in Santo Domingo is called la bandera, meaning the flag, and it is a plate of white rice, red beans and meat.",
+      "levels": {
+        "starter": "Santo Domingo's lunch is called the flag! It is rice, beans, and meat.",
+        "early": "The everyday lunch in Santo Domingo is called la bandera. That means the flag! It is rice, beans, and meat.",
+        "growing": "The everyday lunch in Santo Domingo is called la bandera, which means the flag. It is a plate of white rice, red beans, and meat!"
+      }
+    },
+    {
+      "topic": "food",
+      "text": "At night, street carts in Santo Domingo sell chimis, juicy burgers with cabbage and a special sauce, while kids sip a drink called morir sonando made of orange juice and milk.",
+      "levels": {
+        "starter": "At night, carts sell juicy burgers! Kids sip orange juice and milk.",
+        "early": "At night, street carts in Santo Domingo sell chimis. These are juicy burgers! Kids sip orange juice mixed with milk.",
+        "growing": "At night, street carts in Santo Domingo sell chimis. These juicy burgers come with cabbage and a special sauce. Kids sip morir sonando, a drink of orange juice and milk!"
+      }
+    },
+    {
+      "topic": "population",
+      "text": "About 1 million people live inside Santo Domingo, and more than 3 million live in the whole area, making it one of the biggest cities in the Caribbean.",
+      "levels": {
+        "starter": "Lots of people live in Santo Domingo! It is a big city.",
+        "early": "Over 3 million people live in the Santo Domingo area. It is one of the biggest cities in the Caribbean!",
+        "growing": "About 1 million people live in Santo Domingo itself. More than 3 million live in the whole area. That makes it one of the Caribbean's biggest cities!"
+      }
+    },
+    {
+      "topic": "language",
+      "text": "People in Santo Domingo speak Spanish quickly and musically, and friends greet each other by asking que lo que, which is like saying what's up.",
+      "levels": {
+        "starter": "People in Santo Domingo speak Spanish fast! Friends say que lo que.",
+        "early": "People in Santo Domingo speak Spanish fast, like music! Friends greet each other with que lo que. It means what's up!",
+        "growing": "People in Santo Domingo speak Spanish quickly and musically. Friends greet each other with que lo que. It is like saying what's up!"
+      }
+    },
+    {
+      "topic": "religion",
+      "text": "Most people in Santo Domingo are Catholic, and the city's cathedral, finished in the 1540s, was the very first cathedral built in the Americas.",
+      "levels": {
+        "starter": "Most people in Santo Domingo are Catholic. Its cathedral was the Americas' first!",
+        "early": "Most people in Santo Domingo are Catholic. Its cathedral was the first in the Americas!",
+        "growing": "Most people in Santo Domingo are Catholic. The city's cathedral was finished in the 1540s. It was the very first cathedral built in the Americas!"
+      }
+    },
+    {
+      "topic": "music",
+      "text": "Merengue, a fast dance music played with an accordion, a drum called a tambora and a scraper called a guira, was born in the Dominican Republic and fills Santo Domingo's streets.",
+      "levels": {
+        "starter": "Merengue is fast dance music! It fills Santo Domingo's streets.",
+        "early": "Merengue was born in the Dominican Republic. This fast dance music fills Santo Domingo's streets! It uses an accordion and drum.",
+        "growing": "Merengue is fast dance music born in the Dominican Republic. Its instruments are an accordion, a tambora drum, and a guira scraper. It fills Santo Domingo's streets!"
+      }
+    },
+    {
+      "topic": "animals",
+      "text": "The palmchat, the national bird of the Dominican Republic, builds huge shared nests high in the royal palm trees of Santo Domingo, with many families living in one nest.",
+      "levels": {
+        "starter": "Palmchats build huge nests in palm trees! Many families share one.",
+        "early": "The palmchat is the national bird of the Dominican Republic. It builds huge nests in palm trees! Many families share one nest.",
+        "growing": "The palmchat is the national bird of the Dominican Republic. In Santo Domingo, it builds huge shared nests high in the royal palm trees. Many families live in one nest!"
+      }
+    },
+    {
+      "topic": "sports",
+      "text": "Baseball is the heartbeat of Santo Domingo, where two rival teams share the Quisqueya Stadium and many kids dream of playing in the big leagues someday.",
+      "levels": {
+        "starter": "Santo Domingo loves baseball! Many kids dream of the big leagues.",
+        "early": "Baseball is the heartbeat of Santo Domingo! Two rival teams share one stadium. Many kids dream of the big leagues.",
+        "growing": "Baseball is the heartbeat of Santo Domingo. Two rival teams share the Quisqueya Stadium. Many kids dream of playing in the big leagues someday!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "During Carnival in Santo Domingo, dancers dress as diablos cojuelos, colorful limping devils in masks covered with mirrors, bells and ribbons.",
+      "levels": {
+        "starter": "At Carnival, dancers wear bright masks! The masks have mirrors and bells.",
+        "early": "During Carnival in Santo Domingo, dancers dress as colorful devils. Their masks are covered with mirrors and bells!",
+        "growing": "During Carnival in Santo Domingo, dancers dress as diablos cojuelos. These colorful limping devils wear masks covered with mirrors, bells, and ribbons!"
+      }
+    },
+    {
+      "topic": "holidays",
+      "text": "Around Christmas, people in Santo Domingo decorate with charamicos, which are bundles of twigs painted white and shaped into stars, reindeer and trees.",
+      "levels": {
+        "starter": "At Christmas, people make stars from twigs! They paint them white.",
+        "early": "At Christmas, people in Santo Domingo decorate with charamicos. These are twigs painted white and shaped like stars!",
+        "growing": "Around Christmas, people in Santo Domingo decorate with charamicos. These are bundles of twigs painted white and shaped into stars, reindeer, and trees!"
+      }
+    },
+    {
+      "topic": "science",
+      "text": "The Dominican Republic is the only place on Earth where a sky-blue stone called larimar is found, and shops in Santo Domingo sell it polished into jewelry.",
+      "levels": {
+        "starter": "Larimar is a sky-blue stone! Only the Dominican Republic has it.",
+        "early": "Larimar is a sky-blue stone. It is found only in the Dominican Republic! Shops in Santo Domingo sell it as jewelry.",
+        "growing": "Larimar is a sky-blue stone found in only one place on Earth, the Dominican Republic. Shops in Santo Domingo sell it polished into jewelry!"
+      }
+    },
+    {
+      "topic": "government",
+      "text": "The president of the Dominican Republic works in the National Palace in Santo Domingo, a grand building with a big dome and marble halls.",
+      "levels": {
+        "starter": "The president works in a palace! It has a big dome.",
+        "early": "The president works in Santo Domingo's National Palace. It has a big dome and marble halls!",
+        "growing": "The president of the Dominican Republic works in the National Palace in Santo Domingo. It is a grand building with a big dome and marble halls."
+      }
+    },
+    {
+      "topic": "fun",
+      "text": "Santo Domingo's National Botanical Garden is so big that visitors ride a little train through it to see the orchids, palms and the peaceful Japanese garden.",
+      "levels": {
+        "starter": "Santo Domingo has a huge garden. Visitors ride a little train through it!",
+        "early": "Santo Domingo's National Botanical Garden is very big. Visitors ride a little train to see orchids and palms!",
+        "growing": "The National Botanical Garden in Santo Domingo is huge. Visitors ride a little train through it! They see orchids, palms, and a peaceful Japanese garden."
+      }
+    },
+    {
+      "topic": "people",
+      "text": "Juan Pablo Duarte, the founding father of the Dominican Republic, was born in Santo Domingo, and his birthday is celebrated across the city every January.",
+      "levels": {
+        "starter": "Juan Pablo Duarte helped found his country! Santo Domingo honors his birthday!",
+        "early": "Juan Pablo Duarte was born in Santo Domingo. He is his country's founding father! The city celebrates his birthday each January.",
+        "growing": "Juan Pablo Duarte, the founding father of the Dominican Republic, was born in Santo Domingo. Every January, the whole city celebrates his birthday!"
+      }
+    }
   ]
 }
