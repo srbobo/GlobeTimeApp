@@ -36,6 +36,7 @@ final class GameSession {
     private(set) var streakCheer: String?
 
     let resolver: LandingResolver
+    let overviews: CountryOverviewBook
     let settings: AppSettings
     let profiles: ProfileStore
     @ObservationIgnored private let facts: FactProviding
@@ -51,10 +52,11 @@ final class GameSession {
     @ObservationIgnored var onReset: (() -> Void)?
 
     init(resolver: LandingResolver, facts: FactProviding, speaker: SpeechSpeaking, settings: AppSettings,
-         profiles: ProfileStore, store: KeyValueStoring,
+         profiles: ProfileStore, store: KeyValueStoring, overviews: CountryOverviewBook = CountryOverviewBook(),
          generator: any RandomNumberGenerator = SystemRandomNumberGenerator(),
          now: @escaping () -> Date = Date.init, calendar: Calendar = .current) {
         self.resolver = resolver
+        self.overviews = overviews
         self.facts = facts
         self.speaker = speaker
         self.settings = settings
@@ -102,6 +104,11 @@ final class GameSession {
         if settings.autoRead {
             speak(greeting(for: landing))
         }
+    }
+
+    /// Flag, capital and hello for the country under the pin (nil for water).
+    func overview(for landing: Landing) -> CountryOverview? {
+        overviews.overview(for: landing)
     }
 
     // MARK: - Facts (one per spin)

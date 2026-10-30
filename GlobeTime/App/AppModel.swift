@@ -92,8 +92,8 @@ final class AppModel {
     func load() async {
         guard case .loading = state else { return }
         do {
-            let atlas = try await Task.detached(priority: .userInitiated) {
-                try WorldAtlas.load(from: .main)
+            let (atlas, overviews) = try await Task.detached(priority: .userInitiated) {
+                (try WorldAtlas.load(from: .main), try CountryOverviewBook.load(from: .main))
             }.value
             let width = AppModel.textureWidth
             let bitmap = try await Task.detached(priority: .userInitiated) {
@@ -108,7 +108,8 @@ final class AppModel {
                 ?? SystemRandomNumberGenerator()
             let globe = GlobeController(scene: scene, initialCenter: configuration.initialCenter, generator: globeGenerator)
             let session = GameSession(resolver: LandingResolver(atlas: atlas), facts: BundleFactRepository(), speaker: speaker,
-                                      settings: settings, profiles: profiles, store: store, generator: factGenerator)
+                                      settings: settings, profiles: profiles, store: store, overviews: overviews,
+                                      generator: factGenerator)
             AppModel.wire(session: session, globe: globe)
             state = .ready(session: session, globe: globe)
             await voice?.prepare()

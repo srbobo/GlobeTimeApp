@@ -1,6 +1,7 @@
 import SwiftUI
 
-/// "You landed in…" plus the level chips (continent, country, state, city, or ocean).
+/// "You landed in…", the country overview (flag, capital, hello), then the level chips
+/// (continent, country, state, city, or ocean).
 struct LandingCard: View {
     let landing: Landing
     let session: GameSession
@@ -24,6 +25,10 @@ struct LandingCard: View {
                         .fixedSize(horizontal: false, vertical: true)
                         .accessibilityIdentifier("landing.subtitle")
                 }
+            }
+
+            if let country = landing.entry(for: .country), let overview = session.overview(for: landing) {
+                CountryOverviewCard(country: country, overview: overview)
             }
 
             Text(landing.levels.count > 1 ? "Pick a place to hear a fact:" : "Tap to hear a fact:")

@@ -39,6 +39,21 @@ final class GlobeTimeUITests: GlobeTimeUITestCase {
         XCTAssertTrue(panel("ready").waitForExistence(timeout: 3))
     }
 
+    func testLandingShowsCountryOverviewAboveTheLevelChips() {
+        launchAsExplorer()
+        globe.tap()
+        XCTAssertTrue(panel("landed").waitForExistence(timeout: 5))
+        let overview = element("landing.overview")
+        XCTAssertTrue(overview.waitForExistence(timeout: 3))
+        XCTAssertEqual(element("overview.flag").label, "Flag of the United States")
+        XCTAssertTrue(element("overview.capital").label.contains("Washington, D.C."))
+        XCTAssertTrue(element("overview.hello").label.contains("Hello in English"))
+
+        let chip = app.buttons["level.chip.continent"]
+        XCTAssertTrue(chip.exists)
+        XCTAssertLessThanOrEqual(overview.frame.maxY, chip.frame.minY, "the overview sits above the level chips")
+    }
+
     func testSpinButtonThenTouchStopsTheGlobe() {
         launchAsExplorer()
         app.buttons["spin.button"].tap()
@@ -63,6 +78,7 @@ final class GlobeTimeUITests: GlobeTimeUITestCase {
         globe.tap()
         XCTAssertTrue(panel("landed").waitForExistence(timeout: 5))
         XCTAssertEqual(app.staticTexts["landing.title"].label, "The Pacific Ocean")
+        XCTAssertFalse(element("landing.overview").exists, "oceans have no country overview")
         app.buttons["level.chip.ocean"].tap()
         XCTAssertTrue(panel("fact").waitForExistence(timeout: 5))
         XCTAssertEqual(app.staticTexts["fact.place"].label, "Pacific Ocean")
@@ -74,6 +90,7 @@ final class GlobeTimeUITests: GlobeTimeUITestCase {
         XCTAssertFalse(app.staticTexts["landing.title"].label.contains("Ocean"), "two water landings in a row are not allowed")
         XCTAssertTrue(app.staticTexts["landing.subtitle"].label.contains("hopped"))
         XCTAssertTrue(app.buttons["level.chip.country"].exists)
+        XCTAssertTrue(element("landing.overview").exists, "the hop to land shows that country's overview")
     }
 
     func testSettingsSheetOpensAndCloses() {
