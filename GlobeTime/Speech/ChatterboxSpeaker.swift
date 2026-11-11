@@ -22,6 +22,8 @@ final class ChatterboxSpeaker: SpeechSpeaking {
 
     @ObservationIgnored var onProgress: ((SpeechProgress) -> Void)?
     @ObservationIgnored var onFinish: (() -> Void)?
+    /// Called after each newly made sentence with its length and how long it took, both in seconds.
+    @ObservationIgnored var onSynthesized: ((_ audioSeconds: Double, _ workSeconds: Double) -> Void)?
 
     @ObservationIgnored private let synthesizer: SpeechSynthesizing
     @ObservationIgnored private let output: SpeechAudioOutput
@@ -133,7 +135,12 @@ final class ChatterboxSpeaker: SpeechSpeaking {
             }.value
             if let cached { return cached }
         }
+        let clock = ContinuousClock()
+        let started = clock.now
         let samples = try await synthesizer.synthesize(sentence, voice: voice.conds, tone: voice.tone)
+        let work = started.duration(to: clock.now)
+        onSynthesized?(Double(samples.count) / SpeechAudio.sampleRate,
+                       Double(work.components.seconds) + Double(work.components.attoseconds) / 1e18)
         if let cache {
             Task.detached(priority: .utility) {
                 cache.store(samples, text: sentence, voiceKey: voice.cacheKey, tone: voice.tone)

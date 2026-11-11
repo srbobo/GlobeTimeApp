@@ -83,7 +83,8 @@ GlobeTime/                 app target (Xcode 16+ synchronized folder)
   Geo/                     GeoJSON decoding, point-in-polygon, WorldAtlas lookups, LandingResolver, ocean fallback
   Globe/                   SphereMath, SphereMesh, GlobePhysics, GlobeTextureRenderer, GlobeScene, GlobeController
   Speech/                  Chatterbox engine and speaker, audio player and cache, caption timing,
-                           voice catalog, family voices, recorder, SilentSpeaker
+                           voice catalog, family voices, recorder, device capability + speed check,
+                           Apple-voice fallback (SystemSpeaker), VoiceRouter, SilentSpeaker
   Session/                 GameSession state machine, FactPicker, FactRepository, AppSettings, stores
   Explorers/               profiles, per-explorer progress, streak math, avatar artwork, picker/editor/log views
   Quiz/                    FactMasker, QuizBuilder, QuizSession, QuizView
@@ -128,7 +129,9 @@ trailing whitespace, tabs, file and function length, force unwraps/casts/try, st
 `-uiTesting` (silent speech, in-memory storage, seeded randomness),
 `-initialLatitude` / `-initialLongitude` (what faces the camera at launch), `-randomSeed`,
 `-explorer Name:boy|girl` (create an explorer), `-masteredPlace <place-id>` (give every fact of a
-place three stars), `-pastStreakDays <n>` (pretend the explorer played the previous n days).
+place three stars), `-pastStreakDays <n>` (pretend the explorer played the previous n days),
+`-voiceMemoryGB <n>` (judge the natural voice as if the device had n GB of memory),
+`-deviceConditions lowPower|hot` (pretend Low Power Mode is on, or the device is hot).
 
 ## Voice
 
@@ -146,6 +149,38 @@ compiles them into `VoiceModels/ChatterboxNano` (bundled into the app, not commi
   instantly. Captions highlight words using timings estimated from each sentence's audio.
 - The first launch compiles the model for the Neural Engine (up to about a minute); later
   launches load in a second or two.
+
+### Devices that can't run the natural voice
+
+Chatterbox keeps ~720 MB of models in memory and generates speech on the Neural Engine. Even
+on an iPhone 17 Pro Max it runs at roughly real time, so Globe Time decides per device
+(`Speech/VoiceCapability.swift`) and otherwise reads with **Apple's built-in voice**, keeping
+the narrator tones' pace, pauses, and captions:
+
+| Device | Voice |
+|---|---|
+| 6 GB+ memory: iPhone 12 Pro, 13 Pro, 14 and later; iPad (A16), iPad mini (A17 Pro), every M-series iPad | Natural AI voice, measured as it runs |
+| 3–4 GB: iPad 9th/10th gen, iPad mini 6, iPad Air 4; iPhone XS/XR, 11, 12, 13, 13 mini | Apple's voice; family voices can't be recorded |
+| iOS simulator | Apple's voice (its Core ML can't load the model) |
+
+- **Speed check:** after a warm-up sentence, the app times the next few. If speech is made
+  slower than 0.75x real time (long gaps between sentences), Automatic switches to Apple's voice
+  and Settings explains why, with a "Try the natural voice again" button.
+- **Memory check:** right before loading, the app asks iOS how much memory it may still use
+  and skips the model if under 1.5 GB, rather than risk iOS closing the app mid-story. The app
+  carries the `increased-memory-limit` and `extended-virtual-addressing` entitlements, as the
+  voice package recommends.
+- **Settings › Voice engine** (capable devices only): Automatic, Natural AI voice, or Apple
+  voice. Family voices are offered only while the natural voice reads.
+- Apple's voice uses the best English voice installed. Adding an Enhanced or Premium voice
+  (Settings › Accessibility › Spoken Content › Voices) makes it sound much better.
+- **Low Power Mode and heat:** while either is on (thermal state serious or critical), Automatic
+  reads with Apple's voice, the speed check pauses (a throttled device isn't judged slow for
+  good), and the globe draws at 30 fps with 2x instead of 4x anti-aliasing. Everything returns
+  on its own when the condition passes (`App/DeviceConditions.swift`).
+- **Globe map size:** iPads with 6 GB or more get the 4096-pixel map; 3–4 GB iPads and all
+  iPhones get 2048.
+- UI tests can pretend a device with `-voiceMemoryGB <n>` and `-deviceConditions lowPower|hot`.
 
 ## Adding or editing facts
 

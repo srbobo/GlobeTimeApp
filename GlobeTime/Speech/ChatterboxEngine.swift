@@ -1,5 +1,6 @@
 import ChatterboxCoreML
 import Foundation
+import os
 import OSLog
 import PerthCoreML
 
@@ -23,11 +24,13 @@ actor ChatterboxEngine: SpeechSynthesizing {
     enum EngineError: LocalizedError {
         case modelsMissing
         case simulator
+        case notEnoughMemory
 
         var errorDescription: String? {
             switch self {
             case .modelsMissing: return "The voice files are missing from this build. Run `make voice-models` and rebuild."
-            case .simulator: return "The voice runs on a real iPhone only; the iOS simulator cannot run its model."
+            case .simulator: return "The voice runs on a real iPhone or iPad only; the iOS simulator cannot run its model."
+            case .notEnoughMemory: return "There isn't enough free memory to load the natural voice right now."
             }
         }
     }
@@ -75,6 +78,9 @@ actor ChatterboxEngine: SpeechSynthesizing {
         throw EngineError.simulator
         #else
         guard let directory = modelDirectory else { throw EngineError.modelsMissing }
+        // iOS closes apps that outgrow their memory limit, which would end a story mid-sentence.
+        let headroom = UInt64(os_proc_available_memory())
+        if headroom > 0, headroom < VoiceCapability.minimumHeadroom { throw EngineError.notEnoughMemory }
         let task = Task { try await ChatterboxEngine.load(from: directory) }
         loading = task
         do {

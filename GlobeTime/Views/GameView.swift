@@ -37,9 +37,11 @@ struct GameView: View {
         }
         .sheet(isPresented: $showSettings) {
             SettingsSheet(model: model, session: session)
+                .presentationSizing(.page)
         }
         .sheet(isPresented: $showLog) {
             ExplorerLogSheet(session: session)
+                .presentationSizing(.page)
         }
         .fullScreenCover(item: $quiz) { quiz in
             QuizView(quiz: quiz, session: session)
@@ -56,7 +58,7 @@ struct GameView: View {
             header
             ZStack(alignment: .top) {
                 GlobeGlow()
-                GlobeView(controller: globe)
+                GlobeView(controller: globe, conditions: model.conditions.conditions)
                 if let cheer = session.streakCheer {
                     StreakBanner(message: cheer)
                         .padding(.top, 6)

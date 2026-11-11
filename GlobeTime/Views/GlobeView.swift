@@ -4,13 +4,14 @@ import SwiftUI
 /// SwiftUI wrapper around the SceneKit globe.
 struct GlobeView: UIViewRepresentable {
     let controller: GlobeController
+    /// Draws at 30 fps with lighter anti-aliasing while Low Power Mode is on or the device is hot.
+    var conditions: DeviceConditions = .normal
 
     func makeUIView(context: Context) -> GlobeSceneView {
         let view = GlobeSceneView(frame: .zero, options: nil)
         view.scene = controller.scene.scene
         view.backgroundColor = .clear
-        view.antialiasingMode = .multisampling4X
-        view.preferredFramesPerSecond = 60
+        apply(conditions, to: view)
         view.allowsCameraControl = false
         view.isMultipleTouchEnabled = false
         view.controller = controller
@@ -22,7 +23,14 @@ struct GlobeView: UIViewRepresentable {
         return view
     }
 
-    func updateUIView(_ uiView: GlobeSceneView, context: Context) {}
+    func updateUIView(_ uiView: GlobeSceneView, context: Context) {
+        apply(conditions, to: uiView)
+    }
+
+    private func apply(_ conditions: DeviceConditions, to view: SCNView) {
+        view.preferredFramesPerSecond = GlobeQuality.framesPerSecond(conditions)
+        view.antialiasingMode = GlobeQuality.multisamples(conditions) == 4 ? .multisampling4X : .multisampling2X
+    }
 
     static func dismantleUIView(_ uiView: GlobeSceneView, coordinator: ()) {
         uiView.controller?.detach()

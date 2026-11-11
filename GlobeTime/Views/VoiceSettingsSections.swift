@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// Settings › Voice: who reads, how fast, and whether facts read automatically.
+/// Settings › Voice: which engine and voice read, how fast, and whether facts read automatically.
 struct VoiceSection: View {
     let model: AppModel
     let session: GameSession
@@ -9,6 +9,7 @@ struct VoiceSection: View {
 
     var body: some View {
         Section("Voice") {
+            engineRows
             Picker("Reader", selection: voiceBinding) {
                 ForEach(model.voiceChoices) { choice in
                     Text(choice.name).tag(choice.id)
@@ -16,10 +17,10 @@ struct VoiceSection: View {
             }
             .pickerStyle(.menu)
             .accessibilityIdentifier("settings.voice")
-            Text(VoiceCatalog.choice(id: settings.voiceId, family: model.familyVoices.voices).detail)
+            Text(model.selectedVoiceChoice.detail)
                 .font(.footnote)
                 .foregroundStyle(.secondary)
-            statusRow
+            if model.voicePlan.engine == .natural { statusRow }
             VStack(alignment: .leading) {
                 Text("Reading speed")
                 Slider(value: speedBinding, in: VoiceSettings.minimumSpeed...VoiceSettings.maximumSpeed) {
@@ -39,6 +40,43 @@ struct VoiceSection: View {
                 Label("Try the voice", systemImage: "speaker.wave.2.fill")
             }
             .accessibilityIdentifier("settings.tryVoice")
+        }
+    }
+
+    /// The engine picker on devices that can run the natural voice, and why Apple's voice is reading when it is.
+    @ViewBuilder private var engineRows: some View {
+        let plan = model.voicePlan
+        if model.hardwareLimitation == nil {
+            Picker("Voice engine", selection: engineBinding) {
+                ForEach(VoiceEnginePreference.allCases) { preference in
+                    Text(preference.title).tag(preference)
+                }
+            }
+            .pickerStyle(.menu)
+            .accessibilityIdentifier("settings.voiceEngine")
+        }
+        if let limitation = plan.limitation {
+            let explanation = limitation.explanation(device: DeviceName.current)
+            Label(explanation, systemImage: "info.circle.fill")
+                .font(.footnote)
+                .foregroundStyle(.secondary)
+                // VoiceOver reads the sentence, not the icon's name.
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel(explanation)
+                .accessibilityIdentifier("settings.voiceLimitation")
+            if limitation.canRetry {
+                Button {
+                    model.retryNaturalVoice()
+                } label: {
+                    Label("Try the natural voice again", systemImage: "arrow.clockwise")
+                }
+                .accessibilityIdentifier("settings.retryNaturalVoice")
+            }
+        } else if plan.engine == .system {
+            Text("Apple's built-in voice reads. Add an Enhanced or Premium English voice in the Settings app "
+                 + "(Accessibility › Spoken Content › Voices) and Globe Time will use it.")
+                .font(.footnote)
+                .foregroundStyle(.secondary)
         }
     }
 
@@ -63,8 +101,11 @@ struct VoiceSection: View {
     }
 
     private var voiceBinding: Binding<String> {
-        Binding(get: { VoiceCatalog.choice(id: settings.voiceId, family: model.familyVoices.voices).id },
-                set: { settings.voiceId = $0 })
+        Binding(get: { model.selectedVoiceChoice.id }, set: { settings.voiceId = $0 })
+    }
+
+    private var engineBinding: Binding<VoiceEnginePreference> {
+        Binding(get: { settings.voiceEngine }, set: { model.setVoiceEngine($0) })
     }
 
     private var speedBinding: Binding<Double> {
@@ -105,12 +146,25 @@ struct FamilyVoicesSection: View {
             } label: {
                 Label("Record a family voice", systemImage: "mic.fill")
             }
-            .disabled(model.voice == nil && !model.configuration.isUITesting)
+            .disabled(!model.canRecordFamilyVoices)
             .accessibilityIdentifier("settings.recordVoice")
-            Text("A grown-up reads a short story for about 30 seconds, and Globe Time learns to read facts in their "
-                 + "voice. It all happens on this iPhone; the recording is deleted afterward. Swipe a voice to delete it.")
+            Text(footnote)
                 .font(.footnote)
                 .foregroundStyle(.secondary)
+                .accessibilityIdentifier("settings.familyVoicesNote")
         }
+    }
+
+    private var footnote: String {
+        let device = DeviceName.current
+        if !model.canRecordFamilyVoices {
+            return "Family voices use the natural AI voice, which this \(device) can't run."
+        }
+        let about = "A grown-up reads a short story for about 30 seconds, and Globe Time learns to read facts in their "
+            + "voice. It all happens on this \(device); the recording is deleted afterward. Swipe a voice to delete it."
+        if model.voicePlan.engine == .system, !model.familyVoices.voices.isEmpty {
+            return about + " Family voices read only while the natural AI voice is on."
+        }
+        return about
     }
 }

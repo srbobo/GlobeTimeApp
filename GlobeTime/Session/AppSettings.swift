@@ -1,7 +1,7 @@
 import Foundation
 import Observation
 
-/// Grown-up settings: voice, reading speed, and whether facts read automatically.
+/// Grown-up settings: voice, reading speed, voice engine, and whether facts read automatically.
 @MainActor
 @Observable
 final class AppSettings {
@@ -9,6 +9,9 @@ final class AppSettings {
         static let voiceId = "settings.voiceId"
         static let voiceSpeed = "settings.voiceSpeed"
         static let autoRead = "settings.autoRead"
+        static let voiceEngine = "settings.voiceEngine"
+        /// Set when the natural voice measured too slow on this device.
+        static let naturalVoiceTooSlow = "voice.naturalTooSlow"
         /// Written by versions that used Apple's system voices; removed on launch.
         static let legacyKeys = ["settings.voiceIdentifier", "settings.speechRate"]
     }
@@ -28,12 +31,23 @@ final class AppSettings {
         didSet { store.set(autoRead, forKey: Keys.autoRead) }
     }
 
+    /// Natural AI voice, Apple's voice, or whichever this device handles (the default).
+    var voiceEngine: VoiceEnginePreference {
+        didSet { store.set(voiceEngine.rawValue, forKey: Keys.voiceEngine) }
+    }
+
+    var naturalVoiceTooSlow: Bool {
+        didSet { store.set(naturalVoiceTooSlow, forKey: Keys.naturalVoiceTooSlow) }
+    }
+
     init(store: KeyValueStoring) {
         self.store = store
         for key in Keys.legacyKeys { store.set(nil as String?, forKey: key) }
         voiceId = store.string(forKey: Keys.voiceId) ?? VoiceCatalog.defaultVoiceId
         voiceSpeed = store.double(forKey: Keys.voiceSpeed) ?? VoiceSettings.default.speed
         autoRead = store.bool(forKey: Keys.autoRead) ?? true
+        voiceEngine = store.string(forKey: Keys.voiceEngine).flatMap(VoiceEnginePreference.init(rawValue:)) ?? .automatic
+        naturalVoiceTooSlow = store.bool(forKey: Keys.naturalVoiceTooSlow) ?? false
     }
 
     var voiceSettings: VoiceSettings {

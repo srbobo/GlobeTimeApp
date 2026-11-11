@@ -29,6 +29,16 @@ class GlobeTimeUITestCase: XCTestCase {
         app.descendants(matching: .any)[identifier].firstMatch
     }
 
+    /// Swipes a list up until `target` is on screen (Forms only create rows near the screen,
+    /// and a sheet shows fewer rows in landscape or on smaller iPads).
+    @discardableResult
+    func scrollTo(_ target: XCUIElement, maxSwipes: Int = 6) -> XCUIElement {
+        for _ in 0..<maxSwipes where !(target.exists && target.isHittable) {
+            app.swipeUp()
+        }
+        return target
+    }
+
     /// Lands on the globe's center (central United States by default) and picks a level.
     func landAndChoose(_ level: String) {
         globe.tap()

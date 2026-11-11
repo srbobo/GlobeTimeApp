@@ -59,8 +59,8 @@ struct SettingsSheet: View {
                     Text("Globe Time keeps a family tradition going: spin the globe, stop it with a finger, "
                          + "and learn something wonderful about wherever you land.")
                         .font(.footnote)
-                    Text("Map shapes from Natural Earth (public domain). Voice by Chatterbox from Resemble AI (MIT), "
-                         + "running entirely on this device.")
+                    Text("Map shapes from Natural Earth (public domain). Natural voice by Chatterbox from Resemble AI (MIT), "
+                         + "running entirely on this device; where it can't run, Apple's built-in voice reads.")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                 }
@@ -75,9 +75,12 @@ struct SettingsSheet: View {
             }
             .sheet(item: $editingExplorer) { profile in
                 ProfileEditorView(profiles: model.profiles, editing: profile)
+                    .presentationSizing(.page)
             }
             .sheet(isPresented: $recordingVoice) {
+                // Page-sized on iPad, so the story and the Save button fit without scrolling.
                 VoiceRecordingView(model: model)
+                    .presentationSizing(.page)
             }
             .confirmationDialog("Delete \(voiceToDelete?.name ?? "this voice")?",
                                 isPresented: Binding(get: { voiceToDelete != nil }, set: { if !$0 { voiceToDelete = nil } }),

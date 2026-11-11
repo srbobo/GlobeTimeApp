@@ -445,7 +445,8 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Globe Time";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
-				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Globe Time records a grown-up reading a short story so it can read facts in their voice. The recording stays on this iPhone and is deleted once the voice is made.";
+				CODE_SIGN_ENTITLEMENTS = GlobeTime.entitlements;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Globe Time records a grown-up reading a short story so it can read facts in their voice. The recording stays on this device and is deleted once the voice is made.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -480,7 +481,8 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Globe Time";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
-				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Globe Time records a grown-up reading a short story so it can read facts in their voice. The recording stays on this iPhone and is deleted once the voice is made.";
+				CODE_SIGN_ENTITLEMENTS = GlobeTime.entitlements;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Globe Time records a grown-up reading a short story so it can read facts in their voice. The recording stays on this device and is deleted once the voice is made.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

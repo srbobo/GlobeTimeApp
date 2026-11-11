@@ -10,6 +10,8 @@ import Foundation
 /// - `-explorer <Name:boy|girl[:level]>`  create an explorer at launch, optionally with a reading level (repeatable)
 /// - `-masteredPlace <place-id>`  mark every fact of a place as seen 3 times for the first seeded explorer (repeatable)
 /// - `-pastStreakDays <n>`        mark the n days before today as played for the first seeded explorer
+/// - `-voiceMemoryGB <n>`         judge the natural voice as if this device had n GB of memory
+/// - `-deviceConditions <lowPower|hot>`  pretend Low Power Mode is on, or the device is hot
 struct AppConfiguration: Equatable, Sendable {
     struct SeedExplorer: Equatable, Sendable {
         let name: String
@@ -26,6 +28,10 @@ struct AppConfiguration: Equatable, Sendable {
     var seedExplorers: [SeedExplorer] = []
     var masteredPlaces: [String] = []
     var pastStreakDays = 0
+    /// Pretend memory size for the voice capability check (UI tests of small devices).
+    var simulatedMemoryGigabytes: Int?
+    /// Pretend power and heat conditions (UI tests).
+    var simulatedConditions: DeviceConditions?
 
     static func parse(arguments: [String]) -> AppConfiguration {
         var config = AppConfiguration()
@@ -67,6 +73,15 @@ struct AppConfiguration: Equatable, Sendable {
         case "-pastStreakDays":
             guard let parsed = value.flatMap(Int.init), parsed >= 0 else { return false }
             pastStreakDays = parsed
+        case "-voiceMemoryGB":
+            guard let parsed = value.flatMap(Int.init), parsed > 0 else { return false }
+            simulatedMemoryGigabytes = parsed
+        case "-deviceConditions":
+            switch value {
+            case "lowPower": simulatedConditions = DeviceConditions(isLowPowerMode: true)
+            case "hot": simulatedConditions = DeviceConditions(thermalState: .serious)
+            default: return false
+            }
         default:
             return false
         }

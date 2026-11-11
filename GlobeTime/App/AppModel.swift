@@ -1,4 +1,5 @@
 import Observation
+import OSLog
 import SwiftUI
 
 /// Composition root: loads data, builds the globe and the game session, and wires them together.
@@ -17,42 +18,137 @@ final class AppModel {
     let profiles: ProfileStore
     let familyVoices: FamilyVoiceStore
     let speaker: SpeechSpeaking
-    /// The real voice; nil under tests, which use a silent speaker.
+    /// The natural AI voice; nil under tests (silent speaker) and on devices that cannot run it.
     let voice: ChatterboxSpeaker?
+    /// Why this device or build can never use the natural voice, if it can't.
+    let hardwareLimitation: VoiceLimitation?
+    /// Low Power Mode and heat, which come and go while the app runs.
+    let conditions: DeviceConditionsMonitor
     private let store: KeyValueStoring
+    private var speedMonitor = VoiceSpeedMonitor()
+    private static let log = Logger(subsystem: "com.globetime.app", category: "voice")
 
     init(configuration: AppConfiguration = .current) {
         self.configuration = configuration
         let store: KeyValueStoring = configuration.isUITesting ? InMemoryStore() : UserDefaultsStore()
         self.store = store
-        settings = AppSettings(store: store)
+        let settings = AppSettings(store: store)
+        self.settings = settings
         profiles = ProfileStore(store: store)
         let voicesDirectory = configuration.usesSilentSpeech
             ? FileManager.default.temporaryDirectory.appendingPathComponent("FamilyVoices-\(UUID().uuidString)")
             : FamilyVoiceStore.defaultDirectory()
         let familyVoices = FamilyVoiceStore(store: store, directory: voicesDirectory)
         self.familyVoices = familyVoices
+        let limitation = AppModel.hardwareLimitation(for: configuration)
+        hardwareLimitation = limitation
+        // Tests pin the conditions so a warm Mac or a laptop on battery can't change their results.
+        let conditions = DeviceConditionsMonitor(
+            fixed: configuration.simulatedConditions ?? (configuration.usesSilentSpeech ? .normal : nil))
+        self.conditions = conditions
         if configuration.usesSilentSpeech {
             voice = nil
             speaker = SilentSpeaker()
         } else {
-            let voice = ChatterboxSpeaker(synthesizer: ChatterboxEngine(), output: SpeechAudioPlayer(),
-                                          cache: SpeechAudioCache()) { [weak familyVoices] voiceId in
+            // Devices that cannot run the natural voice never create it, so its models never load.
+            let voice = limitation != nil ? nil : ChatterboxSpeaker(
+                synthesizer: ChatterboxEngine(), output: SpeechAudioPlayer(), cache: SpeechAudioCache()
+            ) { [weak familyVoices] voiceId in
                 AppModel.resolve(voiceId: voiceId, familyVoices: familyVoices)
             }
             self.voice = voice
-            speaker = voice
+            speaker = VoiceRouter(natural: voice, system: SystemSpeaker()) { [weak settings, weak voice, weak conditions] in
+                guard let settings else { return .system }
+                return AppModel.plan(settings: settings, hardware: limitation, voice: voice,
+                                     conditions: conditions?.conditions ?? .normal).engine
+            }
         }
         AppModel.seed(profiles, from: configuration)
+        voice?.onSynthesized = { [weak self] audio, work in
+            self?.recordVoiceSpeed(audioSeconds: audio, workSeconds: work)
+        }
+        // When Low Power Mode ends or the device cools, load the natural voice again if it's needed.
+        conditions.onChange = { [weak self] _ in self?.prepareNaturalVoiceIfNeeded() }
+    }
+
+    // MARK: - Voice
+
+    /// Which voice reads now, and why the natural one isn't (if it isn't).
+    var voicePlan: VoicePlan {
+        AppModel.plan(settings: settings, hardware: hardwareLimitation, voice: voice, conditions: conditions.conditions)
+    }
+
+    static func plan(settings: AppSettings, hardware: VoiceLimitation?, voice: ChatterboxSpeaker?,
+                     conditions: DeviceConditions) -> VoicePlan {
+        var loadFailure: String?
+        if case .failed(let message) = voice?.status { loadFailure = message }
+        return VoiceCapability.plan(preference: settings.voiceEngine, hardware: hardware,
+                                    measuredTooSlow: settings.naturalVoiceTooSlow, loadFailure: loadFailure,
+                                    conditions: conditions)
+    }
+
+    static func hardwareLimitation(for configuration: AppConfiguration) -> VoiceLimitation? {
+        if let gigabytes = configuration.simulatedMemoryGigabytes {
+            let profile = VoiceDeviceProfile(physicalMemory: UInt64(gigabytes) * 1_073_741_824, isSimulator: false,
+                                             hasVoiceModels: true)
+            return VoiceCapability.hardwareLimitation(for: profile)
+        }
+        if configuration.usesSilentSpeech { return nil }
+        let models = Bundle.main.url(forResource: ChatterboxEngine.bundleFolder, withExtension: nil)
+        return VoiceCapability.hardwareLimitation(for: .current(modelDirectory: models))
+    }
+
+    /// Family voices are spoken only by the natural voice, so they are offered only while it reads.
+    var availableFamilyVoices: [FamilyVoice] {
+        voicePlan.engine == .natural ? familyVoices.voices : []
     }
 
     /// Every voice the Settings picker offers.
     var voiceChoices: [VoiceChoice] {
-        VoiceCatalog.choices(family: familyVoices.voices)
+        VoiceCatalog.choices(family: availableFamilyVoices)
+    }
+
+    var selectedVoiceChoice: VoiceChoice {
+        VoiceCatalog.choice(id: settings.voiceId, family: availableFamilyVoices)
     }
 
     var voiceStatus: VoiceEngineStatus {
         voice?.status ?? .ready
+    }
+
+    /// Whether this device can record and clone family voices.
+    var canRecordFamilyVoices: Bool {
+        voice != nil || (configuration.isUITesting && hardwareLimitation == nil)
+    }
+
+    func setVoiceEngine(_ preference: VoiceEnginePreference) {
+        settings.voiceEngine = preference
+        prepareNaturalVoiceIfNeeded()
+    }
+
+    /// Forgets a slow measurement or a failed load and gives the natural voice another try.
+    func retryNaturalVoice() {
+        settings.naturalVoiceTooSlow = false
+        speedMonitor = VoiceSpeedMonitor()
+        prepareNaturalVoiceIfNeeded()
+    }
+
+    private func prepareNaturalVoiceIfNeeded() {
+        let automatic = settings.voiceEngine == .automatic
+        guard let voice, settings.voiceEngine != .system,
+              !(automatic && (settings.naturalVoiceTooSlow || conditions.conditions.shouldSavePower)) else { return }
+        // A no-op while loading or ready; after a failed load it tries again.
+        Task { await voice.prepare() }
+    }
+
+    func recordVoiceSpeed(audioSeconds: Double, workSeconds: Double) {
+        // A throttled device (Low Power Mode, heat) would be judged slower than it really is.
+        guard !conditions.conditions.shouldSavePower else { return }
+        speedMonitor.record(audioSeconds: audioSeconds, workSeconds: workSeconds)
+        guard speedMonitor.verdict == .tooSlow, !settings.naturalVoiceTooSlow else { return }
+        let factor = speedMonitor.realTimeFactor ?? 0
+        Self.log.notice("natural voice too slow (\(factor, format: .fixed(precision: 2), privacy: .public)x real time)")
+        settings.naturalVoiceTooSlow = true
     }
 
     static func resolve(voiceId: String, familyVoices: FamilyVoiceStore?) -> ChatterboxSpeaker.ResolvedVoice {
@@ -84,9 +180,10 @@ final class AppModel {
         voice?.forgetAudio(cacheKey: id.uuidString)
     }
 
-    /// Texture size: sharper on iPad, lighter on iPhone.
+    /// Texture size: sharper on iPads with memory to spare, lighter everywhere else.
     static var textureWidth: Int {
-        UIDevice.current.userInterfaceIdiom == .pad ? 4096 : 2048
+        GlobeQuality.textureWidth(isPad: UIDevice.current.userInterfaceIdiom == .pad,
+                                  physicalMemory: ProcessInfo.processInfo.physicalMemory)
     }
 
     func load() async {
@@ -112,7 +209,8 @@ final class AppModel {
                                       generator: factGenerator)
             AppModel.wire(session: session, globe: globe)
             state = .ready(session: session, globe: globe)
-            await voice?.prepare()
+            // Only load the natural voice's models when it is the one reading.
+            if voicePlan.engine == .natural { await voice?.prepare() }
         } catch {
             state = .failed("Globe Time could not load its map. \(error.localizedDescription)")
         }

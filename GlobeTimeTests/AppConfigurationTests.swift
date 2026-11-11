@@ -116,6 +116,21 @@ final class AppSettingsTests: XCTestCase {
         XCTAssertEqual(settings.voiceSpeed, 1.0, "the old AVSpeech rate scale is not reused as a speed")
     }
 
+    func testVoiceEngineDefaultsToAutomaticAndPersists() {
+        let store = InMemoryStore()
+        let settings = AppSettings(store: store)
+        XCTAssertEqual(settings.voiceEngine, .automatic)
+        XCTAssertFalse(settings.naturalVoiceTooSlow)
+        settings.voiceEngine = .system
+        settings.naturalVoiceTooSlow = true
+        let reloaded = AppSettings(store: store)
+        XCTAssertEqual(reloaded.voiceEngine, .system)
+        XCTAssertTrue(reloaded.naturalVoiceTooSlow)
+
+        store.set("robot", forKey: AppSettings.Keys.voiceEngine)
+        XCTAssertEqual(AppSettings(store: store).voiceEngine, .automatic, "unknown values fall back to Automatic")
+    }
+
     func testSpeedIsClampedToTheSliderRange() {
         XCTAssertEqual(VoiceSettings(voiceId: "x", speed: 3).clampedSpeed, VoiceSettings.maximumSpeed)
         XCTAssertEqual(VoiceSettings(voiceId: "x", speed: 0.1).clampedSpeed, VoiceSettings.minimumSpeed)

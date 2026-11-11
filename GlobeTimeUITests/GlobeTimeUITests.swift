@@ -98,8 +98,8 @@ final class GlobeTimeUITests: GlobeTimeUITestCase {
         app.buttons["settings.button"].tap()
         XCTAssertTrue(app.navigationBars["Settings"].waitForExistence(timeout: 5))
         XCTAssertTrue(element("settings.autoRead").waitForExistence(timeout: 5))
-        XCTAssertTrue(element("settings.explorer.Ava").exists, "explorers are listed for grown-ups")
         app.buttons["settings.tryVoice"].tap()
+        XCTAssertTrue(scrollTo(element("settings.explorer.Ava")).exists, "explorers are listed for grown-ups")
         app.buttons["settings.done"].tap()
         XCTAssertTrue(panel("ready").waitForExistence(timeout: 3))
     }
@@ -115,21 +115,58 @@ final class GlobeTimeUITests: GlobeTimeUITestCase {
         app.buttons["Narrator · Bedtime"].tap()
         XCTAssertTrue(app.staticTexts["Slow and calm, with long pauses"].waitForExistence(timeout: 3))
 
-        let record = app.buttons["settings.recordVoice"]
-        for _ in 0..<4 where !(record.exists && record.isHittable) {
-            app.swipeUp()
-        }
-        record.tap()
+        scrollTo(app.buttons["settings.recordVoice"]).tap()
         XCTAssertTrue(app.navigationBars["New family voice"].waitForExistence(timeout: 5))
         let script = app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH %@", "Hello, explorers!")).firstMatch
         XCTAssertTrue(script.waitForExistence(timeout: 3), "the grown-up sees the story to read")
         XCTAssertFalse(app.buttons["voiceRecord.record"].isEnabled, "recording waits for permission")
-        XCTAssertFalse(app.buttons["voiceRecord.save"].isEnabled)
         element("voiceRecord.consent").switches.firstMatch.tap()
         XCTAssertTrue(app.buttons["voiceRecord.record"].isEnabled)
-        XCTAssertFalse(app.buttons["voiceRecord.save"].isEnabled, "nothing recorded yet")
+        XCTAssertFalse(scrollTo(app.buttons["voiceRecord.save"]).isEnabled, "nothing recorded yet")
         app.buttons["voiceRecord.cancel"].tap()
         XCTAssertTrue(app.navigationBars["Settings"].waitForExistence(timeout: 5))
+    }
+
+    func testVoiceEngineCanBeChosenOnCapableDevices() {
+        launchAsExplorer(extraArguments: ["-voiceMemoryGB", "8"])
+        app.buttons["settings.button"].tap()
+        XCTAssertTrue(element("settings.voiceEngine").waitForExistence(timeout: 5))
+        XCTAssertFalse(element("settings.voiceLimitation").exists, "nothing to explain on a capable device")
+        element("settings.voiceEngine").tap()
+        for title in ["Automatic", "Natural AI voice", "Apple voice"] {
+            XCTAssertTrue(app.buttons[title].waitForExistence(timeout: 3), "missing \(title)")
+        }
+        app.buttons["Apple voice"].tap()
+        let help = app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH %@", "Apple's built-in voice reads")).firstMatch
+        XCTAssertTrue(help.waitForExistence(timeout: 3), "grown-ups learn how to get a better Apple voice")
+        XCTAssertTrue(scrollTo(app.buttons["settings.recordVoice"]).isEnabled, "family voices can still be recorded")
+    }
+
+    func testSmallMemoryDeviceReadsWithAppleVoice() {
+        launchAsExplorer(extraArguments: ["-voiceMemoryGB", "4"])
+        app.buttons["settings.button"].tap()
+        let limitation = element("settings.voiceLimitation")
+        XCTAssertTrue(limitation.waitForExistence(timeout: 5))
+        XCTAssertTrue(limitation.label.contains("4 GB"), limitation.label)
+        XCTAssertFalse(element("settings.voiceEngine").exists, "no engine to choose on a device that can't run the AI voice")
+        XCTAssertFalse(element("settings.retryNaturalVoice").exists, "retrying can't help a hardware limit")
+        XCTAssertFalse(scrollTo(app.buttons["settings.recordVoice"]).isEnabled)
+        XCTAssertTrue(element("settings.familyVoicesNote").label.contains("can't run"))
+        app.buttons["settings.tryVoice"].tap()
+        app.buttons["settings.done"].tap()
+        XCTAssertTrue(panel("ready").waitForExistence(timeout: 3))
+    }
+
+    func testLowPowerModeReadsWithAppleVoiceUntilItEnds() {
+        launchAsExplorer(extraArguments: ["-deviceConditions", "lowPower"])
+        app.buttons["settings.button"].tap()
+        let limitation = element("settings.voiceLimitation")
+        XCTAssertTrue(limitation.waitForExistence(timeout: 5))
+        XCTAssertTrue(limitation.label.contains("Low Power Mode"), limitation.label)
+        XCTAssertTrue(element("settings.voiceEngine").exists, "a capable device can still pick its engine")
+        XCTAssertFalse(element("settings.retryNaturalVoice").exists, "it comes back on its own")
+        app.buttons["settings.done"].tap()
+        XCTAssertTrue(panel("ready").waitForExistence(timeout: 3))
     }
 
     func testLandscapeLayoutStillWorks() {

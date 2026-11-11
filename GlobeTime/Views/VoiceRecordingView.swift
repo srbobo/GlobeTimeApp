@@ -37,7 +37,7 @@ struct VoiceRecordingView: View {
                     Toggle("This is my voice, or the person reading has said yes", isOn: $hasConsent)
                         .accessibilityIdentifier("voiceRecord.consent")
                 } footer: {
-                    Text("Only record someone who has agreed. The voice stays on this iPhone, and everything "
+                    Text("Only record someone who has agreed. The voice stays on this \(DeviceName.current), and everything "
                          + "Globe Time says with it carries an inaudible watermark marking it as AI-made.")
                 }
 
@@ -148,7 +148,7 @@ struct VoiceRecordingView: View {
         if let saveError { return saveError }
         switch recorder.state {
         case .idle:
-            return hasConsent ? "Find a quiet room, hold the iPhone a hand's width from your mouth, and read the whole story."
+            return hasConsent ? "Find a quiet room, hold the \(DeviceName.current) a hand's width from your mouth, and read the whole story."
                 : "Turn on the permission switch above to start recording."
         case .recording:
             return recorder.isLongEnough ? "Sounding great. Keep reading to the end, then tap Stop."

@@ -185,6 +185,21 @@ final class ChatterboxSpeakerTests: XCTestCase {
         XCTAssertEqual(output.queued.first?.count, 1_000 + Int(VoiceTone.storyteller.sentencePause * SpeechAudio.sampleRate))
     }
 
+    func testReportsHowFastNewSentencesAreMade() async throws {
+        let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
+        defer { try? FileManager.default.removeItem(at: directory) }
+        let cache = SpeechAudioCache(directory: directory)
+        cache.store([Float](repeating: 0.2, count: 1_000), text: "Hello there.", voiceKey: "test", tone: .storyteller)
+        let speaker = makeSpeaker(FakeSynthesizer(samplesPerSentence: 4_800), cache: cache)
+        var measured: [(audio: Double, work: Double)] = []
+        speaker.onSynthesized = { measured.append(($0, $1)) }
+        speaker.speak("Hello there. Bye now.", settings: .default)
+        await waitForEnqueued(2)
+        XCTAssertEqual(measured.count, 1, "cached sentences say nothing about speed")
+        XCTAssertEqual(measured.first?.audio ?? 0, 0.2, accuracy: 0.0001)
+        XCTAssertGreaterThanOrEqual(measured.first?.work ?? -1, 0)
+    }
+
     func testPrepareReportsStatus() async {
         let ready = makeSpeaker(FakeSynthesizer())
         XCTAssertEqual(ready.status, .idle)
