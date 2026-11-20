@@ -8,7 +8,7 @@ the floor, and one new thing about the world every night.
 ## How it plays
 
 0. **Who's exploring?** Each child creates an explorer: a name and one of two cute avatars
-   (boy or girl explorer). With more than one explorer, the app opens on a picker.
+   (boy or girl explorer). Every launch opens on the "Who's exploring?" picker.
 1. **Spin.** Flick the globe with a finger (speed and direction are yours) or tap
    *Spin it for me*. Drag up and down to lean the globe toward you.
 2. **Stop.** Touch the spinning globe and it stops dead, just like a real one. A pin drops

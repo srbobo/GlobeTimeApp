@@ -26,10 +26,8 @@ final class ProfileStore {
             let saved = store.string(forKey: Keys.progressPrefix + profile.id.uuidString)
             progressById[profile.id] = Self.decode(ExplorerProgress.self, from: saved, using: decoder) ?? ExplorerProgress()
         }
-        // One explorer goes straight in; several get the "Who's exploring?" picker.
-        if profiles.count == 1 {
-            activeProfileId = profiles[0].id
-        }
+        // Nobody is signed in at launch: every cold start opens on the "Who's exploring?" picker,
+        // even with a single explorer, so a child always chooses who is playing.
     }
 
     // MARK: - Profiles
@@ -76,7 +74,13 @@ final class ProfileStore {
 
     /// Changes how hard the active explorer's facts read, from the fact card's easier/harder buttons.
     func setActiveReadingLevel(_ level: ReadingLevel) {
-        guard let id = activeProfileId, let index = profiles.firstIndex(where: { $0.id == id }),
+        guard let id = activeProfileId else { return }
+        setReadingLevel(level, for: id)
+    }
+
+    /// Changes any explorer's reading level, from Settings.
+    func setReadingLevel(_ level: ReadingLevel, for id: UUID) {
+        guard let index = profiles.firstIndex(where: { $0.id == id }),
               profiles[index].readingLevel != level else { return }
         profiles[index].readingLevel = level
         saveProfiles()

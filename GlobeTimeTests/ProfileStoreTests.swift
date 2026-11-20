@@ -32,7 +32,9 @@ final class ProfileStoreTests: XCTestCase {
 
         let reopened = ProfileStore(store: store)
         XCTAssertEqual(reopened.profiles, [leo])
-        XCTAssertEqual(reopened.activeProfileId, leo.id, "a single explorer goes straight in")
+        XCTAssertNil(reopened.activeProfileId, "every launch starts on the picker, even with one explorer")
+        XCTAssertEqual(reopened.lastActiveProfileId, leo.id)
+        reopened.select(leo.id)
         XCTAssertEqual(reopened.activeProgress.views(placeId: "country-fra", index: 2), 1)
     }
 
@@ -79,9 +81,24 @@ final class ProfileStoreTests: XCTestCase {
 
         let reloaded = ProfileStore(store: store)
         XCTAssertEqual(reloaded.profiles.map(\.readingLevel), [.growing, .early])
-        reloaded.signOut()
         reloaded.setActiveReadingLevel(.starter)
         XCTAssertEqual(reloaded.profiles.map(\.readingLevel), [.growing, .early], "needs someone signed in")
+    }
+
+    func testSettingsChangeAnyExplorersReadingLevel() throws {
+        let store = InMemoryStore()
+        let profiles = ProfileStore(store: store)
+        let ava = try XCTUnwrap(profiles.createProfile(name: "Ava", avatar: .girl))
+        let leo = try XCTUnwrap(profiles.createProfile(name: "Leo", avatar: .boy))
+        XCTAssertEqual(profiles.activeProfileId, leo.id)
+
+        profiles.setReadingLevel(.starter, for: ava.id)
+        XCTAssertEqual(profiles.profiles.map(\.readingLevel), [.starter, .storyteller], "only Ava changes")
+        XCTAssertEqual(profiles.activeReadingLevel, .storyteller, "Leo is still playing at his own level")
+        profiles.setReadingLevel(.growing, for: leo.id)
+        XCTAssertEqual(profiles.activeReadingLevel, .growing)
+        profiles.setReadingLevel(.early, for: UUID())
+        XCTAssertEqual(ProfileStore(store: store).profiles.map(\.readingLevel), [.starter, .growing])
     }
 
     func testDeletingAnExplorerRemovesTheirProgress() throws {

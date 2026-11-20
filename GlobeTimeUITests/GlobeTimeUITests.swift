@@ -104,6 +104,34 @@ final class GlobeTimeUITests: GlobeTimeUITestCase {
         XCTAssertTrue(panel("ready").waitForExistence(timeout: 3))
     }
 
+    func testSettingsChangeEachExplorersReadingLevel() {
+        app.launchArguments += ["-explorer", "Ava:girl", "-explorer", "Leo:boy:growing"]
+        app.launch()
+        XCTAssertTrue(app.buttons["picker.explorer.Ava"].waitForExistence(timeout: 20))
+        app.buttons["picker.explorer.Ava"].tap()
+        XCTAssertTrue(panel("ready").waitForExistence(timeout: 20))
+        app.buttons["settings.button"].tap()
+        XCTAssertTrue(app.navigationBars["Settings"].waitForExistence(timeout: 5))
+        let avaRow = element("settings.readingLevel.Ava")
+        XCTAssertTrue(avaRow.waitForExistence(timeout: 5), "reading level is at the top of Settings")
+        XCTAssertTrue(avaRow.label.contains("Storyteller"))
+        XCTAssertTrue(element("settings.readingLevel.Leo").label.contains("Growing Reader"))
+
+        avaRow.tap()
+        let starter = app.buttons["editor.level.starter"]
+        XCTAssertTrue(starter.waitForExistence(timeout: 5))
+        starter.tap()
+        XCTAssertTrue(starter.isSelected)
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        XCTAssertTrue(avaRow.waitForExistence(timeout: 5))
+        XCTAssertTrue(avaRow.label.contains("Starter"), "the new level is saved for Ava")
+        XCTAssertTrue(element("settings.readingLevel.Leo").label.contains("Growing Reader"), "Leo keeps his own level")
+
+        app.buttons["settings.done"].tap()
+        landAndChoose("country")
+        XCTAssertTrue(element("fact.readingLevel").label.contains("Starter"), "Ava's facts now read at Starter")
+    }
+
     func testVoicePickerAndFamilyVoiceRecorder() {
         launchAsExplorer()
         app.buttons["settings.button"].tap()
