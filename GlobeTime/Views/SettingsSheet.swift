@@ -88,6 +88,15 @@ struct SettingsSheet: View {
                          + "running entirely on this device; where it can't run, Apple's built-in voice reads.")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
+                    // Settings sits behind the grown-ups gate, so these are the app's only links out (Kids Category rule).
+                    Link(destination: AppLinks.privacyPolicy) {
+                        Label("Privacy policy", systemImage: "hand.raised.fill")
+                    }
+                    .accessibilityIdentifier("settings.privacyPolicy")
+                    Link(destination: AppLinks.support) {
+                        Label("Help & support", systemImage: "questionmark.circle.fill")
+                    }
+                    .accessibilityIdentifier("settings.support")
                 }
             }
             .navigationTitle("Settings")

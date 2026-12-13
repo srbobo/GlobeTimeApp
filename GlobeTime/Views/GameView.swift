@@ -36,7 +36,7 @@ struct GameView: View {
             }
         }
         .sheet(isPresented: $showSettings) {
-            SettingsSheet(model: model, session: session)
+            GrownUpsSheet(model: model, session: session)
                 .presentationSizing(.page)
         }
         .sheet(isPresented: $showLog) {
