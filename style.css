@@ -1,0 +1,103 @@
+/* Globe Time website. No web fonts, scripts, cookies, or trackers: nothing loads from anywhere else. */
+:root {
+  --ink: #4a3b5c;
+  --ink-soft: #7a6b8c;
+  --sky-top: #fdf4ff;
+  --sky-bottom: #e3f2ff;
+  --card: rgba(255, 255, 255, 0.92);
+  --coral: #ff8fa3;
+  --sunshine: #ffe08a;
+  --mint: #a8e6cf;
+  --lavender: #c9b8f5;
+  --sky: #9ed5f2;
+  --peach: #ffc9a3;
+  --link: #8a4fd8;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  background: linear-gradient(180deg, var(--sky-top), var(--sky-bottom)) fixed;
+  font: 500 17px/1.6 ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+a { color: var(--link); font-weight: 700; text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+
+.wrap { max-width: 760px; margin: 0 auto; padding: 28px 20px 64px; }
+
+header.site {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+.brand img { width: 48px; height: 48px; border-radius: 12px; box-shadow: 0 4px 12px rgba(74, 59, 92, 0.15); }
+.brand span { font-size: 22px; font-weight: 800; }
+nav a { margin-left: 16px; font-size: 15px; }
+nav a:first-child { margin-left: 0; }
+
+.card {
+  background: var(--card);
+  border-radius: 28px;
+  padding: 28px 28px 20px;
+  margin-bottom: 22px;
+  box-shadow: 0 6px 16px rgba(74, 59, 92, 0.12);
+}
+
+h1 { font-size: 34px; line-height: 1.2; margin: 0 0 8px; font-weight: 800; }
+h2 { font-size: 23px; margin: 0 0 10px; font-weight: 800; }
+h3 { font-size: 18px; margin: 22px 0 6px; font-weight: 800; }
+p, li { margin: 0 0 12px; }
+ul { padding-left: 22px; margin: 0 0 12px; }
+.lede { font-size: 19px; color: var(--ink-soft); margin-bottom: 0; }
+.muted { color: var(--ink-soft); font-size: 15px; }
+
+.promise {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 18px 0 8px;
+}
+.promise div {
+  border-radius: 20px; padding: 14px 16px; font-weight: 800; font-size: 16px; line-height: 1.35;
+}
+.promise div:nth-child(1) { background: var(--mint); }
+.promise div:nth-child(2) { background: var(--sunshine); }
+.promise div:nth-child(3) { background: var(--peach); }
+.promise div:nth-child(4) { background: var(--lavender); }
+
+.hero { text-align: center; padding-top: 36px; }
+.hero img.icon { width: 132px; height: 132px; border-radius: 30px; box-shadow: 0 10px 30px rgba(74, 59, 92, 0.2); }
+.hero h1 { font-size: 44px; margin-top: 18px; }
+
+.steps { counter-reset: step; list-style: none; padding: 0; }
+.steps li { counter-increment: step; position: relative; padding-left: 48px; margin-bottom: 16px; }
+.steps li::before {
+  content: counter(step); position: absolute; left: 0; top: -2px; width: 34px; height: 34px; border-radius: 50%;
+  background: var(--sky); color: var(--ink); font-weight: 800; display: flex; align-items: center; justify-content: center;
+}
+
+details { border-top: 2px dashed rgba(122, 107, 140, 0.18); padding: 12px 0; }
+details:first-of-type { border-top: none; }
+summary { cursor: pointer; font-weight: 800; font-size: 17px; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary::before { content: "+"; display: inline-block; width: 22px; color: var(--coral); font-weight: 900; }
+details[open] summary::before { content: "\2212"; }
+details > *:not(summary) { margin-left: 22px; margin-top: 8px; }
+
+.contact {
+  display: inline-block; background: var(--coral); color: #fff; text-decoration: none; border-radius: 999px;
+  padding: 12px 22px; font-weight: 800; box-shadow: 0 6px 14px rgba(255, 143, 163, 0.45);
+}
+
+footer { text-align: center; color: var(--ink-soft); font-size: 14px; margin-top: 30px; }
+footer a { font-weight: 600; margin: 0 8px; }
+
+@media (max-width: 520px) {
+  h1 { font-size: 28px; }
+  .hero h1 { font-size: 36px; }
+  .card { padding: 22px 20px 14px; border-radius: 24px; }
+  nav a { margin-left: 12px; }
+}
