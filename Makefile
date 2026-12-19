@@ -7,7 +7,7 @@ IPAD_DEST ?= platform=iOS Simulator,name=iPad Pro 11-inch (M5)
 DERIVED   := build/DerivedData
 XCB       := xcodebuild -project $(PROJECT) -scheme $(SCHEME) -derivedDataPath $(DERIVED)
 
-.PHONY: help build test ui-test test-all test-ipad lint data validate-facts voice-models icon screenshots clean
+.PHONY: help build test ui-test test-all test-ipad lint data validate-facts voice-models icon screenshots site clean
 
 help:
 	@echo "make build          build the app for the iPhone simulator"
@@ -21,6 +21,7 @@ help:
 	@echo "make voice-models   download and compile the Chatterbox voice models (~720 MB)"
 	@echo "make icon           repaint the app icon"
 	@echo "make screenshots    capture App Store screenshots into AppStoreKit/screenshots"
+	@echo "make site           publish site/ (privacy, support) to GitHub Pages via the gh-pages branch"
 
 build:
 	$(XCB) -destination '$(DEST)' build | grep -E "error:|warning:|BUILD" || true
@@ -70,6 +71,11 @@ screenshots:
 		xcrun simctl status_bar $$udid clear; \
 	done
 	swift Scripts/flatten_png.swift $$(find $(SHOT_DIR) -name '*.png')
+
+# The website lives in site/; GitHub Pages serves the gh-pages branch, which holds only that folder.
+# gh-pages is generated from site/'s history, so it is always safe to overwrite.
+site:
+	git push --force origin $$(git subtree split --prefix=site):refs/heads/gh-pages
 
 clean:
 	rm -rf build

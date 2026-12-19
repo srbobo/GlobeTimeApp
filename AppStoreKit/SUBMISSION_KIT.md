@@ -11,10 +11,8 @@ checked against Apple's limits. Items marked **TODO** need something only you ca
 
 ## 0. Before you start (one-time setup)
 
-1. **TODO: create the support email address** (for example a new Gmail account). Then replace
-   `{{SUPPORT_EMAIL}}` in `site/privacy.html` and `site/support.html` (3 places).
-2. **TODO: turn on GitHub Pages** (see "Hosting the website" at the end). Then open these URLs
-   and make sure they load:
+1. ✅ **Support email:** globetimeappsupport@sambobo.com (shown on the privacy and support pages).
+2. ✅ **Website live on GitHub Pages** (published from the `gh-pages` branch):
    - https://srbobo.github.io/GlobeTimeApp/privacy.html
    - https://srbobo.github.io/GlobeTimeApp/support.html
 3. **Register the App ID.** Go to developer.apple.com › Certificates, Identifiers & Profiles ›
@@ -295,12 +293,9 @@ The website files are in `site/`: `index.html`, `privacy.html`, `support.html`, 
 
 GitHub Pages can publish from the existing `srbobo/GlobeTimeApp` repo:
 
-- **Free GitHub account:** the repo must be public. That exposes all app code, facts, and history.
-- **GitHub Pro (~$4/month):** Pages works while the repo stays private. The web pages are public;
-  the code is not.
-
-Either way, the address is `https://srbobo.github.io/GlobeTimeApp/` and is published from a
-`gh-pages` branch that contains only the website. The app's Settings links to `privacy.html` and
+The repo is public, so Pages runs on the free plan. The address is `https://srbobo.github.io/GlobeTimeApp/` and is published from a
+`gh-pages` branch that contains only the website. To update the live site after editing `site/`,
+run `make site` (it pushes `site/` to `gh-pages`). The app's Settings links to `privacy.html` and
 `support.html` at that address. If the address ever changes, update `AppLinks` in
 `GlobeTime/App/ParentalGate.swift`.
 

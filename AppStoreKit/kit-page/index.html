@@ -66,7 +66,7 @@ footer{text-align:center;color:var(--soft);font-size:14px;margin-top:26px}
 <header>
   <div>
     <h1>Globe Time is ready for App Store Connect</h1>
-    <p class="lede">Every field below is written, length-checked and ready to paste, in the order App Store Connect asks for it. Five setup steps come first; only you can do them.</p>
+    <p class="lede">Every field below is written, length-checked and ready to paste, in the order App Store Connect asks for it. Two of the five setup steps are done; the other three are yours.</p>
     <ul class="facts"><li>Free</li><li>Kids Category, ages 6–8</li><li>Rated 4+</li><li>Data Not Collected</li><li>iPhone + iPad</li></ul>
   </div>
   <div class="hero" id="hero"></div>
@@ -100,8 +100,8 @@ footer{text-align:center;color:var(--soft);font-size:14px;margin-top:26px}
 {
 const site = 'https://srbobo.github.io/GlobeTimeApp/';
 const todos = [
-  ['Create the support email address', 'Then replace {{SUPPORT_EMAIL}} in site/privacy.html and site/support.html (3 places).'],
-  ['Publish the website on GitHub Pages', 'Make the repo public, or keep it private with GitHub Pro. Then open privacy.html and support.html to check they load.'],
+  ['Support email: globetimeappsupport@sambobo.com', 'Done. It appears on the privacy policy and support pages.', true],
+  ['Website live on GitHub Pages', 'Done. srbobo.github.io/GlobeTimeApp/privacy.html and support.html are published from the gh-pages branch.', true],
   ['Register the App ID com.globetime.app', 'developer.apple.com › Identifiers › +. Tick Increased Memory Limit and Extended Virtual Addressing. If the ID is taken, use com.sambobo.globetime and update the Xcode project.'],
   ['Archive with the voice models inside', 'Run make voice-models first. Without them the app quietly ships with Apple’s voice only. Then Xcode › Product › Archive › Distribute › App Store Connect.'],
   ['Try it on TestFlight', 'Use a real iPhone and a real iPad, and record a family voice. The AI voice can’t run in the Simulator.']
@@ -219,8 +219,8 @@ document.getElementById('sections').innerHTML = S.map(s => `<section id="${s.id}
 
 let ticks = {};
 try { ticks = JSON.parse(localStorage.getItem('gt-kit-ticks') || '{}'); } catch (e) {}
-document.getElementById('todo').innerHTML = todos.map(([t, d], i) =>
-  `<li><label><input type="checkbox" id="todo-${i}" ${ticks[i] ? 'checked' : ''}><div><b>${esc(t)}</b><span>${esc(d)}</span></div></label></li>`).join('');
+document.getElementById('todo').innerHTML = todos.map(([t, d, done], i) =>
+  `<li><label><input type="checkbox" id="todo-${i}" ${ticks[i] ?? done ? 'checked' : ''}><div><b>${esc(t)}</b><span>${esc(d)}</span></div></label></li>`).join('');
 document.getElementById('todo').addEventListener('change', e => {
   ticks[e.target.id.slice(5)] = e.target.checked;
   try { localStorage.setItem('gt-kit-ticks', JSON.stringify(ticks)); } catch (err) {}
