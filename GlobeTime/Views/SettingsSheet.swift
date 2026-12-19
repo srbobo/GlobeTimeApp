@@ -14,6 +14,31 @@ struct SettingsSheet: View {
     var body: some View {
         NavigationStack {
             Form {
+                Section {
+                    ForEach(model.profiles.profiles) { profile in
+                        NavigationLink {
+                            ExplorerReadingLevelView(profiles: model.profiles, profile: profile)
+                        } label: {
+                            HStack(spacing: 12) {
+                                ExplorerAvatarView(kind: profile.avatar)
+                                    .frame(width: 36, height: 36)
+                                Text(profile.name)
+                                    .foregroundStyle(Palette.ink.color)
+                                Spacer()
+                                Text("\(profile.readingLevel.number). \(profile.readingLevel.title)")
+                                    .font(.footnote)
+                                    .foregroundStyle(.secondary)
+                            }
+                        }
+                        .accessibilityIdentifier("settings.readingLevel.\(profile.name)")
+                    }
+                } header: {
+                    Text("Reading level")
+                } footer: {
+                    Text("Each explorer has their own reading level, from Starter (just learning to read) "
+                         + "to Storyteller (read aloud by a grown-up or the voice).")
+                }
+
                 VoiceSection(model: model, session: session)
                 FamilyVoicesSection(model: model, isRecording: $recordingVoice, voiceToDelete: $voiceToDelete)
 
@@ -63,6 +88,15 @@ struct SettingsSheet: View {
                          + "running entirely on this device; where it can't run, Apple's built-in voice reads.")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
+                    // Settings sits behind the grown-ups gate, so these are the app's only links out (Kids Category rule).
+                    Link(destination: AppLinks.privacyPolicy) {
+                        Label("Privacy policy", systemImage: "hand.raised.fill")
+                    }
+                    .accessibilityIdentifier("settings.privacyPolicy")
+                    Link(destination: AppLinks.support) {
+                        Label("Help & support", systemImage: "questionmark.circle.fill")
+                    }
+                    .accessibilityIdentifier("settings.support")
                 }
             }
             .navigationTitle("Settings")

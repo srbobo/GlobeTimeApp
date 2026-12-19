@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Globe Time App Store kit</title>
+<meta name="claude:search" content="A copy-and-paste submission kit for a kids' globe app on the App Store. Each App Store Connect field has its value and a Copy button, grouped by screen, with a checklist of setup steps and the screenshots to upload. Pastel sky colours with rounded type, like a launch checklist or listing worksheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fdf4ff,#16122a);--bg2:light-dark(#e3f2ff,#1d2440);--card:light-dark(#ffffffee,#241e3cee);--ink:light-dark(#4a3b5c,#f3ecff);--soft:light-dark(#7a6b8c,#bdb1d6);--coral:#ff8fa3;--sun:light-dark(#ffe08a,#e9c45a);--mint:light-dark(#a8e6cf,#5fbf9c);--sky:light-dark(#9ed5f2,#5aa9d6);--lav:light-dark(#c9b8f5,#8f7bd9);--field:light-dark(#f6f1ff,#2d2648);--line:light-dark(#4a3b5c1f,#ffffff1f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:linear-gradient(180deg,var(--bg),var(--bg2)) fixed;color:var(--ink);font:500 16px/1.55 Nunito,ui-rounded,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px}
+a{color:inherit;font-weight:800}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px 64px}
+header{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:center;padding:34px 0 18px}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0 0 12px;font-weight:900}
+.lede{font-size:18px;color:var(--soft);margin:0 0 18px;max-width:60ch}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px;padding:0;list-style:none}
+.facts li{background:var(--card);border-radius:999px;padding:6px 14px;font-weight:800;font-size:14px}
+.hero{display:flex;gap:14px;justify-content:center;align-items:flex-end}
+.hero img{border-radius:22px;box-shadow:0 14px 34px #4a3b5c33;width:min(44%,210px);height:auto;display:block;background:var(--field)}
+.hero img:nth-child(2){width:min(52%,250px)}
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:10px 0;position:static}
+nav.scroll a{flex:none;text-decoration:none;background:var(--card);border-radius:999px;padding:8px 14px;font-size:14px}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5;backdrop-filter:blur(10px)}}
+section{background:var(--card);border-radius:28px;padding:24px;margin:18px 0;box-shadow:0 6px 18px #4a3b5c14}
+h2{font-size:26px;line-height:1.15;margin:0 0 4px;font-weight:900}
+.sub{color:var(--soft);margin:0 0 16px}
+.todo{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.todo label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start;background:var(--field);border-radius:18px;padding:12px 14px;cursor:pointer}
+.todo input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--coral)}
+.todo b{display:block}
+.todo span{color:var(--soft);font-size:15px}
+.todo label:has(input:checked) b{text-decoration:line-through;opacity:.6}
+.f{border-top:2px dashed var(--line);padding:14px 0}
+.f:first-of-type{border-top:0}
+.fh{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:6px}
+.fh strong{font-size:17px}
+.count{font-size:13px;font-weight:800;border-radius:999px;padding:2px 10px;background:var(--mint);color:#24453a}
+.copy{margin-left:auto;font:800 15px Nunito,system-ui,sans-serif;border:0;border-radius:999px;padding:10px 18px;min-height:44px;background:var(--coral);color:#fff;cursor:pointer;box-shadow:0 4px 12px #ff8fa366}
+.copy:focus-visible,.todo input:focus-visible,nav a:focus-visible{outline:3px solid var(--lav);outline-offset:2px}
+.copy.done{background:var(--mint);color:#24453a;box-shadow:none}
+.v{background:var(--field);border-radius:16px;padding:12px 14px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px;max-height:340px;overflow:auto}
+.note{color:var(--soft);font-size:14px;margin:6px 0 0}
+.warn{background:light-dark(#fff4d6,#3a3020);border-radius:16px;padding:12px 14px;margin:10px 0 0;font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:900}
+.shots{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.shots figure{flex:none;margin:0;scroll-snap-align:start;width:170px}
+.shots figure.pad{width:300px}
+.shots img{width:100%;border-radius:14px;display:block;box-shadow:0 6px 14px #4a3b5c22}
+.shots figcaption{font-size:13px;color:var(--soft);margin-top:6px}
+footer{text-align:center;color:var(--soft);font-size:14px;margin-top:26px}
+@media(max-width:760px){header{grid-template-columns:minmax(0,1fr)}.hero{order:-1}section{padding:18px;border-radius:22px}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:800}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div>
+    <h1>Globe Time is ready for App Store Connect</h1>
+    <p class="lede">Every field below is written, length-checked and ready to paste, in the order App Store Connect asks for it. Two of the five setup steps are done; the other three are yours.</p>
+    <ul class="facts"><li>Free</li><li>Kids Category, ages 6–8</li><li>Rated 4+</li><li>Data Not Collected</li><li>iPhone + iPad</li></ul>
+  </div>
+  <div class="hero" id="hero"></div>
+</header>
+
+<nav class="scroll" aria-label="Sections">
+  <a href="#setup">Setup</a><a href="#new-app">New app</a><a href="#app-info">App information</a><a href="#pricing">Pricing</a><a href="#privacy">App privacy</a><a href="#age">Age rating</a><a href="#listing">Product page</a><a href="#shots">Screenshots</a><a href="#review">App Review</a>
+</nav>
+
+<section id="setup">
+  <h2>Do these first</h2>
+  <p class="sub">Tick them off as you go; the ticks stay in this browser.</p>
+  <ul class="todo" id="todo"></ul>
+</section>
+
+<div id="sections"></div>
+
+<section id="shots">
+  <h2>Screenshots to upload</h2>
+  <p class="sub">In the kit folder <code>AppStoreKit/screenshots/</code>. Upload each folder's six images in file-name order. Regenerate any time with <code>make screenshots</code>.</p>
+  <table class="stack"><thead><tr><th>App Store Connect slot</th><th>Folder</th><th>Pixels</th></tr></thead>
+  <tbody><tr><td>iPhone 6.9" display</td><td>iphone-6.9</td><td>1320 × 2868</td></tr><tr><td>iPhone 6.3" display (required)</td><td>iphone-6.3</td><td>1206 × 2622</td></tr><tr><td>iPad 13" display (required)</td><td>ipad-13</td><td>2752 × 2064</td></tr></tbody></table>
+  <h3>iPhone</h3><div class="shots" id="shots-phone"></div>
+  <h3>iPad</h3><div class="shots" id="shots-pad"></div>
+</section>
+
+<footer>Kit for Globe Time 1.0 by Sam Bobo · prepared December 13, 2026 · source: AppStoreKit/SUBMISSION_KIT.md</footer>
+</div>
+
+<script>
+{
+const site = 'https://srbobo.github.io/GlobeTimeApp/';
+const todos = [
+  ['Support email: globetimeappsupport@sambobo.com', 'Done. It appears on the privacy policy and support pages.', true],
+  ['Website live on GitHub Pages', 'Done. srbobo.github.io/GlobeTimeApp/privacy.html and support.html are published from the gh-pages branch.', true],
+  ['Register the App ID com.globetime.app', 'developer.apple.com › Identifiers › +. Tick Increased Memory Limit and Extended Virtual Addressing. If the ID is taken, use com.sambobo.globetime and update the Xcode project.'],
+  ['Archive with the voice models inside', 'Run make voice-models first. Without them the app quietly ships with Apple’s voice only. Then Xcode › Product › Archive › Distribute › App Store Connect.'],
+  ['Try it on TestFlight', 'Use a real iPhone and a real iPad, and record a family voice. The AI voice can’t run in the Simulator.']
+];
+const S = [
+ {id:'new-app', h:'New app', sub:'Apps › + › New App', f:[
+  ['Platform','iOS'],['Name','Globe Time',30,'If the name is taken, use “Globe Time: Spin & Learn” (24 characters). The home-screen name stays Globe Time.'],
+  ['Primary language','English (U.S.)'],['Bundle ID','com.globetime.app'],['SKU','globetime-ios-001'],['User access','Full Access']]},
+ {id:'app-info', h:'App information', sub:'General › App Information', f:[
+  ['Subtitle','Spin the globe, hear a fact',30],['Primary category','Education'],['Secondary category (optional)','Reference'],
+  ['Content rights','Yes, it contains third-party content, and I have the necessary rights.',0,'Natural Earth maps are public domain, the voice model is MIT-licensed, and flags are Apple’s system emoji.'],
+  ['Digital Services Act (EU)','I am not a trader.',0,'Free app from an individual, so no address is shown in the EU.']]},
+ {id:'pricing', h:'Pricing and availability', sub:'Pricing and Availability', f:[
+  ['Price','Free (USD 0)'],['Countries and regions','All'],
+  ['iPad apps on Mac and Apple Vision Pro','Turn both off',0,'They’re on by default. Globe Time hasn’t been tested there, and the voice model needs a lot of memory.']]},
+ {id:'privacy', h:'App privacy', sub:'App Privacy › Get Started', f:[
+  ['Privacy Policy URL', site + 'privacy.html'],
+  ['Data collection','No, we do not collect data from this app',0,'Choose this, click Save, then Publish. Apple only counts data that leaves the device, and nothing does.']]},
+ {id:'age', h:'Age rating', sub:'App Information › Age Rating › Edit. Every answer is None or No, except Contests.', table:[
+  ['In-app controls and capabilities','Leave every box unticked'],
+  ['Profanity, horror, alcohol/tobacco/drugs, dating','None'],
+  ['Medical information, health or wellness','None'],
+  ['Mature or suggestive themes','None (judgment call, see note)'],
+  ['Sexual content or nudity (both)','None'],
+  ['Cartoon, realistic, or graphic violence','None'],
+  ['Guns or other weapons','None (judgment call, see note)'],
+  ['Gambling / Loot boxes','No / No'],
+  ['Simulated gambling','None'],
+  ['Contests','Infrequent (the quiz; still 4+)'],
+  ['Age categories','Made for Kids, ages 6–8 (permanent once approved)']],
+  warn:'About 20 of the 13,025 facts mention history, such as Anne Frank hiding during a war, a war memorial, or a statue with a sword. None of them show violence, so None is the honest answer. If App Review disagrees, change those two answers to Infrequent, which rates 9+. The 12 alcohol mentions were reworded for this release.'},
+ {id:'listing', h:'Product page (version 1.0)', sub:'iOS App › 1.0 Prepare for Submission', f:[
+  ['Promotional text','A bedtime tradition for curious kids: spin the globe, stop it with a finger, and hear a fact about wherever you land. No ads, no accounts, and nothing leaves your device.',170],
+  ['Description',`Spin the globe. Stop it with a finger. Hear something new about the world.
+
+Globe Time turns a family bedtime tradition into an app: a grandparent, a globe on the floor, and one new thing about the world every night. Kids flick the globe as fast as they like and touch it to stop. A pin drops right where their finger landed, and a friendly voice reads a fact about that place, with each word lighting up as it is spoken.
+
+13,025 FACTS ABOUT 521 PLACES
+Every continent, ocean, and country, all 50 US states plus Washington, D.C., and 280 cities. Facts cover food, animals, landmarks, languages, music, sports, holidays, science, history, and more, written for elementary-school kids.
+
+MEET EACH COUNTRY
+Land on a country to see its flag, its capital, and how to say hello in its language, with an easy sound-it-out spelling.
+
+FOUR READING LEVELS
+Every fact comes in four versions, from Starter for brand-new readers to Storyteller for confident ones. Newer readers get shorter sentences and bigger letters. Tap Easier or Harder to change the level on the spot.
+
+AN EXPLORER FOR EVERY CHILD
+Each child gets an explorer with their own name, avatar, and reading level. Every fact earns a star each time it is heard, and three stars means it is mastered.
+
+QUIZ AND DAILY STREAKS
+Mastered facts unlock a gentle quiz where kids guess the place. A daily streak and the Explorer Log celebrate exploring a little every day.
+
+FAMILY VOICES
+A grown-up can record a short story so Globe Time reads facts in Grandpa's or Mom's voice. The voice is made on the device and never leaves it.
+
+PRIVATE AND OFFLINE BY DESIGN
+• No ads, no in-app purchases, no accounts
+• No data collected and no tracking
+• Works without the internet: every fact, map, and voice is inside the app
+• Grown-up settings sit behind a parental gate
+
+A natural AI voice runs right on newer iPhones and iPads. Older devices use Apple's built-in voice. Because the voice is built in, the download is large, so Wi-Fi is recommended.`,4000],
+  ['Keywords','geography,world,map,countries,kids,bedtime,learn,atlas,states,capitals,flags,quiz,reading,earth',100,'Apple counts this limit in bytes. Words already in the name and subtitle are left out.'],
+  ['Support URL', site + 'support.html'],['Marketing URL (optional)', site],
+  ['Version','1.0'],['Copyright','2026 Sam Bobo',0,'Apple adds the © itself.'],
+  ['Version release','Manually release this version',0,'This lets you check the live listing after approval before pressing Release.']]},
+ {id:'review', h:'App Review information', sub:'Bottom of the 1.0 page', f:[
+  ['Sign-in required','Off'],['Contact name','Sam Bobo'],['Phone','Your number in +1 format',0,'Only Apple sees this.'],['Email','Your Apple ID email is fine',0,'Only Apple sees this.'],
+  ['Notes',`Thank you for reviewing Globe Time, a bedtime geography app for children ages 6-8.
+
+ACCOUNTS AND DATA
+- No sign-in or account. The app is fully offline: it makes no network requests and contains no ads, analytics, or tracking SDKs. It collects no data.
+
+HOW TO PLAY
+- On first launch, create an explorer (type any name, pick an avatar, tap "Let's explore!").
+- Tap "Spin it for me" (or flick the globe), then touch the spinning globe to stop it.
+- Tap a place chip (continent, country, state, city) to hear a fact.
+- The Quiz button unlocks once a fact has been heard three times (three stars).
+
+PARENTAL GATE
+- The gear button (next to the Quiz button) opens Settings behind a parental gate: a multiplication question written in words, answered on a number pad. Example: "What is seven times eight?" -> type 56. A wrong answer brings a new question.
+- Settings contains the only links out of the app (our privacy policy and support pages), plus the microphone feature described below.
+
+ON-DEVICE VOICE
+- Facts are read aloud by an on-device text-to-speech model (Chatterbox Nano by Resemble AI, MIT license) running with Core ML.
+- The model files are bundled in the app, which is why the download is large. Nothing is downloaded after install, and no executable code is downloaded.
+- The first fact after install takes about a minute while the voice prepares.
+- On devices with less memory, in Low Power Mode, or when the device is hot, the app uses Apple's AVSpeechSynthesizer instead.
+- The increased-memory-limit and extended-virtual-addressing entitlements let the voice model load.
+
+FAMILY VOICES (MICROPHONE)
+- In Settings > Family voices, a grown-up can record about 30 seconds of a short story so facts are read in their voice.
+- Recording stays disabled until the person turns on "This is my voice, or the person reading has said yes".
+- The microphone is used only while recording. The raw recording is deleted once the voice profile is made on the device.
+- Voice profiles never leave the device and can be deleted in Settings.
+- All speech the app generates carries an inaudible Perth watermark that marks it as AI-generated.
+
+CONTENT
+- 13,025 educational facts about 521 places, each written at four reading levels, reviewed for young children.`,4000]]}
+];
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const bytes = s => new TextEncoder().encode(s).length;
+const values = [];
+const field = ([label, value, limit, note]) => {
+  const i = values.push(value) - 1;
+  const n = label === 'Keywords' || label === 'Notes' ? bytes(value) : [...value].length;
+  return `<div class="f"><div class="fh"><strong>${esc(label)}</strong>${limit ? `<span class="count">${n} / ${limit}</span>` : ''}<button class="copy" data-i="${i}" type="button">Copy</button></div>
+  <div class="v">${esc(value)}</div>${note ? `<p class="note">${esc(note)}</p>` : ''}</div>`;
+};
+document.getElementById('sections').innerHTML = S.map(s => `<section id="${s.id}"><h2>${esc(s.h)}</h2><p class="sub">${esc(s.sub)}</p>
+  ${s.f ? s.f.map(field).join('') : ''}
+  ${s.table ? `<table class="stack"><thead><tr><th>Question</th><th>Answer</th></tr></thead><tbody>${s.table.map(r => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}</tbody></table>` : ''}
+  ${s.warn ? `<p class="warn">${esc(s.warn)}</p>` : ''}</section>`).join('');
+
+let ticks = {};
+try { ticks = JSON.parse(localStorage.getItem('gt-kit-ticks') || '{}'); } catch (e) {}
+document.getElementById('todo').innerHTML = todos.map(([t, d, done], i) =>
+  `<li><label><input type="checkbox" id="todo-${i}" ${ticks[i] ?? done ? 'checked' : ''}><div><b>${esc(t)}</b><span>${esc(d)}</span></div></label></li>`).join('');
+document.getElementById('todo').addEventListener('change', e => {
+  ticks[e.target.id.slice(5)] = e.target.checked;
+  try { localStorage.setItem('gt-kit-ticks', JSON.stringify(ticks)); } catch (err) {}
+});
+
+document.addEventListener('click', async e => {
+  const b = e.target.closest('.copy'); if (!b) return;
+  try { await navigator.clipboard.writeText(values[+b.dataset.i]); b.textContent = 'Copied'; b.classList.add('done'); }
+  catch (err) { const v = b.closest('.f').querySelector('.v'); const r = document.createRange(); r.selectNodeContents(v); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); b.textContent = 'Selected: press ⌘C'; }
+  setTimeout(() => { b.textContent = 'Copy'; b.classList.remove('done'); }, 1800);
+});
+
+const names = [['01-fact','A fact, read aloud'],['02-overview','Meet the country'],['03-starter','Big letters for new readers'],['04-quiz','The quiz'],['05-explorers','Who’s exploring?'],['06-log','Explorer Log and streak']];
+const fig = (dev, cls) => names.map(([n, c]) => `<figure class="${cls}"><img src="shots/${dev}-${n}.jpg" alt="${esc(c)}" loading="lazy"><figcaption>${esc(c)}</figcaption></figure>`).join('');
+document.getElementById('shots-phone').innerHTML = fig('iphone-6.9', '');
+document.getElementById('shots-pad').innerHTML = fig('ipad-13', 'pad');
+document.getElementById('hero').innerHTML = `<img src="shots/iphone-6.9-02-overview.jpg" alt="Globe Time showing a country card for Kenya"><img src="shots/iphone-6.9-01-fact.jpg" alt="Globe Time reading a fact about Japan">`;
+}
+</script>
+</body>
+</html>

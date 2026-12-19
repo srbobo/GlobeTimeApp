@@ -39,6 +39,27 @@ class GlobeTimeUITestCase: XCTestCase {
         return target
     }
 
+    /// Taps the gear and answers the grown-ups-only question, the way a parent would.
+    func openSettings() {
+        app.buttons["settings.button"].tap()
+        let question = element("parentalGate.question")
+        XCTAssertTrue(question.waitForExistence(timeout: 5), "Settings is behind the grown-ups gate")
+        answerParentalGate(question.label)
+    }
+
+    /// Reads "What is seven times eight?" and taps the answer's digits on the gate's keypad.
+    func answerParentalGate(_ question: String, offBy offset: Int = 0) {
+        let words = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
+        let factors = question.lowercased()
+            .split(whereSeparator: { !$0.isLetter })
+            .compactMap { words.firstIndex(of: String($0)) }
+        XCTAssertEqual(factors.count, 2, "the question names two numbers: \(question)")
+        let answer = (factors.first ?? 0) * (factors.last ?? 0) + offset
+        for digit in String(answer) {
+            app.buttons["parentalGate.key.\(digit)"].tap()
+        }
+    }
+
     /// Lands on the globe's center (central United States by default) and picks a level.
     func landAndChoose(_ level: String) {
         globe.tap()

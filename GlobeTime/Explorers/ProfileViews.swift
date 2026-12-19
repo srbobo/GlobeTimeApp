@@ -301,3 +301,27 @@ struct ReadingLevelPicker: View {
         )
     }
 }
+
+/// Settings page for one explorer's reading level; each tap saves right away.
+struct ExplorerReadingLevelView: View {
+    let profiles: ProfileStore
+    let profile: ExplorerProfile
+
+    private var selection: Binding<ReadingLevel> {
+        Binding(
+            get: { profiles.profiles.first { $0.id == profile.id }?.readingLevel ?? profile.readingLevel },
+            set: { profiles.setReadingLevel($0, for: profile.id) }
+        )
+    }
+
+    var body: some View {
+        ScrollView {
+            ReadingLevelPicker(selection: selection)
+                .padding(24)
+                .frame(maxWidth: .infinity)
+        }
+        .background(SkyBackground())
+        .navigationTitle("\(profile.name)'s reading level")
+        .navigationBarTitleDisplayMode(.inline)
+    }
+}

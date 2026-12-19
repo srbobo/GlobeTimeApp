@@ -93,20 +93,70 @@ final class GlobeTimeUITests: GlobeTimeUITestCase {
         XCTAssertTrue(element("landing.overview").exists, "the hop to land shows that country's overview")
     }
 
-    func testSettingsSheetOpensAndCloses() {
+    func testGrownUpsGateKeepsSettingsLockedUntilAnswered() {
         launchAsExplorer()
         app.buttons["settings.button"].tap()
+        let question = element("parentalGate.question")
+        XCTAssertTrue(question.waitForExistence(timeout: 5))
+        XCTAssertFalse(app.navigationBars["Settings"].exists, "Settings stays hidden behind the gate")
+
+        let firstQuestion = question.label
+        answerParentalGate(firstQuestion, offBy: 1)
+        XCTAssertTrue(element("parentalGate.hint").label.contains("Not quite"))
+        XCTAssertNotEqual(question.label, firstQuestion, "a wrong answer brings a new question")
+        XCTAssertFalse(app.navigationBars["Settings"].exists)
+
+        app.buttons["parentalGate.cancel"].tap()
+        XCTAssertTrue(panel("ready").waitForExistence(timeout: 3), "Cancel goes back to the globe")
+
+        openSettings()
+        XCTAssertTrue(app.navigationBars["Settings"].waitForExistence(timeout: 5), "the right answer opens Settings")
+    }
+
+    func testSettingsSheetOpensAndCloses() {
+        launchAsExplorer()
+        openSettings()
         XCTAssertTrue(app.navigationBars["Settings"].waitForExistence(timeout: 5))
         XCTAssertTrue(element("settings.autoRead").waitForExistence(timeout: 5))
         app.buttons["settings.tryVoice"].tap()
         XCTAssertTrue(scrollTo(element("settings.explorer.Ava")).exists, "explorers are listed for grown-ups")
+        XCTAssertTrue(scrollTo(element("settings.privacyPolicy")).exists, "the privacy policy is linked behind the gate")
+        XCTAssertTrue(element("settings.support").exists)
         app.buttons["settings.done"].tap()
         XCTAssertTrue(panel("ready").waitForExistence(timeout: 3))
     }
 
+    func testSettingsChangeEachExplorersReadingLevel() {
+        app.launchArguments += ["-explorer", "Ava:girl", "-explorer", "Leo:boy:growing"]
+        app.launch()
+        XCTAssertTrue(app.buttons["picker.explorer.Ava"].waitForExistence(timeout: 20))
+        app.buttons["picker.explorer.Ava"].tap()
+        XCTAssertTrue(panel("ready").waitForExistence(timeout: 20))
+        openSettings()
+        XCTAssertTrue(app.navigationBars["Settings"].waitForExistence(timeout: 5))
+        let avaRow = element("settings.readingLevel.Ava")
+        XCTAssertTrue(avaRow.waitForExistence(timeout: 5), "reading level is at the top of Settings")
+        XCTAssertTrue(avaRow.label.contains("Storyteller"))
+        XCTAssertTrue(element("settings.readingLevel.Leo").label.contains("Growing Reader"))
+
+        avaRow.tap()
+        let starter = app.buttons["editor.level.starter"]
+        XCTAssertTrue(starter.waitForExistence(timeout: 5))
+        starter.tap()
+        XCTAssertTrue(starter.isSelected)
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        XCTAssertTrue(avaRow.waitForExistence(timeout: 5))
+        XCTAssertTrue(avaRow.label.contains("Starter"), "the new level is saved for Ava")
+        XCTAssertTrue(element("settings.readingLevel.Leo").label.contains("Growing Reader"), "Leo keeps his own level")
+
+        app.buttons["settings.done"].tap()
+        landAndChoose("country")
+        XCTAssertTrue(element("fact.readingLevel").label.contains("Starter"), "Ava's facts now read at Starter")
+    }
+
     func testVoicePickerAndFamilyVoiceRecorder() {
         launchAsExplorer()
-        app.buttons["settings.button"].tap()
+        openSettings()
         XCTAssertTrue(element("settings.voice").waitForExistence(timeout: 5))
         element("settings.voice").tap()
         for tone in ["Storyteller", "Bedtime", "Adventure"] {
@@ -129,7 +179,7 @@ final class GlobeTimeUITests: GlobeTimeUITestCase {
 
     func testVoiceEngineCanBeChosenOnCapableDevices() {
         launchAsExplorer(extraArguments: ["-voiceMemoryGB", "8"])
-        app.buttons["settings.button"].tap()
+        openSettings()
         XCTAssertTrue(element("settings.voiceEngine").waitForExistence(timeout: 5))
         XCTAssertFalse(element("settings.voiceLimitation").exists, "nothing to explain on a capable device")
         element("settings.voiceEngine").tap()
@@ -144,7 +194,7 @@ final class GlobeTimeUITests: GlobeTimeUITestCase {
 
     func testSmallMemoryDeviceReadsWithAppleVoice() {
         launchAsExplorer(extraArguments: ["-voiceMemoryGB", "4"])
-        app.buttons["settings.button"].tap()
+        openSettings()
         let limitation = element("settings.voiceLimitation")
         XCTAssertTrue(limitation.waitForExistence(timeout: 5))
         XCTAssertTrue(limitation.label.contains("4 GB"), limitation.label)
@@ -159,7 +209,7 @@ final class GlobeTimeUITests: GlobeTimeUITestCase {
 
     func testLowPowerModeReadsWithAppleVoiceUntilItEnds() {
         launchAsExplorer(extraArguments: ["-deviceConditions", "lowPower"])
-        app.buttons["settings.button"].tap()
+        openSettings()
         let limitation = element("settings.voiceLimitation")
         XCTAssertTrue(limitation.waitForExistence(timeout: 5))
         XCTAssertTrue(limitation.label.contains("Low Power Mode"), limitation.label)
