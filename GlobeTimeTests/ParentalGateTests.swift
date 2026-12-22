@@ -45,7 +45,7 @@ final class ParentalGateTests: XCTestCase {
     func testSettingsLinksPointAtTheHostedPages() {
         for (url, page) in [(AppLinks.privacyPolicy, "privacy.html"), (AppLinks.support, "support.html")] {
             XCTAssertEqual(url.scheme, "https")
-            XCTAssertEqual(url.host, "srbobo.github.io")
+            XCTAssertEqual(url.host, "www.sambobo.com")
             XCTAssertEqual(url.lastPathComponent, page)
         }
     }
