@@ -59,7 +59,7 @@ struct FactCard: View {
                 } label: {
                     Label("Spin again", systemImage: "arrow.triangle.2.circlepath")
                 }
-                .buttonStyle(BubbleButtonStyle(fill: Palette.coral.color, compact: true))
+                .buttonStyle(BubbleButtonStyle(fill: Palette.coralDeep.color, compact: true))
                 .accessibilityIdentifier("fact.spinAgain")
             }
         }
@@ -80,7 +80,7 @@ struct FactCard: View {
                 .accessibilityIdentifier("fact.stars")
             Text(masteryMessage(views: views))
                 .appFont(.caption, 14)
-                .foregroundStyle(views >= ExplorerProgress.masteryViews ? Palette.coral.color : Palette.inkSoft.color)
+                .foregroundStyle(views >= ExplorerProgress.masteryViews ? Palette.coralDeep.color : Palette.inkSoft.color)
                 .fixedSize(horizontal: false, vertical: true)
                 .accessibilityIdentifier("fact.mastery")
         }
@@ -134,7 +134,7 @@ struct CaptionText: View {
         CaptionHighlighter.segments(text: text, highlighting: highlighted).reduce(Text("")) { partial, segment in
             let piece = Text(segment.text)
             if segment.isHighlighted {
-                return partial + piece.foregroundColor(Palette.coral.color).bold()
+                return partial + piece.foregroundColor(Palette.coralDeep.color).bold()
             }
             return partial + piece.foregroundColor(Palette.ink.color)
         }
@@ -187,7 +187,7 @@ struct ReadingLevelControl: View {
             ForEach(ReadingLevel.allCases) { step in
                 Image(systemName: step <= level ? "book.fill" : "book")
                     .scaledFont(size: 15, weight: .bold)
-                    .foregroundStyle(step <= level ? Palette.coral.color : Palette.inkSoft.color.opacity(0.45))
+                    .foregroundStyle(step <= level ? Palette.coralDeep.color : Palette.inkSoft.color)
             }
         }
         .accessibilityElement(children: .ignore)

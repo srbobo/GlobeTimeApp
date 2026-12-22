@@ -93,7 +93,7 @@ struct VoiceSection: View {
         case .failed(let message):
             Label(message, systemImage: "exclamationmark.triangle.fill")
                 .font(.footnote)
-                .foregroundStyle(Palette.coral.color)
+                .foregroundStyle(Palette.coralDeep.color)
                 .accessibilityIdentifier("settings.voiceError")
         case .ready:
             EmptyView()

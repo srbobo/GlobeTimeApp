@@ -227,7 +227,7 @@ struct QuizLockedView: View {
             if almost > 0 {
                 Text(almost == 1 ? "1 fact has 2 stars. Hear it once more!" : "\(almost) facts have 2 stars. Hear them once more!")
                     .appFont(.title, 16)
-                    .foregroundStyle(Palette.coral.color)
+                    .foregroundStyle(Palette.coralDeep.color)
                     .multilineTextAlignment(.center)
             }
             Button(action: backToGlobe) {

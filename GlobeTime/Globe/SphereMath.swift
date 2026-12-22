@@ -46,6 +46,27 @@ enum SphereMath {
         -longitude * .pi / 180
     }
 
+    /// The point `angularDistance` radians from `start` along `bearing` (radians clockwise from north),
+    /// on a great circle. Longitude comes back in -180...180.
+    static func destination(from start: GeoCoordinate, angularDistance: Double, bearing: Double) -> GeoCoordinate {
+        let lat1 = start.latitude * .pi / 180
+        let lon1 = start.longitude * .pi / 180
+        let lat2 = asin(sin(lat1) * cos(angularDistance) + cos(lat1) * sin(angularDistance) * cos(bearing))
+        let lon2 = lon1 + atan2(sin(bearing) * sin(angularDistance) * cos(lat1),
+                                cos(angularDistance) - sin(lat1) * sin(lat2))
+        var longitude = (lon2 * 180 / .pi).truncatingRemainder(dividingBy: 360)
+        if longitude > 180 { longitude -= 360 }
+        if longitude < -180 { longitude += 360 }
+        return GeoCoordinate(latitude: lat2 * 180 / .pi, longitude: longitude)
+    }
+
+    /// Great-circle angle in radians between two coordinates.
+    static func angularDistance(_ a: GeoCoordinate, _ b: GeoCoordinate) -> Double {
+        let dotProduct = dot(unitVector(latitude: a.latitude, longitude: a.longitude),
+                             unitVector(latitude: b.latitude, longitude: b.longitude))
+        return acos(max(-1, min(1, dotProduct)))
+    }
+
     /// Tilt angle (radians about +X) that brings `latitude` to the screen center.
     static func tiltAngle(facingLatitude latitude: Double, maxTilt: Double) -> Double {
         max(-maxTilt, min(maxTilt, latitude * .pi / 180))

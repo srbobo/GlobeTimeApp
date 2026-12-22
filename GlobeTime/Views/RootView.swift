@@ -30,7 +30,7 @@ struct RootView: View {
             VStack(spacing: 16) {
                 Image(systemName: "exclamationmark.triangle.fill")
                     .scaledFont(size: 44)
-                    .foregroundStyle(Palette.coral.color)
+                    .foregroundStyle(Palette.coralDeep.color)
                 Text(message)
                     .appFont(.body, 17)
                     .foregroundStyle(Palette.ink.color)
@@ -70,7 +70,7 @@ struct LoadingView: View {
                 .appFont(.body, 17)
                 .foregroundStyle(Palette.inkSoft.color)
             ProgressView()
-                .tint(Palette.coral.color)
+                .tint(Palette.coralDeep.color)
         }
         .accessibilityElement(children: .contain)
         .accessibilityIdentifier("root.loading")

@@ -4,11 +4,21 @@ import SceneKit
 
 /// Drives the globe: finger drags rotate and tilt it, flicks set it spinning,
 /// a touch while spinning stops it and lands the pin, a tap when still also lands.
+/// In accessible mode it ignores fingers: a button spin slows to a stop by itself after
+/// `autoSpinDuration` and lands on a random spot the child can see.
 @MainActor
 @Observable
 final class GlobeController {
     let scene: GlobeScene
     var physics = GlobePhysics()
+    /// Accessible mode turns this off: touches on the globe do nothing, and only the Spin button turns it.
+    var acceptsTouches = true {
+        didSet {
+            guard !acceptsTouches else { return }
+            drag = nil
+            isDragging = false
+        }
+    }
     /// Reduce Motion: calmer spins, and the pin and focus turn appear without animating.
     var reducesMotion = false {
         didSet { physics = reducesMotion ? .calm : GlobePhysics() }
@@ -48,6 +58,20 @@ final class GlobeController {
     private var drag: DragTracker?
     static let tapMaximumDistance = 14.0
     static let tapMaximumDuration = 0.4
+
+    /// A button spin in accessible mode: it slows evenly from `startVelocity` to a stop.
+    private struct AutoSpin {
+        let startVelocity: Double
+        var elapsed: TimeInterval = 0
+    }
+
+    private var autoSpin: AutoSpin?
+    /// Seconds a button spin turns before it stops by itself.
+    static let autoSpinDuration: TimeInterval = 4
+    /// Button spins land within this many degrees of the screen's center, well inside the visible half.
+    static let autoLandingMaxDegrees = 50.0
+    /// True while a button spin is turning toward its automatic stop.
+    var isAutoSpinning: Bool { autoSpin != nil }
 
     init(scene: GlobeScene, initialCenter: GeoCoordinate, generator: any RandomNumberGenerator = SystemRandomNumberGenerator()) {
         self.scene = scene
@@ -95,7 +119,29 @@ final class GlobeController {
         setAngularVelocity(speed * direction)
     }
 
+    /// Accessible mode's Spin button: turns the globe at a random speed and direction, then lands by itself.
+    func spinAndStopByItself() {
+        let fastest = reducesMotion ? GlobePhysics.calm.maxAngularVelocity * 0.7 : 8
+        let speed = Double.random(in: (fastest * 0.6)...fastest, using: &generator)
+        let direction: Double = Bool.random(using: &generator) ? 1 : -1
+        drag = nil
+        isDragging = false
+        autoSpin = AutoSpin(startVelocity: speed * direction)
+        spin = GlobeSpinState(angle: spin.angle, angularVelocity: speed * direction)
+        isSpinning = true
+        onInteractionStarted?()
+    }
+
+    /// A random coordinate within `autoLandingMaxDegrees` of the screen's center, spread evenly over that cap.
+    func randomVisibleCoordinate() -> GeoCoordinate {
+        let maxAngle = GlobeController.autoLandingMaxDegrees * .pi / 180
+        let cosine = Double.random(in: cos(maxAngle)...1, using: &generator)
+        let bearing = Double.random(in: 0..<(2 * .pi), using: &generator)
+        return SphereMath.destination(from: centerCoordinate, angularDistance: acos(cosine), bearing: bearing)
+    }
+
     func setAngularVelocity(_ velocity: Double) {
+        autoSpin = nil
         drag = nil
         isDragging = false
         spin = GlobeSpinState(angle: spin.angle, angularVelocity: velocity)
@@ -115,11 +161,35 @@ final class GlobeController {
 
     @objc private func tick(_ link: CADisplayLink) {
         defer { lastTick = link.timestamp }
-        guard let last = lastTick, isSpinning else { return }
-        let dt = min(0.05, max(0, link.timestamp - last))
+        guard let last = lastTick else { return }
+        advance(by: min(0.05, max(0, link.timestamp - last)))
+    }
+
+    /// Moves the spinning globe on by `dt` seconds (the display link calls this every frame).
+    func advance(by dt: TimeInterval) {
+        guard isSpinning else { return }
+        if var auto = autoSpin {
+            auto.elapsed += dt
+            guard auto.elapsed < GlobeController.autoSpinDuration else {
+                finishAutoSpin()
+                return
+            }
+            autoSpin = auto
+            let velocity = auto.startVelocity * (1 - auto.elapsed / GlobeController.autoSpinDuration)
+            spin = GlobeSpinState(angle: GlobePhysics.wrap(spin.angle + velocity * dt), angularVelocity: velocity)
+            scene.spinAngle = spin.angle
+            return
+        }
         spin = physics.step(spin, dt: dt)
         scene.spinAngle = spin.angle
         updateSpinningFlag()
+    }
+
+    private func finishAutoSpin() {
+        autoSpin = nil
+        spin = physics.stop(spin)
+        isSpinning = false
+        onLanding?(randomVisibleCoordinate())
     }
 
     // MARK: - Touches
@@ -137,7 +207,9 @@ final class GlobeController {
     }
 
     func touchBegan(at point: CGPoint, time: TimeInterval) {
+        guard acceptsTouches else { return }
         if isSpinning {
+            autoSpin = nil
             // A fingertip stops a real globe dead; wherever it touched is the landing.
             spin = physics.stop(spin)
             isSpinning = false
@@ -153,7 +225,7 @@ final class GlobeController {
     }
 
     func touchMoved(to point: CGPoint, time: TimeInterval) {
-        guard var tracker = drag else { return }
+        guard acceptsTouches, var tracker = drag else { return }
         let dx = Double(point.x - tracker.lastPoint.x)
         let dy = Double(point.y - tracker.lastPoint.y)
         let dt = max(1.0 / 240.0, time - tracker.lastTime)

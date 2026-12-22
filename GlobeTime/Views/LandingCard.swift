@@ -47,7 +47,7 @@ struct LandingCard: View {
             if let problem = session.contentProblem {
                 Text(problem)
                     .appFont(.body, 14)
-                    .foregroundStyle(Palette.coral.color)
+                    .foregroundStyle(Palette.coralDeep.color)
                     .accessibilityIdentifier("landing.problem")
             }
 
@@ -107,7 +107,7 @@ struct LevelChip: View {
                 VStack(alignment: .leading, spacing: 1) {
                     Text(entry.level.title)
                         .appFont(.caption, 12)
-                        .foregroundStyle(Palette.ink.color.opacity(0.65))
+                        .foregroundStyle(Palette.ink.color)
                     Text(entry.name)
                         .appFont(.title, 17)
                         .foregroundStyle(Palette.ink.color)

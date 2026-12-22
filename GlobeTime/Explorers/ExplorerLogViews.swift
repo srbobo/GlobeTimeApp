@@ -11,7 +11,15 @@ struct StarRow: View {
             ForEach(0..<total, id: \.self) { index in
                 Image(systemName: index < filled ? "star.fill" : "star")
                     .scaledFont(size: size, weight: .bold)
-                    .foregroundStyle(index < filled ? Palette.sunshine.color : Palette.inkSoft.color.opacity(0.35))
+                    .foregroundStyle(index < filled ? Palette.sunshine.color : Palette.inkSoft.color)
+                    // A yellow star alone barely shows on a cream card, so filled stars get a gold outline.
+                    .overlay {
+                        if index < filled {
+                            Image(systemName: "star")
+                                .scaledFont(size: size, weight: .bold)
+                                .foregroundStyle(Palette.starGold.color)
+                        }
+                    }
                     .shadow(color: index < filled ? Palette.peach.color.opacity(0.8) : .clear, radius: 2, y: 1)
             }
         }
@@ -38,7 +46,7 @@ struct ExplorerChip: View {
                         .lineLimit(1)
                     HStack(spacing: 3) {
                         Image(systemName: "flame.fill")
-                            .foregroundStyle(streak.current > 0 ? Palette.coral.color : Palette.inkSoft.color.opacity(0.4))
+                            .foregroundStyle(streak.current > 0 ? Palette.coralDeep.color : Palette.inkSoft.color)
                         Text("\(streak.current)")
                             .foregroundStyle(Palette.inkSoft.color)
                     }
@@ -65,7 +73,7 @@ struct StreakBanner: View {
         HStack(spacing: 10) {
             Image(systemName: "flame.fill")
                 .scaledFont(size: 22, weight: .bold)
-                .foregroundStyle(Palette.coral.color)
+                .foregroundStyle(Palette.coralDeep.color)
             Text(message)
                 .appFont(.title, 16)
                 .foregroundStyle(Palette.ink.color)
@@ -147,7 +155,7 @@ struct ExplorerLogSheet: View {
             HStack(spacing: 8) {
                 Image(systemName: "flame.fill")
                     .scaledFont(size: 34, weight: .bold)
-                    .foregroundStyle(Palette.coral.color)
+                    .foregroundStyle(Palette.coralDeep.color)
                 Text(streak.current == 1 ? "1 day in a row" : "\(streak.current) days in a row")
                     .appFont(.display, 26)
                     .foregroundStyle(Palette.ink.color)
@@ -157,7 +165,7 @@ struct ExplorerLogSheet: View {
                 ForEach(session.recentDays(count: 7)) { day in
                     VStack(spacing: 4) {
                         Circle()
-                            .fill(day.isActive ? Palette.coral.color : Palette.inkSoft.color.opacity(0.15))
+                            .fill(day.isActive ? Palette.coralDeep.color : Palette.inkSoft.color.opacity(0.15))
                             .overlay(Image(systemName: "checkmark").scaledFont(size: 13, weight: .heavy)
                                 .foregroundStyle(.white).opacity(day.isActive ? 1 : 0))
                             .overlay(Circle().stroke(day.isToday ? Palette.ink.color : .clear, lineWidth: 2))
@@ -189,7 +197,7 @@ struct StatTile: View {
         VStack(spacing: 4) {
             Image(systemName: symbol)
                 .scaledFont(size: 22, weight: .bold)
-                .foregroundStyle(Palette.coral.color)
+                .foregroundStyle(Palette.coralDeep.color)
             Text("\(value)")
                 .appFont(.display, 28)
                 .foregroundStyle(Palette.ink.color)

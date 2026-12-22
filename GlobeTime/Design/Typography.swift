@@ -89,7 +89,7 @@ extension View {
 
 /// A soft pill button that squishes when pressed.
 struct BubbleButtonStyle: ButtonStyle {
-    var fill: Color = Palette.coral.color
+    var fill: Color = Palette.coralDeep.color
     var foreground: Color = .white
     var compact = false
     @Environment(\.reducesMotion) private var reducesMotion

@@ -312,6 +312,14 @@ pressing Release.
   size, and the screens rearrange at the largest sizes. With Reduce Motion on, spins are calmer, the
   pin appears without bouncing, and slides become fades. `AccessibilityUITests` checks both. Leave the
   other features unticked until each is checked (VoiceOver needs a pass on a real device first).
+  The next build after 3 also fixes contrast, so **Sufficient Contrast** can be ticked once that build
+  ships. Words, icons and white-on-coral buttons now use a deeper coral (`Palette.coralDeep`), filled
+  stars get a gold outline, and `PaletteContrastTests` plus the `low_contrast_coral` lint rule guard it.
+  The same build adds **accessible mode** (Settings › Accessibility). In that mode the globe ignores
+  touches, and a Spin button turns it and lands by itself after 4 seconds on a random visible spot. That
+  makes every step a button press, which VoiceOver, Voice Control and Switch Control can reach. Still,
+  test those on a device before ticking them. The App Store screenshots show the old, lighter coral
+  buttons, so run `make screenshots` again before that submission.
 - **App Preview video:** optional. 15–30 seconds, recorded on a device. Spin → stop → fact read
   aloud would work well.
 

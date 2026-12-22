@@ -58,6 +58,9 @@ struct GameView: View {
         .onChange(of: reducesMotion, initial: true) { _, reduced in
             globe.reducesMotion = reduced
         }
+        .onChange(of: model.settings.accessibleMode, initial: true) { _, accessible in
+            globe.acceptsTouches = !accessible
+        }
     }
 
     private var globeColumn: some View {
@@ -65,7 +68,8 @@ struct GameView: View {
             header
             ZStack(alignment: .top) {
                 GlobeGlow()
-                GlobeView(controller: globe, conditions: model.conditions.conditions)
+                GlobeView(controller: globe, conditions: model.conditions.conditions,
+                          acceptsTouches: !model.settings.accessibleMode)
                 if let cheer = session.streakCheer {
                     StreakBanner(message: cheer)
                         .padding(.top, 6)
@@ -138,6 +142,20 @@ struct GameView: View {
     private var panel: some View {
         VStack {
             switch session.phase {
+            case .ready where model.settings.accessibleMode:
+                HintCard(title: "Spin the globe, \(session.explorerName)!",
+                         message: "Press Spin! The globe stops by itself on a surprise place.",
+                         symbol: "globe.americas.fill") {
+                    Button {
+                        globe.spinAndStopByItself()
+                    } label: {
+                        Label("Spin!", systemImage: "arrow.triangle.2.circlepath")
+                    }
+                    .buttonStyle(BubbleButtonStyle())
+                    .accessibilityIdentifier("spin.auto")
+                }
+                .accessibilityElement(children: .contain)
+                .accessibilityIdentifier("panel.ready")
             case .ready:
                 HintCard(title: "Spin the globe, \(session.explorerName)!",
                          message: "Flick it with your finger as fast as you like, then touch it to stop.",
@@ -154,8 +172,10 @@ struct GameView: View {
                 .accessibilityIdentifier("panel.ready")
             case .spinning:
                 HintCard(title: "Wheee!",
-                         message: "Touch the globe to stop it and drop your pin.",
-                         symbol: "hand.tap.fill") {
+                         message: model.settings.accessibleMode
+                             ? "Watch where it stops. It will stop by itself."
+                             : "Touch the globe to stop it and drop your pin.",
+                         symbol: model.settings.accessibleMode ? "eyes" : "hand.tap.fill") {
                     EmptyView()
                 }
                 .accessibilityElement(children: .contain)
@@ -186,7 +206,7 @@ struct HintCard<Action: View>: View {
                 if !dynamicTypeSize.isAccessibilitySize {
                     Image(systemName: symbol)
                         .scaledFont(size: 30, weight: .bold)
-                        .foregroundStyle(Palette.coral.color)
+                        .foregroundStyle(Palette.coralDeep.color)
                 }
                 VStack(alignment: .leading, spacing: 4) {
                     Text(title)

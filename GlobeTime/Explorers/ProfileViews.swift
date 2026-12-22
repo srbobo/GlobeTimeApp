@@ -89,7 +89,7 @@ struct ExplorerCard: View {
         )
         .overlay(
             RoundedRectangle(cornerRadius: 28, style: .continuous)
-                .stroke(isHighlighted ? Palette.coral.color : .clear, lineWidth: 3)
+                .stroke(isHighlighted ? Palette.coralDeep.color : .clear, lineWidth: 3)
         )
     }
 }
@@ -99,7 +99,7 @@ struct NewExplorerCard: View {
         VStack(spacing: 10) {
             Image(systemName: "plus")
                 .scaledFont(size: 44, weight: .heavy)
-                .foregroundStyle(Palette.coral.color)
+                .foregroundStyle(Palette.coralDeep.color)
                 .frame(width: 120, height: 120)
                 .background(Circle().fill(Palette.cream.color))
             Text("New explorer")
@@ -142,7 +142,7 @@ struct ProfileEditorView: View {
                     Label(editing == nil ? "Let's explore!" : "Save", systemImage: "checkmark.circle.fill")
                         .frame(maxWidth: 320)
                 }
-                .buttonStyle(BubbleButtonStyle(fill: canSave ? Palette.coral.color : Palette.inkSoft.color.opacity(0.35)))
+                .buttonStyle(BubbleButtonStyle(fill: canSave ? Palette.coralDeep.color : Palette.inkSoft.color.opacity(0.35)))
                 .disabled(!canSave)
                 .accessibilityIdentifier("editor.save")
                 if !isFirstExplorer {
@@ -198,7 +198,7 @@ struct ProfileEditorView: View {
                     )
                     .overlay(
                         RoundedRectangle(cornerRadius: 26, style: .continuous)
-                            .stroke(avatar == kind ? Palette.coral.color : .clear, lineWidth: 4)
+                            .stroke(avatar == kind ? Palette.coralDeep.color : .clear, lineWidth: 4)
                     )
                     .scaleEffect(avatar == kind && !reducesMotion ? 1.04 : 1)
                     .animation(Motion.animation(.spring(response: 0.3, dampingFraction: 0.6), reduced: reducesMotion),
@@ -299,7 +299,7 @@ struct ReadingLevelPicker: View {
         .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Palette.card.color))
         .overlay(
             RoundedRectangle(cornerRadius: 20, style: .continuous)
-                .stroke(selection == level ? Palette.coral.color : .clear, lineWidth: 3)
+                .stroke(selection == level ? Palette.coralDeep.color : .clear, lineWidth: 3)
         )
     }
 }

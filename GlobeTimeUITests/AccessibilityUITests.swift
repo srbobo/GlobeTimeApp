@@ -77,6 +77,41 @@ final class AccessibilityUITests: GlobeTimeUITestCase {
         XCTAssertTrue(app.buttons["log.done"].isHittable)
     }
 
+    func testAccessibleModeSpinsWithAButtonAndStopsByItself() {
+        launchAsExplorer(extraArguments: ["-accessibleMode"])
+        XCTAssertFalse(app.buttons["spin.button"].exists)
+        let spin = app.buttons["spin.auto"]
+        XCTAssertTrue(spin.isHittable)
+
+        globe.tap()
+        globe.swipeLeft(velocity: .fast)
+        XCTAssertFalse(panel("landed").waitForExistence(timeout: 2), "the globe ignores touches")
+        XCTAssertFalse(panel("spinning").exists)
+
+        spin.tap()
+        XCTAssertTrue(panel("spinning").waitForExistence(timeout: 3))
+        snapshot("10-accessible-spinning")
+        XCTAssertTrue(panel("landed").waitForExistence(timeout: 10), "the globe lands by itself")
+        XCTAssertFalse(app.staticTexts["landing.title"].label.isEmpty)
+        snapshot("11-accessible-landed")
+
+        app.buttons["landing.spinAgain"].tap()
+        XCTAssertTrue(app.buttons["spin.auto"].waitForExistence(timeout: 3))
+    }
+
+    func testAccessibleModeIsAGrownUpSetting() {
+        launchAsExplorer()
+        openSettings()
+        let toggle = scrollTo(app.switches["settings.accessibleMode"])
+        XCTAssertTrue(toggle.waitForExistence(timeout: 5))
+        XCTAssertEqual(toggle.value as? String, "0")
+        toggle.coordinate(withNormalizedOffset: CGVector(dx: 0.95, dy: 0.5)).tap()
+        XCTAssertEqual(toggle.value as? String, "1")
+        app.buttons["settings.done"].tap()
+        XCTAssertTrue(app.buttons["spin.auto"].waitForExistence(timeout: 5))
+        XCTAssertFalse(app.buttons["spin.button"].exists)
+    }
+
     func testReducedMotionStillSpinsAndLands() {
         launchAsExplorer(extraArguments: ["-reduceMotion"])
         app.buttons["spin.button"].tap()

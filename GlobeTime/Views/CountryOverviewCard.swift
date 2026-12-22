@@ -47,7 +47,7 @@ struct CountryOverviewCard: View {
             } else {
                 Image(systemName: "flag.fill")
                     .scaledFont(size: 34, weight: .bold)
-                    .foregroundStyle(Palette.coral.color)
+                    .foregroundStyle(Palette.coralDeep.color)
             }
         }
         .padding(dynamicTypeSize.isAccessibilitySize ? 10 : 0)
@@ -73,7 +73,7 @@ private struct OverviewRow: View {
         HStack(alignment: .firstTextBaseline, spacing: 8) {
             Image(systemName: symbol)
                 .scaledFont(size: 15, weight: .bold)
-                .foregroundStyle(Palette.coral.color)
+                .foregroundStyle(Palette.coralDeep.color)
                 .frame(width: 20)
             VStack(alignment: .leading, spacing: 1) {
                 Text(title)

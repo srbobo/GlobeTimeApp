@@ -6,6 +6,8 @@ struct GlobeView: UIViewRepresentable {
     let controller: GlobeController
     /// Draws at 30 fps with lighter anti-aliasing while Low Power Mode is on or the device is hot.
     var conditions: DeviceConditions = .normal
+    /// False in accessible mode, where only the Spin button turns the globe.
+    var acceptsTouches = true
 
     func makeUIView(context: Context) -> GlobeSceneView {
         let view = GlobeSceneView(frame: .zero, options: nil)
@@ -18,13 +20,18 @@ struct GlobeView: UIViewRepresentable {
         view.isAccessibilityElement = true
         view.accessibilityIdentifier = "globe.view"
         view.accessibilityLabel = "Globe"
-        view.accessibilityHint = "Swipe to spin. Touch to stop and drop the pin."
+        view.accessibilityHint = hint
         controller.attach(to: view)
         return view
     }
 
     func updateUIView(_ uiView: GlobeSceneView, context: Context) {
         apply(conditions, to: uiView)
+        uiView.accessibilityHint = hint
+    }
+
+    private var hint: String {
+        acceptsTouches ? "Swipe to spin. Touch to stop and drop the pin." : "Use the Spin button to spin the globe."
     }
 
     private func apply(_ conditions: DeviceConditions, to view: SCNView) {

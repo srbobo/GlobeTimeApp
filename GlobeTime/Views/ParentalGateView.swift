@@ -44,7 +44,7 @@ struct ParentalGateView: View {
                     entryField
                     Text(missed ? "Not quite. Here's a new one." : "Type the answer to open Settings.")
                         .appFont(.body, 15)
-                        .foregroundStyle(missed ? Palette.coral.color : Palette.inkSoft.color)
+                        .foregroundStyle(missed ? Palette.coralDeep.color : Palette.inkSoft.color)
                         .accessibilityIdentifier("parentalGate.hint")
                     keypad
                 }
