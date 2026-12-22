@@ -137,8 +137,21 @@ struct ReadingLevelControl: View {
     let onHarder: () -> Void
 
     var body: some View {
+        // Narrow screens (iPhone Duo's outer screen) can't fit both buttons with their icons and used to
+        // squeeze the words into "Easie / r". There the row drops the icons instead.
+        ViewThatFits(in: .horizontal) {
+            row(showIcons: true)
+            row(showIcons: false)
+        }
+        .padding(.horizontal, 6)
+        .padding(.vertical, 4)
+        .background(Capsule().fill(Palette.cream.color))
+    }
+
+    private func row(showIcons: Bool) -> some View {
         HStack(spacing: 8) {
-            stepButton("Easier", symbol: "minus.circle.fill", enabled: level.easier != nil, action: onEasier)
+            stepButton("Easier", symbol: "minus.circle.fill", showIcon: showIcons, enabled: level.easier != nil,
+                       action: onEasier)
                 .accessibilityIdentifier("fact.easier")
             Spacer(minLength: 0)
             HStack(spacing: 4) {
@@ -152,18 +165,20 @@ struct ReadingLevelControl: View {
             .accessibilityLabel("Reading level \(level.number) of \(ReadingLevel.allCases.count), \(level.title)")
             .accessibilityIdentifier("fact.readingLevel")
             Spacer(minLength: 0)
-            stepButton("Harder", symbol: "plus.circle.fill", enabled: level.harder != nil, action: onHarder)
+            stepButton("Harder", symbol: "plus.circle.fill", showIcon: showIcons, enabled: level.harder != nil,
+                       action: onHarder)
                 .accessibilityIdentifier("fact.harder")
         }
-        .padding(.horizontal, 6)
-        .padding(.vertical, 4)
-        .background(Capsule().fill(Palette.cream.color))
     }
 
-    private func stepButton(_ title: String, symbol: String, enabled: Bool, action: @escaping () -> Void) -> some View {
+    private func stepButton(_ title: String, symbol: String, showIcon: Bool, enabled: Bool,
+                            action: @escaping () -> Void) -> some View {
         Button(action: action) {
             Label(title, systemImage: symbol)
+                .labelStyle(StepLabelStyle(showIcon: showIcon))
                 .font(Typography.caption(14))
+                .lineLimit(1)
+                .fixedSize()
                 .foregroundStyle(enabled ? Palette.ink.color : Palette.inkSoft.color.opacity(0.4))
                 .padding(.horizontal, 10)
                 .padding(.vertical, 6)
@@ -172,5 +187,19 @@ struct ReadingLevelControl: View {
         .buttonStyle(.plain)
         .disabled(!enabled)
         .accessibilityLabel("\(title) words")
+    }
+}
+
+/// Title and icon, or the title alone when space is short.
+private struct StepLabelStyle: LabelStyle {
+    let showIcon: Bool
+
+    @ViewBuilder
+    func makeBody(configuration: Configuration) -> some View {
+        if showIcon {
+            Label(configuration)
+        } else {
+            configuration.title
+        }
     }
 }

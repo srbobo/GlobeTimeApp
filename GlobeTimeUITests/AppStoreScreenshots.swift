@@ -29,7 +29,19 @@ final class AppStoreScreenshots: GlobeTimeUITestCase {
         }
         sleep(2) // let springs, the pin drop, and the globe's turn settle
         let url = directory.appendingPathComponent("\(prefix)-\(name).png")
-        try uprightPNG(XCUIScreen.main.screenshot().image).write(to: url)
+        try uprightPNG(screen.screenshot().image).write(to: url)
+    }
+
+    /// The screen to shoot. On iPhone Duo, `XCUIScreen.main` is the small outer screen even when the phone is
+    /// open, so GT_SCREENSHOT_SCREEN=largest picks the big inner screen instead.
+    private var screen: XCUIScreen {
+        guard ProcessInfo.processInfo.environment["GT_SCREENSHOT_SCREEN"] == "largest" else { return XCUIScreen.main }
+        return XCUIScreen.screens.max { area(of: $0) < area(of: $1) } ?? XCUIScreen.main
+    }
+
+    private func area(of screen: XCUIScreen) -> CGFloat {
+        let size = screen.screenshot().image.size
+        return size.width * size.height
     }
 
     /// Landscape screenshots arrive as portrait pixels plus an orientation tag, which App Store Connect

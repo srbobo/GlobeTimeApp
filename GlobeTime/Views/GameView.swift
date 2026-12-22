@@ -80,6 +80,8 @@ struct GameView: View {
             if sizeClass == .regular {
                 Text("Globe Time")
                     .font(Typography.display(30))
+                    .lineLimit(1)   // the half-width header on iPhone Duo's open screen wrapped it onto two lines
+                    .minimumScaleFactor(0.7)
                     .foregroundStyle(Palette.ink.color)
                     .accessibilityIdentifier("header.title")
                 Spacer(minLength: 4)
