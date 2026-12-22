@@ -95,7 +95,7 @@ screenshots:
 			| grep -E "error:|failed|passed|Executed|TEST" ; \
 		xcrun simctl status_bar $$udid clear; \
 	done
-	swift Scripts/flatten_png.swift $$(find $(SHOT_DIR) -name '*.png')
+	find "$(SHOT_DIR)" -name '*.png' -exec swift Scripts/flatten_png.swift {} +
 
 # The website lives in site/; GitHub Pages serves the gh-pages branch, which holds only that folder.
 # gh-pages is generated from site/'s history, so it is always safe to overwrite.
