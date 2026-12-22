@@ -213,7 +213,8 @@ The app's layout was fixed for the Duo after build 1.0 (1) was uploaded. On the 
 screen, Easier and Harder used to break mid-word, and they now drop their icons there instead. On the
 inner screen, the title used to wrap and now stays on one line. **Upload a new build (build 2)
 before submitting**, so the Duo screenshots match what reviewers and Duo owners see. Build 3 adds
-Larger Text and Reduced Motion support (see section 7), so submit build 3 or later.
+Larger Text and Reduced Motion support, and build 4 adds the contrast fix and accessible mode (see
+section 7), so submit build 4 or later.
 
 To regenerate: close the iPhone Duo simulator and run `make screenshots-duo SCREEN=outer`, then
 open it and run `make screenshots-duo SCREEN=inner`.
@@ -312,14 +313,14 @@ pressing Release.
   size, and the screens rearrange at the largest sizes. With Reduce Motion on, spins are calmer, the
   pin appears without bouncing, and slides become fades. `AccessibilityUITests` checks both. Leave the
   other features unticked until each is checked (VoiceOver needs a pass on a real device first).
-  The next build after 3 also fixes contrast, so **Sufficient Contrast** can be ticked once that build
-  ships. Words, icons and white-on-coral buttons now use a deeper coral (`Palette.coralDeep`), filled
+  Build 4 also fixes contrast, so **Sufficient Contrast** can be ticked once build 4 is the one
+  submitted. Words, icons and white-on-coral buttons now use a deeper coral (`Palette.coralDeep`), filled
   stars get a gold outline, and `PaletteContrastTests` plus the `low_contrast_coral` lint rule guard it.
   The same build adds **accessible mode** (Settings › Accessibility). In that mode the globe ignores
   touches, and a Spin button turns it and lands by itself after 4 seconds on a random visible spot. That
   makes every step a button press, which VoiceOver, Voice Control and Switch Control can reach. Still,
-  test those on a device before ticking them. The App Store screenshots show the old, lighter coral
-  buttons, so run `make screenshots` again before that submission.
+  test those on a device before ticking them. All five screenshot sets were regenerated for build 4
+  (darker coral buttons), so upload them again with build 4.
 - **App Preview video:** optional. 15–30 seconds, recorded on a device. Spin → stop → fact read
   aloud would work well.
 
