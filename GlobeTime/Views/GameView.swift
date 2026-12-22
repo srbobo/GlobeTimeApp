@@ -7,6 +7,8 @@ struct GameView: View {
     let session: GameSession
     let globe: GlobeController
     @Environment(\.horizontalSizeClass) private var sizeClass
+    @Environment(\.reducesMotion) private var reducesMotion
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @State private var showSettings = false
     @State private var showLog = false
     @State private var quiz: QuizSession?
@@ -18,7 +20,7 @@ struct GameView: View {
                 if sideBySide {
                     HStack(spacing: 0) {
                         globeColumn
-                        panel
+                        fittedPanel(maxHeight: geo.size.height - 32)
                             .frame(width: min(460, geo.size.width * 0.42))
                             .padding(.trailing, 16)
                             .padding(.vertical, 16)
@@ -27,7 +29,9 @@ struct GameView: View {
                     VStack(spacing: 0) {
                         globeColumn
                         // The panel is sized first so a fact's text is never squeezed; the globe takes what is left.
-                        panel
+                        // At the largest text sizes that would leave no globe, so there the panel stops at 60%
+                        // of the screen and scrolls.
+                        fittedPanel(maxHeight: geo.size.height * 0.6)
                             .padding(.horizontal, 16)
                             .padding(.bottom, 12)
                             .layoutPriority(1)
@@ -51,6 +55,9 @@ struct GameView: View {
             try? await Task.sleep(for: .seconds(5))
             withAnimation { session.clearStreakCheer() }
         }
+        .onChange(of: reducesMotion, initial: true) { _, reduced in
+            globe.reducesMotion = reduced
+        }
     }
 
     private var globeColumn: some View {
@@ -62,10 +69,11 @@ struct GameView: View {
                 if let cheer = session.streakCheer {
                     StreakBanner(message: cheer)
                         .padding(.top, 6)
-                        .transition(.move(edge: .top).combined(with: .opacity))
+                        .transition(Motion.transition(.move(edge: .top).combined(with: .opacity), reduced: reducesMotion))
                 }
             }
-            .animation(.spring(response: 0.45, dampingFraction: 0.8), value: session.streakCheer)
+            .animation(Motion.animation(.spring(response: 0.45, dampingFraction: 0.8), reduced: reducesMotion),
+                       value: session.streakCheer)
             .frame(maxWidth: .infinity, maxHeight: .infinity)
             .padding(.horizontal, 8)
         }
@@ -79,7 +87,7 @@ struct GameView: View {
             Spacer(minLength: 4)
             if sizeClass == .regular {
                 Text("Globe Time")
-                    .font(Typography.display(30))
+                    .appFont(.display, 30)
                     .lineLimit(1)   // the half-width header on iPhone Duo's open screen wrapped it onto two lines
                     .minimumScaleFactor(0.7)
                     .foregroundStyle(Palette.ink.color)
@@ -90,14 +98,16 @@ struct GameView: View {
                 quiz = session.makeQuiz()
             } label: {
                 Label("Quiz", systemImage: "star.circle.fill")
+                    .labelStyle(AdaptiveLabelStyle(showsTitle: !dynamicTypeSize.isAccessibilitySize))
             }
             .buttonStyle(BubbleButtonStyle(fill: Palette.sunshine.color, foreground: Palette.ink.color, compact: true))
+            .accessibilityLabel("Quiz")
             .accessibilityIdentifier("quiz.button")
             Button {
                 showSettings = true
             } label: {
                 Image(systemName: "gearshape.fill")
-                    .font(.system(size: 20, weight: .bold))
+                    .scaledFont(size: 20, weight: .bold)
                     .foregroundStyle(Palette.inkSoft.color)
                     .padding(10)
                     .background(Circle().fill(Color.white.opacity(0.7)))
@@ -107,6 +117,21 @@ struct GameView: View {
         }
         .padding(.horizontal, 20)
         .padding(.top, 8)
+    }
+
+    /// The panel as is, or (at accessibility text sizes) capped at `maxHeight` and scrolling when it doesn't fit.
+    @ViewBuilder
+    private func fittedPanel(maxHeight: CGFloat) -> some View {
+        if dynamicTypeSize.isAccessibilitySize {
+            ViewThatFits(in: .vertical) {
+                panel
+                ScrollView(.vertical) { panel }
+                    .scrollBounceBehavior(.basedOnSize)
+            }
+            .frame(maxHeight: max(0, maxHeight))
+        } else {
+            panel
+        }
     }
 
     @ViewBuilder
@@ -141,7 +166,8 @@ struct GameView: View {
                 FactCard(entry: entry, fact: fact, index: index, session: session)
             }
         }
-        .animation(.spring(response: 0.45, dampingFraction: 0.8), value: session.phase)
+        .animation(Motion.animation(.spring(response: 0.45, dampingFraction: 0.8), reduced: reducesMotion),
+                   value: session.phase)
     }
 }
 
@@ -151,20 +177,24 @@ struct HintCard<Action: View>: View {
     let message: String
     let symbol: String
     @ViewBuilder let action: Action
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     var body: some View {
         VStack(spacing: 12) {
             HStack(spacing: 12) {
-                Image(systemName: symbol)
-                    .font(.system(size: 30, weight: .bold))
-                    .foregroundStyle(Palette.coral.color)
+                // At the largest text sizes the words need the width more than the picture does.
+                if !dynamicTypeSize.isAccessibilitySize {
+                    Image(systemName: symbol)
+                        .scaledFont(size: 30, weight: .bold)
+                        .foregroundStyle(Palette.coral.color)
+                }
                 VStack(alignment: .leading, spacing: 4) {
                     Text(title)
-                        .font(Typography.display(24))
+                        .appFont(.display, 24)
                         .foregroundStyle(Palette.ink.color)
                         .accessibilityIdentifier("hint.title")
                     Text(message)
-                        .font(Typography.body(16))
+                        .appFont(.body, 16)
                         .foregroundStyle(Palette.inkSoft.color)
                         .fixedSize(horizontal: false, vertical: true)
                 }

@@ -12,6 +12,7 @@ import Foundation
 /// - `-pastStreakDays <n>`        mark the n days before today as played for the first seeded explorer
 /// - `-voiceMemoryGB <n>`         judge the natural voice as if this device had n GB of memory
 /// - `-deviceConditions <lowPower|hot>`  pretend Low Power Mode is on, or the device is hot
+/// - `-reduceMotion`              act as if Reduce Motion were on (the simulator can't toggle it from a test)
 struct AppConfiguration: Equatable, Sendable {
     struct SeedExplorer: Equatable, Sendable {
         let name: String
@@ -32,6 +33,8 @@ struct AppConfiguration: Equatable, Sendable {
     var simulatedMemoryGigabytes: Int?
     /// Pretend power and heat conditions (UI tests).
     var simulatedConditions: DeviceConditions?
+    /// Treat Reduce Motion as on, whatever the system setting says (UI tests).
+    var reducesMotion = false
 
     static func parse(arguments: [String]) -> AppConfiguration {
         var config = AppConfiguration()
@@ -54,6 +57,9 @@ struct AppConfiguration: Equatable, Sendable {
         switch flag {
         case "-uiTesting":
             isUITesting = true
+            return false
+        case "-reduceMotion":
+            reducesMotion = true
             return false
         case "-initialLatitude":
             guard let parsed = value.flatMap(Double.init) else { return false }

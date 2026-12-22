@@ -24,6 +24,9 @@ struct GlobePhysics: Equatable, Sendable {
     /// Flicks slower than this leave the globe where it is.
     var minimumFlickVelocity: Double = 0.4
 
+    /// For Reduce Motion: a slower top speed and more drag, so spins are shorter and never a blur.
+    static let calm = GlobePhysics(drag: 0.9, bearingFriction: 0.5, maxAngularVelocity: 5)
+
     func isSpinning(_ state: GlobeSpinState) -> Bool {
         abs(state.angularVelocity) >= stopThreshold
     }

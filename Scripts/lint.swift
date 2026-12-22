@@ -157,6 +157,17 @@ let rules: [Rule] = [
             return nil
         }
     },
+    Rule(name: "fixed_font") { lines, path in
+        // Fixed point sizes ignore the reader's text size setting (Dynamic Type), which the App Store
+        // Larger Text label promises. Typography.swift is the one place allowed to build them.
+        guard !path.hasSuffix("Typography.swift"), !isTestFile(path) else { return [] }
+        return lines.enumerated().compactMap { index, line in
+            if codeOnly(line).range(of: #"\.system\(size:"#, options: .regularExpression) != nil {
+                return (index + 1, "use .appFont or .scaledFont so text follows the text size setting")
+            }
+            return nil
+        }
+    },
     Rule(name: "empty_count") { lines, _ in
         lines.enumerated().compactMap { index, line in
             codeOnly(line).range(of: #"\.count\s*(==|!=|>)\s*0\b"#, options: .regularExpression) != nil ? (index + 1, "prefer isEmpty over comparing count to 0") : nil

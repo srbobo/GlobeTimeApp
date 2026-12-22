@@ -6,19 +6,25 @@ struct FactCard: View {
     let fact: Fact
     let index: Int
     let session: GameSession
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     var body: some View {
         let views = session.views(of: entry, index: index)
         let level = session.readingLevel
         let text = fact.text(at: level)
+        let largeText = dynamicTypeSize.isAccessibilitySize
+        // Rows sit side by side normally and stack at the largest text sizes, so nothing runs off the card.
+        let rowLayout = largeText
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: 10))
+            : AnyLayout(HStackLayout(alignment: .center, spacing: 10))
         VStack(alignment: .leading, spacing: 14) {
-            HStack(alignment: .center) {
+            rowLayout {
                 TopicBadge(topic: fact.topic)
-                Spacer()
+                if !largeText { Spacer() }
                 Text(entry.name)
-                    .font(Typography.title(16))
+                    .appFont(.title, 16)
                     .foregroundStyle(Palette.ink.color)
-                    .lineLimit(1)
+                    .lineLimit(largeText ? nil : 1)
                     .minimumScaleFactor(0.7)
                     .accessibilityIdentifier("fact.place")
             }
@@ -37,7 +43,7 @@ struct FactCard: View {
 
             masteryRow(views: views)
 
-            HStack(spacing: 10) {
+            rowLayout {
                 Button {
                     session.repeatFact()
                 } label: {
@@ -46,7 +52,7 @@ struct FactCard: View {
                 .buttonStyle(BubbleButtonStyle(fill: Palette.lavender.color, foreground: Palette.ink.color, compact: true))
                 .accessibilityIdentifier("fact.repeat")
 
-                Spacer(minLength: 0)
+                if !largeText { Spacer(minLength: 0) }
 
                 Button {
                     session.spinAgain()
@@ -65,18 +71,23 @@ struct FactCard: View {
 
     /// One star per time this explorer has seen the fact; three stars unlock it for the quiz.
     private func masteryRow(views: Int) -> some View {
-        HStack(spacing: 10) {
+        let largeText = dynamicTypeSize.isAccessibilitySize
+        let layout = largeText
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: 6))
+            : AnyLayout(HStackLayout(spacing: 10))
+        return layout {
             StarRow(filled: views)
                 .accessibilityIdentifier("fact.stars")
             Text(masteryMessage(views: views))
-                .font(Typography.caption(14))
+                .appFont(.caption, 14)
                 .foregroundStyle(views >= ExplorerProgress.masteryViews ? Palette.coral.color : Palette.inkSoft.color)
                 .fixedSize(horizontal: false, vertical: true)
                 .accessibilityIdentifier("fact.mastery")
         }
         .padding(.horizontal, 12)
         .padding(.vertical, 8)
-        .background(Capsule().fill(Palette.cream.color))
+        .frame(maxWidth: largeText ? .infinity : nil, alignment: .leading)
+        .background(CreamPill(largeText: largeText))
     }
 
     private func masteryMessage(views: Int) -> String {
@@ -95,7 +106,7 @@ struct TopicBadge: View {
 
     var body: some View {
         Label(topic.title, systemImage: topic.symbolName)
-            .font(Typography.caption(13))
+            .appFont(.caption, 13)
             .foregroundStyle(Palette.ink.color)
             .padding(.horizontal, 12)
             .padding(.vertical, 7)
@@ -112,7 +123,7 @@ struct CaptionText: View {
 
     var body: some View {
         segments
-            .font(Typography.title(size))
+            .appFont(.title, size)
             .lineSpacing(4)
             .multilineTextAlignment(.leading)
             .accessibilityIdentifier("fact.text")
@@ -135,48 +146,73 @@ struct ReadingLevelControl: View {
     let level: ReadingLevel
     let onEasier: () -> Void
     let onHarder: () -> Void
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     var body: some View {
         // Narrow screens (iPhone Duo's outer screen) can't fit both buttons with their icons and used to
-        // squeeze the words into "Easie / r". There the row drops the icons instead.
+        // squeeze the words into "Easie / r". There the row drops the icons instead, and at the largest
+        // text sizes the books and buttons stack.
         ViewThatFits(in: .horizontal) {
             row(showIcons: true)
             row(showIcons: false)
+            column
         }
         .padding(.horizontal, 6)
         .padding(.vertical, 4)
-        .background(Capsule().fill(Palette.cream.color))
+        .background(CreamPill(largeText: dynamicTypeSize.isAccessibilitySize))
     }
 
     private func row(showIcons: Bool) -> some View {
         HStack(spacing: 8) {
-            stepButton("Easier", symbol: "minus.circle.fill", showIcon: showIcons, enabled: level.easier != nil,
-                       action: onEasier)
-                .accessibilityIdentifier("fact.easier")
+            easierButton(showIcon: showIcons)
             Spacer(minLength: 0)
-            HStack(spacing: 4) {
-                ForEach(ReadingLevel.allCases) { step in
-                    Image(systemName: step <= level ? "book.fill" : "book")
-                        .font(.system(size: 15, weight: .bold))
-                        .foregroundStyle(step <= level ? Palette.coral.color : Palette.inkSoft.color.opacity(0.45))
-                }
-            }
-            .accessibilityElement(children: .ignore)
-            .accessibilityLabel("Reading level \(level.number) of \(ReadingLevel.allCases.count), \(level.title)")
-            .accessibilityIdentifier("fact.readingLevel")
+            books
             Spacer(minLength: 0)
-            stepButton("Harder", symbol: "plus.circle.fill", showIcon: showIcons, enabled: level.harder != nil,
-                       action: onHarder)
-                .accessibilityIdentifier("fact.harder")
+            harderButton(showIcon: showIcons)
         }
+    }
+
+    private var column: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            books
+                .padding(.horizontal, 10)
+            easierButton(showIcon: true)
+            harderButton(showIcon: true)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+    }
+
+    private var books: some View {
+        HStack(spacing: 4) {
+            ForEach(ReadingLevel.allCases) { step in
+                Image(systemName: step <= level ? "book.fill" : "book")
+                    .scaledFont(size: 15, weight: .bold)
+                    .foregroundStyle(step <= level ? Palette.coral.color : Palette.inkSoft.color.opacity(0.45))
+            }
+        }
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("Reading level \(level.number) of \(ReadingLevel.allCases.count), \(level.title)")
+        .accessibilityIdentifier("fact.readingLevel")
+    }
+
+    private func easierButton(showIcon: Bool) -> some View {
+        stepButton("Easier", symbol: "minus.circle.fill", showIcon: showIcon, enabled: level.easier != nil,
+                   action: onEasier)
+            .accessibilityIdentifier("fact.easier")
+    }
+
+    private func harderButton(showIcon: Bool) -> some View {
+        stepButton("Harder", symbol: "plus.circle.fill", showIcon: showIcon, enabled: level.harder != nil,
+                   action: onHarder)
+            .accessibilityIdentifier("fact.harder")
     }
 
     private func stepButton(_ title: String, symbol: String, showIcon: Bool, enabled: Bool,
                             action: @escaping () -> Void) -> some View {
         Button(action: action) {
             Label(title, systemImage: symbol)
-                .labelStyle(StepLabelStyle(showIcon: showIcon))
-                .font(Typography.caption(14))
+                .labelStyle(AdaptiveLabelStyle(showsIcon: showIcon))
+                .appFont(.caption, 14)
                 .lineLimit(1)
                 .fixedSize()
                 .foregroundStyle(enabled ? Palette.ink.color : Palette.inkSoft.color.opacity(0.4))
@@ -190,16 +226,16 @@ struct ReadingLevelControl: View {
     }
 }
 
-/// Title and icon, or the title alone when space is short.
-private struct StepLabelStyle: LabelStyle {
-    let showIcon: Bool
+/// The cream backdrop behind the fact card's rows: a capsule, or a rounded box around the
+/// several lines those rows take at the largest text sizes.
+private struct CreamPill: View {
+    let largeText: Bool
 
-    @ViewBuilder
-    func makeBody(configuration: Configuration) -> some View {
-        if showIcon {
-            Label(configuration)
+    var body: some View {
+        if largeText {
+            RoundedRectangle(cornerRadius: 22, style: .continuous).fill(Palette.cream.color)
         } else {
-            configuration.title
+            Capsule().fill(Palette.cream.color)
         }
     }
 }

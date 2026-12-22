@@ -17,6 +17,7 @@ struct RootView: View {
         .animation(.easeInOut(duration: 0.4), value: isReady)
         .animation(.easeInOut(duration: 0.35), value: model.profiles.activeProfileId)
         .task { await model.load() }
+        .modifier(ReducedMotionReader(forced: AppConfiguration.current.reducesMotion))
     }
 
     @ViewBuilder
@@ -28,10 +29,10 @@ struct RootView: View {
         case .failed(let message):
             VStack(spacing: 16) {
                 Image(systemName: "exclamationmark.triangle.fill")
-                    .font(.system(size: 44))
+                    .scaledFont(size: 44)
                     .foregroundStyle(Palette.coral.color)
                 Text(message)
-                    .font(Typography.body(17))
+                    .appFont(.body, 17)
                     .foregroundStyle(Palette.ink.color)
                     .multilineTextAlignment(.center)
                     .padding()
@@ -59,14 +60,14 @@ struct LoadingView: View {
     var body: some View {
         VStack(spacing: 18) {
             Image(systemName: "globe.americas.fill")
-                .font(.system(size: 72))
+                .scaledFont(size: 72)
                 .foregroundStyle(Palette.sky.color)
                 .symbolEffect(.pulse)
             Text("Globe Time")
-                .font(Typography.display(40))
+                .appFont(.display, 40)
                 .foregroundStyle(Palette.ink.color)
             Text("Painting the globe…")
-                .font(Typography.body(17))
+                .appFont(.body, 17)
                 .foregroundStyle(Palette.inkSoft.color)
             ProgressView()
                 .tint(Palette.coral.color)

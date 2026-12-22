@@ -107,6 +107,25 @@ final class GlobeControllerTests: XCTestCase {
         XCTAssertEqual(rests, 1)
     }
 
+    func testReduceMotionCalmsTheSpinAndDropsThePinWithoutAnimating() {
+        controller.reducesMotion = true
+        XCTAssertEqual(controller.physics, .calm)
+        controller.spinRandomly()
+        XCTAssertTrue(controller.isSpinning)
+        XCTAssertLessThanOrEqual(abs(controller.spin.angularVelocity), GlobePhysics.calm.maxAngularVelocity)
+
+        controller.showPin(at: Spots.paris)
+        let pin = controller.scene.pinNode
+        XCTAssertEqual(pin?.hasActions, false, "no drop, bounce or ring pulse")
+        XCTAssertEqual(pin?.scale.x, 1)
+        XCTAssertEqual(Double(simd_length(pin?.simdPosition ?? .zero)), Double(GlobeScene.radius), accuracy: 1e-5)
+
+        controller.reducesMotion = false
+        XCTAssertEqual(controller.physics, GlobePhysics())
+        controller.showPin(at: Spots.paris)
+        XCTAssertEqual(controller.scene.pinNode?.hasActions, true, "the pin drops in when motion is allowed")
+    }
+
     func testFocusTurnsTheGlobeToFaceTheCoordinate() {
         controller.focus(on: Spots.paris, duration: 0)
         XCTAssertEqual(controller.centerCoordinate.longitude, Spots.paris.longitude, accuracy: 1e-6)

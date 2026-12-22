@@ -212,7 +212,8 @@ open, so those shots are landscape, which Apple accepts.
 The app's layout was fixed for the Duo after build 1.0 (1) was uploaded. On the narrow outer
 screen, Easier and Harder used to break mid-word, and they now drop their icons there instead. On the
 inner screen, the title used to wrap and now stays on one line. **Upload a new build (build 2)
-before submitting**, so the Duo screenshots match what reviewers and Duo owners see.
+before submitting**, so the Duo screenshots match what reviewers and Duo owners see. Build 3 adds
+Larger Text and Reduced Motion support (see section 7), so submit build 3 or later.
 
 To regenerate: close the iPhone Duo simulator and run `make screenshots-duo SCREEN=outer`, then
 open it and run `make screenshots-duo SCREEN=inner`.
@@ -305,9 +306,12 @@ pressing Release.
 
 ## 7. Optional extras
 
-- **Accessibility (App Accessibility › Accessibility Nutrition Labels):** voluntary for now. Only
-  claim features you have checked with VoiceOver, Larger Text, and so on. It's fine to leave this
-  until after launch.
+- **Accessibility (App Accessibility › Accessibility Nutrition Labels):** voluntary for now. Build 3
+  adds **Larger Text** and **Reduced Motion** support, so once build 3 is the one submitted, tick
+  those two for both iPhone and iPad. Text follows the system text size, reaching at least double
+  size, and the screens rearrange at the largest sizes. With Reduce Motion on, spins are calmer, the
+  pin appears without bouncing, and slides become fades. `AccessibilityUITests` checks both. Leave the
+  other features unticked until each is checked (VoiceOver needs a pass on a real device first).
 - **App Preview video:** optional. 15–30 seconds, recorded on a device. Spin → stop → fact read
   aloud would work well.
 

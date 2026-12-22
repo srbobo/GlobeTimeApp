@@ -10,7 +10,7 @@ struct StarRow: View {
         HStack(spacing: size * 0.18) {
             ForEach(0..<total, id: \.self) { index in
                 Image(systemName: index < filled ? "star.fill" : "star")
-                    .font(.system(size: size, weight: .bold))
+                    .scaledFont(size: size, weight: .bold)
                     .foregroundStyle(index < filled ? Palette.sunshine.color : Palette.inkSoft.color.opacity(0.35))
                     .shadow(color: index < filled ? Palette.peach.color.opacity(0.8) : .clear, radius: 2, y: 1)
             }
@@ -33,7 +33,7 @@ struct ExplorerChip: View {
                     .frame(width: 40, height: 40)
                 VStack(alignment: .leading, spacing: 0) {
                     Text(profile.name)
-                        .font(Typography.title(16))
+                        .appFont(.title, 16)
                         .foregroundStyle(Palette.ink.color)
                         .lineLimit(1)
                     HStack(spacing: 3) {
@@ -42,7 +42,7 @@ struct ExplorerChip: View {
                         Text("\(streak.current)")
                             .foregroundStyle(Palette.inkSoft.color)
                     }
-                    .font(Typography.caption(13))
+                    .appFont(.caption, 13)
                 }
             }
             .padding(.leading, 4)
@@ -59,20 +59,27 @@ struct ExplorerChip: View {
 /// A cheerful banner when the day's first fact keeps the streak going.
 struct StreakBanner: View {
     let message: String
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     var body: some View {
         HStack(spacing: 10) {
             Image(systemName: "flame.fill")
-                .font(.system(size: 22, weight: .bold))
+                .scaledFont(size: 22, weight: .bold)
                 .foregroundStyle(Palette.coral.color)
             Text(message)
-                .font(Typography.title(16))
+                .appFont(.title, 16)
                 .foregroundStyle(Palette.ink.color)
                 .fixedSize(horizontal: false, vertical: true)
         }
         .padding(.horizontal, 18)
         .padding(.vertical, 12)
-        .background(Capsule().fill(Palette.cream.color).shadow(color: Palette.ink.color.opacity(0.15), radius: 10, y: 4))
+        .background(
+            // A capsule around several lines of big text looks squashed, so it rounds less there.
+            (dynamicTypeSize.isAccessibilitySize ? AnyShape(RoundedRectangle(cornerRadius: 24, style: .continuous))
+                                                 : AnyShape(Capsule()))
+                .fill(Palette.cream.color)
+                .shadow(color: Palette.ink.color.opacity(0.15), radius: 10, y: 4)
+        )
         .padding(.horizontal, 16)
         .accessibilityElement(children: .combine)
         .accessibilityIdentifier("streak.banner")
@@ -94,7 +101,7 @@ struct ExplorerLogSheet: View {
                         ExplorerAvatarView(kind: profile.avatar, pose: .exploring)
                             .frame(height: 170)
                         Text("\(profile.name)'s Explorer Log")
-                            .font(Typography.display(26))
+                            .appFont(.display, 26)
                             .foregroundStyle(Palette.ink.color)
                             .multilineTextAlignment(.center)
                     }
@@ -139,10 +146,10 @@ struct ExplorerLogSheet: View {
         VStack(spacing: 12) {
             HStack(spacing: 8) {
                 Image(systemName: "flame.fill")
-                    .font(.system(size: 34, weight: .bold))
+                    .scaledFont(size: 34, weight: .bold)
                     .foregroundStyle(Palette.coral.color)
                 Text(streak.current == 1 ? "1 day in a row" : "\(streak.current) days in a row")
-                    .font(Typography.display(26))
+                    .appFont(.display, 26)
                     .foregroundStyle(Palette.ink.color)
                     .accessibilityIdentifier("log.streak")
             }
@@ -151,12 +158,12 @@ struct ExplorerLogSheet: View {
                     VStack(spacing: 4) {
                         Circle()
                             .fill(day.isActive ? Palette.coral.color : Palette.inkSoft.color.opacity(0.15))
-                            .overlay(Image(systemName: "checkmark").font(.system(size: 13, weight: .heavy))
+                            .overlay(Image(systemName: "checkmark").scaledFont(size: 13, weight: .heavy)
                                 .foregroundStyle(.white).opacity(day.isActive ? 1 : 0))
                             .overlay(Circle().stroke(day.isToday ? Palette.ink.color : .clear, lineWidth: 2))
                             .frame(width: 30, height: 30)
                         Text(day.weekdayInitial)
-                            .font(Typography.caption(12))
+                            .appFont(.caption, 12)
                             .foregroundStyle(Palette.inkSoft.color)
                     }
                     .accessibilityElement(children: .ignore)
@@ -164,7 +171,7 @@ struct ExplorerLogSheet: View {
                 }
             }
             Text(streak.isActiveToday ? "You explored today. See you tomorrow!" : "Hear a fact today to keep your streak!")
-                .font(Typography.body(15))
+                .appFont(.body, 15)
                 .foregroundStyle(Palette.inkSoft.color)
         }
         .frame(maxWidth: .infinity)
@@ -181,13 +188,13 @@ struct StatTile: View {
     var body: some View {
         VStack(spacing: 4) {
             Image(systemName: symbol)
-                .font(.system(size: 22, weight: .bold))
+                .scaledFont(size: 22, weight: .bold)
                 .foregroundStyle(Palette.coral.color)
             Text("\(value)")
-                .font(Typography.display(28))
+                .appFont(.display, 28)
                 .foregroundStyle(Palette.ink.color)
             Text(label)
-                .font(Typography.caption(13))
+                .appFont(.caption, 13)
                 .foregroundStyle(Palette.inkSoft.color)
         }
         .frame(maxWidth: .infinity)

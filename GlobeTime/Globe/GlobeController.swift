@@ -9,6 +9,10 @@ import SceneKit
 final class GlobeController {
     let scene: GlobeScene
     var physics = GlobePhysics()
+    /// Reduce Motion: calmer spins, and the pin and focus turn appear without animating.
+    var reducesMotion = false {
+        didSet { physics = reducesMotion ? .calm : GlobePhysics() }
+    }
 
     private(set) var spin: GlobeSpinState
     /// True while the globe is turning on its own momentum.
@@ -85,7 +89,8 @@ final class GlobeController {
 
     /// The "Spin!" button: a random, lively spin in a random direction.
     func spinRandomly() {
-        let speed = Double.random(in: 6...physics.maxAngularVelocity, using: &generator)
+        let slowest = min(6, physics.maxAngularVelocity / 2)
+        let speed = Double.random(in: slowest...physics.maxAngularVelocity, using: &generator)
         let direction: Double = Bool.random(using: &generator) ? 1 : -1
         setAngularVelocity(speed * direction)
     }
@@ -200,16 +205,16 @@ final class GlobeController {
     // MARK: - Pin and focus
 
     func showPin(at coordinate: GeoCoordinate, animated: Bool = true) {
-        scene.showPin(at: coordinate, animated: animated)
+        scene.showPin(at: coordinate, animated: animated && !reducesMotion)
     }
 
     func hidePin() {
         scene.hidePin()
     }
 
-    /// Gently turns the globe so the pin faces the viewer.
+    /// Gently turns the globe so the pin faces the viewer (at once, when motion is reduced).
     func focus(on coordinate: GeoCoordinate, duration: TimeInterval = 0.9) {
-        let result = scene.animateToFace(coordinate, duration: duration)
+        let result = scene.animateToFace(coordinate, duration: reducesMotion ? 0 : duration)
         spin = GlobeSpinState(angle: result.spin, angularVelocity: 0)
     }
 }

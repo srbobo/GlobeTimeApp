@@ -43,7 +43,7 @@ struct VoiceRecordingView: View {
 
                 Section("Read this aloud, with feeling") {
                     Text(Self.script)
-                        .font(Typography.body(18))
+                        .appFont(.body, 18)
                         .foregroundStyle(Palette.ink.color)
                         .padding(.vertical, 4)
                         .accessibilityIdentifier("voiceRecord.script")

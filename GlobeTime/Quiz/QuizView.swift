@@ -26,12 +26,12 @@ struct QuizView: View {
     private var topBar: some View {
         HStack {
             Label("Quiz Time", systemImage: "star.circle.fill")
-                .font(Typography.display(24))
+                .appFont(.display, 24)
                 .foregroundStyle(Palette.ink.color)
             Spacer()
             if quiz.state != .locked && quiz.state != .finished {
                 Text("\(quiz.index + 1) of \(quiz.total)")
-                    .font(Typography.title(16))
+                    .appFont(.title, 16)
                     .foregroundStyle(Palette.inkSoft.color)
                     .accessibilityIdentifier("quiz.counter")
             }
@@ -39,7 +39,7 @@ struct QuizView: View {
                 dismiss()
             } label: {
                 Image(systemName: "xmark")
-                    .font(.system(size: 16, weight: .heavy))
+                    .scaledFont(size: 16, weight: .heavy)
                     .foregroundStyle(Palette.inkSoft.color)
                     .padding(10)
                     .background(Circle().fill(Color.white.opacity(0.75)))
@@ -74,18 +74,18 @@ struct QuizView: View {
                     quiz.repeatQuestion()
                 } label: {
                     Image(systemName: "speaker.wave.2.fill")
-                        .font(.system(size: 18, weight: .bold))
+                        .scaledFont(size: 18, weight: .bold)
                 }
                 .buttonStyle(BubbleButtonStyle(fill: Palette.lavender.color, foreground: Palette.ink.color, compact: true))
                 .accessibilityLabel("Hear it again")
                 .accessibilityIdentifier("quiz.repeat")
             }
             Text(question.prompt)
-                .font(Typography.display(24))
+                .appFont(.display, 24)
                 .foregroundStyle(Palette.ink.color)
                 .accessibilityIdentifier("quiz.prompt")
             Text(revealed ? question.text : question.masked.display)
-                .font(Typography.title(question.readingLevel.captionSize - 1))
+                .appFont(.title, question.readingLevel.captionSize - 1)
                 .foregroundStyle(Palette.ink.color)
                 .lineSpacing(4)
                 .fixedSize(horizontal: false, vertical: true)
@@ -116,10 +116,10 @@ struct QuizView: View {
         } label: {
             HStack(spacing: 12) {
                 Image(systemName: style.symbol ?? choice.level.symbolName)
-                    .font(.system(size: 20, weight: .bold))
+                    .scaledFont(size: 20, weight: .bold)
                     .frame(width: 28)
                 Text(choice.name)
-                    .font(Typography.title(19))
+                    .appFont(.title, 19)
                     .lineLimit(2)
                     .minimumScaleFactor(0.75)
                 Spacer(minLength: 0)
@@ -149,7 +149,7 @@ struct QuizView: View {
     private func feedback(correct: Bool, answer: CatalogEntry) -> some View {
         VStack(spacing: 14) {
             Text(correct ? "Yes! It's \(answer.nameWithArticle)!" : "Good try! It's \(answer.nameWithArticle).")
-                .font(Typography.display(22))
+                .appFont(.display, 22)
                 .foregroundStyle(correct ? Palette.ink.color : Palette.inkSoft.color)
                 .multilineTextAlignment(.center)
                 .accessibilityIdentifier("quiz.feedback")
@@ -173,11 +173,11 @@ struct QuizView: View {
             StarRow(filled: quiz.stars, size: 40)
                 .accessibilityIdentifier("quiz.stars")
             Text("\(quiz.score) out of \(quiz.total)")
-                .font(Typography.display(34))
+                .appFont(.display, 34)
                 .foregroundStyle(Palette.ink.color)
                 .accessibilityIdentifier("quiz.score")
             Text(quiz.finishMessage)
-                .font(Typography.body(18))
+                .appFont(.body, 18)
                 .foregroundStyle(Palette.inkSoft.color)
                 .multilineTextAlignment(.center)
             Button {
@@ -210,23 +210,23 @@ struct QuizLockedView: View {
                     .accessibilityIdentifier("quiz.locked.avatar")
             }
             Text("Keep exploring, \(session.explorerName)!")
-                .font(Typography.display(28))
+                .appFont(.display, 28)
                 .foregroundStyle(Palette.ink.color)
                 .multilineTextAlignment(.center)
                 .accessibilityIdentifier("quiz.locked.title")
             Text("Quiz questions unlock when you hear a fact three times. Spin the globe to collect more stars!")
-                .font(Typography.body(18))
+                .appFont(.body, 18)
                 .foregroundStyle(Palette.inkSoft.color)
                 .multilineTextAlignment(.center)
             HStack(spacing: 10) {
                 StarRow(filled: 3, size: 20)
                 Text("= quiz ready")
-                    .font(Typography.title(16))
+                    .appFont(.title, 16)
                     .foregroundStyle(Palette.inkSoft.color)
             }
             if almost > 0 {
                 Text(almost == 1 ? "1 fact has 2 stars. Hear it once more!" : "\(almost) facts have 2 stars. Hear them once more!")
-                    .font(Typography.title(16))
+                    .appFont(.title, 16)
                     .foregroundStyle(Palette.coral.color)
                     .multilineTextAlignment(.center)
             }
