@@ -5,22 +5,23 @@ import SwiftUI
 struct LandingCard: View {
     let landing: Landing
     let session: GameSession
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
             VStack(alignment: .leading, spacing: 2) {
                 Text(landing.isWater ? "Splash!" : "You landed in…")
-                    .font(Typography.body(16))
+                    .appFont(.body, 16)
                     .foregroundStyle(Palette.inkSoft.color)
                 Text(headline)
-                    .font(Typography.display(30))
+                    .appFont(.display, 30)
                     .foregroundStyle(Palette.ink.color)
                     .minimumScaleFactor(0.6)
                     .lineLimit(2)
                     .accessibilityIdentifier("landing.title")
                 if let subtitle {
                     Text(subtitle)
-                        .font(Typography.body(15))
+                        .appFont(.body, 15)
                         .foregroundStyle(Palette.inkSoft.color)
                         .fixedSize(horizontal: false, vertical: true)
                         .accessibilityIdentifier("landing.subtitle")
@@ -32,10 +33,10 @@ struct LandingCard: View {
             }
 
             Text(landing.levels.count > 1 ? "Pick a place to hear a fact:" : "Tap to hear a fact:")
-                .font(Typography.caption(14))
+                .appFont(.caption, 14)
                 .foregroundStyle(Palette.inkSoft.color)
 
-            LazyVGrid(columns: [GridItem(.adaptive(minimum: 150), spacing: 10)], spacing: 10) {
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: dynamicTypeSize.isAccessibilitySize ? 260 : 150), spacing: 10)], spacing: 10) {
                 ForEach(landing.levels) { entry in
                     LevelChip(entry: entry) {
                         session.choose(entry)
@@ -45,8 +46,8 @@ struct LandingCard: View {
 
             if let problem = session.contentProblem {
                 Text(problem)
-                    .font(Typography.body(14))
-                    .foregroundStyle(Palette.coral.color)
+                    .appFont(.body, 14)
+                    .foregroundStyle(Palette.coralDeep.color)
                     .accessibilityIdentifier("landing.problem")
             }
 
@@ -94,24 +95,26 @@ struct LandingCard: View {
 struct LevelChip: View {
     let entry: CatalogEntry
     let action: () -> Void
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     var body: some View {
         Button(action: action) {
             HStack(spacing: 10) {
                 Image(systemName: entry.level.symbolName)
-                    .font(.system(size: 20, weight: .bold))
+                    .scaledFont(size: 20, weight: .bold)
                     .foregroundStyle(Palette.ink.color.opacity(0.8))
                     .frame(width: 28)
                 VStack(alignment: .leading, spacing: 1) {
                     Text(entry.level.title)
-                        .font(Typography.caption(12))
-                        .foregroundStyle(Palette.ink.color.opacity(0.65))
-                    Text(entry.name)
-                        .font(Typography.title(17))
+                        .appFont(.caption, 12)
                         .foregroundStyle(Palette.ink.color)
-                        .lineLimit(2)
+                    Text(entry.name)
+                        .appFont(.title, 17)
+                        .foregroundStyle(Palette.ink.color)
+                        .lineLimit(dynamicTypeSize.isAccessibilitySize ? nil : 2)
                         .minimumScaleFactor(0.75)
                         .multilineTextAlignment(.leading)
+                        .fixedSize(horizontal: false, vertical: dynamicTypeSize.isAccessibilitySize)
                 }
                 Spacer(minLength: 0)
             }

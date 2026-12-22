@@ -199,6 +199,25 @@ https://srbobo.github.io/GlobeTimeApp/
 | iPhone 6.9" display | `iphone-6.9/` | 1320 × 2868 |
 | iPhone 6.3" display (required) | `iphone-6.3/` | 1206 × 2622 |
 | iPad 13" display (required) | `ipad-13/` | 2752 × 2064 (landscape) |
+| iPhone Duo, outer display | `iphone-duo-outer/` | 1398 × 2034 |
+| iPhone Duo, inner display | `iphone-duo-inner/` | 2853 × 2007 (landscape) |
+
+**iPhone Duo** screenshots are optional today. Adding them puts a "made for iPhone Duo" badge on
+the product page. **From April 2027 they are required for any app built with the iOS 27.1 SDK or
+later**, and this project builds with Xcode 27.3, so the first update after that date needs them.
+The Duo has two screens, so App Store Connect has one slot for each: the small outer screen (phone
+closed) and the large inner screen (phone open). The inner screen sits landscape when the phone is
+open, so those shots are landscape, which Apple accepts.
+
+The app's layout was fixed for the Duo after build 1.0 (1) was uploaded. On the narrow outer
+screen, Easier and Harder used to break mid-word, and they now drop their icons there instead. On the
+inner screen, the title used to wrap and now stays on one line. **Upload a new build (build 2)
+before submitting**, so the Duo screenshots match what reviewers and Duo owners see. Build 3 adds
+Larger Text and Reduced Motion support, and build 4 adds the contrast fix and accessible mode (see
+section 7), so submit build 4 or later.
+
+To regenerate: close the iPhone Duo simulator and run `make screenshots-duo SCREEN=outer`, then
+open it and run `make screenshots-duo SCREEN=inner`.
 
 Upload all six from each folder, in file-name order:
 1. A fact read aloud (Japan)
@@ -209,6 +228,32 @@ Upload all six from each folder, in file-name order:
 6. Explorer Log and streak
 
 To regenerate after the app changes, run `make screenshots`.
+
+### Creative assets: product page header and search results (folder: `AppStoreKit/creative-assets/`)
+
+These are new in iOS 27 (October 2026). They are **optional** and separate from the screenshots.
+You can change them at any time without submitting a new version. Upload them in App Store Connect
+under your app's App Store assets (the Asset Library), then attach them to version 1.0. Check them
+with the product page preview tool before saving.
+
+| Placement | File | Size | Apple's art safe area |
+|---|---|---|---|
+| Product page header (21:9) | `header-3840x1646.png` | 3840 × 1646 | 1646 × 661 at (1097, 493) |
+| Search results (3:2) | `search-results-3840x2560.png` | 3840 × 2560 (the maximum) | 2168 × 1030 at (836, 765) |
+
+- Both are PNGs in sRGB with no alpha channel, as Apple requires.
+- The art is the in-app globe, drawn from the app's own map data and pastel palette, with a pin
+  on Kenya and "hello" bubbles from the country cards (Hola, Bonjour, Jambo, Konnichiwa).
+- The globe and pin sit inside Apple's safe area, so they survive cropping on every device. The
+  clouds, moon, stars and bubbles in the header are background art and may be cropped on iPhone.
+  In the search results tile, the bubbles are inside the safe area too.
+- The art follows Apple's asset best practices: no prices, URLs, © symbols, awards or other
+  platforms' logos, and only 4+ imagery. The only words are the four greetings. If you add a
+  listing language later, Apple asks that text in the art be localized.
+- We did not make the optional 16:9 "universal" asset (5244 × 2950), which can fill both slots.
+  Two dedicated images give each placement a better layout.
+- To repaint them, run `make store-art`. To also write copies with the safe area outlined in red,
+  run `make store-art GUIDES=1`, then delete the `guides/` folder before uploading.
 
 ### App Review Information
 | Field | Value |
@@ -262,9 +307,20 @@ pressing Release.
 
 ## 7. Optional extras
 
-- **Accessibility (App Accessibility › Accessibility Nutrition Labels):** voluntary for now. Only
-  claim features you have checked with VoiceOver, Larger Text, and so on. It's fine to leave this
-  until after launch.
+- **Accessibility (App Accessibility › Accessibility Nutrition Labels):** voluntary for now. Build 3
+  adds **Larger Text** and **Reduced Motion** support, so once build 3 is the one submitted, tick
+  those two for both iPhone and iPad. Text follows the system text size, reaching at least double
+  size, and the screens rearrange at the largest sizes. With Reduce Motion on, spins are calmer, the
+  pin appears without bouncing, and slides become fades. `AccessibilityUITests` checks both. Leave the
+  other features unticked until each is checked (VoiceOver needs a pass on a real device first).
+  Build 4 also fixes contrast, so **Sufficient Contrast** can be ticked once build 4 is the one
+  submitted. Words, icons and white-on-coral buttons now use a deeper coral (`Palette.coralDeep`), filled
+  stars get a gold outline, and `PaletteContrastTests` plus the `low_contrast_coral` lint rule guard it.
+  The same build adds **accessible mode** (Settings › Accessibility). In that mode the globe ignores
+  touches, and a Spin button turns it and lands by itself after 4 seconds on a random visible spot. That
+  makes every step a button press, which VoiceOver, Voice Control and Switch Control can reach. Still,
+  test those on a device before ticking them. All five screenshot sets were regenerated for build 4
+  (darker coral buttons), so upload them again with build 4.
 - **App Preview video:** optional. 15–30 seconds, recorded on a device. Spin → stop → fact read
   aloud would work well.
 
@@ -312,5 +368,9 @@ run `make site` (it pushes `site/` to `gh-pages`). The app's Settings links to `
 - **App icon** re-rendered without an alpha channel. Same pixels; uploads with alpha are rejected.
 - **12 facts reworded** to remove alcohol references (wine, rum, whiskey, pubs). Even infrequent
   references would rate the app 13+ and block the Kids Category.
+- **iPhone Duo layout:** the Easier/Harder buttons drop their icons when the row is too narrow
+  (`ViewThatFits`), and the header title shrinks instead of wrapping.
+- **`make screenshots-duo`** and **`make store-art`**: the iPhone Duo screenshots and the header and
+  search results art.
 - **`make screenshots`**: regenerates all App Store screenshots with a 9:41 status bar, upright and
   with no alpha channel (`Scripts/flatten_png.swift`).

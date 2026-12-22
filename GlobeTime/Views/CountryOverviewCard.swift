@@ -4,9 +4,14 @@ import SwiftUI
 struct CountryOverviewCard: View {
     let country: CatalogEntry
     let overview: CountryOverview
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     var body: some View {
-        HStack(alignment: .center, spacing: 14) {
+        // Side by side normally; the flag goes on top at the largest text sizes so the words keep the width.
+        let layout = dynamicTypeSize.isAccessibilitySize
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: 14))
+            : AnyLayout(HStackLayout(alignment: .center, spacing: 14))
+        layout {
             flag
             VStack(alignment: .leading, spacing: 10) {
                 if let capital = overview.capitalText {
@@ -38,14 +43,15 @@ struct CountryOverviewCard: View {
         Group {
             if let emoji = overview.flagEmoji {
                 Text(emoji)
-                    .font(.system(size: 56))
+                    .scaledFont(size: 56)
             } else {
                 Image(systemName: "flag.fill")
-                    .font(.system(size: 34, weight: .bold))
-                    .foregroundStyle(Palette.coral.color)
+                    .scaledFont(size: 34, weight: .bold)
+                    .foregroundStyle(Palette.coralDeep.color)
             }
         }
-        .frame(width: 76, height: 70)
+        .padding(dynamicTypeSize.isAccessibilitySize ? 10 : 0)
+        .frame(width: dynamicTypeSize.isAccessibilitySize ? nil : 76, height: dynamicTypeSize.isAccessibilitySize ? nil : 70)
         .background(
             RoundedRectangle(cornerRadius: 18, style: .continuous)
                 .fill(Color.white.opacity(0.8))
@@ -66,20 +72,20 @@ private struct OverviewRow: View {
     var body: some View {
         HStack(alignment: .firstTextBaseline, spacing: 8) {
             Image(systemName: symbol)
-                .font(.system(size: 15, weight: .bold))
-                .foregroundStyle(Palette.coral.color)
+                .scaledFont(size: 15, weight: .bold)
+                .foregroundStyle(Palette.coralDeep.color)
                 .frame(width: 20)
             VStack(alignment: .leading, spacing: 1) {
                 Text(title)
-                    .font(Typography.caption(12))
+                    .appFont(.caption, 12)
                     .foregroundStyle(Palette.inkSoft.color)
                 HStack(alignment: .firstTextBaseline, spacing: 6) {
                     Text(value)
-                        .font(Typography.title(18))
+                        .appFont(.title, 18)
                         .foregroundStyle(Palette.ink.color)
                     if let script {
                         Text(script)
-                            .font(Typography.body(15))
+                            .appFont(.body, 15)
                             .foregroundStyle(Palette.inkSoft.color)
                     }
                 }
@@ -87,7 +93,7 @@ private struct OverviewRow: View {
                 .minimumScaleFactor(0.7)
                 if let sayIt {
                     Text("Say it: \(sayIt)")
-                        .font(Typography.body(13))
+                        .appFont(.body, 13)
                         .foregroundStyle(Palette.inkSoft.color)
                         .accessibilityLabel("Say it like \(sayIt)")
                 }

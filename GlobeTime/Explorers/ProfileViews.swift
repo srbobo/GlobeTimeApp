@@ -23,10 +23,10 @@ struct ProfilePickerView: View {
             VStack(spacing: 24) {
                 VStack(spacing: 6) {
                     Text("Globe Time")
-                        .font(Typography.display(40))
+                        .appFont(.display, 40)
                         .foregroundStyle(Palette.ink.color)
                     Text("Who's exploring tonight?")
-                        .font(Typography.title(22))
+                        .appFont(.title, 22)
                         .foregroundStyle(Palette.inkSoft.color)
                         .accessibilityIdentifier("picker.title")
                 }
@@ -75,7 +75,7 @@ struct ExplorerCard: View {
             ExplorerAvatarView(kind: kind)
                 .frame(width: 120, height: 120)
             Text(name)
-                .font(Typography.title(20))
+                .appFont(.title, 20)
                 .foregroundStyle(Palette.ink.color)
                 .lineLimit(1)
                 .minimumScaleFactor(0.6)
@@ -89,7 +89,7 @@ struct ExplorerCard: View {
         )
         .overlay(
             RoundedRectangle(cornerRadius: 28, style: .continuous)
-                .stroke(isHighlighted ? Palette.coral.color : .clear, lineWidth: 3)
+                .stroke(isHighlighted ? Palette.coralDeep.color : .clear, lineWidth: 3)
         )
     }
 }
@@ -98,12 +98,12 @@ struct NewExplorerCard: View {
     var body: some View {
         VStack(spacing: 10) {
             Image(systemName: "plus")
-                .font(.system(size: 44, weight: .heavy))
-                .foregroundStyle(Palette.coral.color)
+                .scaledFont(size: 44, weight: .heavy)
+                .foregroundStyle(Palette.coralDeep.color)
                 .frame(width: 120, height: 120)
                 .background(Circle().fill(Palette.cream.color))
             Text("New explorer")
-                .font(Typography.title(20))
+                .appFont(.title, 20)
                 .foregroundStyle(Palette.inkSoft.color)
         }
         .padding(16)
@@ -121,6 +121,7 @@ struct ProfileEditorView: View {
     let editing: ExplorerProfile?
     var isFirstExplorer = false
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.reducesMotion) private var reducesMotion
     @State private var name = ""
     @State private var avatar: AvatarKind?
     @State private var readingLevel = ExplorerProfile.defaultReadingLevel
@@ -141,12 +142,12 @@ struct ProfileEditorView: View {
                     Label(editing == nil ? "Let's explore!" : "Save", systemImage: "checkmark.circle.fill")
                         .frame(maxWidth: 320)
                 }
-                .buttonStyle(BubbleButtonStyle(fill: canSave ? Palette.coral.color : Palette.inkSoft.color.opacity(0.35)))
+                .buttonStyle(BubbleButtonStyle(fill: canSave ? Palette.coralDeep.color : Palette.inkSoft.color.opacity(0.35)))
                 .disabled(!canSave)
                 .accessibilityIdentifier("editor.save")
                 if !isFirstExplorer {
                     Button("Cancel") { dismiss() }
-                        .font(Typography.body(16))
+                        .appFont(.body, 16)
                         .foregroundStyle(Palette.inkSoft.color)
                         .accessibilityIdentifier("editor.cancel")
                 }
@@ -166,12 +167,12 @@ struct ProfileEditorView: View {
     private var header: some View {
         VStack(spacing: 6) {
             Text(isFirstExplorer ? "Welcome to Globe Time!" : (editing == nil ? "New explorer" : "Edit explorer"))
-                .font(Typography.display(32))
+                .appFont(.display, 32)
                 .foregroundStyle(Palette.ink.color)
                 .multilineTextAlignment(.center)
                 .accessibilityIdentifier("editor.title")
             Text("Pick your explorer and type your name.")
-                .font(Typography.body(17))
+                .appFont(.body, 17)
                 .foregroundStyle(Palette.inkSoft.color)
         }
         .padding(.top, 24)
@@ -187,7 +188,7 @@ struct ProfileEditorView: View {
                         ExplorerAvatarView(kind: kind)
                             .frame(width: 130, height: 130)
                         Text(kind.title)
-                            .font(Typography.title(16))
+                            .appFont(.title, 16)
                             .foregroundStyle(Palette.ink.color)
                     }
                     .padding(14)
@@ -197,10 +198,11 @@ struct ProfileEditorView: View {
                     )
                     .overlay(
                         RoundedRectangle(cornerRadius: 26, style: .continuous)
-                            .stroke(avatar == kind ? Palette.coral.color : .clear, lineWidth: 4)
+                            .stroke(avatar == kind ? Palette.coralDeep.color : .clear, lineWidth: 4)
                     )
-                    .scaleEffect(avatar == kind ? 1.04 : 1)
-                    .animation(.spring(response: 0.3, dampingFraction: 0.6), value: avatar)
+                    .scaleEffect(avatar == kind && !reducesMotion ? 1.04 : 1)
+                    .animation(Motion.animation(.spring(response: 0.3, dampingFraction: 0.6), reduced: reducesMotion),
+                               value: avatar)
                 }
                 .buttonStyle(.plain)
                 .accessibilityLabel(kind.title)
@@ -212,7 +214,7 @@ struct ProfileEditorView: View {
 
     private var nameField: some View {
         TextField("Your name", text: $name)
-            .font(Typography.title(24))
+            .appFont(.title, 24)
             .foregroundStyle(Palette.ink.color)
             .multilineTextAlignment(.center)
             .textInputAutocapitalization(.words)
@@ -252,10 +254,10 @@ struct ReadingLevelPicker: View {
         VStack(alignment: .leading, spacing: 12) {
             VStack(alignment: .leading, spacing: 4) {
                 Text("Reading level")
-                    .font(Typography.title(22))
+                    .appFont(.title, 22)
                     .foregroundStyle(Palette.ink.color)
                 Text("Grown-ups: pick how the facts read. Kids can tap Easier or Harder on any fact.")
-                    .font(Typography.body(15))
+                    .appFont(.body, 15)
                     .foregroundStyle(Palette.inkSoft.color)
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -277,18 +279,18 @@ struct ReadingLevelPicker: View {
         VStack(alignment: .leading, spacing: 6) {
             HStack(alignment: .firstTextBaseline) {
                 Text("\(level.number). \(level.title)")
-                    .font(Typography.title(18))
+                    .appFont(.title, 18)
                     .foregroundStyle(Palette.ink.color)
                 Spacer()
                 Text(level.lexileBand)
-                    .font(Typography.caption(13))
+                    .appFont(.caption, 13)
                     .foregroundStyle(Palette.inkSoft.color)
             }
             Text(level.audience)
-                .font(Typography.caption(13))
+                .appFont(.caption, 13)
                 .foregroundStyle(Palette.inkSoft.color)
             Text(level.sample)
-                .font(Typography.body(min(level.captionSize - 4, 22)))
+                .appFont(.body, min(level.captionSize - 4, 22))
                 .foregroundStyle(Palette.ink.color)
                 .fixedSize(horizontal: false, vertical: true)
         }
@@ -297,7 +299,7 @@ struct ReadingLevelPicker: View {
         .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Palette.card.color))
         .overlay(
             RoundedRectangle(cornerRadius: 20, style: .continuous)
-                .stroke(selection == level ? Palette.coral.color : .clear, lineWidth: 3)
+                .stroke(selection == level ? Palette.coralDeep.color : .clear, lineWidth: 3)
         )
     }
 }

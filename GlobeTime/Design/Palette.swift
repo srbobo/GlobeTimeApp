@@ -55,7 +55,13 @@ enum Palette {
     static let card = RGBAColor(hex: 0xFFFFFF, alpha: 0.92)
     static let ink = RGBAColor(hex: 0x4A3B5C)
     static let inkSoft = RGBAColor(hex: 0x7A6B8C)
+    /// Pastel coral for fills and shapes only: it is too light for words or icons (2.2:1 on white).
     static let coral = RGBAColor(hex: 0xFF8FA3)
+    /// Coral dark enough for words, icons, selection outlines, and buttons with white words
+    /// (5.3:1 on white, 4.9:1 on cream), for the App Store's Sufficient Contrast label.
+    static let coralDeep = RGBAColor(hex: 0xBF3B5E)
+    /// Outline that lets a filled yellow star stand out from a cream or white card (3.6:1).
+    static let starGold = RGBAColor(hex: 0xA87A1E)
     static let cream = RGBAColor(hex: 0xFFF6E5)
     static let sunshine = RGBAColor(hex: 0xFFE08A)
     static let mint = RGBAColor(hex: 0xA8E6CF)

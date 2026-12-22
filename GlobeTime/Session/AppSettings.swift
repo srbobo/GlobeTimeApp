@@ -1,7 +1,7 @@
 import Foundation
 import Observation
 
-/// Grown-up settings: voice, reading speed, voice engine, and whether facts read automatically.
+/// Grown-up settings: voice, reading speed, voice engine, whether facts read automatically, and accessible mode.
 @MainActor
 @Observable
 final class AppSettings {
@@ -10,6 +10,7 @@ final class AppSettings {
         static let voiceSpeed = "settings.voiceSpeed"
         static let autoRead = "settings.autoRead"
         static let voiceEngine = "settings.voiceEngine"
+        static let accessibleMode = "settings.accessibleMode"
         /// Set when the natural voice measured too slow on this device.
         static let naturalVoiceTooSlow = "voice.naturalTooSlow"
         /// Written by versions that used Apple's system voices; removed on launch.
@@ -36,6 +37,11 @@ final class AppSettings {
         didSet { store.set(voiceEngine.rawValue, forKey: Keys.voiceEngine) }
     }
 
+    /// Accessible mode: the globe ignores touches, and a Spin button turns it and stops it by itself.
+    var accessibleMode: Bool {
+        didSet { store.set(accessibleMode, forKey: Keys.accessibleMode) }
+    }
+
     var naturalVoiceTooSlow: Bool {
         didSet { store.set(naturalVoiceTooSlow, forKey: Keys.naturalVoiceTooSlow) }
     }
@@ -48,6 +54,7 @@ final class AppSettings {
         autoRead = store.bool(forKey: Keys.autoRead) ?? true
         voiceEngine = store.string(forKey: Keys.voiceEngine).flatMap(VoiceEnginePreference.init(rawValue:)) ?? .automatic
         naturalVoiceTooSlow = store.bool(forKey: Keys.naturalVoiceTooSlow) ?? false
+        accessibleMode = store.bool(forKey: Keys.accessibleMode) ?? false
     }
 
     var voiceSettings: VoiceSettings {

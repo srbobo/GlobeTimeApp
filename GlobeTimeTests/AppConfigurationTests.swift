@@ -10,6 +10,13 @@ final class AppConfigurationTests: XCTestCase {
         XCTAssertEqual(config.initialCenter.longitude, -95)
     }
 
+    func testReduceMotionFlag() {
+        XCTAssertFalse(AppConfiguration.parse(arguments: ["app"]).reducesMotion)
+        let config = AppConfiguration.parse(arguments: ["app", "-reduceMotion", "-randomSeed", "3"])
+        XCTAssertTrue(config.reducesMotion)
+        XCTAssertEqual(config.randomSeed, 3, "the flag takes no value, so the next one still parses")
+    }
+
     func testParsesUITestingArguments() {
         let arguments = ["app", "-uiTesting", "-initialLatitude", "0", "-initialLongitude", "-150", "-randomSeed", "9"]
         let config = AppConfiguration.parse(arguments: arguments)

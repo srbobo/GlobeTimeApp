@@ -31,20 +31,20 @@ struct ParentalGateView: View {
             ScrollView {
                 VStack(spacing: 22) {
                     Image(systemName: "lock.fill")
-                        .font(.system(size: 34, weight: .bold))
+                        .scaledFont(size: 34, weight: .bold)
                         .foregroundStyle(Palette.lavender.color)
                     Text("Grown-ups only")
-                        .font(Typography.display(28))
+                        .appFont(.display, 28)
                         .foregroundStyle(Palette.ink.color)
                     Text(challenge.question)
-                        .font(Typography.title(22))
+                        .appFont(.title, 22)
                         .foregroundStyle(Palette.ink.color)
                         .multilineTextAlignment(.center)
                         .accessibilityIdentifier("parentalGate.question")
                     entryField
                     Text(missed ? "Not quite. Here's a new one." : "Type the answer to open Settings.")
-                        .font(Typography.body(15))
-                        .foregroundStyle(missed ? Palette.coral.color : Palette.inkSoft.color)
+                        .appFont(.body, 15)
+                        .foregroundStyle(missed ? Palette.coralDeep.color : Palette.inkSoft.color)
                         .accessibilityIdentifier("parentalGate.hint")
                     keypad
                 }
@@ -64,7 +64,7 @@ struct ParentalGateView: View {
 
     private var entryField: some View {
         Text(entry.isEmpty ? " " : entry)
-            .font(Typography.display(40))
+            .appFont(.display, 40)
             .foregroundStyle(Palette.ink.color)
             .frame(width: 140, height: 64)
             .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(Color.white.opacity(0.85)))
@@ -114,13 +114,15 @@ struct ParentalGateView: View {
 /// A chunky rounded key for the parental gate's number pad.
 private struct KeypadButtonStyle: ButtonStyle {
     let fill: Color
+    @Environment(\.reducesMotion) private var reducesMotion
 
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .font(Typography.display(28))
+            .appFont(.display, 28)
             .foregroundStyle(Palette.ink.color)
             .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(fill))
-            .scaleEffect(configuration.isPressed ? 0.92 : 1)
+            .scaleEffect(Motion.pressedScale(0.92, isPressed: configuration.isPressed, reduced: reducesMotion))
+            .opacity(configuration.isPressed && reducesMotion ? 0.75 : 1)
             .animation(.spring(response: 0.25, dampingFraction: 0.6), value: configuration.isPressed)
     }
 }

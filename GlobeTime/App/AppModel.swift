@@ -64,6 +64,7 @@ final class AppModel {
             }
         }
         AppModel.seed(profiles, from: configuration)
+        if configuration.accessibleMode { settings.accessibleMode = true }
         voice?.onSynthesized = { [weak self] audio, work in
             self?.recordVoiceSpeed(audioSeconds: audio, workSeconds: work)
         }

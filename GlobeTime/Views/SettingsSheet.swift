@@ -41,6 +41,7 @@ struct SettingsSheet: View {
 
                 VoiceSection(model: model, session: session)
                 FamilyVoicesSection(model: model, isRecording: $recordingVoice, voiceToDelete: $voiceToDelete)
+                AccessibleModeSection(settings: model.settings)
 
                 Section("Explorers") {
                     ForEach(model.profiles.profiles) { profile in
