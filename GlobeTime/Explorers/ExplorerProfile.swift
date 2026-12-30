@@ -9,8 +9,8 @@ enum AvatarKind: String, Codable, CaseIterable, Identifiable, Sendable {
 
     var title: String {
         switch self {
-        case .boy: return "Boy Explorer"
-        case .girl: return "Girl Explorer"
+        case .boy: return String(localized: "Boy Explorer", comment: "Avatar name")
+        case .girl: return String(localized: "Girl Explorer", comment: "Avatar name")
         }
     }
 }

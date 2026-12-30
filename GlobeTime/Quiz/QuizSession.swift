@@ -61,10 +61,7 @@ final class QuizSession: Identifiable {
         if correct { score += 1 }
         state = .answered(choiceId: choice.id, correct: correct)
         onAnswer(correct)
-        let reveal = correct
-            ? "Yes! It's \(question.answer.nameWithArticle)!"
-            : "Good try! It's \(question.answer.nameWithArticle)."
-        speak("\(reveal) \(question.text)")
+        speak("\(QuizSession.reveal(correct: correct, answer: question.answer)) \(question.text)")
     }
 
     func next() {
@@ -90,11 +87,17 @@ final class QuizSession: Identifiable {
         return score > 0 ? 1 : 0
     }
 
+    /// "Yes! It's France!" or "Good try! It's France." once a choice is made.
+    static func reveal(correct: Bool, answer: CatalogEntry) -> String {
+        correct ? String(localized: "Yes! It's \(answer.nameWithArticle)!")
+                : String(localized: "Good try! It's \(answer.nameWithArticle).")
+    }
+
     var finishMessage: String {
         switch stars {
-        case 3: return "Wow! You got all \(total) right! You are a super explorer!"
-        case 2: return "Great job! You got \(score) out of \(total) right!"
-        default: return "You got \(score) out of \(total). Every spin makes you a better explorer!"
+        case 3: return String(localized: "Wow! You got all \(total) right! You are a super explorer!")
+        case 2: return String(localized: "Great job! You got \(score) out of \(total) right!")
+        default: return String(localized: "You got \(score) out of \(total). Every spin makes you a better explorer!")
         }
     }
 }

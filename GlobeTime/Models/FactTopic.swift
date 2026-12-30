@@ -22,22 +22,22 @@ enum FactTopic: String, Codable, CaseIterable, Hashable, Sendable {
     /// Label shown on the fact card badge.
     var title: String {
         switch self {
-        case .culture: return "Culture"
-        case .food: return "Food & Drink"
-        case .religion: return "Religion"
-        case .population: return "People & Population"
-        case .landmarks: return "Landmarks"
-        case .language: return "Language"
-        case .geography: return "Geography"
-        case .history: return "History"
-        case .animals: return "Animals"
-        case .sports: return "Sports"
-        case .music: return "Music"
-        case .people: return "Famous People"
-        case .science: return "Science"
-        case .holidays: return "Holidays"
-        case .government: return "Government"
-        case .fun: return "Fun Fact"
+        case .culture: return String(localized: "Culture", comment: "Fact topic badge")
+        case .food: return String(localized: "Food & Drink", comment: "Fact topic badge")
+        case .religion: return String(localized: "Religion", comment: "Fact topic badge")
+        case .population: return String(localized: "People & Population", comment: "Fact topic badge")
+        case .landmarks: return String(localized: "Landmarks", comment: "Fact topic badge")
+        case .language: return String(localized: "Language", comment: "Fact topic badge and the Settings language section")
+        case .geography: return String(localized: "Geography", comment: "Fact topic badge")
+        case .history: return String(localized: "History", comment: "Fact topic badge")
+        case .animals: return String(localized: "Animals", comment: "Fact topic badge")
+        case .sports: return String(localized: "Sports", comment: "Fact topic badge")
+        case .music: return String(localized: "Music", comment: "Fact topic badge")
+        case .people: return String(localized: "Famous People", comment: "Fact topic badge")
+        case .science: return String(localized: "Science", comment: "Fact topic badge")
+        case .holidays: return String(localized: "Holidays", comment: "Fact topic badge")
+        case .government: return String(localized: "Government", comment: "Fact topic badge")
+        case .fun: return String(localized: "Fun Fact", comment: "Fact topic badge")
         }
     }
 

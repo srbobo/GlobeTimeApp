@@ -11,11 +11,11 @@ enum GeoLevel: String, Codable, CaseIterable, Hashable, Sendable {
     /// Short label shown on the level picker chips.
     var title: String {
         switch self {
-        case .continent: return "Continent"
-        case .ocean: return "Ocean"
-        case .country: return "Country"
-        case .state: return "State"
-        case .city: return "City"
+        case .continent: return String(localized: "Continent", comment: "Level chip title")
+        case .ocean: return String(localized: "Ocean", comment: "Level chip title; also used for seas")
+        case .country: return String(localized: "Country", comment: "Level chip title")
+        case .state: return String(localized: "State", comment: "Level chip title; a US state")
+        case .city: return String(localized: "City", comment: "Level chip title")
         }
     }
 

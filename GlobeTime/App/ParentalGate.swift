@@ -14,7 +14,8 @@ struct ParentalGateChallenge: Equatable, Sendable {
     var answer: Int { left * right }
 
     var question: String {
-        "What is \(NumberWords.word(for: left)) times \(NumberWords.word(for: right))?"
+        String(localized: "What is \(NumberWords.word(for: left)) times \(NumberWords.word(for: right))?",
+               comment: "Parental gate question. The two numbers are spelled out in words, e.g. seven and eight")
     }
 
     /// True when the typed digits are the answer (leading zeros and spaces are ignored).
@@ -43,17 +44,21 @@ struct ParentalGateChallenge: Equatable, Sendable {
     }
 }
 
-/// Spells small numbers as words for the parental gate.
+/// Spells small numbers as words for the parental gate, in the app's language.
 enum NumberWords {
-    private static let words = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
+    private static let range = 0...10
 
-    static func word(for number: Int) -> String {
-        words.indices.contains(number) ? words[number] : String(number)
+    static func word(for number: Int, locale: Locale = AppLanguage.current.locale) -> String {
+        guard range.contains(number) else { return String(number) }
+        let formatter = NumberFormatter()
+        formatter.numberStyle = .spellOut
+        formatter.locale = locale
+        return formatter.string(from: NSNumber(value: number)) ?? String(number)
     }
 
     /// The number a word stands for, or nil.
-    static func number(for word: String) -> Int? {
-        words.firstIndex(of: word.lowercased())
+    static func number(for word: String, locale: Locale = AppLanguage.current.locale) -> Int? {
+        range.first { self.word(for: $0, locale: locale).lowercased() == word.lowercased() }
     }
 }
 

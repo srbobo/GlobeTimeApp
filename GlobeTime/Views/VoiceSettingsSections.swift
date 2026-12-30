@@ -7,20 +7,12 @@ struct VoiceSection: View {
 
     private var settings: AppSettings { model.settings }
 
+    /// The natural voice and its narrators speak English only; other languages read with Apple's voice.
+    private var offersNaturalVoice: Bool { AppLanguage.current.usesNaturalVoice }
+
     var body: some View {
-        Section("Voice") {
-            engineRows
-            Picker("Reader", selection: voiceBinding) {
-                ForEach(model.voiceChoices) { choice in
-                    Text(choice.name).tag(choice.id)
-                }
-            }
-            .pickerStyle(.menu)
-            .accessibilityIdentifier("settings.voice")
-            Text(model.selectedVoiceChoice.detail)
-                .font(.footnote)
-                .foregroundStyle(.secondary)
-            if model.voicePlan.engine == .natural { statusRow }
+        Section {
+            if offersNaturalVoice { naturalVoiceRows }
             VStack(alignment: .leading) {
                 Text("Reading speed")
                 Slider(value: speedBinding, in: VoiceSettings.minimumSpeed...VoiceSettings.maximumSpeed) {
@@ -35,12 +27,39 @@ struct VoiceSection: View {
             Toggle("Read facts aloud automatically", isOn: autoReadBinding)
                 .accessibilityIdentifier("settings.autoRead")
             Button {
-                session.speak("Hello! I am so excited for Globe Time tonight.")
+                session.speak(String(localized: "Hello! I am so excited for Globe Time tonight.",
+                                     comment: "Sample sentence read aloud by the Try the voice button"))
             } label: {
                 Label("Try the voice", systemImage: "speaker.wave.2.fill")
             }
             .accessibilityIdentifier("settings.tryVoice")
+        } header: {
+            Text("Voice")
+        } footer: {
+            if !offersNaturalVoice {
+                Text("""
+                     The natural AI voice and family voices speak English only, \
+                     so this language is read by Apple's built-in voice on this device.
+                     """)
+                    .accessibilityIdentifier("settings.voice.englishOnly")
+            }
         }
+    }
+
+    /// Engine, narrator, and status rows: English only.
+    @ViewBuilder private var naturalVoiceRows: some View {
+        engineRows
+        Picker("Reader", selection: voiceBinding) {
+            ForEach(model.voiceChoices) { choice in
+                Text(choice.name).tag(choice.id)
+            }
+        }
+        .pickerStyle(.menu)
+        .accessibilityIdentifier("settings.voice")
+        Text(model.selectedVoiceChoice.detail)
+            .font(.footnote)
+            .foregroundStyle(.secondary)
+        if model.voicePlan.engine == .natural { statusRow }
     }
 
     /// The engine picker on devices that can run the natural voice, and why Apple's voice is reading when it is.

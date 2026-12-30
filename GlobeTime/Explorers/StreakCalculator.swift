@@ -88,7 +88,9 @@ enum StreakCalculator {
             let date = calendar.date(byAdding: .day, value: -offset, to: today) ?? today
             let key = DayKey.key(for: date, calendar: calendar)
             let weekday = calendar.component(.weekday, from: date)
-            let symbols = calendar.veryShortStandaloneWeekdaySymbols
+            var symbolCalendar = calendar
+            symbolCalendar.locale = AppLanguage.current.locale
+            let symbols = symbolCalendar.veryShortStandaloneWeekdaySymbols
             let initial = symbols.indices.contains(weekday - 1) ? symbols[weekday - 1] : "?"
             return DayActivity(key: key, weekdayInitial: initial, isActive: activeDays.contains(key), isToday: offset == 0)
         }
@@ -97,9 +99,9 @@ enum StreakCalculator {
     /// A short cheer for the streak banner, or nil when nothing new happened.
     static func cheer(for summary: StreakSummary, name: String) -> String {
         switch summary.current {
-        case ..<2: return "You explored today, \(name)! Come back tomorrow to start a streak."
-        case 2: return "2 days in a row! Great exploring, \(name)!"
-        default: return "\(summary.current) days in a row! Keep it up, \(name)!"
+        case ..<2: return String(localized: "You explored today, \(name)! Come back tomorrow to start a streak.")
+        case 2: return String(localized: "2 days in a row! Great exploring, \(name)!")
+        default: return String(localized: "\(summary.current) days in a row! Keep it up, \(name)!")
         }
     }
 }

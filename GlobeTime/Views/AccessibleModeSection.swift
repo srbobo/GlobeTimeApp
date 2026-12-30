@@ -13,9 +13,11 @@ struct AccessibleModeSection: View {
         } header: {
             Text("Accessibility")
         } footer: {
-            Text("For explorers who find flicking or touching the globe hard, and for VoiceOver and Switch Control. "
-                 + "The globe ignores touches. A Spin button turns it, and after \(Int(GlobeController.autoSpinDuration)) "
-                 + "seconds it stops by itself on a random place you can see.")
+            Text("""
+                 For explorers who find flicking or touching the globe hard, and for VoiceOver and Switch Control. \
+                 The globe ignores touches. A Spin button turns it, and after \(Int(GlobeController.autoSpinDuration)) \
+                 seconds it stops by itself on a random place you can see.
+                 """)
         }
     }
 }

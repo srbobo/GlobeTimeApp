@@ -34,17 +34,19 @@ struct CountryOverview: Codable, Hashable, Sendable {
     }
 
     var capitalTitle: String {
-        capitals.count > 1 ? "Capitals" : "Capital"
+        capitals.count > 1 ? String(localized: "Capitals") : String(localized: "Capital")
     }
 
-    /// "Paris", "Sucre and La Paz", "Pretoria, Cape Town, and Bloemfontein".
+    /// "Paris", "Sucre and La Paz", "Pretoria, Cape Town, and Bloemfontein" (joined the way the app's language does it).
     var capitalText: String? {
-        switch capitals.count {
-        case 0: return nil
-        case 1: return capitals[0]
-        case 2: return "\(capitals[0]) and \(capitals[1])"
-        default: return capitals.dropLast().joined(separator: ", ") + ", and " + (capitals.last ?? "")
-        }
+        capitalText(locale: AppLanguage.current.locale)
+    }
+
+    func capitalText(locale: Locale) -> String? {
+        guard !capitals.isEmpty else { return nil }
+        let formatter = ListFormatter()
+        formatter.locale = locale
+        return formatter.string(from: capitals)
     }
 }
 

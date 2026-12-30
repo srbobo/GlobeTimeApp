@@ -90,7 +90,7 @@ struct GameView: View {
             }
             Spacer(minLength: 4)
             if sizeClass == .regular {
-                Text("Globe Time")
+                Text(verbatim: "Globe Time")
                     .appFont(.display, 30)
                     .lineLimit(1)   // the half-width header on iPhone Duo's open screen wrapped it onto two lines
                     .minimumScaleFactor(0.7)
@@ -143,8 +143,8 @@ struct GameView: View {
         VStack {
             switch session.phase {
             case .ready where model.settings.accessibleMode:
-                HintCard(title: "Spin the globe, \(session.explorerName)!",
-                         message: "Press Spin! The globe stops by itself on a surprise place.",
+                HintCard(title: String(localized: "Spin the globe, \(session.explorerName)!"),
+                         message: String(localized: "Press Spin! The globe stops by itself on a surprise place."),
                          symbol: "globe.americas.fill") {
                     Button {
                         globe.spinAndStopByItself()
@@ -157,8 +157,8 @@ struct GameView: View {
                 .accessibilityElement(children: .contain)
                 .accessibilityIdentifier("panel.ready")
             case .ready:
-                HintCard(title: "Spin the globe, \(session.explorerName)!",
-                         message: "Flick it with your finger as fast as you like, then touch it to stop.",
+                HintCard(title: String(localized: "Spin the globe, \(session.explorerName)!"),
+                         message: String(localized: "Flick it with your finger as fast as you like, then touch it to stop."),
                          symbol: "hand.draw.fill") {
                     Button {
                         globe.spinRandomly()
@@ -171,10 +171,10 @@ struct GameView: View {
                 .accessibilityElement(children: .contain)
                 .accessibilityIdentifier("panel.ready")
             case .spinning:
-                HintCard(title: "Wheee!",
+                HintCard(title: String(localized: "Wheee!"),
                          message: model.settings.accessibleMode
-                             ? "Watch where it stops. It will stop by itself."
-                             : "Touch the globe to stop it and drop your pin.",
+                             ? String(localized: "Watch where it stops. It will stop by itself.")
+                             : String(localized: "Touch the globe to stop it and drop your pin."),
                          symbol: model.settings.accessibleMode ? "eyes" : "hand.tap.fill") {
                     EmptyView()
                 }

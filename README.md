@@ -94,7 +94,7 @@ GlobeTime/                 app target (Xcode 16+ synchronized folder)
   Resources/Facts/         one JSON file per place (<id>.json), 25 facts each
 GlobeTimeTests/            XCTest unit tests (geometry, physics, lookups, session rules, content validation)
 GlobeTimeUITests/          XCUITest end-to-end tests (spin, stop, land, pick, hear, water rule, settings)
-Scripts/                   build_geo_data.py, validate_facts.py, merge_levels.py, lint.swift, lint.sh, make_app_icon.swift
+Scripts/                   build_geo_data.py, validate_facts.py, merge_levels.py, lint.swift, lint.sh, check_strings.py, make_app_icon.swift
 docs/                      fact style guide, reading levels guide
 ```
 
@@ -108,7 +108,7 @@ make build          # build for the iPhone simulator
 make test           # unit tests
 make ui-test        # end-to-end UI tests
 make test-ipad      # unit + UI tests on an iPad simulator
-make lint           # zero-dependency Swift linter (fails on findings)
+make lint           # zero-dependency Swift linter + string catalog check (fails on findings)
 make validate-facts # validate every fact file and report catalog coverage
 make data           # rebuild map resources from Natural Earth (downloads once into .ne-cache)
 make icon           # repaint the app icon
@@ -132,6 +132,28 @@ trailing whitespace, tabs, file and function length, force unwraps/casts/try, st
 place three stars), `-pastStreakDays <n>` (pretend the explorer played the previous n days),
 `-voiceMemoryGB <n>` (judge the natural voice as if the device had n GB of memory),
 `-deviceConditions lowPower|hot` (pretend Low Power Mode is on, or the device is hot).
+
+## Languages
+
+The interface is localized into Simplified Chinese (`zh-Hans`), Hindi (`hi`), Spanish (`es`,
+neutral Latin American), Arabic (`ar`, right to left) and French (`fr`), besides English. The app
+follows the language iOS picked for it; a grown-up changes it in the Settings app
+(Apps › Globe Time › Language), and Settings › Language in the app shows the current one with a
+button that opens it.
+
+- **Where strings live:** `GlobeTime/Localizable.xcstrings` (every on-screen and spoken string; English is
+  the key, plural forms use the catalog's plural variations) and `GlobeTime/InfoPlist.xcstrings`
+  (the microphone permission text). Code uses SwiftUI literals or `String(localized:)`; place names are
+  inserted into sentences bare, so templates need no articles or gender agreement.
+- **Adding a string:** write it in code, add its key and five translations (state `translated`) to the
+  catalog. Keep the same format specifiers in every language (use `%1$@`, `%2$@` to reorder).
+- **Checks:** `make lint` also runs `Scripts/check_strings.py`, which fails on a missing or empty
+  translation or a mismatched `%@` / `%lld`. `LocalizedStringsTests` and `LocalizationUITests` cover
+  the bundle, sample translations, and Spanish and Arabic launches.
+- **Voice:** the natural voice and family voices speak English only, so other languages are read
+  by Apple's voice and Settings says so. Facts and place names are translated separately
+  (see `docs/TRANSLATION_GUIDE.md`).
+- UI tests can launch in a language with `-AppleLanguages (es) -AppleLocale es_MX`.
 
 ## Voice
 

@@ -20,7 +20,9 @@ struct CountryOverviewCard: View {
                         .accessibilityIdentifier("overview.capital")
                 }
                 if let hello = overview.hello {
-                    OverviewRow(symbol: "hand.wave.fill", title: "Hello in \(hello.language)", value: hello.word,
+                    OverviewRow(symbol: "hand.wave.fill", title: String(localized: "Hello in \(hello.language)",
+                                              comment: "Label above a greeting; the language name is inserted"),
+                                value: hello.word,
                                 script: hello.script, sayIt: hello.sayIt)
                         .accessibilityElement(children: .combine)
                         .accessibilityIdentifier("overview.hello")

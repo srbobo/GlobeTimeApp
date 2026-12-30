@@ -20,9 +20,9 @@ enum VoiceEnginePreference: String, CaseIterable, Identifiable, Sendable {
 
     var title: String {
         switch self {
-        case .automatic: return "Automatic"
-        case .natural: return "Natural AI voice"
-        case .system: return "Apple voice"
+        case .automatic: return String(localized: "Automatic", comment: "Voice engine choice")
+        case .natural: return String(localized: "Natural AI voice", comment: "Voice engine choice")
+        case .system: return String(localized: "Apple voice", comment: "Voice engine choice")
         }
     }
 }

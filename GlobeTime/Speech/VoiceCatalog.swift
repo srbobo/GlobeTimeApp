@@ -9,17 +9,17 @@ enum VoiceTone: String, CaseIterable, Codable, Sendable {
 
     var title: String {
         switch self {
-        case .storyteller: return "Storyteller"
-        case .bedtime: return "Bedtime"
-        case .adventure: return "Adventure"
+        case .storyteller: return String(localized: "Storyteller", comment: "Voice tone name")
+        case .bedtime: return String(localized: "Bedtime", comment: "Voice tone name")
+        case .adventure: return String(localized: "Adventure", comment: "Voice tone name")
         }
     }
 
     var detail: String {
         switch self {
-        case .storyteller: return "Warm and clear"
-        case .bedtime: return "Slow and calm, with long pauses"
-        case .adventure: return "Bright and lively"
+        case .storyteller: return String(localized: "Warm and clear")
+        case .bedtime: return String(localized: "Slow and calm, with long pauses")
+        case .adventure: return String(localized: "Bright and lively")
         }
     }
 
@@ -80,13 +80,14 @@ enum VoiceCatalog {
 
     static var narrators: [VoiceChoice] {
         VoiceTone.allCases.map { tone in
-            VoiceChoice(id: narratorPrefix + tone.rawValue, name: "Narrator · \(tone.title)", detail: tone.detail,
-                        source: .narrator, tone: tone)
+            VoiceChoice(id: narratorPrefix + tone.rawValue,
+                        name: String(localized: "Narrator · \(tone.title)", comment: "Voice picker entry, e.g. Narrator · Bedtime"),
+                        detail: tone.detail, source: .narrator, tone: tone)
         }
     }
 
     static func familyChoice(for voice: FamilyVoice) -> VoiceChoice {
-        VoiceChoice(id: familyPrefix + voice.id.uuidString, name: voice.name, detail: "Recorded family voice",
+        VoiceChoice(id: familyPrefix + voice.id.uuidString, name: voice.name, detail: String(localized: "Recorded family voice"),
                     source: .family(voice.id), tone: .storyteller)
     }
 
