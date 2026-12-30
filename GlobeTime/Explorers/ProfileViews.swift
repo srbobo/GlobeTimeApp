@@ -22,7 +22,7 @@ struct ProfilePickerView: View {
         ScrollView {
             VStack(spacing: 24) {
                 VStack(spacing: 6) {
-                    Text("Globe Time")
+                    Text(verbatim: "Globe Time")
                         .appFont(.display, 40)
                         .foregroundStyle(Palette.ink.color)
                     Text("Who's exploring tonight?")
@@ -139,7 +139,7 @@ struct ProfileEditorView: View {
                 nameField
                 ReadingLevelPicker(selection: $readingLevel)
                 Button(action: save) {
-                    Label(editing == nil ? "Let's explore!" : "Save", systemImage: "checkmark.circle.fill")
+                    Label(editing == nil ? String(localized: "Let's explore!") : String(localized: "Save"), systemImage: "checkmark.circle.fill")
                         .frame(maxWidth: 320)
                 }
                 .buttonStyle(BubbleButtonStyle(fill: canSave ? Palette.coralDeep.color : Palette.inkSoft.color.opacity(0.35)))
@@ -164,9 +164,14 @@ struct ProfileEditorView: View {
         }
     }
 
+    private var headerTitle: String {
+        if isFirstExplorer { return String(localized: "Welcome to Globe Time!") }
+        return editing == nil ? String(localized: "New explorer") : String(localized: "Edit explorer")
+    }
+
     private var header: some View {
         VStack(spacing: 6) {
-            Text(isFirstExplorer ? "Welcome to Globe Time!" : (editing == nil ? "New explorer" : "Edit explorer"))
+            Text(headerTitle)
                 .appFont(.display, 32)
                 .foregroundStyle(Palette.ink.color)
                 .multilineTextAlignment(.center)
@@ -278,7 +283,7 @@ struct ReadingLevelPicker: View {
     private func row(for level: ReadingLevel) -> some View {
         VStack(alignment: .leading, spacing: 6) {
             HStack(alignment: .firstTextBaseline) {
-                Text("\(level.number). \(level.title)")
+                Text(verbatim: "\(level.number). \(level.title)")
                     .appFont(.title, 18)
                     .foregroundStyle(Palette.ink.color)
                 Spacer()

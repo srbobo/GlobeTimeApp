@@ -1,15 +1,44 @@
 import SwiftUI
+import UIKit
 
 /// Grown-up settings: which voice reads, how fast, and whether facts auto-play.
 struct SettingsSheet: View {
     let model: AppModel
     let session: GameSession
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.openURL) private var openURL
     @State private var confirmReset = false
     @State private var editingExplorer: ExplorerProfile?
     @State private var explorerToDelete: ExplorerProfile?
     @State private var recordingVoice = false
     @State private var voiceToDelete: FamilyVoice?
+
+    /// Settings › Language: the app follows the language iOS picked for it, which a grown-up changes in the Settings app.
+    private var languageSection: some View {
+        Section {
+            HStack {
+                Text("Language")
+                Spacer()
+                Text(verbatim: AppLanguage.current.nativeName)
+                    .foregroundStyle(.secondary)
+            }
+            .accessibilityElement(children: .combine)
+            .accessibilityIdentifier("settings.language")
+            Button {
+                if let url = URL(string: UIApplication.openSettingsURLString) { openURL(url) }
+            } label: {
+                Label("Change language in Settings", systemImage: "gearshape.fill")
+            }
+            .accessibilityIdentifier("settings.language.change")
+        } header: {
+            Text("Language")
+        } footer: {
+            Text("""
+                 Globe Time speaks the language chosen for it in the Settings app. \
+                 Open Settings › Apps › Globe Time › Language to change it.
+                 """)
+        }
+    }
 
     var body: some View {
         NavigationStack {
@@ -25,7 +54,7 @@ struct SettingsSheet: View {
                                 Text(profile.name)
                                     .foregroundStyle(Palette.ink.color)
                                 Spacer()
-                                Text("\(profile.readingLevel.number). \(profile.readingLevel.title)")
+                                Text(verbatim: "\(profile.readingLevel.number). \(profile.readingLevel.title)")
                                     .font(.footnote)
                                     .foregroundStyle(.secondary)
                             }
@@ -35,12 +64,17 @@ struct SettingsSheet: View {
                 } header: {
                     Text("Reading level")
                 } footer: {
-                    Text("Each explorer has their own reading level, from Starter (just learning to read) "
-                         + "to Storyteller (read aloud by a grown-up or the voice).")
+                    Text("""
+                         Each explorer has their own reading level, from Starter (just learning to read) \
+                         to Storyteller (read aloud by a grown-up or the voice).
+                         """)
                 }
 
+                languageSection
                 VoiceSection(model: model, session: session)
-                FamilyVoicesSection(model: model, isRecording: $recordingVoice, voiceToDelete: $voiceToDelete)
+                if AppLanguage.current.usesNaturalVoice {
+                    FamilyVoicesSection(model: model, isRecording: $recordingVoice, voiceToDelete: $voiceToDelete)
+                }
                 AccessibleModeSection(settings: model.settings)
 
                 Section("Explorers") {
@@ -82,11 +116,15 @@ struct SettingsSheet: View {
                 }
 
                 Section("About") {
-                    Text("Globe Time keeps a family tradition going: spin the globe, stop it with a finger, "
-                         + "and learn something wonderful about wherever you land.")
+                    Text("""
+                         Globe Time keeps a family tradition going: spin the globe, stop it with a finger, \
+                         and learn something wonderful about wherever you land.
+                         """)
                         .font(.footnote)
-                    Text("Map shapes from Natural Earth (public domain). Natural voice by Chatterbox from Resemble AI (MIT), "
-                         + "running entirely on this device; where it can't run, Apple's built-in voice reads.")
+                    Text("""
+                         Map shapes from Natural Earth (public domain). Natural voice by Chatterbox from Resemble AI (MIT), \
+                         running entirely on this device; where it can't run, Apple's built-in voice reads.
+                         """)
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                     // Settings sits behind the grown-ups gate, so these are the app's only links out (Kids Category rule).
@@ -128,7 +166,7 @@ struct SettingsSheet: View {
             } message: {
                 Text("Globe Time will go back to the narrator voice. You can record it again any time.")
             }
-            .confirmationDialog("Delete \(explorerToDelete?.name ?? "explorer")?",
+            .confirmationDialog("Delete \(explorerToDelete?.name ?? String(localized: "this explorer"))?",
                                 isPresented: Binding(get: { explorerToDelete != nil }, set: { if !$0 { explorerToDelete = nil } }),
                                 titleVisibility: .visible) {
                 Button("Delete", role: .destructive) {

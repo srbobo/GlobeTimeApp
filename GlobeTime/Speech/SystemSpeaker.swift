@@ -15,9 +15,11 @@ final class SystemSpeaker: NSObject, SpeechSpeaking, AVSpeechSynthesizerDelegate
     private var text = ""
     private var offsets: [ObjectIdentifier: Int] = [:]
     private var last: ObjectIdentifier?
-    private lazy var voice: AVSpeechSynthesisVoice? = SystemSpeaker.bestVoice()
+    private let language: AppLanguage
+    private lazy var voice: AVSpeechSynthesisVoice? = SystemSpeaker.bestVoice(for: language)
 
-    override init() {
+    init(language: AppLanguage = .current) {
+        self.language = language
         super.init()
         synthesizer.delegate = self
     }
@@ -42,9 +44,9 @@ final class SystemSpeaker: NSObject, SpeechSpeaking, AVSpeechSynthesizerDelegate
         }
     }
 
-    static func bestVoice() -> AVSpeechSynthesisVoice? {
-        guard let best = SystemVoiceSelector.best(from: installedVoices()) else {
-            return AVSpeechSynthesisVoice(language: "en-US")
+    static func bestVoice(for language: AppLanguage = .english) -> AVSpeechSynthesisVoice? {
+        guard let best = SystemVoiceSelector.best(from: installedVoices(), language: language) else {
+            return AVSpeechSynthesisVoice(language: language.speechLanguage)
         }
         return AVSpeechSynthesisVoice(identifier: best.identifier)
     }

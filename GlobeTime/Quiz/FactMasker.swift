@@ -13,7 +13,8 @@ struct MaskedFact: Equatable, Sendable {
 /// Hides a place's name inside a fact so kids can guess where it is from.
 enum FactMasker {
     static let displayToken = "???"
-    static let spokenToken = "the mystery place"
+    /// English "the mystery place"; other languages say it their own way.
+    static var spokenToken: String { String(localized: "the mystery place", comment: "Read aloud where a quiz hides the place name") }
     private static let placeholder = "\u{FFFC}"
     private static let searchOptions: String.CompareOptions = [.caseInsensitive, .diacriticInsensitive]
 
@@ -25,21 +26,21 @@ enum FactMasker {
         var seen = Set<String>()
         return results
             .map { $0.trimmingCharacters(in: .whitespaces) }
-            .filter { $0.count >= 3 && seen.insert($0.lowercased()).inserted }
+            .filter { ($0.count >= 3 || ($0.count == 2 && isIdeographic($0))) && seen.insert($0.lowercased()).inserted }
             .sorted { $0.count > $1.count }
     }
 
     /// True when `text` mentions `name` (or one of its spellings) as a whole word.
-    static func mentions(_ name: String, in text: String) -> Bool {
-        variants(of: name).contains { wholeWordRange(of: $0, in: text, from: text.startIndex) != nil }
+    static func mentions(_ name: String, in text: String, language: AppLanguage = .current) -> Bool {
+        variants(of: name).contains { wholeWordRange(of: $0, in: text, from: text.startIndex, language: language) != nil }
     }
 
-    static func mask(_ text: String, placeName: String) -> MaskedFact {
+    static func mask(_ text: String, placeName: String, language: AppLanguage = .current) -> MaskedFact {
         var working = text
         var count = 0
         for variant in variants(of: placeName) {
             var searchStart = working.startIndex
-            while let range = wholeWordRange(of: variant, in: working, from: searchStart) {
+            while let range = wholeWordRange(of: variant, in: working, from: searchStart, language: language) {
                 let lower = working.distance(from: working.startIndex, to: range.lowerBound)
                 working.replaceSubrange(range, with: placeholder)
                 count += 1
@@ -47,7 +48,7 @@ enum FactMasker {
             }
         }
         let display = working.replacingOccurrences(of: placeholder, with: displayToken)
-        let spoken = spokenText(from: working)
+        let spoken = language == .english ? spokenText(from: working) : spokenText(from: working, token: spokenToken)
         return MaskedFact(display: display, spoken: spoken, maskedCount: count)
     }
 
@@ -64,7 +65,19 @@ enum FactMasker {
         return spoken
     }
 
-    private static func wholeWordRange(of needle: String, in text: String, from start: String.Index) -> Range<String.Index>? {
+    /// Other languages have no "the" to fold in: the token replaces the name, capitalized at the start.
+    private static func spokenText(from masked: String, token: String) -> String {
+        let spoken = masked.replacingOccurrences(of: placeholder, with: token)
+        guard masked.hasPrefix(placeholder), let first = spoken.first else { return spoken }
+        return first.uppercased() + spoken.dropFirst()
+    }
+
+    /// Chinese has no spaces between words, so any match counts there.
+    private static func wholeWordRange(of needle: String, in text: String, from start: String.Index,
+                                       language: AppLanguage) -> Range<String.Index>? {
+        guard language.separatesWordsWithSpaces else {
+            return text.range(of: needle, options: searchOptions, range: start..<text.endIndex)
+        }
         var searchStart = start
         while searchStart < text.endIndex,
               let range = text.range(of: needle, options: searchOptions, range: searchStart..<text.endIndex) {
@@ -74,6 +87,11 @@ enum FactMasker {
             searchStart = text.index(after: range.lowerBound)
         }
         return nil
+    }
+
+    /// Two-character Chinese names ("巴黎") are real names, unlike two Latin letters.
+    private static func isIdeographic(_ name: String) -> Bool {
+        name.unicodeScalars.allSatisfy { $0.properties.isIdeographic }
     }
 
     private static func isWordCharacter(_ character: Character) -> Bool {

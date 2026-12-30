@@ -15,7 +15,13 @@ struct QuizQuestion: Identifiable, Equatable, Sendable {
     var id: String { ref.key }
 
     var prompt: String {
-        "Which \(answer.level.quizNoun) is this fact about?"
+        switch answer.level {
+        case .continent: return String(localized: "Which continent is this fact about?")
+        case .ocean: return String(localized: "Which ocean or sea is this fact about?")
+        case .country: return String(localized: "Which country is this fact about?")
+        case .state: return String(localized: "Which state is this fact about?")
+        case .city: return String(localized: "Which city is this fact about?")
+        }
     }
 
     /// What the voice reads: the prompt, the hidden-name fact, and the choices.
@@ -23,11 +29,13 @@ struct QuizQuestion: Identifiable, Equatable, Sendable {
         let names = choices.map(\.nameWithArticle)
         let list: String
         if names.count > 1 {
-            list = names.dropLast().joined(separator: ", ") + ", or " + (names.last ?? "")
+            let separator = String(localized: ", ", comment: "Separator between items in a spoken list")
+            list = String(localized: "\(names.dropLast().joined(separator: separator)), or \(names.last ?? "")",
+                          comment: "Last two items of a spoken list; the first is the items before it joined together")
         } else {
             list = names.first ?? ""
         }
-        return "\(prompt) \(masked.spoken) Is it \(list)?"
+        return "\(prompt) \(masked.spoken) " + String(localized: "Is it \(list)?", comment: "Spoken quiz question ending")
     }
 }
 
@@ -92,18 +100,5 @@ enum QuizBuilder {
                 && !FactMasker.mentions(candidate.name, in: factText)
         }
         return Array(pool.shuffled(using: &generator).prefix(count))
-    }
-}
-
-extension GeoLevel {
-    /// Word used in quiz prompts: "Which country is this fact about?"
-    var quizNoun: String {
-        switch self {
-        case .continent: return "continent"
-        case .ocean: return "ocean or sea"
-        case .country: return "country"
-        case .state: return "state"
-        case .city: return "city"
-        }
     }
 }

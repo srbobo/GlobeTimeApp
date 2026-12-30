@@ -47,7 +47,7 @@ struct ExplorerChip: View {
                     HStack(spacing: 3) {
                         Image(systemName: "flame.fill")
                             .foregroundStyle(streak.current > 0 ? Palette.coralDeep.color : Palette.inkSoft.color)
-                        Text("\(streak.current)")
+                        Text(verbatim: "\(streak.current)")
                             .foregroundStyle(Palette.inkSoft.color)
                     }
                     .appFont(.caption, 13)
@@ -156,7 +156,7 @@ struct ExplorerLogSheet: View {
                 Image(systemName: "flame.fill")
                     .scaledFont(size: 34, weight: .bold)
                     .foregroundStyle(Palette.coralDeep.color)
-                Text(streak.current == 1 ? "1 day in a row" : "\(streak.current) days in a row")
+                Text("\(streak.current) days in a row")
                     .appFont(.display, 26)
                     .foregroundStyle(Palette.ink.color)
                     .accessibilityIdentifier("log.streak")
@@ -175,10 +175,12 @@ struct ExplorerLogSheet: View {
                             .foregroundStyle(Palette.inkSoft.color)
                     }
                     .accessibilityElement(children: .ignore)
-                    .accessibilityLabel("\(day.key): \(day.isActive ? "explored" : "not explored")")
+                    .accessibilityLabel(day.isActive ? String(localized: "\(day.key): explored")
+                                                     : String(localized: "\(day.key): not explored"))
                 }
             }
-            Text(streak.isActiveToday ? "You explored today. See you tomorrow!" : "Hear a fact today to keep your streak!")
+            Text(streak.isActiveToday ? String(localized: "You explored today. See you tomorrow!")
+                                      : String(localized: "Hear a fact today to keep your streak!"))
                 .appFont(.body, 15)
                 .foregroundStyle(Palette.inkSoft.color)
         }
@@ -189,7 +191,7 @@ struct ExplorerLogSheet: View {
 
 struct StatTile: View {
     let value: Int
-    let label: String
+    let label: LocalizedStringKey
     let symbol: String
     let identifier: String
 
@@ -198,7 +200,7 @@ struct StatTile: View {
             Image(systemName: symbol)
                 .scaledFont(size: 22, weight: .bold)
                 .foregroundStyle(Palette.coralDeep.color)
-            Text("\(value)")
+            Text(verbatim: "\(value)")
                 .appFont(.display, 28)
                 .foregroundStyle(Palette.ink.color)
             Text(label)

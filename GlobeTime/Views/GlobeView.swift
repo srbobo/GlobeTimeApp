@@ -19,7 +19,7 @@ struct GlobeView: UIViewRepresentable {
         view.controller = controller
         view.isAccessibilityElement = true
         view.accessibilityIdentifier = "globe.view"
-        view.accessibilityLabel = "Globe"
+        view.accessibilityLabel = String(localized: "Globe", comment: "VoiceOver name of the globe")
         view.accessibilityHint = hint
         controller.attach(to: view)
         return view
@@ -31,7 +31,8 @@ struct GlobeView: UIViewRepresentable {
     }
 
     private var hint: String {
-        acceptsTouches ? "Swipe to spin. Touch to stop and drop the pin." : "Use the Spin button to spin the globe."
+        acceptsTouches ? String(localized: "Swipe to spin. Touch to stop and drop the pin.")
+                       : String(localized: "Use the Spin button to spin the globe.")
     }
 
     private func apply(_ conditions: DeviceConditions, to view: SCNView) {

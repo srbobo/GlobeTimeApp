@@ -77,7 +77,7 @@ final class GameSession {
     }
 
     var catalog: PlaceCatalog { resolver.atlas.catalog }
-    var explorerName: String { profiles.activeProfile?.name ?? "Explorer" }
+    var explorerName: String { profiles.activeProfile?.name ?? String(localized: "Explorer", comment: "Name used when no explorer is signed in") }
 
     // MARK: - Globe events
 
@@ -122,7 +122,7 @@ final class GameSession {
                                                      views: { progress.views(placeId: place.id, index: $0) },
                                                      lastIndex: progress.lastFactIndex[place.id],
                                                      using: &generator) else {
-                contentProblem = "No facts found for \(entry.name) yet."
+                contentProblem = String(localized: "No facts found for \(entry.name) yet.")
                 return
             }
             let fact = place.facts[index]
@@ -136,7 +136,7 @@ final class GameSession {
                 stopSpeaking()
             }
         } catch {
-            contentProblem = "The facts for \(entry.name) are still being written."
+            contentProblem = String(localized: "The facts for \(entry.name) are still being written.")
         }
     }
 
@@ -246,20 +246,23 @@ final class GameSession {
 
     func greeting(for landing: Landing) -> String {
         if landing.isWater {
-            let name = landing.headlineEntry?.nameWithArticle ?? "the ocean"
+            let name = landing.headlineEntry?.nameWithArticle ?? String(localized: "the ocean")
             if let body = landing.waterBodyName {
-                return "Splash! You landed in the \(body), part of \(name)."
+                return String(localized: "Splash! You landed in \(CatalogEntry.withArticle(body)), part of \(name).",
+                              comment: "Spoken when the pin lands in a sea or bay; the first place is the sea, the second its ocean")
             }
-            return "Splash! You landed in \(name)."
+            return String(localized: "Splash! You landed in \(name).", comment: "Spoken when the pin lands in an ocean")
         }
-        let primary = landing.primaryEntry?.nameWithArticle ?? "the world"
+        let primary = landing.primaryEntry?.nameWithArticle ?? String(localized: "the world")
         if landing.wasNudgedToLand {
-            return "Splash! We were just in the water, so let's hop to the nearest land: \(primary)!"
+            return String(localized: "Splash! We were just in the water, so let's hop to the nearest land: \(primary)!",
+                          comment: "Spoken when a second water landing is moved to the nearest coast")
         }
         if let state = landing.entry(for: .state) {
-            return "You landed in \(state.name), in \(primary)!"
+            return String(localized: "You landed in \(state.name), in \(primary)!",
+                          comment: "Spoken landing in a US state; the first place is the state, the second the country")
         }
-        return "You landed in \(primary)!"
+        return String(localized: "You landed in \(primary)!", comment: "Spoken landing on land")
     }
 
     func speak(_ text: String) {

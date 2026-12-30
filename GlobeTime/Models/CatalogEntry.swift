@@ -20,6 +20,13 @@ struct CatalogEntry: Codable, Hashable, Identifiable, Sendable {
     }
 }
 
+extension CatalogEntry {
+    /// "the Caribbean Sea" in English; other languages name places bare, so templates never need an article.
+    static func withArticle(_ name: String) -> String {
+        AppLanguage.current == .english ? "the \(name)" : name
+    }
+}
+
 /// Every place in the game, keyed by id. Loaded from `Resources/Geo/catalog.json`.
 struct PlaceCatalog: Sendable {
     let entries: [String: CatalogEntry]

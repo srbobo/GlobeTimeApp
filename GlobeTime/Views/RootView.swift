@@ -63,7 +63,7 @@ struct LoadingView: View {
                 .scaledFont(size: 72)
                 .foregroundStyle(Palette.sky.color)
                 .symbolEffect(.pulse)
-            Text("Globe Time")
+            Text(verbatim: "Globe Time")
                 .appFont(.display, 40)
                 .foregroundStyle(Palette.ink.color)
             Text("Painting the globe…")

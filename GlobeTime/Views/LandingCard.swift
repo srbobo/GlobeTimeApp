@@ -10,7 +10,7 @@ struct LandingCard: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
             VStack(alignment: .leading, spacing: 2) {
-                Text(landing.isWater ? "Splash!" : "You landed in…")
+                Text(landing.isWater ? String(localized: "Splash!") : String(localized: "You landed in…"))
                     .appFont(.body, 16)
                     .foregroundStyle(Palette.inkSoft.color)
                 Text(headline)
@@ -32,7 +32,8 @@ struct LandingCard: View {
                 CountryOverviewCard(country: country, overview: overview)
             }
 
-            Text(landing.levels.count > 1 ? "Pick a place to hear a fact:" : "Tap to hear a fact:")
+            Text(landing.levels.count > 1 ? String(localized: "Pick a place to hear a fact:")
+                                          : String(localized: "Tap to hear a fact:"))
                 .appFont(.caption, 14)
                 .foregroundStyle(Palette.inkSoft.color)
 
@@ -70,23 +71,24 @@ struct LandingCard: View {
 
     private var headline: String {
         if landing.isWater {
-            return landing.headlineEntry?.capitalizedNameWithArticle ?? "The ocean"
+            return landing.headlineEntry?.capitalizedNameWithArticle ?? String(localized: "The ocean")
         }
-        return landing.primaryEntry?.capitalizedNameWithArticle ?? "Somewhere new"
+        return landing.primaryEntry?.capitalizedNameWithArticle ?? String(localized: "Somewhere new")
     }
 
     private var subtitle: String? {
         if landing.isWater {
             if let body = landing.waterBodyName {
-                return "Right in the \(body)!"
+                return String(localized: "Right in \(CatalogEntry.withArticle(body))!",
+                              comment: "Subtitle when the pin lands in a named sea or bay")
             }
             return nil
         }
         if landing.wasNudgedToLand {
-            return "We were just in the water, so we hopped to the nearest land."
+            return String(localized: "We were just in the water, so we hopped to the nearest land.")
         }
         if let state = landing.entry(for: .state) {
-            return "In \(state.name)"
+            return String(localized: "In \(state.name)", comment: "Subtitle naming the US state; the name is inserted bare")
         }
         return nil
     }
@@ -127,7 +129,7 @@ struct LevelChip: View {
             )
         }
         .buttonStyle(.plain)
-        .accessibilityLabel("\(entry.level.title): \(entry.name)")
+        .accessibilityLabel(Text(verbatim: "\(entry.level.title): \(entry.name)"))
         .accessibilityIdentifier("level.chip.\(entry.level.rawValue)")
     }
 }

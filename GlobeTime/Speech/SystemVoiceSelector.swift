@@ -26,22 +26,25 @@ enum SystemVoiceSelector {
         !voice.isNovelty && !roboticNames.contains(voice.name)
     }
 
-    /// English voices, best first: natural before robotic, higher quality, then US English.
-    static func ranked(_ voices: [SystemVoiceDescriptor], languagePrefix: String = "en") -> [SystemVoiceDescriptor] {
-        voices
-            .filter { $0.language.lowercased().hasPrefix(languagePrefix.lowercased()) }
+    /// Voices for `language` (English by default), best first: natural before robotic, higher quality,
+    /// then the language's preferred region (US English, Mainland Chinese, Mexican Spanish, and so on).
+    static func ranked(_ voices: [SystemVoiceDescriptor], language: AppLanguage = .english) -> [SystemVoiceDescriptor] {
+        let preferred = language.speechLanguage.lowercased()
+        let prefix = language.rawValue + "-"
+        return voices
+            .filter { $0.language.lowercased().hasPrefix(prefix) || $0.language.lowercased() == language.rawValue }
             .sorted { lhs, rhs in
                 let lhsPreferred = isPreferred(lhs), rhsPreferred = isPreferred(rhs)
                 if lhsPreferred != rhsPreferred { return lhsPreferred }
                 if lhs.qualityRank != rhs.qualityRank { return lhs.qualityRank > rhs.qualityRank }
-                let lhsUS = lhs.language == "en-US", rhsUS = rhs.language == "en-US"
-                if lhsUS != rhsUS { return lhsUS }
+                let lhsRegion = lhs.language.lowercased() == preferred, rhsRegion = rhs.language.lowercased() == preferred
+                if lhsRegion != rhsRegion { return lhsRegion }
                 return lhs.name < rhs.name
             }
     }
 
-    static func best(from voices: [SystemVoiceDescriptor]) -> SystemVoiceDescriptor? {
-        ranked(voices).first
+    static func best(from voices: [SystemVoiceDescriptor], language: AppLanguage = .english) -> SystemVoiceDescriptor? {
+        ranked(voices, language: language).first
     }
 }
 

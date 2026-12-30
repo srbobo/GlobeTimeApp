@@ -148,7 +148,7 @@ struct QuizView: View {
 
     private func feedback(correct: Bool, answer: CatalogEntry) -> some View {
         VStack(spacing: 14) {
-            Text(correct ? "Yes! It's \(answer.nameWithArticle)!" : "Good try! It's \(answer.nameWithArticle).")
+            Text(QuizSession.reveal(correct: correct, answer: answer))
                 .appFont(.display, 22)
                 .foregroundStyle(correct ? Palette.ink.color : Palette.inkSoft.color)
                 .multilineTextAlignment(.center)
@@ -156,7 +156,13 @@ struct QuizView: View {
             Button {
                 quiz.next()
             } label: {
-                Label(quiz.isLastQuestion ? "See my score" : "Next question", systemImage: "arrow.right.circle.fill")
+                Label {
+                    Text(quiz.isLastQuestion ? String(localized: "See my score") : String(localized: "Next question"))
+                } icon: {
+                    // The arrow points toward what comes next, which is leftward when the text reads right to left.
+                    Image(systemName: "arrow.right.circle.fill")
+                        .flipsForRightToLeftLayoutDirection(true)
+                }
             }
             .buttonStyle(BubbleButtonStyle())
             .accessibilityIdentifier("quiz.next")
@@ -225,7 +231,7 @@ struct QuizLockedView: View {
                     .foregroundStyle(Palette.inkSoft.color)
             }
             if almost > 0 {
-                Text(almost == 1 ? "1 fact has 2 stars. Hear it once more!" : "\(almost) facts have 2 stars. Hear them once more!")
+                Text(String(localized: "\(almost) facts have 2 stars. Hear them once more!"))
                     .appFont(.title, 16)
                     .foregroundStyle(Palette.coralDeep.color)
                     .multilineTextAlignment(.center)

@@ -90,7 +90,7 @@ struct ParentalGateView: View {
 
     private func key(_ digit: Int) -> some View {
         Button { type(digit) } label: {
-            Text("\(digit)").frame(width: 84, height: 64)
+            Text(verbatim: "\(digit)").frame(width: 84, height: 64)
         }
         .buttonStyle(KeypadButtonStyle(fill: Palette.sky.color))
         .accessibilityIdentifier("parentalGate.key.\(digit)")

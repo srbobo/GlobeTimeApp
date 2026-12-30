@@ -92,11 +92,11 @@ struct FactCard: View {
 
     private func masteryMessage(views: Int) -> String {
         switch views {
-        case ..<1: return "New fact!"
-        case 1: return "Seen 1 time. 2 more for the quiz!"
-        case ExplorerProgress.masteryViews - 1: return "Seen 2 times. 1 more for the quiz!"
-        case ExplorerProgress.masteryViews: return "Quiz unlocked!"
-        default: return "Mastered! Seen \(views) times."
+        case ..<1: return String(localized: "New fact!")
+        case 1: return String(localized: "Seen 1 time. 2 more for the quiz!")
+        case ExplorerProgress.masteryViews - 1: return String(localized: "Seen 2 times. 1 more for the quiz!")
+        case ExplorerProgress.masteryViews: return String(localized: "Quiz unlocked!")
+        default: return String(localized: "Mastered! Seen \(views) times.")
         }
     }
 }
@@ -196,19 +196,19 @@ struct ReadingLevelControl: View {
     }
 
     private func easierButton(showIcon: Bool) -> some View {
-        stepButton("Easier", symbol: "minus.circle.fill", showIcon: showIcon, enabled: level.easier != nil,
-                   action: onEasier)
+        stepButton("Easier", accessibility: "Easier words", symbol: "minus.circle.fill", showIcon: showIcon,
+                   enabled: level.easier != nil, action: onEasier)
             .accessibilityIdentifier("fact.easier")
     }
 
     private func harderButton(showIcon: Bool) -> some View {
-        stepButton("Harder", symbol: "plus.circle.fill", showIcon: showIcon, enabled: level.harder != nil,
-                   action: onHarder)
+        stepButton("Harder", accessibility: "Harder words", symbol: "plus.circle.fill", showIcon: showIcon,
+                   enabled: level.harder != nil, action: onHarder)
             .accessibilityIdentifier("fact.harder")
     }
 
-    private func stepButton(_ title: String, symbol: String, showIcon: Bool, enabled: Bool,
-                            action: @escaping () -> Void) -> some View {
+    private func stepButton(_ title: LocalizedStringKey, accessibility: LocalizedStringKey, symbol: String, showIcon: Bool,
+                            enabled: Bool, action: @escaping () -> Void) -> some View {
         Button(action: action) {
             Label(title, systemImage: symbol)
                 .labelStyle(AdaptiveLabelStyle(showsIcon: showIcon))
@@ -222,7 +222,7 @@ struct ReadingLevelControl: View {
         }
         .buttonStyle(.plain)
         .disabled(!enabled)
-        .accessibilityLabel("\(title) words")
+        .accessibilityLabel(accessibility)
     }
 }
 

@@ -57,7 +57,8 @@ final class AppModel {
                 AppModel.resolve(voiceId: voiceId, familyVoices: familyVoices)
             }
             self.voice = voice
-            speaker = VoiceRouter(natural: voice, system: SystemSpeaker()) { [weak settings, weak voice, weak conditions] in
+            let system = SystemSpeaker(language: AppLanguage.current)
+            speaker = VoiceRouter(natural: voice, system: system) { [weak settings, weak voice, weak conditions] in
                 guard let settings else { return .system }
                 return AppModel.plan(settings: settings, hardware: limitation, voice: voice,
                                      conditions: conditions?.conditions ?? .normal).engine
@@ -80,7 +81,9 @@ final class AppModel {
     }
 
     static func plan(settings: AppSettings, hardware: VoiceLimitation?, voice: ChatterboxSpeaker?,
-                     conditions: DeviceConditions) -> VoicePlan {
+                     conditions: DeviceConditions, language: AppLanguage = .current) -> VoicePlan {
+        // The natural voice only speaks English, so other languages always read with Apple's voice.
+        guard language.usesNaturalVoice else { return VoicePlan(engine: .system, limitation: nil) }
         var loadFailure: String?
         if case .failed(let message) = voice?.status { loadFailure = message }
         return VoiceCapability.plan(preference: settings.voiceEngine, hardware: hardware,
@@ -190,8 +193,11 @@ final class AppModel {
     func load() async {
         guard case .loading = state else { return }
         do {
-            let (atlas, overviews) = try await Task.detached(priority: .userInitiated) {
-                (try WorldAtlas.load(from: .main), try CountryOverviewBook.load(from: .main))
+            let language = AppLanguage.current
+            let (atlas, overviews, names) = try await Task.detached(priority: .userInitiated) {
+                let names = PlaceNameBook.load(for: language, from: .main)
+                return (try WorldAtlas.load(from: .main).localized(names),
+                        try CountryOverviewBook.load(from: .main).localized(names), names)
             }.value
             let width = AppModel.textureWidth
             let bitmap = try await Task.detached(priority: .userInitiated) {
@@ -205,7 +211,8 @@ final class AppModel {
             let factGenerator: any RandomNumberGenerator = seed.map { SeededRandomNumberGenerator(seed: $0 &+ 1) }
                 ?? SystemRandomNumberGenerator()
             let globe = GlobeController(scene: scene, initialCenter: configuration.initialCenter, generator: globeGenerator)
-            let session = GameSession(resolver: LandingResolver(atlas: atlas), facts: BundleFactRepository(), speaker: speaker,
+            let facts = BundleFactRepository(language: language, names: names)
+            let session = GameSession(resolver: LandingResolver(atlas: atlas), facts: facts, speaker: speaker,
                                       settings: settings, profiles: profiles, store: store, overviews: overviews,
                                       generator: factGenerator)
             AppModel.wire(session: session, globe: globe)
@@ -213,7 +220,7 @@ final class AppModel {
             // Only load the natural voice's models when it is the one reading.
             if voicePlan.engine == .natural { await voice?.prepare() }
         } catch {
-            state = .failed("Globe Time could not load its map. \(error.localizedDescription)")
+            state = .failed(String(localized: "Globe Time could not load its map. \(error.localizedDescription)"))
         }
     }
 
