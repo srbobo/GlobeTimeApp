@@ -59,7 +59,7 @@ enum NumberWords {
 
 /// The web pages Settings links to. They must match the URLs entered in App Store Connect.
 enum AppLinks {
-    static let site = "https://srbobo.github.io/GlobeTimeApp/"
+    static let site = "https://www.sambobo.com/globetime/"
     // No force unwraps (lint rule); AppLinksTests checks both literals parse as https URLs.
     static let privacyPolicy = URL(string: site + "privacy.html") ?? fallback
     static let support = URL(string: site + "support.html") ?? fallback

@@ -5,16 +5,16 @@ checked against Apple's limits. Items marked **TODO** need something only you ca
 
 - Developer: Sam Bobo (individual account, team S6CB82Q8AN)
 - Release: version 1.0 (build 1), free, Kids Category ages 6–8, English (U.S.)
-- Website (GitHub Pages): https://srbobo.github.io/GlobeTimeApp/
+- Website: https://www.sambobo.com/globetime/ (on sambobo.com; see "Hosting the website")
 
 ---
 
 ## 0. Before you start (one-time setup)
 
 1. ✅ **Support email:** globetimeappsupport@sambobo.com (shown on the privacy and support pages).
-2. ✅ **Website live on GitHub Pages** (published from the `gh-pages` branch):
-   - https://srbobo.github.io/GlobeTimeApp/privacy.html
-   - https://srbobo.github.io/GlobeTimeApp/support.html
+2. ✅ **Website live on sambobo.com** (the `globetime/` folder of the sambobo.com site):
+   - https://www.sambobo.com/globetime/privacy.html
+   - https://www.sambobo.com/globetime/support.html
 3. **Register the App ID.** Go to developer.apple.com › Certificates, Identifiers & Profiles ›
    Identifiers › +.
    - Choose App IDs › App.
@@ -75,7 +75,7 @@ name stays "Globe Time"):
 
 **Privacy Policy URL**
 ```
-https://srbobo.github.io/GlobeTimeApp/privacy.html
+https://www.sambobo.com/globetime/privacy.html
 ```
 
 **Data collection.** Click Get Started, choose **"No, we do not collect data from this app"**,
@@ -180,12 +180,12 @@ indexes those anyway.
 
 ### Support URL
 ```
-https://srbobo.github.io/GlobeTimeApp/support.html
+https://www.sambobo.com/globetime/support.html
 ```
 
 ### Marketing URL (optional)
 ```
-https://srbobo.github.io/GlobeTimeApp/
+https://www.sambobo.com/globetime/
 ```
 
 ### Version / Copyright
@@ -342,18 +342,20 @@ pressing Release.
 
 ---
 
-## Hosting the website (GitHub Pages)
+## Hosting the website (sambobo.com)
 
-The website files are in `site/`: `index.html`, `privacy.html`, `support.html`, `style.css`, and
-`icon.png`. They load nothing from other sites. There are no cookies, fonts, or scripts.
+Since 2026-12-22 the pages live on Sam's personal site, in the `globetime/` folder of the
+`srbobo/SamBobo.com` repo (Netlify publishes it from `main`):
 
-GitHub Pages can publish from the existing `srbobo/GlobeTimeApp` repo:
+- https://www.sambobo.com/globetime/ (overview)
+- https://www.sambobo.com/globetime/support.html (also the Globe Time note in the site's Lab section)
+- https://www.sambobo.com/globetime/privacy.html
 
-The repo is public, so Pages runs on the free plan. The address is `https://srbobo.github.io/GlobeTimeApp/` and is published from a
-`gh-pages` branch that contains only the website. To update the live site after editing `site/`,
-run `make site` (it pushes `site/` to `gh-pages`). The app's Settings links to `privacy.html` and
-`support.html` at that address. If the address ever changes, update `AppLinks` in
-`GlobeTime/App/ParentalGate.swift`.
+They load nothing from other sites: no cookies, fonts, scripts, or the site's analytics. "Sam Bobo" in
+each footer links back to sambobo.com. Edit the pages in that repo; `site/` here is the older copy that
+`make site` still publishes to https://srbobo.github.io/GlobeTimeApp/, kept live because builds 1–4
+link there. The app's Settings links come from `AppLinks` in `GlobeTime/App/ParentalGate.swift`
+(sambobo.com from build 5 on). Use the `www.` address: the bare domain redirects to it.
 
 ---
 
